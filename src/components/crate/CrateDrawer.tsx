@@ -2,7 +2,7 @@ import { AnimatePresence, m } from "framer-motion";
 import { Link } from "react-router-dom";
 import { removeFromCrate, useCrate } from "../../lib/crate";
 import { useCrateItems } from "../../hooks/useGenre";
-import { buildDiscoverUrl } from "../../lib/appleMusic";
+import { listenUrl, usePlayer } from "../../lib/listen";
 import { useMediaQuery } from "../../hooks/useMediaQuery";
 import AlbumCover from "../shared/AlbumCover";
 import Receipt from "./Receipt";
@@ -16,6 +16,7 @@ interface Props {
 
 export default function CrateDrawer({ open, onClose }: Props) {
   const crate = useCrate();
+  const player = usePlayer() ?? "apple";
   const items = useCrateItems(crate);
   const isMobile = useMediaQuery("(max-width: 700px)");
 
@@ -75,7 +76,7 @@ export default function CrateDrawer({ open, onClose }: Props) {
                         <div className="crate-item__actions">
                           <a
                             className="crate-item__discover"
-                            href={buildDiscoverUrl(item.album)}
+                            href={listenUrl(item.album, player)}
                             target="_blank"
                             rel="noopener noreferrer"
                             title="Listen on Apple Music"

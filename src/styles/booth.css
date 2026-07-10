@@ -121,6 +121,44 @@
   margin-top: 30px;
 }
 
+/* asked once: where do you listen? then it's a single play button */
+.play-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.play-choice__ask {
+  font-size: 21px;
+  transform: rotate(-1deg);
+}
+
+.play-choice__row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.play-btn.play-btn--choice {
+  font-size: 14.5px;
+  padding: 9px 22px;
+}
+
+.play-switch {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--fg-faint);
+  transition: color var(--dur-fast) ease;
+}
+
+.play-switch:hover {
+  color: var(--accent);
+}
+
 /* a record on the platter: the spiral turns, you press play */
 .play-btn {
   display: inline-flex;
