@@ -1,320 +1,232 @@
 {
-  "id": "tango",
-  "title": "Tango",
-  "family": "latin",
-  "palette": {
-    "bg": "#eaf2f8",
-    "accent": "#3498db",
-    "fg": "#1a1a1a"
+ "id": "tango",
+ "title": "Tango",
+ "family": "latin",
+ "palette": {
+  "bg": "#eaf2f8",
+  "accent": "#3498db",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Tango: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Carlos Gardel",
+   "title": "Sus Primeros Éxitos",
+   "year": 1996,
+   "country": "ar",
+   "blurb": "Raccolta della voce che incarna il tango: 'El Día Que Me Quieras' e 'Volver'.",
+   "startHere": true,
+   "id": "carlos-gardel-sus-primeros-exitos"
   },
-  "intro": "Tango: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "Carlos Gardel",
-      "title": "Sus Primeros Éxitos",
-      "year": 1996,
-      "country": "ar",
-      "blurb": "Raccolta della voce che incarna il tango: 'El Día Que Me Quieras' e 'Volver'.",
-      "startHere": true,
-      "id": "carlos-gardel-sus-primeros-exitos",
-      "grid": {
-        "col": 1,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Astor Piazzolla",
-      "title": "Adiós Nonino",
-      "year": 1969,
-      "country": "ar",
-      "blurb": "L'elegia per il padre è il vertice emotivo del tango nuevo di Piazzolla.",
-      "startHere": true,
-      "id": "astor-piazzolla-adios-nonino",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/jyQ6KY-N_YnWqdnW8eoRbCGP-pPgjXWHqLXB4NI9znc/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDYy/ODUtMTM2MTgwODM3/Mi03OTkxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Astor Piazzolla",
-      "title": "Tango: Zero Hour",
-      "year": 1986,
-      "country": "ar",
-      "blurb": "Definito da Piazzolla stesso il suo miglior disco: il quinteto al culmine assoluto.",
-      "startHere": true,
-      "id": "astor-piazzolla-tango-zero-hour",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/YNUcne3gQHvT4d2gczBGT8jHv2E4H2f73bS2NiekwbY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDg2/NzYtMTQ3NjExMTcy/Ny04MjMzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Astor Piazzolla",
-      "title": "Libertango",
-      "year": 1974,
-      "country": "ar",
-      "blurb": "La title track è il tango più famoso al mondo: svolta elettrica e europea.",
-      "startHere": true,
-      "id": "astor-piazzolla-libertango",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/yeDasjF2RSIp2DoVd8F0ff1jAY1YAWTgzhlGOu39NPo/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njg5/MzU0LTE2ODg5MjA4/NTgtMTkzOS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Aníbal Troilo",
-      "title": "Troilo: Instrumental",
-      "year": 1998,
-      "country": "ar",
-      "blurb": "Il bandoneón di 'Pichuco', il suono d'oro dell'orchestra tipica anni '40.",
-      "startHere": false,
-      "id": "anibal-troilo-troilo-instrumental",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/p0z9eo_WEWBDyEY4DfZa9aPHQa-BGRJDIyEYXTl72nw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MzE2/MjItMTcyMzgyOTA2/OC05MzQxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Astor Piazzolla",
-      "title": "María de Buenos Aires",
-      "year": 1968,
-      "country": "ar",
-      "blurb": "Operita-tango surreale su libretto di Ferrer, opera totale del nuevo tango.",
-      "startHere": false,
-      "id": "astor-piazzolla-maria-de-buenos-aires",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/U_JTqkEdFN45Vgjjocg1x37SDmm5ZmfRiuwi7QauGI8/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMDk1/MzctMTQxMDY4OTg1/MC0xNDc1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Astor Piazzolla",
-      "title": "La Historia del Tango",
-      "year": 1986,
-      "country": "ar",
-      "blurb": "Suite che ripercorre l'evoluzione del genere dalla nascita alla rivoluzione.",
-      "startHere": false,
-      "id": "astor-piazzolla-la-historia-del-tango",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/VIPrDRyz5ounyGV2_l5zFpiEKaKon5ZUlEWZTKZBuPg/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDUz/MzY1LTE0OTA4MDI5/MDAtNTQ1MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Osvaldo Pugliese",
-      "title": "Ausencia",
-      "year": 1996,
-      "country": "ar",
-      "blurb": "Il tango drammatico e sincopato della 'yumba', sacro per i ballerini.",
-      "startHere": false,
-      "id": "osvaldo-pugliese-ausencia",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/xl_XPhd2i_N-1F9IYIR8tX84LxUvSPMH97HGJ1oXZoY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjk3/NjEtMTM3MzQyMjMz/NS0xODg4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Carlos Di Sarli",
-      "title": "Instrumental",
-      "year": 1997,
-      "country": "ar",
-      "blurb": "Eleganza e swing dei bassi: 'El Señor del Tango' dell'epoca d'oro delle milonghe.",
-      "startHere": false,
-      "id": "carlos-di-sarli-instrumental",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/XeWAvYg0N6lc9mEAw3d5JFjxQXn2fyIToig_jB_Lulg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDg4/OTItMTM2MjQ2ODI3/Mi01NzUyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Juan D'Arienzo",
-      "title": "El Rey del Compás",
-      "year": 1996,
-      "country": "ar",
-      "blurb": "Il ritmo martellante che rilanciò il tango ballabile negli anni '30.",
-      "startHere": false,
-      "id": "juan-d-arienzo-el-rey-del-compas",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/2MMMALVK932T3500gKl2k9rbRT7MDUfhEfTNs3vieu4/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjQ0/MjI3LTE1ODg1OTcx/NzgtODM5NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Roberto Goyeneche",
-      "title": "El Polaco y Su Ciudad",
-      "year": 1969,
-      "country": "ar",
-      "blurb": "La voce spezzata e parlata del 'Polaco', massimo cantore del tango moderno.",
-      "startHere": false,
-      "id": "roberto-goyeneche-el-polaco-y-su-ciudad",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/63/a4/mzi.oxejjffi.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/el-polaco-y-yo/359608778"
-    },
-    {
-      "artist": "Gotan Project",
-      "title": "La Revancha del Tango",
-      "year": 2001,
-      "country": "ar",
-      "blurb": "Il tango incontra l'elettronica: il fenomeno che riportò il genere nei club.",
-      "startHere": false,
-      "id": "gotan-project-la-revancha-del-tango",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/7NTbj1Rjr27LdGTkmsBW0Ck6YrW4oIBSygFXrcF6OfQ/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Njcy/LTExODgxNTU0NTAu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Astor Piazzolla & Gerry Mulligan",
-      "title": "Summit (Reunión Cumbre)",
-      "year": 1974,
-      "country": "ar",
-      "blurb": "Incontro tra bandoneón e sax baritono: tango e jazz cool si abbracciano.",
-      "startHere": false,
-      "id": "astor-piazzolla-gerry-mulligan-summit-reunion-cumbre",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/FJU31v28UULAX9QzaLF0HocHa0kFBQEbJ3G3NmvybPc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDU0/NzAtMTM5MDEwOTI5/OC0zNDk1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Edmundo Rivero",
-      "title": "Rivero Canta a Discepolo",
-      "year": 1966,
-      "country": "ar",
-      "blurb": "Voce grave e lunfardo autentico interpreta i grandi testi di Discépolo.",
-      "startHere": false,
-      "id": "edmundo-rivero-rivero-canta-a-discepolo",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/IqPxSnR11YRNM6ESyW02W0vUWxdfAfxlCtsOLVjPvpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NjYy/NDAtMTM5NDExODM1/NC0xNTAyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Ástor Piazzolla & Kronos Quartet",
-      "title": "Five Tango Sensations",
-      "year": 1991,
-      "country": "ar",
-      "blurb": "Ultimo grande lavoro, il bandoneón dialoga con il quartetto d'archi americano.",
-      "startHere": false,
-      "id": "astor-piazzolla-kronos-quartet-five-tango-sensations",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/fyZ4R7WN0naMuSK4YpyHZnBkmZ5JIwZzA1TleTAy5sY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMjIx/NC0xNjEyODIxNjI1/LTc3ODUucG5n.jpeg"
-    },
-    {
-      "artist": "Osvaldo Pugliese",
-      "title": "Recital",
-      "year": 1985,
-      "country": "ar",
-      "blurb": "Il maestro dal vivo al Teatro Colón, apoteosi dell'orchestra tipica.",
-      "startHere": false,
-      "id": "osvaldo-pugliese-recital",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/o_5qau0p46unec8zS2cNdV1ccU9zxNdKTXkw9RpvKOw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNjE3/MzktMTQzNTA5Mjgx/NC02NTgwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Julio Sosa",
-      "title": "Julio Sosa",
-      "year": 1996,
-      "country": "ar",
-      "blurb": "'El Varón del Tango', voce virile e teatrale degli ultimi anni d'oro.",
-      "startHere": false,
-      "id": "julio-sosa-julio-sosa",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/R9K-K2Vu_y-fwpgipPikwF_RhhFc6ePCo-7Zu9gPwcM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNTYw/NDMtMTQzNzMwOTcy/NC01Nzg4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Astor Piazzolla",
-      "title": "The Central Park Concert",
-      "year": 1987,
-      "country": "ar",
-      "blurb": "Live del quinteto a New York, energia dal vivo del nuevo tango.",
-      "startHere": false,
-      "id": "astor-piazzolla-the-central-park-concert",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/QQr1Ip6H4zyfajJoZ5SIjMuK4-kDAvvXRLbF1JkHiMA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzc0/MTctMTQ2NjQzMDIw/NC04NDUwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Ástor Piazzolla",
-      "title": "Concierto de Nácar (Concierto para Quinteto)",
-      "year": 1979,
-      "country": "ar",
-      "blurb": "Registrazione italiana che cattura il quinteto in forma smagliante.",
-      "startHere": false,
-      "id": "astor-piazzolla-concierto-de-nacar-concierto-para-quinteto",
-      "grid": {
-        "col": 4,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Bajofondo",
-      "title": "Mar Dulce",
-      "year": 2007,
-      "country": "ar",
-      "blurb": "Il collettivo rioplatense di Santaolalla, elettro-tango con ospiti internazionali.",
-      "startHere": false,
-      "id": "bajofondo-mar-dulce",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/EWSC1nqB9uZZZFiYUCVQhjvCJ4BH5p61v4VrX9jx3KU/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTgx/MzgxLTE1MzQ1OTI0/OTAtODA4MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Ada Falcón",
-      "title": "Ada Falcón",
-      "year": 2000,
-      "country": "ar",
-      "blurb": "La diva degli anni '30 con l'orchestra di Canaro, voce cristallina d'epoca.",
-      "startHere": false,
-      "id": "ada-falcon-ada-falcon",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/3e/c9/553ec967-039e-8c5e-00fa-56796fb721de/mzi.aionjtfc.tif/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/tango-collection-ada-falcon/435281480"
-    },
-    {
-      "artist": "Mariano Mores",
-      "title": "Tangos y Algo Más",
-      "year": 1996,
-      "country": "ar",
-      "blurb": "Il compositore di 'Uno' e 'Cafetín de Buenos Aires', romanticismo sinfonico.",
-      "startHere": false,
-      "id": "mariano-mores-tangos-y-algo-mas",
-      "grid": {
-        "col": 2,
-        "row": 5
-      }
-    }
-  ]
+  {
+   "artist": "Astor Piazzolla",
+   "title": "Adiós Nonino",
+   "year": 1969,
+   "country": "ar",
+   "blurb": "L'elegia per il padre è il vertice emotivo del tango nuevo di Piazzolla.",
+   "startHere": true,
+   "id": "astor-piazzolla-adios-nonino",
+   "artworkUrl": "https://i.discogs.com/jyQ6KY-N_YnWqdnW8eoRbCGP-pPgjXWHqLXB4NI9znc/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDYy/ODUtMTM2MTgwODM3/Mi03OTkxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Astor Piazzolla",
+   "title": "Tango: Zero Hour",
+   "year": 1986,
+   "country": "ar",
+   "blurb": "Definito da Piazzolla stesso il suo miglior disco: il quinteto al culmine assoluto.",
+   "startHere": true,
+   "id": "astor-piazzolla-tango-zero-hour",
+   "artworkUrl": "https://i.discogs.com/YNUcne3gQHvT4d2gczBGT8jHv2E4H2f73bS2NiekwbY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDg2/NzYtMTQ3NjExMTcy/Ny04MjMzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Astor Piazzolla",
+   "title": "Libertango",
+   "year": 1974,
+   "country": "ar",
+   "blurb": "La title track è il tango più famoso al mondo: svolta elettrica e europea.",
+   "startHere": true,
+   "id": "astor-piazzolla-libertango",
+   "artworkUrl": "https://i.discogs.com/yeDasjF2RSIp2DoVd8F0ff1jAY1YAWTgzhlGOu39NPo/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njg5/MzU0LTE2ODg5MjA4/NTgtMTkzOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Aníbal Troilo",
+   "title": "Troilo: Instrumental",
+   "year": 1998,
+   "country": "ar",
+   "blurb": "Il bandoneón di 'Pichuco', il suono d'oro dell'orchestra tipica anni '40.",
+   "startHere": false,
+   "id": "anibal-troilo-troilo-instrumental",
+   "artworkUrl": "https://i.discogs.com/p0z9eo_WEWBDyEY4DfZa9aPHQa-BGRJDIyEYXTl72nw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MzE2/MjItMTcyMzgyOTA2/OC05MzQxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Astor Piazzolla",
+   "title": "María de Buenos Aires",
+   "year": 1968,
+   "country": "ar",
+   "blurb": "Operita-tango surreale su libretto di Ferrer, opera totale del nuevo tango.",
+   "startHere": false,
+   "id": "astor-piazzolla-maria-de-buenos-aires",
+   "artworkUrl": "https://i.discogs.com/U_JTqkEdFN45Vgjjocg1x37SDmm5ZmfRiuwi7QauGI8/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMDk1/MzctMTQxMDY4OTg1/MC0xNDc1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Astor Piazzolla",
+   "title": "La Historia del Tango",
+   "year": 1986,
+   "country": "ar",
+   "blurb": "Suite che ripercorre l'evoluzione del genere dalla nascita alla rivoluzione.",
+   "startHere": false,
+   "id": "astor-piazzolla-la-historia-del-tango",
+   "artworkUrl": "https://i.discogs.com/VIPrDRyz5ounyGV2_l5zFpiEKaKon5ZUlEWZTKZBuPg/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDUz/MzY1LTE0OTA4MDI5/MDAtNTQ1MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Osvaldo Pugliese",
+   "title": "Ausencia",
+   "year": 1996,
+   "country": "ar",
+   "blurb": "Il tango drammatico e sincopato della 'yumba', sacro per i ballerini.",
+   "startHere": false,
+   "id": "osvaldo-pugliese-ausencia",
+   "artworkUrl": "https://i.discogs.com/xl_XPhd2i_N-1F9IYIR8tX84LxUvSPMH97HGJ1oXZoY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjk3/NjEtMTM3MzQyMjMz/NS0xODg4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Carlos Di Sarli",
+   "title": "Instrumental",
+   "year": 1997,
+   "country": "ar",
+   "blurb": "Eleganza e swing dei bassi: 'El Señor del Tango' dell'epoca d'oro delle milonghe.",
+   "startHere": false,
+   "id": "carlos-di-sarli-instrumental",
+   "artworkUrl": "https://i.discogs.com/XeWAvYg0N6lc9mEAw3d5JFjxQXn2fyIToig_jB_Lulg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDg4/OTItMTM2MjQ2ODI3/Mi01NzUyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Juan D'Arienzo",
+   "title": "El Rey del Compás",
+   "year": 1996,
+   "country": "ar",
+   "blurb": "Il ritmo martellante che rilanciò il tango ballabile negli anni '30.",
+   "startHere": false,
+   "id": "juan-d-arienzo-el-rey-del-compas",
+   "artworkUrl": "https://i.discogs.com/2MMMALVK932T3500gKl2k9rbRT7MDUfhEfTNs3vieu4/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjQ0/MjI3LTE1ODg1OTcx/NzgtODM5NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Roberto Goyeneche",
+   "title": "El Polaco y Su Ciudad",
+   "year": 1969,
+   "country": "ar",
+   "blurb": "La voce spezzata e parlata del 'Polaco', massimo cantore del tango moderno.",
+   "startHere": false,
+   "id": "roberto-goyeneche-el-polaco-y-su-ciudad",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/63/a4/mzi.oxejjffi.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/el-polaco-y-yo/359608778"
+  },
+  {
+   "artist": "Gotan Project",
+   "title": "La Revancha del Tango",
+   "year": 2001,
+   "country": "ar",
+   "blurb": "Il tango incontra l'elettronica: il fenomeno che riportò il genere nei club.",
+   "startHere": false,
+   "id": "gotan-project-la-revancha-del-tango",
+   "artworkUrl": "https://i.discogs.com/7NTbj1Rjr27LdGTkmsBW0Ck6YrW4oIBSygFXrcF6OfQ/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Njcy/LTExODgxNTU0NTAu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Astor Piazzolla & Gerry Mulligan",
+   "title": "Summit (Reunión Cumbre)",
+   "year": 1974,
+   "country": "ar",
+   "blurb": "Incontro tra bandoneón e sax baritono: tango e jazz cool si abbracciano.",
+   "startHere": false,
+   "id": "astor-piazzolla-gerry-mulligan-summit-reunion-cumbre",
+   "artworkUrl": "https://i.discogs.com/FJU31v28UULAX9QzaLF0HocHa0kFBQEbJ3G3NmvybPc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDU0/NzAtMTM5MDEwOTI5/OC0zNDk1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Edmundo Rivero",
+   "title": "Rivero Canta a Discepolo",
+   "year": 1966,
+   "country": "ar",
+   "blurb": "Voce grave e lunfardo autentico interpreta i grandi testi di Discépolo.",
+   "startHere": false,
+   "id": "edmundo-rivero-rivero-canta-a-discepolo",
+   "artworkUrl": "https://i.discogs.com/IqPxSnR11YRNM6ESyW02W0vUWxdfAfxlCtsOLVjPvpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NjYy/NDAtMTM5NDExODM1/NC0xNTAyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ástor Piazzolla & Kronos Quartet",
+   "title": "Five Tango Sensations",
+   "year": 1991,
+   "country": "ar",
+   "blurb": "Ultimo grande lavoro, il bandoneón dialoga con il quartetto d'archi americano.",
+   "startHere": false,
+   "id": "astor-piazzolla-kronos-quartet-five-tango-sensations",
+   "artworkUrl": "https://i.discogs.com/fyZ4R7WN0naMuSK4YpyHZnBkmZ5JIwZzA1TleTAy5sY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMjIx/NC0xNjEyODIxNjI1/LTc3ODUucG5n.jpeg"
+  },
+  {
+   "artist": "Osvaldo Pugliese",
+   "title": "Recital",
+   "year": 1985,
+   "country": "ar",
+   "blurb": "Il maestro dal vivo al Teatro Colón, apoteosi dell'orchestra tipica.",
+   "startHere": false,
+   "id": "osvaldo-pugliese-recital",
+   "artworkUrl": "https://i.discogs.com/o_5qau0p46unec8zS2cNdV1ccU9zxNdKTXkw9RpvKOw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNjE3/MzktMTQzNTA5Mjgx/NC02NTgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Julio Sosa",
+   "title": "Julio Sosa",
+   "year": 1996,
+   "country": "ar",
+   "blurb": "'El Varón del Tango', voce virile e teatrale degli ultimi anni d'oro.",
+   "startHere": false,
+   "id": "julio-sosa-julio-sosa",
+   "artworkUrl": "https://i.discogs.com/R9K-K2Vu_y-fwpgipPikwF_RhhFc6ePCo-7Zu9gPwcM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNTYw/NDMtMTQzNzMwOTcy/NC01Nzg4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Astor Piazzolla",
+   "title": "The Central Park Concert",
+   "year": 1987,
+   "country": "ar",
+   "blurb": "Live del quinteto a New York, energia dal vivo del nuevo tango.",
+   "startHere": false,
+   "id": "astor-piazzolla-the-central-park-concert",
+   "artworkUrl": "https://i.discogs.com/QQr1Ip6H4zyfajJoZ5SIjMuK4-kDAvvXRLbF1JkHiMA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzc0/MTctMTQ2NjQzMDIw/NC04NDUwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ástor Piazzolla",
+   "title": "Concierto de Nácar (Concierto para Quinteto)",
+   "year": 1979,
+   "country": "ar",
+   "blurb": "Registrazione italiana che cattura il quinteto in forma smagliante.",
+   "startHere": false,
+   "id": "astor-piazzolla-concierto-de-nacar-concierto-para-quinteto"
+  },
+  {
+   "artist": "Bajofondo",
+   "title": "Mar Dulce",
+   "year": 2007,
+   "country": "ar",
+   "blurb": "Il collettivo rioplatense di Santaolalla, elettro-tango con ospiti internazionali.",
+   "startHere": false,
+   "id": "bajofondo-mar-dulce",
+   "artworkUrl": "https://i.discogs.com/EWSC1nqB9uZZZFiYUCVQhjvCJ4BH5p61v4VrX9jx3KU/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTgx/MzgxLTE1MzQ1OTI0/OTAtODA4MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ada Falcón",
+   "title": "Ada Falcón",
+   "year": 2000,
+   "country": "ar",
+   "blurb": "La diva degli anni '30 con l'orchestra di Canaro, voce cristallina d'epoca.",
+   "startHere": false,
+   "id": "ada-falcon-ada-falcon",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/3e/c9/553ec967-039e-8c5e-00fa-56796fb721de/mzi.aionjtfc.tif/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/tango-collection-ada-falcon/435281480"
+  },
+  {
+   "artist": "Mariano Mores",
+   "title": "Tangos y Algo Más",
+   "year": 1996,
+   "country": "ar",
+   "blurb": "Il compositore di 'Uno' e 'Cafetín de Buenos Aires', romanticismo sinfonico.",
+   "startHere": false,
+   "id": "mariano-mores-tangos-y-algo-mas"
+  }
+ ]
 }

@@ -1,335 +1,243 @@
 {
-  "id": "nu-disco-french-touch",
-  "title": "Nu-Disco & French Touch",
-  "family": "electronic",
-  "palette": {
-    "bg": "#fdf2e9",
-    "accent": "#d35400",
-    "fg": "#1a1a1a"
+ "id": "nu-disco-french-touch",
+ "title": "Nu-Disco & French Touch",
+ "family": "electronic",
+ "palette": {
+  "bg": "#fdf2e9",
+  "accent": "#d35400",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Nu-Disco & French Touch: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "Daft Punk",
+   "title": "Homework",
+   "year": 1997,
+   "country": "fr",
+   "blurb": "Filtri, loop e cultura DJ: il French Touch nasce già perfetto",
+   "startHere": true,
+   "id": "daft-punk-homework",
+   "artworkUrl": "https://i.discogs.com/TDewIv-a8M9cx0W8odZiKHXM6x4o9CCBE2rVuBUIpog/rs:fit/g:sm/q:90/h:574/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjYw/NS0xNDkyODUzODYy/LTI1MjguanBlZw.jpeg"
   },
-  "intro": "Nu-Disco & French Touch: 23 album essenziali.",
-  "albums": [
-    {
-      "artist": "Daft Punk",
-      "title": "Homework",
-      "year": 1997,
-      "country": "fr",
-      "blurb": "Filtri, loop e cultura DJ: il French Touch nasce già perfetto",
-      "startHere": true,
-      "id": "daft-punk-homework",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/TDewIv-a8M9cx0W8odZiKHXM6x4o9CCBE2rVuBUIpog/rs:fit/g:sm/q:90/h:574/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjYw/NS0xNDkyODUzODYy/LTI1MjguanBlZw.jpeg"
-    },
-    {
-      "artist": "Daft Punk",
-      "title": "Discovery",
-      "year": 2001,
-      "country": "fr",
-      "blurb": "La disco come memoria d'infanzia: pop sintetico totale, influenza infinita",
-      "startHere": true,
-      "id": "daft-punk-discovery",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/OG3sHYS5v6DYm7GMRoOQv7gg0IcDjxcUsBmzEnJmhH4/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzkt/MTIzNjAzNTQ3Mi5q/cGVn.jpeg"
-    },
-    {
-      "artist": "Metro Area",
-      "title": "Metro Area",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Il nu-disco fondato in un album: eleganza analogica senza nostalgia",
-      "startHere": true,
-      "id": "metro-area-metro-area",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/04ywb2J2M6Iy6mUgez2fUkSngOW3rBtVzlTxzyjxkyg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjU5/LTExNTgwMDAyNDEu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Justice",
-      "title": "Cross",
-      "year": 2007,
-      "country": "fr",
-      "blurb": "French Touch seconda ondata: distorsione, gospel e stadi",
-      "startHere": true,
-      "id": "justice-cross",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/I1jd5uNYjEzewRoQtp203tJj6ECHccyOS-taQ5UnmxY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDYz/OTE3LTE2NDkxMDAx/MzUtODkyNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Todd Terje",
-      "title": "It's Album Time",
-      "year": 2014,
-      "country": "no",
-      "blurb": "Inspector Norse e il nu-disco come commedia sofisticata",
-      "startHere": true,
-      "id": "todd-terje-it-s-album-time",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/z2tkv-EcqnZWYdJ3_nfvqddfzktxZXXXcqXtXVC53Hg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NjEz/NTktMTQ1MTMwMDc3/Ni00MjcyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Daft Punk",
-      "title": "Random Access Memories",
-      "year": 2013,
-      "country": "fr",
-      "blurb": "Session men di Chic e vocoder: la disco restituita alla mano umana",
-      "startHere": false,
-      "id": "daft-punk-random-access-memories",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/IR6_z_1KUErO-OORqXG2_MJhqWxsaPxYRi-hOLLdHic/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzAz/NjYtMTc0OTM3MjMx/Ny0xODg1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Étienne de Crécy",
-      "title": "Super Discount",
-      "year": 1996,
-      "country": "fr",
-      "blurb": "Il manifesto economico del filter house: Parigi al lavoro",
-      "startHere": false,
-      "id": "etienne-de-crecy-super-discount",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/djQDhNKhxyY_xpOoQ8GgMmHln8xVASlXLMzOd-yKGBY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTQw/LTEzMzc1MDQ1NzUt/MzQ2NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Dimitri from Paris",
-      "title": "Sacrebleu",
-      "year": 1996,
-      "country": "fr",
-      "blurb": "Lounge, disco e charme: l'altra faccia del French Touch",
-      "startHere": false,
-      "id": "dimitri-from-paris-sacrebleu",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/EDlC1jH-8QBywmiR29IlzgfwvSaWdmqPRmq2RFpHoYI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNzA0/LTE1MjAzMzU0NDMt/NzIzNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Lindstrøm",
-      "title": "Where You Go I Go Too",
-      "year": 2008,
-      "country": "no",
-      "blurb": "Space disco norvegese: tre suite, un solo viaggio cosmico",
-      "startHere": false,
-      "id": "lindstrom-where-you-go-i-go-too",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/sTA8IF38ZEB8vFUNh3zsdqRUJf-7x5EEohJrhL3RUVs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTI5/MTktMTMyMjgzNDY2/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Hercules and Love Affair",
-      "title": "Hercules and Love Affair",
-      "year": 2008,
-      "country": "us",
-      "blurb": "Blind con Anohni: la disco come memoria queer e presente DFA",
-      "startHere": false,
-      "id": "hercules-and-love-affair-hercules-and-love-affair",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/POGQWpbRt6oFzd1dAnuOOh_OcC-zk6WX7DdUSQ9TEH8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzI3/NTctMTYwNzA3ODE2/OC0xMDIyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Cassius",
-      "title": "1999",
-      "year": 1999,
-      "country": "fr",
-      "blurb": "Filter house da manuale: la seconda linea parigina in forma",
-      "startHere": false,
-      "id": "cassius-1999",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/yDvSaisKh7Sn3EWFuFxdw197zw2L1AXXbQpKXnGLUr0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMjYx/LTE1MjI4NDY3Njct/OTA0MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Modjo",
-      "title": "Modjo",
-      "year": 2001,
-      "country": "fr",
-      "blurb": "Lady e il French Touch da classifica: filtri e chitarra Chic",
-      "startHere": false,
-      "id": "modjo-modjo",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/NBhBZSASZbD6-DedijLrWd_-bfJfQ2mXqcyLFWln1sk/rs:fit/g:sm/q:90/h:588/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDI3/LTExNzg2MTEzNjgu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Bob Sinclar",
-      "title": "Paradise",
-      "year": 1998,
-      "country": "fr",
-      "blurb": "Gym Tonic e il lato playboy del filter house parigino",
-      "startHere": false,
-      "id": "bob-sinclar-paradise",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/02PAeB4TvZEjn72KjfAvazMT8e4P4O-biIUCvq6vUl4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTQ5/NTctMTI2MTIzMTg1/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Mr. Oizo",
-      "title": "Analog Worms Attack",
-      "year": 1999,
-      "country": "fr",
-      "blurb": "Flat Beat e l'elettro-funk deforme: l'anarchico del French Touch",
-      "startHere": false,
-      "id": "mr-oizo-analog-worms-attack",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/abtSppSyBJP2IPcKOZZkneXctKVKokLEfK5f3MD3nqU/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMjQx/LTE0OTQwODQ4NjEt/NzQ3Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "SebastiAn",
-      "title": "Total",
-      "year": 2011,
-      "country": "fr",
-      "blurb": "Ed Banger al massimo della compressione: electro abrasiva e pop",
-      "startHere": false,
-      "id": "sebastian-total",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/vrKHCqCV0ZpIGxkGhqWVC2Omu1CeWnFPkZI_q3QBGGs/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTg5/MTQtMTUyNDQxNzkz/Ni04MjQ4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Breakbot",
-      "title": "By Your Side",
-      "year": 2012,
-      "country": "fr",
-      "blurb": "Disco-funk in acquerello: il volto morbido di Ed Banger",
-      "startHere": false,
-      "id": "breakbot-by-your-side",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/f-YWJ4_h1YZXMsnUs0IEpO9D3nfefzbEXxyCRhUVCo4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTk3/NzItMTM0ODU4NzQ4/MS0zNDM2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sébastien Tellier",
-      "title": "Sexuality",
-      "year": 2008,
-      "country": "fr",
-      "blurb": "Prodotto da Guy-Man: pop sensuale in vestaglia di seta",
-      "startHere": false,
-      "id": "sebastien-tellier-sexuality",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/KFyqh_R3KkBzspyuGarAQLLKqTiYL0jh4YcvTMNDyps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTIz/NjYtMTUxMjMxNTM4/My05MzM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lindstrøm & Prins Thomas",
-      "title": "Lindstrøm & Prins Thomas",
-      "year": 2005,
-      "country": "no",
-      "blurb": "Lo space disco di Oslo in coppia: groove idilliaco",
-      "startHere": false,
-      "id": "lindstrom-prins-thomas-lindstrom-prins-thomas",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/0nJ02h9xkBrt2mt_yviu2j32zpY6UELNHwx8MVKc8y8/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MDc0/MS0xMTMxOTgzNTk0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Escort",
-      "title": "Escort",
-      "year": 2011,
-      "country": "us",
-      "blurb": "Disco orchestrale rifatta a Brooklyn: mestiere e paillettes",
-      "startHere": false,
-      "id": "escort-escort",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/HUpTwasC-w5RyrIH4TO62-wpO0iMXhHhS-Qt8F5I7f0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzAy/NjktMTMyMzI1NTI4/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Glass Candy",
-      "title": "B/E/A/T/B/O/X",
-      "year": 2007,
-      "country": "us",
-      "blurb": "Italo disco spettrale: la scuderia Italians Do It Better",
-      "startHere": false,
-      "id": "glass-candy-b-e-a-t-b-o-x",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/0inodJ6wfwtUrlmzGLIDPBD6E5jqvOX_SCbzdETf0W0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTAy/MDAtMTU2NjM4MzA5/MC02Mjg0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Chromeo",
-      "title": "Fancy Footwork",
-      "year": 2007,
-      "country": "ca",
-      "blurb": "Electro-funk con l'occhiolino: talkbox e completi gessati",
-      "startHere": false,
-      "id": "chromeo-fancy-footwork",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/8qyA4-llbf-PXXCsRqkWdwIa2njoLlVizDURNunF2r4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzg0/MTAtMTUwNTE3NDA5/Ny03NDAyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "I:Cube",
-      "title": "Picnic Attack",
-      "year": 1997,
-      "country": "fr",
-      "blurb": "Versatile e il French Touch più profondo: house da intenditori",
-      "startHere": false,
-      "id": "i-cube-picnic-attack",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/uP2kgFcMuLAQ-uI8MYWzrFI_Wd1Ck9edcRm6xkJ3m2o/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTI0/LTE0MTY4NzMwODYt/Mzk3My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Alan Braxe & Friends",
-      "title": "The Upper Cuts",
-      "year": 2005,
-      "country": "fr",
-      "blurb": "Music Sounds Better with You e corollari: il filter house eterno",
-      "startHere": false,
-      "id": "alan-braxe-friends-the-upper-cuts",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/FUr3fj4jG7Y4GCsVhIPgYQ-gPwpuFnUH_GUnLAWG8V4/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTI0/Ni0xMTIxNjA4OTQx/LmpwZw.jpeg"
-    }
-  ]
+  {
+   "artist": "Daft Punk",
+   "title": "Discovery",
+   "year": 2001,
+   "country": "fr",
+   "blurb": "La disco come memoria d'infanzia: pop sintetico totale, influenza infinita",
+   "startHere": true,
+   "id": "daft-punk-discovery",
+   "artworkUrl": "https://i.discogs.com/OG3sHYS5v6DYm7GMRoOQv7gg0IcDjxcUsBmzEnJmhH4/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzkt/MTIzNjAzNTQ3Mi5q/cGVn.jpeg"
+  },
+  {
+   "artist": "Metro Area",
+   "title": "Metro Area",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Il nu-disco fondato in un album: eleganza analogica senza nostalgia",
+   "startHere": true,
+   "id": "metro-area-metro-area",
+   "artworkUrl": "https://i.discogs.com/04ywb2J2M6Iy6mUgez2fUkSngOW3rBtVzlTxzyjxkyg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjU5/LTExNTgwMDAyNDEu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Justice",
+   "title": "Cross",
+   "year": 2007,
+   "country": "fr",
+   "blurb": "French Touch seconda ondata: distorsione, gospel e stadi",
+   "startHere": true,
+   "id": "justice-cross",
+   "artworkUrl": "https://i.discogs.com/I1jd5uNYjEzewRoQtp203tJj6ECHccyOS-taQ5UnmxY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDYz/OTE3LTE2NDkxMDAx/MzUtODkyNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Todd Terje",
+   "title": "It's Album Time",
+   "year": 2014,
+   "country": "no",
+   "blurb": "Inspector Norse e il nu-disco come commedia sofisticata",
+   "startHere": true,
+   "id": "todd-terje-it-s-album-time",
+   "artworkUrl": "https://i.discogs.com/z2tkv-EcqnZWYdJ3_nfvqddfzktxZXXXcqXtXVC53Hg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NjEz/NTktMTQ1MTMwMDc3/Ni00MjcyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Daft Punk",
+   "title": "Random Access Memories",
+   "year": 2013,
+   "country": "fr",
+   "blurb": "Session men di Chic e vocoder: la disco restituita alla mano umana",
+   "startHere": false,
+   "id": "daft-punk-random-access-memories",
+   "artworkUrl": "https://i.discogs.com/IR6_z_1KUErO-OORqXG2_MJhqWxsaPxYRi-hOLLdHic/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzAz/NjYtMTc0OTM3MjMx/Ny0xODg1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Étienne de Crécy",
+   "title": "Super Discount",
+   "year": 1996,
+   "country": "fr",
+   "blurb": "Il manifesto economico del filter house: Parigi al lavoro",
+   "startHere": false,
+   "id": "etienne-de-crecy-super-discount",
+   "artworkUrl": "https://i.discogs.com/djQDhNKhxyY_xpOoQ8GgMmHln8xVASlXLMzOd-yKGBY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTQw/LTEzMzc1MDQ1NzUt/MzQ2NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Dimitri from Paris",
+   "title": "Sacrebleu",
+   "year": 1996,
+   "country": "fr",
+   "blurb": "Lounge, disco e charme: l'altra faccia del French Touch",
+   "startHere": false,
+   "id": "dimitri-from-paris-sacrebleu",
+   "artworkUrl": "https://i.discogs.com/EDlC1jH-8QBywmiR29IlzgfwvSaWdmqPRmq2RFpHoYI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNzA0/LTE1MjAzMzU0NDMt/NzIzNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Lindstrøm",
+   "title": "Where You Go I Go Too",
+   "year": 2008,
+   "country": "no",
+   "blurb": "Space disco norvegese: tre suite, un solo viaggio cosmico",
+   "startHere": false,
+   "id": "lindstrom-where-you-go-i-go-too",
+   "artworkUrl": "https://i.discogs.com/sTA8IF38ZEB8vFUNh3zsdqRUJf-7x5EEohJrhL3RUVs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTI5/MTktMTMyMjgzNDY2/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Hercules and Love Affair",
+   "title": "Hercules and Love Affair",
+   "year": 2008,
+   "country": "us",
+   "blurb": "Blind con Anohni: la disco come memoria queer e presente DFA",
+   "startHere": false,
+   "id": "hercules-and-love-affair-hercules-and-love-affair",
+   "artworkUrl": "https://i.discogs.com/POGQWpbRt6oFzd1dAnuOOh_OcC-zk6WX7DdUSQ9TEH8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzI3/NTctMTYwNzA3ODE2/OC0xMDIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Cassius",
+   "title": "1999",
+   "year": 1999,
+   "country": "fr",
+   "blurb": "Filter house da manuale: la seconda linea parigina in forma",
+   "startHere": false,
+   "id": "cassius-1999",
+   "artworkUrl": "https://i.discogs.com/yDvSaisKh7Sn3EWFuFxdw197zw2L1AXXbQpKXnGLUr0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMjYx/LTE1MjI4NDY3Njct/OTA0MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Modjo",
+   "title": "Modjo",
+   "year": 2001,
+   "country": "fr",
+   "blurb": "Lady e il French Touch da classifica: filtri e chitarra Chic",
+   "startHere": false,
+   "id": "modjo-modjo",
+   "artworkUrl": "https://i.discogs.com/NBhBZSASZbD6-DedijLrWd_-bfJfQ2mXqcyLFWln1sk/rs:fit/g:sm/q:90/h:588/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDI3/LTExNzg2MTEzNjgu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Bob Sinclar",
+   "title": "Paradise",
+   "year": 1998,
+   "country": "fr",
+   "blurb": "Gym Tonic e il lato playboy del filter house parigino",
+   "startHere": false,
+   "id": "bob-sinclar-paradise",
+   "artworkUrl": "https://i.discogs.com/02PAeB4TvZEjn72KjfAvazMT8e4P4O-biIUCvq6vUl4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTQ5/NTctMTI2MTIzMTg1/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mr. Oizo",
+   "title": "Analog Worms Attack",
+   "year": 1999,
+   "country": "fr",
+   "blurb": "Flat Beat e l'elettro-funk deforme: l'anarchico del French Touch",
+   "startHere": false,
+   "id": "mr-oizo-analog-worms-attack",
+   "artworkUrl": "https://i.discogs.com/abtSppSyBJP2IPcKOZZkneXctKVKokLEfK5f3MD3nqU/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMjQx/LTE0OTQwODQ4NjEt/NzQ3Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "SebastiAn",
+   "title": "Total",
+   "year": 2011,
+   "country": "fr",
+   "blurb": "Ed Banger al massimo della compressione: electro abrasiva e pop",
+   "startHere": false,
+   "id": "sebastian-total",
+   "artworkUrl": "https://i.discogs.com/vrKHCqCV0ZpIGxkGhqWVC2Omu1CeWnFPkZI_q3QBGGs/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTg5/MTQtMTUyNDQxNzkz/Ni04MjQ4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Breakbot",
+   "title": "By Your Side",
+   "year": 2012,
+   "country": "fr",
+   "blurb": "Disco-funk in acquerello: il volto morbido di Ed Banger",
+   "startHere": false,
+   "id": "breakbot-by-your-side",
+   "artworkUrl": "https://i.discogs.com/f-YWJ4_h1YZXMsnUs0IEpO9D3nfefzbEXxyCRhUVCo4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTk3/NzItMTM0ODU4NzQ4/MS0zNDM2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sébastien Tellier",
+   "title": "Sexuality",
+   "year": 2008,
+   "country": "fr",
+   "blurb": "Prodotto da Guy-Man: pop sensuale in vestaglia di seta",
+   "startHere": false,
+   "id": "sebastien-tellier-sexuality",
+   "artworkUrl": "https://i.discogs.com/KFyqh_R3KkBzspyuGarAQLLKqTiYL0jh4YcvTMNDyps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTIz/NjYtMTUxMjMxNTM4/My05MzM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Lindstrøm & Prins Thomas",
+   "title": "Lindstrøm & Prins Thomas",
+   "year": 2005,
+   "country": "no",
+   "blurb": "Lo space disco di Oslo in coppia: groove idilliaco",
+   "startHere": false,
+   "id": "lindstrom-prins-thomas-lindstrom-prins-thomas",
+   "artworkUrl": "https://i.discogs.com/0nJ02h9xkBrt2mt_yviu2j32zpY6UELNHwx8MVKc8y8/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MDc0/MS0xMTMxOTgzNTk0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Escort",
+   "title": "Escort",
+   "year": 2011,
+   "country": "us",
+   "blurb": "Disco orchestrale rifatta a Brooklyn: mestiere e paillettes",
+   "startHere": false,
+   "id": "escort-escort",
+   "artworkUrl": "https://i.discogs.com/HUpTwasC-w5RyrIH4TO62-wpO0iMXhHhS-Qt8F5I7f0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzAy/NjktMTMyMzI1NTI4/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Glass Candy",
+   "title": "B/E/A/T/B/O/X",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Italo disco spettrale: la scuderia Italians Do It Better",
+   "startHere": false,
+   "id": "glass-candy-b-e-a-t-b-o-x",
+   "artworkUrl": "https://i.discogs.com/0inodJ6wfwtUrlmzGLIDPBD6E5jqvOX_SCbzdETf0W0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTAy/MDAtMTU2NjM4MzA5/MC02Mjg0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Chromeo",
+   "title": "Fancy Footwork",
+   "year": 2007,
+   "country": "ca",
+   "blurb": "Electro-funk con l'occhiolino: talkbox e completi gessati",
+   "startHere": false,
+   "id": "chromeo-fancy-footwork",
+   "artworkUrl": "https://i.discogs.com/8qyA4-llbf-PXXCsRqkWdwIa2njoLlVizDURNunF2r4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzg0/MTAtMTUwNTE3NDA5/Ny03NDAyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "I:Cube",
+   "title": "Picnic Attack",
+   "year": 1997,
+   "country": "fr",
+   "blurb": "Versatile e il French Touch più profondo: house da intenditori",
+   "startHere": false,
+   "id": "i-cube-picnic-attack",
+   "artworkUrl": "https://i.discogs.com/uP2kgFcMuLAQ-uI8MYWzrFI_Wd1Ck9edcRm6xkJ3m2o/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTI0/LTE0MTY4NzMwODYt/Mzk3My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Alan Braxe & Friends",
+   "title": "The Upper Cuts",
+   "year": 2005,
+   "country": "fr",
+   "blurb": "Music Sounds Better with You e corollari: il filter house eterno",
+   "startHere": false,
+   "id": "alan-braxe-friends-the-upper-cuts",
+   "artworkUrl": "https://i.discogs.com/FUr3fj4jG7Y4GCsVhIPgYQ-gPwpuFnUH_GUnLAWG8V4/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTI0/Ni0xMTIxNjA4OTQx/LmpwZw.jpeg"
+  }
+ ]
 }

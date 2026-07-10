@@ -1,293 +1,213 @@
 {
-  "id": "new-jack-swing",
-  "title": "New Jack Swing",
-  "family": "soul-rnb",
-  "palette": {
-    "bg": "#fef5e7",
-    "accent": "#d68910",
-    "fg": "#1a1a1a"
+ "id": "new-jack-swing",
+ "title": "New Jack Swing",
+ "family": "soul-rnb",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "New Jack Swing: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Guy",
+   "title": "Guy",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Teddy Riley codifica il new jack swing: swing beat e voci gospel urbane.",
+   "startHere": true,
+   "id": "guy-guy",
+   "artworkUrl": "https://i.discogs.com/GkaBiQh3aqO0_DGy4lacKQKD8vLt2zCxy1cLW4vYHOA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTI0/Mi0xMzA3NjM0ODA2/LmpwZWc.jpeg"
   },
-  "intro": "New Jack Swing: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Guy",
-      "title": "Guy",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Teddy Riley codifica il new jack swing: swing beat e voci gospel urbane.",
-      "startHere": true,
-      "id": "guy-guy",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/GkaBiQh3aqO0_DGy4lacKQKD8vLt2zCxy1cLW4vYHOA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTI0/Mi0xMzA3NjM0ODA2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bobby Brown",
-      "title": "Don't Be Cruel",
-      "year": 1988,
-      "country": "us",
-      "blurb": "My Prerogative: il NJS conquista le classifiche pop mondiali.",
-      "startHere": true,
-      "id": "bobby-brown-don-t-be-cruel",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/hkSQtpLSKunrlV8gL1J_5zHGyfBfMbwOF-FdcWhMzis/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjg5/NS0xMzA3Njg2ODcy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Janet Jackson",
-      "title": "Rhythm Nation 1814",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Jam e Lewis costruiscono il concept industrial-funk: pop politico e marziale.",
-      "startHere": true,
-      "id": "janet-jackson-rhythm-nation-1814",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/0ACecY6NdiMaWZhl7oCRIZDcLp3ys9cuJbjvrswuWYI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMDM5/OTctMTQxNjAyMzk1/My04NTkyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Janet Jackson",
-      "title": "Control",
-      "year": 1986,
-      "country": "us",
-      "blurb": "L'emancipazione di Janet e la nascita del suono Flyte Tyme.",
-      "startHere": true,
-      "id": "janet-jackson-control",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/NJU12iHUKQN43P_PW2V09WrjI9PCxfBaxBf9DnJVVMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDcx/Ni0xNjkyNjUyNjQx/LTY1MzUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Keith Sweat",
-      "title": "Make It Last Forever",
-      "year": 1987,
-      "country": "us",
-      "blurb": "Il primo vero LP new jack: lamento sensuale su beat Riley.",
-      "startHere": false,
-      "id": "keith-sweat-make-it-last-forever",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/QD8d1ZXPf-9wjmyh9Yc4G3ysMKA_OYLf8hmEuPuJ134/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzgy/NzgtMTQ2MzMxMDQ5/Ni0zNTM3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bell Biv DeVoe",
-      "title": "Poison",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Hip hop smoothed out on the R&B tip: il manifesto in una frase.",
-      "startHere": false,
-      "id": "bell-biv-devoe-poison",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/qgzcu0SlxgeouZqubpHaJV_5Zx14hi7XGAb-0hl3HKw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMz/NjQtMTQ5MzE2NjYw/OS0zMzU2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "New Edition",
-      "title": "Heart Break",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Il boy group madre in versione adulta: Jam e Lewis impeccabili.",
-      "startHere": false,
-      "id": "new-edition-heart-break",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/yLcbCD8jJnhu_PwQ_SzzqmiT-djJRvl3vcsDRX3jMfw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjA0/ODQtMTY2ODg5NzMy/Mi04NzA1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Al B. Sure!",
-      "title": "In Effect Mode",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Falsetto e drum machine: il lato ballad del new jack swing.",
-      "startHere": false,
-      "id": "al-b-sure-in-effect-mode",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/sV-P1UgBEPmEzG5K3GbrsjPX1ASVkcAgouWUCwvoQIo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDU2/NC0xMzA2NDA5MjQ2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Michael Jackson",
-      "title": "Dangerous",
-      "year": 1991,
-      "country": "us",
-      "blurb": "MJ assume Teddy Riley: il re del pop certifica il new jack swing.",
-      "startHere": false,
-      "id": "michael-jackson-dangerous",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/FeDM1O-95bpjZsMw1tdY3TvkMOEDYmBppsIVqST1rCg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMTYw/OS0xNTA5MDY3ODI0/LTYwNzIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Boyz II Men",
-      "title": "Cooleyhighharmony",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Motownphilly: armonie da barbershop su beat new jack.",
-      "startHere": false,
-      "id": "boyz-ii-men-cooleyhighharmony",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/fGKTvZG3qihf3mpTrSOiqmfSiVuPsfiWfTJHmTOgGVI/rs:fit/g:sm/q:90/h:424/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjMy/MjMtMTQ3MTU0NzAz/NS00NzIwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Guy",
-      "title": "The Future",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Il seguito espanso: Riley rifinisce la formula su doppia durata.",
-      "startHere": false,
-      "id": "guy-the-future",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/kvaOJPoRVlnKfSOkzehr1nUgijBd-H8Czp3WoaGzQ_A/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDYz/NTAtMTMzNzUwODA3/OS02ODA1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "TLC",
-      "title": "Ooooooohhh... On the TLC Tip",
-      "year": 1992,
-      "country": "us",
-      "blurb": "L'esordio irriverente: new jack femminile con attitudine hip hop.",
-      "startHere": false,
-      "id": "tlc-ooooooohhh-on-the-tlc-tip",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/7WQcvERtDIfWqWssJ5LfOn1aW8j5At9KL78z5op_7uQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODY1/MjAyLTE2Nzg3NTAw/NzgtMjcxMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Hi-Five",
-      "title": "Hi-Five",
-      "year": 1990,
-      "country": "us",
-      "blurb": "I Like the Way (The Kissing Game): teen NJS da manuale.",
-      "startHere": false,
-      "id": "hi-five-hi-five",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/FBR0H2K3F3LBS7XEAfB_Cpyq5HXM-RvMjKQcChQT3mU/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTE0/MjctMTU3NzEzODM4/NC0yNjUyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Johnny Gill",
-      "title": "Johnny Gill",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Rub You the Right Way: voce da chiesa su beat Jam e Lewis.",
-      "startHere": false,
-      "id": "johnny-gill-johnny-gill",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/TNkKB9xg6JVarsNoJOmHSPIyECtv8d55e4BnlyLzdzU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzEy/MTItMTQ0MjY1OTk5/Ny00MDgzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Today",
-      "title": "Today",
-      "year": 1988,
-      "country": "us",
-      "blurb": "La scuderia Motown di Riley: gemma di culto del primo NJS.",
-      "startHere": false,
-      "id": "today-today",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/-p10fLPRaoum-fJPUcFtjTUGo-N4FH498K4xxbcaqcM/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NTA2/NDctMTM3MTA3Nzc3/MC02MTg1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Wreckx-N-Effect",
-      "title": "Hard or Smooth",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Rump Shaker: il lato rap del regno di Teddy Riley.",
-      "startHere": false,
-      "id": "wreckx-n-effect-hard-or-smooth",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/evrk5qMnQg8W5iclg5F1oQyABu1UiX6sqHDq7T7a9Dw/rs:fit/g:sm/q:90/h:456/w:457/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTU5/Mi0xMjEwNjk4NzAx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Heavy D & the Boyz",
-      "title": "Big Tyme",
-      "year": 1989,
-      "country": "us",
-      "blurb": "L'overweight lover: rap e swing beat senza cuciture.",
-      "startHere": false,
-      "id": "heavy-d-the-boyz-big-tyme",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/dDs-4CqK9vkzaZzu7dDTLcM4WHPX3A5OhOIwvtkQ33A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODI0/NC0xMTU5ODg4ODY1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pebbles",
-      "title": "Pebbles",
-      "year": 1987,
-      "country": "us",
-      "blurb": "Girlfriend e Mercedes Boy: il prototipo femminile del suono NJS.",
-      "startHere": false,
-      "id": "pebbles-pebbles",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/oqKNBJ_aZWkvlL9sFvIeQuN4nf7qYSvT3ndIJTTSOUM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzA3/ODktMTMzNDQzOTA4/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Karyn White",
-      "title": "Karyn White",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Superwoman e Babyface: il ponte tra NJS e R&B anni '90.",
-      "startHere": false,
-      "id": "karyn-white-karyn-white",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/WaHf3e-MdhiybCHFfIak8Ti5MAlCySa6OGq04LNq_AE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTA4/NC0xMzQyMjE1MDUx/LTUyNTQuanBlZw.jpeg"
-    },
-    {
-      "artist": "En Vogue",
-      "title": "Born to Sing",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Hold On: armonie da girl group classico su fondamenta new jack.",
-      "startHere": false,
-      "id": "en-vogue-born-to-sing",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/gp1OgUZd3Q3aunKEte4S2emffANNeorO9gMAwC-IQzg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjM0/ODgtMTU0Mjk4MTk5/My0xOTIyLmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Bobby Brown",
+   "title": "Don't Be Cruel",
+   "year": 1988,
+   "country": "us",
+   "blurb": "My Prerogative: il NJS conquista le classifiche pop mondiali.",
+   "startHere": true,
+   "id": "bobby-brown-don-t-be-cruel",
+   "artworkUrl": "https://i.discogs.com/hkSQtpLSKunrlV8gL1J_5zHGyfBfMbwOF-FdcWhMzis/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjg5/NS0xMzA3Njg2ODcy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Janet Jackson",
+   "title": "Rhythm Nation 1814",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Jam e Lewis costruiscono il concept industrial-funk: pop politico e marziale.",
+   "startHere": true,
+   "id": "janet-jackson-rhythm-nation-1814",
+   "artworkUrl": "https://i.discogs.com/0ACecY6NdiMaWZhl7oCRIZDcLp3ys9cuJbjvrswuWYI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMDM5/OTctMTQxNjAyMzk1/My04NTkyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Janet Jackson",
+   "title": "Control",
+   "year": 1986,
+   "country": "us",
+   "blurb": "L'emancipazione di Janet e la nascita del suono Flyte Tyme.",
+   "startHere": true,
+   "id": "janet-jackson-control",
+   "artworkUrl": "https://i.discogs.com/NJU12iHUKQN43P_PW2V09WrjI9PCxfBaxBf9DnJVVMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDcx/Ni0xNjkyNjUyNjQx/LTY1MzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Keith Sweat",
+   "title": "Make It Last Forever",
+   "year": 1987,
+   "country": "us",
+   "blurb": "Il primo vero LP new jack: lamento sensuale su beat Riley.",
+   "startHere": false,
+   "id": "keith-sweat-make-it-last-forever",
+   "artworkUrl": "https://i.discogs.com/QD8d1ZXPf-9wjmyh9Yc4G3ysMKA_OYLf8hmEuPuJ134/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzgy/NzgtMTQ2MzMxMDQ5/Ni0zNTM3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bell Biv DeVoe",
+   "title": "Poison",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Hip hop smoothed out on the R&B tip: il manifesto in una frase.",
+   "startHere": false,
+   "id": "bell-biv-devoe-poison",
+   "artworkUrl": "https://i.discogs.com/qgzcu0SlxgeouZqubpHaJV_5Zx14hi7XGAb-0hl3HKw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMz/NjQtMTQ5MzE2NjYw/OS0zMzU2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "New Edition",
+   "title": "Heart Break",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Il boy group madre in versione adulta: Jam e Lewis impeccabili.",
+   "startHere": false,
+   "id": "new-edition-heart-break",
+   "artworkUrl": "https://i.discogs.com/yLcbCD8jJnhu_PwQ_SzzqmiT-djJRvl3vcsDRX3jMfw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjA0/ODQtMTY2ODg5NzMy/Mi04NzA1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Al B. Sure!",
+   "title": "In Effect Mode",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Falsetto e drum machine: il lato ballad del new jack swing.",
+   "startHere": false,
+   "id": "al-b-sure-in-effect-mode",
+   "artworkUrl": "https://i.discogs.com/sV-P1UgBEPmEzG5K3GbrsjPX1ASVkcAgouWUCwvoQIo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDU2/NC0xMzA2NDA5MjQ2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Michael Jackson",
+   "title": "Dangerous",
+   "year": 1991,
+   "country": "us",
+   "blurb": "MJ assume Teddy Riley: il re del pop certifica il new jack swing.",
+   "startHere": false,
+   "id": "michael-jackson-dangerous",
+   "artworkUrl": "https://i.discogs.com/FeDM1O-95bpjZsMw1tdY3TvkMOEDYmBppsIVqST1rCg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMTYw/OS0xNTA5MDY3ODI0/LTYwNzIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Boyz II Men",
+   "title": "Cooleyhighharmony",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Motownphilly: armonie da barbershop su beat new jack.",
+   "startHere": false,
+   "id": "boyz-ii-men-cooleyhighharmony",
+   "artworkUrl": "https://i.discogs.com/fGKTvZG3qihf3mpTrSOiqmfSiVuPsfiWfTJHmTOgGVI/rs:fit/g:sm/q:90/h:424/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjMy/MjMtMTQ3MTU0NzAz/NS00NzIwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Guy",
+   "title": "The Future",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Il seguito espanso: Riley rifinisce la formula su doppia durata.",
+   "startHere": false,
+   "id": "guy-the-future",
+   "artworkUrl": "https://i.discogs.com/kvaOJPoRVlnKfSOkzehr1nUgijBd-H8Czp3WoaGzQ_A/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDYz/NTAtMTMzNzUwODA3/OS02ODA1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "TLC",
+   "title": "Ooooooohhh... On the TLC Tip",
+   "year": 1992,
+   "country": "us",
+   "blurb": "L'esordio irriverente: new jack femminile con attitudine hip hop.",
+   "startHere": false,
+   "id": "tlc-ooooooohhh-on-the-tlc-tip",
+   "artworkUrl": "https://i.discogs.com/7WQcvERtDIfWqWssJ5LfOn1aW8j5At9KL78z5op_7uQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODY1/MjAyLTE2Nzg3NTAw/NzgtMjcxMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Hi-Five",
+   "title": "Hi-Five",
+   "year": 1990,
+   "country": "us",
+   "blurb": "I Like the Way (The Kissing Game): teen NJS da manuale.",
+   "startHere": false,
+   "id": "hi-five-hi-five",
+   "artworkUrl": "https://i.discogs.com/FBR0H2K3F3LBS7XEAfB_Cpyq5HXM-RvMjKQcChQT3mU/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTE0/MjctMTU3NzEzODM4/NC0yNjUyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Johnny Gill",
+   "title": "Johnny Gill",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Rub You the Right Way: voce da chiesa su beat Jam e Lewis.",
+   "startHere": false,
+   "id": "johnny-gill-johnny-gill",
+   "artworkUrl": "https://i.discogs.com/TNkKB9xg6JVarsNoJOmHSPIyECtv8d55e4BnlyLzdzU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzEy/MTItMTQ0MjY1OTk5/Ny00MDgzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Today",
+   "title": "Today",
+   "year": 1988,
+   "country": "us",
+   "blurb": "La scuderia Motown di Riley: gemma di culto del primo NJS.",
+   "startHere": false,
+   "id": "today-today",
+   "artworkUrl": "https://i.discogs.com/-p10fLPRaoum-fJPUcFtjTUGo-N4FH498K4xxbcaqcM/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NTA2/NDctMTM3MTA3Nzc3/MC02MTg1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Wreckx-N-Effect",
+   "title": "Hard or Smooth",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Rump Shaker: il lato rap del regno di Teddy Riley.",
+   "startHere": false,
+   "id": "wreckx-n-effect-hard-or-smooth",
+   "artworkUrl": "https://i.discogs.com/evrk5qMnQg8W5iclg5F1oQyABu1UiX6sqHDq7T7a9Dw/rs:fit/g:sm/q:90/h:456/w:457/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTU5/Mi0xMjEwNjk4NzAx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Heavy D & the Boyz",
+   "title": "Big Tyme",
+   "year": 1989,
+   "country": "us",
+   "blurb": "L'overweight lover: rap e swing beat senza cuciture.",
+   "startHere": false,
+   "id": "heavy-d-the-boyz-big-tyme",
+   "artworkUrl": "https://i.discogs.com/dDs-4CqK9vkzaZzu7dDTLcM4WHPX3A5OhOIwvtkQ33A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODI0/NC0xMTU5ODg4ODY1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pebbles",
+   "title": "Pebbles",
+   "year": 1987,
+   "country": "us",
+   "blurb": "Girlfriend e Mercedes Boy: il prototipo femminile del suono NJS.",
+   "startHere": false,
+   "id": "pebbles-pebbles",
+   "artworkUrl": "https://i.discogs.com/oqKNBJ_aZWkvlL9sFvIeQuN4nf7qYSvT3ndIJTTSOUM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzA3/ODktMTMzNDQzOTA4/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Karyn White",
+   "title": "Karyn White",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Superwoman e Babyface: il ponte tra NJS e R&B anni '90.",
+   "startHere": false,
+   "id": "karyn-white-karyn-white",
+   "artworkUrl": "https://i.discogs.com/WaHf3e-MdhiybCHFfIak8Ti5MAlCySa6OGq04LNq_AE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTA4/NC0xMzQyMjE1MDUx/LTUyNTQuanBlZw.jpeg"
+  },
+  {
+   "artist": "En Vogue",
+   "title": "Born to Sing",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Hold On: armonie da girl group classico su fondamenta new jack.",
+   "startHere": false,
+   "id": "en-vogue-born-to-sing",
+   "artworkUrl": "https://i.discogs.com/gp1OgUZd3Q3aunKEte4S2emffANNeorO9gMAwC-IQzg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjM0/ODgtMTU0Mjk4MTk5/My0xOTIyLmpwZWc.jpeg"
+  }
+ ]
 }

@@ -1,209 +1,153 @@
 {
-  "id": "traditional-pop-crooner",
-  "title": "Traditional Pop & Crooner",
-  "family": "pop",
-  "palette": {
-    "bg": "#f4ecf7",
-    "accent": "#8e44ad",
-    "fg": "#1a1a1a"
+ "id": "traditional-pop-crooner",
+ "title": "Traditional Pop & Crooner",
+ "family": "pop",
+ "palette": {
+  "bg": "#f4ecf7",
+  "accent": "#8e44ad",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Traditional Pop & Crooner: 14 album essenziali.",
+ "albums": [
+  {
+   "artist": "Nat King Cole",
+   "title": "Love Is the Thing",
+   "year": 1957,
+   "country": "us",
+   "blurb": "Velluto vocale su archi di Gordon Jenkins: il crooning romantico definitivo.",
+   "startHere": true,
+   "id": "nat-king-cole-love-is-the-thing",
+   "artworkUrl": "https://i.discogs.com/Aexi8d0J4Qnf8WX2MDEaIpfWcKSnQq12RZWRc55Jp8M/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDQ0/NTItMTU3MzQyNDMw/My04MzQwLmpwZWc.jpeg"
   },
-  "intro": "Traditional Pop & Crooner: 14 album essenziali.",
-  "albums": [
-    {
-      "artist": "Nat King Cole",
-      "title": "Love Is the Thing",
-      "year": 1957,
-      "country": "us",
-      "blurb": "Velluto vocale su archi di Gordon Jenkins: il crooning romantico definitivo.",
-      "startHere": true,
-      "id": "nat-king-cole-love-is-the-thing",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Aexi8d0J4Qnf8WX2MDEaIpfWcKSnQq12RZWRc55Jp8M/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDQ0/NTItMTU3MzQyNDMw/My04MzQwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Ella Fitzgerald",
-      "title": "Sings the George and Ira Gershwin Song Book",
-      "year": 1959,
-      "country": "us",
-      "blurb": "Il Songbook più ambizioso, orchestrato da Nelson Riddle.",
-      "startHere": false,
-      "id": "ella-fitzgerald-sings-the-george-and-ira-gershwin-song-book",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/W_O3seSsUTqa_bY1CQBZDy0zd6uJKjmQ6HLe-Zh6U74/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NDc3/MjAtMTQ1MDE1ODYz/My0zNjUyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Julie London",
-      "title": "Julie Is Her Name",
-      "year": 1955,
-      "country": "us",
-      "blurb": "Sussurro e chitarra di Barney Kessel: il torch minimale per eccellenza.",
-      "startHere": false,
-      "id": "julie-london-julie-is-her-name",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/nEzzmpWxRkPrSRShSw0iXE8O8EVm3-PeAD9isiOryCM/rs:fit/g:sm/q:90/h:575/w:568/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDM1/MTktMTU4OTEzOTA4/MS0zNTA5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Judy Garland",
-      "title": "Judy at Carnegie Hall",
-      "year": 1961,
-      "country": "us",
-      "blurb": "Live leggendario: teatro, belting e resurrezione in una sera.",
-      "startHere": false,
-      "id": "judy-garland-judy-at-carnegie-hall",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/BJxMfb_jFrrRsbjprfWemk2SxMOtXTFna6Mu4T0sI3s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDA2/MzcwLTE3NTYyNTc1/NTAtMTg1OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Frank Sinatra",
-      "title": "Come Fly with Me",
-      "year": 1958,
-      "country": "us",
-      "blurb": "Il Sinatra viaggiatore: esotismo jet-set diretto da Billy May.",
-      "startHere": false,
-      "id": "frank-sinatra-come-fly-with-me",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/gTyEuTW3_1s2Y2srnx5eB7BvK4xsVZv6USNjhb9o4mw/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTQz/NjMtMTUwMjMxMjkz/OC04NDY2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Frank Sinatra",
-      "title": "Songs for Young Lovers",
-      "year": 1954,
-      "country": "us",
-      "blurb": "Il 10 pollici che inaugura il metodo Capitol: intimità e songbook.",
-      "startHere": false,
-      "id": "frank-sinatra-songs-for-young-lovers",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/jzggCpaLtv7GdqYnK6doR3S5Rx3iJrt4QLzPdpfHRQ8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTI5/MjQtMTMzNTY5OTM1/NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Nat King Cole",
-      "title": "The Very Thought of You",
-      "year": 1958,
-      "country": "us",
-      "blurb": "Seguito ideale di Love Is the Thing, stessa grazia sospesa.",
-      "startHere": false,
-      "id": "nat-king-cole-the-very-thought-of-you",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/tlW-_VdjUZw2FWfjxDdXwtK69YlzZVs4xrPi79W9Zy8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDg0/NjYtMTQ5MjkyOTgy/Mi04ODY1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tony Bennett",
-      "title": "I Left My Heart in San Francisco",
-      "year": 1962,
-      "country": "us",
-      "blurb": "Il classico che consacra la voce più longeva del pop tradizionale.",
-      "startHere": false,
-      "id": "tony-bennett-i-left-my-heart-in-san-francisco",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/qPxf8KtI57Mh6NtgEU5pSR6-ClOdJfA_gYoLQLwIX2Q/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMTc4/MS0xMjkxOTQ2Nzcy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Dean Martin",
-      "title": "This Time I'm Swingin'!",
-      "year": 1960,
-      "country": "us",
-      "blurb": "Il Dino migliore su disco: nonchalance e swing con Nelson Riddle.",
-      "startHere": false,
-      "id": "dean-martin-this-time-i-m-swingin",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ZGGKvFkS7szO4PZZT7P47dAD0HWCAsRctq6e3W-nh9M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzEy/MTctMTQ0MTQyMDU0/OC03OTgwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Dinah Washington",
-      "title": "What a Diff'rence a Day Makes!",
-      "year": 1959,
-      "country": "us",
-      "blurb": "La regina del blues piegata al pop orchestrale, con classe intatta.",
-      "startHere": false,
-      "id": "dinah-washington-what-a-diff-rence-a-day-makes",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/PT0JRe-jZLIzld5gmSABVmCNDLscqtxHRt5rskAWhj0/rs:fit/g:sm/q:90/h:518/w:520/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MzM0/NDktMTM3MDU2MTk0/Ny02NjcyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bobby Darin",
-      "title": "That's All",
-      "year": 1959,
-      "country": "us",
-      "blurb": "Mack the Knife e la transizione dal teen idol al crooner vero.",
-      "startHere": false,
-      "id": "bobby-darin-that-s-all",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/E2qRnipFqqzEHbgl1QPjNgdOOXzGYWSggA1sgjgbCEo/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDU4/MDEtMTUyOTE4OTg0/My0yODQyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Doris Day",
-      "title": "Day by Day",
-      "year": 1956,
-      "country": "us",
-      "blurb": "Il lato notturno e raffinato della più solare voce americana.",
-      "startHere": false,
-      "id": "doris-day-day-by-day",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/WYHSiY3AFRQ0AyQhe474QB3ki4FvGwWZgglyLlNzmRE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTUz/NTQtMTYwNDE2OTQz/NC05NTg0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bing Crosby",
-      "title": "Merry Christmas",
-      "year": 1945,
-      "country": "us",
-      "blurb": "White Christmas e il modello vocale da cui discende ogni crooner.",
-      "startHere": false,
-      "id": "bing-crosby-merry-christmas",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/oCP4mHScJs2T40nkDrT_bx-mOJ6HylnekMYn2YQElPo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTE3/MDktMTQwNjc1MDA0/MC03MTE0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Harry Nilsson",
-      "title": "A Little Touch of Schmilsson in the Night",
-      "year": 1973,
-      "country": "us",
-      "blurb": "Omaggio agli standard con Gordon Jenkins: revival in anticipo di decenni.",
-      "startHere": false,
-      "id": "harry-nilsson-a-little-touch-of-schmilsson-in-the-night",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Ko8eWZ7Y-PVp9_kyeVzj6-BQGjMRRBhQ25hZ4RfWimI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTkw/MDg2LTE1MTE2MTk3/OTYtMzYwMy5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Ella Fitzgerald",
+   "title": "Sings the George and Ira Gershwin Song Book",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Il Songbook più ambizioso, orchestrato da Nelson Riddle.",
+   "startHere": false,
+   "id": "ella-fitzgerald-sings-the-george-and-ira-gershwin-song-book",
+   "artworkUrl": "https://i.discogs.com/W_O3seSsUTqa_bY1CQBZDy0zd6uJKjmQ6HLe-Zh6U74/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NDc3/MjAtMTQ1MDE1ODYz/My0zNjUyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Julie London",
+   "title": "Julie Is Her Name",
+   "year": 1955,
+   "country": "us",
+   "blurb": "Sussurro e chitarra di Barney Kessel: il torch minimale per eccellenza.",
+   "startHere": false,
+   "id": "julie-london-julie-is-her-name",
+   "artworkUrl": "https://i.discogs.com/nEzzmpWxRkPrSRShSw0iXE8O8EVm3-PeAD9isiOryCM/rs:fit/g:sm/q:90/h:575/w:568/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDM1/MTktMTU4OTEzOTA4/MS0zNTA5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Judy Garland",
+   "title": "Judy at Carnegie Hall",
+   "year": 1961,
+   "country": "us",
+   "blurb": "Live leggendario: teatro, belting e resurrezione in una sera.",
+   "startHere": false,
+   "id": "judy-garland-judy-at-carnegie-hall",
+   "artworkUrl": "https://i.discogs.com/BJxMfb_jFrrRsbjprfWemk2SxMOtXTFna6Mu4T0sI3s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDA2/MzcwLTE3NTYyNTc1/NTAtMTg1OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Frank Sinatra",
+   "title": "Come Fly with Me",
+   "year": 1958,
+   "country": "us",
+   "blurb": "Il Sinatra viaggiatore: esotismo jet-set diretto da Billy May.",
+   "startHere": false,
+   "id": "frank-sinatra-come-fly-with-me",
+   "artworkUrl": "https://i.discogs.com/gTyEuTW3_1s2Y2srnx5eB7BvK4xsVZv6USNjhb9o4mw/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTQz/NjMtMTUwMjMxMjkz/OC04NDY2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Frank Sinatra",
+   "title": "Songs for Young Lovers",
+   "year": 1954,
+   "country": "us",
+   "blurb": "Il 10 pollici che inaugura il metodo Capitol: intimità e songbook.",
+   "startHere": false,
+   "id": "frank-sinatra-songs-for-young-lovers",
+   "artworkUrl": "https://i.discogs.com/jzggCpaLtv7GdqYnK6doR3S5Rx3iJrt4QLzPdpfHRQ8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTI5/MjQtMTMzNTY5OTM1/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Nat King Cole",
+   "title": "The Very Thought of You",
+   "year": 1958,
+   "country": "us",
+   "blurb": "Seguito ideale di Love Is the Thing, stessa grazia sospesa.",
+   "startHere": false,
+   "id": "nat-king-cole-the-very-thought-of-you",
+   "artworkUrl": "https://i.discogs.com/tlW-_VdjUZw2FWfjxDdXwtK69YlzZVs4xrPi79W9Zy8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDg0/NjYtMTQ5MjkyOTgy/Mi04ODY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tony Bennett",
+   "title": "I Left My Heart in San Francisco",
+   "year": 1962,
+   "country": "us",
+   "blurb": "Il classico che consacra la voce più longeva del pop tradizionale.",
+   "startHere": false,
+   "id": "tony-bennett-i-left-my-heart-in-san-francisco",
+   "artworkUrl": "https://i.discogs.com/qPxf8KtI57Mh6NtgEU5pSR6-ClOdJfA_gYoLQLwIX2Q/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMTc4/MS0xMjkxOTQ2Nzcy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dean Martin",
+   "title": "This Time I'm Swingin'!",
+   "year": 1960,
+   "country": "us",
+   "blurb": "Il Dino migliore su disco: nonchalance e swing con Nelson Riddle.",
+   "startHere": false,
+   "id": "dean-martin-this-time-i-m-swingin",
+   "artworkUrl": "https://i.discogs.com/ZGGKvFkS7szO4PZZT7P47dAD0HWCAsRctq6e3W-nh9M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzEy/MTctMTQ0MTQyMDU0/OC03OTgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dinah Washington",
+   "title": "What a Diff'rence a Day Makes!",
+   "year": 1959,
+   "country": "us",
+   "blurb": "La regina del blues piegata al pop orchestrale, con classe intatta.",
+   "startHere": false,
+   "id": "dinah-washington-what-a-diff-rence-a-day-makes",
+   "artworkUrl": "https://i.discogs.com/PT0JRe-jZLIzld5gmSABVmCNDLscqtxHRt5rskAWhj0/rs:fit/g:sm/q:90/h:518/w:520/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MzM0/NDktMTM3MDU2MTk0/Ny02NjcyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bobby Darin",
+   "title": "That's All",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Mack the Knife e la transizione dal teen idol al crooner vero.",
+   "startHere": false,
+   "id": "bobby-darin-that-s-all",
+   "artworkUrl": "https://i.discogs.com/E2qRnipFqqzEHbgl1QPjNgdOOXzGYWSggA1sgjgbCEo/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDU4/MDEtMTUyOTE4OTg0/My0yODQyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Doris Day",
+   "title": "Day by Day",
+   "year": 1956,
+   "country": "us",
+   "blurb": "Il lato notturno e raffinato della più solare voce americana.",
+   "startHere": false,
+   "id": "doris-day-day-by-day",
+   "artworkUrl": "https://i.discogs.com/WYHSiY3AFRQ0AyQhe474QB3ki4FvGwWZgglyLlNzmRE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTUz/NTQtMTYwNDE2OTQz/NC05NTg0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bing Crosby",
+   "title": "Merry Christmas",
+   "year": 1945,
+   "country": "us",
+   "blurb": "White Christmas e il modello vocale da cui discende ogni crooner.",
+   "startHere": false,
+   "id": "bing-crosby-merry-christmas",
+   "artworkUrl": "https://i.discogs.com/oCP4mHScJs2T40nkDrT_bx-mOJ6HylnekMYn2YQElPo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTE3/MDktMTQwNjc1MDA0/MC03MTE0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Harry Nilsson",
+   "title": "A Little Touch of Schmilsson in the Night",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Omaggio agli standard con Gordon Jenkins: revival in anticipo di decenni.",
+   "startHere": false,
+   "id": "harry-nilsson-a-little-touch-of-schmilsson-in-the-night",
+   "artworkUrl": "https://i.discogs.com/Ko8eWZ7Y-PVp9_kyeVzj6-BQGjMRRBhQ25hZ4RfWimI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTkw/MDg2LTE1MTE2MTk3/OTYtMzYwMy5qcGVn.jpeg"
+  }
+ ]
 }

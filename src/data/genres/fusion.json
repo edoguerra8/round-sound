@@ -1,321 +1,233 @@
 {
-  "id": "fusion",
-  "title": "Fusion",
-  "family": "jazz",
-  "palette": {
-    "bg": "#e8f8f5",
-    "accent": "#16a085",
-    "fg": "#1a1a1a"
+ "id": "fusion",
+ "title": "Fusion",
+ "family": "jazz",
+ "palette": {
+  "bg": "#e8f8f5",
+  "accent": "#16a085",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Fusion: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Miles Davis",
+   "title": "Bitches Brew",
+   "year": 1970,
+   "country": "us",
+   "blurb": "Il big bang elettrico: doppio LP montato in studio, il rock inghiottito dal jazz",
+   "startHere": true,
+   "id": "miles-davis-bitches-brew",
+   "artworkUrl": "https://i.discogs.com/F87qkFeQhNMAJdCEL5iipmmEk_yU2609NShVzWN5zN8/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDA2/LTEzOTM0ODQyNDkt/MjIxNS5qcGVn.jpeg"
   },
-  "intro": "Fusion: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "Miles Davis",
-      "title": "Bitches Brew",
-      "year": 1970,
-      "country": "us",
-      "blurb": "Il big bang elettrico: doppio LP montato in studio, il rock inghiottito dal jazz",
-      "startHere": true,
-      "id": "miles-davis-bitches-brew",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/F87qkFeQhNMAJdCEL5iipmmEk_yU2609NShVzWN5zN8/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDA2/LTEzOTM0ODQyNDkt/MjIxNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Miles Davis",
-      "title": "In a Silent Way",
-      "year": 1969,
-      "country": "us",
-      "blurb": "La soglia sussurrata della fusion: tre tastiere, ipnosi e montaggio di Macero",
-      "startHere": true,
-      "id": "miles-davis-in-a-silent-way",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/F9TCXKeys7DtwUdLuUDGNKYvKSAS-BjpkT1w8gMwYQo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDEx/OS0xMzQ1MDU1MDUz/LTg0MTEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Mahavishnu Orchestra",
-      "title": "The Inner Mounting Flame",
-      "year": 1971,
-      "country": "us",
-      "blurb": "Virtuosismo elettrico a voltaggio devozionale: la fusion trova il suo standard",
-      "startHere": true,
-      "id": "mahavishnu-orchestra-the-inner-mounting-flame",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/v1AM-A4EM9txwdQQsOJr4HLkWu6Vdvs6If6jFBgL4eA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjM1/NzQtMTQwMDc4NDIz/NS01MTM2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Weather Report",
-      "title": "Heavy Weather",
-      "year": 1977,
-      "country": "us",
-      "blurb": "Birdland e il basso di Jaco: la fusion al vertice di scrittura e popolarità",
-      "startHere": true,
-      "id": "weather-report-heavy-weather",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Yo5lEr63oNVvYf4F3Wkct_4tMcnlqKqTddr5EWenVCY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NzM4/NS0xNDMzNTUyMDQ1/LTY4NDguanBlZw.jpeg"
-    },
-    {
-      "artist": "Miles Davis",
-      "title": "A Tribute to Jack Johnson",
-      "year": 1971,
-      "country": "us",
-      "blurb": "Il disco più rock di Miles: McLaughlin apre, la tromba entra come un pugile",
-      "startHere": false,
-      "id": "miles-davis-a-tribute-to-jack-johnson",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/uM_db8uWLzKtI4R3gY-ghqpojm7l8gp6ju5oXJADG8E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQw/NDI2LTE2OTAxNDM3/NjEtMTMxNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Miles Davis",
-      "title": "On the Corner",
-      "year": 1972,
-      "country": "us",
-      "blurb": "Funk astratto e loop ante litteram: massacrato allora, profetico oggi",
-      "startHere": false,
-      "id": "miles-davis-on-the-corner",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/g6VFnYAdcRaKRcpMB60xAYUUoxdVPwmK0EJf-bwUa7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODgx/ODUtMTQwNzU4NDYx/Ni02NjczLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mahavishnu Orchestra",
-      "title": "Birds of Fire",
-      "year": 1973,
-      "country": "us",
-      "blurb": "Il seguito più compatto e feroce: odd meters in classifica Billboard",
-      "startHere": false,
-      "id": "mahavishnu-orchestra-birds-of-fire",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/XpODNOgyjupyx9X8A9iv12DY1EhQDxxC3C1t7SUDF2E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDAy/Mi0xNzE5ODU1NzIw/LTk1MDkuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Tony Williams Lifetime",
-      "title": "Emergency!",
-      "year": 1969,
-      "country": "us",
-      "blurb": "Prima ancora di Bitches Brew: organo, chitarra e batteria a volume rock",
-      "startHere": false,
-      "id": "the-tony-williams-lifetime-emergency",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/RTJ4KQYZcMtRARJ3qvBENtTE6lIDhr-QZM4h2SXhq-g/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTYz/MDAtMTMyMTE4ODkx/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jaco Pastorius",
-      "title": "Jaco Pastorius",
-      "year": 1976,
-      "country": "us",
-      "blurb": "L'esordio che ridefinì il basso elettrico: Donna Lee come biglietto da visita",
-      "startHere": false,
-      "id": "jaco-pastorius-jaco-pastorius",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Tfblx91o18H1sq4wSC-Jl9jhpXKKZkkX5pRlhROjxTI/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODE0/MzUtMTc2NTE1Njky/OS01Mzg5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Billy Cobham",
-      "title": "Spectrum",
-      "year": 1973,
-      "country": "us",
-      "blurb": "La batteria fusion al suo massimo: Tommy Bolin ospite, groove titanico",
-      "startHere": false,
-      "id": "billy-cobham-spectrum",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Hl8bL_MPOCi4CcdtaC5G-_9SY56_2Fa5r8gDXpOx1BQ/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MjMy/NjMtMTY5NzM5NDc4/OC0yOTIxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Return to Forever",
-      "title": "Romantic Warrior",
-      "year": 1976,
-      "country": "us",
-      "blurb": "Il barocco elettrico di Corea: virtuosismo a squadre, vendite da rock band",
-      "startHere": false,
-      "id": "return-to-forever-romantic-warrior",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/alfWTh2MtmmDhUrAOpWptFFRStjgwcxWzRt4ikpw2-Y/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTEy/MjYtMTM5MjQ3NzI2/Mi0yMDMwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Herbie Hancock",
-      "title": "Sextant",
-      "year": 1973,
-      "country": "us",
-      "blurb": "L'ultimo atto Mwandishi: elettronica africana e astrazione prima del funk",
-      "startHere": false,
-      "id": "herbie-hancock-sextant",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/cIF9SUaacDUevuC0Q8-D5B9B0S5F9VWvebxeQZl4OhY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDQ0/NjMtMTUzMDc5MTc3/MC02NTI3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Weather Report",
-      "title": "Black Market",
-      "year": 1976,
-      "country": "us",
-      "blurb": "Il passaggio di consegne a Jaco: world-fusion con melodie da inno",
-      "startHere": false,
-      "id": "weather-report-black-market",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/O1s4PWcLyMZv4oINr3x9EKPU8RzHls3Ev-rmv5WG1e0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTI0/NzgtMTM4NjYwMjM1/OC05NjQ4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Return to Forever",
-      "title": "Light as a Feather",
-      "year": 1972,
-      "country": "us",
-      "blurb": "Spain e Flora Purim: la fusion in versione latina, leggera e luminosa",
-      "startHere": false,
-      "id": "return-to-forever-light-as-a-feather",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/7lWCUVy905vDi5yyDV6IUC0YxXlHaJqi5zKyfykmq1k/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTU4/My0xMjUxNzAwNzQ4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Herbie Hancock",
-      "title": "Future Shock",
-      "year": 1983,
-      "country": "us",
-      "blurb": "Rockit e lo scratch in prima serata: l'elettro-jazz sdoganato dagli MTV Awards",
-      "startHere": false,
-      "id": "herbie-hancock-future-shock",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/kkuinSLbIB8h0jsk0jwHqk3NH3FhPhqTHdlPN990rWo/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTI5/LTE1NDk5MjU5MTMt/NDMyMS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Soft Machine",
-      "title": "Third",
-      "year": 1970,
-      "country": "gb",
-      "blurb": "Canterbury al bivio jazz: quattro facciate, Moon in June e fiati ipnotici",
-      "startHere": false,
-      "id": "soft-machine-third",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Lg4WY13BOPusXs00I4jsiCL3rEQwdSAn4MwWnG0kook/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDk0/MDUtMTMyOTI5NDg2/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Nucleus",
-      "title": "Elastic Rock",
-      "year": 1970,
-      "country": "gb",
-      "blurb": "La fusion inglese di Ian Carr, uscita prima di molti classici americani",
-      "startHere": false,
-      "id": "nucleus-elastic-rock",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/s1kZkuKc9ywiJkD946r5WB_RzpqIK4EhEbFLfTKfKV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NTE0/My0xNDY0NTIwMzE3/LTc4NTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Miles Davis",
-      "title": "Agharta",
-      "year": 1975,
-      "country": "us",
-      "blurb": "Osaka 1975: funk malato e chitarre cosmiche prima del ritiro. Estremo e magnetico",
-      "startHere": false,
-      "id": "miles-davis-agharta",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/DR16xBNt0o4antk10enrikxchMaIvJtqoWVUQzOOgH0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTA5/OC0xNTI5NTg3NDAz/LTExOTIuanBlZw.jpeg"
-    },
-    {
-      "artist": "John McLaughlin",
-      "title": "Extrapolation",
-      "year": 1969,
-      "country": "gb",
-      "blurb": "McLaughlin pre-Miles con John Surman: jazz-rock già completamente formato",
-      "startHere": false,
-      "id": "john-mclaughlin-extrapolation",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ZYlr-pKi8vY9D6c7n_3G4sBerbHR6iiMs9jdmGbcWoo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDU1/OTItMTM5MzUxMzY5/Mi0zMDI4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Hermeto Pascoal",
-      "title": "Slaves Mass",
-      "year": 1977,
-      "country": "br",
-      "blurb": "Il bruxo brasiliano: maiali veri in studio e scrittura geniale, fusion tropicale",
-      "startHere": false,
-      "id": "hermeto-pascoal-slaves-mass",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/G28vRX-1gOqF7mgAePVsh3RJXx5UteY5XyQrFHLoxqg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDc0/Mi0xNTI5MDg1OTg0/LTkxMTcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Stanley Clarke",
-      "title": "School Days",
-      "year": 1976,
-      "country": "us",
-      "blurb": "L'inno del basso elettrico: title track obbligatoria in ogni negozio di strumenti",
-      "startHere": false,
-      "id": "stanley-clarke-school-days",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/lfpCFSKC7qGAvbvmjyiKSaKnzrXnSdCgoVFAXBn4kBc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzgx/MDEtMTMyNjM5OTk2/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Snarky Puppy",
-      "title": "We Like It Here",
-      "year": 2014,
-      "country": "us",
-      "blurb": "La fusion nell'era YouTube: Lingus e l'assolo di tastiera visto da milioni",
-      "startHere": false,
-      "id": "snarky-puppy-we-like-it-here",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/p3wptP0XJ_SCE67TzPfQls_yB98hfrwQBEj1fZ2JoNw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Mjky/NTQtMTQ0NTk3NDM5/My0yODI4LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Miles Davis",
+   "title": "In a Silent Way",
+   "year": 1969,
+   "country": "us",
+   "blurb": "La soglia sussurrata della fusion: tre tastiere, ipnosi e montaggio di Macero",
+   "startHere": true,
+   "id": "miles-davis-in-a-silent-way",
+   "artworkUrl": "https://i.discogs.com/F9TCXKeys7DtwUdLuUDGNKYvKSAS-BjpkT1w8gMwYQo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDEx/OS0xMzQ1MDU1MDUz/LTg0MTEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Mahavishnu Orchestra",
+   "title": "The Inner Mounting Flame",
+   "year": 1971,
+   "country": "us",
+   "blurb": "Virtuosismo elettrico a voltaggio devozionale: la fusion trova il suo standard",
+   "startHere": true,
+   "id": "mahavishnu-orchestra-the-inner-mounting-flame",
+   "artworkUrl": "https://i.discogs.com/v1AM-A4EM9txwdQQsOJr4HLkWu6Vdvs6If6jFBgL4eA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjM1/NzQtMTQwMDc4NDIz/NS01MTM2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Weather Report",
+   "title": "Heavy Weather",
+   "year": 1977,
+   "country": "us",
+   "blurb": "Birdland e il basso di Jaco: la fusion al vertice di scrittura e popolarità",
+   "startHere": true,
+   "id": "weather-report-heavy-weather",
+   "artworkUrl": "https://i.discogs.com/Yo5lEr63oNVvYf4F3Wkct_4tMcnlqKqTddr5EWenVCY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NzM4/NS0xNDMzNTUyMDQ1/LTY4NDguanBlZw.jpeg"
+  },
+  {
+   "artist": "Miles Davis",
+   "title": "A Tribute to Jack Johnson",
+   "year": 1971,
+   "country": "us",
+   "blurb": "Il disco più rock di Miles: McLaughlin apre, la tromba entra come un pugile",
+   "startHere": false,
+   "id": "miles-davis-a-tribute-to-jack-johnson",
+   "artworkUrl": "https://i.discogs.com/uM_db8uWLzKtI4R3gY-ghqpojm7l8gp6ju5oXJADG8E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQw/NDI2LTE2OTAxNDM3/NjEtMTMxNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Miles Davis",
+   "title": "On the Corner",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Funk astratto e loop ante litteram: massacrato allora, profetico oggi",
+   "startHere": false,
+   "id": "miles-davis-on-the-corner",
+   "artworkUrl": "https://i.discogs.com/g6VFnYAdcRaKRcpMB60xAYUUoxdVPwmK0EJf-bwUa7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODgx/ODUtMTQwNzU4NDYx/Ni02NjczLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mahavishnu Orchestra",
+   "title": "Birds of Fire",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Il seguito più compatto e feroce: odd meters in classifica Billboard",
+   "startHere": false,
+   "id": "mahavishnu-orchestra-birds-of-fire",
+   "artworkUrl": "https://i.discogs.com/XpODNOgyjupyx9X8A9iv12DY1EhQDxxC3C1t7SUDF2E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDAy/Mi0xNzE5ODU1NzIw/LTk1MDkuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Tony Williams Lifetime",
+   "title": "Emergency!",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Prima ancora di Bitches Brew: organo, chitarra e batteria a volume rock",
+   "startHere": false,
+   "id": "the-tony-williams-lifetime-emergency",
+   "artworkUrl": "https://i.discogs.com/RTJ4KQYZcMtRARJ3qvBENtTE6lIDhr-QZM4h2SXhq-g/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTYz/MDAtMTMyMTE4ODkx/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jaco Pastorius",
+   "title": "Jaco Pastorius",
+   "year": 1976,
+   "country": "us",
+   "blurb": "L'esordio che ridefinì il basso elettrico: Donna Lee come biglietto da visita",
+   "startHere": false,
+   "id": "jaco-pastorius-jaco-pastorius",
+   "artworkUrl": "https://i.discogs.com/Tfblx91o18H1sq4wSC-Jl9jhpXKKZkkX5pRlhROjxTI/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODE0/MzUtMTc2NTE1Njky/OS01Mzg5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Billy Cobham",
+   "title": "Spectrum",
+   "year": 1973,
+   "country": "us",
+   "blurb": "La batteria fusion al suo massimo: Tommy Bolin ospite, groove titanico",
+   "startHere": false,
+   "id": "billy-cobham-spectrum",
+   "artworkUrl": "https://i.discogs.com/Hl8bL_MPOCi4CcdtaC5G-_9SY56_2Fa5r8gDXpOx1BQ/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MjMy/NjMtMTY5NzM5NDc4/OC0yOTIxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Return to Forever",
+   "title": "Romantic Warrior",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Il barocco elettrico di Corea: virtuosismo a squadre, vendite da rock band",
+   "startHere": false,
+   "id": "return-to-forever-romantic-warrior",
+   "artworkUrl": "https://i.discogs.com/alfWTh2MtmmDhUrAOpWptFFRStjgwcxWzRt4ikpw2-Y/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTEy/MjYtMTM5MjQ3NzI2/Mi0yMDMwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Herbie Hancock",
+   "title": "Sextant",
+   "year": 1973,
+   "country": "us",
+   "blurb": "L'ultimo atto Mwandishi: elettronica africana e astrazione prima del funk",
+   "startHere": false,
+   "id": "herbie-hancock-sextant",
+   "artworkUrl": "https://i.discogs.com/cIF9SUaacDUevuC0Q8-D5B9B0S5F9VWvebxeQZl4OhY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDQ0/NjMtMTUzMDc5MTc3/MC02NTI3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Weather Report",
+   "title": "Black Market",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Il passaggio di consegne a Jaco: world-fusion con melodie da inno",
+   "startHere": false,
+   "id": "weather-report-black-market",
+   "artworkUrl": "https://i.discogs.com/O1s4PWcLyMZv4oINr3x9EKPU8RzHls3Ev-rmv5WG1e0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTI0/NzgtMTM4NjYwMjM1/OC05NjQ4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Return to Forever",
+   "title": "Light as a Feather",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Spain e Flora Purim: la fusion in versione latina, leggera e luminosa",
+   "startHere": false,
+   "id": "return-to-forever-light-as-a-feather",
+   "artworkUrl": "https://i.discogs.com/7lWCUVy905vDi5yyDV6IUC0YxXlHaJqi5zKyfykmq1k/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTU4/My0xMjUxNzAwNzQ4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Herbie Hancock",
+   "title": "Future Shock",
+   "year": 1983,
+   "country": "us",
+   "blurb": "Rockit e lo scratch in prima serata: l'elettro-jazz sdoganato dagli MTV Awards",
+   "startHere": false,
+   "id": "herbie-hancock-future-shock",
+   "artworkUrl": "https://i.discogs.com/kkuinSLbIB8h0jsk0jwHqk3NH3FhPhqTHdlPN990rWo/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTI5/LTE1NDk5MjU5MTMt/NDMyMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Soft Machine",
+   "title": "Third",
+   "year": 1970,
+   "country": "gb",
+   "blurb": "Canterbury al bivio jazz: quattro facciate, Moon in June e fiati ipnotici",
+   "startHere": false,
+   "id": "soft-machine-third",
+   "artworkUrl": "https://i.discogs.com/Lg4WY13BOPusXs00I4jsiCL3rEQwdSAn4MwWnG0kook/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDk0/MDUtMTMyOTI5NDg2/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Nucleus",
+   "title": "Elastic Rock",
+   "year": 1970,
+   "country": "gb",
+   "blurb": "La fusion inglese di Ian Carr, uscita prima di molti classici americani",
+   "startHere": false,
+   "id": "nucleus-elastic-rock",
+   "artworkUrl": "https://i.discogs.com/s1kZkuKc9ywiJkD946r5WB_RzpqIK4EhEbFLfTKfKV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NTE0/My0xNDY0NTIwMzE3/LTc4NTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Miles Davis",
+   "title": "Agharta",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Osaka 1975: funk malato e chitarre cosmiche prima del ritiro. Estremo e magnetico",
+   "startHere": false,
+   "id": "miles-davis-agharta",
+   "artworkUrl": "https://i.discogs.com/DR16xBNt0o4antk10enrikxchMaIvJtqoWVUQzOOgH0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTA5/OC0xNTI5NTg3NDAz/LTExOTIuanBlZw.jpeg"
+  },
+  {
+   "artist": "John McLaughlin",
+   "title": "Extrapolation",
+   "year": 1969,
+   "country": "gb",
+   "blurb": "McLaughlin pre-Miles con John Surman: jazz-rock già completamente formato",
+   "startHere": false,
+   "id": "john-mclaughlin-extrapolation",
+   "artworkUrl": "https://i.discogs.com/ZYlr-pKi8vY9D6c7n_3G4sBerbHR6iiMs9jdmGbcWoo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDU1/OTItMTM5MzUxMzY5/Mi0zMDI4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hermeto Pascoal",
+   "title": "Slaves Mass",
+   "year": 1977,
+   "country": "br",
+   "blurb": "Il bruxo brasiliano: maiali veri in studio e scrittura geniale, fusion tropicale",
+   "startHere": false,
+   "id": "hermeto-pascoal-slaves-mass",
+   "artworkUrl": "https://i.discogs.com/G28vRX-1gOqF7mgAePVsh3RJXx5UteY5XyQrFHLoxqg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDc0/Mi0xNTI5MDg1OTg0/LTkxMTcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Stanley Clarke",
+   "title": "School Days",
+   "year": 1976,
+   "country": "us",
+   "blurb": "L'inno del basso elettrico: title track obbligatoria in ogni negozio di strumenti",
+   "startHere": false,
+   "id": "stanley-clarke-school-days",
+   "artworkUrl": "https://i.discogs.com/lfpCFSKC7qGAvbvmjyiKSaKnzrXnSdCgoVFAXBn4kBc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzgx/MDEtMTMyNjM5OTk2/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Snarky Puppy",
+   "title": "We Like It Here",
+   "year": 2014,
+   "country": "us",
+   "blurb": "La fusion nell'era YouTube: Lingus e l'assolo di tastiera visto da milioni",
+   "startHere": false,
+   "id": "snarky-puppy-we-like-it-here",
+   "artworkUrl": "https://i.discogs.com/p3wptP0XJ_SCE67TzPfQls_yB98hfrwQBEj1fZ2JoNw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Mjky/NTQtMTQ0NTk3NDM5/My0yODI4LmpwZWc.jpeg"
+  }
+ ]
 }

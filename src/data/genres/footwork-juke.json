@@ -1,290 +1,210 @@
 {
-  "id": "footwork-juke",
-  "title": "Footwork & Juke",
-  "family": "electronic",
-  "palette": {
-    "bg": "#ebf5fb",
-    "accent": "#2980b9",
-    "fg": "#1a1a1a"
+ "id": "footwork-juke",
+ "title": "Footwork & Juke",
+ "family": "electronic",
+ "palette": {
+  "bg": "#ebf5fb",
+  "accent": "#2980b9",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Footwork & Juke: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "DJ Rashad",
+   "title": "Double Cup",
+   "year": 2013,
+   "country": "us",
+   "blurb": "Il footwork conquista il mondo: soul, giungla e 160 BPM, testamento capitale",
+   "startHere": true,
+   "id": "dj-rashad-double-cup",
+   "artworkUrl": "https://i.discogs.com/vCEvs4dit8gtK1SJtrscSDYvy3DwT5gbTdedoU6Jlaw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMTY5/NjAtMTM4NTA1NTgy/NC03NDc4LmpwZWc.jpeg"
   },
-  "intro": "Footwork & Juke: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "DJ Rashad",
-      "title": "Double Cup",
-      "year": 2013,
-      "country": "us",
-      "blurb": "Il footwork conquista il mondo: soul, giungla e 160 BPM, testamento capitale",
-      "startHere": true,
-      "id": "dj-rashad-double-cup",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/vCEvs4dit8gtK1SJtrscSDYvy3DwT5gbTdedoU6Jlaw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMTY5/NjAtMTM4NTA1NTgy/NC03NDc4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "RP Boo",
-      "title": "Legacy",
-      "year": 2013,
-      "country": "us",
-      "blurb": "L'inventore del footwork raccolto su album: geometrie spigolose originarie",
-      "startHere": true,
-      "id": "rp-boo-legacy",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/tkZ2fwL9OOp3EDx89AV__25ZUZxmGQAVNgz4Ugt8JPQ/rs:fit/g:sm/q:90/h:590/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODkw/MDAtMTM2OTI0MTQ5/OS0yMDI3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jlin",
-      "title": "Dark Energy",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Oltre il footwork: percussioni come architettura, voce nuova e radicale",
-      "startHere": true,
-      "id": "jlin-dark-energy",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/u-13Vz6Xe0OQaU6IFNavlV39piELlxBR1DMF31U_QT4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTgy/ODMtMTQ1MjkyMTEw/MS05NDY4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "Bangs & Works Vol. 1",
-      "year": 2010,
-      "country": "us",
-      "blurb": "La compilation Planet Mu che ha rivelato Chicago al mondo",
-      "startHere": true,
-      "id": "aavv-bangs-works-vol-1",
-      "grid": {
-        "col": 4,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Jlin",
-      "title": "Black Origami",
-      "year": 2017,
-      "country": "us",
-      "blurb": "Ritmo come disciplina globale: la conferma di una compositrice",
-      "startHere": false,
-      "id": "jlin-black-origami",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/1CoawbEKkcv33_ACYjLnUsR8dr5JfW3CAfZ6URlGFZc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjk2/NTI4LTE0OTQ4NTQz/ODgtMjc5Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Traxman",
-      "title": "Da Mind of Traxman",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Il veterano di Dance Mania: soul e funk tagliati footwork",
-      "startHere": false,
-      "id": "traxman-da-mind-of-traxman",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/oUhL2tiIovdAy78Z7M4eUadT6LKxNU4v3ZTEv3Cdc9w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzMx/ODEtMTM5NTk5NjE3/MC0xNzkwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Machinedrum",
-      "title": "Room(s)",
-      "year": 2011,
-      "country": "us",
-      "blurb": "Footwork rifratto da fuori: giungla e voci eteree, disco chiave",
-      "startHere": false,
-      "id": "machinedrum-room-s",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/S9TFXr9NmVNMmLigBDhKmP5xo_d9MKnYZcx7nQOeA28/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjAz/NzUtMTM5NzU0NjM4/NC0zNjQyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "DJ Paypal",
-      "title": "Sold Out",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Footwork massimalista e gioioso: la diaspora Teklife su Brainfeeder",
-      "startHere": false,
-      "id": "dj-paypal-sold-out",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/O7WW5bLbtn8H5BQwWTCY3a7Y7zr7UdkX8aFxIF7dj0Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDQy/NTctMTQ0OTEyNDg4/OS03Nzk5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "Bangs & Works Vol. 2",
-      "year": 2011,
-      "country": "us",
-      "blurb": "Il secondo scavo Planet Mu: più profondo e più strano",
-      "startHere": false,
-      "id": "aavv-bangs-works-vol-2",
-      "grid": {
-        "col": 4,
-        "row": 2
-      }
-    },
-    {
-      "artist": "DJ Rashad",
-      "title": "Teklife Vol. 1: Welcome to the Chi",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Il gradino prima di Double Cup: crew al lavoro",
-      "startHere": false,
-      "id": "dj-rashad-teklife-vol-1-welcome-to-the-chi",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Pj-9QWXTLIPfMvBqrSadQeRsp04xt5ny2dgd-XD7Ruc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjMz/OTQtMTMzOTM4OTk0/NC00OTAxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "DJ Nate",
-      "title": "Da Trak Genious",
-      "year": 2010,
-      "country": "us",
-      "blurb": "Footwork adolescente e alieno: il primo album del genere su Planet Mu",
-      "startHere": false,
-      "id": "dj-nate-da-trak-genious",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/co0sXhRqqsgHdZAd-DK_uWikyMxJaA-A_w7WczEhK4Q/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njkx/MDQtMTI4NjQ4NDUw/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "DJ Roc",
-      "title": "The Crack Capone",
-      "year": 2010,
-      "country": "us",
-      "blurb": "Juke di strada in formato album: crudo e funzionale",
-      "startHere": false,
-      "id": "dj-roc-the-crack-capone",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/ylxhWh1edLbAwuTkhRg1xq_UOvx0UynRbb4-3JXzXzg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDg4/MjItMTI4Nzk5NTM3/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "RP Boo",
-      "title": "Fingers, Bank Pads & Shoe Prints",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Il maestro rilancia: minimalismo ritmico ancora più radicale",
-      "startHere": false,
-      "id": "rp-boo-fingers-bank-pads-shoe-prints",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/P0EcH_k4c3XJWcZ0iyuEm7XjrklqFuBu5nCeBYlrUaw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTU4/NzMtMTQzNTg4ODY2/NS03Njg2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jana Rush",
-      "title": "Pariah",
-      "year": 2017,
-      "country": "us",
-      "blurb": "Footwork sperimentale e jazz: la voce femminile più audace di Chicago",
-      "startHere": false,
-      "id": "jana-rush-pariah",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/nkHSU9g0t2oDBf8bL0Sy2y-a6o4gxHO3Wa_vB3Xm4Sw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjA1/OTU1LTE1MTE4MzU2/ODgtNjM3OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "DJ Manny",
-      "title": "Signals in My Head",
-      "year": 2021,
-      "country": "us",
-      "blurb": "Teklife generazione due: footwork sensuale e R&B",
-      "startHere": false,
-      "id": "dj-manny-signals-in-my-head",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/N81eyd-JQr41LtktXmqSefHrWT6B1f80eSEBEs9j4L8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjEx/NzE1LTE2MjcxNTY3/NzItOTAxNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "DJ Taye",
-      "title": "Still Trippin'",
-      "year": 2018,
-      "country": "us",
-      "blurb": "Il footwork si fa rap e canzone: la scommessa Hyperdub",
-      "startHere": false,
-      "id": "dj-taye-still-trippin",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/FTf1VIK2aMuyN5UPdyQ844PlINxaKOmTtkIobxUDII8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjUz/NDU0LTE1MjAwODk1/NDUtNDk2NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "DJ Earl",
-      "title": "Open Your Eyes",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Teklife su Teklife: spiritualità e bassi, dopo Rashad",
-      "startHere": false,
-      "id": "dj-earl-open-your-eyes",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/vG6yM8IltvQUdILM-ao97jNLxx7K3UU0DoDj5-3IKtI/rs:fit/g:sm/q:90/h:486/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDI4/MDItMTQ3MTkzNTQ1/Ny00MjIwLnBuZw.jpeg"
-    },
-    {
-      "artist": "Foodman",
-      "title": "Ez Minzoku",
-      "year": 2016,
-      "country": "jp",
-      "blurb": "Il footwork giapponese decostruito: astrazione giocosa da Yokohama",
-      "startHere": false,
-      "id": "foodman-ez-minzoku",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/9TQW-s3ywGq8nwmKJ-jD2bRIcAmFwlQzMoTZxp1kd04/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Mzg2/MDItMTQ2MzYxNTEw/OC0zNzA4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jlin",
-      "title": "Akoma",
-      "year": 2024,
-      "country": "us",
-      "blurb": "Con Björk e Glass: il footwork entra nella musica colta",
-      "startHere": false,
-      "id": "jlin-akoma",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/qX4ODgOuUpSUPHD5PpikwlILuNcpKcYJXWD3zHYGlDM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDcx/MzY1LTE3MTIxNzE1/OTgtOTI1OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "Dance Mania: Hardcore Traxx 1986-1997",
-      "year": 2014,
-      "country": "us",
-      "blurb": "Le radici ghetto house del juke: l'etichetta madre documentata",
-      "startHere": false,
-      "id": "aavv-dance-mania-hardcore-traxx-1986-1997",
-      "grid": {
-        "col": 5,
-        "row": 4
-      }
-    }
-  ]
+  {
+   "artist": "RP Boo",
+   "title": "Legacy",
+   "year": 2013,
+   "country": "us",
+   "blurb": "L'inventore del footwork raccolto su album: geometrie spigolose originarie",
+   "startHere": true,
+   "id": "rp-boo-legacy",
+   "artworkUrl": "https://i.discogs.com/tkZ2fwL9OOp3EDx89AV__25ZUZxmGQAVNgz4Ugt8JPQ/rs:fit/g:sm/q:90/h:590/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODkw/MDAtMTM2OTI0MTQ5/OS0yMDI3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jlin",
+   "title": "Dark Energy",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Oltre il footwork: percussioni come architettura, voce nuova e radicale",
+   "startHere": true,
+   "id": "jlin-dark-energy",
+   "artworkUrl": "https://i.discogs.com/u-13Vz6Xe0OQaU6IFNavlV39piELlxBR1DMF31U_QT4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTgy/ODMtMTQ1MjkyMTEw/MS05NDY4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "Bangs & Works Vol. 1",
+   "year": 2010,
+   "country": "us",
+   "blurb": "La compilation Planet Mu che ha rivelato Chicago al mondo",
+   "startHere": true,
+   "id": "aavv-bangs-works-vol-1"
+  },
+  {
+   "artist": "Jlin",
+   "title": "Black Origami",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Ritmo come disciplina globale: la conferma di una compositrice",
+   "startHere": false,
+   "id": "jlin-black-origami",
+   "artworkUrl": "https://i.discogs.com/1CoawbEKkcv33_ACYjLnUsR8dr5JfW3CAfZ6URlGFZc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjk2/NTI4LTE0OTQ4NTQz/ODgtMjc5Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Traxman",
+   "title": "Da Mind of Traxman",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Il veterano di Dance Mania: soul e funk tagliati footwork",
+   "startHere": false,
+   "id": "traxman-da-mind-of-traxman",
+   "artworkUrl": "https://i.discogs.com/oUhL2tiIovdAy78Z7M4eUadT6LKxNU4v3ZTEv3Cdc9w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzMx/ODEtMTM5NTk5NjE3/MC0xNzkwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Machinedrum",
+   "title": "Room(s)",
+   "year": 2011,
+   "country": "us",
+   "blurb": "Footwork rifratto da fuori: giungla e voci eteree, disco chiave",
+   "startHere": false,
+   "id": "machinedrum-room-s",
+   "artworkUrl": "https://i.discogs.com/S9TFXr9NmVNMmLigBDhKmP5xo_d9MKnYZcx7nQOeA28/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjAz/NzUtMTM5NzU0NjM4/NC0zNjQyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "DJ Paypal",
+   "title": "Sold Out",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Footwork massimalista e gioioso: la diaspora Teklife su Brainfeeder",
+   "startHere": false,
+   "id": "dj-paypal-sold-out",
+   "artworkUrl": "https://i.discogs.com/O7WW5bLbtn8H5BQwWTCY3a7Y7zr7UdkX8aFxIF7dj0Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDQy/NTctMTQ0OTEyNDg4/OS03Nzk5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "Bangs & Works Vol. 2",
+   "year": 2011,
+   "country": "us",
+   "blurb": "Il secondo scavo Planet Mu: più profondo e più strano",
+   "startHere": false,
+   "id": "aavv-bangs-works-vol-2"
+  },
+  {
+   "artist": "DJ Rashad",
+   "title": "Teklife Vol. 1: Welcome to the Chi",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Il gradino prima di Double Cup: crew al lavoro",
+   "startHere": false,
+   "id": "dj-rashad-teklife-vol-1-welcome-to-the-chi",
+   "artworkUrl": "https://i.discogs.com/Pj-9QWXTLIPfMvBqrSadQeRsp04xt5ny2dgd-XD7Ruc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjMz/OTQtMTMzOTM4OTk0/NC00OTAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "DJ Nate",
+   "title": "Da Trak Genious",
+   "year": 2010,
+   "country": "us",
+   "blurb": "Footwork adolescente e alieno: il primo album del genere su Planet Mu",
+   "startHere": false,
+   "id": "dj-nate-da-trak-genious",
+   "artworkUrl": "https://i.discogs.com/co0sXhRqqsgHdZAd-DK_uWikyMxJaA-A_w7WczEhK4Q/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njkx/MDQtMTI4NjQ4NDUw/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "DJ Roc",
+   "title": "The Crack Capone",
+   "year": 2010,
+   "country": "us",
+   "blurb": "Juke di strada in formato album: crudo e funzionale",
+   "startHere": false,
+   "id": "dj-roc-the-crack-capone",
+   "artworkUrl": "https://i.discogs.com/ylxhWh1edLbAwuTkhRg1xq_UOvx0UynRbb4-3JXzXzg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDg4/MjItMTI4Nzk5NTM3/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "RP Boo",
+   "title": "Fingers, Bank Pads & Shoe Prints",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Il maestro rilancia: minimalismo ritmico ancora più radicale",
+   "startHere": false,
+   "id": "rp-boo-fingers-bank-pads-shoe-prints",
+   "artworkUrl": "https://i.discogs.com/P0EcH_k4c3XJWcZ0iyuEm7XjrklqFuBu5nCeBYlrUaw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTU4/NzMtMTQzNTg4ODY2/NS03Njg2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jana Rush",
+   "title": "Pariah",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Footwork sperimentale e jazz: la voce femminile più audace di Chicago",
+   "startHere": false,
+   "id": "jana-rush-pariah",
+   "artworkUrl": "https://i.discogs.com/nkHSU9g0t2oDBf8bL0Sy2y-a6o4gxHO3Wa_vB3Xm4Sw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjA1/OTU1LTE1MTE4MzU2/ODgtNjM3OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "DJ Manny",
+   "title": "Signals in My Head",
+   "year": 2021,
+   "country": "us",
+   "blurb": "Teklife generazione due: footwork sensuale e R&B",
+   "startHere": false,
+   "id": "dj-manny-signals-in-my-head",
+   "artworkUrl": "https://i.discogs.com/N81eyd-JQr41LtktXmqSefHrWT6B1f80eSEBEs9j4L8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjEx/NzE1LTE2MjcxNTY3/NzItOTAxNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "DJ Taye",
+   "title": "Still Trippin'",
+   "year": 2018,
+   "country": "us",
+   "blurb": "Il footwork si fa rap e canzone: la scommessa Hyperdub",
+   "startHere": false,
+   "id": "dj-taye-still-trippin",
+   "artworkUrl": "https://i.discogs.com/FTf1VIK2aMuyN5UPdyQ844PlINxaKOmTtkIobxUDII8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjUz/NDU0LTE1MjAwODk1/NDUtNDk2NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "DJ Earl",
+   "title": "Open Your Eyes",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Teklife su Teklife: spiritualità e bassi, dopo Rashad",
+   "startHere": false,
+   "id": "dj-earl-open-your-eyes",
+   "artworkUrl": "https://i.discogs.com/vG6yM8IltvQUdILM-ao97jNLxx7K3UU0DoDj5-3IKtI/rs:fit/g:sm/q:90/h:486/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDI4/MDItMTQ3MTkzNTQ1/Ny00MjIwLnBuZw.jpeg"
+  },
+  {
+   "artist": "Foodman",
+   "title": "Ez Minzoku",
+   "year": 2016,
+   "country": "jp",
+   "blurb": "Il footwork giapponese decostruito: astrazione giocosa da Yokohama",
+   "startHere": false,
+   "id": "foodman-ez-minzoku",
+   "artworkUrl": "https://i.discogs.com/9TQW-s3ywGq8nwmKJ-jD2bRIcAmFwlQzMoTZxp1kd04/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Mzg2/MDItMTQ2MzYxNTEw/OC0zNzA4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jlin",
+   "title": "Akoma",
+   "year": 2024,
+   "country": "us",
+   "blurb": "Con Björk e Glass: il footwork entra nella musica colta",
+   "startHere": false,
+   "id": "jlin-akoma",
+   "artworkUrl": "https://i.discogs.com/qX4ODgOuUpSUPHD5PpikwlILuNcpKcYJXWD3zHYGlDM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDcx/MzY1LTE3MTIxNzE1/OTgtOTI1OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "Dance Mania: Hardcore Traxx 1986-1997",
+   "year": 2014,
+   "country": "us",
+   "blurb": "Le radici ghetto house del juke: l'etichetta madre documentata",
+   "startHere": false,
+   "id": "aavv-dance-mania-hardcore-traxx-1986-1997"
+  }
+ ]
 }

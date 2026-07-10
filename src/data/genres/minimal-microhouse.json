@@ -1,307 +1,223 @@
 {
-  "id": "minimal-microhouse",
-  "title": "Minimal & Microhouse",
-  "family": "electronic",
-  "palette": {
-    "bg": "#fef9e7",
-    "accent": "#f39c12",
-    "fg": "#1a1a1a"
+ "id": "minimal-microhouse",
+ "title": "Minimal & Microhouse",
+ "family": "electronic",
+ "palette": {
+  "bg": "#fef9e7",
+  "accent": "#f39c12",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Minimal & Microhouse: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Robert Hood",
+   "title": "Minimal Nation",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Il manifesto del minimalismo techno: funk ridotto all'osso, tutto necessario",
+   "startHere": true,
+   "id": "robert-hood-minimal-nation",
+   "artworkUrl": "https://i.discogs.com/4LFnA2YxKMzvfGDNHAVzQigIDECG1uctYegrcZC-yjc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODYt/MTE1NjMzMjg5NS5q/cGVn.jpeg"
   },
-  "intro": "Minimal & Microhouse: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Robert Hood",
-      "title": "Minimal Nation",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Il manifesto del minimalismo techno: funk ridotto all'osso, tutto necessario",
-      "startHere": true,
-      "id": "robert-hood-minimal-nation",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/4LFnA2YxKMzvfGDNHAVzQigIDECG1uctYegrcZC-yjc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODYt/MTE1NjMzMjg5NS5q/cGVn.jpeg"
-    },
-    {
-      "artist": "Plastikman",
-      "title": "Consumed",
-      "year": 1998,
-      "country": "ca",
-      "blurb": "Il vuoto come materia: Hawtin scolpisce il silenzio, minimal definitiva",
-      "startHere": true,
-      "id": "plastikman-consumed",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/7bmjBvkTQXMq-6KAIKTOYlxUGzhho1bxJ4FJlEp5iPI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzY3/LTE1NDQwNTM3OTkt/NTE5Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Ricardo Villalobos",
-      "title": "Alcachofa",
-      "year": 2003,
-      "country": "cl",
-      "blurb": "Microhouse come allucinazione: groove infiniti e dettagli subliminali",
-      "startHere": true,
-      "id": "ricardo-villalobos-alcachofa",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/kdbX4KoSmyhQJZz-SGSo8QKpabY8WNfnNnyjH2u57Ns/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzI2/Mi0xNDEzNDc3Nzc3/LTkxODAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Matthew Herbert",
-      "title": "Bodily Functions",
-      "year": 2001,
-      "country": "gb",
-      "blurb": "House da corpi e oggetti campionati: jazz, intimità e politica del suono",
-      "startHere": true,
-      "id": "matthew-herbert-bodily-functions",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/VnoGtqyn16eYW1bTC3D-KQCxzRoH82a33-o3_JLrsx8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODc5/NTk0LTE2MjkxMTgz/NDEtODY1NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Isolée",
-      "title": "We Are Monster",
-      "year": 2005,
-      "country": "de",
-      "blurb": "Microhouse in technicolor: melodia obliqua e groove morbidissimo",
-      "startHere": false,
-      "id": "isolee-we-are-monster",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/PI2Hy0mdmTrAo-VhMgfIBaczkMzPNZ_VvFbJyK1R_hE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NzI3/MC0xMTE3ODE3MzAx/LmpwZw.jpeg"
-    },
-    {
-      "artist": "Jan Jelinek",
-      "title": "Loop-Finding-Jazz-Records",
-      "year": 2001,
-      "country": "de",
-      "blurb": "Vinili jazz ridotti a pulviscolo: glitch-house da ascolto notturno",
-      "startHere": false,
-      "id": "jan-jelinek-loop-finding-jazz-records",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/mRpkQjXq-rrCkuOgjzbOaWCQtjNzUVbR6fejTCn6aqM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTY1/NDg4LTE0OTI3NTI4/MDQtNjQ0OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Luomo",
-      "title": "Vocalcity",
-      "year": 2000,
-      "country": "fi",
-      "blurb": "Vocal house dilatata in tracce fiume: sensualità microscopica",
-      "startHere": false,
-      "id": "luomo-vocalcity",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/1jhitc95I1u2m7nTm67dVp3L7tMQUMraFls7DiArnV4/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODU0/LTExNTUwMjI2OTgu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Monolake",
-      "title": "Hongkong",
-      "year": 1997,
-      "country": "de",
-      "blurb": "Dub techno urbanistica: field recording e precisione berlinese",
-      "startHere": false,
-      "id": "monolake-hongkong",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/KzZyDnxt6AgBR9l6niH0-3KycEu6ywTfZe_GwVAc-3o/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1Mi0x/Njk2NzkxMzU5LTU5/OTQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Akufen",
-      "title": "My Way",
-      "year": 2002,
-      "country": "ca",
-      "blurb": "Microcampionamento radiofonico: house cubista, firma inconfondibile",
-      "startHere": false,
-      "id": "akufen-my-way",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/4gtAgKPMrjVcG7Wa1xJSY2qhUJtavGCwJgMf5NXK5P8/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzU5/LTEyOTE1ODIxMzYu/anBlZw.jpeg"
-    },
-    {
-      "artist": "The Field",
-      "title": "From Here We Go Sublime",
-      "year": 2007,
-      "country": "se",
-      "blurb": "Loop shoegaze in cassa dritta: l'estasi per accumulo di Kompakt",
-      "startHere": false,
-      "id": "the-field-from-here-we-go-sublime",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/VorGbR3-A-UkXIsplIl25b7FIntRzY-yjrGNJ6JnCc4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MDgz/MjMtMTM5NzkwOTAx/Ni0xNzc5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pantha du Prince",
-      "title": "This Bliss",
-      "year": 2007,
-      "country": "de",
-      "blurb": "Campane e malinconia boschiva: minimal romantica di rara grazia",
-      "startHere": false,
-      "id": "pantha-du-prince-this-bliss",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/CQ0xWcK_A2rlQPwivLnXcdkVze0FzxZdg9HbR4R0HdA/rs:fit/g:sm/q:90/h:340/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTU1/OS0xMTcwNjYzMTg2/LmdpZg.jpeg"
-    },
-    {
-      "artist": "Ricardo Villalobos",
-      "title": "Thé au Harem d'Archimède",
-      "year": 2004,
-      "country": "cl",
-      "blurb": "Percussività latina disciolta nel minimalismo: Perlon al vertice",
-      "startHere": false,
-      "id": "ricardo-villalobos-the-au-harem-d-archimede",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/nvlW5G0M7jSA8j5E1-IYqfWpEANh84m3cLP9SKAAov8/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjA0/NS0xMjI5NzE2ODg1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Isolée",
-      "title": "Rest",
-      "year": 2000,
-      "country": "de",
-      "blurb": "Beau Mot Plage e dintorni: il debutto che apre la via microhouse",
-      "startHere": false,
-      "id": "isolee-rest",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/5TOcbTreEvIQPP_zsu2dwuxJhOBcucVCTevZ0hNbKxc/rs:fit/g:sm/q:90/h:268/w:268/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxODQw/LTAwMS5qcGc.jpeg"
-    },
-    {
-      "artist": "Vladislav Delay",
-      "title": "Multila",
-      "year": 2000,
-      "country": "fi",
-      "blurb": "Dub disciolto nel click: nebbia finlandese, culto Chain Reaction",
-      "startHere": false,
-      "id": "vladislav-delay-multila",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/94At5h8iwrINPJnxtUDGiYYRnadRiSQwtfzGFyG-3ms/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNS0x/MjkyMDcxOTUzLmpw/ZWc.jpeg"
-    },
-    {
-      "artist": "Studio 1",
-      "title": "Studio 1",
-      "year": 1997,
-      "country": "de",
-      "blurb": "Voigt in serie cromatica: tracce senza titolo, riduzione assoluta",
-      "startHere": false,
-      "id": "studio-1-studio-1",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/4C2J0Ib5rVgdE_w5MRaQy9k8woj6rLu_Hi8LMLnpNio/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MDEt/MTU1NzQ4MDYxMi05/NzczLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pole",
-      "title": "1",
-      "year": 1998,
-      "country": "de",
-      "blurb": "Il crepitio di un filtro rotto come lingua: dub digitale berlinese",
-      "startHere": false,
-      "id": "pole-1",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/WQt-UNoBglEYQP0IPQzX-hB7fPzwQcpOKKVGGXGIIzs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODU2/ODU3LTE1OTkwNjYx/NzgtNjU2MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Farben",
-      "title": "Textstar",
-      "year": 2002,
-      "country": "de",
-      "blurb": "Jelinek in versione house: click funk con cuore soul",
-      "startHere": false,
-      "id": "farben-textstar",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/_NpVyb7Rv37CQ4868yNm5kz81xbuRDmxheXuhOJbuKg/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjMy/LTExNzAyNjM5MjUu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Michael Mayer",
-      "title": "Immer",
-      "year": 2002,
-      "country": "de",
-      "blurb": "Il DJ mix come romanzo: l'estetica Kompakt spiegata in un'ora",
-      "startHere": false,
-      "id": "michael-mayer-immer",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/LyWomfxw4VBfwnsuHaOEAB2d-05PwFDWxfVYkzV3-dw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjQ2/LTEyNzAwNzYzNzcu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Ellen Allien & Apparat",
-      "title": "Orchestra of Bubbles",
-      "year": 2006,
-      "country": "de",
-      "blurb": "Berlino melodica: IDM e techno da club in equilibrio perfetto",
-      "startHere": false,
-      "id": "ellen-allien-apparat-orchestra-of-bubbles",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/SL3lHz9mSfCWPV1Lf-YGUicuMJJ47BFhy0ZoZfbq71Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NjIw/MC0xNjY1NDM4NjE0/LTY5NzYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Ada",
-      "title": "Blondie",
-      "year": 2004,
-      "country": "de",
-      "blurb": "Microhouse in formato canzone: dolcezza obliqua da Colonia",
-      "startHere": false,
-      "id": "ada-blondie",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/pPiO2QBKZMICf-Dvj2-e4o7CdP3w119D9AIaLnj0kEs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzQz/Ni0xMTU5OTA4MzE1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Dettinger",
-      "title": "Intershop",
-      "year": 1999,
-      "country": "de",
-      "blurb": "Ambient techno granulosa: il segreto meglio custodito di Kompakt",
-      "startHere": false,
-      "id": "dettinger-intershop",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/6kXWivUeN-k7EbmLJ7o71lcEhNQ71udZ_hadbG95MVY/rs:fit/g:sm/q:90/h:624/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTc3/MjItMTQyOTU0NTAw/NC0zNzM0LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Plastikman",
+   "title": "Consumed",
+   "year": 1998,
+   "country": "ca",
+   "blurb": "Il vuoto come materia: Hawtin scolpisce il silenzio, minimal definitiva",
+   "startHere": true,
+   "id": "plastikman-consumed",
+   "artworkUrl": "https://i.discogs.com/7bmjBvkTQXMq-6KAIKTOYlxUGzhho1bxJ4FJlEp5iPI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzY3/LTE1NDQwNTM3OTkt/NTE5Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ricardo Villalobos",
+   "title": "Alcachofa",
+   "year": 2003,
+   "country": "cl",
+   "blurb": "Microhouse come allucinazione: groove infiniti e dettagli subliminali",
+   "startHere": true,
+   "id": "ricardo-villalobos-alcachofa",
+   "artworkUrl": "https://i.discogs.com/kdbX4KoSmyhQJZz-SGSo8QKpabY8WNfnNnyjH2u57Ns/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzI2/Mi0xNDEzNDc3Nzc3/LTkxODAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Matthew Herbert",
+   "title": "Bodily Functions",
+   "year": 2001,
+   "country": "gb",
+   "blurb": "House da corpi e oggetti campionati: jazz, intimità e politica del suono",
+   "startHere": true,
+   "id": "matthew-herbert-bodily-functions",
+   "artworkUrl": "https://i.discogs.com/VnoGtqyn16eYW1bTC3D-KQCxzRoH82a33-o3_JLrsx8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODc5/NTk0LTE2MjkxMTgz/NDEtODY1NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Isolée",
+   "title": "We Are Monster",
+   "year": 2005,
+   "country": "de",
+   "blurb": "Microhouse in technicolor: melodia obliqua e groove morbidissimo",
+   "startHere": false,
+   "id": "isolee-we-are-monster",
+   "artworkUrl": "https://i.discogs.com/PI2Hy0mdmTrAo-VhMgfIBaczkMzPNZ_VvFbJyK1R_hE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NzI3/MC0xMTE3ODE3MzAx/LmpwZw.jpeg"
+  },
+  {
+   "artist": "Jan Jelinek",
+   "title": "Loop-Finding-Jazz-Records",
+   "year": 2001,
+   "country": "de",
+   "blurb": "Vinili jazz ridotti a pulviscolo: glitch-house da ascolto notturno",
+   "startHere": false,
+   "id": "jan-jelinek-loop-finding-jazz-records",
+   "artworkUrl": "https://i.discogs.com/mRpkQjXq-rrCkuOgjzbOaWCQtjNzUVbR6fejTCn6aqM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTY1/NDg4LTE0OTI3NTI4/MDQtNjQ0OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Luomo",
+   "title": "Vocalcity",
+   "year": 2000,
+   "country": "fi",
+   "blurb": "Vocal house dilatata in tracce fiume: sensualità microscopica",
+   "startHere": false,
+   "id": "luomo-vocalcity",
+   "artworkUrl": "https://i.discogs.com/1jhitc95I1u2m7nTm67dVp3L7tMQUMraFls7DiArnV4/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODU0/LTExNTUwMjI2OTgu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Monolake",
+   "title": "Hongkong",
+   "year": 1997,
+   "country": "de",
+   "blurb": "Dub techno urbanistica: field recording e precisione berlinese",
+   "startHere": false,
+   "id": "monolake-hongkong",
+   "artworkUrl": "https://i.discogs.com/KzZyDnxt6AgBR9l6niH0-3KycEu6ywTfZe_GwVAc-3o/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1Mi0x/Njk2NzkxMzU5LTU5/OTQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Akufen",
+   "title": "My Way",
+   "year": 2002,
+   "country": "ca",
+   "blurb": "Microcampionamento radiofonico: house cubista, firma inconfondibile",
+   "startHere": false,
+   "id": "akufen-my-way",
+   "artworkUrl": "https://i.discogs.com/4gtAgKPMrjVcG7Wa1xJSY2qhUJtavGCwJgMf5NXK5P8/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzU5/LTEyOTE1ODIxMzYu/anBlZw.jpeg"
+  },
+  {
+   "artist": "The Field",
+   "title": "From Here We Go Sublime",
+   "year": 2007,
+   "country": "se",
+   "blurb": "Loop shoegaze in cassa dritta: l'estasi per accumulo di Kompakt",
+   "startHere": false,
+   "id": "the-field-from-here-we-go-sublime",
+   "artworkUrl": "https://i.discogs.com/VorGbR3-A-UkXIsplIl25b7FIntRzY-yjrGNJ6JnCc4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MDgz/MjMtMTM5NzkwOTAx/Ni0xNzc5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pantha du Prince",
+   "title": "This Bliss",
+   "year": 2007,
+   "country": "de",
+   "blurb": "Campane e malinconia boschiva: minimal romantica di rara grazia",
+   "startHere": false,
+   "id": "pantha-du-prince-this-bliss",
+   "artworkUrl": "https://i.discogs.com/CQ0xWcK_A2rlQPwivLnXcdkVze0FzxZdg9HbR4R0HdA/rs:fit/g:sm/q:90/h:340/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTU1/OS0xMTcwNjYzMTg2/LmdpZg.jpeg"
+  },
+  {
+   "artist": "Ricardo Villalobos",
+   "title": "Thé au Harem d'Archimède",
+   "year": 2004,
+   "country": "cl",
+   "blurb": "Percussività latina disciolta nel minimalismo: Perlon al vertice",
+   "startHere": false,
+   "id": "ricardo-villalobos-the-au-harem-d-archimede",
+   "artworkUrl": "https://i.discogs.com/nvlW5G0M7jSA8j5E1-IYqfWpEANh84m3cLP9SKAAov8/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjA0/NS0xMjI5NzE2ODg1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Isolée",
+   "title": "Rest",
+   "year": 2000,
+   "country": "de",
+   "blurb": "Beau Mot Plage e dintorni: il debutto che apre la via microhouse",
+   "startHere": false,
+   "id": "isolee-rest",
+   "artworkUrl": "https://i.discogs.com/5TOcbTreEvIQPP_zsu2dwuxJhOBcucVCTevZ0hNbKxc/rs:fit/g:sm/q:90/h:268/w:268/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxODQw/LTAwMS5qcGc.jpeg"
+  },
+  {
+   "artist": "Vladislav Delay",
+   "title": "Multila",
+   "year": 2000,
+   "country": "fi",
+   "blurb": "Dub disciolto nel click: nebbia finlandese, culto Chain Reaction",
+   "startHere": false,
+   "id": "vladislav-delay-multila",
+   "artworkUrl": "https://i.discogs.com/94At5h8iwrINPJnxtUDGiYYRnadRiSQwtfzGFyG-3ms/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNS0x/MjkyMDcxOTUzLmpw/ZWc.jpeg"
+  },
+  {
+   "artist": "Studio 1",
+   "title": "Studio 1",
+   "year": 1997,
+   "country": "de",
+   "blurb": "Voigt in serie cromatica: tracce senza titolo, riduzione assoluta",
+   "startHere": false,
+   "id": "studio-1-studio-1",
+   "artworkUrl": "https://i.discogs.com/4C2J0Ib5rVgdE_w5MRaQy9k8woj6rLu_Hi8LMLnpNio/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MDEt/MTU1NzQ4MDYxMi05/NzczLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pole",
+   "title": "1",
+   "year": 1998,
+   "country": "de",
+   "blurb": "Il crepitio di un filtro rotto come lingua: dub digitale berlinese",
+   "startHere": false,
+   "id": "pole-1",
+   "artworkUrl": "https://i.discogs.com/WQt-UNoBglEYQP0IPQzX-hB7fPzwQcpOKKVGGXGIIzs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODU2/ODU3LTE1OTkwNjYx/NzgtNjU2MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Farben",
+   "title": "Textstar",
+   "year": 2002,
+   "country": "de",
+   "blurb": "Jelinek in versione house: click funk con cuore soul",
+   "startHere": false,
+   "id": "farben-textstar",
+   "artworkUrl": "https://i.discogs.com/_NpVyb7Rv37CQ4868yNm5kz81xbuRDmxheXuhOJbuKg/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjMy/LTExNzAyNjM5MjUu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Michael Mayer",
+   "title": "Immer",
+   "year": 2002,
+   "country": "de",
+   "blurb": "Il DJ mix come romanzo: l'estetica Kompakt spiegata in un'ora",
+   "startHere": false,
+   "id": "michael-mayer-immer",
+   "artworkUrl": "https://i.discogs.com/LyWomfxw4VBfwnsuHaOEAB2d-05PwFDWxfVYkzV3-dw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjQ2/LTEyNzAwNzYzNzcu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Ellen Allien & Apparat",
+   "title": "Orchestra of Bubbles",
+   "year": 2006,
+   "country": "de",
+   "blurb": "Berlino melodica: IDM e techno da club in equilibrio perfetto",
+   "startHere": false,
+   "id": "ellen-allien-apparat-orchestra-of-bubbles",
+   "artworkUrl": "https://i.discogs.com/SL3lHz9mSfCWPV1Lf-YGUicuMJJ47BFhy0ZoZfbq71Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NjIw/MC0xNjY1NDM4NjE0/LTY5NzYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Ada",
+   "title": "Blondie",
+   "year": 2004,
+   "country": "de",
+   "blurb": "Microhouse in formato canzone: dolcezza obliqua da Colonia",
+   "startHere": false,
+   "id": "ada-blondie",
+   "artworkUrl": "https://i.discogs.com/pPiO2QBKZMICf-Dvj2-e4o7CdP3w119D9AIaLnj0kEs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzQz/Ni0xMTU5OTA4MzE1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dettinger",
+   "title": "Intershop",
+   "year": 1999,
+   "country": "de",
+   "blurb": "Ambient techno granulosa: il segreto meglio custodito di Kompakt",
+   "startHere": false,
+   "id": "dettinger-intershop",
+   "artworkUrl": "https://i.discogs.com/6kXWivUeN-k7EbmLJ7o71lcEhNQ71udZ_hadbG95MVY/rs:fit/g:sm/q:90/h:624/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTc3/MjItMTQyOTU0NTAw/NC0zNzM0LmpwZWc.jpeg"
+  }
+ ]
 }

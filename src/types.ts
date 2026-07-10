@@ -33,9 +33,9 @@ export interface Album {
   /** curatorial note transcribed (and lightly edited) from the source chart */
   blurb: string;
   startHere?: boolean;
-  /** position in the original chart, seeds the force layout */
-  grid: { col: number; row: number };
-  /** filled in by scripts/enrich-itunes.mjs */
+  /** 1-based step on the room's listening path, when curated */
+  path?: number;
+  /** resolved at build time by the enrichment scripts */
   appleMusicUrl?: string;
   artworkUrl?: string;
 }
@@ -49,6 +49,8 @@ export interface GenreMap {
   palette: Palette;
   /** 2–3 sentence museum wall-text for the room entrance */
   intro: string;
+  /** longer historical panel, revealed by "Read more" */
+  history?: string;
   albums: Album[];
 }
 

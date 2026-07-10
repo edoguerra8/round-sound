@@ -1,307 +1,223 @@
 {
-  "id": "gothic-symphonic-metal",
-  "title": "Gothic & Symphonic Metal",
-  "family": "metal",
-  "palette": {
-    "bg": "#f5eef8",
-    "accent": "#9b59b6",
-    "fg": "#1a1a1a"
+ "id": "gothic-symphonic-metal",
+ "title": "Gothic & Symphonic Metal",
+ "family": "metal",
+ "palette": {
+  "bg": "#f5eef8",
+  "accent": "#9b59b6",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Gothic & Symphonic Metal: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Type O Negative",
+   "title": "Bloody Kisses",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Ironia funebre e romanticismo doom: il gothic americano definitivo",
+   "startHere": true,
+   "id": "type-o-negative-bloody-kisses",
+   "artworkUrl": "https://i.discogs.com/b9gQAIcwHc4ti0nqY87ac0niid-7nGFfn1yLVO3RW-Q/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjQ0/MTY5LTE3MTE3MzQ4/MTktNzk3Ni5qcGVn.jpeg"
   },
-  "intro": "Gothic & Symphonic Metal: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Type O Negative",
-      "title": "Bloody Kisses",
-      "year": 1993,
-      "country": "us",
-      "blurb": "Ironia funebre e romanticismo doom: il gothic americano definitivo",
-      "startHere": true,
-      "id": "type-o-negative-bloody-kisses",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/b9gQAIcwHc4ti0nqY87ac0niid-7nGFfn1yLVO3RW-Q/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjQ0/MTY5LTE3MTE3MzQ4/MTktNzk3Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Nightwish",
-      "title": "Oceanborn",
-      "year": 1998,
-      "country": "fi",
-      "blurb": "Il symphonic power con Tarja: virtuosismo e melodia cristallina",
-      "startHere": true,
-      "id": "nightwish-oceanborn",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Qd1HYFy1gjiHtODefs5JO32pwGJkMjHfaqHabNhtWOU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTY3/NTctMTQ0MzM0NzIz/Ni05OTQ3Lm1wbw.jpeg"
-    },
-    {
-      "artist": "Paradise Lost",
-      "title": "Draconian Times",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Il gothic metal in forma canzone: la loro vetta melodica",
-      "startHere": true,
-      "id": "paradise-lost-draconian-times",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/XGy4gzZaCdFLpfwLvudg3csaRmiZSZmBHLRvPUJRmSI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTIz/NC0xMTU3MTYyMzU5/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Type O Negative",
-      "title": "October Rust",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Lussureggiante e autunnale: il lato più seducente di Steele",
-      "startHere": true,
-      "id": "type-o-negative-october-rust",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/8noSgJz_5AifjRNLKXsEfoqEZA5cuCMmEynCdlUH9iE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzYy/OC0xNDE3NzM3Mjgy/LTcwODIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Tiamat",
-      "title": "Wildhoney",
-      "year": 1994,
-      "country": "se",
-      "blurb": "Dal death alla psichedelia gotica: un ponte inatteso e perfetto",
-      "startHere": false,
-      "id": "tiamat-wildhoney",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/VlA6TgL91S5glUC9l3p8-HcBmTASioqcR0ZaqRi_-tE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/MC0xMTA0NjA4NzQ4/LmpwZw.jpeg"
-    },
-    {
-      "artist": "The Gathering",
-      "title": "Mandylion",
-      "year": 1995,
-      "country": "xx",
-      "blurb": "La voce di Anneke ridefinisce il gothic: etereo e potente",
-      "startHere": false,
-      "id": "the-gathering-mandylion",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/9XtsDtvyBc_Cbci3E1QsWZmF-Lveis4xXXznbcaoLec/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTMy/Ny0xMzk4NjExMDkx/LTYyMjQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Cradle of Filth",
-      "title": "Dusk... and Her Embrace",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Vampirismo sinfonico: il black gotico che sfonda nel mainstream",
-      "startHere": false,
-      "id": "cradle-of-filth-dusk-and-her-embrace",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Xp4elMLgTQQ1o4zQ_z32WKoxiL20t7mdOXTKxfeuPyk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzk3/NC0xNjIwMDQ4OTg0/LTgyMzcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Therion",
-      "title": "Theli",
-      "year": 1996,
-      "country": "se",
-      "blurb": "Cori e orchestra al centro: il symphonic metal come opera",
-      "startHere": false,
-      "id": "therion-theli",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ry8pWfP0MuGNiwlpbPocjxGWVGc3qjON8kvwXaqqL2I/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTIz/NS0xMTg2MjUwMTgy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Nightwish",
-      "title": "Once",
-      "year": 2004,
-      "country": "fi",
-      "blurb": "Orchestra vera e Nemo: il salto mainstream mondiale",
-      "startHere": false,
-      "id": "nightwish-once",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/N6beO1sECo_Nz3XQtuNu3QbRVOcMrGe29L0jiRNpixU/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODc2/Ny0xMzU1NDA5NTk0/LTUwOTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Paradise Lost",
-      "title": "Icon",
-      "year": 1993,
-      "country": "gb",
-      "blurb": "Il passaggio dal death-doom al gothic maturo: riff e malinconia",
-      "startHere": false,
-      "id": "paradise-lost-icon",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/VGi9k34mvPkzCMpd-U84RijQVKIcjpEQE1RoWKKMaY8/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NTkz/NC0xMzI0MDY5OTM0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Moonspell",
-      "title": "Wolfheart",
-      "year": 1995,
-      "country": "pt",
-      "blurb": "Gothic lusitano: licantropia e folklore mediterraneo",
-      "startHere": false,
-      "id": "moonspell-wolfheart",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/oFHljUrQWZPXWHBiZ7-Do1lifY7Nt_LG2FCA1pSgtr4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MzMy/NS0xMzgxNzg5MTQw/LTE1OTIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Theatre of Tragedy",
-      "title": "Velvet Darkness They Fear",
-      "year": 1996,
-      "country": "no",
-      "blurb": "La formula bella e bestia codificata: soprano e growl a contrasto",
-      "startHere": false,
-      "id": "theatre-of-tragedy-velvet-darkness-they-fear",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/KvofjprvJEKbaieBh59N6ShFDFPVRjbGhjhFtYnbDeI/rs:fit/g:sm/q:90/h:414/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzUy/NTctMTE5MDgyMTk1/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Theatre of Tragedy",
-      "title": "Aégis",
-      "year": 1998,
-      "country": "no",
-      "blurb": "Raffinatezza decadente: il gothic senza growl più elegante",
-      "startHere": false,
-      "id": "theatre-of-tragedy-aegis",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/d6xnMmh3ft1Qi9fU69TVfa_LD1AOiMOMzj5sxXyu2co/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzc3/OTItMTU1ODU1MjY0/My02MTIyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Cradle of Filth",
-      "title": "Cruelty and the Beast",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Concept sulla contessa Báthory: barocco e ferocia",
-      "startHere": false,
-      "id": "cradle-of-filth-cruelty-and-the-beast",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/C-UZUs5bddkfo0iLiec6YIZZDAs2xpn9wmtMpL_urUY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM4/MS0xNTU1Njc2NTk3/LTQ2OTMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Dimmu Borgir",
-      "title": "Enthrone Darkness Triumphant",
-      "year": 1997,
-      "country": "no",
-      "blurb": "Il black sinfonico in alta definizione: porta d'accesso per molti",
-      "startHere": false,
-      "id": "dimmu-borgir-enthrone-darkness-triumphant",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/lMv8p4ZznJTmNRdOP9f5-rJxgcZYACWlA2rWsSVpCiU/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTkx/Mi0xMjkwODQwMjkw/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tristania",
-      "title": "Beyond the Veil",
-      "year": 1999,
-      "country": "no",
-      "blurb": "Gothic sinfonico a tre voci: densità e dramma",
-      "startHere": false,
-      "id": "tristania-beyond-the-veil",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/UIcCzw80r0f2I-Q4MET1Ht1bHRxPgESWFTOTG96LDLc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDMy/NS0xNTIwMDYxNjAy/LTE5OTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Nightwish",
-      "title": "Wishmaster",
-      "year": 2000,
-      "country": "fi",
-      "blurb": "La formula perfezionata: inni sinfonici da arena",
-      "startHere": false,
-      "id": "nightwish-wishmaster",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/8uM2S9c8BP1P_9HND4mSQ3xNU-nHsOnAwBAmeaAatdk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NjQ2/NDItMTQ0MjAwNjE2/NC0xNTE2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Within Temptation",
-      "title": "Mother Earth",
-      "year": 2000,
-      "country": "xx",
-      "blurb": "Il gothic sinfonico olandese: epica accessibile",
-      "startHere": false,
-      "id": "within-temptation-mother-earth",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/KEffIKz0MBpF31KB9P8gKhbbwX7NlBomIRYSYNGzhkw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTk1/Ny0xNDU3NDA4MTA5/LTg3NDMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Lacuna Coil",
-      "title": "Comalies",
-      "year": 2002,
-      "country": "it",
-      "blurb": "Il gothic italiano che conquista l'America: doppia voce e groove",
-      "startHere": false,
-      "id": "lacuna-coil-comalies",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/kBCk_iq-bH1Edv79LtmBmgJPJ04zevVTuwwuNgLb3R8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDQ5/NS0xMjAyNDA0NzU3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sirenia",
-      "title": "At Sixes and Sevens",
-      "year": 2002,
-      "country": "no",
-      "blurb": "La costola dei Tristania: gotico sinfonico di scuola norvegese",
-      "startHere": false,
-      "id": "sirenia-at-sixes-and-sevens",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Z2ysEhtDjjXrHqcR54s02uJ1kPBRn0CJuJkpSXZykxQ/rs:fit/g:sm/q:90/h:461/w:528/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjMx/NDUtMTI3MDc2ODA4/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Epica",
-      "title": "Design Your Universe",
-      "year": 2009,
-      "country": "xx",
-      "blurb": "Symphonic death-prog: la summa della band di Simone Simons",
-      "startHere": false,
-      "id": "epica-design-your-universe",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/3gxEw2wq34pg1-iX0--oTjElCBqN4-t-V75Vpk2VKdc/rs:fit/g:sm/q:90/h:652/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Njgy/NjctMTUzNDA1NjIz/OS0xNDM0LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Nightwish",
+   "title": "Oceanborn",
+   "year": 1998,
+   "country": "fi",
+   "blurb": "Il symphonic power con Tarja: virtuosismo e melodia cristallina",
+   "startHere": true,
+   "id": "nightwish-oceanborn",
+   "artworkUrl": "https://i.discogs.com/Qd1HYFy1gjiHtODefs5JO32pwGJkMjHfaqHabNhtWOU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTY3/NTctMTQ0MzM0NzIz/Ni05OTQ3Lm1wbw.jpeg"
+  },
+  {
+   "artist": "Paradise Lost",
+   "title": "Draconian Times",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Il gothic metal in forma canzone: la loro vetta melodica",
+   "startHere": true,
+   "id": "paradise-lost-draconian-times",
+   "artworkUrl": "https://i.discogs.com/XGy4gzZaCdFLpfwLvudg3csaRmiZSZmBHLRvPUJRmSI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTIz/NC0xMTU3MTYyMzU5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Type O Negative",
+   "title": "October Rust",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Lussureggiante e autunnale: il lato più seducente di Steele",
+   "startHere": true,
+   "id": "type-o-negative-october-rust",
+   "artworkUrl": "https://i.discogs.com/8noSgJz_5AifjRNLKXsEfoqEZA5cuCMmEynCdlUH9iE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzYy/OC0xNDE3NzM3Mjgy/LTcwODIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Tiamat",
+   "title": "Wildhoney",
+   "year": 1994,
+   "country": "se",
+   "blurb": "Dal death alla psichedelia gotica: un ponte inatteso e perfetto",
+   "startHere": false,
+   "id": "tiamat-wildhoney",
+   "artworkUrl": "https://i.discogs.com/VlA6TgL91S5glUC9l3p8-HcBmTASioqcR0ZaqRi_-tE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/MC0xMTA0NjA4NzQ4/LmpwZw.jpeg"
+  },
+  {
+   "artist": "The Gathering",
+   "title": "Mandylion",
+   "year": 1995,
+   "country": "xx",
+   "blurb": "La voce di Anneke ridefinisce il gothic: etereo e potente",
+   "startHere": false,
+   "id": "the-gathering-mandylion",
+   "artworkUrl": "https://i.discogs.com/9XtsDtvyBc_Cbci3E1QsWZmF-Lveis4xXXznbcaoLec/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTMy/Ny0xMzk4NjExMDkx/LTYyMjQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Cradle of Filth",
+   "title": "Dusk... and Her Embrace",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Vampirismo sinfonico: il black gotico che sfonda nel mainstream",
+   "startHere": false,
+   "id": "cradle-of-filth-dusk-and-her-embrace",
+   "artworkUrl": "https://i.discogs.com/Xp4elMLgTQQ1o4zQ_z32WKoxiL20t7mdOXTKxfeuPyk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzk3/NC0xNjIwMDQ4OTg0/LTgyMzcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Therion",
+   "title": "Theli",
+   "year": 1996,
+   "country": "se",
+   "blurb": "Cori e orchestra al centro: il symphonic metal come opera",
+   "startHere": false,
+   "id": "therion-theli",
+   "artworkUrl": "https://i.discogs.com/ry8pWfP0MuGNiwlpbPocjxGWVGc3qjON8kvwXaqqL2I/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTIz/NS0xMTg2MjUwMTgy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Nightwish",
+   "title": "Once",
+   "year": 2004,
+   "country": "fi",
+   "blurb": "Orchestra vera e Nemo: il salto mainstream mondiale",
+   "startHere": false,
+   "id": "nightwish-once",
+   "artworkUrl": "https://i.discogs.com/N6beO1sECo_Nz3XQtuNu3QbRVOcMrGe29L0jiRNpixU/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODc2/Ny0xMzU1NDA5NTk0/LTUwOTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Paradise Lost",
+   "title": "Icon",
+   "year": 1993,
+   "country": "gb",
+   "blurb": "Il passaggio dal death-doom al gothic maturo: riff e malinconia",
+   "startHere": false,
+   "id": "paradise-lost-icon",
+   "artworkUrl": "https://i.discogs.com/VGi9k34mvPkzCMpd-U84RijQVKIcjpEQE1RoWKKMaY8/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NTkz/NC0xMzI0MDY5OTM0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Moonspell",
+   "title": "Wolfheart",
+   "year": 1995,
+   "country": "pt",
+   "blurb": "Gothic lusitano: licantropia e folklore mediterraneo",
+   "startHere": false,
+   "id": "moonspell-wolfheart",
+   "artworkUrl": "https://i.discogs.com/oFHljUrQWZPXWHBiZ7-Do1lifY7Nt_LG2FCA1pSgtr4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MzMy/NS0xMzgxNzg5MTQw/LTE1OTIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Theatre of Tragedy",
+   "title": "Velvet Darkness They Fear",
+   "year": 1996,
+   "country": "no",
+   "blurb": "La formula bella e bestia codificata: soprano e growl a contrasto",
+   "startHere": false,
+   "id": "theatre-of-tragedy-velvet-darkness-they-fear",
+   "artworkUrl": "https://i.discogs.com/KvofjprvJEKbaieBh59N6ShFDFPVRjbGhjhFtYnbDeI/rs:fit/g:sm/q:90/h:414/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzUy/NTctMTE5MDgyMTk1/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Theatre of Tragedy",
+   "title": "Aégis",
+   "year": 1998,
+   "country": "no",
+   "blurb": "Raffinatezza decadente: il gothic senza growl più elegante",
+   "startHere": false,
+   "id": "theatre-of-tragedy-aegis",
+   "artworkUrl": "https://i.discogs.com/d6xnMmh3ft1Qi9fU69TVfa_LD1AOiMOMzj5sxXyu2co/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzc3/OTItMTU1ODU1MjY0/My02MTIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Cradle of Filth",
+   "title": "Cruelty and the Beast",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Concept sulla contessa Báthory: barocco e ferocia",
+   "startHere": false,
+   "id": "cradle-of-filth-cruelty-and-the-beast",
+   "artworkUrl": "https://i.discogs.com/C-UZUs5bddkfo0iLiec6YIZZDAs2xpn9wmtMpL_urUY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM4/MS0xNTU1Njc2NTk3/LTQ2OTMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Dimmu Borgir",
+   "title": "Enthrone Darkness Triumphant",
+   "year": 1997,
+   "country": "no",
+   "blurb": "Il black sinfonico in alta definizione: porta d'accesso per molti",
+   "startHere": false,
+   "id": "dimmu-borgir-enthrone-darkness-triumphant",
+   "artworkUrl": "https://i.discogs.com/lMv8p4ZznJTmNRdOP9f5-rJxgcZYACWlA2rWsSVpCiU/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTkx/Mi0xMjkwODQwMjkw/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tristania",
+   "title": "Beyond the Veil",
+   "year": 1999,
+   "country": "no",
+   "blurb": "Gothic sinfonico a tre voci: densità e dramma",
+   "startHere": false,
+   "id": "tristania-beyond-the-veil",
+   "artworkUrl": "https://i.discogs.com/UIcCzw80r0f2I-Q4MET1Ht1bHRxPgESWFTOTG96LDLc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDMy/NS0xNTIwMDYxNjAy/LTE5OTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Nightwish",
+   "title": "Wishmaster",
+   "year": 2000,
+   "country": "fi",
+   "blurb": "La formula perfezionata: inni sinfonici da arena",
+   "startHere": false,
+   "id": "nightwish-wishmaster",
+   "artworkUrl": "https://i.discogs.com/8uM2S9c8BP1P_9HND4mSQ3xNU-nHsOnAwBAmeaAatdk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NjQ2/NDItMTQ0MjAwNjE2/NC0xNTE2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Within Temptation",
+   "title": "Mother Earth",
+   "year": 2000,
+   "country": "xx",
+   "blurb": "Il gothic sinfonico olandese: epica accessibile",
+   "startHere": false,
+   "id": "within-temptation-mother-earth",
+   "artworkUrl": "https://i.discogs.com/KEffIKz0MBpF31KB9P8gKhbbwX7NlBomIRYSYNGzhkw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTk1/Ny0xNDU3NDA4MTA5/LTg3NDMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Lacuna Coil",
+   "title": "Comalies",
+   "year": 2002,
+   "country": "it",
+   "blurb": "Il gothic italiano che conquista l'America: doppia voce e groove",
+   "startHere": false,
+   "id": "lacuna-coil-comalies",
+   "artworkUrl": "https://i.discogs.com/kBCk_iq-bH1Edv79LtmBmgJPJ04zevVTuwwuNgLb3R8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDQ5/NS0xMjAyNDA0NzU3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sirenia",
+   "title": "At Sixes and Sevens",
+   "year": 2002,
+   "country": "no",
+   "blurb": "La costola dei Tristania: gotico sinfonico di scuola norvegese",
+   "startHere": false,
+   "id": "sirenia-at-sixes-and-sevens",
+   "artworkUrl": "https://i.discogs.com/Z2ysEhtDjjXrHqcR54s02uJ1kPBRn0CJuJkpSXZykxQ/rs:fit/g:sm/q:90/h:461/w:528/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjMx/NDUtMTI3MDc2ODA4/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Epica",
+   "title": "Design Your Universe",
+   "year": 2009,
+   "country": "xx",
+   "blurb": "Symphonic death-prog: la summa della band di Simone Simons",
+   "startHere": false,
+   "id": "epica-design-your-universe",
+   "artworkUrl": "https://i.discogs.com/3gxEw2wq34pg1-iX0--oTjElCBqN4-t-V75Vpk2VKdc/rs:fit/g:sm/q:90/h:652/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Njgy/NjctMTUzNDA1NjIz/OS0xNDM0LmpwZWc.jpeg"
+  }
+ ]
 }

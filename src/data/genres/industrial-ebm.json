@@ -1,336 +1,244 @@
 {
-  "id": "industrial-ebm",
-  "title": "Industrial & EBM",
-  "family": "electronic",
-  "palette": {
-    "bg": "#f5eef8",
-    "accent": "#9b59b6",
-    "fg": "#1a1a1a"
+ "id": "industrial-ebm",
+ "title": "Industrial & EBM",
+ "family": "electronic",
+ "palette": {
+  "bg": "#f5eef8",
+  "accent": "#9b59b6",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Industrial & EBM: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "Throbbing Gristle",
+   "title": "20 Jazz Funk Greats",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Titolo beffardo, contenuto epocale: l'industrial impara la seduzione",
+   "startHere": true,
+   "id": "throbbing-gristle-20-jazz-funk-greats",
+   "artworkUrl": "https://i.discogs.com/wHK7iBCOYYPFzkzh5FmQEpDZRyXKYfLRiuF-w0IQeAY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTg3/LTE1MjI2MTgwMzUt/MzI1NC5qcGVn.jpeg"
   },
-  "intro": "Industrial & EBM: 23 album essenziali.",
-  "albums": [
-    {
-      "artist": "Throbbing Gristle",
-      "title": "20 Jazz Funk Greats",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Titolo beffardo, contenuto epocale: l'industrial impara la seduzione",
-      "startHere": true,
-      "id": "throbbing-gristle-20-jazz-funk-greats",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/wHK7iBCOYYPFzkzh5FmQEpDZRyXKYfLRiuF-w0IQeAY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTg3/LTE1MjI2MTgwMzUt/MzI1NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Front 242",
-      "title": "Front by Front",
-      "year": 1988,
-      "country": "be",
-      "blurb": "Headhunter e l'EBM al suo massimo: la body music come dottrina",
-      "startHere": true,
-      "id": "front-242-front-by-front",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ULcl613XyUU5RLs2Ng-B1XH8E6EkN13yL-MlM9tcB9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODI5/MzgtMTczNjE1ODQ3/NC00MDY3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Coil",
-      "title": "Musick to Play in the Dark Vol. 1",
-      "year": 1999,
-      "country": "gb",
-      "blurb": "Moon musick lunare e sintetica: il vertice tardivo e più amato dei Coil",
-      "startHere": true,
-      "id": "coil-musick-to-play-in-the-dark-vol-1",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/4PAzufG9CHbwfSST6bdOI2lPAh5wQVzX0-xMiLF3sr4/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDUw/LTEzMjMwOTc1Njcu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Nitzer Ebb",
-      "title": "That Total Age",
-      "year": 1987,
-      "country": "gb",
-      "blurb": "EBM essenziale: basso, urlo e sudore, il DNA della techno dura",
-      "startHere": true,
-      "id": "nitzer-ebb-that-total-age",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/l659r1QoYqlcOcDHJTvsifuShIkFkGiZKk9YfRMSXT4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODgz/NC0xMTg3Njk1OTM2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Throbbing Gristle",
-      "title": "The Second Annual Report",
-      "year": 1977,
-      "country": "gb",
-      "blurb": "Il grado zero dell'industrial: nastri, minaccia e anti-musica",
-      "startHere": false,
-      "id": "throbbing-gristle-the-second-annual-report",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/VGYWoVSOQR1L2ElxGx7H3LLvPq9S8EOKABSRcx6Pmc0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDg3/OTk4LTE2NDg2NDYy/OTctNjk1Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Coil",
-      "title": "Horse Rotorvator",
-      "year": 1986,
-      "country": "gb",
-      "blurb": "Morte, Fellini e ottoni campionati: l'industrial come poesia nera",
-      "startHere": false,
-      "id": "coil-horse-rotorvator",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/zOKAtyZpEPB-9uydK9cVPvSYMpnXyzQAWR8s3Rdo7BI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5OTI1/LTE0OTE4ODAxNDIt/NjY3Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Skinny Puppy",
-      "title": "Too Dark Park",
-      "year": 1990,
-      "country": "ca",
-      "blurb": "Collage elettro-industriale al vertice: incubo ecologico canadese",
-      "startHere": false,
-      "id": "skinny-puppy-too-dark-park",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/H98LUoF04uX3Y6aDqxL8oFhODY02JS_LCaQCXdMrrZ4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Njg4/LTEzNDAwODYyOTct/MjU4Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "DAF",
-      "title": "Alles ist gut",
-      "year": 1981,
-      "country": "de",
-      "blurb": "Sequencer e voce: il corpo elettronico tedesco che fonda l'EBM",
-      "startHere": false,
-      "id": "daf-alles-ist-gut",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ef/ac/68/efac686e-87e2-d631-3107-4f4e5abf5ce4/5060238633611.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/alles-ist-gut/1355199708"
-    },
-    {
-      "artist": "Front Line Assembly",
-      "title": "Tactical Neural Implant",
-      "year": 1992,
-      "country": "ca",
-      "blurb": "EBM cyberpunk levigata: il punto più alto della scuola di Vancouver",
-      "startHere": false,
-      "id": "front-line-assembly-tactical-neural-implant",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/8pA2NbfrueoBnXyZ3dLtu8HvRDGFYxAyeyY3KwDL_Jc/rs:fit/g:sm/q:90/h:541/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTU0/Ni0xMTMwNTI0Mzgy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Einstürzende Neubauten",
-      "title": "Halber Mensch",
-      "year": 1985,
-      "country": "de",
-      "blurb": "Metallo percosso e voce: l'industrial berlinese come teatro",
-      "startHere": false,
-      "id": "einsturzende-neubauten-halber-mensch",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/60crRWYfHTZBndP3ILaKo9nZZFt2uQ-EQHF4HFAbylM/rs:fit/g:sm/q:90/h:589/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTI4/Mi0xMzU5NzY3NTIx/LTY3MDEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Throbbing Gristle",
-      "title": "D.o.A: The Third and Final Report",
-      "year": 1978,
-      "country": "gb",
-      "blurb": "Tra terrore e pop malato: il laboratorio TG a pieno regime",
-      "startHere": false,
-      "id": "throbbing-gristle-d-o-a-the-third-and-final-report",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/lYAujwBTg-5EiogX3KK9oTM2F9g-G8uhR_kTbgPQwcw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTgy/LTEzMDY2Njc5ODYu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Cabaret Voltaire",
-      "title": "The Voice of America",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "Collage mediatico e dub malato: il Cabs più sperimentale",
-      "startHere": false,
-      "id": "cabaret-voltaire-the-voice-of-america",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/egRfGhv_ZDMso_f4Z7YPnXROGCPi4-9GgLh_vtySEcQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NTQz/LTEyNjk3MDE4ODIu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Coil",
-      "title": "Love's Secret Domain",
-      "year": 1991,
-      "country": "gb",
-      "blurb": "I Coil incontrano l'acid house: delirio lisergico e Blake",
-      "startHere": false,
-      "id": "coil-love-s-secret-domain",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/NZhQ1q6sR1q71e7xw4EUNE3M-kDzGdU9BOdWJ6ytNh8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDgw/My0xMzA5NjI4NDA3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Front 242",
-      "title": "Official Version",
-      "year": 1987,
-      "country": "be",
-      "blurb": "EBM geometrica e marziale: il progetto belga in assetto da guerra",
-      "startHere": false,
-      "id": "front-242-official-version",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/DMLOjqtLKMthQWerpNv_jDgJEUn9AtlQWXBl92vmPnA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDY4/LTExNjQyNTk4MTgu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Skinny Puppy",
-      "title": "VIVIsectVI",
-      "year": 1988,
-      "country": "ca",
-      "blurb": "Campioni da mattatoio e synth malati: la formula Vancouver",
-      "startHere": false,
-      "id": "skinny-puppy-vivisectvi",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/B1eI4yJJkVvk_bJ0Xj6CE0tX9Mprhvfq2fHn7TqfnEs/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjcy/LTE0OTU0ODYyMTMt/MzIzMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Einstürzende Neubauten",
-      "title": "Kollaps",
-      "year": 1981,
-      "country": "de",
-      "blurb": "Cemento e trapani: il debutto più fisico dell'industrial",
-      "startHere": false,
-      "id": "einsturzende-neubauten-kollaps",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/wJ9Bzjtd-v-xnincZxcFkAG62Z1Wd85jk_LTfQxWDO8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MDk0/LTEyMzQ0Mjc4Mzku/anBlZw.jpeg"
-    },
-    {
-      "artist": "Die Krupps",
-      "title": "Volle Kraft voraus!",
-      "year": 1982,
-      "country": "de",
-      "blurb": "Acciaio della Ruhr: metal machine music da fabbrica, proto-EBM",
-      "startHere": false,
-      "id": "die-krupps-volle-kraft-voraus",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/fg8cobTaX3PSkc1grCK3dqFyZAREwEu8VgWAtVlIdBQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTk2/NS0xMTYwOTI0NzA2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "SPK",
-      "title": "Leichenschrei",
-      "year": 1982,
-      "country": "au",
-      "blurb": "L'industrial più estremo e clinico: rumore come referto",
-      "startHere": false,
-      "id": "spk-leichenschrei",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/QcbVcgy31mteWSpuwTn_uILKwsICaX-ydSYBy16h7nI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzg4/My0xMzM5Nzg5NzQ3/LTkwNTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Chris & Cosey",
-      "title": "Heartbeat",
-      "year": 1981,
-      "country": "gb",
-      "blurb": "Dopo i TG: elettronica sensuale e ombrosa, synth-pop deviato",
-      "startHere": false,
-      "id": "chris-cosey-heartbeat",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/9kNqb3vkQAxWWT9yhCUpBhsCcu6r41zdZ1mUsuEI8f0/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzM5/Mi0xNTcyMzI1MTMy/LTg3ODMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Laibach",
-      "title": "Opus Dei",
-      "year": 1987,
-      "country": "xx",
-      "blurb": "Marce e ironia totalitaria: l'industrial come critica del potere",
-      "startHere": false,
-      "id": "laibach-opus-dei",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/BCG-3h8FUv6hDVjFjQHiRoTfiw_-YmJgv5c5gete728/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODgz/MS0xNTU3Nzk0NDYx/LTY0OTIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Severed Heads",
-      "title": "Since the Accident",
-      "year": 1983,
-      "country": "au",
-      "blurb": "Nastri in loop e melodia: l'anomalia pop dell'industrial australiano",
-      "startHere": false,
-      "id": "severed-heads-since-the-accident",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/1M82HsGOa42ggz0nhPWpZjpnDAmJ-rTBZve3VTlaCNo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU1/Mi0xNDAyMzU3NDY4/LTg5MDcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Meat Beat Manifesto",
-      "title": "Storm the Studio",
-      "year": 1989,
-      "country": "gb",
-      "blurb": "Breakbeat industriale: l'anello mancante verso big beat e dubstep",
-      "startHere": false,
-      "id": "meat-beat-manifesto-storm-the-studio",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/CMMdD_c5ctx8suvW3ZmPuWwKdClcjplg_nrAGWrCY4A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTky/LTEzODEyNjU3NDct/MzA3My5qcGVn.jpeg"
-    },
-    {
-      "artist": "VNV Nation",
-      "title": "Empires",
-      "year": 1999,
-      "country": "gb",
-      "blurb": "Futurepop: l'EBM si fa epica e melodica per le piste goth",
-      "startHere": false,
-      "id": "vnv-nation-empires",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/vORhj7RM-0UJvXWqFbPAfARJVTY9vPdpmOJ-oQfx5dU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTQz/Ny0xNTU5NTE5MTU3/LTE4NTcucG5n.jpeg"
-    }
-  ]
+  {
+   "artist": "Front 242",
+   "title": "Front by Front",
+   "year": 1988,
+   "country": "be",
+   "blurb": "Headhunter e l'EBM al suo massimo: la body music come dottrina",
+   "startHere": true,
+   "id": "front-242-front-by-front",
+   "artworkUrl": "https://i.discogs.com/ULcl613XyUU5RLs2Ng-B1XH8E6EkN13yL-MlM9tcB9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODI5/MzgtMTczNjE1ODQ3/NC00MDY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Coil",
+   "title": "Musick to Play in the Dark Vol. 1",
+   "year": 1999,
+   "country": "gb",
+   "blurb": "Moon musick lunare e sintetica: il vertice tardivo e più amato dei Coil",
+   "startHere": true,
+   "id": "coil-musick-to-play-in-the-dark-vol-1",
+   "artworkUrl": "https://i.discogs.com/4PAzufG9CHbwfSST6bdOI2lPAh5wQVzX0-xMiLF3sr4/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDUw/LTEzMjMwOTc1Njcu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Nitzer Ebb",
+   "title": "That Total Age",
+   "year": 1987,
+   "country": "gb",
+   "blurb": "EBM essenziale: basso, urlo e sudore, il DNA della techno dura",
+   "startHere": true,
+   "id": "nitzer-ebb-that-total-age",
+   "artworkUrl": "https://i.discogs.com/l659r1QoYqlcOcDHJTvsifuShIkFkGiZKk9YfRMSXT4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODgz/NC0xMTg3Njk1OTM2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Throbbing Gristle",
+   "title": "The Second Annual Report",
+   "year": 1977,
+   "country": "gb",
+   "blurb": "Il grado zero dell'industrial: nastri, minaccia e anti-musica",
+   "startHere": false,
+   "id": "throbbing-gristle-the-second-annual-report",
+   "artworkUrl": "https://i.discogs.com/VGYWoVSOQR1L2ElxGx7H3LLvPq9S8EOKABSRcx6Pmc0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDg3/OTk4LTE2NDg2NDYy/OTctNjk1Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Coil",
+   "title": "Horse Rotorvator",
+   "year": 1986,
+   "country": "gb",
+   "blurb": "Morte, Fellini e ottoni campionati: l'industrial come poesia nera",
+   "startHere": false,
+   "id": "coil-horse-rotorvator",
+   "artworkUrl": "https://i.discogs.com/zOKAtyZpEPB-9uydK9cVPvSYMpnXyzQAWR8s3Rdo7BI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5OTI1/LTE0OTE4ODAxNDIt/NjY3Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Skinny Puppy",
+   "title": "Too Dark Park",
+   "year": 1990,
+   "country": "ca",
+   "blurb": "Collage elettro-industriale al vertice: incubo ecologico canadese",
+   "startHere": false,
+   "id": "skinny-puppy-too-dark-park",
+   "artworkUrl": "https://i.discogs.com/H98LUoF04uX3Y6aDqxL8oFhODY02JS_LCaQCXdMrrZ4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Njg4/LTEzNDAwODYyOTct/MjU4Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "DAF",
+   "title": "Alles ist gut",
+   "year": 1981,
+   "country": "de",
+   "blurb": "Sequencer e voce: il corpo elettronico tedesco che fonda l'EBM",
+   "startHere": false,
+   "id": "daf-alles-ist-gut",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ef/ac/68/efac686e-87e2-d631-3107-4f4e5abf5ce4/5060238633611.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/alles-ist-gut/1355199708"
+  },
+  {
+   "artist": "Front Line Assembly",
+   "title": "Tactical Neural Implant",
+   "year": 1992,
+   "country": "ca",
+   "blurb": "EBM cyberpunk levigata: il punto più alto della scuola di Vancouver",
+   "startHere": false,
+   "id": "front-line-assembly-tactical-neural-implant",
+   "artworkUrl": "https://i.discogs.com/8pA2NbfrueoBnXyZ3dLtu8HvRDGFYxAyeyY3KwDL_Jc/rs:fit/g:sm/q:90/h:541/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTU0/Ni0xMTMwNTI0Mzgy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Einstürzende Neubauten",
+   "title": "Halber Mensch",
+   "year": 1985,
+   "country": "de",
+   "blurb": "Metallo percosso e voce: l'industrial berlinese come teatro",
+   "startHere": false,
+   "id": "einsturzende-neubauten-halber-mensch",
+   "artworkUrl": "https://i.discogs.com/60crRWYfHTZBndP3ILaKo9nZZFt2uQ-EQHF4HFAbylM/rs:fit/g:sm/q:90/h:589/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTI4/Mi0xMzU5NzY3NTIx/LTY3MDEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Throbbing Gristle",
+   "title": "D.o.A: The Third and Final Report",
+   "year": 1978,
+   "country": "gb",
+   "blurb": "Tra terrore e pop malato: il laboratorio TG a pieno regime",
+   "startHere": false,
+   "id": "throbbing-gristle-d-o-a-the-third-and-final-report",
+   "artworkUrl": "https://i.discogs.com/lYAujwBTg-5EiogX3KK9oTM2F9g-G8uhR_kTbgPQwcw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTgy/LTEzMDY2Njc5ODYu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Cabaret Voltaire",
+   "title": "The Voice of America",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "Collage mediatico e dub malato: il Cabs più sperimentale",
+   "startHere": false,
+   "id": "cabaret-voltaire-the-voice-of-america",
+   "artworkUrl": "https://i.discogs.com/egRfGhv_ZDMso_f4Z7YPnXROGCPi4-9GgLh_vtySEcQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NTQz/LTEyNjk3MDE4ODIu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Coil",
+   "title": "Love's Secret Domain",
+   "year": 1991,
+   "country": "gb",
+   "blurb": "I Coil incontrano l'acid house: delirio lisergico e Blake",
+   "startHere": false,
+   "id": "coil-love-s-secret-domain",
+   "artworkUrl": "https://i.discogs.com/NZhQ1q6sR1q71e7xw4EUNE3M-kDzGdU9BOdWJ6ytNh8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDgw/My0xMzA5NjI4NDA3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Front 242",
+   "title": "Official Version",
+   "year": 1987,
+   "country": "be",
+   "blurb": "EBM geometrica e marziale: il progetto belga in assetto da guerra",
+   "startHere": false,
+   "id": "front-242-official-version",
+   "artworkUrl": "https://i.discogs.com/DMLOjqtLKMthQWerpNv_jDgJEUn9AtlQWXBl92vmPnA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDY4/LTExNjQyNTk4MTgu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Skinny Puppy",
+   "title": "VIVIsectVI",
+   "year": 1988,
+   "country": "ca",
+   "blurb": "Campioni da mattatoio e synth malati: la formula Vancouver",
+   "startHere": false,
+   "id": "skinny-puppy-vivisectvi",
+   "artworkUrl": "https://i.discogs.com/B1eI4yJJkVvk_bJ0Xj6CE0tX9Mprhvfq2fHn7TqfnEs/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjcy/LTE0OTU0ODYyMTMt/MzIzMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Einstürzende Neubauten",
+   "title": "Kollaps",
+   "year": 1981,
+   "country": "de",
+   "blurb": "Cemento e trapani: il debutto più fisico dell'industrial",
+   "startHere": false,
+   "id": "einsturzende-neubauten-kollaps",
+   "artworkUrl": "https://i.discogs.com/wJ9Bzjtd-v-xnincZxcFkAG62Z1Wd85jk_LTfQxWDO8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MDk0/LTEyMzQ0Mjc4Mzku/anBlZw.jpeg"
+  },
+  {
+   "artist": "Die Krupps",
+   "title": "Volle Kraft voraus!",
+   "year": 1982,
+   "country": "de",
+   "blurb": "Acciaio della Ruhr: metal machine music da fabbrica, proto-EBM",
+   "startHere": false,
+   "id": "die-krupps-volle-kraft-voraus",
+   "artworkUrl": "https://i.discogs.com/fg8cobTaX3PSkc1grCK3dqFyZAREwEu8VgWAtVlIdBQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTk2/NS0xMTYwOTI0NzA2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "SPK",
+   "title": "Leichenschrei",
+   "year": 1982,
+   "country": "au",
+   "blurb": "L'industrial più estremo e clinico: rumore come referto",
+   "startHere": false,
+   "id": "spk-leichenschrei",
+   "artworkUrl": "https://i.discogs.com/QcbVcgy31mteWSpuwTn_uILKwsICaX-ydSYBy16h7nI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzg4/My0xMzM5Nzg5NzQ3/LTkwNTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Chris & Cosey",
+   "title": "Heartbeat",
+   "year": 1981,
+   "country": "gb",
+   "blurb": "Dopo i TG: elettronica sensuale e ombrosa, synth-pop deviato",
+   "startHere": false,
+   "id": "chris-cosey-heartbeat",
+   "artworkUrl": "https://i.discogs.com/9kNqb3vkQAxWWT9yhCUpBhsCcu6r41zdZ1mUsuEI8f0/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzM5/Mi0xNTcyMzI1MTMy/LTg3ODMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Laibach",
+   "title": "Opus Dei",
+   "year": 1987,
+   "country": "xx",
+   "blurb": "Marce e ironia totalitaria: l'industrial come critica del potere",
+   "startHere": false,
+   "id": "laibach-opus-dei",
+   "artworkUrl": "https://i.discogs.com/BCG-3h8FUv6hDVjFjQHiRoTfiw_-YmJgv5c5gete728/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODgz/MS0xNTU3Nzk0NDYx/LTY0OTIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Severed Heads",
+   "title": "Since the Accident",
+   "year": 1983,
+   "country": "au",
+   "blurb": "Nastri in loop e melodia: l'anomalia pop dell'industrial australiano",
+   "startHere": false,
+   "id": "severed-heads-since-the-accident",
+   "artworkUrl": "https://i.discogs.com/1M82HsGOa42ggz0nhPWpZjpnDAmJ-rTBZve3VTlaCNo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU1/Mi0xNDAyMzU3NDY4/LTg5MDcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Meat Beat Manifesto",
+   "title": "Storm the Studio",
+   "year": 1989,
+   "country": "gb",
+   "blurb": "Breakbeat industriale: l'anello mancante verso big beat e dubstep",
+   "startHere": false,
+   "id": "meat-beat-manifesto-storm-the-studio",
+   "artworkUrl": "https://i.discogs.com/CMMdD_c5ctx8suvW3ZmPuWwKdClcjplg_nrAGWrCY4A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTky/LTEzODEyNjU3NDct/MzA3My5qcGVn.jpeg"
+  },
+  {
+   "artist": "VNV Nation",
+   "title": "Empires",
+   "year": 1999,
+   "country": "gb",
+   "blurb": "Futurepop: l'EBM si fa epica e melodica per le piste goth",
+   "startHere": false,
+   "id": "vnv-nation-empires",
+   "artworkUrl": "https://i.discogs.com/vORhj7RM-0UJvXWqFbPAfARJVTY9vPdpmOJ-oQfx5dU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTQz/Ny0xNTU5NTE5MTU3/LTE4NTcucG5n.jpeg"
+  }
+ ]
 }

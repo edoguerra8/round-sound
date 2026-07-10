@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
-import { genreById, yearRange } from "../../data";
+import { yearRange } from "../../data";
+import { useGenre } from "../../hooks/useGenre";
 import RoomShelf from "./RoomShelf";
 import RoomFilters, { albumMatches, EMPTY_FILTERS, filtersActive, type Filters } from "./RoomFilters";
 import ListeningBooth from "../album/ListeningBooth";
@@ -10,15 +11,31 @@ import "../../styles/room.css";
 export default function Room() {
   const { genreId, albumId } = useParams();
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
-  const genre = genreId ? genreById(genreId) : undefined;
+  const { genre, missing } = useGenre(genreId);
 
-  if (!genre) {
+  if (missing) {
     return (
       <main className="page room room--missing">
         <p className="wall-text">This room doesn&rsquo;t exist (yet).</p>
         <Link to="/" className="header-btn">
           Back to the lobby
         </Link>
+      </main>
+    );
+  }
+
+  if (!genre) {
+    return (
+      <main className="page room room--loading" aria-busy="true">
+        <div className="room-skeleton">
+          <div className="room-skeleton__title" />
+          <div className="room-skeleton__meta" />
+          <div className="room-skeleton__grid">
+            {Array.from({ length: 12 }).map((_, i) => (
+              <div className="room-skeleton__sleeve" key={i} />
+            ))}
+          </div>
+        </div>
       </main>
     );
   }

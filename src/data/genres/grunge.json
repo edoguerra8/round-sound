@@ -1,293 +1,213 @@
 {
-  "id": "grunge",
-  "title": "Grunge",
-  "family": "rock",
-  "palette": {
-    "bg": "#fef5e7",
-    "accent": "#d68910",
-    "fg": "#1a1a1a"
+ "id": "grunge",
+ "title": "Grunge",
+ "family": "rock",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Grunge: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Nirvana",
+   "title": "Nevermind",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Il disco che sposta l'underground al centro del mondo: melodie e rabbia",
+   "startHere": true,
+   "id": "nirvana-nevermind",
+   "artworkUrl": "https://i.discogs.com/uCeQtLv9OSNjC5_AjarCojZNepI9vqcnYeqsImnzXyg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTcw/NTEtMTU1NjQ0NDE4/MC03NTA1LmpwZWc.jpeg"
   },
-  "intro": "Grunge: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Nirvana",
-      "title": "Nevermind",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Il disco che sposta l'underground al centro del mondo: melodie e rabbia",
-      "startHere": true,
-      "id": "nirvana-nevermind",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/uCeQtLv9OSNjC5_AjarCojZNepI9vqcnYeqsImnzXyg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTcw/NTEtMTU1NjQ0NDE4/MC03NTA1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Nirvana",
-      "title": "In Utero",
-      "year": 1993,
-      "country": "us",
-      "blurb": "La reazione al successo: Albini, ferite aperte e canzoni enormi",
-      "startHere": true,
-      "id": "nirvana-in-utero",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Yfw2q-x33fMF0FcNJMqGGk038yweqbt8c0733k11Vq0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDUx/MzItMTc2NzIwMTkx/Mi01Mjc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pearl Jam",
-      "title": "Ten",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Classic rock reincarnato a Seattle: epica e gola di Vedder",
-      "startHere": true,
-      "id": "pearl-jam-ten",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/QC8HQ8n--58VZuE6Ikz0MRb0E1HtOFfLyG0KTSQkH3Y/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTE2/NDUxLTE1MTE1Mzk0/MTYtMzkyMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Soundgarden",
-      "title": "Superunknown",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Il grunge più sofisticato: accordature zeppeliniane e psichedelia nera",
-      "startHere": true,
-      "id": "soundgarden-superunknown",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/nhbsZKpTsED0H77yEqtyoTnGnELCPoVXMJxrWh5Mabw/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTc4/NDAtMTQwMTkwNjMy/OS0yMTUyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Alice in Chains",
-      "title": "Dirt",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Armonie tossiche e discesa nella dipendenza: il lato più cupo di Seattle",
-      "startHere": true,
-      "id": "alice-in-chains-dirt",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/St9gxGy8wSbg5-iMbU9sQ_CalG-CJeZbQc4ZmBeGJxw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTU2/NTQtMTY0NjA0Njgz/OC01NzQ1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Nirvana",
-      "title": "MTV Unplugged in New York",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Testamento acustico: Cobain rilegge sé stesso e i maestri",
-      "startHere": false,
-      "id": "nirvana-mtv-unplugged-in-new-york",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/GCNPRSAsHiTRxtsZj1uTFk48NDTNSh3DRt7YrpHUmMc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDAw/MjkwLTE1NTE1ODQ1/MzEtODczNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Mudhoney",
-      "title": "Superfuzz Bigmuff",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Il fuzz che battezza Sub Pop: l'atto di nascita del suono di Seattle",
-      "startHere": false,
-      "id": "mudhoney-superfuzz-bigmuff",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/qpMEk0-l9_9ZUoeu1ixg_w1VBlj4m7diarxGnR27v5M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTE0/OS0xNDk0MDg1MDY4/LTE0NjIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Pearl Jam",
-      "title": "Vs.",
-      "year": 1993,
-      "country": "us",
-      "blurb": "Più ruvido e arrabbiato di Ten: la band rifiuta la macchina del pop",
-      "startHere": false,
-      "id": "pearl-jam-vs",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/RLFTbmMLEOTFG3ylUea3ygQeuPFQPiG5ywC7wuCSpZA/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzg0/NjktMTMzODI5NzQ4/Ny03MTkwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Soundgarden",
-      "title": "Badmotorfinger",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Riff in tempi dispari e Cornell al limite: il loro disco più duro",
-      "startHere": false,
-      "id": "soundgarden-badmotorfinger",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/0HmI4-llozqxzhEugUUKZrnSAwpoPN4kf5CNWuFiyV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDkx/OTItMTYzOTU3NTA5/NC01Mjg5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Hole",
-      "title": "Live Through This",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Rabbia e vulnerabilità di Courtney Love: uscito una settimana dopo Kurt",
-      "startHere": false,
-      "id": "hole-live-through-this",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/BGQHSXfDkd4ed4UzI56Cw9UEG6hPhuuLYbfnZ8oL3U4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4Mjky/MTEtMTY1NjQ5OTAx/MC01Mzg0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Screaming Trees",
-      "title": "Sweet Oblivion",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Psichedelia rurale e voce di Lanegan: il classico sottovalutato",
-      "startHere": false,
-      "id": "screaming-trees-sweet-oblivion",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/g1WGIfcHuUYO2G1JK-pTSZWBsXJLPyMSZvQwqLFxTLY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mjkx/MjQ0LTE1ODkyNzQx/ODktMTkzMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Alice in Chains",
-      "title": "Jar of Flies",
-      "year": 1994,
-      "country": "us",
-      "blurb": "EP acustico e spettrale: la malinconia senza distorsione",
-      "startHere": false,
-      "id": "alice-in-chains-jar-of-flies",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/PM-FrzNdHiGzQ6NDo3d7qKZhmBz4zXQfE7nJ7VA7WxU/rs:fit/g:sm/q:90/h:620/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTA2/ODk4LTE3MTM0Njkz/NTktMjEwNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Stone Temple Pilots",
-      "title": "Purple",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Da imitatori a mestieranti eccellenti: singoli impeccabili",
-      "startHere": false,
-      "id": "stone-temple-pilots-purple",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/kh4z89uoBWEvMAurf8XpkOPigpxOBR489lYzaBoTjvM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTMx/MzEwLTE2NjM0MDQy/ODEtMzI4NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Temple of the Dog",
-      "title": "Temple of the Dog",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Tributo ad Andrew Wood con Cornell e Vedder: il grunge in lutto",
-      "startHere": false,
-      "id": "temple-of-the-dog-temple-of-the-dog",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/-4KjkkWbWJmBwmVXEOpIvzZqKqPwnBgYHeZ_0uQdpgA/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNDg1/MDItMTY1MzkwNjUw/NS01NjIzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Nirvana",
-      "title": "Bleach",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Il debutto da 600 dollari: fango Sub Pop e About a Girl in embrione",
-      "startHere": false,
-      "id": "nirvana-bleach",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/s5_WPiDaoWLZGBptMrJroWShH-JMq6p77eeV2lKCzvk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDIy/ODMtMTY0MzM4NjQy/My0yODI2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Melvins",
-      "title": "Houdini",
-      "year": 1993,
-      "country": "us",
-      "blurb": "I padrini della lentezza in major: riff monolitici, zero compromessi",
-      "startHere": false,
-      "id": "melvins-houdini",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/gUW-BQbbVEn0TmZ6Xv-f9d4hPH_jixMO4_QVXU3fW-g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzkz/MDQtMTQ2NjQ1ODg4/NC0xOTIzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mudhoney",
-      "title": "Mudhoney",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Garage-punk fangoso e sarcastico: Seattle prima dei riflettori",
-      "startHere": false,
-      "id": "mudhoney-mudhoney",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/HIM0owECRs3oV_hiA5d5gE2PSXlezlqFeaWs8YJQN9M/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDIz/MC0xMzk3MzE4MzY5/LTUxOTguanBlZw.jpeg"
-    },
-    {
-      "artist": "L7",
-      "title": "Bricks Are Heavy",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Grunge-punk al femminile prodotto da Vig: Pretend We're Dead",
-      "startHere": false,
-      "id": "l7-bricks-are-heavy",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/s93X6-JtMXpISY_KPG2yc5SwK_eQ4jvWvpQtjykUYMo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTUz/OC0xNjI5NTM3MjY5/LTg0ODEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Pearl Jam",
-      "title": "Vitalogy",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Il disco del rifiuto: spigoli, vinile e Better Man",
-      "startHere": false,
-      "id": "pearl-jam-vitalogy",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/KcJfw0SIHxTyRhtDP0KnNHe2A9egINPIn0bKoMxQA5U/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzg0/NzctMTMzODMyNTk4/NS05OTI4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mad Season",
-      "title": "Above",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Supergruppo di reduci: blues depresso con Staley e McCready",
-      "startHere": false,
-      "id": "mad-season-above",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Mrwes84GGaceE_Od8uq9Tnu-SIICwCQuDQpBrk2qaJc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NDM2/OTUtMTY0ODEzNDQ4/NC0zNDgwLmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Nirvana",
+   "title": "In Utero",
+   "year": 1993,
+   "country": "us",
+   "blurb": "La reazione al successo: Albini, ferite aperte e canzoni enormi",
+   "startHere": true,
+   "id": "nirvana-in-utero",
+   "artworkUrl": "https://i.discogs.com/Yfw2q-x33fMF0FcNJMqGGk038yweqbt8c0733k11Vq0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDUx/MzItMTc2NzIwMTkx/Mi01Mjc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pearl Jam",
+   "title": "Ten",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Classic rock reincarnato a Seattle: epica e gola di Vedder",
+   "startHere": true,
+   "id": "pearl-jam-ten",
+   "artworkUrl": "https://i.discogs.com/QC8HQ8n--58VZuE6Ikz0MRb0E1HtOFfLyG0KTSQkH3Y/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTE2/NDUxLTE1MTE1Mzk0/MTYtMzkyMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Soundgarden",
+   "title": "Superunknown",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Il grunge più sofisticato: accordature zeppeliniane e psichedelia nera",
+   "startHere": true,
+   "id": "soundgarden-superunknown",
+   "artworkUrl": "https://i.discogs.com/nhbsZKpTsED0H77yEqtyoTnGnELCPoVXMJxrWh5Mabw/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTc4/NDAtMTQwMTkwNjMy/OS0yMTUyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Alice in Chains",
+   "title": "Dirt",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Armonie tossiche e discesa nella dipendenza: il lato più cupo di Seattle",
+   "startHere": true,
+   "id": "alice-in-chains-dirt",
+   "artworkUrl": "https://i.discogs.com/St9gxGy8wSbg5-iMbU9sQ_CalG-CJeZbQc4ZmBeGJxw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTU2/NTQtMTY0NjA0Njgz/OC01NzQ1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Nirvana",
+   "title": "MTV Unplugged in New York",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Testamento acustico: Cobain rilegge sé stesso e i maestri",
+   "startHere": false,
+   "id": "nirvana-mtv-unplugged-in-new-york",
+   "artworkUrl": "https://i.discogs.com/GCNPRSAsHiTRxtsZj1uTFk48NDTNSh3DRt7YrpHUmMc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDAw/MjkwLTE1NTE1ODQ1/MzEtODczNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mudhoney",
+   "title": "Superfuzz Bigmuff",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Il fuzz che battezza Sub Pop: l'atto di nascita del suono di Seattle",
+   "startHere": false,
+   "id": "mudhoney-superfuzz-bigmuff",
+   "artworkUrl": "https://i.discogs.com/qpMEk0-l9_9ZUoeu1ixg_w1VBlj4m7diarxGnR27v5M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTE0/OS0xNDk0MDg1MDY4/LTE0NjIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Pearl Jam",
+   "title": "Vs.",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Più ruvido e arrabbiato di Ten: la band rifiuta la macchina del pop",
+   "startHere": false,
+   "id": "pearl-jam-vs",
+   "artworkUrl": "https://i.discogs.com/RLFTbmMLEOTFG3ylUea3ygQeuPFQPiG5ywC7wuCSpZA/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzg0/NjktMTMzODI5NzQ4/Ny03MTkwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Soundgarden",
+   "title": "Badmotorfinger",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Riff in tempi dispari e Cornell al limite: il loro disco più duro",
+   "startHere": false,
+   "id": "soundgarden-badmotorfinger",
+   "artworkUrl": "https://i.discogs.com/0HmI4-llozqxzhEugUUKZrnSAwpoPN4kf5CNWuFiyV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDkx/OTItMTYzOTU3NTA5/NC01Mjg5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hole",
+   "title": "Live Through This",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Rabbia e vulnerabilità di Courtney Love: uscito una settimana dopo Kurt",
+   "startHere": false,
+   "id": "hole-live-through-this",
+   "artworkUrl": "https://i.discogs.com/BGQHSXfDkd4ed4UzI56Cw9UEG6hPhuuLYbfnZ8oL3U4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4Mjky/MTEtMTY1NjQ5OTAx/MC01Mzg0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Screaming Trees",
+   "title": "Sweet Oblivion",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Psichedelia rurale e voce di Lanegan: il classico sottovalutato",
+   "startHere": false,
+   "id": "screaming-trees-sweet-oblivion",
+   "artworkUrl": "https://i.discogs.com/g1WGIfcHuUYO2G1JK-pTSZWBsXJLPyMSZvQwqLFxTLY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mjkx/MjQ0LTE1ODkyNzQx/ODktMTkzMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Alice in Chains",
+   "title": "Jar of Flies",
+   "year": 1994,
+   "country": "us",
+   "blurb": "EP acustico e spettrale: la malinconia senza distorsione",
+   "startHere": false,
+   "id": "alice-in-chains-jar-of-flies",
+   "artworkUrl": "https://i.discogs.com/PM-FrzNdHiGzQ6NDo3d7qKZhmBz4zXQfE7nJ7VA7WxU/rs:fit/g:sm/q:90/h:620/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTA2/ODk4LTE3MTM0Njkz/NTktMjEwNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Stone Temple Pilots",
+   "title": "Purple",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Da imitatori a mestieranti eccellenti: singoli impeccabili",
+   "startHere": false,
+   "id": "stone-temple-pilots-purple",
+   "artworkUrl": "https://i.discogs.com/kh4z89uoBWEvMAurf8XpkOPigpxOBR489lYzaBoTjvM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTMx/MzEwLTE2NjM0MDQy/ODEtMzI4NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Temple of the Dog",
+   "title": "Temple of the Dog",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Tributo ad Andrew Wood con Cornell e Vedder: il grunge in lutto",
+   "startHere": false,
+   "id": "temple-of-the-dog-temple-of-the-dog",
+   "artworkUrl": "https://i.discogs.com/-4KjkkWbWJmBwmVXEOpIvzZqKqPwnBgYHeZ_0uQdpgA/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNDg1/MDItMTY1MzkwNjUw/NS01NjIzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Nirvana",
+   "title": "Bleach",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Il debutto da 600 dollari: fango Sub Pop e About a Girl in embrione",
+   "startHere": false,
+   "id": "nirvana-bleach",
+   "artworkUrl": "https://i.discogs.com/s5_WPiDaoWLZGBptMrJroWShH-JMq6p77eeV2lKCzvk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDIy/ODMtMTY0MzM4NjQy/My0yODI2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Melvins",
+   "title": "Houdini",
+   "year": 1993,
+   "country": "us",
+   "blurb": "I padrini della lentezza in major: riff monolitici, zero compromessi",
+   "startHere": false,
+   "id": "melvins-houdini",
+   "artworkUrl": "https://i.discogs.com/gUW-BQbbVEn0TmZ6Xv-f9d4hPH_jixMO4_QVXU3fW-g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzkz/MDQtMTQ2NjQ1ODg4/NC0xOTIzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mudhoney",
+   "title": "Mudhoney",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Garage-punk fangoso e sarcastico: Seattle prima dei riflettori",
+   "startHere": false,
+   "id": "mudhoney-mudhoney",
+   "artworkUrl": "https://i.discogs.com/HIM0owECRs3oV_hiA5d5gE2PSXlezlqFeaWs8YJQN9M/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDIz/MC0xMzk3MzE4MzY5/LTUxOTguanBlZw.jpeg"
+  },
+  {
+   "artist": "L7",
+   "title": "Bricks Are Heavy",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Grunge-punk al femminile prodotto da Vig: Pretend We're Dead",
+   "startHere": false,
+   "id": "l7-bricks-are-heavy",
+   "artworkUrl": "https://i.discogs.com/s93X6-JtMXpISY_KPG2yc5SwK_eQ4jvWvpQtjykUYMo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTUz/OC0xNjI5NTM3MjY5/LTg0ODEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Pearl Jam",
+   "title": "Vitalogy",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Il disco del rifiuto: spigoli, vinile e Better Man",
+   "startHere": false,
+   "id": "pearl-jam-vitalogy",
+   "artworkUrl": "https://i.discogs.com/KcJfw0SIHxTyRhtDP0KnNHe2A9egINPIn0bKoMxQA5U/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzg0/NzctMTMzODMyNTk4/NS05OTI4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mad Season",
+   "title": "Above",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Supergruppo di reduci: blues depresso con Staley e McCready",
+   "startHere": false,
+   "id": "mad-season-above",
+   "artworkUrl": "https://i.discogs.com/Mrwes84GGaceE_Od8uq9Tnu-SIICwCQuDQpBrk2qaJc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NDM2/OTUtMTY0ODEzNDQ4/NC0zNDgwLmpwZWc.jpeg"
+  }
+ ]
 }

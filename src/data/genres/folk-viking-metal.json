@@ -1,307 +1,223 @@
 {
-  "id": "folk-viking-metal",
-  "title": "Folk & Viking Metal",
-  "family": "metal",
-  "palette": {
-    "bg": "#e8f8f5",
-    "accent": "#16a085",
-    "fg": "#1a1a1a"
+ "id": "folk-viking-metal",
+ "title": "Folk & Viking Metal",
+ "family": "metal",
+ "palette": {
+  "bg": "#e8f8f5",
+  "accent": "#16a085",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Folk & Viking Metal: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Bathory",
+   "title": "Blood Fire Death",
+   "year": 1988,
+   "country": "se",
+   "blurb": "Cori pagani e cavalcate: il viking metal concepito qui",
+   "startHere": true,
+   "id": "bathory-blood-fire-death",
+   "artworkUrl": "https://i.discogs.com/-1LaBij5fWhm9ZtcB43OxL8s5s2s-KDrnk5v7um4VQg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzU5/MC0xNjA0NTU5MjY0/LTQ5MzUuanBlZw.jpeg"
   },
-  "intro": "Folk & Viking Metal: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Bathory",
-      "title": "Blood Fire Death",
-      "year": 1988,
-      "country": "se",
-      "blurb": "Cori pagani e cavalcate: il viking metal concepito qui",
-      "startHere": true,
-      "id": "bathory-blood-fire-death",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/-1LaBij5fWhm9ZtcB43OxL8s5s2s-KDrnk5v7um4VQg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzU5/MC0xNjA0NTU5MjY0/LTQ5MzUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Bathory",
-      "title": "Hammerheart",
-      "year": 1990,
-      "country": "se",
-      "blurb": "Epica norrena a passo lento: il canone viking definitivo",
-      "startHere": true,
-      "id": "bathory-hammerheart",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/XXZubGTwVLnxzwwRQuAGxj669wsHCw3vm33gbHppk_U/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTMz/NzgtMTYwNzE1NTI0/MC04NDcwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Agalloch",
-      "title": "The Mantle",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Folk grigio e post-rock: la malinconia del nordovest americano",
-      "startHere": true,
-      "id": "agalloch-the-mantle",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/V_yhUYhiYAnob69xDUHBsxsKl0VoYYetVELA51pTLrE/rs:fit/g:sm/q:90/h:220/w:220/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDA1/NjItMTM2MDQyNzYx/MS00Mjc5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Primordial",
-      "title": "To the Nameless Dead",
-      "year": 2007,
-      "country": "ie",
-      "blurb": "Pathos celtico e memoria storica: gli irlandesi al massimo",
-      "startHere": true,
-      "id": "primordial-to-the-nameless-dead",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/w6ejt-bISEZiA9wVvScgC3QQ04G1hnjgLBNR_SGEohA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzQ3/NTQtMTUwNDc5NjA0/Mi0xMDgyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Skyclad",
-      "title": "Prince of the Poverty Line",
-      "year": 1994,
-      "country": "gb",
-      "blurb": "Violino e rabbia sociale: il folk metal inventato dagli inglesi",
-      "startHere": false,
-      "id": "skyclad-prince-of-the-poverty-line",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/j1jWGb1YIq1m6FAP4O7EHrDZMs5FAr_68Yjj7W3ndgQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTkz/NzgtMTI2Mzk0Nzg0/NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Enslaved",
-      "title": "Frost",
-      "year": 1994,
-      "country": "no",
-      "blurb": "Black vichingo di Bergen: gelo e mitologia senza folklorismi",
-      "startHere": false,
-      "id": "enslaved-frost",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/bfqy5XHjHckEyOekDZaXiAOzzRW1mOg9K8zc7It-JjQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTQ0/NzctMTYyNzQyODQ1/NC0yODg5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Windir",
-      "title": "1184",
-      "year": 2001,
-      "country": "no",
-      "blurb": "Sognametal: black folk della valle di Sogndal, tragico e danzante",
-      "startHere": false,
-      "id": "windir-1184",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/OnOxlkcfhqcR2j08Aw_NedLOs4pKS_v2xfKgXLovDYs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NjU5/OS0xMzQ0OTUxODIy/LTc4MzkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Moonsorrow",
-      "title": "Verisäkeet",
-      "year": 2005,
-      "country": "fi",
-      "blurb": "Brani-fiume e fuoco pagano: il vertice del folk black epico",
-      "startHere": false,
-      "id": "moonsorrow-verisakeet",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/kwVsJiR3aILg5qH0l752q8nHLxw-GWcdT9K2jAYcX2Q/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDg1/NzAtMTU2MzI5NDM0/NC02OTUzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bathory",
-      "title": "Twilight of the Gods",
-      "year": 1991,
-      "country": "se",
-      "blurb": "Il terzo capitolo norreno: solenne e crepuscolare",
-      "startHere": false,
-      "id": "bathory-twilight-of-the-gods",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/xsFpDrYzVXP4PF2dbRmWHrPYNpAY49q_d5waX5gUfZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjgy/MC0xMzgzMjQ1ODcw/LTgyNDMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Enslaved",
-      "title": "Eld",
-      "year": 1997,
-      "country": "no",
-      "blurb": "Suite di 16 minuti in apertura: il viking si fa progressivo",
-      "startHere": false,
-      "id": "enslaved-eld",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/rZ7bokIZVWyTy7BA2ziQ1cH2aWZiao3RVg7k5b5oru4/rs:fit/g:sm/q:90/h:572/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTQz/OS0xMzM0NDUwNTY0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Falkenbach",
-      "title": "...En Their Medh Riki Fara...",
-      "year": 1996,
-      "country": "de",
-      "blurb": "Viking epico in solitaria: culto di nicchia fondativo",
-      "startHere": false,
-      "id": "falkenbach-en-their-medh-riki-fara",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/-LBh6T3tKuePIm9AO0Ph6NzSkUIZ1-X9Aag14eGN8Sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDI2/MS0xMTI4MTE1ODI5/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Ulver",
-      "title": "Kveldssanger",
-      "year": 1996,
-      "country": "no",
-      "blurb": "L'interludio acustico della trilogia: folk notturno senza distorsione",
-      "startHere": false,
-      "id": "ulver-kveldssanger",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/md2oWPivoQ-NAegBaagPgcX7kNFGLLMDI6cKojiCyL4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk1/NS0xMTU2NDMzNTMx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Borknagar",
-      "title": "The Olden Domain",
-      "year": 1997,
-      "country": "no",
-      "blurb": "Black vichingo e melodia prog: ponte tra le scene norvegesi",
-      "startHere": false,
-      "id": "borknagar-the-olden-domain",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/UFvj-gdo6iYcvm7X4g_dXEMCb6x4W-ANxHnBp_3_IMI/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDc5/NjUtMTM3NzM3Nzgx/NC02NzAxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Ensiferum",
-      "title": "Ensiferum",
-      "year": 2001,
-      "country": "fi",
-      "blurb": "Folk power eroico: melodie da battaglia immediate",
-      "startHere": false,
-      "id": "ensiferum-ensiferum",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/JY6WRFxszwa9mNQ_mDz4svvyNLUf5H2TzlgMJtWbFMw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjYz/NC0xNjc4ODE3Nzky/LTI1NDkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Finntroll",
-      "title": "Jaktens Tid",
-      "year": 2001,
-      "country": "fi",
-      "blurb": "Humppa e black metal: la follia troll finlandese",
-      "startHere": false,
-      "id": "finntroll-jaktens-tid",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/N7gxlp5ImCNjmbbI0wnLvj-krZZrzI6UQW_wIjYYm9A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NzE2/OC0xMTU0NjkyMDQ5/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Moonsorrow",
-      "title": "Kivenkantaja",
-      "year": 2003,
-      "country": "fi",
-      "blurb": "Paganesimo epico e paesaggi: la via finlandese alla solennità",
-      "startHere": false,
-      "id": "moonsorrow-kivenkantaja",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ewh-eEbzFpYr4kx4IaPj9iYbfC7b3QtLt-1Z9Z_HdRc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDky/Ny0xMTI1Njg3MDEw/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Wintersun",
-      "title": "Wintersun",
-      "year": 2004,
-      "country": "fi",
-      "blurb": "Melodie iperboree e tecnica: il debutto-culto di Mäenpää",
-      "startHere": false,
-      "id": "wintersun-wintersun",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/r8sdQnIBVGK26OvzmRxhxskf-KMLW36TsdvEsXF-zhM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NTA3/NTQtMTU5NjgyMTM4/MS02MjM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Agalloch",
-      "title": "Ashes Against the Grain",
-      "year": 2006,
-      "country": "us",
-      "blurb": "Elettricità e neve: il loro capitolo più post-metal",
-      "startHere": false,
-      "id": "agalloch-ashes-against-the-grain",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/5950nQpcycwubZJwpX34bj-YIpk2rTASIwvXKXxYiP8/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzg3/Mi0xMTU2NjE5MDk4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Turisas",
-      "title": "The Varangian Way",
-      "year": 2007,
-      "country": "fi",
-      "blurb": "Battle metal narrativo: variaghi sul Volga con orchestra",
-      "startHere": false,
-      "id": "turisas-the-varangian-way",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/W2AfKAD_Wk9AsDY-iMjeEwR1vOlvNOrDP7kJgHeLZ7w/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjg1/MDYtMTU1NTYwMjcx/MS04MzY3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Amon Amarth",
-      "title": "Twilight of the Thunder God",
-      "year": 2008,
-      "country": "se",
-      "blurb": "Melodeath a tema vichingo: il martello di Thor per le arene",
-      "startHere": false,
-      "id": "amon-amarth-twilight-of-the-thunder-god",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/A3Jcb70sYWn_XjTarAk1rWSkh8v7FNZeP4TpAneEZAM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzMx/MzktMTIyNjU4MTE4/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Eluveitie",
-      "title": "Slania",
-      "year": 2008,
-      "country": "xx",
-      "blurb": "Ghironda e melodeath: il folk celtico elvetico che sfonda",
-      "startHere": false,
-      "id": "eluveitie-slania",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/Nz2cYG1iZzjqO8IKKe8XBGnCaubyKLSJwg-kPi9-1B4/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDQw/NDMtMTU5MTIwNDA5/Ny01NDAyLmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Bathory",
+   "title": "Hammerheart",
+   "year": 1990,
+   "country": "se",
+   "blurb": "Epica norrena a passo lento: il canone viking definitivo",
+   "startHere": true,
+   "id": "bathory-hammerheart",
+   "artworkUrl": "https://i.discogs.com/XXZubGTwVLnxzwwRQuAGxj669wsHCw3vm33gbHppk_U/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTMz/NzgtMTYwNzE1NTI0/MC04NDcwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Agalloch",
+   "title": "The Mantle",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Folk grigio e post-rock: la malinconia del nordovest americano",
+   "startHere": true,
+   "id": "agalloch-the-mantle",
+   "artworkUrl": "https://i.discogs.com/V_yhUYhiYAnob69xDUHBsxsKl0VoYYetVELA51pTLrE/rs:fit/g:sm/q:90/h:220/w:220/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDA1/NjItMTM2MDQyNzYx/MS00Mjc5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Primordial",
+   "title": "To the Nameless Dead",
+   "year": 2007,
+   "country": "ie",
+   "blurb": "Pathos celtico e memoria storica: gli irlandesi al massimo",
+   "startHere": true,
+   "id": "primordial-to-the-nameless-dead",
+   "artworkUrl": "https://i.discogs.com/w6ejt-bISEZiA9wVvScgC3QQ04G1hnjgLBNR_SGEohA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzQ3/NTQtMTUwNDc5NjA0/Mi0xMDgyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Skyclad",
+   "title": "Prince of the Poverty Line",
+   "year": 1994,
+   "country": "gb",
+   "blurb": "Violino e rabbia sociale: il folk metal inventato dagli inglesi",
+   "startHere": false,
+   "id": "skyclad-prince-of-the-poverty-line",
+   "artworkUrl": "https://i.discogs.com/j1jWGb1YIq1m6FAP4O7EHrDZMs5FAr_68Yjj7W3ndgQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTkz/NzgtMTI2Mzk0Nzg0/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Enslaved",
+   "title": "Frost",
+   "year": 1994,
+   "country": "no",
+   "blurb": "Black vichingo di Bergen: gelo e mitologia senza folklorismi",
+   "startHere": false,
+   "id": "enslaved-frost",
+   "artworkUrl": "https://i.discogs.com/bfqy5XHjHckEyOekDZaXiAOzzRW1mOg9K8zc7It-JjQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTQ0/NzctMTYyNzQyODQ1/NC0yODg5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Windir",
+   "title": "1184",
+   "year": 2001,
+   "country": "no",
+   "blurb": "Sognametal: black folk della valle di Sogndal, tragico e danzante",
+   "startHere": false,
+   "id": "windir-1184",
+   "artworkUrl": "https://i.discogs.com/OnOxlkcfhqcR2j08Aw_NedLOs4pKS_v2xfKgXLovDYs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NjU5/OS0xMzQ0OTUxODIy/LTc4MzkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Moonsorrow",
+   "title": "Verisäkeet",
+   "year": 2005,
+   "country": "fi",
+   "blurb": "Brani-fiume e fuoco pagano: il vertice del folk black epico",
+   "startHere": false,
+   "id": "moonsorrow-verisakeet",
+   "artworkUrl": "https://i.discogs.com/kwVsJiR3aILg5qH0l752q8nHLxw-GWcdT9K2jAYcX2Q/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDg1/NzAtMTU2MzI5NDM0/NC02OTUzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bathory",
+   "title": "Twilight of the Gods",
+   "year": 1991,
+   "country": "se",
+   "blurb": "Il terzo capitolo norreno: solenne e crepuscolare",
+   "startHere": false,
+   "id": "bathory-twilight-of-the-gods",
+   "artworkUrl": "https://i.discogs.com/xsFpDrYzVXP4PF2dbRmWHrPYNpAY49q_d5waX5gUfZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjgy/MC0xMzgzMjQ1ODcw/LTgyNDMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Enslaved",
+   "title": "Eld",
+   "year": 1997,
+   "country": "no",
+   "blurb": "Suite di 16 minuti in apertura: il viking si fa progressivo",
+   "startHere": false,
+   "id": "enslaved-eld",
+   "artworkUrl": "https://i.discogs.com/rZ7bokIZVWyTy7BA2ziQ1cH2aWZiao3RVg7k5b5oru4/rs:fit/g:sm/q:90/h:572/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTQz/OS0xMzM0NDUwNTY0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Falkenbach",
+   "title": "...En Their Medh Riki Fara...",
+   "year": 1996,
+   "country": "de",
+   "blurb": "Viking epico in solitaria: culto di nicchia fondativo",
+   "startHere": false,
+   "id": "falkenbach-en-their-medh-riki-fara",
+   "artworkUrl": "https://i.discogs.com/-LBh6T3tKuePIm9AO0Ph6NzSkUIZ1-X9Aag14eGN8Sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDI2/MS0xMTI4MTE1ODI5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ulver",
+   "title": "Kveldssanger",
+   "year": 1996,
+   "country": "no",
+   "blurb": "L'interludio acustico della trilogia: folk notturno senza distorsione",
+   "startHere": false,
+   "id": "ulver-kveldssanger",
+   "artworkUrl": "https://i.discogs.com/md2oWPivoQ-NAegBaagPgcX7kNFGLLMDI6cKojiCyL4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk1/NS0xMTU2NDMzNTMx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Borknagar",
+   "title": "The Olden Domain",
+   "year": 1997,
+   "country": "no",
+   "blurb": "Black vichingo e melodia prog: ponte tra le scene norvegesi",
+   "startHere": false,
+   "id": "borknagar-the-olden-domain",
+   "artworkUrl": "https://i.discogs.com/UFvj-gdo6iYcvm7X4g_dXEMCb6x4W-ANxHnBp_3_IMI/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDc5/NjUtMTM3NzM3Nzgx/NC02NzAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ensiferum",
+   "title": "Ensiferum",
+   "year": 2001,
+   "country": "fi",
+   "blurb": "Folk power eroico: melodie da battaglia immediate",
+   "startHere": false,
+   "id": "ensiferum-ensiferum",
+   "artworkUrl": "https://i.discogs.com/JY6WRFxszwa9mNQ_mDz4svvyNLUf5H2TzlgMJtWbFMw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjYz/NC0xNjc4ODE3Nzky/LTI1NDkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Finntroll",
+   "title": "Jaktens Tid",
+   "year": 2001,
+   "country": "fi",
+   "blurb": "Humppa e black metal: la follia troll finlandese",
+   "startHere": false,
+   "id": "finntroll-jaktens-tid",
+   "artworkUrl": "https://i.discogs.com/N7gxlp5ImCNjmbbI0wnLvj-krZZrzI6UQW_wIjYYm9A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NzE2/OC0xMTU0NjkyMDQ5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Moonsorrow",
+   "title": "Kivenkantaja",
+   "year": 2003,
+   "country": "fi",
+   "blurb": "Paganesimo epico e paesaggi: la via finlandese alla solennità",
+   "startHere": false,
+   "id": "moonsorrow-kivenkantaja",
+   "artworkUrl": "https://i.discogs.com/ewh-eEbzFpYr4kx4IaPj9iYbfC7b3QtLt-1Z9Z_HdRc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDky/Ny0xMTI1Njg3MDEw/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Wintersun",
+   "title": "Wintersun",
+   "year": 2004,
+   "country": "fi",
+   "blurb": "Melodie iperboree e tecnica: il debutto-culto di Mäenpää",
+   "startHere": false,
+   "id": "wintersun-wintersun",
+   "artworkUrl": "https://i.discogs.com/r8sdQnIBVGK26OvzmRxhxskf-KMLW36TsdvEsXF-zhM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NTA3/NTQtMTU5NjgyMTM4/MS02MjM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Agalloch",
+   "title": "Ashes Against the Grain",
+   "year": 2006,
+   "country": "us",
+   "blurb": "Elettricità e neve: il loro capitolo più post-metal",
+   "startHere": false,
+   "id": "agalloch-ashes-against-the-grain",
+   "artworkUrl": "https://i.discogs.com/5950nQpcycwubZJwpX34bj-YIpk2rTASIwvXKXxYiP8/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzg3/Mi0xMTU2NjE5MDk4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Turisas",
+   "title": "The Varangian Way",
+   "year": 2007,
+   "country": "fi",
+   "blurb": "Battle metal narrativo: variaghi sul Volga con orchestra",
+   "startHere": false,
+   "id": "turisas-the-varangian-way",
+   "artworkUrl": "https://i.discogs.com/W2AfKAD_Wk9AsDY-iMjeEwR1vOlvNOrDP7kJgHeLZ7w/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjg1/MDYtMTU1NTYwMjcx/MS04MzY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Amon Amarth",
+   "title": "Twilight of the Thunder God",
+   "year": 2008,
+   "country": "se",
+   "blurb": "Melodeath a tema vichingo: il martello di Thor per le arene",
+   "startHere": false,
+   "id": "amon-amarth-twilight-of-the-thunder-god",
+   "artworkUrl": "https://i.discogs.com/A3Jcb70sYWn_XjTarAk1rWSkh8v7FNZeP4TpAneEZAM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzMx/MzktMTIyNjU4MTE4/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Eluveitie",
+   "title": "Slania",
+   "year": 2008,
+   "country": "xx",
+   "blurb": "Ghironda e melodeath: il folk celtico elvetico che sfonda",
+   "startHere": false,
+   "id": "eluveitie-slania",
+   "artworkUrl": "https://i.discogs.com/Nz2cYG1iZzjqO8IKKe8XBGnCaubyKLSJwg-kPi9-1B4/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDQw/NDMtMTU5MTIwNDA5/Ny01NDAyLmpwZWc.jpeg"
+  }
+ ]
 }

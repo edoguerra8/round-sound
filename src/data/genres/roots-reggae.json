@@ -1,363 +1,263 @@
 {
-  "id": "roots-reggae",
-  "title": "Roots Reggae",
-  "family": "jamaica",
-  "palette": {
-    "bg": "#fdebd0",
-    "accent": "#e74c3c",
-    "fg": "#1a1a1a"
+ "id": "roots-reggae",
+ "title": "Roots Reggae",
+ "family": "jamaica",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Roots Reggae: 25 album essenziali.",
+ "albums": [
+  {
+   "artist": "Bob Marley & The Wailers",
+   "title": "Exodus",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "Inciso a Londra dopo l'attentato: da 'Jamming' a 'One Love', reggae e messaggio globale.",
+   "startHere": true,
+   "id": "bob-marley-the-wailers-exodus",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/fa/f8/23faf820-c4fa-2bf1-d672-846971f5cf5c/06UMGIM31355.rgb.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/exodus-2013-remaster/1625213430"
   },
-  "intro": "Roots Reggae: 25 album essenziali.",
-  "albums": [
-    {
-      "artist": "Bob Marley & The Wailers",
-      "title": "Exodus",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "Inciso a Londra dopo l'attentato: da 'Jamming' a 'One Love', reggae e messaggio globale.",
-      "startHere": true,
-      "id": "bob-marley-the-wailers-exodus",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/fa/f8/23faf820-c4fa-2bf1-d672-846971f5cf5c/06UMGIM31355.rgb.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/exodus-2013-remaster/1625213430"
-    },
-    {
-      "artist": "Bob Marley & The Wailers",
-      "title": "Natty Dread",
-      "year": 1974,
-      "country": "xx",
-      "blurb": "Primo album senza Tosh e Livingston: 'No Woman No Cry' e le I-Threes al coro.",
-      "startHere": true,
-      "id": "bob-marley-the-wailers-natty-dread",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/OnivsrH6yMOwrLh3tl6rOB51nWJqVjJGlMytTCysUyQ/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTk2/OC0xMzM3ODg4MzE0/LTY5MjcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Burning Spear",
-      "title": "Marcus Garvey",
-      "year": 1975,
-      "country": "xx",
-      "blurb": "Winston Rodney canta Garvey su ritmi Black Disciples: roots ipnotico e nyabinghi.",
-      "startHere": true,
-      "id": "burning-spear-marcus-garvey",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/3AvOIoB_WzYLIMFGMyLLktaWRkLg24YnDDariQbt8H8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTM2/NTgtMTQxNjkxNzc1/OS0yMzg5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Abyssinians",
-      "title": "Satta Massagana",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "La title track in amarico è un salmo rasta: armonie sacre e minori profondissimi.",
-      "startHere": true,
-      "id": "the-abyssinians-satta-massagana",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/jkebRo9Nh_lAshiBxDPZ3riTYHjkyXehPHLjtk7AfGY/rs:fit/g:sm/q:90/h:400/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjkz/ODktMTQzODc2MzAz/MS03NzUzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Culture",
-      "title": "Two Sevens Clash",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "La profezia di Joseph Hill sul 7 luglio 1977 paralizzò Kingston: apocalisse in armonia.",
-      "startHere": true,
-      "id": "culture-two-sevens-clash",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/MDrrlyCdvyLx7W5QPwoPXbTJqQqux1-gzGBCiOPcwj0/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODUx/MzEtMTM4MzQ5NzA1/Ni04NTEyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Congos",
-      "title": "Heart of the Congos",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "Prodotto da Lee Perry al Black Ark: falsetto di Cedric Myton e mix denso come nessun altro.",
-      "startHere": true,
-      "id": "the-congos-heart-of-the-congos",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/_nddXwqOXUN-YHArRC3lKLoglwUqe95tuPr7HMn0-BA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTY5/MS0xNjI4NDU4Mjcz/LTExMzMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Bob Marley & The Wailers",
-      "title": "Catch a Fire",
-      "year": 1973,
-      "country": "xx",
-      "blurb": "L'esordio Island che portò il reggae al rock: chitarre sovraincise per il mercato internazionale.",
-      "startHere": false,
-      "id": "bob-marley-the-wailers-catch-a-fire",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/LtzAp5n06fafNlvXlrEWbkh80a66PmRVc8H29b--zvE/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDk3/Mi0xNzA1NTkwODQ1/LTE4NTQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Peter Tosh",
-      "title": "Legalize It",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Esordio solista militante dell'ex Wailer: la title track divenne inno della cannabis.",
-      "startHere": false,
-      "id": "peter-tosh-legalize-it",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/WMt_SFbB0Kdmm7CVcVIArkrACm0ZtkA5V2lB26Pjpog/rs:fit/g:sm/q:90/h:602/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjg3/NjItMTMxNzE5NTQ4/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bunny Wailer",
-      "title": "Blackheart Man",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Il terzo Wailer firma un capolavoro roots spirituale con Tosh e Marley ospiti.",
-      "startHere": false,
-      "id": "bunny-wailer-blackheart-man",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/U0E4d8XYk7djiT407mMoijbjGC2R5y246Dn1yWVS8nw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MDcz/MS0xNDQ3MDEwNTgw/LTQwNzAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Max Romeo & The Upsetters",
-      "title": "War Ina Babylon",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Prodotto da Lee Perry: 'Chase the Devil' col suo verso su Lucifero e i pantaloni di ferro.",
-      "startHere": false,
-      "id": "max-romeo-the-upsetters-war-ina-babylon",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/I3CrvGQXw1JOIt6WD2jiXIjRTLI_qcMTpQWKxj8XO3I/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDUw/NzQtMTQ2MzU2NzA0/NS04NDk1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Heptones",
-      "title": "Party Time",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "Harmony trio di Leroy Sibbles al Black Ark di Perry: rocksteady maturato in roots.",
-      "startHere": false,
-      "id": "the-heptones-party-time",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/UNc7M-L-8sYgwac2P5o4MaCyZsVl5wzttRcNaqy0iL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODEz/NTctMTM1MjY1ODM2/NS02MDM2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Junior Murvin",
-      "title": "Police and Thieves",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "Il falsetto celestiale su produzione Perry: la title track ispirò i Clash.",
-      "startHere": false,
-      "id": "junior-murvin-police-and-thieves",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/AMkbuW8zPiEywWVbVjTql9rf90ZojCB9fBpD_o8Kegs/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNDYw/My0xNjA0MjQ1ODE1/LTM4ODIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Israel Vibration",
-      "title": "The Same Song",
-      "year": 1978,
-      "country": "xx",
-      "blurb": "Trio di rasta colpiti dalla polio: armonie fragili e roots devozionale purissimo.",
-      "startHere": false,
-      "id": "israel-vibration-the-same-song",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/BUVrBigi5ZeID7gkCHD6Gtk8Mf22mlBOPqTBtpebk6Y/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTUz/MTAtMTQxMzkxNTcw/Mi03MDEwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Horace Andy",
-      "title": "In the Light",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "Il vibrato inconfondibile poi prestato ai Massive Attack: roots sospeso e intimo.",
-      "startHere": false,
-      "id": "horace-andy-in-the-light",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/M-SfW3Ah8_SZm1P9EiYL76Fq17T__dxPVGI1bRJdk5E/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTYw/NzAxLTE1ODQ3Njk0/NTktMTkwNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Gregory Isaacs",
-      "title": "Cool Ruler",
-      "year": 1978,
-      "country": "xx",
-      "blurb": "Il 'Lonely Lover' tra lovers e roots: la voce più elegante e malinconica di Kingston.",
-      "startHere": false,
-      "id": "gregory-isaacs-cool-ruler",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/H-5BiAcxt9VC9TTvghgeTQbxmz_SlpNlpXm32QuE3sI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTA5/My0xMzk4MTU4MDA3/LTQ4MTEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Dennis Brown",
-      "title": "Visions",
-      "year": 1978,
-      "country": "xx",
-      "blurb": "Il 'Crown Prince of Reggae' col suo capolavoro: 'Love Has Found Its Way' e roots soul.",
-      "startHere": false,
-      "id": "dennis-brown-visions",
-      "grid": {
-        "col": 1,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Black Uhuru",
-      "title": "Sinsemilla",
-      "year": 1980,
-      "country": "xx",
-      "blurb": "Con la ritmica Sly & Robbie: roots muscolare che aprì la strada alla vittoria del primo Grammy reggae.",
-      "startHere": false,
-      "id": "black-uhuru-sinsemilla",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/JwyYk98lnkyXwPFY650icLlNe5k_CQwcecg2YAcqVU4/rs:fit/g:sm/q:90/h:571/w:563/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Nzk1/MzUtMTQ2NTI4MTMz/NC04OTY1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Mighty Diamonds",
-      "title": "Right Time",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Trio di harmony su ritmica Channel One di Sly Dunbar: rockers roots impeccabile.",
-      "startHere": false,
-      "id": "the-mighty-diamonds-right-time",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Sravj5TDJd4JOFfr7rb2nUZwaA3BYAroqbu8wwOuAuM/rs:fit/g:sm/q:90/h:477/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzk2/MzktMTMwNjM0MDk3/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Toots & The Maytals",
-      "title": "Funky Kingston",
-      "year": 1973,
-      "country": "xx",
-      "blurb": "Reggae, soul e gospel esplosivi: la voce di Toots come una Otis Redding giamaicana.",
-      "startHere": false,
-      "id": "toots-the-maytals-funky-kingston",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/FfMRusWoFyC8mVLFNGcSU9mKkn87j5KvrPnZv5w3LKE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzc4/MzMxLTE1NzMzMjEz/MjMtNzE2Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Peter Tosh",
-      "title": "Equal Rights",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "'Get Up, Stand Up' e 'Downpressor Man': il manifesto politico più duro dell'ex Wailer.",
-      "startHere": false,
-      "id": "peter-tosh-equal-rights",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/yZ9uwCr4e2Fy_R1q-RkqWM1Vf31MajZoGIeEqrzFD5E/rs:fit/g:sm/q:90/h:596/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTY0/Mi0xMjgwNjY0OTE0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Third World",
-      "title": "96 Degrees in the Shade",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "La title track rievoca la rivolta di Paul Bogle: roots band raffinata e internazionale.",
-      "startHere": false,
-      "id": "third-world-96-degrees-in-the-shade",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/M_GLZShVG2WddhFCa73RjV7gGJo3aMuXab1rbBEIjq0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjI4/MTQtMTI4MzI1MDcy/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Wailing Souls",
-      "title": "Wild Suspense",
-      "year": 1979,
-      "country": "xx",
-      "blurb": "Harmony group storico con brani Studio One rifatti in chiave roots per Island.",
-      "startHere": false,
-      "id": "the-wailing-souls-wild-suspense",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/39UDwlGnZt-HIUFRCaFNLf7v340EccqFU1JwhqT10WY/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzAx/NzctMTYwNDI0NzEy/NC0zODM4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Johnny Clarke",
-      "title": "Rockers Time Now",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Voce del 'flying cymbals' style prodotto da Bunny Lee: roots da sound system.",
-      "startHere": false,
-      "id": "johnny-clarke-rockers-time-now",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/YSyxVNAaGyLZlAU-t1BCzyeg9UACdZzJ_sGvpwzYRDg/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTgw/NjAtMTM2NDI4NzIy/Mi02ODQ5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bob Marley & The Wailers",
-      "title": "Survival",
-      "year": 1979,
-      "country": "xx",
-      "blurb": "L'album più panafricano di Marley: 'Zimbabwe', 'Africa Unite' e le bandiere del continente.",
-      "startHere": false,
-      "id": "bob-marley-the-wailers-survival",
-      "grid": {
-        "col": 4,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/4u778x2h81QRBXVKZISqb2FqwAu-FTbjdvC4uX4g9-w/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDA1/NzkyLTE1ODc3MjAx/NTEtNDQxMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Prince Far I",
-      "title": "Psalms for I",
-      "year": 1975,
-      "country": "xx",
-      "blurb": "La voce cavernosa del 'Voice of Thunder' recita i Salmi: roots deejay liturgico.",
-      "startHere": false,
-      "id": "prince-far-i-psalms-for-i",
-      "grid": {
-        "col": 5,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/zC_Up6mZiQNqITdz3XqxUQAbyUfZMNbgtreRGiMQz3w/rs:fit/g:sm/q:90/h:371/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODI3/OC0xNTM2ODM3MzMx/LTM1MTkuanBlZw.jpeg"
-    }
-  ]
+  {
+   "artist": "Bob Marley & The Wailers",
+   "title": "Natty Dread",
+   "year": 1974,
+   "country": "xx",
+   "blurb": "Primo album senza Tosh e Livingston: 'No Woman No Cry' e le I-Threes al coro.",
+   "startHere": true,
+   "id": "bob-marley-the-wailers-natty-dread",
+   "artworkUrl": "https://i.discogs.com/OnivsrH6yMOwrLh3tl6rOB51nWJqVjJGlMytTCysUyQ/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTk2/OC0xMzM3ODg4MzE0/LTY5MjcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Burning Spear",
+   "title": "Marcus Garvey",
+   "year": 1975,
+   "country": "xx",
+   "blurb": "Winston Rodney canta Garvey su ritmi Black Disciples: roots ipnotico e nyabinghi.",
+   "startHere": true,
+   "id": "burning-spear-marcus-garvey",
+   "artworkUrl": "https://i.discogs.com/3AvOIoB_WzYLIMFGMyLLktaWRkLg24YnDDariQbt8H8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTM2/NTgtMTQxNjkxNzc1/OS0yMzg5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Abyssinians",
+   "title": "Satta Massagana",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "La title track in amarico è un salmo rasta: armonie sacre e minori profondissimi.",
+   "startHere": true,
+   "id": "the-abyssinians-satta-massagana",
+   "artworkUrl": "https://i.discogs.com/jkebRo9Nh_lAshiBxDPZ3riTYHjkyXehPHLjtk7AfGY/rs:fit/g:sm/q:90/h:400/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjkz/ODktMTQzODc2MzAz/MS03NzUzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Culture",
+   "title": "Two Sevens Clash",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "La profezia di Joseph Hill sul 7 luglio 1977 paralizzò Kingston: apocalisse in armonia.",
+   "startHere": true,
+   "id": "culture-two-sevens-clash",
+   "artworkUrl": "https://i.discogs.com/MDrrlyCdvyLx7W5QPwoPXbTJqQqux1-gzGBCiOPcwj0/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODUx/MzEtMTM4MzQ5NzA1/Ni04NTEyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Congos",
+   "title": "Heart of the Congos",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "Prodotto da Lee Perry al Black Ark: falsetto di Cedric Myton e mix denso come nessun altro.",
+   "startHere": true,
+   "id": "the-congos-heart-of-the-congos",
+   "artworkUrl": "https://i.discogs.com/_nddXwqOXUN-YHArRC3lKLoglwUqe95tuPr7HMn0-BA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTY5/MS0xNjI4NDU4Mjcz/LTExMzMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Bob Marley & The Wailers",
+   "title": "Catch a Fire",
+   "year": 1973,
+   "country": "xx",
+   "blurb": "L'esordio Island che portò il reggae al rock: chitarre sovraincise per il mercato internazionale.",
+   "startHere": false,
+   "id": "bob-marley-the-wailers-catch-a-fire",
+   "artworkUrl": "https://i.discogs.com/LtzAp5n06fafNlvXlrEWbkh80a66PmRVc8H29b--zvE/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDk3/Mi0xNzA1NTkwODQ1/LTE4NTQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Peter Tosh",
+   "title": "Legalize It",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Esordio solista militante dell'ex Wailer: la title track divenne inno della cannabis.",
+   "startHere": false,
+   "id": "peter-tosh-legalize-it",
+   "artworkUrl": "https://i.discogs.com/WMt_SFbB0Kdmm7CVcVIArkrACm0ZtkA5V2lB26Pjpog/rs:fit/g:sm/q:90/h:602/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjg3/NjItMTMxNzE5NTQ4/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bunny Wailer",
+   "title": "Blackheart Man",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Il terzo Wailer firma un capolavoro roots spirituale con Tosh e Marley ospiti.",
+   "startHere": false,
+   "id": "bunny-wailer-blackheart-man",
+   "artworkUrl": "https://i.discogs.com/U0E4d8XYk7djiT407mMoijbjGC2R5y246Dn1yWVS8nw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MDcz/MS0xNDQ3MDEwNTgw/LTQwNzAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Max Romeo & The Upsetters",
+   "title": "War Ina Babylon",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Prodotto da Lee Perry: 'Chase the Devil' col suo verso su Lucifero e i pantaloni di ferro.",
+   "startHere": false,
+   "id": "max-romeo-the-upsetters-war-ina-babylon",
+   "artworkUrl": "https://i.discogs.com/I3CrvGQXw1JOIt6WD2jiXIjRTLI_qcMTpQWKxj8XO3I/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDUw/NzQtMTQ2MzU2NzA0/NS04NDk1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Heptones",
+   "title": "Party Time",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "Harmony trio di Leroy Sibbles al Black Ark di Perry: rocksteady maturato in roots.",
+   "startHere": false,
+   "id": "the-heptones-party-time",
+   "artworkUrl": "https://i.discogs.com/UNc7M-L-8sYgwac2P5o4MaCyZsVl5wzttRcNaqy0iL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODEz/NTctMTM1MjY1ODM2/NS02MDM2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Junior Murvin",
+   "title": "Police and Thieves",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "Il falsetto celestiale su produzione Perry: la title track ispirò i Clash.",
+   "startHere": false,
+   "id": "junior-murvin-police-and-thieves",
+   "artworkUrl": "https://i.discogs.com/AMkbuW8zPiEywWVbVjTql9rf90ZojCB9fBpD_o8Kegs/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNDYw/My0xNjA0MjQ1ODE1/LTM4ODIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Israel Vibration",
+   "title": "The Same Song",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Trio di rasta colpiti dalla polio: armonie fragili e roots devozionale purissimo.",
+   "startHere": false,
+   "id": "israel-vibration-the-same-song",
+   "artworkUrl": "https://i.discogs.com/BUVrBigi5ZeID7gkCHD6Gtk8Mf22mlBOPqTBtpebk6Y/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTUz/MTAtMTQxMzkxNTcw/Mi03MDEwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Horace Andy",
+   "title": "In the Light",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "Il vibrato inconfondibile poi prestato ai Massive Attack: roots sospeso e intimo.",
+   "startHere": false,
+   "id": "horace-andy-in-the-light",
+   "artworkUrl": "https://i.discogs.com/M-SfW3Ah8_SZm1P9EiYL76Fq17T__dxPVGI1bRJdk5E/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTYw/NzAxLTE1ODQ3Njk0/NTktMTkwNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Gregory Isaacs",
+   "title": "Cool Ruler",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Il 'Lonely Lover' tra lovers e roots: la voce più elegante e malinconica di Kingston.",
+   "startHere": false,
+   "id": "gregory-isaacs-cool-ruler",
+   "artworkUrl": "https://i.discogs.com/H-5BiAcxt9VC9TTvghgeTQbxmz_SlpNlpXm32QuE3sI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTA5/My0xMzk4MTU4MDA3/LTQ4MTEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Dennis Brown",
+   "title": "Visions",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Il 'Crown Prince of Reggae' col suo capolavoro: 'Love Has Found Its Way' e roots soul.",
+   "startHere": false,
+   "id": "dennis-brown-visions"
+  },
+  {
+   "artist": "Black Uhuru",
+   "title": "Sinsemilla",
+   "year": 1980,
+   "country": "xx",
+   "blurb": "Con la ritmica Sly & Robbie: roots muscolare che aprì la strada alla vittoria del primo Grammy reggae.",
+   "startHere": false,
+   "id": "black-uhuru-sinsemilla",
+   "artworkUrl": "https://i.discogs.com/JwyYk98lnkyXwPFY650icLlNe5k_CQwcecg2YAcqVU4/rs:fit/g:sm/q:90/h:571/w:563/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Nzk1/MzUtMTQ2NTI4MTMz/NC04OTY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Mighty Diamonds",
+   "title": "Right Time",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Trio di harmony su ritmica Channel One di Sly Dunbar: rockers roots impeccabile.",
+   "startHere": false,
+   "id": "the-mighty-diamonds-right-time",
+   "artworkUrl": "https://i.discogs.com/Sravj5TDJd4JOFfr7rb2nUZwaA3BYAroqbu8wwOuAuM/rs:fit/g:sm/q:90/h:477/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzk2/MzktMTMwNjM0MDk3/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Toots & The Maytals",
+   "title": "Funky Kingston",
+   "year": 1973,
+   "country": "xx",
+   "blurb": "Reggae, soul e gospel esplosivi: la voce di Toots come una Otis Redding giamaicana.",
+   "startHere": false,
+   "id": "toots-the-maytals-funky-kingston",
+   "artworkUrl": "https://i.discogs.com/FfMRusWoFyC8mVLFNGcSU9mKkn87j5KvrPnZv5w3LKE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzc4/MzMxLTE1NzMzMjEz/MjMtNzE2Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Peter Tosh",
+   "title": "Equal Rights",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "'Get Up, Stand Up' e 'Downpressor Man': il manifesto politico più duro dell'ex Wailer.",
+   "startHere": false,
+   "id": "peter-tosh-equal-rights",
+   "artworkUrl": "https://i.discogs.com/yZ9uwCr4e2Fy_R1q-RkqWM1Vf31MajZoGIeEqrzFD5E/rs:fit/g:sm/q:90/h:596/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTY0/Mi0xMjgwNjY0OTE0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Third World",
+   "title": "96 Degrees in the Shade",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "La title track rievoca la rivolta di Paul Bogle: roots band raffinata e internazionale.",
+   "startHere": false,
+   "id": "third-world-96-degrees-in-the-shade",
+   "artworkUrl": "https://i.discogs.com/M_GLZShVG2WddhFCa73RjV7gGJo3aMuXab1rbBEIjq0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjI4/MTQtMTI4MzI1MDcy/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Wailing Souls",
+   "title": "Wild Suspense",
+   "year": 1979,
+   "country": "xx",
+   "blurb": "Harmony group storico con brani Studio One rifatti in chiave roots per Island.",
+   "startHere": false,
+   "id": "the-wailing-souls-wild-suspense",
+   "artworkUrl": "https://i.discogs.com/39UDwlGnZt-HIUFRCaFNLf7v340EccqFU1JwhqT10WY/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzAx/NzctMTYwNDI0NzEy/NC0zODM4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Johnny Clarke",
+   "title": "Rockers Time Now",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Voce del 'flying cymbals' style prodotto da Bunny Lee: roots da sound system.",
+   "startHere": false,
+   "id": "johnny-clarke-rockers-time-now",
+   "artworkUrl": "https://i.discogs.com/YSyxVNAaGyLZlAU-t1BCzyeg9UACdZzJ_sGvpwzYRDg/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTgw/NjAtMTM2NDI4NzIy/Mi02ODQ5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bob Marley & The Wailers",
+   "title": "Survival",
+   "year": 1979,
+   "country": "xx",
+   "blurb": "L'album più panafricano di Marley: 'Zimbabwe', 'Africa Unite' e le bandiere del continente.",
+   "startHere": false,
+   "id": "bob-marley-the-wailers-survival",
+   "artworkUrl": "https://i.discogs.com/4u778x2h81QRBXVKZISqb2FqwAu-FTbjdvC4uX4g9-w/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDA1/NzkyLTE1ODc3MjAx/NTEtNDQxMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Prince Far I",
+   "title": "Psalms for I",
+   "year": 1975,
+   "country": "xx",
+   "blurb": "La voce cavernosa del 'Voice of Thunder' recita i Salmi: roots deejay liturgico.",
+   "startHere": false,
+   "id": "prince-far-i-psalms-for-i",
+   "artworkUrl": "https://i.discogs.com/zC_Up6mZiQNqITdz3XqxUQAbyUfZMNbgtreRGiMQz3w/rs:fit/g:sm/q:90/h:371/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODI3/OC0xNTM2ODM3MzMx/LTM1MTkuanBlZw.jpeg"
+  }
+ ]
 }

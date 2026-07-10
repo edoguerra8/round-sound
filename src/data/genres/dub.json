@@ -1,319 +1,231 @@
 {
-  "id": "dub",
-  "title": "Dub",
-  "family": "jamaica",
-  "palette": {
-    "bg": "#eaf2f8",
-    "accent": "#3498db",
-    "fg": "#1a1a1a"
+ "id": "dub",
+ "title": "Dub",
+ "family": "jamaica",
+ "palette": {
+  "bg": "#eaf2f8",
+  "accent": "#3498db",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Dub: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "King Tubby & The Aggrovators",
+   "title": "Dub from the Roots",
+   "year": 1974,
+   "country": "xx",
+   "blurb": "Osbourne Ruddock scolpisce il dub al mixer: eco, riverbero e drop-out come strumenti.",
+   "startHere": true,
+   "id": "king-tubby-the-aggrovators-dub-from-the-roots",
+   "artworkUrl": "https://i.discogs.com/Ngs_9gukQt9bFXpz6B15IhLMkF6PVEsOHh8AEq8ilBI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTcz/OC0xMzMxMDI3MTYw/LmpwZWc.jpeg"
   },
-  "intro": "Dub: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "King Tubby & The Aggrovators",
-      "title": "Dub from the Roots",
-      "year": 1974,
-      "country": "xx",
-      "blurb": "Osbourne Ruddock scolpisce il dub al mixer: eco, riverbero e drop-out come strumenti.",
-      "startHere": true,
-      "id": "king-tubby-the-aggrovators-dub-from-the-roots",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Ngs_9gukQt9bFXpz6B15IhLMkF6PVEsOHh8AEq8ilBI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTcz/OC0xMzMxMDI3MTYw/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Augustus Pablo",
-      "title": "King Tubbys Meets Rockers Uptown",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "La melodica di Pablo mixata da Tubby: la title track è la vetta assoluta del dub.",
-      "startHere": true,
-      "id": "augustus-pablo-king-tubbys-meets-rockers-uptown",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/eEHUfpzcMec49VQt6gsDykd3p39CwCc0uqacD706lSA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg0/OC0xNTkwNTcyNzYz/LTMyMTkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Lee Perry & The Upsetters",
-      "title": "Super Ape",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Il Black Ark come strumento: dub psichedelico, torbido e visionario di Scratch Perry.",
-      "startHere": true,
-      "id": "lee-perry-the-upsetters-super-ape",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/BYxmzd9A6d_PM4V7YqxWVsyQJs4p3wyVUpWZDvuNIfw/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njg0/NTIxLTE3ODIwNDEz/MzktNzA4MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Scientist",
-      "title": "Scientist Rids the World of the Evil Curse of the Vampires",
-      "year": 1981,
-      "country": "xx",
-      "blurb": "Allievo di Tubby: dub da fumetto horror su ritmiche Roots Radics, copertine leggendarie.",
-      "startHere": true,
-      "id": "scientist-scientist-rids-the-world-of-the-evil-curse-of-the-vampires",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/-NnQbuLKaqqebZdVcbPibsiNphfp-SF2QGKjz1rsQZ0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODI4/LTE2NDM5ODk4NDQt/Njk5NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Upsetters",
-      "title": "Blackboard Jungle Dub",
-      "year": 1973,
-      "country": "xx",
-      "blurb": "Perry e Tubby insieme: uno dei primissimi album dub della storia, mixaggio pionieristico.",
-      "startHere": true,
-      "id": "the-upsetters-blackboard-jungle-dub",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/v2jG2rwI9-t5k5H3dAAZctUzgptUj8lr7J5mI6mQtqg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDA5/MjEtMTI5NDU2NzY5/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Keith Hudson",
-      "title": "Pick a Dub",
-      "year": 1974,
-      "country": "xx",
-      "blurb": "Il 'Dark Prince of Reggae' firma uno dei primi album concepiti interamente come dub.",
-      "startHere": false,
-      "id": "keith-hudson-pick-a-dub",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/t6d1yQJLdaqpllVtj2cNi7MnILjLbdKsmCfTKHRjx1A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODA1/MjQtMTQ4MTU0MDE5/Mi04NzE1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Augustus Pablo",
-      "title": "East of the River Nile",
-      "year": 1978,
-      "country": "xx",
-      "blurb": "Il 'Far East sound' orientaleggiante della melodica: dub strumentale contemplativo.",
-      "startHere": false,
-      "id": "augustus-pablo-east-of-the-river-nile",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/-HPEMyiEshhrQwSmDkOoFM8YhX84BXShL-S_obB3KiU/rs:fit/g:sm/q:90/h:448/w:457/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzE3/NS0xNDE2NTE2OTc1/LTE1NjguanBlZw.jpeg"
-    },
-    {
-      "artist": "Lee Perry",
-      "title": "Return of the Super Ape",
-      "year": 1978,
-      "country": "xx",
-      "blurb": "Sequel ancora più lisergico del Black Ark: dub e canto disciolti nell'eco.",
-      "startHere": false,
-      "id": "lee-perry-return-of-the-super-ape",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/fDIyZd-EYrdbyV8p8y1CTHFEwUeiU337eG9vxc-HjHE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzA2/ODI3LTE2MzAwNjc1/NjYtNzU4Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Prince Jammy",
-      "title": "Kamikaze Dub",
-      "year": 1979,
-      "country": "xx",
-      "blurb": "Altro allievo di Tubby, futuro King Jammy: dub aggressivo prima della rivoluzione digitale.",
-      "startHere": false,
-      "id": "prince-jammy-kamikaze-dub",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1d/8d/06/1d8d068e-c61a-8bf0-1269-54065a1923c0/054645702263.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/kamikazi-dub/818724993"
-    },
-    {
-      "artist": "Joe Gibbs & The Professionals",
-      "title": "African Dub All-Mighty Chapter 3",
-      "year": 1978,
-      "country": "xx",
-      "blurb": "Mixato da Errol Thompson: effetti da fumetto, telefoni e sirene nel dub commerciale di successo.",
-      "startHere": false,
-      "id": "joe-gibbs-the-professionals-african-dub-all-mighty-chapter-3",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/xCiufJVsXbxYWhOg9LgvT_UZ6KpRKR5xcq0VNZMwpRo/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzAx/NTUtMTQ3MjEyNTQz/OC00Nzg1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Scientist",
-      "title": "Scientist Meets the Space Invaders",
-      "year": 1981,
-      "country": "xx",
-      "blurb": "Ritmiche Roots Radics e tema videogame: dub minimale e chirurgico dei primi anni '80.",
-      "startHere": false,
-      "id": "scientist-scientist-meets-the-space-invaders",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/W9Wq8Bno5ERfIQWaIyCFiEQgLPfQGJ8PmYCEISeIoVQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjg3/Ni0xNDQ1MTAyMjg0/LTgwMjMuanBlZw.jpeg"
-    },
-    {
-      "artist": "King Tubby",
-      "title": "King Tubbys Meets the Rockers Uptown",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Edizione a nome Tubby dei master di Pablo: manuale di riferimento del dub roots.",
-      "startHere": false,
-      "id": "king-tubby-king-tubbys-meets-the-rockers-uptown",
-      "grid": {
-        "col": 2,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Yabby You",
-      "title": "King Tubby's Prophecy of Dub",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Le ritmiche mistiche di Vivian Jackson passate al mixer di Tubby: dub profetico e rasta.",
-      "startHere": false,
-      "id": "yabby-you-king-tubby-s-prophecy-of-dub",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/ce/56/25ce5656-585d-1bf0-cc8e-5b31119c9868/793591866963_cover.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/king-tubbys-prophecies-of-dub/1493843763"
-    },
-    {
-      "artist": "Niney the Observer",
-      "title": "Dubbing with the Observer",
-      "year": 1975,
-      "country": "xx",
-      "blurb": "Winston Holness mixato da Tubby: dub roots cupo dagli studi Observer.",
-      "startHere": false,
-      "id": "niney-the-observer-dubbing-with-the-observer",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/WDP2V2I6h4ZSEhhlvqrwu7MzKvlPl1RBlnH40r0i5Y0/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MzE3/MzYtMTM2ODY1MzYy/OS0zMjA0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tommy McCook & The Aggrovators",
-      "title": "Cookin'",
-      "year": 1974,
-      "country": "xx",
-      "blurb": "Il sax degli Skatalites incontra il dub di Bunny Lee e Tubby: strumentale ed eco.",
-      "startHere": false,
-      "id": "tommy-mccook-the-aggrovators-cookin",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/3DCtk0N_uSLOIp3Fa2tHIspwHmsZFrhhXyqLEMcEJfg/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NjMy/MC0xMTI3NzM4ODY2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Glen Brown & King Tubby",
-      "title": "Termination Dub",
-      "year": 1996,
-      "country": "xx",
-      "blurb": "Raccolta di master 1973-79: il 'Rhythm Master' Glen Brown mixato da Tubby, dub arcaico.",
-      "startHere": false,
-      "id": "glen-brown-king-tubby-termination-dub",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/2MwUZTgqo2B1HP8HTWj3neeJxIuThdV5h-_FCbSj-Nk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDg5/NC0xMzQ5NjExMjMx/LTc1MTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Revolutionaries",
-      "title": "Vital Dub: Well Charged",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "La band di Channel One in versione dub: il 'rockers' sound scarnificato da Sly Dunbar.",
-      "startHere": false,
-      "id": "the-revolutionaries-vital-dub-well-charged",
-      "grid": {
-        "col": 2,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Bunny Lee & King Tubby",
-      "title": "Dub Gone Crazy: The Evolution of Dub at King Tubby's",
-      "year": 1994,
-      "country": "xx",
-      "blurb": "Antologia Blood & Fire che documenta l'officina di Tubby con note di ascolto esemplari.",
-      "startHere": false,
-      "id": "bunny-lee-king-tubby-dub-gone-crazy-the-evolution-of-dub-at-king-tubby-s",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ztDJhdHLUdkm8k1sC2i8rtLaIjH0j2Wjb8V8cLHcGpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MjU4/Ny0xNDYyMzU4ODEx/LTM0ODUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Mikey Dread",
-      "title": "Dread at the Controls",
-      "year": 1979,
-      "country": "xx",
-      "blurb": "Il dj radiofonico che portò il dub in FM: sperimentale e amato dai Clash.",
-      "startHere": false,
-      "id": "mikey-dread-dread-at-the-controls",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Jp3WburcGuhc3mRBmw-BpFcO6MTi-hw_qgMHSHJlSOc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTQ4/NzQtMTQ1NzM0MTAy/NC02MzE4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Prince Far I & The Arabs",
-      "title": "Cry Tuff Dub Encounter Chapter 1",
-      "year": 1978,
-      "country": "xx",
-      "blurb": "Prodotto con Adrian Sherwood: dub roots cupo, ponte verso la scena britannica.",
-      "startHere": false,
-      "id": "prince-far-i-the-arabs-cry-tuff-dub-encounter-chapter-1",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/aMazl6bv3_Kj0WpKm2ihQkTMS95Csps6vVCXjX9OT9E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTI3/Mi0xMzU5NjQzNjM3/LTUyMzUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Various Artists",
-      "title": "If Deejay Was Your Trade: The Dreads at King Tubbys 1974-1977",
-      "year": 1994,
-      "country": "xx",
-      "blurb": "Antologia Blood & Fire sui deejay dell'era Tubby: dub e toasting fusi alla radice.",
-      "startHere": false,
-      "id": "various-artists-if-deejay-was-your-trade-the-dreads-at-king-tubbys-1974-1977",
-      "grid": {
-        "col": 1,
-        "row": 5
-      }
-    },
-    {
-      "artist": "Errol Brown & King Tubby",
-      "title": "Musical Analysis",
-      "year": 1978,
-      "country": "xx",
-      "blurb": "Ingegnere di Treasure Isle: mix dub eleganti dai master rocksteady di Duke Reid.",
-      "startHere": false,
-      "id": "errol-brown-king-tubby-musical-analysis",
-      "grid": {
-        "col": 2,
-        "row": 5
-      }
-    }
-  ]
+  {
+   "artist": "Augustus Pablo",
+   "title": "King Tubbys Meets Rockers Uptown",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "La melodica di Pablo mixata da Tubby: la title track è la vetta assoluta del dub.",
+   "startHere": true,
+   "id": "augustus-pablo-king-tubbys-meets-rockers-uptown",
+   "artworkUrl": "https://i.discogs.com/eEHUfpzcMec49VQt6gsDykd3p39CwCc0uqacD706lSA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg0/OC0xNTkwNTcyNzYz/LTMyMTkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Lee Perry & The Upsetters",
+   "title": "Super Ape",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Il Black Ark come strumento: dub psichedelico, torbido e visionario di Scratch Perry.",
+   "startHere": true,
+   "id": "lee-perry-the-upsetters-super-ape",
+   "artworkUrl": "https://i.discogs.com/BYxmzd9A6d_PM4V7YqxWVsyQJs4p3wyVUpWZDvuNIfw/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njg0/NTIxLTE3ODIwNDEz/MzktNzA4MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Scientist",
+   "title": "Scientist Rids the World of the Evil Curse of the Vampires",
+   "year": 1981,
+   "country": "xx",
+   "blurb": "Allievo di Tubby: dub da fumetto horror su ritmiche Roots Radics, copertine leggendarie.",
+   "startHere": true,
+   "id": "scientist-scientist-rids-the-world-of-the-evil-curse-of-the-vampires",
+   "artworkUrl": "https://i.discogs.com/-NnQbuLKaqqebZdVcbPibsiNphfp-SF2QGKjz1rsQZ0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODI4/LTE2NDM5ODk4NDQt/Njk5NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Upsetters",
+   "title": "Blackboard Jungle Dub",
+   "year": 1973,
+   "country": "xx",
+   "blurb": "Perry e Tubby insieme: uno dei primissimi album dub della storia, mixaggio pionieristico.",
+   "startHere": true,
+   "id": "the-upsetters-blackboard-jungle-dub",
+   "artworkUrl": "https://i.discogs.com/v2jG2rwI9-t5k5H3dAAZctUzgptUj8lr7J5mI6mQtqg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDA5/MjEtMTI5NDU2NzY5/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Keith Hudson",
+   "title": "Pick a Dub",
+   "year": 1974,
+   "country": "xx",
+   "blurb": "Il 'Dark Prince of Reggae' firma uno dei primi album concepiti interamente come dub.",
+   "startHere": false,
+   "id": "keith-hudson-pick-a-dub",
+   "artworkUrl": "https://i.discogs.com/t6d1yQJLdaqpllVtj2cNi7MnILjLbdKsmCfTKHRjx1A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODA1/MjQtMTQ4MTU0MDE5/Mi04NzE1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Augustus Pablo",
+   "title": "East of the River Nile",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Il 'Far East sound' orientaleggiante della melodica: dub strumentale contemplativo.",
+   "startHere": false,
+   "id": "augustus-pablo-east-of-the-river-nile",
+   "artworkUrl": "https://i.discogs.com/-HPEMyiEshhrQwSmDkOoFM8YhX84BXShL-S_obB3KiU/rs:fit/g:sm/q:90/h:448/w:457/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzE3/NS0xNDE2NTE2OTc1/LTE1NjguanBlZw.jpeg"
+  },
+  {
+   "artist": "Lee Perry",
+   "title": "Return of the Super Ape",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Sequel ancora più lisergico del Black Ark: dub e canto disciolti nell'eco.",
+   "startHere": false,
+   "id": "lee-perry-return-of-the-super-ape",
+   "artworkUrl": "https://i.discogs.com/fDIyZd-EYrdbyV8p8y1CTHFEwUeiU337eG9vxc-HjHE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzA2/ODI3LTE2MzAwNjc1/NjYtNzU4Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Prince Jammy",
+   "title": "Kamikaze Dub",
+   "year": 1979,
+   "country": "xx",
+   "blurb": "Altro allievo di Tubby, futuro King Jammy: dub aggressivo prima della rivoluzione digitale.",
+   "startHere": false,
+   "id": "prince-jammy-kamikaze-dub",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1d/8d/06/1d8d068e-c61a-8bf0-1269-54065a1923c0/054645702263.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/kamikazi-dub/818724993"
+  },
+  {
+   "artist": "Joe Gibbs & The Professionals",
+   "title": "African Dub All-Mighty Chapter 3",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Mixato da Errol Thompson: effetti da fumetto, telefoni e sirene nel dub commerciale di successo.",
+   "startHere": false,
+   "id": "joe-gibbs-the-professionals-african-dub-all-mighty-chapter-3",
+   "artworkUrl": "https://i.discogs.com/xCiufJVsXbxYWhOg9LgvT_UZ6KpRKR5xcq0VNZMwpRo/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzAx/NTUtMTQ3MjEyNTQz/OC00Nzg1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Scientist",
+   "title": "Scientist Meets the Space Invaders",
+   "year": 1981,
+   "country": "xx",
+   "blurb": "Ritmiche Roots Radics e tema videogame: dub minimale e chirurgico dei primi anni '80.",
+   "startHere": false,
+   "id": "scientist-scientist-meets-the-space-invaders",
+   "artworkUrl": "https://i.discogs.com/W9Wq8Bno5ERfIQWaIyCFiEQgLPfQGJ8PmYCEISeIoVQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjg3/Ni0xNDQ1MTAyMjg0/LTgwMjMuanBlZw.jpeg"
+  },
+  {
+   "artist": "King Tubby",
+   "title": "King Tubbys Meets the Rockers Uptown",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Edizione a nome Tubby dei master di Pablo: manuale di riferimento del dub roots.",
+   "startHere": false,
+   "id": "king-tubby-king-tubbys-meets-the-rockers-uptown"
+  },
+  {
+   "artist": "Yabby You",
+   "title": "King Tubby's Prophecy of Dub",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Le ritmiche mistiche di Vivian Jackson passate al mixer di Tubby: dub profetico e rasta.",
+   "startHere": false,
+   "id": "yabby-you-king-tubby-s-prophecy-of-dub",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/ce/56/25ce5656-585d-1bf0-cc8e-5b31119c9868/793591866963_cover.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/king-tubbys-prophecies-of-dub/1493843763"
+  },
+  {
+   "artist": "Niney the Observer",
+   "title": "Dubbing with the Observer",
+   "year": 1975,
+   "country": "xx",
+   "blurb": "Winston Holness mixato da Tubby: dub roots cupo dagli studi Observer.",
+   "startHere": false,
+   "id": "niney-the-observer-dubbing-with-the-observer",
+   "artworkUrl": "https://i.discogs.com/WDP2V2I6h4ZSEhhlvqrwu7MzKvlPl1RBlnH40r0i5Y0/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MzE3/MzYtMTM2ODY1MzYy/OS0zMjA0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tommy McCook & The Aggrovators",
+   "title": "Cookin'",
+   "year": 1974,
+   "country": "xx",
+   "blurb": "Il sax degli Skatalites incontra il dub di Bunny Lee e Tubby: strumentale ed eco.",
+   "startHere": false,
+   "id": "tommy-mccook-the-aggrovators-cookin",
+   "artworkUrl": "https://i.discogs.com/3DCtk0N_uSLOIp3Fa2tHIspwHmsZFrhhXyqLEMcEJfg/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NjMy/MC0xMTI3NzM4ODY2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Glen Brown & King Tubby",
+   "title": "Termination Dub",
+   "year": 1996,
+   "country": "xx",
+   "blurb": "Raccolta di master 1973-79: il 'Rhythm Master' Glen Brown mixato da Tubby, dub arcaico.",
+   "startHere": false,
+   "id": "glen-brown-king-tubby-termination-dub",
+   "artworkUrl": "https://i.discogs.com/2MwUZTgqo2B1HP8HTWj3neeJxIuThdV5h-_FCbSj-Nk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDg5/NC0xMzQ5NjExMjMx/LTc1MTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Revolutionaries",
+   "title": "Vital Dub: Well Charged",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "La band di Channel One in versione dub: il 'rockers' sound scarnificato da Sly Dunbar.",
+   "startHere": false,
+   "id": "the-revolutionaries-vital-dub-well-charged"
+  },
+  {
+   "artist": "Bunny Lee & King Tubby",
+   "title": "Dub Gone Crazy: The Evolution of Dub at King Tubby's",
+   "year": 1994,
+   "country": "xx",
+   "blurb": "Antologia Blood & Fire che documenta l'officina di Tubby con note di ascolto esemplari.",
+   "startHere": false,
+   "id": "bunny-lee-king-tubby-dub-gone-crazy-the-evolution-of-dub-at-king-tubby-s",
+   "artworkUrl": "https://i.discogs.com/ztDJhdHLUdkm8k1sC2i8rtLaIjH0j2Wjb8V8cLHcGpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MjU4/Ny0xNDYyMzU4ODEx/LTM0ODUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Mikey Dread",
+   "title": "Dread at the Controls",
+   "year": 1979,
+   "country": "xx",
+   "blurb": "Il dj radiofonico che portò il dub in FM: sperimentale e amato dai Clash.",
+   "startHere": false,
+   "id": "mikey-dread-dread-at-the-controls",
+   "artworkUrl": "https://i.discogs.com/Jp3WburcGuhc3mRBmw-BpFcO6MTi-hw_qgMHSHJlSOc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTQ4/NzQtMTQ1NzM0MTAy/NC02MzE4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Prince Far I & The Arabs",
+   "title": "Cry Tuff Dub Encounter Chapter 1",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Prodotto con Adrian Sherwood: dub roots cupo, ponte verso la scena britannica.",
+   "startHere": false,
+   "id": "prince-far-i-the-arabs-cry-tuff-dub-encounter-chapter-1",
+   "artworkUrl": "https://i.discogs.com/aMazl6bv3_Kj0WpKm2ihQkTMS95Csps6vVCXjX9OT9E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTI3/Mi0xMzU5NjQzNjM3/LTUyMzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Various Artists",
+   "title": "If Deejay Was Your Trade: The Dreads at King Tubbys 1974-1977",
+   "year": 1994,
+   "country": "xx",
+   "blurb": "Antologia Blood & Fire sui deejay dell'era Tubby: dub e toasting fusi alla radice.",
+   "startHere": false,
+   "id": "various-artists-if-deejay-was-your-trade-the-dreads-at-king-tubbys-1974-1977"
+  },
+  {
+   "artist": "Errol Brown & King Tubby",
+   "title": "Musical Analysis",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Ingegnere di Treasure Isle: mix dub eleganti dai master rocksteady di Duke Reid.",
+   "startHere": false,
+   "id": "errol-brown-king-tubby-musical-analysis"
+  }
+ ]
 }

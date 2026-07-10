@@ -1,293 +1,213 @@
 {
-  "id": "stoner-desert-rock",
-  "title": "Stoner & Desert Rock",
-  "family": "rock",
-  "palette": {
-    "bg": "#f4ecf7",
-    "accent": "#8e44ad",
-    "fg": "#1a1a1a"
+ "id": "stoner-desert-rock",
+ "title": "Stoner & Desert Rock",
+ "family": "rock",
+ "palette": {
+  "bg": "#f4ecf7",
+  "accent": "#8e44ad",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Stoner & Desert Rock: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Kyuss",
+   "title": "Blues for the Red Sun",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Chitarre accordate giù e generatori nel deserto: nasce il desert rock",
+   "startHere": true,
+   "id": "kyuss-blues-for-the-red-sun",
+   "artworkUrl": "https://i.discogs.com/gmUY1GnnPDDQHPcSwnbPHcvcFZlUJIxhZmYWYkjkOL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDgy/ODA0LTE2MTk4MjA2/NjktMjcxOC5qcGVn.jpeg"
   },
-  "intro": "Stoner & Desert Rock: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Kyuss",
-      "title": "Blues for the Red Sun",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Chitarre accordate giù e generatori nel deserto: nasce il desert rock",
-      "startHere": true,
-      "id": "kyuss-blues-for-the-red-sun",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/gmUY1GnnPDDQHPcSwnbPHcvcFZlUJIxhZmYWYkjkOL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDgy/ODA0LTE2MTk4MjA2/NjktMjcxOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Queens of the Stone Age",
-      "title": "Songs for the Deaf",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Con Grohl alla batteria: il robot rock al massimo splendore",
-      "startHere": true,
-      "id": "queens-of-the-stone-age-songs-for-the-deaf",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/WN8k8GL4EmiF0hrwfSoPEHQhdJFBI_9kYArsjgOT5UA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIz/MjQzLTE2NDA2MjMw/NjktOTEzOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sleep",
-      "title": "Dopesmoker",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Un'ora su un solo riff: il monolite definitivo dello stoner-doom",
-      "startHere": true,
-      "id": "sleep-dopesmoker",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/EBSA5GljTIlP-UKxN5MtunBY70De1RwNmVkfEfj__WE/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzcy/My0xNDczOTUxODkz/LTk5NjguanBlZw.jpeg"
-    },
-    {
-      "artist": "Electric Wizard",
-      "title": "Dopethrone",
-      "year": 2000,
-      "country": "gb",
-      "blurb": "Il doom più sporco e catramoso: culto assoluto del pesante",
-      "startHere": true,
-      "id": "electric-wizard-dopethrone",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FQKT7bjKp5LypStRoDp9lopFZ9rYp2ithWEzVaZgkEc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzYx/MzgtMTcyNzI1NTE4/MS03MjkyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kyuss",
-      "title": "Welcome to Sky Valley",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Tre suite fluide: il suono del deserto in forma compiuta",
-      "startHere": false,
-      "id": "kyuss-welcome-to-sky-valley",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FJQ1aBcf0x6OjbQ7_k-J6vSGZfMly-gG-a9olwiLFg4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MTQ5/NTgtMTQ3MjUwNDgy/Mi04MjI4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Queens of the Stone Age",
-      "title": "Rated R",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Feel Good Hit e pop malato: lo stoner diventa arte sofisticata",
-      "startHere": false,
-      "id": "queens-of-the-stone-age-rated-r",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/7-L5Jk45gxCoN-SC9XIPKJcdTD2n2u_TCoNVlT2q3tw/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTAz/MDAtMTY3NjM0MDUx/NS03MDI5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sleep",
-      "title": "Sleep's Holy Mountain",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Sabbath-worship diretto e riff granitici: il classico accessibile",
-      "startHere": false,
-      "id": "sleep-sleep-s-holy-mountain",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/hqT3QEsiWuE1UzeylckIXUGJv-QUryzRCFkd1yp6o9s/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MDA5/MDEtMTQ4NTUyNDAx/Ny01MjIwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Queens of the Stone Age",
-      "title": "...Like Clockwork",
-      "year": 2013,
-      "country": "us",
-      "blurb": "Il capitolo maturo e notturno: ospiti illustri e ferite vere",
-      "startHere": false,
-      "id": "queens-of-the-stone-age-like-clockwork",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/q6Tfcuh0vrxceLmuZMGPVDthm5R-MX_azvfYWM0h-qk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDg0/OTctMTM3MjA4Nzkz/MC00MjMzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sleep",
-      "title": "The Sciences",
-      "year": 2018,
-      "country": "us",
-      "blurb": "Ritorno a sorpresa dopo vent'anni: riff cosmici intatti",
-      "startHere": false,
-      "id": "sleep-the-sciences",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/l13ZpIblG0ad80YRpbj6dZBjjDtrCGag2UgfjqKle54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODkz/MTMxLTE1MjY5MDUw/NjctNzQzMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Queens of the Stone Age",
-      "title": "Queens of the Stone Age",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Homme riparte dai Kyuss: motorik e fuzz ipnotico",
-      "startHere": false,
-      "id": "queens-of-the-stone-age-queens-of-the-stone-age",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/9Ty9RA--8eAAmI4S_5DWOG6dZ27hsew-OAyaBgDivN8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzEy/MjY1LTE2NzIzOTQx/MjUtOTI4MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Fu Manchu",
-      "title": "The Action Is Go",
-      "year": 1997,
-      "country": "us",
-      "blurb": "Skate, furgoni e fuzz: lo stoner californiano più divertente",
-      "startHere": false,
-      "id": "fu-manchu-the-action-is-go",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/0ZcfT4v8KO_yQMJ4DnoG785dUrfseUPS2ST853QpsJY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODY2/NTItMTQ3NDAzMjYy/Ny04NTIyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Monster Magnet",
-      "title": "Dopes to Infinity",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Space-stoner del New Jersey: Negasonic Teenage Warhead",
-      "startHere": false,
-      "id": "monster-magnet-dopes-to-infinity",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/sHZPX_oC8xV08xut09PT8_-3uDOLnxkqsoIa-DI3p9E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTU1/Mi0xNDg5Njc2MjAy/LTI1NzYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Monster Magnet",
-      "title": "Spine of God",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Il trip più lisergico di Wyndorf: proto-stoner allucinato",
-      "startHere": false,
-      "id": "monster-magnet-spine-of-god",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/RM2JbZMhEYw73gfVOXw1wvdax4UEQKrFJKd_gXJukEU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3Mjcy/OS0xNDM2Mjk0OTgy/LTY1NTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Clutch",
-      "title": "Blast Tyrant",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Groove-rock e affabulazione: la band da palco per eccellenza",
-      "startHere": false,
-      "id": "clutch-blast-tyrant",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/u8WqWQX62mzKTc18usphiXfrzi81xg_97CGifJM3Yz0/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNDg4/ODktMTQ1NDE2NTQw/NS0xNzU3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Om",
-      "title": "Advaitic Songs",
-      "year": 2012,
-      "country": "us",
-      "blurb": "La sezione ritmica degli Sleep verso il sacro: mantra e tabla",
-      "startHere": false,
-      "id": "om-advaitic-songs",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/QHp_NWiVhYSoqRNYRkP-IMLrCg2zTKSoR9yhr24vgAo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDMx/ODktMTM0MzQ4Mzgw/NS00MjAzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Earthless",
-      "title": "Rhythms From a Cosmic Sky",
-      "year": 2007,
-      "country": "us",
-      "blurb": "Jam strumentali chilometriche: heavy-psych da San Diego",
-      "startHere": false,
-      "id": "earthless-rhythms-from-a-cosmic-sky",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/lLWy4eAzx7423VhlHaJtsUZVl2JRYM66kAkcRI9ebwI/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjM3/ODktMTQ4ODA0MDk2/NC04MDc1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Uncle Acid & The Deadbeats",
-      "title": "Blood Lust",
-      "year": 2011,
-      "country": "gb",
-      "blurb": "Horror anni settanta e melodie Beatles malate: revival doom",
-      "startHere": false,
-      "id": "uncle-acid-the-deadbeats-blood-lust",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/YD3gTjQ6IAMqb72D5fbOCyiYWL4cNNAIpPvcyNVSrbs/rs:fit/g:sm/q:90/h:202/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE5/ODQtMTM0MDk0NTI1/OC04MDA0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "All Them Witches",
-      "title": "Dying Surfer Meets His Maker",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Blues psichedelico da Nashville: la generazione recente migliore",
-      "startHere": false,
-      "id": "all-them-witches-dying-surfer-meets-his-maker",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/XGseAeU_kPD3-u3B0WsfAXXVK278frsGwd5Wg6510KY/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzM5/MTEtMTQ1NDg4MDI1/Ny03Njg5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Elder",
-      "title": "Lore",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Stoner progressivo e stratificato: la via colta al riff",
-      "startHere": false,
-      "id": "elder-lore",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/I6avOk_YG4slptA-ZxjRxcw78iMv0riDyqoleP28iBM/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NzMw/MzgtMTU5MDQ3NjM4/Ny02MjAzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Truckfighters",
-      "title": "Gravity X",
-      "year": 2005,
-      "country": "se",
-      "blurb": "Fuzz svedese ad alta energia: il culto europeo del genere",
-      "startHere": false,
-      "id": "truckfighters-gravity-x",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/shOXLy6wzIyNvYwtyi2lXALwEZIxhQ_ipTEThwaopmU/rs:fit/g:sm/q:90/h:593/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzA1/OTYtMTI4NjM5NjAz/NC5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Queens of the Stone Age",
+   "title": "Songs for the Deaf",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Con Grohl alla batteria: il robot rock al massimo splendore",
+   "startHere": true,
+   "id": "queens-of-the-stone-age-songs-for-the-deaf",
+   "artworkUrl": "https://i.discogs.com/WN8k8GL4EmiF0hrwfSoPEHQhdJFBI_9kYArsjgOT5UA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIz/MjQzLTE2NDA2MjMw/NjktOTEzOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sleep",
+   "title": "Dopesmoker",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Un'ora su un solo riff: il monolite definitivo dello stoner-doom",
+   "startHere": true,
+   "id": "sleep-dopesmoker",
+   "artworkUrl": "https://i.discogs.com/EBSA5GljTIlP-UKxN5MtunBY70De1RwNmVkfEfj__WE/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzcy/My0xNDczOTUxODkz/LTk5NjguanBlZw.jpeg"
+  },
+  {
+   "artist": "Electric Wizard",
+   "title": "Dopethrone",
+   "year": 2000,
+   "country": "gb",
+   "blurb": "Il doom più sporco e catramoso: culto assoluto del pesante",
+   "startHere": true,
+   "id": "electric-wizard-dopethrone",
+   "artworkUrl": "https://i.discogs.com/FQKT7bjKp5LypStRoDp9lopFZ9rYp2ithWEzVaZgkEc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzYx/MzgtMTcyNzI1NTE4/MS03MjkyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kyuss",
+   "title": "Welcome to Sky Valley",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Tre suite fluide: il suono del deserto in forma compiuta",
+   "startHere": false,
+   "id": "kyuss-welcome-to-sky-valley",
+   "artworkUrl": "https://i.discogs.com/FJQ1aBcf0x6OjbQ7_k-J6vSGZfMly-gG-a9olwiLFg4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MTQ5/NTgtMTQ3MjUwNDgy/Mi04MjI4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Queens of the Stone Age",
+   "title": "Rated R",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Feel Good Hit e pop malato: lo stoner diventa arte sofisticata",
+   "startHere": false,
+   "id": "queens-of-the-stone-age-rated-r",
+   "artworkUrl": "https://i.discogs.com/7-L5Jk45gxCoN-SC9XIPKJcdTD2n2u_TCoNVlT2q3tw/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTAz/MDAtMTY3NjM0MDUx/NS03MDI5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sleep",
+   "title": "Sleep's Holy Mountain",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Sabbath-worship diretto e riff granitici: il classico accessibile",
+   "startHere": false,
+   "id": "sleep-sleep-s-holy-mountain",
+   "artworkUrl": "https://i.discogs.com/hqT3QEsiWuE1UzeylckIXUGJv-QUryzRCFkd1yp6o9s/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MDA5/MDEtMTQ4NTUyNDAx/Ny01MjIwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Queens of the Stone Age",
+   "title": "...Like Clockwork",
+   "year": 2013,
+   "country": "us",
+   "blurb": "Il capitolo maturo e notturno: ospiti illustri e ferite vere",
+   "startHere": false,
+   "id": "queens-of-the-stone-age-like-clockwork",
+   "artworkUrl": "https://i.discogs.com/q6Tfcuh0vrxceLmuZMGPVDthm5R-MX_azvfYWM0h-qk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDg0/OTctMTM3MjA4Nzkz/MC00MjMzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sleep",
+   "title": "The Sciences",
+   "year": 2018,
+   "country": "us",
+   "blurb": "Ritorno a sorpresa dopo vent'anni: riff cosmici intatti",
+   "startHere": false,
+   "id": "sleep-the-sciences",
+   "artworkUrl": "https://i.discogs.com/l13ZpIblG0ad80YRpbj6dZBjjDtrCGag2UgfjqKle54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODkz/MTMxLTE1MjY5MDUw/NjctNzQzMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Queens of the Stone Age",
+   "title": "Queens of the Stone Age",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Homme riparte dai Kyuss: motorik e fuzz ipnotico",
+   "startHere": false,
+   "id": "queens-of-the-stone-age-queens-of-the-stone-age",
+   "artworkUrl": "https://i.discogs.com/9Ty9RA--8eAAmI4S_5DWOG6dZ27hsew-OAyaBgDivN8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzEy/MjY1LTE2NzIzOTQx/MjUtOTI4MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Fu Manchu",
+   "title": "The Action Is Go",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Skate, furgoni e fuzz: lo stoner californiano più divertente",
+   "startHere": false,
+   "id": "fu-manchu-the-action-is-go",
+   "artworkUrl": "https://i.discogs.com/0ZcfT4v8KO_yQMJ4DnoG785dUrfseUPS2ST853QpsJY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODY2/NTItMTQ3NDAzMjYy/Ny04NTIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Monster Magnet",
+   "title": "Dopes to Infinity",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Space-stoner del New Jersey: Negasonic Teenage Warhead",
+   "startHere": false,
+   "id": "monster-magnet-dopes-to-infinity",
+   "artworkUrl": "https://i.discogs.com/sHZPX_oC8xV08xut09PT8_-3uDOLnxkqsoIa-DI3p9E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTU1/Mi0xNDg5Njc2MjAy/LTI1NzYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Monster Magnet",
+   "title": "Spine of God",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Il trip più lisergico di Wyndorf: proto-stoner allucinato",
+   "startHere": false,
+   "id": "monster-magnet-spine-of-god",
+   "artworkUrl": "https://i.discogs.com/RM2JbZMhEYw73gfVOXw1wvdax4UEQKrFJKd_gXJukEU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3Mjcy/OS0xNDM2Mjk0OTgy/LTY1NTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Clutch",
+   "title": "Blast Tyrant",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Groove-rock e affabulazione: la band da palco per eccellenza",
+   "startHere": false,
+   "id": "clutch-blast-tyrant",
+   "artworkUrl": "https://i.discogs.com/u8WqWQX62mzKTc18usphiXfrzi81xg_97CGifJM3Yz0/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNDg4/ODktMTQ1NDE2NTQw/NS0xNzU3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Om",
+   "title": "Advaitic Songs",
+   "year": 2012,
+   "country": "us",
+   "blurb": "La sezione ritmica degli Sleep verso il sacro: mantra e tabla",
+   "startHere": false,
+   "id": "om-advaitic-songs",
+   "artworkUrl": "https://i.discogs.com/QHp_NWiVhYSoqRNYRkP-IMLrCg2zTKSoR9yhr24vgAo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDMx/ODktMTM0MzQ4Mzgw/NS00MjAzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Earthless",
+   "title": "Rhythms From a Cosmic Sky",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Jam strumentali chilometriche: heavy-psych da San Diego",
+   "startHere": false,
+   "id": "earthless-rhythms-from-a-cosmic-sky",
+   "artworkUrl": "https://i.discogs.com/lLWy4eAzx7423VhlHaJtsUZVl2JRYM66kAkcRI9ebwI/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjM3/ODktMTQ4ODA0MDk2/NC04MDc1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Uncle Acid & The Deadbeats",
+   "title": "Blood Lust",
+   "year": 2011,
+   "country": "gb",
+   "blurb": "Horror anni settanta e melodie Beatles malate: revival doom",
+   "startHere": false,
+   "id": "uncle-acid-the-deadbeats-blood-lust",
+   "artworkUrl": "https://i.discogs.com/YD3gTjQ6IAMqb72D5fbOCyiYWL4cNNAIpPvcyNVSrbs/rs:fit/g:sm/q:90/h:202/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE5/ODQtMTM0MDk0NTI1/OC04MDA0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "All Them Witches",
+   "title": "Dying Surfer Meets His Maker",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Blues psichedelico da Nashville: la generazione recente migliore",
+   "startHere": false,
+   "id": "all-them-witches-dying-surfer-meets-his-maker",
+   "artworkUrl": "https://i.discogs.com/XGseAeU_kPD3-u3B0WsfAXXVK278frsGwd5Wg6510KY/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzM5/MTEtMTQ1NDg4MDI1/Ny03Njg5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Elder",
+   "title": "Lore",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Stoner progressivo e stratificato: la via colta al riff",
+   "startHere": false,
+   "id": "elder-lore",
+   "artworkUrl": "https://i.discogs.com/I6avOk_YG4slptA-ZxjRxcw78iMv0riDyqoleP28iBM/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NzMw/MzgtMTU5MDQ3NjM4/Ny02MjAzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Truckfighters",
+   "title": "Gravity X",
+   "year": 2005,
+   "country": "se",
+   "blurb": "Fuzz svedese ad alta energia: il culto europeo del genere",
+   "startHere": false,
+   "id": "truckfighters-gravity-x",
+   "artworkUrl": "https://i.discogs.com/shOXLy6wzIyNvYwtyi2lXALwEZIxhQ_ipTEThwaopmU/rs:fit/g:sm/q:90/h:593/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzA1/OTYtMTI4NjM5NjAz/NC5qcGVn.jpeg"
+  }
+ ]
 }

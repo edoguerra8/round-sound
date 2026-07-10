@@ -1,0 +1,244 @@
+{
+ "id": "romanticism",
+ "title": "Romanticism",
+ "family": "classical",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Romanticismo: 25 album essenziali.",
+ "albums": [
+  {
+   "artist": "Franz Schubert",
+   "title": "Winterreise (Fischer-Dieskau, Gerald Moore)",
+   "year": 1972,
+   "country": "de",
+   "blurb": "Il ciclo dei cicli nella voce che lo ha definito per il Novecento.",
+   "startHere": true,
+   "id": "franz-schubert-winterreise-fischer-dieskau-gerald-moore"
+  },
+  {
+   "artist": "Pëtr Il'ič Čajkovskij",
+   "title": "Sinfonia n.6 Patetica (Evgenij Mravinskij)",
+   "year": 1960,
+   "country": "ru",
+   "blurb": "Leningrado in tournée: disciplina d'acciaio e disperazione autentica.",
+   "startHere": true,
+   "id": "petr-il-ic-cajkovskij-sinfonia-n-6-patetica-evgenij-mravinskij"
+  },
+  {
+   "artist": "Gustav Mahler",
+   "title": "Sinfonia n.9 (Karajan, Berliner Philharmoniker, live)",
+   "year": 1982,
+   "country": "xx",
+   "blurb": "Il live del 1982: l'addio mahleriano nella lettura più celebrata.",
+   "startHere": true,
+   "id": "gustav-mahler-sinfonia-n-9-karajan-berliner-philharmoniker-live"
+  },
+  {
+   "artist": "Fryderyk Chopin",
+   "title": "Notturni (Arthur Rubinstein)",
+   "year": 1965,
+   "country": "pl",
+   "blurb": "Rubinstein anziano: rubato aristocratico, zero sentimentalismo.",
+   "startHere": true,
+   "id": "fryderyk-chopin-notturni-arthur-rubinstein"
+  },
+  {
+   "artist": "Johannes Brahms",
+   "title": "Sinfonia n.4 (Carlos Kleiber, Wiener Philharmoniker)",
+   "year": 1980,
+   "country": "xx",
+   "blurb": "Tragedia classica in forma sinfonica: Kleiber incandescente.",
+   "startHere": true,
+   "id": "johannes-brahms-sinfonia-n-4-carlos-kleiber-wiener-philharmoniker",
+   "artworkUrl": "https://i.discogs.com/MlQms-QGQn_UzVi3tKNkyc2X7z8h8Mic8IFsLlybOrU/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQw/NDQ2LTE1MzkxNDEz/OTQtMzgzNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Modest Musorgskij",
+   "title": "Quadri di un'esposizione (Richter, live Sofia)",
+   "year": 1958,
+   "country": "ru",
+   "blurb": "Il leggendario live di Sofia: pianismo torrenziale, presa imperfetta, mito.",
+   "startHere": true,
+   "id": "modest-musorgskij-quadri-di-un-esposizione-richter-live-sofia"
+  },
+  {
+   "artist": "Franz Schubert",
+   "title": "Quintetto per archi D956 (Casals e Stern, Prades)",
+   "year": 1952,
+   "country": "es",
+   "blurb": "Musica dell'addio in una lettura storica, umana fino al dolore.",
+   "startHere": false,
+   "id": "franz-schubert-quintetto-per-archi-d956-casals-e-stern-prades"
+  },
+  {
+   "artist": "Franz Schubert",
+   "title": "Le ultime Sonate D958-960 (Mitsuko Uchida)",
+   "year": 1997,
+   "country": "jp",
+   "blurb": "Il tempo sospeso dell'ultimo Schubert: Uchida ne è la custode moderna.",
+   "startHere": false,
+   "id": "franz-schubert-le-ultime-sonate-d958-960-mitsuko-uchida"
+  },
+  {
+   "artist": "Fryderyk Chopin",
+   "title": "Studi op.10 e op.25 (Maurizio Pollini)",
+   "year": 1972,
+   "country": "it",
+   "blurb": "Perfezione tecnica come idea morale: incisione leggendaria.",
+   "startHere": false,
+   "id": "fryderyk-chopin-studi-op-10-e-op-25-maurizio-pollini"
+  },
+  {
+   "artist": "Fryderyk Chopin",
+   "title": "24 Preludi (Martha Argerich)",
+   "year": 1977,
+   "country": "ar",
+   "blurb": "Istinto e fuoco: la Argerich più imprevedibile e vera.",
+   "startHere": false,
+   "id": "fryderyk-chopin-24-preludi-martha-argerich"
+  },
+  {
+   "artist": "Fryderyk Chopin",
+   "title": "Ballate (Krystian Zimerman)",
+   "year": 1987,
+   "country": "pl",
+   "blurb": "Narrazione e suono da orefice: le Ballate di riferimento moderne.",
+   "startHere": false,
+   "id": "fryderyk-chopin-ballate-krystian-zimerman"
+  },
+  {
+   "artist": "Robert Schumann",
+   "title": "Kinderszenen e Kreisleriana (Martha Argerich)",
+   "year": 1984,
+   "country": "ar",
+   "blurb": "Lo Schumann bipolare reso con empatia totale.",
+   "startHere": false,
+   "id": "robert-schumann-kinderszenen-e-kreisleriana-martha-argerich",
+   "artworkUrl": "https://i.discogs.com/HsumvNkseWcWaJGZfTVbmfrYp5w6YENh-oSGdKABn24/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDM2/NzI1LTE2NjkzODI4/NDYtMzA4NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Johannes Brahms",
+   "title": "Concerto per pianoforte n.1 (Curzon, Szell)",
+   "year": 1962,
+   "country": "xx",
+   "blurb": "Scontro titanico e lirismo: la versione che regge da sessant'anni.",
+   "startHere": false,
+   "id": "johannes-brahms-concerto-per-pianoforte-n-1-curzon-szell"
+  },
+  {
+   "artist": "Johannes Brahms",
+   "title": "Intermezzi op.117-119 (Radu Lupu)",
+   "year": 1987,
+   "country": "xx",
+   "blurb": "L'autunno brahmsiano: Lupu sussurra dove altri declamano.",
+   "startHere": false,
+   "id": "johannes-brahms-intermezzi-op-117-119-radu-lupu"
+  },
+  {
+   "artist": "Pëtr Il'ič Čajkovskij",
+   "title": "Concerto per pianoforte n.1 (Van Cliburn)",
+   "year": 1958,
+   "country": "us",
+   "blurb": "Il disco della guerra fredda: primo LP classico da un milione di copie.",
+   "startHere": false,
+   "id": "petr-il-ic-cajkovskij-concerto-per-pianoforte-n-1-van-cliburn"
+  },
+  {
+   "artist": "Franz Liszt",
+   "title": "Sonata in si minore (Krystian Zimerman)",
+   "year": 1990,
+   "country": "pl",
+   "blurb": "Architettura e demonismo tenuti insieme: incisione DG di riferimento.",
+   "startHere": false,
+   "id": "franz-liszt-sonata-in-si-minore-krystian-zimerman"
+  },
+  {
+   "artist": "Antonín Dvořák",
+   "title": "Sinfonia n.9 Dal Nuovo Mondo (Kertész, LSO)",
+   "year": 1966,
+   "country": "hu",
+   "blurb": "Slancio e nostalgia in equilibrio perfetto: il classico Decca.",
+   "startHere": false,
+   "id": "antonin-dvorak-sinfonia-n-9-dal-nuovo-mondo-kertesz-lso"
+  },
+  {
+   "artist": "Antonín Dvořák",
+   "title": "Concerto per violoncello (Rostropovich, Karajan)",
+   "year": 1968,
+   "country": "ru",
+   "blurb": "Il concerto per violoncello per antonomasia, nella sua incisione simbolo.",
+   "startHere": false,
+   "id": "antonin-dvorak-concerto-per-violoncello-rostropovich-karajan"
+  },
+  {
+   "artist": "Hector Berlioz",
+   "title": "Symphonie fantastique (Colin Davis, Concertgebouw)",
+   "year": 1974,
+   "country": "xx",
+   "blurb": "Davis, massimo berlioziano: allucinazione controllata al millimetro.",
+   "startHere": false,
+   "id": "hector-berlioz-symphonie-fantastique-colin-davis-concertgebouw",
+   "artworkUrl": "https://i.discogs.com/tYeENJc4-S-NhoEYiEmnpul2SzMIY7LRxMfWotqPXCw/rs:fit/g:sm/q:90/h:485/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjM2/MzctMTUyMTIzNTQy/NS0yNTQxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Anton Bruckner",
+   "title": "Sinfonia n.8 (Karajan, Wiener Philharmoniker)",
+   "year": 1988,
+   "country": "xx",
+   "blurb": "L'ultimo Karajan: la cattedrale bruckneriana come congedo.",
+   "startHere": false,
+   "id": "anton-bruckner-sinfonia-n-8-karajan-wiener-philharmoniker",
+   "artworkUrl": "https://i.discogs.com/_Jje9BwRzUMW6Yr-jbSXkomr7CtZ9Fb0PjU-Lh9_Uzk/rs:fit/g:sm/q:90/h:468/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzM5/NDE1LTE3NjQxNjg2/NjItOTM3Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Gustav Mahler",
+   "title": "Das Lied von der Erde (Klemperer, Ludwig, Wunderlich)",
+   "year": 1966,
+   "country": "de",
+   "blurb": "Wunderlich e Ludwig: il cast vocale mai più eguagliato.",
+   "startHere": false,
+   "id": "gustav-mahler-das-lied-von-der-erde-klemperer-ludwig-wunderlich",
+   "artworkUrl": "https://i.discogs.com/FjVqs5bInFBv0rb7wa_w2hH7eFHWkW9THhfgEdj7Ztg/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTE1/MDYtMTYyMDQzNjc1/Mi01NDU3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Robert Schumann",
+   "title": "Dichterliebe (Fritz Wunderlich)",
+   "year": 1965,
+   "country": "de",
+   "blurb": "La voce tenorile più bella del secolo, spenta troppo presto.",
+   "startHere": false,
+   "id": "robert-schumann-dichterliebe-fritz-wunderlich",
+   "artworkUrl": "https://i.discogs.com/tXQF_SGHHWzcG3E0G9lWAHkeLHkpoabTisxQPmUIeMQ/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTgx/OTYtMTI5MDM2Mjg0/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Felix Mendelssohn",
+   "title": "Concerto per violino (Kyung-wha Chung, Dutoit)",
+   "year": 1981,
+   "country": "kr",
+   "blurb": "Freschezza e canto senza zucchero: la scelta sicura.",
+   "startHere": false,
+   "id": "felix-mendelssohn-concerto-per-violino-kyung-wha-chung-dutoit"
+  },
+  {
+   "artist": "Edvard Grieg e Robert Schumann",
+   "title": "Concerti per pianoforte (Dinu Lipatti)",
+   "year": 1948,
+   "country": "xx",
+   "blurb": "Lipatti, morto a 33 anni: ogni nota un lascito.",
+   "startHere": false,
+   "id": "edvard-grieg-e-robert-schumann-concerti-per-pianoforte-dinu-lipatti"
+  },
+  {
+   "artist": "Bedřich Smetana",
+   "title": "Má vlast (Kubelík, Filarmonica Ceca, live Praga)",
+   "year": 1990,
+   "country": "xx",
+   "blurb": "Il ritorno di Kubelík dall'esilio: patriottismo senza retorica.",
+   "startHere": false,
+   "id": "bedrich-smetana-ma-vlast-kubelik-filarmonica-ceca-live-praga"
+  }
+ ]
+}

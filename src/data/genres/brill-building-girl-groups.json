@@ -1,265 +1,193 @@
 {
-  "id": "brill-building-girl-groups",
-  "title": "Brill Building & Girl Groups",
-  "family": "pop",
-  "palette": {
-    "bg": "#ebf5fb",
-    "accent": "#2980b9",
-    "fg": "#1a1a1a"
+ "id": "brill-building-girl-groups",
+ "title": "Brill Building & Girl Groups",
+ "family": "pop",
+ "palette": {
+  "bg": "#ebf5fb",
+  "accent": "#2980b9",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Brill Building & Girl Groups: 18 album essenziali.",
+ "albums": [
+  {
+   "artist": "Phil Spector",
+   "title": "A Christmas Gift for You from Phil Spector",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Il Wall of Sound al massimo: l'album natalizio come manifesto produttivo.",
+   "startHere": true,
+   "id": "phil-spector-a-christmas-gift-for-you-from-phil-spector",
+   "artworkUrl": "https://i.discogs.com/25x7f_T9qDXiujNQaHvpG_eyXegmURFgMRzt-NieUxo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjI1/MDktMTUxNDAxMjg1/NC0xNjc5LmpwZWc.jpeg"
   },
-  "intro": "Brill Building & Girl Groups: 18 album essenziali.",
-  "albums": [
-    {
-      "artist": "Phil Spector",
-      "title": "A Christmas Gift for You from Phil Spector",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Il Wall of Sound al massimo: l'album natalizio come manifesto produttivo.",
-      "startHere": true,
-      "id": "phil-spector-a-christmas-gift-for-you-from-phil-spector",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/25x7f_T9qDXiujNQaHvpG_eyXegmURFgMRzt-NieUxo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjI1/MDktMTUxNDAxMjg1/NC0xNjc5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Ronettes",
-      "title": "Presenting the Fabulous Ronettes",
-      "year": 1964,
-      "country": "us",
-      "blurb": "Be My Baby e il girl group come mito: l'unico LP che serve.",
-      "startHere": true,
-      "id": "the-ronettes-presenting-the-fabulous-ronettes",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/25B2bC0r2eVF3o5Q31QUnA-BoNYxOmBHOiq3Wvlmkcc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzODg4/MzUtMTQ3OTY5MDA3/NS03MTQ0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Phil Spector",
-      "title": "Back to Mono (1958-1969)",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Il cofanetto che riassume l'intera epopea Spector: antologia canonica.",
-      "startHere": true,
-      "id": "phil-spector-back-to-mono-1958-1969",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/evgtJSjuDSnfGQQsF-W0pgjZMcboVhiWkBbhmdVx1Hw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1Nzcy/NC0xMTgxODk5NTQ3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Shangri-Las",
-      "title": "Leader of the Pack",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Melodramma adolescenziale e morte in moto: il lato oscuro del genere.",
-      "startHere": true,
-      "id": "the-shangri-las-leader-of-the-pack",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/m-shV1p_EJZr1AccOJOcqTgdf1W5d0hyOc9MM43iXis/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzg5/MTEtMTM2NDE4MTgx/OS0zNDY5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Shirelles",
-      "title": "Tonight's the Night",
-      "year": 1961,
-      "country": "us",
-      "blurb": "Il primo girl group a dettare il canone, tra Goffin-King e doo-wop.",
-      "startHere": false,
-      "id": "the-shirelles-tonight-s-the-night",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/JJTuOY0GWep3OOmafKw_r3cr8SxxuooczeJjUgYcFno/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDE2/MzItMTQ4OTQzNjkz/MS03NTMyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Crystals",
-      "title": "He's a Rebel",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Il gruppo intercambiabile per definizione: contano Spector e le hit.",
-      "startHere": false,
-      "id": "the-crystals-he-s-a-rebel",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/hvKWNiTxW-9Aq3cXTYbZkgId6gtb1bgY2yUGNbJv0lY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MzU4/Ny0xNDc4NjEzNTU4/LTE2ODUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Dionne Warwick",
-      "title": "Presenting Dionne Warwick",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Bacharach-David trovano la voce perfetta: sofisticazione pop istantanea.",
-      "startHere": false,
-      "id": "dionne-warwick-presenting-dionne-warwick",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/IGOfbxgXH2xEDDBFHjiEHtBsrzDZKm9Fw6582bjAMHk/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjUy/OS0xMTA4NDYxMTE1/LmpwZw.jpeg"
-    },
-    {
-      "artist": "The Drifters",
-      "title": "Golden Hits",
-      "year": 1968,
-      "country": "us",
-      "blurb": "Leiber-Stoller e archi latini: il Brill Building in formato maschile.",
-      "startHere": false,
-      "id": "the-drifters-golden-hits",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/qFEMoG77T7TDCLwDya8_LotHCILdT1EXIAj7GrP3kXE/rs:fit/g:sm/q:90/h:566/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NTUw/MTAtMTQxOTY4MDk1/NC0yNDMzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Various Artists",
-      "title": "One Kiss Can Lead to Another: Girl Group Sounds Lost and Found",
-      "year": 2005,
-      "country": "us",
-      "blurb": "Il cofanetto Rhino che allarga il canone oltre le solite hit.",
-      "startHere": false,
-      "id": "various-artists-one-kiss-can-lead-to-another-girl-group-sounds-lost-and-found",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/9pzxvjhIVgLNo_DZX4v0OgbEes61QTCVSiIftoQsjEU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzIy/MTgtMTc1ODE4ODUx/OC0xMDIwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Martha and the Vandellas",
-      "title": "Heat Wave",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Il girl group più grintoso di Detroit al primo picco.",
-      "startHere": false,
-      "id": "martha-and-the-vandellas-heat-wave",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/R9NXF-p-qmXOqjbR69jHD0gZROSgUKtRdgAzc_0T8XQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzI2/MTctMTI0NjIwNzA2/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Chiffons",
-      "title": "One Fine Day",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Goffin-King in purezza: armonie luminose e mestiere di Broadway.",
-      "startHere": false,
-      "id": "the-chiffons-one-fine-day",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/h8BLFcDbxmdx1bDQxi1KLpCKj6KXaqVeGi5cp5ePyug/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTgx/NzctMTQ1MDY5NjUx/NS04NjQ5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lesley Gore",
-      "title": "I'll Cry If I Want To",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Quincy Jones produce l'adolescenza in lacrime: It's My Party e dintorni.",
-      "startHere": false,
-      "id": "lesley-gore-i-ll-cry-if-i-want-to",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/6NanbPi2t7tivGtc4UMj1oHXYXFqND7xqekXzFhoumw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzIz/MTktMTQ0MzgzMjM0/My0xMDE1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Darlene Love",
-      "title": "The Sound of Love: The Very Best of Darlene Love",
-      "year": 2011,
-      "country": "us",
-      "blurb": "La voce segreta di mille dischi Spector finalmente a fuoco.",
-      "startHere": false,
-      "id": "darlene-love-the-sound-of-love-the-very-best-of-darlene-love",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/SjVXTqJkZgtOo7jU5oHe2tdjg5GHdgF3aYaiuxfkGRY/rs:fit/g:sm/q:90/h:497/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDgy/MzgtMTMxMzMyNjk3/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Exciters",
-      "title": "Tell Him",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Urgenza vocale rara per l'epoca: il ponte verso la northern soul.",
-      "startHere": false,
-      "id": "the-exciters-tell-him",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/BHWnLscDKM6X_19qa6vm-2p83HnTRFihMFCFok_zYX8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDE4/MDItMTU2OTc3MTEz/My0zNzUwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Neil Sedaka",
-      "title": "Neil Sedaka Sings His Greatest Hits",
-      "year": 1962,
-      "country": "us",
-      "blurb": "L'autore-interprete tipo del Brill Building: melodie a orologeria.",
-      "startHere": false,
-      "id": "neil-sedaka-neil-sedaka-sings-his-greatest-hits",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/St8wDzBkeNZGhOpbiT8YyWt38Zvj0sQ0Mu0uUAgoZyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjQ5/OTYtMTQzMTU1NTQ5/MC0xODM2LnBuZw.jpeg"
-    },
-    {
-      "artist": "Gene Pitney",
-      "title": "Anthology 1961-1968",
-      "year": 1986,
-      "country": "us",
-      "blurb": "Il melodramma maschile del Brill: voce tesa e Bacharach alle spalle.",
-      "startHere": false,
-      "id": "gene-pitney-anthology-1961-1968",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/4ZTChpMQ_3EMj3Jr4sOGdz633mcXyVJXNIrdlOeA19o/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTQw/MzAtMTMwMTIzMDY1/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Shangri-Las",
-      "title": "Shangri-Las-65!",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Secondo capitolo del teen-noir di Shadow Morton.",
-      "startHere": false,
-      "id": "the-shangri-las-shangri-las-65",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/OozHBAiG6aMQ3BA57jukuD6XnR6nq0azL1f_pxDW-c0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTkx/NzgtMTM2NDE4NTIx/MS03MjMyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Carole King",
-      "title": "The Legendary Demos",
-      "year": 2012,
-      "country": "us",
-      "blurb": "I provini della più grande autrice del Brill: la fucina messa a nudo.",
-      "startHere": false,
-      "id": "carole-king-the-legendary-demos",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/-amiYGV1NmBPIoPg8W4egi1qszmZdOG8xl1Ny37M9o8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODQz/NzM1LTE2ODIxNzk3/NzUtMzc3Ni5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "The Ronettes",
+   "title": "Presenting the Fabulous Ronettes",
+   "year": 1964,
+   "country": "us",
+   "blurb": "Be My Baby e il girl group come mito: l'unico LP che serve.",
+   "startHere": true,
+   "id": "the-ronettes-presenting-the-fabulous-ronettes",
+   "artworkUrl": "https://i.discogs.com/25B2bC0r2eVF3o5Q31QUnA-BoNYxOmBHOiq3Wvlmkcc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzODg4/MzUtMTQ3OTY5MDA3/NS03MTQ0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Phil Spector",
+   "title": "Back to Mono (1958-1969)",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Il cofanetto che riassume l'intera epopea Spector: antologia canonica.",
+   "startHere": true,
+   "id": "phil-spector-back-to-mono-1958-1969",
+   "artworkUrl": "https://i.discogs.com/evgtJSjuDSnfGQQsF-W0pgjZMcboVhiWkBbhmdVx1Hw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1Nzcy/NC0xMTgxODk5NTQ3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Shangri-Las",
+   "title": "Leader of the Pack",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Melodramma adolescenziale e morte in moto: il lato oscuro del genere.",
+   "startHere": true,
+   "id": "the-shangri-las-leader-of-the-pack",
+   "artworkUrl": "https://i.discogs.com/m-shV1p_EJZr1AccOJOcqTgdf1W5d0hyOc9MM43iXis/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzg5/MTEtMTM2NDE4MTgx/OS0zNDY5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Shirelles",
+   "title": "Tonight's the Night",
+   "year": 1961,
+   "country": "us",
+   "blurb": "Il primo girl group a dettare il canone, tra Goffin-King e doo-wop.",
+   "startHere": false,
+   "id": "the-shirelles-tonight-s-the-night",
+   "artworkUrl": "https://i.discogs.com/JJTuOY0GWep3OOmafKw_r3cr8SxxuooczeJjUgYcFno/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDE2/MzItMTQ4OTQzNjkz/MS03NTMyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Crystals",
+   "title": "He's a Rebel",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Il gruppo intercambiabile per definizione: contano Spector e le hit.",
+   "startHere": false,
+   "id": "the-crystals-he-s-a-rebel",
+   "artworkUrl": "https://i.discogs.com/hvKWNiTxW-9Aq3cXTYbZkgId6gtb1bgY2yUGNbJv0lY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MzU4/Ny0xNDc4NjEzNTU4/LTE2ODUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Dionne Warwick",
+   "title": "Presenting Dionne Warwick",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Bacharach-David trovano la voce perfetta: sofisticazione pop istantanea.",
+   "startHere": false,
+   "id": "dionne-warwick-presenting-dionne-warwick",
+   "artworkUrl": "https://i.discogs.com/IGOfbxgXH2xEDDBFHjiEHtBsrzDZKm9Fw6582bjAMHk/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjUy/OS0xMTA4NDYxMTE1/LmpwZw.jpeg"
+  },
+  {
+   "artist": "The Drifters",
+   "title": "Golden Hits",
+   "year": 1968,
+   "country": "us",
+   "blurb": "Leiber-Stoller e archi latini: il Brill Building in formato maschile.",
+   "startHere": false,
+   "id": "the-drifters-golden-hits",
+   "artworkUrl": "https://i.discogs.com/qFEMoG77T7TDCLwDya8_LotHCILdT1EXIAj7GrP3kXE/rs:fit/g:sm/q:90/h:566/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NTUw/MTAtMTQxOTY4MDk1/NC0yNDMzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Various Artists",
+   "title": "One Kiss Can Lead to Another: Girl Group Sounds Lost and Found",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Il cofanetto Rhino che allarga il canone oltre le solite hit.",
+   "startHere": false,
+   "id": "various-artists-one-kiss-can-lead-to-another-girl-group-sounds-lost-and-found",
+   "artworkUrl": "https://i.discogs.com/9pzxvjhIVgLNo_DZX4v0OgbEes61QTCVSiIftoQsjEU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzIy/MTgtMTc1ODE4ODUx/OC0xMDIwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Martha and the Vandellas",
+   "title": "Heat Wave",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Il girl group più grintoso di Detroit al primo picco.",
+   "startHere": false,
+   "id": "martha-and-the-vandellas-heat-wave",
+   "artworkUrl": "https://i.discogs.com/R9NXF-p-qmXOqjbR69jHD0gZROSgUKtRdgAzc_0T8XQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzI2/MTctMTI0NjIwNzA2/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Chiffons",
+   "title": "One Fine Day",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Goffin-King in purezza: armonie luminose e mestiere di Broadway.",
+   "startHere": false,
+   "id": "the-chiffons-one-fine-day",
+   "artworkUrl": "https://i.discogs.com/h8BLFcDbxmdx1bDQxi1KLpCKj6KXaqVeGi5cp5ePyug/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTgx/NzctMTQ1MDY5NjUx/NS04NjQ5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Lesley Gore",
+   "title": "I'll Cry If I Want To",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Quincy Jones produce l'adolescenza in lacrime: It's My Party e dintorni.",
+   "startHere": false,
+   "id": "lesley-gore-i-ll-cry-if-i-want-to",
+   "artworkUrl": "https://i.discogs.com/6NanbPi2t7tivGtc4UMj1oHXYXFqND7xqekXzFhoumw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzIz/MTktMTQ0MzgzMjM0/My0xMDE1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Darlene Love",
+   "title": "The Sound of Love: The Very Best of Darlene Love",
+   "year": 2011,
+   "country": "us",
+   "blurb": "La voce segreta di mille dischi Spector finalmente a fuoco.",
+   "startHere": false,
+   "id": "darlene-love-the-sound-of-love-the-very-best-of-darlene-love",
+   "artworkUrl": "https://i.discogs.com/SjVXTqJkZgtOo7jU5oHe2tdjg5GHdgF3aYaiuxfkGRY/rs:fit/g:sm/q:90/h:497/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDgy/MzgtMTMxMzMyNjk3/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Exciters",
+   "title": "Tell Him",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Urgenza vocale rara per l'epoca: il ponte verso la northern soul.",
+   "startHere": false,
+   "id": "the-exciters-tell-him",
+   "artworkUrl": "https://i.discogs.com/BHWnLscDKM6X_19qa6vm-2p83HnTRFihMFCFok_zYX8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDE4/MDItMTU2OTc3MTEz/My0zNzUwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Neil Sedaka",
+   "title": "Neil Sedaka Sings His Greatest Hits",
+   "year": 1962,
+   "country": "us",
+   "blurb": "L'autore-interprete tipo del Brill Building: melodie a orologeria.",
+   "startHere": false,
+   "id": "neil-sedaka-neil-sedaka-sings-his-greatest-hits",
+   "artworkUrl": "https://i.discogs.com/St8wDzBkeNZGhOpbiT8YyWt38Zvj0sQ0Mu0uUAgoZyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjQ5/OTYtMTQzMTU1NTQ5/MC0xODM2LnBuZw.jpeg"
+  },
+  {
+   "artist": "Gene Pitney",
+   "title": "Anthology 1961-1968",
+   "year": 1986,
+   "country": "us",
+   "blurb": "Il melodramma maschile del Brill: voce tesa e Bacharach alle spalle.",
+   "startHere": false,
+   "id": "gene-pitney-anthology-1961-1968",
+   "artworkUrl": "https://i.discogs.com/4ZTChpMQ_3EMj3Jr4sOGdz633mcXyVJXNIrdlOeA19o/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTQw/MzAtMTMwMTIzMDY1/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Shangri-Las",
+   "title": "Shangri-Las-65!",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Secondo capitolo del teen-noir di Shadow Morton.",
+   "startHere": false,
+   "id": "the-shangri-las-shangri-las-65",
+   "artworkUrl": "https://i.discogs.com/OozHBAiG6aMQ3BA57jukuD6XnR6nq0azL1f_pxDW-c0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTkx/NzgtMTM2NDE4NTIx/MS03MjMyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Carole King",
+   "title": "The Legendary Demos",
+   "year": 2012,
+   "country": "us",
+   "blurb": "I provini della più grande autrice del Brill: la fucina messa a nudo.",
+   "startHere": false,
+   "id": "carole-king-the-legendary-demos",
+   "artworkUrl": "https://i.discogs.com/-amiYGV1NmBPIoPg8W4egi1qszmZdOG8xl1Ny37M9o8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODQz/NzM1LTE2ODIxNzk3/NzUtMzc3Ni5qcGVn.jpeg"
+  }
+ ]
 }

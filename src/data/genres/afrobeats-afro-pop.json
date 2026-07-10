@@ -1,323 +1,235 @@
 {
-  "id": "afrobeats-afro-pop",
-  "title": "Afrobeats & Afro-pop",
-  "family": "africa",
-  "palette": {
-    "bg": "#fdebd0",
-    "accent": "#e74c3c",
-    "fg": "#1a1a1a"
+ "id": "afrobeats-afro-pop",
+ "title": "Afrobeats & Afro-pop",
+ "family": "africa",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Afrobeats & Afro-pop: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Burna Boy",
+   "title": "African Giant",
+   "year": 2019,
+   "country": "ng",
+   "blurb": "L'album che consacrò il 'gigante africano': afro-fusion politico e globale.",
+   "startHere": true,
+   "id": "burna-boy-african-giant",
+   "artworkUrl": "https://i.discogs.com/bUdbk9u-nTIwTPAVdoK3wk_6TG-E__d5vFYaptKJKJ0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTgz/ODE0LTE1Nzc2MTQx/OTgtMzQxMy5qcGVn.jpeg"
   },
-  "intro": "Afrobeats & Afro-pop: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "Burna Boy",
-      "title": "African Giant",
-      "year": 2019,
-      "country": "ng",
-      "blurb": "L'album che consacrò il 'gigante africano': afro-fusion politico e globale.",
-      "startHere": true,
-      "id": "burna-boy-african-giant",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/bUdbk9u-nTIwTPAVdoK3wk_6TG-E__d5vFYaptKJKJ0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTgz/ODE0LTE1Nzc2MTQx/OTgtMzQxMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Burna Boy",
-      "title": "Twice as Tall",
-      "year": 2020,
-      "country": "ng",
-      "blurb": "Prodotto anche da Diddy: Grammy per il miglior album world/global.",
-      "startHere": true,
-      "id": "burna-boy-twice-as-tall",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/gyPWUVLydlnUc_bUmQ4wrYRrvWF39p0fg-U3SaRYsRk/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODI0/NTY5LTE2MjE2MzI3/OTMtMjQxOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Wizkid",
-      "title": "Made in Lagos",
-      "year": 2020,
-      "country": "ng",
-      "blurb": "L'apice dell'afrobeats levigato: 'Essence' fu la prima hit globale del genere.",
-      "startHere": true,
-      "id": "wizkid-made-in-lagos",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/DTy0BbUEavWnjmekZF_XZqrDG-oS3yCUl_-RfMOZXgA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTM3/MjQxLTE2MDQwNjcy/NzAtOTc5OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tems",
-      "title": "Born in the Wild",
-      "year": 2024,
-      "country": "ng",
-      "blurb": "Il debutto della voce più sofisticata dell'afro-R&B, dopo il trionfo con Wizkid.",
-      "startHere": true,
-      "id": "tems-born-in-the-wild",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/BNYN6UaOasXjqy3lhMitVuKtM5_p-Jut0bnibvyDLNU/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjIw/ODQ5LTE3NjQwODYz/NTAtOTYzOS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Wizkid",
-      "title": "Superstar",
-      "year": 2011,
-      "country": "ng",
-      "blurb": "Il debutto che lanciò la nuova generazione afrobeats di Lagos.",
-      "startHere": false,
-      "id": "wizkid-superstar",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/UbEe0s9M8KqVB66tJRdGAiqMysSAuOBVZEMOItwRK4Y/rs:fit/g:sm/q:90/h:740/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzkx/MzQtMTQwMzk5MTk3/Ny0zNjgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Davido",
-      "title": "A Good Time",
-      "year": 2019,
-      "country": "ng",
-      "blurb": "Il re dell'afropop da stadio: hit su hit e collaborazioni internazionali.",
-      "startHere": false,
-      "id": "davido-a-good-time",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/LUTefGp_VphJO1XnCKvhqAaftCJzuponY_bNhYGPcAo/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDk4/NTU3LTE1NzU3NzAz/ODktMzg3NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Burna Boy",
-      "title": "Love, Damini",
-      "year": 2022,
-      "country": "ng",
-      "blurb": "Il disco più personale del gigante: afro-fusion tra intimità e ambizione pop.",
-      "startHere": false,
-      "id": "burna-boy-love-damini",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/KorglNEL6DbaleeS71MAXH4N4RWHYU9YH0O3LQoA2Tw/rs:fit/g:sm/q:90/h:618/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjkw/MDk2LTE3MDMzNzI0/OTktNDc2MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Wizkid",
-      "title": "Ayo",
-      "year": 2014,
-      "country": "ng",
-      "blurb": "Il secondo album che consolidò lo status di Wizkid come star continentale.",
-      "startHere": false,
-      "id": "wizkid-ayo",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/EHyw3DUcUbgRpqz3P1EYd_x1UaR2YMRrwguuXhw0ZKY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzMw/ODEtMTQxNjY5MDY5/Ni02ODk4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Rema",
-      "title": "Rave & Roses",
-      "year": 2022,
-      "country": "ng",
-      "blurb": "Contiene 'Calm Down': l'afrobeats che sfondò le classifiche mondiali.",
-      "startHere": false,
-      "id": "rema-rave-roses",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/8RjZDoZhwZK14HjDGX0pknj03YVxCOvtQvynUBKG1d4/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjA0/NTUyLTE2ODA3MDIx/NzAtMTI4NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Asake",
-      "title": "Mr. Money with the Vibe",
-      "year": 2022,
-      "country": "ng",
-      "blurb": "Amapiano, fuji e cori: la fusione più contagiosa dell'afrobeats recente.",
-      "startHere": false,
-      "id": "asake-mr-money-with-the-vibe",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/bp9DaiMcPC8Df7WEAwAvkorfzCmjvun6jB6k7XSSHpQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDg2/NzE1LTE2ODQxNjg1/MzItOTcyNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tiwa Savage",
-      "title": "Celia",
-      "year": 2020,
-      "country": "ng",
-      "blurb": "La regina dell'afropop nigeriano: R&B e afrobeats con orgoglio femminile.",
-      "startHere": false,
-      "id": "tiwa-savage-celia",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/3h193x5TVxMVF_sF55y_ZeJ_g228P2Bv_G5Rz6s8l7g/rs:fit/g:sm/q:90/h:316/w:316/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjE1/Nzc3LTE2NTU1NjI5/NjEtODIzMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Mr Eazi",
-      "title": "Life Is Eazi, Vol. 1: Accra to Lagos",
-      "year": 2017,
-      "country": "ng",
-      "blurb": "L'inventore del 'banku music': afrobeats ghanese-nigeriano rilassato.",
-      "startHere": false,
-      "id": "mr-eazi-life-is-eazi-vol-1-accra-to-lagos",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a1/f0/35/a1f035fc-4dfb-1797-a65f-1e5ce836b3f7/709401117774_cover.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/life-is-eazi-vol-1-accra-to-lagos/1618091382"
-    },
-    {
-      "artist": "Sarkodie",
-      "title": "Sarkology",
-      "year": 2014,
-      "country": "xx",
-      "blurb": "Il rapper ghanese più celebrato: azonto, hiplife e afrobeats in twi.",
-      "startHere": false,
-      "id": "sarkodie-sarkology",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/46_tk7LLiZWeqaSGtAKr3PmdMI2pJdrnV8QO1COY8hY/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTEx/MzUyLTE2MTczMTY2/MTUtOTM1NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Fireboy DML",
-      "title": "Laughter, Tears & Goosebumps",
-      "year": 2019,
-      "country": "ng",
-      "blurb": "Afro-life melodico e sentimentale: nuova ondata di cantautori di Lagos.",
-      "startHere": false,
-      "id": "fireboy-dml-laughter-tears-goosebumps",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/nW2xWxZVj2b8UBIm4C_5rDZ0XxyxM17mO-AKlunsjzw/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjYz/NjY3LTE3MjU1Nzg2/ODMtMjUwMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Ayra Starr",
-      "title": "19 & Dangerous",
-      "year": 2021,
-      "country": "ng",
-      "blurb": "La Gen-Z dell'afropop: 'Rush' e attitudine ribelle di una teenager.",
-      "startHere": false,
-      "id": "ayra-starr-19-dangerous",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/5uU_KkzSRwi_wccqU6ehPq_Do-KJe-5_JzaxfFGxqrs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTY2/ODExLTE2ODgzODc4/NDEtMjkzMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Wizkid",
-      "title": "More Love, Less Ego",
-      "year": 2022,
-      "country": "ng",
-      "blurb": "Il seguito di Made in Lagos: afrobeats notturno e minimale.",
-      "startHere": false,
-      "id": "wizkid-more-love-less-ego",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/MlCv_B4tkDcApIRhxyB4fDns6ogeVr_5Sct_i2QklIY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTkx/Njk3LTE2Njk1MDcy/OTUtNzEwOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "P-Square",
-      "title": "Game Over",
-      "year": 2007,
-      "country": "ng",
-      "blurb": "I gemelli che dominarono l'afropop degli anni 2000 prima dell'esplosione globale.",
-      "startHere": false,
-      "id": "p-square-game-over",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/-Y9WMteRamtFL6-7NTP6hZq14cRsvfar-DC9KzCY2A4/rs:fit/g:sm/q:90/h:487/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDg1/NTYtMTI2OTk4MDE3/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Omah Lay",
-      "title": "Boy Alone",
-      "year": 2022,
-      "country": "ng",
-      "blurb": "Afro-fusion malinconico e intimo: le fragilità dietro il groove.",
-      "startHere": false,
-      "id": "omah-lay-boy-alone",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/O9T7qynbc0Ff1Fluk5mUKpQOH2wbxFx4ddvY6KNL0AM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODM0/MzY2LTE2OTA4MDQz/MDItMjYwNy5wbmc.jpeg"
-    },
-    {
-      "artist": "Fuse ODG",
-      "title": "T.I.N.A.",
-      "year": 2014,
-      "country": "xx",
-      "blurb": "'This Is New Africa': azonto e afrobeats che sfondarono in UK.",
-      "startHere": false,
-      "id": "fuse-odg-t-i-n-a",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/86vFVtimAf-w-lzg-HC7c4_vJNX3xvS1KyqCPrdlAB4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMDYz/ODktMTQxMzcxNzIz/NC02Njk3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Yemi Alade",
-      "title": "King of Queens",
-      "year": 2014,
-      "country": "ng",
-      "blurb": "Contiene 'Johnny': la 'Mama Africa' del pop nigeriano panafricano.",
-      "startHere": false,
-      "id": "yemi-alade-king-of-queens",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Fjw4e_LFGCiAcVgWz1EbDUT3zJA9RtkiUF4yKZqsc8E/rs:fit/g:sm/q:90/h:678/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3ODg3/NTEtMTQ2ODc4NTk2/MC03ODYwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Runtown",
-      "title": "Ghetto University",
-      "year": 2015,
-      "country": "ng",
-      "blurb": "Afropop melodico e caldo: la voce dietro 'Mad Over You'.",
-      "startHere": false,
-      "id": "runtown-ghetto-university",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/81/54/77/8154778d-2210-acf9-c974-972152278071/0.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/ghetto-university/1485255712"
-    },
-    {
-      "artist": "D'banj",
-      "title": "The Entertainer",
-      "year": 2008,
-      "country": "ng",
-      "blurb": "'Oliver Twist' portò l'afropop nigeriano nelle classifiche britanniche.",
-      "startHere": false,
-      "id": "d-banj-the-entertainer",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/x4m7bGMI1UbHDOAhOWFPy6KfGXOBypRWz_CilR4k-bI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMTU1/NDYtMTQ1NTQ1NDk5/MC03NTI2LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Burna Boy",
+   "title": "Twice as Tall",
+   "year": 2020,
+   "country": "ng",
+   "blurb": "Prodotto anche da Diddy: Grammy per il miglior album world/global.",
+   "startHere": true,
+   "id": "burna-boy-twice-as-tall",
+   "artworkUrl": "https://i.discogs.com/gyPWUVLydlnUc_bUmQ4wrYRrvWF39p0fg-U3SaRYsRk/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODI0/NTY5LTE2MjE2MzI3/OTMtMjQxOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Wizkid",
+   "title": "Made in Lagos",
+   "year": 2020,
+   "country": "ng",
+   "blurb": "L'apice dell'afrobeats levigato: 'Essence' fu la prima hit globale del genere.",
+   "startHere": true,
+   "id": "wizkid-made-in-lagos",
+   "artworkUrl": "https://i.discogs.com/DTy0BbUEavWnjmekZF_XZqrDG-oS3yCUl_-RfMOZXgA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTM3/MjQxLTE2MDQwNjcy/NzAtOTc5OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tems",
+   "title": "Born in the Wild",
+   "year": 2024,
+   "country": "ng",
+   "blurb": "Il debutto della voce più sofisticata dell'afro-R&B, dopo il trionfo con Wizkid.",
+   "startHere": true,
+   "id": "tems-born-in-the-wild",
+   "artworkUrl": "https://i.discogs.com/BNYN6UaOasXjqy3lhMitVuKtM5_p-Jut0bnibvyDLNU/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjIw/ODQ5LTE3NjQwODYz/NTAtOTYzOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Wizkid",
+   "title": "Superstar",
+   "year": 2011,
+   "country": "ng",
+   "blurb": "Il debutto che lanciò la nuova generazione afrobeats di Lagos.",
+   "startHere": false,
+   "id": "wizkid-superstar",
+   "artworkUrl": "https://i.discogs.com/UbEe0s9M8KqVB66tJRdGAiqMysSAuOBVZEMOItwRK4Y/rs:fit/g:sm/q:90/h:740/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzkx/MzQtMTQwMzk5MTk3/Ny0zNjgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Davido",
+   "title": "A Good Time",
+   "year": 2019,
+   "country": "ng",
+   "blurb": "Il re dell'afropop da stadio: hit su hit e collaborazioni internazionali.",
+   "startHere": false,
+   "id": "davido-a-good-time",
+   "artworkUrl": "https://i.discogs.com/LUTefGp_VphJO1XnCKvhqAaftCJzuponY_bNhYGPcAo/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDk4/NTU3LTE1NzU3NzAz/ODktMzg3NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Burna Boy",
+   "title": "Love, Damini",
+   "year": 2022,
+   "country": "ng",
+   "blurb": "Il disco più personale del gigante: afro-fusion tra intimità e ambizione pop.",
+   "startHere": false,
+   "id": "burna-boy-love-damini",
+   "artworkUrl": "https://i.discogs.com/KorglNEL6DbaleeS71MAXH4N4RWHYU9YH0O3LQoA2Tw/rs:fit/g:sm/q:90/h:618/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjkw/MDk2LTE3MDMzNzI0/OTktNDc2MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Wizkid",
+   "title": "Ayo",
+   "year": 2014,
+   "country": "ng",
+   "blurb": "Il secondo album che consolidò lo status di Wizkid come star continentale.",
+   "startHere": false,
+   "id": "wizkid-ayo",
+   "artworkUrl": "https://i.discogs.com/EHyw3DUcUbgRpqz3P1EYd_x1UaR2YMRrwguuXhw0ZKY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzMw/ODEtMTQxNjY5MDY5/Ni02ODk4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Rema",
+   "title": "Rave & Roses",
+   "year": 2022,
+   "country": "ng",
+   "blurb": "Contiene 'Calm Down': l'afrobeats che sfondò le classifiche mondiali.",
+   "startHere": false,
+   "id": "rema-rave-roses",
+   "artworkUrl": "https://i.discogs.com/8RjZDoZhwZK14HjDGX0pknj03YVxCOvtQvynUBKG1d4/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjA0/NTUyLTE2ODA3MDIx/NzAtMTI4NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Asake",
+   "title": "Mr. Money with the Vibe",
+   "year": 2022,
+   "country": "ng",
+   "blurb": "Amapiano, fuji e cori: la fusione più contagiosa dell'afrobeats recente.",
+   "startHere": false,
+   "id": "asake-mr-money-with-the-vibe",
+   "artworkUrl": "https://i.discogs.com/bp9DaiMcPC8Df7WEAwAvkorfzCmjvun6jB6k7XSSHpQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDg2/NzE1LTE2ODQxNjg1/MzItOTcyNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tiwa Savage",
+   "title": "Celia",
+   "year": 2020,
+   "country": "ng",
+   "blurb": "La regina dell'afropop nigeriano: R&B e afrobeats con orgoglio femminile.",
+   "startHere": false,
+   "id": "tiwa-savage-celia",
+   "artworkUrl": "https://i.discogs.com/3h193x5TVxMVF_sF55y_ZeJ_g228P2Bv_G5Rz6s8l7g/rs:fit/g:sm/q:90/h:316/w:316/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjE1/Nzc3LTE2NTU1NjI5/NjEtODIzMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mr Eazi",
+   "title": "Life Is Eazi, Vol. 1: Accra to Lagos",
+   "year": 2017,
+   "country": "ng",
+   "blurb": "L'inventore del 'banku music': afrobeats ghanese-nigeriano rilassato.",
+   "startHere": false,
+   "id": "mr-eazi-life-is-eazi-vol-1-accra-to-lagos",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a1/f0/35/a1f035fc-4dfb-1797-a65f-1e5ce836b3f7/709401117774_cover.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/life-is-eazi-vol-1-accra-to-lagos/1618091382"
+  },
+  {
+   "artist": "Sarkodie",
+   "title": "Sarkology",
+   "year": 2014,
+   "country": "xx",
+   "blurb": "Il rapper ghanese più celebrato: azonto, hiplife e afrobeats in twi.",
+   "startHere": false,
+   "id": "sarkodie-sarkology",
+   "artworkUrl": "https://i.discogs.com/46_tk7LLiZWeqaSGtAKr3PmdMI2pJdrnV8QO1COY8hY/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTEx/MzUyLTE2MTczMTY2/MTUtOTM1NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Fireboy DML",
+   "title": "Laughter, Tears & Goosebumps",
+   "year": 2019,
+   "country": "ng",
+   "blurb": "Afro-life melodico e sentimentale: nuova ondata di cantautori di Lagos.",
+   "startHere": false,
+   "id": "fireboy-dml-laughter-tears-goosebumps",
+   "artworkUrl": "https://i.discogs.com/nW2xWxZVj2b8UBIm4C_5rDZ0XxyxM17mO-AKlunsjzw/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjYz/NjY3LTE3MjU1Nzg2/ODMtMjUwMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ayra Starr",
+   "title": "19 & Dangerous",
+   "year": 2021,
+   "country": "ng",
+   "blurb": "La Gen-Z dell'afropop: 'Rush' e attitudine ribelle di una teenager.",
+   "startHere": false,
+   "id": "ayra-starr-19-dangerous",
+   "artworkUrl": "https://i.discogs.com/5uU_KkzSRwi_wccqU6ehPq_Do-KJe-5_JzaxfFGxqrs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTY2/ODExLTE2ODgzODc4/NDEtMjkzMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Wizkid",
+   "title": "More Love, Less Ego",
+   "year": 2022,
+   "country": "ng",
+   "blurb": "Il seguito di Made in Lagos: afrobeats notturno e minimale.",
+   "startHere": false,
+   "id": "wizkid-more-love-less-ego",
+   "artworkUrl": "https://i.discogs.com/MlCv_B4tkDcApIRhxyB4fDns6ogeVr_5Sct_i2QklIY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTkx/Njk3LTE2Njk1MDcy/OTUtNzEwOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "P-Square",
+   "title": "Game Over",
+   "year": 2007,
+   "country": "ng",
+   "blurb": "I gemelli che dominarono l'afropop degli anni 2000 prima dell'esplosione globale.",
+   "startHere": false,
+   "id": "p-square-game-over",
+   "artworkUrl": "https://i.discogs.com/-Y9WMteRamtFL6-7NTP6hZq14cRsvfar-DC9KzCY2A4/rs:fit/g:sm/q:90/h:487/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDg1/NTYtMTI2OTk4MDE3/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Omah Lay",
+   "title": "Boy Alone",
+   "year": 2022,
+   "country": "ng",
+   "blurb": "Afro-fusion malinconico e intimo: le fragilità dietro il groove.",
+   "startHere": false,
+   "id": "omah-lay-boy-alone",
+   "artworkUrl": "https://i.discogs.com/O9T7qynbc0Ff1Fluk5mUKpQOH2wbxFx4ddvY6KNL0AM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODM0/MzY2LTE2OTA4MDQz/MDItMjYwNy5wbmc.jpeg"
+  },
+  {
+   "artist": "Fuse ODG",
+   "title": "T.I.N.A.",
+   "year": 2014,
+   "country": "xx",
+   "blurb": "'This Is New Africa': azonto e afrobeats che sfondarono in UK.",
+   "startHere": false,
+   "id": "fuse-odg-t-i-n-a",
+   "artworkUrl": "https://i.discogs.com/86vFVtimAf-w-lzg-HC7c4_vJNX3xvS1KyqCPrdlAB4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMDYz/ODktMTQxMzcxNzIz/NC02Njk3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Yemi Alade",
+   "title": "King of Queens",
+   "year": 2014,
+   "country": "ng",
+   "blurb": "Contiene 'Johnny': la 'Mama Africa' del pop nigeriano panafricano.",
+   "startHere": false,
+   "id": "yemi-alade-king-of-queens",
+   "artworkUrl": "https://i.discogs.com/Fjw4e_LFGCiAcVgWz1EbDUT3zJA9RtkiUF4yKZqsc8E/rs:fit/g:sm/q:90/h:678/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3ODg3/NTEtMTQ2ODc4NTk2/MC03ODYwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Runtown",
+   "title": "Ghetto University",
+   "year": 2015,
+   "country": "ng",
+   "blurb": "Afropop melodico e caldo: la voce dietro 'Mad Over You'.",
+   "startHere": false,
+   "id": "runtown-ghetto-university",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/81/54/77/8154778d-2210-acf9-c974-972152278071/0.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/ghetto-university/1485255712"
+  },
+  {
+   "artist": "D'banj",
+   "title": "The Entertainer",
+   "year": 2008,
+   "country": "ng",
+   "blurb": "'Oliver Twist' portò l'afropop nigeriano nelle classifiche britanniche.",
+   "startHere": false,
+   "id": "d-banj-the-entertainer",
+   "artworkUrl": "https://i.discogs.com/x4m7bGMI1UbHDOAhOWFPy6KfGXOBypRWz_CilR4k-bI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMTU1/NDYtMTQ1NTQ1NDk5/MC03NTI2LmpwZWc.jpeg"
+  }
+ ]
 }

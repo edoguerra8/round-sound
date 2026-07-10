@@ -203,3 +203,76 @@
     align-self: flex-start;
   }
 }
+
+/* ——— crate mount reveal (CSS-only, replaces per-crate JS animation) ——— */
+.genre-crate-reveal {
+  animation: crate-reveal var(--dur-med) var(--ease-out-expo) both;
+  animation-delay: var(--reveal-delay, 0ms);
+  content-visibility: auto;
+  contain-intrinsic-size: 280px;
+}
+
+@keyframes crate-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .genre-crate-reveal {
+    animation: none;
+  }
+}
+
+.album-cover--blank {
+  width: 100%;
+  height: 100%;
+  background: var(--surface);
+}
+
+/* ——— collapsed wing mosaic ——— */
+.lobby__wing-mosaic {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  padding-right: var(--space-3);
+}
+
+.lobby__wing-mosaic-sleeve {
+  width: 34px;
+  aspect-ratio: 1;
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 10px -4px rgba(0, 0, 0, 0.5);
+  margin-left: -10px;
+  transform: rotate(calc((var(--i) - 3.5) * 1.6deg));
+  transition: transform var(--dur-med) var(--ease-spring), margin var(--dur-med) var(--ease-spring);
+  background: var(--surface);
+}
+
+.lobby__wing-mosaic-sleeve:first-child {
+  margin-left: 0;
+}
+
+.lobby__wing-header:hover .lobby__wing-mosaic-sleeve {
+  margin-left: -4px;
+  transform: rotate(0deg) translateY(-2px);
+}
+
+.lobby__wing-mosaic .album-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .lobby__wing-mosaic {
+    display: none;
+  }
+}

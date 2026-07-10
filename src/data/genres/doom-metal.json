@@ -1,265 +1,193 @@
 {
-  "id": "doom-metal",
-  "title": "Doom Metal",
-  "family": "metal",
-  "palette": {
-    "bg": "#eafaf1",
-    "accent": "#27ae60",
-    "fg": "#1a1a1a"
+ "id": "doom-metal",
+ "title": "Doom Metal",
+ "family": "metal",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Doom Metal: 18 album essenziali.",
+ "albums": [
+  {
+   "artist": "Candlemass",
+   "title": "Epicus Doomicus Metallicus",
+   "year": 1986,
+   "country": "se",
+   "blurb": "Il doom epico battezzato dal titolo: Solitude come pietra tombale perfetta",
+   "startHere": true,
+   "id": "candlemass-epicus-doomicus-metallicus",
+   "artworkUrl": "https://i.discogs.com/epxBWpHu9ZefXIBLis4oGpNzxJYSJ_TqaNVYsdlFg9k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDE0/NTktMTc1NzI1MDYx/MC05MTI5LmpwZWc.jpeg"
   },
-  "intro": "Doom Metal: 18 album essenziali.",
-  "albums": [
-    {
-      "artist": "Candlemass",
-      "title": "Epicus Doomicus Metallicus",
-      "year": 1986,
-      "country": "se",
-      "blurb": "Il doom epico battezzato dal titolo: Solitude come pietra tombale perfetta",
-      "startHere": true,
-      "id": "candlemass-epicus-doomicus-metallicus",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/epxBWpHu9ZefXIBLis4oGpNzxJYSJ_TqaNVYsdlFg9k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDE0/NTktMTc1NzI1MDYx/MC05MTI5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Saint Vitus",
-      "title": "Born Too Late",
-      "year": 1986,
-      "country": "us",
-      "blurb": "L'inno degli emarginati: lentezza punk e disperazione autentica",
-      "startHere": true,
-      "id": "saint-vitus-born-too-late",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/6Y8fKjBKooesz26IAl1A33QNk6StM0pB0hxGjv6kThs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjAy/MjctMTQ3MDcyODc2/Mi01MDkyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Candlemass",
-      "title": "Nightfall",
-      "year": 1987,
-      "country": "se",
-      "blurb": "Con Messiah Marcolin il doom epico trova la sua voce operistica",
-      "startHere": false,
-      "id": "candlemass-nightfall",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/vJNTlbaq7JDRjP1pdxX4llBSG_KS5fm1plr61ngPrtw/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Mjc0/MS0xNTgyMTk0NDg3/LTgzMDAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Cathedral",
-      "title": "Forest of Equilibrium",
-      "year": 1991,
-      "country": "gb",
-      "blurb": "Lentezza estrema post-death: il doom inglese anni 90 comincia qui",
-      "startHere": false,
-      "id": "cathedral-forest-of-equilibrium",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/1uKwikSoldpNKk8fDqCf7AyjpRnxpj7ef8-nRcff_wg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDA4/Ni0xNDY4OTM5NDAz/LTUyNjkuanBlZw.jpeg"
-    },
-    {
-      "artist": "My Dying Bride",
-      "title": "Turn Loose the Swans",
-      "year": 1993,
-      "country": "gb",
-      "blurb": "Violini e voce tragica: il death-doom romantico al suo vertice",
-      "startHere": false,
-      "id": "my-dying-bride-turn-loose-the-swans",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FpjFa0HXaTBWJi9u7e5LglVz3tvWPxE7utwk_PZAIZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTA1/NS0xMzAxMDA1OTYw/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Paradise Lost",
-      "title": "Gothic",
-      "year": 1991,
-      "country": "gb",
-      "blurb": "Il disco che dà nome al gothic metal: death-doom con orchestra e soprano",
-      "startHere": false,
-      "id": "paradise-lost-gothic",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/v5r1KZ5VuSYvtT3qn4KlNT75vAVibCaZP6xCwjlx6OU/rs:fit/g:sm/q:90/h:581/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MTc4/OTYtMTU5MDk0Njky/Ny03NDMwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Katatonia",
-      "title": "Brave Murder Day",
-      "year": 1996,
-      "country": "se",
-      "blurb": "Monotonia come estetica: riff malinconici con la voce di Åkerfeldt",
-      "startHere": false,
-      "id": "katatonia-brave-murder-day",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/cUniG7_BOEVMkpcqfF_x_ikBC550iQyYVneKD5Fc4po/rs:fit/g:sm/q:90/h:300/w:296/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDU4/MzQtMTM1NTQxOTA0/NS0zODYwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Warning",
-      "title": "Watching from a Distance",
-      "year": 2006,
-      "country": "gb",
-      "blurb": "Doom emotivo e nudo: il disco più straziante del genere",
-      "startHere": false,
-      "id": "warning-watching-from-a-distance",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/dBNTF39tR78Hl_10YPXx_jBcxu-vxQt31J9wTCpaGGs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTE1/NTctMTQ0MDc4NDg4/MS0yODc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pentagram",
-      "title": "Relentless",
-      "year": 1985,
-      "country": "us",
-      "blurb": "Riff anni 70 riesumati: il culto proto-doom di Bobby Liebling",
-      "startHere": false,
-      "id": "pentagram-relentless",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/XMO4VlBbK8cGoM0LYHRsw86bLZUhwXKkweJKENTuNwM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTIw/OTYtMTQyODQzMDk1/My0zOTY4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Trouble",
-      "title": "Psalm 9",
-      "year": 1984,
-      "country": "us",
-      "blurb": "Doom di Chicago: escatologia e riff di scuola Sabbath",
-      "startHere": false,
-      "id": "trouble-psalm-9",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/c26ePlEiRElT89UCaJXEMqa8QUC6d3ZUsgZuiTScYaQ/rs:fit/g:sm/q:90/h:573/w:573/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDIx/ODQ4LTE2MDI0Mjcw/NDYtOTQ1Mi5wbmc.jpeg"
-    },
-    {
-      "artist": "Winter",
-      "title": "Into Darkness",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Death-doom glaciale e primitivo: Celtic Frost congelati",
-      "startHere": false,
-      "id": "winter-into-darkness",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/3L5H2JOsGmFXWlotY8AUS3WpSjGpizlPKL03h69k278/rs:fit/g:sm/q:90/h:540/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzUx/MDY4LTE1OTA4MzQx/MjMtNTY2My5qcGVn.jpeg"
-    },
-    {
-      "artist": "diSEMBOWELMENT",
-      "title": "Transcendence into the Peripheral",
-      "year": 1993,
-      "country": "au",
-      "blurb": "Tra grind e funeral doom: un unicum australiano",
-      "startHere": false,
-      "id": "disembowelment-transcendence-into-the-peripheral",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/BOOkVIkAgBy8cB5DoFW9E2uDhRosF8jtGbF5Wdx9VBA/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODk2/MTgtMTcwOTg1NDc0/OC00ODc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Thergothon",
-      "title": "Stream from the Heavens",
-      "year": 1994,
-      "country": "fi",
-      "blurb": "Il funeral doom inventato in cantina: lentezza cosmica",
-      "startHere": false,
-      "id": "thergothon-stream-from-the-heavens",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/kuUbj2wdwsfSNeELTufx8GTftZDFYkd_hCQ1SmSzhXI/rs:fit/g:sm/q:90/h:384/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzIx/NjUtMTQxMjk0OTQz/OS01NjExLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Anathema",
-      "title": "The Silent Enigma",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Il terzo nome Peaceville: death-doom che già guarda altrove",
-      "startHere": false,
-      "id": "anathema-the-silent-enigma",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/05ul7abOBRO-C7j1vn_68hQ8qh73mPmK_qFdQXlPokE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODAx/My0xMTU1MzM4MzUx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Reverend Bizarre",
-      "title": "In the Rectory of the Bizarre Reverend",
-      "year": 2002,
-      "country": "fi",
-      "blurb": "Ortodossia doom finlandese: lentezza liturgica e ironia nera",
-      "startHere": false,
-      "id": "reverend-bizarre-in-the-rectory-of-the-bizarre-reverend",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/eb0tIoJBYqrX6cFfK1PFyINuCl8aw0o7BBp_mNasdG8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzk3/MDgtMTI4MzM1MDE4/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Ahab",
-      "title": "The Call of the Wretched Sea",
-      "year": 2006,
-      "country": "de",
-      "blurb": "Funeral doom su Moby Dick: profondità oceaniche letterali",
-      "startHere": false,
-      "id": "ahab-the-call-of-the-wretched-sea",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/1ivP9yxOBbHIxMIvedD5gcLodURQ_taYuLpB4tywuaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MTgz/Ny0xNDc4NzgzMTg2/LTMzNzAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Pallbearer",
-      "title": "Foundations of Burden",
-      "year": 2014,
-      "country": "us",
-      "blurb": "Il revival doom americano: melodia e magniloquenza",
-      "startHere": false,
-      "id": "pallbearer-foundations-of-burden",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/lJaCVBJrI3Bmu6iEmyMAOMranTKk8Vo0uWoKTlqwqSY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTcy/NTQtMTQwODM5ODQw/MS03NTg0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bell Witch",
-      "title": "Mirror Reaper",
-      "year": 2017,
-      "country": "us",
-      "blurb": "83 minuti per basso e batteria: elegia funebre monumentale",
-      "startHere": false,
-      "id": "bell-witch-mirror-reaper",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/HNpTeUM1LRAw-_pPpDhqLtvMsgeuDnu5ICVGzKhaTb8/rs:fit/g:sm/q:90/h:548/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTg1/MzkwLTE1MTA4Mzkz/NTYtNjY4Ny5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Saint Vitus",
+   "title": "Born Too Late",
+   "year": 1986,
+   "country": "us",
+   "blurb": "L'inno degli emarginati: lentezza punk e disperazione autentica",
+   "startHere": true,
+   "id": "saint-vitus-born-too-late",
+   "artworkUrl": "https://i.discogs.com/6Y8fKjBKooesz26IAl1A33QNk6StM0pB0hxGjv6kThs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjAy/MjctMTQ3MDcyODc2/Mi01MDkyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Candlemass",
+   "title": "Nightfall",
+   "year": 1987,
+   "country": "se",
+   "blurb": "Con Messiah Marcolin il doom epico trova la sua voce operistica",
+   "startHere": false,
+   "id": "candlemass-nightfall",
+   "artworkUrl": "https://i.discogs.com/vJNTlbaq7JDRjP1pdxX4llBSG_KS5fm1plr61ngPrtw/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Mjc0/MS0xNTgyMTk0NDg3/LTgzMDAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Cathedral",
+   "title": "Forest of Equilibrium",
+   "year": 1991,
+   "country": "gb",
+   "blurb": "Lentezza estrema post-death: il doom inglese anni 90 comincia qui",
+   "startHere": false,
+   "id": "cathedral-forest-of-equilibrium",
+   "artworkUrl": "https://i.discogs.com/1uKwikSoldpNKk8fDqCf7AyjpRnxpj7ef8-nRcff_wg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDA4/Ni0xNDY4OTM5NDAz/LTUyNjkuanBlZw.jpeg"
+  },
+  {
+   "artist": "My Dying Bride",
+   "title": "Turn Loose the Swans",
+   "year": 1993,
+   "country": "gb",
+   "blurb": "Violini e voce tragica: il death-doom romantico al suo vertice",
+   "startHere": false,
+   "id": "my-dying-bride-turn-loose-the-swans",
+   "artworkUrl": "https://i.discogs.com/FpjFa0HXaTBWJi9u7e5LglVz3tvWPxE7utwk_PZAIZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTA1/NS0xMzAxMDA1OTYw/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Paradise Lost",
+   "title": "Gothic",
+   "year": 1991,
+   "country": "gb",
+   "blurb": "Il disco che dà nome al gothic metal: death-doom con orchestra e soprano",
+   "startHere": false,
+   "id": "paradise-lost-gothic",
+   "artworkUrl": "https://i.discogs.com/v5r1KZ5VuSYvtT3qn4KlNT75vAVibCaZP6xCwjlx6OU/rs:fit/g:sm/q:90/h:581/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MTc4/OTYtMTU5MDk0Njky/Ny03NDMwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Katatonia",
+   "title": "Brave Murder Day",
+   "year": 1996,
+   "country": "se",
+   "blurb": "Monotonia come estetica: riff malinconici con la voce di Åkerfeldt",
+   "startHere": false,
+   "id": "katatonia-brave-murder-day",
+   "artworkUrl": "https://i.discogs.com/cUniG7_BOEVMkpcqfF_x_ikBC550iQyYVneKD5Fc4po/rs:fit/g:sm/q:90/h:300/w:296/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDU4/MzQtMTM1NTQxOTA0/NS0zODYwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Warning",
+   "title": "Watching from a Distance",
+   "year": 2006,
+   "country": "gb",
+   "blurb": "Doom emotivo e nudo: il disco più straziante del genere",
+   "startHere": false,
+   "id": "warning-watching-from-a-distance",
+   "artworkUrl": "https://i.discogs.com/dBNTF39tR78Hl_10YPXx_jBcxu-vxQt31J9wTCpaGGs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTE1/NTctMTQ0MDc4NDg4/MS0yODc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pentagram",
+   "title": "Relentless",
+   "year": 1985,
+   "country": "us",
+   "blurb": "Riff anni 70 riesumati: il culto proto-doom di Bobby Liebling",
+   "startHere": false,
+   "id": "pentagram-relentless",
+   "artworkUrl": "https://i.discogs.com/XMO4VlBbK8cGoM0LYHRsw86bLZUhwXKkweJKENTuNwM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTIw/OTYtMTQyODQzMDk1/My0zOTY4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Trouble",
+   "title": "Psalm 9",
+   "year": 1984,
+   "country": "us",
+   "blurb": "Doom di Chicago: escatologia e riff di scuola Sabbath",
+   "startHere": false,
+   "id": "trouble-psalm-9",
+   "artworkUrl": "https://i.discogs.com/c26ePlEiRElT89UCaJXEMqa8QUC6d3ZUsgZuiTScYaQ/rs:fit/g:sm/q:90/h:573/w:573/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDIx/ODQ4LTE2MDI0Mjcw/NDYtOTQ1Mi5wbmc.jpeg"
+  },
+  {
+   "artist": "Winter",
+   "title": "Into Darkness",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Death-doom glaciale e primitivo: Celtic Frost congelati",
+   "startHere": false,
+   "id": "winter-into-darkness",
+   "artworkUrl": "https://i.discogs.com/3L5H2JOsGmFXWlotY8AUS3WpSjGpizlPKL03h69k278/rs:fit/g:sm/q:90/h:540/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzUx/MDY4LTE1OTA4MzQx/MjMtNTY2My5qcGVn.jpeg"
+  },
+  {
+   "artist": "diSEMBOWELMENT",
+   "title": "Transcendence into the Peripheral",
+   "year": 1993,
+   "country": "au",
+   "blurb": "Tra grind e funeral doom: un unicum australiano",
+   "startHere": false,
+   "id": "disembowelment-transcendence-into-the-peripheral",
+   "artworkUrl": "https://i.discogs.com/BOOkVIkAgBy8cB5DoFW9E2uDhRosF8jtGbF5Wdx9VBA/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODk2/MTgtMTcwOTg1NDc0/OC00ODc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Thergothon",
+   "title": "Stream from the Heavens",
+   "year": 1994,
+   "country": "fi",
+   "blurb": "Il funeral doom inventato in cantina: lentezza cosmica",
+   "startHere": false,
+   "id": "thergothon-stream-from-the-heavens",
+   "artworkUrl": "https://i.discogs.com/kuUbj2wdwsfSNeELTufx8GTftZDFYkd_hCQ1SmSzhXI/rs:fit/g:sm/q:90/h:384/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzIx/NjUtMTQxMjk0OTQz/OS01NjExLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Anathema",
+   "title": "The Silent Enigma",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Il terzo nome Peaceville: death-doom che già guarda altrove",
+   "startHere": false,
+   "id": "anathema-the-silent-enigma",
+   "artworkUrl": "https://i.discogs.com/05ul7abOBRO-C7j1vn_68hQ8qh73mPmK_qFdQXlPokE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODAx/My0xMTU1MzM4MzUx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Reverend Bizarre",
+   "title": "In the Rectory of the Bizarre Reverend",
+   "year": 2002,
+   "country": "fi",
+   "blurb": "Ortodossia doom finlandese: lentezza liturgica e ironia nera",
+   "startHere": false,
+   "id": "reverend-bizarre-in-the-rectory-of-the-bizarre-reverend",
+   "artworkUrl": "https://i.discogs.com/eb0tIoJBYqrX6cFfK1PFyINuCl8aw0o7BBp_mNasdG8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzk3/MDgtMTI4MzM1MDE4/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ahab",
+   "title": "The Call of the Wretched Sea",
+   "year": 2006,
+   "country": "de",
+   "blurb": "Funeral doom su Moby Dick: profondità oceaniche letterali",
+   "startHere": false,
+   "id": "ahab-the-call-of-the-wretched-sea",
+   "artworkUrl": "https://i.discogs.com/1ivP9yxOBbHIxMIvedD5gcLodURQ_taYuLpB4tywuaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MTgz/Ny0xNDc4NzgzMTg2/LTMzNzAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Pallbearer",
+   "title": "Foundations of Burden",
+   "year": 2014,
+   "country": "us",
+   "blurb": "Il revival doom americano: melodia e magniloquenza",
+   "startHere": false,
+   "id": "pallbearer-foundations-of-burden",
+   "artworkUrl": "https://i.discogs.com/lJaCVBJrI3Bmu6iEmyMAOMranTKk8Vo0uWoKTlqwqSY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTcy/NTQtMTQwODM5ODQw/MS03NTg0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bell Witch",
+   "title": "Mirror Reaper",
+   "year": 2017,
+   "country": "us",
+   "blurb": "83 minuti per basso e batteria: elegia funebre monumentale",
+   "startHere": false,
+   "id": "bell-witch-mirror-reaper",
+   "artworkUrl": "https://i.discogs.com/HNpTeUM1LRAw-_pPpDhqLtvMsgeuDnu5ICVGzKhaTb8/rs:fit/g:sm/q:90/h:548/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTg1/MzkwLTE1MTA4Mzkz/NTYtNjY4Ny5qcGVn.jpeg"
+  }
+ ]
 }

@@ -1,350 +1,254 @@
 {
-  "id": "early-jazz-swing",
-  "title": "Early Jazz & Swing",
-  "family": "jazz",
-  "palette": {
-    "bg": "#fef5e7",
-    "accent": "#d68910",
-    "fg": "#1a1a1a"
+ "id": "early-jazz-swing",
+ "title": "Early Jazz & Swing",
+ "family": "jazz",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Early Jazz & Swing: 24 album essenziali.",
+ "albums": [
+  {
+   "artist": "Louis Armstrong",
+   "title": "The Complete Hot Five and Hot Seven Recordings",
+   "year": 1928,
+   "country": "us",
+   "blurb": "Il big bang del jazz solistico: Armstrong inventa il vocabolario di tutti",
+   "startHere": true,
+   "id": "louis-armstrong-the-complete-hot-five-and-hot-seven-recordings",
+   "artworkUrl": "https://i.discogs.com/cX6J_LYcPw49EeEGqscLlxjC2tnM_OHfuzDU89Kzcis/rs:fit/g:sm/q:90/h:1213/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNzY5/NTYtMTYyOTg5MzAy/Ni05ODk5LmpwZWc.jpeg"
   },
-  "intro": "Early Jazz & Swing: 24 album essenziali.",
-  "albums": [
-    {
-      "artist": "Louis Armstrong",
-      "title": "The Complete Hot Five and Hot Seven Recordings",
-      "year": 1928,
-      "country": "us",
-      "blurb": "Il big bang del jazz solistico: Armstrong inventa il vocabolario di tutti",
-      "startHere": true,
-      "id": "louis-armstrong-the-complete-hot-five-and-hot-seven-recordings",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/cX6J_LYcPw49EeEGqscLlxjC2tnM_OHfuzDU89Kzcis/rs:fit/g:sm/q:90/h:1213/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNzY5/NTYtMTYyOTg5MzAy/Ni05ODk5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Duke Ellington",
-      "title": "The Blanton-Webster Band",
-      "year": 1940,
-      "country": "us",
-      "blurb": "L'orchestra di Ellington al vertice: Ko-Ko, Cotton Tail, scrittura insuperata",
-      "startHere": true,
-      "id": "duke-ellington-the-blanton-webster-band",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/mmGohw8O30-MPfwhCJkJtPviYbGcOyV_lEEl5IRczs0/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTE0/MjEtMTYxNTgwMjU4/OS0zNDc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Duke Ellington",
-      "title": "Ellington at Newport",
-      "year": 1956,
-      "country": "us",
-      "blurb": "Il rilancio del 1956: l'assolo di Gonsalves su Diminuendo incendia il pubblico",
-      "startHere": true,
-      "id": "duke-ellington-ellington-at-newport",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FruBF763TByLgi4Ui83FpYyj1OpmvA2TE2HT1sgiocw/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzAx/MTYtMTI4NDQyNDE0/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Benny Goodman",
-      "title": "The Famous 1938 Carnegie Hall Jazz Concert",
-      "year": 1938,
-      "country": "us",
-      "blurb": "Lo swing entra nel tempio della musica colta: Sing Sing Sing come rito collettivo",
-      "startHere": true,
-      "id": "benny-goodman-the-famous-1938-carnegie-hall-jazz-concert",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/OGjv22-n-MM2hA9tAk831NJ-BRsWZIYX3MH8LkAjwEw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDU5/MDctMTMyMjQ2OTE3/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Count Basie",
-      "title": "The Original American Decca Recordings",
-      "year": 1939,
-      "country": "us",
-      "blurb": "La macchina ritmica di Kansas City: riff, swing e Lester Young in stato di grazia",
-      "startHere": false,
-      "id": "count-basie-the-original-american-decca-recordings",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/jINrb9q_m1ZpD50aRM3V8lMXyYPO0c6PrrIDaJ4uUc8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODc4/MzgtMTI5MDA5Njk4/MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jelly Roll Morton",
-      "title": "Birth of the Hot",
-      "year": 1926,
-      "country": "us",
-      "blurb": "Composizione e improvvisazione in equilibrio: il suono New Orleans al suo apice",
-      "startHere": false,
-      "id": "jelly-roll-morton-birth-of-the-hot",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/juAlKzk75lIbtX9DX93yYNALYmyAkef0WgP_usVcFSY/rs:fit/g:sm/q:90/h:476/w:476/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Njcz/MTgtMTQwMjA4Mjkw/NS02OTE5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bix Beiderbecke",
-      "title": "Singin' the Blues Vol. 1",
-      "year": 1927,
-      "country": "us",
-      "blurb": "Il lirismo degli anni Venti: la cornetta di Bix, fragile e modernissima",
-      "startHere": false,
-      "id": "bix-beiderbecke-singin-the-blues-vol-1",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/_Yo37Bs7hBDy6WxkXq_5M8lKMdWZoyi44WsWbSGWsI0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDMy/MjYtMTU0NTYwNDMy/Mi03MTU1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Coleman Hawkins",
-      "title": "Body and Soul",
-      "year": 1939,
-      "country": "us",
-      "blurb": "Tre minuti del 1939 che anticipano il bebop: la ballad ridefinita per sempre",
-      "startHere": false,
-      "id": "coleman-hawkins-body-and-soul",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/5h8Cf9WrCsh-nWuoaYnscr1d2gpJqPpeZ5PKVfhJhNQ/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTE2/NTctMTM4MjI0OTA1/OC0zMTgwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Django Reinhardt",
-      "title": "Djangology",
-      "year": 1949,
-      "country": "fr",
-      "blurb": "Lo swing manouche del Quintette: il primo grande jazz nato fuori dagli USA",
-      "startHere": false,
-      "id": "django-reinhardt-djangology",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/in9LpKPME-6mq6rF4FjRLSSX3a23BYE5GhfUj_48Fgg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDc3/MzMtMTMwODYzMTYy/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Art Tatum",
-      "title": "Piano Starts Here",
-      "year": 1949,
-      "country": "us",
-      "blurb": "Tecnica sovrumana e armonia visionaria: il pianista che spaventava i pianisti",
-      "startHere": false,
-      "id": "art-tatum-piano-starts-here",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/U3h5sMTpKazirB-aXhPjkoOva-StNWDF06o8flrspgI/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTM3/MzQtMTQxNTc3MjQ0/MC00MjI0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Fletcher Henderson",
-      "title": "A Study in Frustration",
-      "year": 1927,
-      "country": "us",
-      "blurb": "Il laboratorio della big band: gli arrangiamenti che inventano lo swing",
-      "startHere": false,
-      "id": "fletcher-henderson-a-study-in-frustration",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Gn_mqlkIq9_kHxunX9i9x3jhLG7GHZZ2Ox9R3lNcXUo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzI5/MjAtMTQ0OTUyMDI2/Ny03NDQ2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lester Young",
-      "title": "The Kansas City Sessions",
-      "year": 1938,
-      "country": "us",
-      "blurb": "Il tono leggero e obliquo di Pres: l'altra via del sax, madre del cool",
-      "startHere": false,
-      "id": "lester-young-the-kansas-city-sessions",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/qV__-DcZL3cbi_bzL5lvJkvX64KvgpXlvGpUSXVdIQ8/rs:fit/g:sm/q:90/h:400/w:398/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTg4/NjAtMTQxNDk2Njc1/Mi00NDM2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Artie Shaw",
-      "title": "Begin the Beguine",
-      "year": 1938,
-      "country": "us",
-      "blurb": "Il clarinetto più elegante dell'era swing, oltre la rivalità con Goodman",
-      "startHere": false,
-      "id": "artie-shaw-begin-the-beguine",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/9d/9f/45/mzi.cxvfekby.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/begin-the-beguine/292401107"
-    },
-    {
-      "artist": "Sidney Bechet",
-      "title": "The Best of Sidney Bechet",
-      "year": 1939,
-      "country": "us",
-      "blurb": "Il soprano imperioso di New Orleans: vibrato largo e autorità totale",
-      "startHere": false,
-      "id": "sidney-bechet-the-best-of-sidney-bechet",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/29ea3QXOsG0ogI_FE6oKWVLUqszPo7AskOQHNzLXn4c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDg1/NDUtMTU3Nzk0Mzky/NC02NTczLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Fats Waller",
-      "title": "The Joint Is Jumpin'",
-      "year": 1937,
-      "country": "us",
-      "blurb": "Stride piano, ironia e canzoni immortali: intrattenimento ad altezza d'arte",
-      "startHere": false,
-      "id": "fats-waller-the-joint-is-jumpin",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/kklpiVLT54vNjTOgXMt3Qhge9B-NVf4IOAu8zBAH_aA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMzA2/MDctMTQ3MzU3NzQx/MS0zODk1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Count Basie",
-      "title": "The Atomic Mr. Basie",
-      "year": 1958,
-      "country": "us",
-      "blurb": "La seconda vita di Basie: arrangiamenti di Hefti, swing di precisione atomica",
-      "startHere": false,
-      "id": "count-basie-the-atomic-mr-basie",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/a3ASu0lHRAIzGhd0l1_XSDJTiL4pGBkVlTMzcIwYRyI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMy/ODQtMTU0ODUxNTQx/Mi0yNzEzLnBuZw.jpeg"
-    },
-    {
-      "artist": "Louis Armstrong",
-      "title": "Louis Armstrong Plays W.C. Handy",
-      "year": 1954,
-      "country": "us",
-      "blurb": "Armstrong maturo rilegge il padre del blues: forse il suo LP migliore",
-      "startHere": false,
-      "id": "louis-armstrong-louis-armstrong-plays-w-c-handy",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ci3KaKlcKv3WUzP3BT8ZRrr1DvzCqTso1svO_Kq61sM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTE5/MDctMTM1OTA2MjU3/OC0zNDA0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "King Oliver's Creole Jazz Band",
-      "title": "The Complete Set",
-      "year": 1923,
-      "country": "us",
-      "blurb": "Le incisioni del 1923 con il giovane Armstrong: l'alba documentata del jazz",
-      "startHere": false,
-      "id": "king-oliver-s-creole-jazz-band-the-complete-set",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/VNE6aTDmpOTVaEfz3ezsouLo4LswBgiD-LtI6d-0keA/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDgz/NzYtMTM5NTE4MTg5/Ni05MTYyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mary Lou Williams",
-      "title": "Zodiac Suite",
-      "year": 1945,
-      "country": "us",
-      "blurb": "Suite pianistica visionaria: Mary Lou Williams anni avanti a tutti",
-      "startHere": false,
-      "id": "mary-lou-williams-zodiac-suite",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/V-y869Dsv0_eprW2MDtNSuYamgv-pnT2Qvt4k998_cE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDEy/ODAtMTQ2MTQyMjMy/NS05NTgyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Earl Hines",
-      "title": "A Monday Date",
-      "year": 1928,
-      "country": "us",
-      "blurb": "Il trumpet style al pianoforte: la mano destra che dialoga con Armstrong",
-      "startHere": false,
-      "id": "earl-hines-a-monday-date",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/6dVe5yL-CuOku3NhyB8SB3MLUWEx79t34Q0dKBnV0gI/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTc1/NDktMTcyNDk2MTQ4/OC00NDU4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jimmie Lunceford",
-      "title": "Rhythm Is Our Business",
-      "year": 1934,
-      "country": "us",
-      "blurb": "Precisione e show: la big band che sfidava Ellington in sala da ballo",
-      "startHere": false,
-      "id": "jimmie-lunceford-rhythm-is-our-business",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/fTVN8iJhVX8J-_079OSXQXkMacSUdKuflgmTO_E8asI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzM1/NzAtMTQzMjczODky/NC02MDgzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Benny Carter",
-      "title": "Further Definitions",
-      "year": 1961,
-      "country": "us",
-      "blurb": "Summit di sassofoni del 1961: lo swing classico in veste senza tempo",
-      "startHere": false,
-      "id": "benny-carter-further-definitions",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/oyhOCGD1KAkuHadMwc2qVjYZtpYr3hBfrRSG6ptevc4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzU0/Mi0xNDU0Mzg3NTk0/LTYyMTEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Erroll Garner",
-      "title": "Concert by the Sea",
-      "year": 1955,
-      "country": "us",
-      "blurb": "Il live pianistico più venduto degli anni '50: gioia di suonare allo stato puro",
-      "startHere": false,
-      "id": "erroll-garner-concert-by-the-sea",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/t9oGMl4cYzlEbIdqLWdCtOjkb2h0C8mgbdDytzdN4sU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjY2/My0xMzQ1MDAwMzky/LTE3NDQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Oscar Peterson",
-      "title": "Night Train",
-      "year": 1963,
-      "country": "ca",
-      "blurb": "Il trio di Peterson tra blues e swing: porta d'accesso ideale al suo mondo",
-      "startHere": false,
-      "id": "oscar-peterson-night-train",
-      "grid": {
-        "col": 4,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/U5rzAEGLF5nua5H4EAXpLxemnBXIly-1dyWfr41okzs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTgw/NjY3LTE2NzU0NjI2/MzktMTE1MS5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Duke Ellington",
+   "title": "The Blanton-Webster Band",
+   "year": 1940,
+   "country": "us",
+   "blurb": "L'orchestra di Ellington al vertice: Ko-Ko, Cotton Tail, scrittura insuperata",
+   "startHere": true,
+   "id": "duke-ellington-the-blanton-webster-band",
+   "artworkUrl": "https://i.discogs.com/mmGohw8O30-MPfwhCJkJtPviYbGcOyV_lEEl5IRczs0/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTE0/MjEtMTYxNTgwMjU4/OS0zNDc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Duke Ellington",
+   "title": "Ellington at Newport",
+   "year": 1956,
+   "country": "us",
+   "blurb": "Il rilancio del 1956: l'assolo di Gonsalves su Diminuendo incendia il pubblico",
+   "startHere": true,
+   "id": "duke-ellington-ellington-at-newport",
+   "artworkUrl": "https://i.discogs.com/FruBF763TByLgi4Ui83FpYyj1OpmvA2TE2HT1sgiocw/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzAx/MTYtMTI4NDQyNDE0/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Benny Goodman",
+   "title": "The Famous 1938 Carnegie Hall Jazz Concert",
+   "year": 1938,
+   "country": "us",
+   "blurb": "Lo swing entra nel tempio della musica colta: Sing Sing Sing come rito collettivo",
+   "startHere": true,
+   "id": "benny-goodman-the-famous-1938-carnegie-hall-jazz-concert",
+   "artworkUrl": "https://i.discogs.com/OGjv22-n-MM2hA9tAk831NJ-BRsWZIYX3MH8LkAjwEw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDU5/MDctMTMyMjQ2OTE3/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Count Basie",
+   "title": "The Original American Decca Recordings",
+   "year": 1939,
+   "country": "us",
+   "blurb": "La macchina ritmica di Kansas City: riff, swing e Lester Young in stato di grazia",
+   "startHere": false,
+   "id": "count-basie-the-original-american-decca-recordings",
+   "artworkUrl": "https://i.discogs.com/jINrb9q_m1ZpD50aRM3V8lMXyYPO0c6PrrIDaJ4uUc8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODc4/MzgtMTI5MDA5Njk4/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jelly Roll Morton",
+   "title": "Birth of the Hot",
+   "year": 1926,
+   "country": "us",
+   "blurb": "Composizione e improvvisazione in equilibrio: il suono New Orleans al suo apice",
+   "startHere": false,
+   "id": "jelly-roll-morton-birth-of-the-hot",
+   "artworkUrl": "https://i.discogs.com/juAlKzk75lIbtX9DX93yYNALYmyAkef0WgP_usVcFSY/rs:fit/g:sm/q:90/h:476/w:476/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Njcz/MTgtMTQwMjA4Mjkw/NS02OTE5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bix Beiderbecke",
+   "title": "Singin' the Blues Vol. 1",
+   "year": 1927,
+   "country": "us",
+   "blurb": "Il lirismo degli anni Venti: la cornetta di Bix, fragile e modernissima",
+   "startHere": false,
+   "id": "bix-beiderbecke-singin-the-blues-vol-1",
+   "artworkUrl": "https://i.discogs.com/_Yo37Bs7hBDy6WxkXq_5M8lKMdWZoyi44WsWbSGWsI0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDMy/MjYtMTU0NTYwNDMy/Mi03MTU1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Coleman Hawkins",
+   "title": "Body and Soul",
+   "year": 1939,
+   "country": "us",
+   "blurb": "Tre minuti del 1939 che anticipano il bebop: la ballad ridefinita per sempre",
+   "startHere": false,
+   "id": "coleman-hawkins-body-and-soul",
+   "artworkUrl": "https://i.discogs.com/5h8Cf9WrCsh-nWuoaYnscr1d2gpJqPpeZ5PKVfhJhNQ/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTE2/NTctMTM4MjI0OTA1/OC0zMTgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Django Reinhardt",
+   "title": "Djangology",
+   "year": 1949,
+   "country": "fr",
+   "blurb": "Lo swing manouche del Quintette: il primo grande jazz nato fuori dagli USA",
+   "startHere": false,
+   "id": "django-reinhardt-djangology",
+   "artworkUrl": "https://i.discogs.com/in9LpKPME-6mq6rF4FjRLSSX3a23BYE5GhfUj_48Fgg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDc3/MzMtMTMwODYzMTYy/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Art Tatum",
+   "title": "Piano Starts Here",
+   "year": 1949,
+   "country": "us",
+   "blurb": "Tecnica sovrumana e armonia visionaria: il pianista che spaventava i pianisti",
+   "startHere": false,
+   "id": "art-tatum-piano-starts-here",
+   "artworkUrl": "https://i.discogs.com/U3h5sMTpKazirB-aXhPjkoOva-StNWDF06o8flrspgI/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTM3/MzQtMTQxNTc3MjQ0/MC00MjI0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Fletcher Henderson",
+   "title": "A Study in Frustration",
+   "year": 1927,
+   "country": "us",
+   "blurb": "Il laboratorio della big band: gli arrangiamenti che inventano lo swing",
+   "startHere": false,
+   "id": "fletcher-henderson-a-study-in-frustration",
+   "artworkUrl": "https://i.discogs.com/Gn_mqlkIq9_kHxunX9i9x3jhLG7GHZZ2Ox9R3lNcXUo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzI5/MjAtMTQ0OTUyMDI2/Ny03NDQ2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Lester Young",
+   "title": "The Kansas City Sessions",
+   "year": 1938,
+   "country": "us",
+   "blurb": "Il tono leggero e obliquo di Pres: l'altra via del sax, madre del cool",
+   "startHere": false,
+   "id": "lester-young-the-kansas-city-sessions",
+   "artworkUrl": "https://i.discogs.com/qV__-DcZL3cbi_bzL5lvJkvX64KvgpXlvGpUSXVdIQ8/rs:fit/g:sm/q:90/h:400/w:398/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTg4/NjAtMTQxNDk2Njc1/Mi00NDM2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Artie Shaw",
+   "title": "Begin the Beguine",
+   "year": 1938,
+   "country": "us",
+   "blurb": "Il clarinetto più elegante dell'era swing, oltre la rivalità con Goodman",
+   "startHere": false,
+   "id": "artie-shaw-begin-the-beguine",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/9d/9f/45/mzi.cxvfekby.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/begin-the-beguine/292401107"
+  },
+  {
+   "artist": "Sidney Bechet",
+   "title": "The Best of Sidney Bechet",
+   "year": 1939,
+   "country": "us",
+   "blurb": "Il soprano imperioso di New Orleans: vibrato largo e autorità totale",
+   "startHere": false,
+   "id": "sidney-bechet-the-best-of-sidney-bechet",
+   "artworkUrl": "https://i.discogs.com/29ea3QXOsG0ogI_FE6oKWVLUqszPo7AskOQHNzLXn4c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDg1/NDUtMTU3Nzk0Mzky/NC02NTczLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Fats Waller",
+   "title": "The Joint Is Jumpin'",
+   "year": 1937,
+   "country": "us",
+   "blurb": "Stride piano, ironia e canzoni immortali: intrattenimento ad altezza d'arte",
+   "startHere": false,
+   "id": "fats-waller-the-joint-is-jumpin",
+   "artworkUrl": "https://i.discogs.com/kklpiVLT54vNjTOgXMt3Qhge9B-NVf4IOAu8zBAH_aA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMzA2/MDctMTQ3MzU3NzQx/MS0zODk1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Count Basie",
+   "title": "The Atomic Mr. Basie",
+   "year": 1958,
+   "country": "us",
+   "blurb": "La seconda vita di Basie: arrangiamenti di Hefti, swing di precisione atomica",
+   "startHere": false,
+   "id": "count-basie-the-atomic-mr-basie",
+   "artworkUrl": "https://i.discogs.com/a3ASu0lHRAIzGhd0l1_XSDJTiL4pGBkVlTMzcIwYRyI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODMy/ODQtMTU0ODUxNTQx/Mi0yNzEzLnBuZw.jpeg"
+  },
+  {
+   "artist": "Louis Armstrong",
+   "title": "Louis Armstrong Plays W.C. Handy",
+   "year": 1954,
+   "country": "us",
+   "blurb": "Armstrong maturo rilegge il padre del blues: forse il suo LP migliore",
+   "startHere": false,
+   "id": "louis-armstrong-louis-armstrong-plays-w-c-handy",
+   "artworkUrl": "https://i.discogs.com/ci3KaKlcKv3WUzP3BT8ZRrr1DvzCqTso1svO_Kq61sM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTE5/MDctMTM1OTA2MjU3/OC0zNDA0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "King Oliver's Creole Jazz Band",
+   "title": "The Complete Set",
+   "year": 1923,
+   "country": "us",
+   "blurb": "Le incisioni del 1923 con il giovane Armstrong: l'alba documentata del jazz",
+   "startHere": false,
+   "id": "king-oliver-s-creole-jazz-band-the-complete-set",
+   "artworkUrl": "https://i.discogs.com/VNE6aTDmpOTVaEfz3ezsouLo4LswBgiD-LtI6d-0keA/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDgz/NzYtMTM5NTE4MTg5/Ni05MTYyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mary Lou Williams",
+   "title": "Zodiac Suite",
+   "year": 1945,
+   "country": "us",
+   "blurb": "Suite pianistica visionaria: Mary Lou Williams anni avanti a tutti",
+   "startHere": false,
+   "id": "mary-lou-williams-zodiac-suite",
+   "artworkUrl": "https://i.discogs.com/V-y869Dsv0_eprW2MDtNSuYamgv-pnT2Qvt4k998_cE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDEy/ODAtMTQ2MTQyMjMy/NS05NTgyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Earl Hines",
+   "title": "A Monday Date",
+   "year": 1928,
+   "country": "us",
+   "blurb": "Il trumpet style al pianoforte: la mano destra che dialoga con Armstrong",
+   "startHere": false,
+   "id": "earl-hines-a-monday-date",
+   "artworkUrl": "https://i.discogs.com/6dVe5yL-CuOku3NhyB8SB3MLUWEx79t34Q0dKBnV0gI/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTc1/NDktMTcyNDk2MTQ4/OC00NDU4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jimmie Lunceford",
+   "title": "Rhythm Is Our Business",
+   "year": 1934,
+   "country": "us",
+   "blurb": "Precisione e show: la big band che sfidava Ellington in sala da ballo",
+   "startHere": false,
+   "id": "jimmie-lunceford-rhythm-is-our-business",
+   "artworkUrl": "https://i.discogs.com/fTVN8iJhVX8J-_079OSXQXkMacSUdKuflgmTO_E8asI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzM1/NzAtMTQzMjczODky/NC02MDgzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Benny Carter",
+   "title": "Further Definitions",
+   "year": 1961,
+   "country": "us",
+   "blurb": "Summit di sassofoni del 1961: lo swing classico in veste senza tempo",
+   "startHere": false,
+   "id": "benny-carter-further-definitions",
+   "artworkUrl": "https://i.discogs.com/oyhOCGD1KAkuHadMwc2qVjYZtpYr3hBfrRSG6ptevc4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzU0/Mi0xNDU0Mzg3NTk0/LTYyMTEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Erroll Garner",
+   "title": "Concert by the Sea",
+   "year": 1955,
+   "country": "us",
+   "blurb": "Il live pianistico più venduto degli anni '50: gioia di suonare allo stato puro",
+   "startHere": false,
+   "id": "erroll-garner-concert-by-the-sea",
+   "artworkUrl": "https://i.discogs.com/t9oGMl4cYzlEbIdqLWdCtOjkb2h0C8mgbdDytzdN4sU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjY2/My0xMzQ1MDAwMzky/LTE3NDQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Oscar Peterson",
+   "title": "Night Train",
+   "year": 1963,
+   "country": "ca",
+   "blurb": "Il trio di Peterson tra blues e swing: porta d'accesso ideale al suo mondo",
+   "startHere": false,
+   "id": "oscar-peterson-night-train",
+   "artworkUrl": "https://i.discogs.com/U5rzAEGLF5nua5H4EAXpLxemnBXIly-1dyWfr41okzs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTgw/NjY3LTE2NzU0NjI2/MzktMTE1MS5qcGVn.jpeg"
+  }
+ ]
 }

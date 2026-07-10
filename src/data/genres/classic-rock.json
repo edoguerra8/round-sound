@@ -1,320 +1,232 @@
 {
-  "id": "classic-rock",
-  "title": "Classic Rock",
-  "family": "rock",
-  "palette": {
-    "bg": "#eafaf1",
-    "accent": "#27ae60",
-    "fg": "#1a1a1a"
+ "id": "classic-rock",
+ "title": "Classic Rock",
+ "family": "rock",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Classic Rock: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "The Beatles",
+   "title": "Abbey Road",
+   "year": 1969,
+   "country": "gb",
+   "blurb": "Il congedo perfetto: la suite del lato B come testamento del rock",
+   "startHere": true,
+   "id": "the-beatles-abbey-road",
+   "artworkUrl": "https://i.discogs.com/axgsDMSzcJWhJhW7HrQ7bFq1nuW_VwAm60l_IAqqSfc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNjkw/NTctMTYyNzk5NDE3/Ni0yMzUxLmpwZWc.jpeg"
   },
-  "intro": "Classic Rock: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "The Beatles",
-      "title": "Abbey Road",
-      "year": 1969,
-      "country": "gb",
-      "blurb": "Il congedo perfetto: la suite del lato B come testamento del rock",
-      "startHere": true,
-      "id": "the-beatles-abbey-road",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/axgsDMSzcJWhJhW7HrQ7bFq1nuW_VwAm60l_IAqqSfc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNjkw/NTctMTYyNzk5NDE3/Ni0yMzUxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Rolling Stones",
-      "title": "Exile on Main St.",
-      "year": 1972,
-      "country": "gb",
-      "blurb": "Doppio sporco e febbrile: il vangelo del rock and roll americano",
-      "startHere": true,
-      "id": "the-rolling-stones-exile-on-main-st",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ADjslTH0idugXTXQAi_iauaWBTUxP5zAZiAkC6HaHyc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzkx/OTUtMTM0NjQzNTA4/OS02ODA3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Who",
-      "title": "Who's Next",
-      "year": 1971,
-      "country": "gb",
-      "blurb": "Sintetizzatori e potenza: il suono degli Who al suo apice assoluto",
-      "startHere": true,
-      "id": "the-who-who-s-next",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/i1PWpy2L2mkjZ02sd4nWuIvkedbHTrsP5nQcfoYKheU/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzQ2/NC0xNTg3Mzc2MjQw/LTQ5NDEuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Rolling Stones",
-      "title": "Let It Bleed",
-      "year": 1969,
-      "country": "gb",
-      "blurb": "Fine dei sessanta in chiave apocalittica: Gimme Shelter su tutto",
-      "startHere": true,
-      "id": "the-rolling-stones-let-it-bleed",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/3SexPJUqHcSJbjQnamNSXE84rAMAscr4Sl41OWkuN-I/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTMy/NzY0LTE2MjQzNjE5/NDUtNTIwMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Queen",
-      "title": "A Night at the Opera",
-      "year": 1975,
-      "country": "gb",
-      "blurb": "Bohemian Rhapsody e barocco pomposo: l'eccesso reso classico",
-      "startHere": true,
-      "id": "queen-a-night-at-the-opera",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/vzcIT3z-LQJDvV7ypdky0vL_wPXnxjPhAjgfzmrhRRY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzA4/ODUtMTQxNzYzMTIw/MC0xNzg2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Beatles",
-      "title": "The Beatles (White Album)",
-      "year": 1968,
-      "country": "gb",
-      "blurb": "Trenta canzoni e quattro solisti: il disordine più fertile del rock",
-      "startHere": false,
-      "id": "the-beatles-the-beatles-white-album",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ZeoF7OFrKZ78lH5qrDAnDvqAzJRWL9pjoVfblM8_sng/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTQ5/Njk4LTE1MDk1OTgy/MTMtMzE3Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Rolling Stones",
-      "title": "Beggars Banquet",
-      "year": 1968,
-      "country": "gb",
-      "blurb": "Ritorno alle radici: Sympathy for the Devil apre l'età dell'oro",
-      "startHere": false,
-      "id": "the-rolling-stones-beggars-banquet",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/94qQeRKAilivqeGWmt6GJ28iihqyvW15iu9iwiV17uw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTg1/MDI1LTE2MDE0ODQw/NDUtNDgxNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Rolling Stones",
-      "title": "Sticky Fingers",
-      "year": 1971,
-      "country": "gb",
-      "blurb": "Riff, eroina e country: gli Stones al massimo della forma",
-      "startHere": false,
-      "id": "the-rolling-stones-sticky-fingers",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/IuLMIlApLGmdXRm30-v9J-t5Y4vb6FjlCt-HEzUvaRk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTM0/Mi0xMjY1ODQ0OTg0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Who",
-      "title": "Quadrophenia",
-      "year": 1973,
-      "country": "gb",
-      "blurb": "Il romanzo mod di Townshend: doppio denso, coeso, sottovalutato",
-      "startHere": false,
-      "id": "the-who-quadrophenia",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/dmkhWfNttTRT-mGwIgNGyEhmGxpFitTqdnikg5X6PyU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjUw/ODItMTMwMTEyOTk5/MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Creedence Clearwater Revival",
-      "title": "Cosmo's Factory",
-      "year": 1970,
-      "country": "us",
-      "blurb": "Fogerty macchina da hit: il rock essenziale americano per definizione",
-      "startHere": false,
-      "id": "creedence-clearwater-revival-cosmo-s-factory",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/WWm1HQB-5T9IQxF4InwI3o0EGkGG93cCqsJYtqlY37E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTg1/OTctMTIxMTk4MjMy/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "George Harrison",
-      "title": "All Things Must Pass",
-      "year": 1970,
-      "country": "gb",
-      "blurb": "Il beatle silenzioso esplode: triplo spirituale prodotto da Spector",
-      "startHere": false,
-      "id": "george-harrison-all-things-must-pass",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/nBkNop_4PPAMVIcKpnqIK-xwTrBp9ZrStEosJ4fA9kE/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODU3/NTItMTU5MDM2NDk4/OS04NDEyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "John Lennon",
-      "title": "John Lennon/Plastic Ono Band",
-      "year": 1970,
-      "country": "gb",
-      "blurb": "Urlo primale e nudità totale: il disco solista più coraggioso di un beatle",
-      "startHere": false,
-      "id": "john-lennon-john-lennon-plastic-ono-band",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/-Ag3Oyv_uVA2Z4zO5HEGtdOaLhVY5IWqqDojI4oyT3k/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTU4/ODMtMTM5OTQ3NzUy/Ni0yMDQxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Who",
-      "title": "Tommy",
-      "year": 1969,
-      "country": "gb",
-      "blurb": "La rock opera che consacra Townshend: ambizione oltre i limiti",
-      "startHere": false,
-      "id": "the-who-tommy",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/rGfCamcV-_cM7Uqr3jTe2pQwbfo9OQYBGEcs7unZpfQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjUz/OC0xNzY1MTU0MDU4/LTkxMjAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Creedence Clearwater Revival",
-      "title": "Green River",
-      "year": 1969,
-      "country": "us",
-      "blurb": "Swamp rock in formato singolo: tre album capolavoro in un anno",
-      "startHere": false,
-      "id": "creedence-clearwater-revival-green-river",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/L92BqdLhUez9X5JLndTd6n2lfdIickBCM9SOzzyl0ro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzIy/MTEtMTE5NDY0NTU3/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Van Morrison",
-      "title": "Moondance",
-      "year": 1970,
-      "country": "ie",
-      "blurb": "Soul celtico levigato: il Van Morrison più accessibile e caldo",
-      "startHere": false,
-      "id": "van-morrison-moondance",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/2w7rpjtA9mPlQX5Qga5Ab32vjSpgIdQhLyeyH-wEUbM/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg2/NjEtMTUyNjg1MDkz/OS02NTA4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Rod Stewart",
-      "title": "Every Picture Tells a Story",
-      "year": 1971,
-      "country": "gb",
-      "blurb": "Folk, soul e voce roca: il momento irripetibile di Rod",
-      "startHere": false,
-      "id": "rod-stewart-every-picture-tells-a-story",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/lc4Ew5rpKhs4q96OQatciJu4jLeaoaTb5sCJneDiub8/rs:fit/g:sm/q:90/h:642/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxOTc5/OC0xNDY1MTQxMjc1/LTQxNzYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Faces",
-      "title": "A Nod Is as Good as a Wink... to a Blind Horse",
-      "year": 1971,
-      "country": "gb",
-      "blurb": "Rock da pub sbracato e fraterno: gli antenati dei Replacements",
-      "startHere": false,
-      "id": "faces-a-nod-is-as-good-as-a-wink-to-a-blind-horse",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/VvkReurDGHXugUzyA-Xn361iZTk7aOif7qaE8Ws4Xqg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjMy/MzQtMTMzOTY5NDAz/Ny02NTgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Elton John",
-      "title": "Goodbye Yellow Brick Road",
-      "year": 1973,
-      "country": "gb",
-      "blurb": "Doppio pop-rock enciclopedico: Elton e Taupin all'apice creativo",
-      "startHere": false,
-      "id": "elton-john-goodbye-yellow-brick-road",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/RyvrHhLHR99QOIkMn5YnlolK1mgIY9yOSXj73jmnDX4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMDYx/Ny0xNzcxMDk5NzMx/LTc5OTguanBlZw.jpeg"
-    },
-    {
-      "artist": "Paul and Linda McCartney",
-      "title": "Ram",
-      "year": 1971,
-      "country": "gb",
-      "blurb": "Stroncato all'epoca, riabilitato dall'indie: pop domestico geniale",
-      "startHere": false,
-      "id": "paul-and-linda-mccartney-ram",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/occfgxqXq-ggcI3gfHypkvkcXZryFdQ_hLCJ8QZqo2E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjE1/NTYtMTcwNzM1NzQ0/OS00OTM2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Wings",
-      "title": "Band on the Run",
-      "year": 1973,
-      "country": "gb",
-      "blurb": "McCartney ritrova il fuoco a Lagos: il suo vertice post-Beatles",
-      "startHere": false,
-      "id": "wings-band-on-the-run",
-      "grid": {
-        "col": 5,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Boston",
-      "title": "Boston",
-      "year": 1976,
-      "country": "us",
-      "blurb": "Arena rock costruito in cantina: chitarre armonizzate da manuale",
-      "startHere": false,
-      "id": "boston-boston",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/60Ug2eELC7CBYlpYRQw8DpZVs0n5Qj-BLj3IJ_BD_l4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjM2/ODctMTI2NzQ2NTAx/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Dire Straits",
-      "title": "Dire Straits",
-      "year": 1978,
-      "country": "gb",
-      "blurb": "Sultans of Swing: pulizia chitarristica controcorrente nell'era punk",
-      "startHere": false,
-      "id": "dire-straits-dire-straits",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/yTL8L_2eUPqArDt_Y6rAOaIdDfI8knGmVjgU8I4mvx0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDgw/MDEtMTY1NzQ0MTIy/Ny00NjI4LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "The Rolling Stones",
+   "title": "Exile on Main St.",
+   "year": 1972,
+   "country": "gb",
+   "blurb": "Doppio sporco e febbrile: il vangelo del rock and roll americano",
+   "startHere": true,
+   "id": "the-rolling-stones-exile-on-main-st",
+   "artworkUrl": "https://i.discogs.com/ADjslTH0idugXTXQAi_iauaWBTUxP5zAZiAkC6HaHyc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzkx/OTUtMTM0NjQzNTA4/OS02ODA3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Who",
+   "title": "Who's Next",
+   "year": 1971,
+   "country": "gb",
+   "blurb": "Sintetizzatori e potenza: il suono degli Who al suo apice assoluto",
+   "startHere": true,
+   "id": "the-who-who-s-next",
+   "artworkUrl": "https://i.discogs.com/i1PWpy2L2mkjZ02sd4nWuIvkedbHTrsP5nQcfoYKheU/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzQ2/NC0xNTg3Mzc2MjQw/LTQ5NDEuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Rolling Stones",
+   "title": "Let It Bleed",
+   "year": 1969,
+   "country": "gb",
+   "blurb": "Fine dei sessanta in chiave apocalittica: Gimme Shelter su tutto",
+   "startHere": true,
+   "id": "the-rolling-stones-let-it-bleed",
+   "artworkUrl": "https://i.discogs.com/3SexPJUqHcSJbjQnamNSXE84rAMAscr4Sl41OWkuN-I/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTMy/NzY0LTE2MjQzNjE5/NDUtNTIwMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Queen",
+   "title": "A Night at the Opera",
+   "year": 1975,
+   "country": "gb",
+   "blurb": "Bohemian Rhapsody e barocco pomposo: l'eccesso reso classico",
+   "startHere": true,
+   "id": "queen-a-night-at-the-opera",
+   "artworkUrl": "https://i.discogs.com/vzcIT3z-LQJDvV7ypdky0vL_wPXnxjPhAjgfzmrhRRY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzA4/ODUtMTQxNzYzMTIw/MC0xNzg2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Beatles",
+   "title": "The Beatles (White Album)",
+   "year": 1968,
+   "country": "gb",
+   "blurb": "Trenta canzoni e quattro solisti: il disordine più fertile del rock",
+   "startHere": false,
+   "id": "the-beatles-the-beatles-white-album",
+   "artworkUrl": "https://i.discogs.com/ZeoF7OFrKZ78lH5qrDAnDvqAzJRWL9pjoVfblM8_sng/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTQ5/Njk4LTE1MDk1OTgy/MTMtMzE3Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Rolling Stones",
+   "title": "Beggars Banquet",
+   "year": 1968,
+   "country": "gb",
+   "blurb": "Ritorno alle radici: Sympathy for the Devil apre l'età dell'oro",
+   "startHere": false,
+   "id": "the-rolling-stones-beggars-banquet",
+   "artworkUrl": "https://i.discogs.com/94qQeRKAilivqeGWmt6GJ28iihqyvW15iu9iwiV17uw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTg1/MDI1LTE2MDE0ODQw/NDUtNDgxNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Rolling Stones",
+   "title": "Sticky Fingers",
+   "year": 1971,
+   "country": "gb",
+   "blurb": "Riff, eroina e country: gli Stones al massimo della forma",
+   "startHere": false,
+   "id": "the-rolling-stones-sticky-fingers",
+   "artworkUrl": "https://i.discogs.com/IuLMIlApLGmdXRm30-v9J-t5Y4vb6FjlCt-HEzUvaRk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTM0/Mi0xMjY1ODQ0OTg0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Who",
+   "title": "Quadrophenia",
+   "year": 1973,
+   "country": "gb",
+   "blurb": "Il romanzo mod di Townshend: doppio denso, coeso, sottovalutato",
+   "startHere": false,
+   "id": "the-who-quadrophenia",
+   "artworkUrl": "https://i.discogs.com/dmkhWfNttTRT-mGwIgNGyEhmGxpFitTqdnikg5X6PyU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjUw/ODItMTMwMTEyOTk5/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Creedence Clearwater Revival",
+   "title": "Cosmo's Factory",
+   "year": 1970,
+   "country": "us",
+   "blurb": "Fogerty macchina da hit: il rock essenziale americano per definizione",
+   "startHere": false,
+   "id": "creedence-clearwater-revival-cosmo-s-factory",
+   "artworkUrl": "https://i.discogs.com/WWm1HQB-5T9IQxF4InwI3o0EGkGG93cCqsJYtqlY37E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTg1/OTctMTIxMTk4MjMy/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "George Harrison",
+   "title": "All Things Must Pass",
+   "year": 1970,
+   "country": "gb",
+   "blurb": "Il beatle silenzioso esplode: triplo spirituale prodotto da Spector",
+   "startHere": false,
+   "id": "george-harrison-all-things-must-pass",
+   "artworkUrl": "https://i.discogs.com/nBkNop_4PPAMVIcKpnqIK-xwTrBp9ZrStEosJ4fA9kE/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODU3/NTItMTU5MDM2NDk4/OS04NDEyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "John Lennon",
+   "title": "John Lennon/Plastic Ono Band",
+   "year": 1970,
+   "country": "gb",
+   "blurb": "Urlo primale e nudità totale: il disco solista più coraggioso di un beatle",
+   "startHere": false,
+   "id": "john-lennon-john-lennon-plastic-ono-band",
+   "artworkUrl": "https://i.discogs.com/-Ag3Oyv_uVA2Z4zO5HEGtdOaLhVY5IWqqDojI4oyT3k/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTU4/ODMtMTM5OTQ3NzUy/Ni0yMDQxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Who",
+   "title": "Tommy",
+   "year": 1969,
+   "country": "gb",
+   "blurb": "La rock opera che consacra Townshend: ambizione oltre i limiti",
+   "startHere": false,
+   "id": "the-who-tommy",
+   "artworkUrl": "https://i.discogs.com/rGfCamcV-_cM7Uqr3jTe2pQwbfo9OQYBGEcs7unZpfQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjUz/OC0xNzY1MTU0MDU4/LTkxMjAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Creedence Clearwater Revival",
+   "title": "Green River",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Swamp rock in formato singolo: tre album capolavoro in un anno",
+   "startHere": false,
+   "id": "creedence-clearwater-revival-green-river",
+   "artworkUrl": "https://i.discogs.com/L92BqdLhUez9X5JLndTd6n2lfdIickBCM9SOzzyl0ro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzIy/MTEtMTE5NDY0NTU3/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Van Morrison",
+   "title": "Moondance",
+   "year": 1970,
+   "country": "ie",
+   "blurb": "Soul celtico levigato: il Van Morrison più accessibile e caldo",
+   "startHere": false,
+   "id": "van-morrison-moondance",
+   "artworkUrl": "https://i.discogs.com/2w7rpjtA9mPlQX5Qga5Ab32vjSpgIdQhLyeyH-wEUbM/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg2/NjEtMTUyNjg1MDkz/OS02NTA4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Rod Stewart",
+   "title": "Every Picture Tells a Story",
+   "year": 1971,
+   "country": "gb",
+   "blurb": "Folk, soul e voce roca: il momento irripetibile di Rod",
+   "startHere": false,
+   "id": "rod-stewart-every-picture-tells-a-story",
+   "artworkUrl": "https://i.discogs.com/lc4Ew5rpKhs4q96OQatciJu4jLeaoaTb5sCJneDiub8/rs:fit/g:sm/q:90/h:642/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxOTc5/OC0xNDY1MTQxMjc1/LTQxNzYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Faces",
+   "title": "A Nod Is as Good as a Wink... to a Blind Horse",
+   "year": 1971,
+   "country": "gb",
+   "blurb": "Rock da pub sbracato e fraterno: gli antenati dei Replacements",
+   "startHere": false,
+   "id": "faces-a-nod-is-as-good-as-a-wink-to-a-blind-horse",
+   "artworkUrl": "https://i.discogs.com/VvkReurDGHXugUzyA-Xn361iZTk7aOif7qaE8Ws4Xqg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjMy/MzQtMTMzOTY5NDAz/Ny02NTgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Elton John",
+   "title": "Goodbye Yellow Brick Road",
+   "year": 1973,
+   "country": "gb",
+   "blurb": "Doppio pop-rock enciclopedico: Elton e Taupin all'apice creativo",
+   "startHere": false,
+   "id": "elton-john-goodbye-yellow-brick-road",
+   "artworkUrl": "https://i.discogs.com/RyvrHhLHR99QOIkMn5YnlolK1mgIY9yOSXj73jmnDX4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMDYx/Ny0xNzcxMDk5NzMx/LTc5OTguanBlZw.jpeg"
+  },
+  {
+   "artist": "Paul and Linda McCartney",
+   "title": "Ram",
+   "year": 1971,
+   "country": "gb",
+   "blurb": "Stroncato all'epoca, riabilitato dall'indie: pop domestico geniale",
+   "startHere": false,
+   "id": "paul-and-linda-mccartney-ram",
+   "artworkUrl": "https://i.discogs.com/occfgxqXq-ggcI3gfHypkvkcXZryFdQ_hLCJ8QZqo2E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjE1/NTYtMTcwNzM1NzQ0/OS00OTM2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Wings",
+   "title": "Band on the Run",
+   "year": 1973,
+   "country": "gb",
+   "blurb": "McCartney ritrova il fuoco a Lagos: il suo vertice post-Beatles",
+   "startHere": false,
+   "id": "wings-band-on-the-run"
+  },
+  {
+   "artist": "Boston",
+   "title": "Boston",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Arena rock costruito in cantina: chitarre armonizzate da manuale",
+   "startHere": false,
+   "id": "boston-boston",
+   "artworkUrl": "https://i.discogs.com/60Ug2eELC7CBYlpYRQw8DpZVs0n5Qj-BLj3IJ_BD_l4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjM2/ODctMTI2NzQ2NTAx/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Dire Straits",
+   "title": "Dire Straits",
+   "year": 1978,
+   "country": "gb",
+   "blurb": "Sultans of Swing: pulizia chitarristica controcorrente nell'era punk",
+   "startHere": false,
+   "id": "dire-straits-dire-straits",
+   "artworkUrl": "https://i.discogs.com/yTL8L_2eUPqArDt_Y6rAOaIdDfI8knGmVjgU8I4mvx0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDgw/MDEtMTY1NzQ0MTIy/Ny00NjI4LmpwZWc.jpeg"
+  }
+ ]
 }

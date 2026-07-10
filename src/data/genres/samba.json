@@ -1,317 +1,229 @@
 {
-  "id": "samba",
-  "title": "Samba",
-  "family": "latin",
-  "palette": {
-    "bg": "#e8f8f5",
-    "accent": "#16a085",
-    "fg": "#1a1a1a"
+ "id": "samba",
+ "title": "Samba",
+ "family": "latin",
+ "palette": {
+  "bg": "#e8f8f5",
+  "accent": "#16a085",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Samba: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Cartola",
+   "title": "Cartola",
+   "year": 1974,
+   "country": "br",
+   "blurb": "Il primo album a 66 anni del padre del samba di Mangueira: 'O Mundo é um Moinho' fa piangere.",
+   "startHere": true,
+   "id": "cartola-cartola",
+   "artworkUrl": "https://i.discogs.com/JsLDHHV7NTpKyD0vmuuW66YgdXYU2_Vls86-jenaHMM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzgw/NjktMTU5NDcyMzc0/My0zODAyLmpwZWc.jpeg"
   },
-  "intro": "Samba: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "Cartola",
-      "title": "Cartola",
-      "year": 1974,
-      "country": "br",
-      "blurb": "Il primo album a 66 anni del padre del samba di Mangueira: 'O Mundo é um Moinho' fa piangere.",
-      "startHere": true,
-      "id": "cartola-cartola",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/JsLDHHV7NTpKyD0vmuuW66YgdXYU2_Vls86-jenaHMM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzgw/NjktMTU5NDcyMzc0/My0zODAyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Cartola",
-      "title": "Cartola II",
-      "year": 1976,
-      "country": "br",
-      "blurb": "Il secondo capolavoro contiene 'As Rosas Não Falam', forse il samba più amato di sempre.",
-      "startHere": true,
-      "id": "cartola-cartola-ii",
-      "grid": {
-        "col": 2,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Paulinho da Viola",
-      "title": "Paulinho da Viola",
-      "year": 1971,
-      "country": "br",
-      "blurb": "Eleganza sopraffina del samba di Portela: 'Sinal Fechado' incornicia il disco.",
-      "startHere": true,
-      "id": "paulinho-da-viola-paulinho-da-viola",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/D83Kk894OD802VIB-sJWceKom5cOSjBxPiJYsGh7NC0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTk5/MDYtMTUyMDM1NDI2/My03OTYwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Paulinho da Viola",
-      "title": "Nervos de Aço",
-      "year": 1973,
-      "country": "br",
-      "blurb": "La title track è una delle interpretazioni più struggenti del repertorio samba.",
-      "startHere": false,
-      "id": "paulinho-da-viola-nervos-de-aco",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/htk72k1xQAo94Eih_ytRsJ99PJTmaXk0JlEW6abBRtE/rs:fit/g:sm/q:90/h:598/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODgy/MTAtMTM4Mzg2MTEx/OC01NjY3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Clara Nunes",
-      "title": "Clara Clarice Clara",
-      "year": 1972,
-      "country": "br",
-      "blurb": "La grande voce femminile del samba unisce candomblé e swing di scuola carioca.",
-      "startHere": false,
-      "id": "clara-nunes-clara-clarice-clara",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FERFjzWe7LJfN8yIn1YnWqNGGQDIdtDEktU51iMY_4A/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDcx/MjMtMTM3Nzk5Mjc2/Mi04MDgwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Beth Carvalho",
-      "title": "Pra Seu Governo",
-      "year": 1976,
-      "country": "br",
-      "blurb": "La 'madrinha do samba' rivela al mondo il pagode di fondo di quartiere.",
-      "startHere": false,
-      "id": "beth-carvalho-pra-seu-governo",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/h2XuWre-VLoCQtTFlKPzE7-I_vbPyVsuMDl36QNFI3k/rs:fit/g:sm/q:90/h:480/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDIy/MDMtMTMxMzI1MjAy/NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Martinho da Vila",
-      "title": "Martinho da Vila",
-      "year": 1969,
-      "country": "br",
-      "blurb": "Esordio del sambista di Vila Isabel, tra partido-alto e umorismo popolare.",
-      "startHere": false,
-      "id": "martinho-da-vila-martinho-da-vila",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/OrMc3sT8E1SQ7lpKjThVFFLxOkT_b3ue8RDQ10IGWUI/rs:fit/g:sm/q:90/h:592/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODQw/NjYtMTM1MDc4Mjgy/Mi04MTc5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Nelson Cavaquinho",
-      "title": "Depoimento do Poeta",
-      "year": 1972,
-      "country": "br",
-      "blurb": "Il poeta della morte e del fatalismo: samba scarni e drammatici alla chitarra.",
-      "startHere": false,
-      "id": "nelson-cavaquinho-depoimento-do-poeta",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/wiITEHPq7XfY1_OS7wuCbeOEJQga0XvsXw6NX54aay4/rs:fit/g:sm/q:90/h:451/w:445/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5Mjg5/NzktMTQyOTcyNTM4/OC05NzM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Cartola",
-      "title": "Verde Que Te Quero Rosa",
-      "year": 1977,
-      "country": "br",
-      "blurb": "Ultimo disco in vita, conferma la statura poetica del maestro di Mangueira.",
-      "startHere": false,
-      "id": "cartola-verde-que-te-quero-rosa",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/VKH-Q4dt9o0NK_-93sYXeau7EYUeB_DGiTzYZgP6NBE/rs:fit/g:sm/q:90/h:556/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mzk3/NTQtMTI1MzgwNzAz/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Candeia",
-      "title": "Candeia",
-      "year": 1975,
-      "country": "br",
-      "blurb": "Sambista militante di Portela, fondatore di Quilombo, difensore delle radici afro.",
-      "startHere": false,
-      "id": "candeia-candeia",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/SLHMurV8Z6rBhop6ElC0mmqD3Ik5ZK_Qs0mTAmqwYi4/rs:fit/g:sm/q:90/h:546/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDk1/MzQ2LTE1MTczNDE3/NDAtNzYyOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Dona Ivone Lara",
-      "title": "Sorriso Negro",
-      "year": 1981,
-      "country": "br",
-      "blurb": "La prima donna a firmare un samba-enredo: la title track è un inno di orgoglio.",
-      "startHere": false,
-      "id": "dona-ivone-lara-sorriso-negro",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/le9QvKrVMHMc2nvUemRiaNwr_KK58yEEw4ylefQwn_E/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MTgy/NDktMTUxNTI1OTQ1/MC05MTc4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Noel Rosa",
-      "title": "Noel Rosa - O Poeta da Vila",
-      "year": 1995,
-      "country": "br",
-      "blurb": "Raccolta del genio degli anni '30 che portò l'ironia e la lingua di strada nel samba.",
-      "startHere": false,
-      "id": "noel-rosa-noel-rosa-o-poeta-da-vila",
-      "grid": {
-        "col": 2,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Zé Keti",
-      "title": "O Samba É Meu Dom",
-      "year": 1972,
-      "country": "br",
-      "blurb": "L'autore di 'Acender as Velas', voce del samba di morro e cinema novo.",
-      "startHere": false,
-      "id": "ze-keti-o-samba-e-meu-dom",
-      "grid": {
-        "col": 3,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Paulinho da Viola",
-      "title": "Memórias Chorando",
-      "year": 1976,
-      "country": "br",
-      "blurb": "Omaggio al choro strumentale del sambista più raffinato di Portela.",
-      "startHere": false,
-      "id": "paulinho-da-viola-memorias-chorando",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/4rMGGFI89o1RXEh8jZ5i2sW8006KiTuW3JrlhQe2R6o/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODgw/ODItMTI3NDYzMDE4/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "João Nogueira",
-      "title": "Wilson, Geraldo, Noel...",
-      "year": 1979,
-      "country": "br",
-      "blurb": "Tributo ai grandi compositori classici del samba con voce calda e sicura.",
-      "startHere": false,
-      "id": "joao-nogueira-wilson-geraldo-noel",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/wYhRMcHmkkAcrcP7iFsFLxayMhHUkjg-stGXQHBzTK4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDc0/NjEtMTQ0OTE4NzI2/MC0zODM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Elton Medeiros",
-      "title": "Cordas de Aço",
-      "year": 1976,
-      "country": "br",
-      "blurb": "Partner storico di Cartola e Paulinho, artigiano fine del samba di raiz.",
-      "startHere": false,
-      "id": "elton-medeiros-cordas-de-aco",
-      "grid": {
-        "col": 1,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Cartola",
-      "title": "As Rosas Não Falam",
-      "year": 1977,
-      "country": "br",
-      "blurb": "Raccolta postuma che consacra il canzoniere del bardo di Mangueira.",
-      "startHere": false,
-      "id": "cartola-as-rosas-nao-falam",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/3e/c3/f73ec354-ebbe-95c9-5fbd-309498ea78e0/195081731476.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/as-rosas-n%C3%A3o-falam-ao-vivo-single/1525057279"
-    },
-    {
-      "artist": "Bezerra da Silva",
-      "title": "Alô Malandragem Maloca o Flagrante",
-      "year": 1986,
-      "country": "br",
-      "blurb": "Il samba-malandro della favela con humour e cronaca di strada senza filtri.",
-      "startHere": false,
-      "id": "bezerra-da-silva-alo-malandragem-maloca-o-flagrante",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/NZQzKwYC2WGypodOYviqIQnztRI_rIDaCqS5BtHzxxY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NzAz/MC0xNDM3MTQ3MTE0/LTg0MzguanBlZw.jpeg"
-    },
-    {
-      "artist": "Fundo de Quintal",
-      "title": "Samba É No Fundo de Quintal, Vol. 2",
-      "year": 1980,
-      "country": "br",
-      "blurb": "Il gruppo che codificò il pagode moderno con banjo e tantã nel cortile.",
-      "startHere": false,
-      "id": "fundo-de-quintal-samba-e-no-fundo-de-quintal-vol-2",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/t4h9rzJkHZpVC1tRRx7ad7aR8lq95mvebQxqsxlHxNg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMzI2/NzgtMTQ4NTYzODE2/NC00NzY0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Velha Guarda da Portela",
-      "title": "Portela Passado de Glória",
-      "year": 1970,
-      "country": "br",
-      "blurb": "I veterani della scuola di Portela custodi del samba de terreiro autentico.",
-      "startHere": false,
-      "id": "velha-guarda-da-portela-portela-passado-de-gloria",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/p0H96dJenofH_drBLig8bdJ2AsJuHm7toFG_l_7kbRM/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODc0/NTQwLTE1NDM2MTkz/NTEtODgyMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Monsueto Menezes",
-      "title": "Mora na Filosofia",
-      "year": 1956,
-      "country": "br",
-      "blurb": "Sambista-pittore degli anni '50, spirito bohémien e swing radiofonico.",
-      "startHere": false,
-      "id": "monsueto-menezes-mora-na-filosofia",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/h4gAe77qRKMl0hd1AypgCVPmDm9kfegxAZB-rQcd7hg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODgw/OTUtMTQ2ODU4MzI2/Ni04NDc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Roberto Silva",
-      "title": "O Bom do Samba",
-      "year": 1959,
-      "country": "br",
-      "blurb": "Voce classica del samba di divisão con eleganza da epoca d'oro.",
-      "startHere": false,
-      "id": "roberto-silva-o-bom-do-samba",
-      "grid": {
-        "col": 2,
-        "row": 5
-      }
-    }
-  ]
+  {
+   "artist": "Cartola",
+   "title": "Cartola II",
+   "year": 1976,
+   "country": "br",
+   "blurb": "Il secondo capolavoro contiene 'As Rosas Não Falam', forse il samba più amato di sempre.",
+   "startHere": true,
+   "id": "cartola-cartola-ii"
+  },
+  {
+   "artist": "Paulinho da Viola",
+   "title": "Paulinho da Viola",
+   "year": 1971,
+   "country": "br",
+   "blurb": "Eleganza sopraffina del samba di Portela: 'Sinal Fechado' incornicia il disco.",
+   "startHere": true,
+   "id": "paulinho-da-viola-paulinho-da-viola",
+   "artworkUrl": "https://i.discogs.com/D83Kk894OD802VIB-sJWceKom5cOSjBxPiJYsGh7NC0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTk5/MDYtMTUyMDM1NDI2/My03OTYwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Paulinho da Viola",
+   "title": "Nervos de Aço",
+   "year": 1973,
+   "country": "br",
+   "blurb": "La title track è una delle interpretazioni più struggenti del repertorio samba.",
+   "startHere": false,
+   "id": "paulinho-da-viola-nervos-de-aco",
+   "artworkUrl": "https://i.discogs.com/htk72k1xQAo94Eih_ytRsJ99PJTmaXk0JlEW6abBRtE/rs:fit/g:sm/q:90/h:598/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODgy/MTAtMTM4Mzg2MTEx/OC01NjY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Clara Nunes",
+   "title": "Clara Clarice Clara",
+   "year": 1972,
+   "country": "br",
+   "blurb": "La grande voce femminile del samba unisce candomblé e swing di scuola carioca.",
+   "startHere": false,
+   "id": "clara-nunes-clara-clarice-clara",
+   "artworkUrl": "https://i.discogs.com/FERFjzWe7LJfN8yIn1YnWqNGGQDIdtDEktU51iMY_4A/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDcx/MjMtMTM3Nzk5Mjc2/Mi04MDgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Beth Carvalho",
+   "title": "Pra Seu Governo",
+   "year": 1976,
+   "country": "br",
+   "blurb": "La 'madrinha do samba' rivela al mondo il pagode di fondo di quartiere.",
+   "startHere": false,
+   "id": "beth-carvalho-pra-seu-governo",
+   "artworkUrl": "https://i.discogs.com/h2XuWre-VLoCQtTFlKPzE7-I_vbPyVsuMDl36QNFI3k/rs:fit/g:sm/q:90/h:480/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDIy/MDMtMTMxMzI1MjAy/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Martinho da Vila",
+   "title": "Martinho da Vila",
+   "year": 1969,
+   "country": "br",
+   "blurb": "Esordio del sambista di Vila Isabel, tra partido-alto e umorismo popolare.",
+   "startHere": false,
+   "id": "martinho-da-vila-martinho-da-vila",
+   "artworkUrl": "https://i.discogs.com/OrMc3sT8E1SQ7lpKjThVFFLxOkT_b3ue8RDQ10IGWUI/rs:fit/g:sm/q:90/h:592/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODQw/NjYtMTM1MDc4Mjgy/Mi04MTc5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Nelson Cavaquinho",
+   "title": "Depoimento do Poeta",
+   "year": 1972,
+   "country": "br",
+   "blurb": "Il poeta della morte e del fatalismo: samba scarni e drammatici alla chitarra.",
+   "startHere": false,
+   "id": "nelson-cavaquinho-depoimento-do-poeta",
+   "artworkUrl": "https://i.discogs.com/wiITEHPq7XfY1_OS7wuCbeOEJQga0XvsXw6NX54aay4/rs:fit/g:sm/q:90/h:451/w:445/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5Mjg5/NzktMTQyOTcyNTM4/OC05NzM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Cartola",
+   "title": "Verde Que Te Quero Rosa",
+   "year": 1977,
+   "country": "br",
+   "blurb": "Ultimo disco in vita, conferma la statura poetica del maestro di Mangueira.",
+   "startHere": false,
+   "id": "cartola-verde-que-te-quero-rosa",
+   "artworkUrl": "https://i.discogs.com/VKH-Q4dt9o0NK_-93sYXeau7EYUeB_DGiTzYZgP6NBE/rs:fit/g:sm/q:90/h:556/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mzk3/NTQtMTI1MzgwNzAz/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Candeia",
+   "title": "Candeia",
+   "year": 1975,
+   "country": "br",
+   "blurb": "Sambista militante di Portela, fondatore di Quilombo, difensore delle radici afro.",
+   "startHere": false,
+   "id": "candeia-candeia",
+   "artworkUrl": "https://i.discogs.com/SLHMurV8Z6rBhop6ElC0mmqD3Ik5ZK_Qs0mTAmqwYi4/rs:fit/g:sm/q:90/h:546/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDk1/MzQ2LTE1MTczNDE3/NDAtNzYyOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Dona Ivone Lara",
+   "title": "Sorriso Negro",
+   "year": 1981,
+   "country": "br",
+   "blurb": "La prima donna a firmare un samba-enredo: la title track è un inno di orgoglio.",
+   "startHere": false,
+   "id": "dona-ivone-lara-sorriso-negro",
+   "artworkUrl": "https://i.discogs.com/le9QvKrVMHMc2nvUemRiaNwr_KK58yEEw4ylefQwn_E/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MTgy/NDktMTUxNTI1OTQ1/MC05MTc4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Noel Rosa",
+   "title": "Noel Rosa - O Poeta da Vila",
+   "year": 1995,
+   "country": "br",
+   "blurb": "Raccolta del genio degli anni '30 che portò l'ironia e la lingua di strada nel samba.",
+   "startHere": false,
+   "id": "noel-rosa-noel-rosa-o-poeta-da-vila"
+  },
+  {
+   "artist": "Zé Keti",
+   "title": "O Samba É Meu Dom",
+   "year": 1972,
+   "country": "br",
+   "blurb": "L'autore di 'Acender as Velas', voce del samba di morro e cinema novo.",
+   "startHere": false,
+   "id": "ze-keti-o-samba-e-meu-dom"
+  },
+  {
+   "artist": "Paulinho da Viola",
+   "title": "Memórias Chorando",
+   "year": 1976,
+   "country": "br",
+   "blurb": "Omaggio al choro strumentale del sambista più raffinato di Portela.",
+   "startHere": false,
+   "id": "paulinho-da-viola-memorias-chorando",
+   "artworkUrl": "https://i.discogs.com/4rMGGFI89o1RXEh8jZ5i2sW8006KiTuW3JrlhQe2R6o/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODgw/ODItMTI3NDYzMDE4/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "João Nogueira",
+   "title": "Wilson, Geraldo, Noel...",
+   "year": 1979,
+   "country": "br",
+   "blurb": "Tributo ai grandi compositori classici del samba con voce calda e sicura.",
+   "startHere": false,
+   "id": "joao-nogueira-wilson-geraldo-noel",
+   "artworkUrl": "https://i.discogs.com/wYhRMcHmkkAcrcP7iFsFLxayMhHUkjg-stGXQHBzTK4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDc0/NjEtMTQ0OTE4NzI2/MC0zODM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Elton Medeiros",
+   "title": "Cordas de Aço",
+   "year": 1976,
+   "country": "br",
+   "blurb": "Partner storico di Cartola e Paulinho, artigiano fine del samba di raiz.",
+   "startHere": false,
+   "id": "elton-medeiros-cordas-de-aco"
+  },
+  {
+   "artist": "Cartola",
+   "title": "As Rosas Não Falam",
+   "year": 1977,
+   "country": "br",
+   "blurb": "Raccolta postuma che consacra il canzoniere del bardo di Mangueira.",
+   "startHere": false,
+   "id": "cartola-as-rosas-nao-falam",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/3e/c3/f73ec354-ebbe-95c9-5fbd-309498ea78e0/195081731476.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/as-rosas-n%C3%A3o-falam-ao-vivo-single/1525057279"
+  },
+  {
+   "artist": "Bezerra da Silva",
+   "title": "Alô Malandragem Maloca o Flagrante",
+   "year": 1986,
+   "country": "br",
+   "blurb": "Il samba-malandro della favela con humour e cronaca di strada senza filtri.",
+   "startHere": false,
+   "id": "bezerra-da-silva-alo-malandragem-maloca-o-flagrante",
+   "artworkUrl": "https://i.discogs.com/NZQzKwYC2WGypodOYviqIQnztRI_rIDaCqS5BtHzxxY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NzAz/MC0xNDM3MTQ3MTE0/LTg0MzguanBlZw.jpeg"
+  },
+  {
+   "artist": "Fundo de Quintal",
+   "title": "Samba É No Fundo de Quintal, Vol. 2",
+   "year": 1980,
+   "country": "br",
+   "blurb": "Il gruppo che codificò il pagode moderno con banjo e tantã nel cortile.",
+   "startHere": false,
+   "id": "fundo-de-quintal-samba-e-no-fundo-de-quintal-vol-2",
+   "artworkUrl": "https://i.discogs.com/t4h9rzJkHZpVC1tRRx7ad7aR8lq95mvebQxqsxlHxNg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMzI2/NzgtMTQ4NTYzODE2/NC00NzY0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Velha Guarda da Portela",
+   "title": "Portela Passado de Glória",
+   "year": 1970,
+   "country": "br",
+   "blurb": "I veterani della scuola di Portela custodi del samba de terreiro autentico.",
+   "startHere": false,
+   "id": "velha-guarda-da-portela-portela-passado-de-gloria",
+   "artworkUrl": "https://i.discogs.com/p0H96dJenofH_drBLig8bdJ2AsJuHm7toFG_l_7kbRM/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODc0/NTQwLTE1NDM2MTkz/NTEtODgyMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Monsueto Menezes",
+   "title": "Mora na Filosofia",
+   "year": 1956,
+   "country": "br",
+   "blurb": "Sambista-pittore degli anni '50, spirito bohémien e swing radiofonico.",
+   "startHere": false,
+   "id": "monsueto-menezes-mora-na-filosofia",
+   "artworkUrl": "https://i.discogs.com/h4gAe77qRKMl0hd1AypgCVPmDm9kfegxAZB-rQcd7hg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODgw/OTUtMTQ2ODU4MzI2/Ni04NDc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Roberto Silva",
+   "title": "O Bom do Samba",
+   "year": 1959,
+   "country": "br",
+   "blurb": "Voce classica del samba di divisão con eleganza da epoca d'oro.",
+   "startHere": false,
+   "id": "roberto-silva-o-bom-do-samba"
+  }
+ ]
 }

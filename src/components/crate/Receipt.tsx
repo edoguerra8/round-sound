@@ -1,8 +1,8 @@
 import { useState } from "react";
-import type { AlbumRef } from "../../data";
+import type { CrateItem } from "../../hooks/useGenre";
 import { buildDiscoverUrl } from "../../lib/appleMusic";
 
-export default function Receipt({ items }: { items: AlbumRef[] }) {
+export default function Receipt({ items }: { items: CrateItem[] }) {
   const [copied, setCopied] = useState(false);
   const today = new Date().toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" });
 
@@ -21,10 +21,10 @@ export default function Receipt({ items }: { items: AlbumRef[] }) {
       <p className="receipt__row receipt__row--center">— nothing is for sale —</p>
       <p className="receipt__row">{today}</p>
       <p className="receipt__divider">--------------------------------</p>
-      {items.map((ref) => (
-        <p key={ref.globalId} className="receipt__row receipt__row--item">
+      {items.map((item) => (
+        <p key={item.globalId} className="receipt__row receipt__row--item">
           <span className="receipt__item-name">
-            {ref.album.artist} · {ref.album.title}
+            {item.album.artist} · {item.album.title}
           </span>
           <span>0.00</span>
         </p>

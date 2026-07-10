@@ -1,0 +1,243 @@
+{
+ "id": "electric-chicago-blues",
+ "title": "Electric Chicago Blues",
+ "family": "blues",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Chicago Blues elettrico: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "Howlin' Wolf",
+   "title": "Howlin' Wolf",
+   "year": 1962,
+   "country": "us",
+   "blurb": "Il rockin' chair album: Spoonful e Little Red Rooster, il songbook Dixon-Wolf perfetto.",
+   "startHere": true,
+   "id": "howlin-wolf-howlin-wolf",
+   "artworkUrl": "https://i.discogs.com/oGFWpkuqjeFyqxAFN1m-p-OnCqNzT_S6sVLIWnzIl5w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDE2/ODItMTc2NDE4Mzg5/NS03MDc1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Muddy Waters",
+   "title": "At Newport 1960",
+   "year": 1960,
+   "country": "us",
+   "blurb": "Il primo grande live blues: Got My Mojo Working che incendia un pubblico nuovo.",
+   "startHere": true,
+   "id": "muddy-waters-at-newport-1960",
+   "artworkUrl": "https://i.discogs.com/4axWjQ-LKpRkFSXmWAvgJhvWHSuA27_SNy2LM2Q0OCA/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NzY3/MzAtMTM5NzE0NTk5/OS01NTI4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Magic Sam",
+   "title": "West Side Soul",
+   "year": 1967,
+   "country": "us",
+   "blurb": "Il manifesto del West Side: voce soul e chitarra tremolante, morto troppo presto.",
+   "startHere": true,
+   "id": "magic-sam-west-side-soul",
+   "artworkUrl": "https://i.discogs.com/OxzYqqiMPuPXtKAfUMWabH14RnVJqF_BNThDu11Lu1I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDQy/NzYtMTM1MjAyODg1/Mi00NzI4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Little Walter",
+   "title": "The Best of Little Walter",
+   "year": 1958,
+   "country": "us",
+   "blurb": "L'armonica amplificata diventa strumento solista: rivoluzione tecnica ineguagliata.",
+   "startHere": true,
+   "id": "little-walter-the-best-of-little-walter",
+   "artworkUrl": "https://i.discogs.com/xSA96r7RFMD6YuW33pDb_B6ZrHvUh9TajtIF_Eqsxjw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjI3/MzAtMTQ2MTI4MjAz/Ny0xNTMzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Junior Wells",
+   "title": "Hoodoo Man Blues",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Con Buddy Guy in studio: il primo LP di Chicago blues pensato come album, non singoli.",
+   "startHere": true,
+   "id": "junior-wells-hoodoo-man-blues",
+   "artworkUrl": "https://i.discogs.com/yA4PykHzbV9XSc1bqUx43Ar7zEsRTEowA9UpI6FaFVw/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTky/OTIxLTE2MzQ2MDMy/MjItODU0OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Muddy Waters",
+   "title": "The Best of Muddy Waters",
+   "year": 1958,
+   "country": "us",
+   "blurb": "I singoli Chess 1948-54 raccolti: il vocabolario del Chicago blues in dodici tracce.",
+   "startHere": false,
+   "id": "muddy-waters-the-best-of-muddy-waters",
+   "artworkUrl": "https://i.discogs.com/7wAN0DApY0iQpAoI94pJP2lh7UKwxNXW7dNI0WwGfJk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTky/NTY4LTE2OTkzMDkw/NTUtNzU4My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Howlin' Wolf",
+   "title": "Moanin' in the Moonlight",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Smokestack Lightnin' e How Many More Years: la voce più terrificante del blues.",
+   "startHere": false,
+   "id": "howlin-wolf-moanin-in-the-moonlight",
+   "artworkUrl": "https://i.discogs.com/3iC7QacfgBnTyhMAheDXh6KdE1fSbDxZrm5z2urnBHA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjEx/Mi0xNDgyNDc2OTY0/LTk4OTQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Muddy Waters",
+   "title": "Folk Singer",
+   "year": 1964,
+   "country": "us",
+   "blurb": "Acustico per il pubblico folk: intimità e tensione, un capolavoro di sottrazione.",
+   "startHere": false,
+   "id": "muddy-waters-folk-singer",
+   "artworkUrl": "https://i.discogs.com/LBm0_4L8bq_JYLDDimPmfpYBbTxBE2IkVPE37h5gjFc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzIy/MjUtMTQyNzAxOTk1/Ny02OTk5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Otis Rush",
+   "title": "The Essential Otis Rush: The Classic Cobra Recordings 1956-1958",
+   "year": 2000,
+   "country": "us",
+   "blurb": "I Can't Quit You Baby e il minore tormentato: nasce il West Side sound.",
+   "startHere": false,
+   "id": "otis-rush-the-essential-otis-rush-the-classic-cobra-recordings-1956-1958",
+   "artworkUrl": "https://i.discogs.com/Qrdz8YlyuwxzXKf52-ZJJdQgQFhtTLvkDVdTDrdmi5c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODU3/ODEtMTI2ODYzNzc3/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Elmore James",
+   "title": "The Sky Is Crying: The History of Elmore James",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Il riff di Dust My Broom moltiplicato: la slide elettrica definitiva in antologia.",
+   "startHere": false,
+   "id": "elmore-james-the-sky-is-crying-the-history-of-elmore-james",
+   "artworkUrl": "https://i.discogs.com/203SRu06Th37dVsFIJ31z4u8fSqs4BtorBhOS-HjZpI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzcw/NzEzLTE1NzMxNjQy/ODYtNTE3OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Paul Butterfield Blues Band",
+   "title": "The Paul Butterfield Blues Band",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Banda interrazziale con Bloomfield: porta il South Side al pubblico rock.",
+   "startHere": false,
+   "id": "the-paul-butterfield-blues-band-the-paul-butterfield-blues-band",
+   "artworkUrl": "https://i.discogs.com/OOTH5PhJL2EGbUTznBgbCEXxPVfOWX4PsZQCMYMFpa4/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzM3/OTQtMTQxNjcwODY5/MS05MzY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Buddy Guy",
+   "title": "A Man and the Blues",
+   "year": 1968,
+   "country": "us",
+   "blurb": "Il primo LP maturo: dinamica estrema tra sussurro e urlo, con Otis Spann al piano.",
+   "startHere": false,
+   "id": "buddy-guy-a-man-and-the-blues",
+   "artworkUrl": "https://i.discogs.com/cp_YfDl57KvCMFZltqe4ACDOBnZ6HPjV3w-tjUn2ZD4/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk0/NDU2LTE1NjI0NDcy/MTEtODQzMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sonny Boy Williamson II",
+   "title": "Down and Out Blues",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Singoli Checker raccolti: ironia velenosa e armonica economica, sempre perfetta.",
+   "startHere": false,
+   "id": "sonny-boy-williamson-ii-down-and-out-blues",
+   "artworkUrl": "https://i.discogs.com/0LPABKYW80pL4rtlEedPd7x1MfQ_q1Au6HLp2M5JBU0/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzg5/OTMzLTE1NDE5ODEx/NjMtNDkzNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jimmy Reed",
+   "title": "I'm Jimmy Reed",
+   "year": 1958,
+   "country": "us",
+   "blurb": "Il boogie pigro più imitato di sempre: base del rhythm and blues da ballo e degli Stones.",
+   "startHere": false,
+   "id": "jimmy-reed-i-m-jimmy-reed",
+   "artworkUrl": "https://i.discogs.com/tK4iGb4sf5xO455egIR6AUva8EAyP3uILaliFAc6T44/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjk1/NTcwLTE3MzI0MzM0/NTctOTA5NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Otis Spann",
+   "title": "Otis Spann Is the Blues",
+   "year": 1960,
+   "country": "us",
+   "blurb": "Il pianista di Muddy da solo: il piano blues di Chicago al suo vertice assoluto.",
+   "startHere": false,
+   "id": "otis-spann-otis-spann-is-the-blues",
+   "artworkUrl": "https://i.discogs.com/e4iXkX7b1kGscWDWZEni4EEJedeBgwYWSPDa2OyEowg/rs:fit/g:sm/q:90/h:634/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjcz/ODMwLTE2NTYwMjU4/MDktNzkxOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "J.B. Lenoir",
+   "title": "Alabama Blues",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Riscoperta: blues acustico di protesta civile esplicita, unico nel suo tempo.",
+   "startHere": false,
+   "id": "j-b-lenoir-alabama-blues",
+   "artworkUrl": "https://i.discogs.com/CzNUyJtywrriL45wIwjQkzsufSi7w3kvv80LqCkY5l0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDA5/NzctMTQzNTI3ODI0/Ni04MjE4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Willie Dixon",
+   "title": "I Am the Blues",
+   "year": 1970,
+   "country": "us",
+   "blurb": "L'autore del songbook Chess canta se stesso: utile compendio d'autore.",
+   "startHere": false,
+   "id": "willie-dixon-i-am-the-blues",
+   "artworkUrl": "https://i.discogs.com/2fsqgBq3qJUT9jstEjO70psxuqzB-bQOFwIQBYNM7w0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MzE3/OTItMTQ2MTQ5MDYw/Ni03ODkyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Koko Taylor",
+   "title": "Koko Taylor",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Wang Dang Doodle e una voce che tiene testa a Wolf: la regina del Chicago blues.",
+   "startHere": false,
+   "id": "koko-taylor-koko-taylor",
+   "artworkUrl": "https://i.discogs.com/pzZCuYJF0NcGsYyGKXo9G7RuGFWSH0lnDKBjYjME62s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODE2/NjctMTQ4NDY3Njk0/OS04NjEzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hound Dog Taylor",
+   "title": "Hound Dog Taylor and the HouseRockers",
+   "year": 1971,
+   "country": "us",
+   "blurb": "Slide sguaiata e due chitarre senza basso: fonda Alligator e il boogie da bettola.",
+   "startHere": false,
+   "id": "hound-dog-taylor-hound-dog-taylor-and-the-houserockers",
+   "artworkUrl": "https://i.discogs.com/-e7NnGVIaFiBQrrFiqnJedNp1TePD4bIVYORm4U3Zy8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTIz/NDUtMTQ1NTU1OTY5/MS02ODY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Earl Hooker",
+   "title": "Two Bugs and a Roach",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Riscoperta: il chitarrista preferito dai chitarristi di Chicago, slide impeccabile.",
+   "startHere": false,
+   "id": "earl-hooker-two-bugs-and-a-roach",
+   "artworkUrl": "https://i.discogs.com/xOyJL8zLleuLhGu6GXVkxMj13Ss_JkJPF3wyZPIPwnY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzk4/NjAtMTQxNDI1Mjk3/Ny02NDA5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "John Lee Hooker",
+   "title": "I'm John Lee Hooker",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Detroit più che Chicago: il boogie a un accordo raccolto nel primo LP Vee-Jay.",
+   "startHere": false,
+   "id": "john-lee-hooker-i-m-john-lee-hooker",
+   "artworkUrl": "https://i.discogs.com/shQexQJEhltPsVziHVVPawQc08GOnroUT51WEGScjSg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTI1/ODUtMTY1OTM3Njgx/MS03ODkyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Junior Wells",
+   "title": "South Side Blues Jam",
+   "year": 1971,
+   "country": "us",
+   "blurb": "Jam notturna con Buddy Guy e Spann all'ultima seduta: Chicago dopo mezzanotte.",
+   "startHere": false,
+   "id": "junior-wells-south-side-blues-jam",
+   "artworkUrl": "https://i.discogs.com/Z6X28sRM5w-hhGC3KLQhFBxRsyG6_7bFdU1AaonOZEk/rs:fit/g:sm/q:90/h:546/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTcz/NzktMTM2NjU2MjI1/MC0yNDc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Howlin' Wolf",
+   "title": "The Real Folk Blues",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Compilation Chess di scarti nobilissimi: Killing Floor da sola vale l'acquisto.",
+   "startHere": false,
+   "id": "howlin-wolf-the-real-folk-blues",
+   "artworkUrl": "https://i.discogs.com/1DfpK-ckIkkfZrjTzbF1yD1sQIxlsyhnDaxWbu_2N9g/rs:fit/g:sm/q:90/h:472/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDk3/MzktMTMwNjgwMTAw/MC5qcGVn.jpeg"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "id": "nueva-cancion-andean-folk",
+ "title": "Nueva Canción & Andean Folk",
+ "family": "latin",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Nueva Canción & folklore andino: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Violeta Parra",
+   "title": "Las Últimas Composiciones",
+   "year": 1966,
+   "country": "cl",
+   "blurb": "L'ultimo disco prima del suicidio contiene 'Gracias a la Vida': testamento immortale.",
+   "startHere": true,
+   "id": "violeta-parra-las-ultimas-composiciones",
+   "artworkUrl": "https://i.discogs.com/UDogDujkgdrdJLgVYSBGY0jTuNO5KBwTKrveYNbqwF8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTc5/NzUtMTMzODM2OTM4/OC02NzExLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Víctor Jara",
+   "title": "Pongo en Tus Manos Abiertas",
+   "year": 1969,
+   "country": "cl",
+   "blurb": "Il cantore assassinato dal golpe: 'Te Recuerdo Amanda', tenerezza e lotta.",
+   "startHere": true,
+   "id": "victor-jara-pongo-en-tus-manos-abiertas",
+   "artworkUrl": "https://i.discogs.com/apoAoKGzPg4WFTI__Lh3XtYNuUqLpErOEwNs6uZjJrc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzY0/NjUtMTQ2NzMzNzI0/OC03MjY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Quilapayún",
+   "title": "Cantata Santa María de Iquique",
+   "year": 1970,
+   "country": "cl",
+   "blurb": "Cantata popolare di Advis sul massacro dei minatori: opera epica della nueva canción.",
+   "startHere": true,
+   "id": "quilapayun-cantata-santa-maria-de-iquique",
+   "artworkUrl": "https://i.discogs.com/QTS3JCK8z1fWj0fRFglWxLg1JOQHLKiZ3mIp3VJ2rps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTAy/NTctMTMyNTAwOTQy/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mercedes Sosa",
+   "title": "Mujeres Argentinas",
+   "year": 1969,
+   "country": "ar",
+   "blurb": "Con Ramírez e Luna, ritratti di donne storiche: pietra miliare del folklore d'autore.",
+   "startHere": true,
+   "id": "mercedes-sosa-mujeres-argentinas",
+   "artworkUrl": "https://i.discogs.com/LeCT8L1Lt9l78a3W2xMi_XZ_Ev4nAlfEHJ0rRSGELUM/rs:fit/g:sm/q:90/h:412/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTA4/ODgtMTM0MjUzNjMz/OS03NjYzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Silvio Rodríguez",
+   "title": "Días y Flores",
+   "year": 1975,
+   "country": "xx",
+   "blurb": "Il vertice della nueva trova cubana: poesia sofisticata e chitarra intimista.",
+   "startHere": true,
+   "id": "silvio-rodriguez-dias-y-flores",
+   "artworkUrl": "https://i.discogs.com/H8WQ1wIUo05hPWqTJg9wlWFIYNPkfq8TUHlBqkxf9cY/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDYy/NjYtMTMxODA5MDU2/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Atahualpa Yupanqui",
+   "title": "Soy Libre! Soy Bueno!",
+   "year": 1968,
+   "country": "ar",
+   "blurb": "Il padre del folklore d'autore argentino, chitarra e poesia della pampa.",
+   "startHere": false,
+   "id": "atahualpa-yupanqui-soy-libre-soy-bueno",
+   "artworkUrl": "https://i.discogs.com/k_G8uSLEng7pJo1kVJ070qDE3A4K14TfgsFcOlk8rIg/rs:fit/g:sm/q:90/h:384/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU3/ODUtMTIzMTA2MDA4/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Los Jaivas",
+   "title": "Alturas de Machu Picchu",
+   "year": 1981,
+   "country": "cl",
+   "blurb": "Il poema di Neruda musicato in chiave prog-andina: capolavoro del rock latino.",
+   "startHere": false,
+   "id": "los-jaivas-alturas-de-machu-picchu",
+   "artworkUrl": "https://i.discogs.com/T3i3C_bgBywOpvklYnd55xkFHvtS5gbPRh1q4Iyf0ps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NjYx/NTAtMTc3NDMwMTEz/OS0xOTExLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Inti-Illimani",
+   "title": "Canto al Programa",
+   "year": 1970,
+   "country": "cl",
+   "blurb": "La colonna sonora dell'Unidad Popular, folklore andino e impegno collettivo.",
+   "startHere": false,
+   "id": "inti-illimani-canto-al-programa",
+   "artworkUrl": "https://i.discogs.com/hU_9hr8L7-WjBDkq3n6wWQxNPbovFPYygo-X4jSDaBk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzQ0/NDAtMTQ4ODgyNTQ0/Ny04NDI1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Víctor Jara",
+   "title": "Canto Libre",
+   "year": 1970,
+   "country": "cl",
+   "blurb": "Canzoni di terra e libertà del più grande cantautore cileno impegnato.",
+   "startHere": false,
+   "id": "victor-jara-canto-libre",
+   "artworkUrl": "https://i.discogs.com/icwzaYqp02FeMnYLWEGMzNJqcLvzq2NbdP3eTbeIHY0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjc3/ODUtMTU1NzMxMTQx/NS0xMDE1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mercedes Sosa",
+   "title": "Cantata Sudamericana",
+   "year": 1972,
+   "country": "ar",
+   "blurb": "La 'voz de América Latina' in una suite continentale di orgoglio e denuncia.",
+   "startHere": false,
+   "id": "mercedes-sosa-cantata-sudamericana",
+   "artworkUrl": "https://i.discogs.com/W0_YKxVG7WUHgoEnUm69a1SIacgyMQroAykFdk-PNMM/rs:fit/g:sm/q:90/h:460/w:463/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTMy/MDYtMTMxMDI1NjQ3/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Inti-Illimani",
+   "title": "Viva Chile!",
+   "year": 1973,
+   "country": "cl",
+   "blurb": "Registrato in Italia poco prima dell'esilio, sintesi del suono andino militante.",
+   "startHere": false,
+   "id": "inti-illimani-viva-chile",
+   "artworkUrl": "https://i.discogs.com/vvHLDPliUnLiIsdtt6shdqw_0Zr_HQ0ptDAF8UO1vqQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzQx/OTAtMTU3MDQ2MDQ0/NC04MzY2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Violeta Parra",
+   "title": "Recordando a Chile (Una Chilena en París)",
+   "year": 1965,
+   "country": "cl",
+   "blurb": "Registrata a Parigi, la ricercatrice del folklore contadino canta la sua terra.",
+   "startHere": false,
+   "id": "violeta-parra-recordando-a-chile-una-chilena-en-paris",
+   "artworkUrl": "https://i.discogs.com/2ECnEk6Pi5FKvMos2_yGmATJ7z5Sf7WDbIqdMJE0xsI/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDQx/NTA0LTE1NDY5ODcx/MTAtMzUzNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Silvio Rodríguez",
+   "title": "Unicornio",
+   "year": 1982,
+   "country": "xx",
+   "blurb": "'Unicornio' e 'El Necio': il trovador cubano al suo apice poetico.",
+   "startHere": false,
+   "id": "silvio-rodriguez-unicornio",
+   "artworkUrl": "https://i.discogs.com/REEEMaNHGCwNkCUya0jodQpD769z-d4l9sQK4zX9JLc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mzgy/MDAtMTU0MDA1OTQ2/Mi0xNjg1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pablo Milanés",
+   "title": "Versos Sencillos de José Martí",
+   "year": 1973,
+   "country": "xx",
+   "blurb": "L'altra grande voce della trova musica i versi del poeta nazionale cubano.",
+   "startHere": false,
+   "id": "pablo-milanes-versos-sencillos-de-jose-marti",
+   "artworkUrl": "https://i.discogs.com/HUKTOlacPnfocCfmJ31lFdiJxE2eDC2Nvwq0vNl1lXI/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzg1/MTg2LTE1ODE1NDc5/NTEtNjcwMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mercedes Sosa",
+   "title": "Cantora 1",
+   "year": 2009,
+   "country": "ar",
+   "blurb": "Testamento della 'Negra' con ospiti da tutto il continente, ultimo capolavoro.",
+   "startHere": false,
+   "id": "mercedes-sosa-cantora-1",
+   "artworkUrl": "https://i.discogs.com/1Hqs2mTL5QChy6-uEqqe2pg3z0WYgczNIQHOWN7rPng/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjk1/MjM3LTE3MDI1ODk3/OTItNDE4Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Quilapayún",
+   "title": "Quilapayún Tres",
+   "year": 1968,
+   "country": "cl",
+   "blurb": "Voci maschili e strumenti andini, rigore politico e potenza corale.",
+   "startHere": false,
+   "id": "quilapayun-quilapayun-tres",
+   "artworkUrl": "https://i.discogs.com/8bbM3XivlZ_nCww_Z2pUFCLDmNeXRRxE6yrN7Ip1PPk/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTQ5/MjMzLTE1Mzc0MTY2/MjktNjIwMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Illapu",
+   "title": "El Canto de Illapu",
+   "year": 1978,
+   "country": "cl",
+   "blurb": "Generazione andina post-golpe, virtuosismo strumentale e radici del nord.",
+   "startHere": false,
+   "id": "illapu-el-canto-de-illapu",
+   "artworkUrl": "https://i.discogs.com/u1aLTTTZzoe1WPEin6a2EJ7hpn-KHKncnBXeyIwkWiw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NDM3/MjQtMTM5MzI2NTIy/My04OTk5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Los Kjarkas",
+   "title": "Canto a la Mujer de Mi Pueblo",
+   "year": 1981,
+   "country": "bo",
+   "blurb": "Autori di 'Llorando se Fue' (poi 'Lambada'), portabandiera del folklore boliviano.",
+   "startHere": false,
+   "id": "los-kjarkas-canto-a-la-mujer-de-mi-pueblo",
+   "artworkUrl": "https://i.discogs.com/ZBmQ582jEXat0WDjHGIOwr2IXRgvMvwoRgH26D8yGgs/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODgw/NDEtMTQ0NDYzMDI0/NC01MzQ2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Facundo Cabral",
+   "title": "Mi Vida",
+   "year": 1970,
+   "country": "ar",
+   "blurb": "'No Soy de Aquí ni Soy de Allá': il cantautore vagabondo e filosofico.",
+   "startHere": false,
+   "id": "facundo-cabral-mi-vida",
+   "artworkUrl": "https://i.discogs.com/SVK3CSd1DNIoMpFUhgvSW5RsvwUzCD8a-_Ox5HyEksU/rs:fit/g:sm/q:90/h:567/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTAy/NTgtMTMyNDIwNDAx/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Inti-Illimani",
+   "title": "Imaginación",
+   "year": 1984,
+   "country": "cl",
+   "blurb": "Dall'esilio italiano, apertura melodica senza perdere l'anima andina.",
+   "startHere": false,
+   "id": "inti-illimani-imaginacion",
+   "artworkUrl": "https://i.discogs.com/DXm7JHFX9xRtQuRXIZ5G16koXj1_lmpgHgIImE3QScU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDI4/NzEtMTM2NDI4NTk2/MS01MDc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Víctor Jara",
+   "title": "La Población",
+   "year": 1972,
+   "country": "cl",
+   "blurb": "Concept sulle baraccopoli di Santiago: reportage cantato dai margini urbani.",
+   "startHere": false,
+   "id": "victor-jara-la-poblacion",
+   "artworkUrl": "https://i.discogs.com/T1xqSRI5Wtxu_ueFVX1V7V8WV86uTQadZHJfCMX3YQY/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDkw/NDAtMTMzMjM1NjE0/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ángel Parra",
+   "title": "Ángel Parra y Su Guitarra",
+   "year": 1965,
+   "country": "cl",
+   "blurb": "Figlio di Violeta, animatore della Peña de los Parra, cuore della nueva canción.",
+   "startHere": false,
+   "id": "angel-parra-angel-parra-y-su-guitarra",
+   "artworkUrl": "https://i.discogs.com/hnVpBwwUAioivzZVZJ9cn7NtidWHX8icoILKF3qgybI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTAz/NTYtMTM5MjI2NjU0/My01NTg2LmpwZWc.jpeg"
+  }
+ ]
+}

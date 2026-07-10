@@ -1,11 +1,11 @@
-import { ALL_ALBUMS, GENRES } from "../../data";
+import { GENRE_SUMMARIES, TOTAL_RECORDS } from "../../data";
 
 export default function Marquee() {
   const phrases = [
     "nothing is for sale",
     "choose, and listen",
     "dig deeper",
-    `${GENRES.length} rooms · ${ALL_ALBUMS.length} records`,
+    `${GENRE_SUMMARIES.length} rooms · ${TOTAL_RECORDS} records`,
   ];
   const strip = phrases.map((p) => `${p}  ✦  `).join("");
   return (

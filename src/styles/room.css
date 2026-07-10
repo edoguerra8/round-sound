@@ -201,3 +201,45 @@
     grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   }
 }
+
+/* ——— loading skeleton while a room chunk arrives ——— */
+.room-skeleton {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.room-skeleton__title,
+.room-skeleton__meta,
+.room-skeleton__sleeve {
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+  animation: skeleton-pulse 1.1s ease-in-out infinite alternate;
+}
+
+.room-skeleton__title {
+  width: min(360px, 60%);
+  height: 2.4rem;
+}
+
+.room-skeleton__meta {
+  width: min(220px, 40%);
+  height: 0.9rem;
+  margin-top: var(--space-2);
+}
+
+.room-skeleton__grid {
+  margin-top: var(--space-5);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--space-4);
+}
+
+.room-skeleton__sleeve {
+  aspect-ratio: 1;
+}
+
+@keyframes skeleton-pulse {
+  from { opacity: 0.55; }
+  to { opacity: 1; }
+}

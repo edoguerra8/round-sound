@@ -1,0 +1,239 @@
+{
+ "id": "indian-classical",
+ "title": "Indian Classical",
+ "family": "asia",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Classica indiana: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "Ravi Shankar",
+   "title": "Three Ragas",
+   "year": 1956,
+   "country": "in",
+   "blurb": "Il disco che portò il sitar hindustani in Occidente: raga Jog, Ahir Bhairav e Simhendra Madhyamam.",
+   "startHere": true,
+   "id": "ravi-shankar-three-ragas",
+   "artworkUrl": "https://i.discogs.com/6r6BpE64SS2XOUmZxZLmQWuf9vIKuxv4n1TGkkd7E00/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjUw/MjMtMTY0MjQwMDU0/MC05MDYwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ali Akbar Khan",
+   "title": "Music of India: Morning and Evening Ragas",
+   "year": 1955,
+   "country": "in",
+   "blurb": "Il sarod di Ali Akbar Khan inciso per Angel: la prima uscita di classica indiana per un pubblico occidentale.",
+   "startHere": true,
+   "id": "ali-akbar-khan-music-of-india-morning-and-evening-ragas",
+   "artworkUrl": "https://i.discogs.com/oQsE9NHQfiOHqAOMu-q1euptns2QdDcvx-hhIq-GVWg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjkx/MDAtMTM0NDc4NjA3/OC01MzAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "M. S. Subbulakshmi",
+   "title": "Bhaja Govindam / Vishnu Sahasranamam",
+   "year": 1966,
+   "country": "in",
+   "blurb": "La voce sacra carnatica per eccellenza: inni devozionali sanscriti che l'India intera conosce a memoria.",
+   "startHere": true,
+   "id": "m-s-subbulakshmi-bhaja-govindam-vishnu-sahasranamam",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/17/b0/c617b0ab-96a8-538b-27db-afaf7a433946/191773293826.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/bhaja-govindam-vishnu-sahasranamam/1387148510"
+  },
+  {
+   "artist": "Ravi Shankar & Ali Akbar Khan",
+   "title": "Ragas & Talas",
+   "year": 1964,
+   "country": "in",
+   "blurb": "Sitar e sarod in dialogo: la jugalbandi più celebre della classica hindustani, con Chatur Lal alle tabla.",
+   "startHere": false,
+   "id": "ravi-shankar-ali-akbar-khan-ragas-talas",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/e0/63/f0/e063f00b-4f50-a57b-c730-efad272328ca/00724356730854.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/ragas-talas/723737151"
+  },
+  {
+   "artist": "Ravi Shankar",
+   "title": "Portrait of Genius",
+   "year": 1965,
+   "country": "in",
+   "blurb": "Ampia panoramica del suo sitar, dalle raga mattutine ai brani leggeri di ispirazione folk.",
+   "startHere": false,
+   "id": "ravi-shankar-portrait-of-genius",
+   "artworkUrl": "https://i.discogs.com/1rlxqwuIJd_XJxiEBYGykMRNPTKBTK6EZn3i8haNX3U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDgw/OTAtMTY4NjU5ODM0/NS02ODI3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Nikhil Banerjee",
+   "title": "The Hundred-Minute Raga: Purabi Kalyan",
+   "year": 1983,
+   "country": "in",
+   "blurb": "Un'unica raga serale di quasi due ore: la lirica purezza del sitar di Banerjee, allievo di Allauddin Khan.",
+   "startHere": false,
+   "id": "nikhil-banerjee-the-hundred-minute-raga-purabi-kalyan",
+   "artworkUrl": "https://i.discogs.com/42H9161D3IpOK3CDSt4p6EIWhrJcUb74Ytp6Nq_brbM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjM4/NjYzLTE1MTI0OTky/NzUtNjAyOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bismillah Khan",
+   "title": "Live in London Vol. 1",
+   "year": 1985,
+   "country": "in",
+   "blurb": "Lo shehnai, l'oboe indiano da cerimonia, elevato a strumento da concerto dal suo massimo maestro.",
+   "startHere": false,
+   "id": "bismillah-khan-live-in-london-vol-1",
+   "artworkUrl": "https://i.discogs.com/BejBBgfui8z9h4SkQRdiwO7_01-fQ18-H0DkNJ7d9JA/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjQw/MTkyLTE3NzIyOTAy/NTctNDU3OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Vilayat Khan",
+   "title": "The Genius of Vilayat Khan",
+   "year": 1968,
+   "country": "in",
+   "blurb": "Rivale di Shankar e inventore del gayaki ang, lo stile 'cantato' del sitar che imita la voce umana.",
+   "startHere": false,
+   "id": "vilayat-khan-the-genius-of-vilayat-khan",
+   "artworkUrl": "https://i.discogs.com/iP6jBTLKej2d2X1Yr9Upv3OKSSD4zyXA5u2FzM1YOCA/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njk1/MjAyLTE2NzMwMTI4/MDQtOTg5Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Zakir Hussain",
+   "title": "Making Music",
+   "year": 1987,
+   "country": "in",
+   "blurb": "Tabla, sarangi, flauto e chitarra di Hariprasad, John McLaughlin e Jan Garbarek: fusion ECM di rara eleganza.",
+   "startHere": false,
+   "id": "zakir-hussain-making-music",
+   "artworkUrl": "https://i.discogs.com/aehK0m6PbUkVlCvGwULY88veItMa_5dZa2-6CjUT6cY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MTQx/OS0xNTIwMjU5MDYx/LTUyMzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Hariprasad Chaurasia",
+   "title": "Rag Darbari Kanada / Rag Dhun",
+   "year": 1990,
+   "country": "in",
+   "blurb": "Il bansuri, il flauto di bambù, in una raga notturna maestosa incisa per la Nimbus.",
+   "startHere": false,
+   "id": "hariprasad-chaurasia-rag-darbari-kanada-rag-dhun",
+   "artworkUrl": "https://i.discogs.com/fiLrpZMzsTMx0wiXT2w2kZVelBWsQKjWqT46codwi8M/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MDMw/MTQtMTQ2NTc0Njk2/OS02NzkzLnBuZw.jpeg"
+  },
+  {
+   "artist": "Bhimsen Joshi",
+   "title": "Live at Savai Gandharva",
+   "year": 1985,
+   "country": "in",
+   "blurb": "Il khayal potente e vibrante del gigante della scuola Kirana, dal vivo nel festival che porta il suo maestro.",
+   "startHere": false,
+   "id": "bhimsen-joshi-live-at-savai-gandharva"
+  },
+  {
+   "artist": "Kishori Amonkar",
+   "title": "Bhinna Shadja",
+   "year": 1993,
+   "country": "in",
+   "blurb": "La regina del khayal moderno: emozione e rigore raga nella voce femminile hindustani più venerata.",
+   "startHere": false,
+   "id": "kishori-amonkar-bhinna-shadja"
+  },
+  {
+   "artist": "Ravi Shankar",
+   "title": "The Sounds of India",
+   "year": 1957,
+   "country": "in",
+   "blurb": "Shankar spiega e suona la raga per il pubblico occidentale: didattica ed esecuzione in un solo disco.",
+   "startHere": false,
+   "id": "ravi-shankar-the-sounds-of-india",
+   "artworkUrl": "https://i.discogs.com/RsKuQrvI6WvjnPNUZoaxIhHXXleJRnruLfdmsIsoHJo/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDYw/MjQtMTQyMzg0MjM1/NC0xMDcwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shivkumar Sharma",
+   "title": "The Glory of Strings - Santoor",
+   "year": 1988,
+   "country": "in",
+   "blurb": "Il santoor, il salterio del Kashmir, portato per primo nella tradizione classica da concerto.",
+   "startHere": false,
+   "id": "shivkumar-sharma-the-glory-of-strings-santoor"
+  },
+  {
+   "artist": "L. Subramaniam",
+   "title": "Three Ragas for Solo Violin",
+   "year": 1990,
+   "country": "in",
+   "blurb": "Il violino carnatico virtuoso in raga solitarie: il tono vocale dell'archetto del Sud.",
+   "startHere": false,
+   "id": "l-subramaniam-three-ragas-for-solo-violin",
+   "artworkUrl": "https://i.discogs.com/PoiGxzEI1VVfJHOscxPfNKoprrgXzIGwrZIYXH2mLFw/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Nzcx/NjQtMTYwNDQ0MzE5/NC04MTc1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Nusrat / AA.VV.",
+   "title": "The Raga Guide: A Survey of 74 Hindustani Ragas",
+   "year": 1999,
+   "country": "in",
+   "blurb": "Antologia Nimbus con 74 raga in miniatura: la mappa sonora completa del sistema hindustani.",
+   "startHere": false,
+   "id": "nusrat-aa-vv-the-raga-guide-a-survey-of-74-hindustani-ragas"
+  },
+  {
+   "artist": "Ram Narayan",
+   "title": "Sarangi",
+   "year": 1978,
+   "country": "in",
+   "blurb": "Il primo a rendere il sarangi, il violino ad arco piangente, uno strumento solista da concerto.",
+   "startHere": false,
+   "id": "ram-narayan-sarangi",
+   "artworkUrl": "https://i.discogs.com/3dwem6bm6OaDCvjMhf0F9UTN1dlxxDkMPy62kZ0g9V8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTkz/NDU3LTE1MTE2MTQ2/NjAtMjg1NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ravi Shankar",
+   "title": "Improvisations",
+   "year": 1962,
+   "country": "in",
+   "blurb": "Sitar che incontra flauto e contrabbasso jazz: primo esperimento di fusion di Shankar con Bud Shank.",
+   "startHere": false,
+   "id": "ravi-shankar-improvisations",
+   "artworkUrl": "https://i.discogs.com/rnhu1-5SNaHqOliqXQfISAH2xe4BXM8-ib5lHVwonyQ/rs:fit/g:sm/q:90/h:492/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDU4/NTEtMTMxNjk1NDU2/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ali Akbar Khan",
+   "title": "Signature Series Vol. 1",
+   "year": 1990,
+   "country": "in",
+   "blurb": "Il maestro del sarod al culmine della maturità, in registrazioni scelte dal proprio college di San Rafael.",
+   "startHere": false,
+   "id": "ali-akbar-khan-signature-series-vol-1",
+   "artworkUrl": "https://i.discogs.com/z1t4OJzgLR4UfT-Pa3Cy3LWf86Sy2h-N4k0L3RzwmdA/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDY0/Nzk3LTE1OTIwNjI4/NjAtODYzMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Balamuralikrishna",
+   "title": "Sri Krishna Sankeerthanam",
+   "year": 1994,
+   "country": "in",
+   "blurb": "Genio vocale carnatico dalla voce agile e cristallina, capace di inventare nuove raga.",
+   "startHere": false,
+   "id": "balamuralikrishna-sri-krishna-sankeerthanam"
+  },
+  {
+   "artist": "Debashish Bhattacharya",
+   "title": "Calcutta Slide-Guitar",
+   "year": 2001,
+   "country": "in",
+   "blurb": "La chitarra hawaiana reinventata come strumento raga: slide indiano premiato con nomination Grammy.",
+   "startHere": false,
+   "id": "debashish-bhattacharya-calcutta-slide-guitar",
+   "artworkUrl": "https://i.discogs.com/auqRV0aHCZKpakBGFmK0aFTDzxlCfd6rrhTJn2kYqaI/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzQy/NDktMTQ4OTkyNDMx/MS05OTEzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shujaat Khan",
+   "title": "Rag Yaman",
+   "year": 1996,
+   "country": "in",
+   "blurb": "Il sitar cantato della dinastia Imdadkhani nella regina delle raga serali.",
+   "startHere": false,
+   "id": "shujaat-khan-rag-yaman"
+  },
+  {
+   "artist": "T. N. Krishnan",
+   "title": "Carnatic Violin",
+   "year": 1997,
+   "country": "in",
+   "blurb": "Purezza tonale carnatica dall'archetto di uno dei più eleganti violinisti del Sud.",
+   "startHere": false,
+   "id": "t-n-krishnan-carnatic-violin",
+   "artworkUrl": "https://i.discogs.com/9nkKJnVBIwfywpZExfBK3rn6O4ovV2MEk6zIEHdetA8/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Nzc0/MjMtMTQwNzg3Nzg2/Ny00NzQyLmpwZWc.jpeg"
+  }
+ ]
+}

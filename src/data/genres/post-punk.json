@@ -1,335 +1,243 @@
 {
-  "id": "post-punk",
-  "title": "Post-Punk",
-  "family": "punk",
-  "palette": {
-    "bg": "#eafaf1",
-    "accent": "#27ae60",
-    "fg": "#1a1a1a"
+ "id": "post-punk",
+ "title": "Post-Punk",
+ "family": "punk",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Post-Punk: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "Joy Division",
+   "title": "Unknown Pleasures",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Lo spazio negativo di Hannett e la voce di Curtis: l'album totem del post-punk",
+   "startHere": true,
+   "id": "joy-division-unknown-pleasures",
+   "artworkUrl": "https://i.discogs.com/tbxV7AJrDRFyeXBywKzNPABG40Gm7aLqEggPNpQ4it8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzI0/OTgtMTQ0MDU4OTM2/OC00OTcyLmpwZWc.jpeg"
   },
-  "intro": "Post-Punk: 23 album essenziali.",
-  "albums": [
-    {
-      "artist": "Joy Division",
-      "title": "Unknown Pleasures",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Lo spazio negativo di Hannett e la voce di Curtis: l'album totem del post-punk",
-      "startHere": true,
-      "id": "joy-division-unknown-pleasures",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/tbxV7AJrDRFyeXBywKzNPABG40Gm7aLqEggPNpQ4it8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzI0/OTgtMTQ0MDU4OTM2/OC00OTcyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Public Image Ltd.",
-      "title": "Metal Box",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Dub, chitarre metalliche di Levene e Lydon oltre il punk: radicale ancora oggi",
-      "startHere": true,
-      "id": "public-image-ltd-metal-box",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Yjp9PKn1aFoRUO8WLMDpIyAA7_4YXSd2hiP19M8gR0w/rs:fit/g:sm/q:90/h:791/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Nzc3/MDEtMTQ4MTMxODk0/Mi04NDk5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Gang of Four",
-      "title": "Entertainment!",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Funk marxista e chitarra come rasoio: la dialettica in forma di riff",
-      "startHere": true,
-      "id": "gang-of-four-entertainment",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Hc8UYiTFn_nahbxFLrOCllJwn0dxT2MzYSt1RwYfBAQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzkz/OTgtMTU5MjA3MTU5/My03MTc4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Joy Division",
-      "title": "Closer",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "Sintetizzatori funebri e testamento: bellezza glaciale senza uscita",
-      "startHere": true,
-      "id": "joy-division-closer",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/PO_fC4EdsJrHmEoU9Ie9WKMFaT1ydl4QLK_lhlvREqo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzI0/MjktMTc0MjQwNjU2/Ny0zNDAwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Fall",
-      "title": "Hex Enduction Hour",
-      "year": 1982,
-      "country": "gb",
-      "blurb": "Due batterie e il sarcasmo di Mark E. Smith al vertice: i Fall definitivi",
-      "startHere": true,
-      "id": "the-fall-hex-enduction-hour",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/fNrDzNldyfdarvUxzNQRRh1mmaivRrAu6o9NWeaS22Q/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMTc3/My0xNDQ0Njc0OTI2/LTg1ODAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Wire",
-      "title": "Chairs Missing",
-      "year": 1978,
-      "country": "gb",
-      "blurb": "Da Pink Flag all'arte: synth, atmosfera e pop obliquo",
-      "startHere": false,
-      "id": "wire-chairs-missing",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/u-5qfdiKGkoJM_p-Sz0o6RYjKE4akpyNNMUsfzTvk5Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTkz/NTUxLTE1MzAzNTI5/NDgtODI0NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Pop Group",
-      "title": "Y",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Funk, dub e urlo politico: il disco più destabilizzante uscito da Bristol",
-      "startHere": false,
-      "id": "the-pop-group-y",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ZzfJwVUJ51hsEOPapvWvbjQx-pKVoR1pzC29-mnZGm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzYz/ODgwLTE1ODg0NTg3/NjgtMjUzNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Slits",
-      "title": "Cut",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Reggae e punk femminista: la produzione di Dennis Bovell fa scuola",
-      "startHere": false,
-      "id": "the-slits-cut",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/yDYlaP2fNhDwSwV9BJPrMCzZrF5WzCyAy9LZioLyClQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQ2/NTcxLTE1NTQzODMx/NTktMjQ4OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Raincoats",
-      "title": "The Raincoats",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Violino sghembo e democrazia sonora: l'anti-virtuosismo come poetica",
-      "startHere": false,
-      "id": "the-raincoats-the-raincoats",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/_zsHseJx4vRBrUbc7_M3UDGuWy_RQEGkQ20X99BWlcg/rs:fit/g:sm/q:90/h:598/w:573/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDY1/NC0xMzE0OTEyMzE0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Young Marble Giants",
-      "title": "Colossal Youth",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "Il silenzio come strumento: minimalismo domestico di culto infinito",
-      "startHere": false,
-      "id": "young-marble-giants-colossal-youth",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/KOrV3Kxv2G7Y_ipKxoch1voYmG-12-NYtv-yonTvS70/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTUx/My0xMzYxNDAxMDY4/LTEyMTEuanBlZw.jpeg"
-    },
-    {
-      "artist": "This Heat",
-      "title": "Deceit",
-      "year": 1981,
-      "country": "gb",
-      "blurb": "Paranoia nucleare e nastri manipolati: l'avanguardia in formato canzone",
-      "startHere": false,
-      "id": "this-heat-deceit",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/z6W9czUoxhMDFd03WAQzPrkn0dDRU4tuDX0xxqi95ww/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNTA2/NC0xMTg3NDI3OTIx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pere Ubu",
-      "title": "The Modern Dance",
-      "year": 1978,
-      "country": "us",
-      "blurb": "Avant-garage di Cleveland: sintetizzatori guasti e rock deforme",
-      "startHere": false,
-      "id": "pere-ubu-the-modern-dance",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/rOE9zuFjiJWE4a6wqBinBE2MIyVnx_K5UqP8wtkIMDk/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNjkw/OS0xNDIyNjc4MTEz/LTI2ODIuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Birthday Party",
-      "title": "Junkyard",
-      "year": 1982,
-      "country": "au",
-      "blurb": "Blues malato e teatro della crudeltà: Nick Cave prima della redenzione",
-      "startHere": false,
-      "id": "the-birthday-party-junkyard",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/fT4fCoDrf964O8BYFhaoYb1UV2P9QcA-rb_-_i7B_lQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjMz/OS0xMzQ4ODc4NDQy/LTgyNDcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Killing Joke",
-      "title": "Killing Joke",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "Tribalismo e paranoia industriale: il ritmo che ispirerà metal e dance",
-      "startHere": false,
-      "id": "killing-joke-killing-joke",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/RDuiP7Eh5sNUm-3aO7nTPtmQLq3ROwVodtCSo7KoRY0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDQ1/Ni0xMzIwMTYxNjI2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Wire",
-      "title": "154",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Il punto più sperimentale del trittico: pop astratto e inquietudine",
-      "startHere": false,
-      "id": "wire-154",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/k5a350AF9MlFVJt7VdlXmy6zsu1yOCILOoLX3tWCYFc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTcz/ODg5LTE3MTYyNjky/MzktMTAxNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Fall",
-      "title": "This Nation's Saving Grace",
-      "year": 1985,
-      "country": "gb",
-      "blurb": "La versione più accessibile del gruppo meno accessibile: pop secondo Smith",
-      "startHere": false,
-      "id": "the-fall-this-nation-s-saving-grace",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/RW2fN-Mh9sckn4ogvSK3LC9MnqSd8ToHx0OYjV5kvDU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTQ1/MS0xNzM0NjQ5NDQ4/LTk5MzIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Pere Ubu",
-      "title": "Dub Housing",
-      "year": 1978,
-      "country": "us",
-      "blurb": "Il teatro dell'assurdo di David Thomas al massimo grado",
-      "startHere": false,
-      "id": "pere-ubu-dub-housing",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/tZgBJPCb4gzWggJUdLWJfarNahIzDcQG8QDfgDmvW00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjM2/MC0xNDQ4Mjc0Mzk3/LTgyNTAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Magazine",
-      "title": "Real Life",
-      "year": 1978,
-      "country": "gb",
-      "blurb": "Devoto dopo i Buzzcocks: tastiere drammatiche e letteratura",
-      "startHere": false,
-      "id": "magazine-real-life",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/VRoil1vBMbDIAABiMRQAOVu5JH7s9e0SyWqYHTMtOO4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzODAw/NzUtMTUwNjc5MDAz/MC04OTM3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Echo and The Bunnymen",
-      "title": "Ocean Rain",
-      "year": 1984,
-      "country": "gb",
-      "blurb": "Archi e romanticismo lisergico: il canto del cigno dell'ondata",
-      "startHere": false,
-      "id": "echo-and-the-bunnymen-ocean-rain",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/C-h_qWqQgWDkWm60KBuduawhsPk33dB-kO-mYUpEoH8/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDI2/NS0xNDE4Njc4NjYy/LTc5MTkuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Sound",
-      "title": "Jeopardy",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "Intensità da grandi palchi rimasta nei club: la riscoperta più meritata",
-      "startHere": false,
-      "id": "the-sound-jeopardy",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/S38DDcgRI5qqk8H70vwp2tER9Oos1taxsl4VW3DeCXM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzI1/Ni0xNTM4NDEwNzQ4/LTgzNzQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Cabaret Voltaire",
-      "title": "Red Mecca",
-      "year": 1981,
-      "country": "gb",
-      "blurb": "Elettronica plumbea da Sheffield: il cuore oscuro del 1981",
-      "startHere": false,
-      "id": "cabaret-voltaire-red-mecca",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/welr4SENxKvZzdfhe-Bj6UCaQd81ZnLV8tehI9yOqMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTEz/LTE0Mjg3NDIwNTkt/NDMwOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Protomartyr",
-      "title": "Relatives in Descent",
-      "year": 2017,
-      "country": "us",
-      "blurb": "Detroit 2017: la lezione dei Fall aggiornata al collasso americano",
-      "startHere": false,
-      "id": "protomartyr-relatives-in-descent",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/YZDPWGg_cpywhrqaGECQWZ3f0Y5qdqBbqPrEPqJtcWY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTE1/ODAyLTE1MDY0NTk0/MzEtMTI3OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Iceage",
-      "title": "New Brigade",
-      "year": 2011,
-      "country": "dk",
-      "blurb": "Adolescenti danesi, ventiquattro minuti glaciali: l'eredità raccolta nel 2011",
-      "startHere": false,
-      "id": "iceage-new-brigade",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/hDYVtrvRLOo8DmZzzQbXg528JEBszVZd7xZWBmWOKoI/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mzcy/NjYtMTc3NDYzNTM3/MS05MzQ3LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Public Image Ltd.",
+   "title": "Metal Box",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Dub, chitarre metalliche di Levene e Lydon oltre il punk: radicale ancora oggi",
+   "startHere": true,
+   "id": "public-image-ltd-metal-box",
+   "artworkUrl": "https://i.discogs.com/Yjp9PKn1aFoRUO8WLMDpIyAA7_4YXSd2hiP19M8gR0w/rs:fit/g:sm/q:90/h:791/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Nzc3/MDEtMTQ4MTMxODk0/Mi04NDk5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Gang of Four",
+   "title": "Entertainment!",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Funk marxista e chitarra come rasoio: la dialettica in forma di riff",
+   "startHere": true,
+   "id": "gang-of-four-entertainment",
+   "artworkUrl": "https://i.discogs.com/Hc8UYiTFn_nahbxFLrOCllJwn0dxT2MzYSt1RwYfBAQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzkz/OTgtMTU5MjA3MTU5/My03MTc4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Joy Division",
+   "title": "Closer",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "Sintetizzatori funebri e testamento: bellezza glaciale senza uscita",
+   "startHere": true,
+   "id": "joy-division-closer",
+   "artworkUrl": "https://i.discogs.com/PO_fC4EdsJrHmEoU9Ie9WKMFaT1ydl4QLK_lhlvREqo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzI0/MjktMTc0MjQwNjU2/Ny0zNDAwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Fall",
+   "title": "Hex Enduction Hour",
+   "year": 1982,
+   "country": "gb",
+   "blurb": "Due batterie e il sarcasmo di Mark E. Smith al vertice: i Fall definitivi",
+   "startHere": true,
+   "id": "the-fall-hex-enduction-hour",
+   "artworkUrl": "https://i.discogs.com/fNrDzNldyfdarvUxzNQRRh1mmaivRrAu6o9NWeaS22Q/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMTc3/My0xNDQ0Njc0OTI2/LTg1ODAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Wire",
+   "title": "Chairs Missing",
+   "year": 1978,
+   "country": "gb",
+   "blurb": "Da Pink Flag all'arte: synth, atmosfera e pop obliquo",
+   "startHere": false,
+   "id": "wire-chairs-missing",
+   "artworkUrl": "https://i.discogs.com/u-5qfdiKGkoJM_p-Sz0o6RYjKE4akpyNNMUsfzTvk5Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTkz/NTUxLTE1MzAzNTI5/NDgtODI0NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Pop Group",
+   "title": "Y",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Funk, dub e urlo politico: il disco più destabilizzante uscito da Bristol",
+   "startHere": false,
+   "id": "the-pop-group-y",
+   "artworkUrl": "https://i.discogs.com/ZzfJwVUJ51hsEOPapvWvbjQx-pKVoR1pzC29-mnZGm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzYz/ODgwLTE1ODg0NTg3/NjgtMjUzNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Slits",
+   "title": "Cut",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Reggae e punk femminista: la produzione di Dennis Bovell fa scuola",
+   "startHere": false,
+   "id": "the-slits-cut",
+   "artworkUrl": "https://i.discogs.com/yDYlaP2fNhDwSwV9BJPrMCzZrF5WzCyAy9LZioLyClQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQ2/NTcxLTE1NTQzODMx/NTktMjQ4OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Raincoats",
+   "title": "The Raincoats",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Violino sghembo e democrazia sonora: l'anti-virtuosismo come poetica",
+   "startHere": false,
+   "id": "the-raincoats-the-raincoats",
+   "artworkUrl": "https://i.discogs.com/_zsHseJx4vRBrUbc7_M3UDGuWy_RQEGkQ20X99BWlcg/rs:fit/g:sm/q:90/h:598/w:573/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDY1/NC0xMzE0OTEyMzE0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Young Marble Giants",
+   "title": "Colossal Youth",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "Il silenzio come strumento: minimalismo domestico di culto infinito",
+   "startHere": false,
+   "id": "young-marble-giants-colossal-youth",
+   "artworkUrl": "https://i.discogs.com/KOrV3Kxv2G7Y_ipKxoch1voYmG-12-NYtv-yonTvS70/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTUx/My0xMzYxNDAxMDY4/LTEyMTEuanBlZw.jpeg"
+  },
+  {
+   "artist": "This Heat",
+   "title": "Deceit",
+   "year": 1981,
+   "country": "gb",
+   "blurb": "Paranoia nucleare e nastri manipolati: l'avanguardia in formato canzone",
+   "startHere": false,
+   "id": "this-heat-deceit",
+   "artworkUrl": "https://i.discogs.com/z6W9czUoxhMDFd03WAQzPrkn0dDRU4tuDX0xxqi95ww/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNTA2/NC0xMTg3NDI3OTIx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pere Ubu",
+   "title": "The Modern Dance",
+   "year": 1978,
+   "country": "us",
+   "blurb": "Avant-garage di Cleveland: sintetizzatori guasti e rock deforme",
+   "startHere": false,
+   "id": "pere-ubu-the-modern-dance",
+   "artworkUrl": "https://i.discogs.com/rOE9zuFjiJWE4a6wqBinBE2MIyVnx_K5UqP8wtkIMDk/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNjkw/OS0xNDIyNjc4MTEz/LTI2ODIuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Birthday Party",
+   "title": "Junkyard",
+   "year": 1982,
+   "country": "au",
+   "blurb": "Blues malato e teatro della crudeltà: Nick Cave prima della redenzione",
+   "startHere": false,
+   "id": "the-birthday-party-junkyard",
+   "artworkUrl": "https://i.discogs.com/fT4fCoDrf964O8BYFhaoYb1UV2P9QcA-rb_-_i7B_lQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjMz/OS0xMzQ4ODc4NDQy/LTgyNDcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Killing Joke",
+   "title": "Killing Joke",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "Tribalismo e paranoia industriale: il ritmo che ispirerà metal e dance",
+   "startHere": false,
+   "id": "killing-joke-killing-joke",
+   "artworkUrl": "https://i.discogs.com/RDuiP7Eh5sNUm-3aO7nTPtmQLq3ROwVodtCSo7KoRY0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDQ1/Ni0xMzIwMTYxNjI2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Wire",
+   "title": "154",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Il punto più sperimentale del trittico: pop astratto e inquietudine",
+   "startHere": false,
+   "id": "wire-154",
+   "artworkUrl": "https://i.discogs.com/k5a350AF9MlFVJt7VdlXmy6zsu1yOCILOoLX3tWCYFc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTcz/ODg5LTE3MTYyNjky/MzktMTAxNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Fall",
+   "title": "This Nation's Saving Grace",
+   "year": 1985,
+   "country": "gb",
+   "blurb": "La versione più accessibile del gruppo meno accessibile: pop secondo Smith",
+   "startHere": false,
+   "id": "the-fall-this-nation-s-saving-grace",
+   "artworkUrl": "https://i.discogs.com/RW2fN-Mh9sckn4ogvSK3LC9MnqSd8ToHx0OYjV5kvDU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTQ1/MS0xNzM0NjQ5NDQ4/LTk5MzIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Pere Ubu",
+   "title": "Dub Housing",
+   "year": 1978,
+   "country": "us",
+   "blurb": "Il teatro dell'assurdo di David Thomas al massimo grado",
+   "startHere": false,
+   "id": "pere-ubu-dub-housing",
+   "artworkUrl": "https://i.discogs.com/tZgBJPCb4gzWggJUdLWJfarNahIzDcQG8QDfgDmvW00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjM2/MC0xNDQ4Mjc0Mzk3/LTgyNTAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Magazine",
+   "title": "Real Life",
+   "year": 1978,
+   "country": "gb",
+   "blurb": "Devoto dopo i Buzzcocks: tastiere drammatiche e letteratura",
+   "startHere": false,
+   "id": "magazine-real-life",
+   "artworkUrl": "https://i.discogs.com/VRoil1vBMbDIAABiMRQAOVu5JH7s9e0SyWqYHTMtOO4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzODAw/NzUtMTUwNjc5MDAz/MC04OTM3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Echo and The Bunnymen",
+   "title": "Ocean Rain",
+   "year": 1984,
+   "country": "gb",
+   "blurb": "Archi e romanticismo lisergico: il canto del cigno dell'ondata",
+   "startHere": false,
+   "id": "echo-and-the-bunnymen-ocean-rain",
+   "artworkUrl": "https://i.discogs.com/C-h_qWqQgWDkWm60KBuduawhsPk33dB-kO-mYUpEoH8/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDI2/NS0xNDE4Njc4NjYy/LTc5MTkuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Sound",
+   "title": "Jeopardy",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "Intensità da grandi palchi rimasta nei club: la riscoperta più meritata",
+   "startHere": false,
+   "id": "the-sound-jeopardy",
+   "artworkUrl": "https://i.discogs.com/S38DDcgRI5qqk8H70vwp2tER9Oos1taxsl4VW3DeCXM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzI1/Ni0xNTM4NDEwNzQ4/LTgzNzQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Cabaret Voltaire",
+   "title": "Red Mecca",
+   "year": 1981,
+   "country": "gb",
+   "blurb": "Elettronica plumbea da Sheffield: il cuore oscuro del 1981",
+   "startHere": false,
+   "id": "cabaret-voltaire-red-mecca",
+   "artworkUrl": "https://i.discogs.com/welr4SENxKvZzdfhe-Bj6UCaQd81ZnLV8tehI9yOqMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTEz/LTE0Mjg3NDIwNTkt/NDMwOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Protomartyr",
+   "title": "Relatives in Descent",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Detroit 2017: la lezione dei Fall aggiornata al collasso americano",
+   "startHere": false,
+   "id": "protomartyr-relatives-in-descent",
+   "artworkUrl": "https://i.discogs.com/YZDPWGg_cpywhrqaGECQWZ3f0Y5qdqBbqPrEPqJtcWY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTE1/ODAyLTE1MDY0NTk0/MzEtMTI3OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Iceage",
+   "title": "New Brigade",
+   "year": 2011,
+   "country": "dk",
+   "blurb": "Adolescenti danesi, ventiquattro minuti glaciali: l'eredità raccolta nel 2011",
+   "startHere": false,
+   "id": "iceage-new-brigade",
+   "artworkUrl": "https://i.discogs.com/hDYVtrvRLOo8DmZzzQbXg528JEBszVZd7xZWBmWOKoI/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mzcy/NjYtMTc3NDYzNTM3/MS05MzQ3LmpwZWc.jpeg"
+  }
+ ]
 }

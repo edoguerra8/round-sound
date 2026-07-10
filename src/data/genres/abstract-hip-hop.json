@@ -1,216 +1,156 @@
 {
-  "id": "abstract-hip-hop",
-  "title": "Abstract Hip-Hop",
-  "family": "hiphop",
-  "tier": "B+",
-  "palette": {
-    "bg": "#aecbe8",
-    "accent": "#274b8f",
-    "fg": "#101c30"
+ "id": "abstract-hip-hop",
+ "title": "Abstract Hip-Hop",
+ "family": "hiphop",
+ "tier": "B+",
+ "palette": {
+  "bg": "#aecbe8",
+  "accent": "#274b8f",
+  "fg": "#101c30"
+ },
+ "intro": "Hip-hop's left field: cryptic lyricism, off-kilter loops and beats that dissolve under your feet. From Kool Keith's surgical nonsense to the Earl Sweatshirt school of mumbled genius.",
+ "albums": [
+  {
+   "id": "weight-of-the-world",
+   "artist": "MIKE",
+   "title": "Weight of the World",
+   "year": 2020,
+   "country": "us",
+   "blurb": "MIKE's nonchalant style of rapping greatly influenced Earl's delivery on Some Rap Songs. A collab album from them would be heavenly.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/a43173d6d1ab5cdb109d403a4456c0f2/1000x1000-000000-80-0-0.jpg"
   },
-  "intro": "Hip-hop's left field: cryptic lyricism, off-kilter loops and beats that dissolve under your feet. From Kool Keith's surgical nonsense to the Earl Sweatshirt school of mumbled genius.",
-  "albums": [
-    {
-      "id": "weight-of-the-world",
-      "artist": "MIKE",
-      "title": "Weight of the World",
-      "year": 2020,
-      "country": "us",
-      "blurb": "MIKE's nonchalant style of rapping greatly influenced Earl's delivery on Some Rap Songs. A collab album from them would be heavenly.",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/a43173d6d1ab5cdb109d403a4456c0f2/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "some-rap-songs",
-      "artist": "Earl Sweatshirt",
-      "title": "Some Rap Songs",
-      "year": 2018,
-      "country": "us",
-      "blurb": "Twenty-five minutes of chopped soul loops and mumbled revelation — the record that redrew the map for underground rap.",
-      "startHere": true,
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/c4c207293020a9bf35c9bf25236a9fce/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "dr-octagonecologyst",
-      "artist": "Dr. Octagon",
-      "title": "Dr. Octagonecologyst",
-      "year": 1996,
-      "country": "us",
-      "blurb": "One of Kool Keith's many aliases: Dr. Octagon's mischievous humour and wacky beats juxtaposed with surgical precision.",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/9fdb3ed2e925d2654117a8db984d095d/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "brass",
-      "artist": "Moor Mother & Billy Woods",
-      "title": "Brass",
-      "year": 2020,
-      "country": "us",
-      "blurb": "A grimey, slimey, dirty, pungent album that sounds exactly like the cover. Woods is top 5 rappers alive rn, don't @ me.",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/brass/1761289482",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/e8/3d/d2e83d6a-f82a-4775-cfb5-9e9965194f76/5063549441692_cover.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "hiding-places",
-      "artist": "Billy Woods & Kenny Segal",
-      "title": "Hiding Places",
-      "year": 2019,
-      "country": "us",
-      "blurb": "Woods' off-kilter flow compliments Segal's production perfectly. A 10/10 album in my book.",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/hiding-places/1761289521",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/e1/e2/e5e1e2da-5d8c-a59c-dff8-503a1426d4b0/5063549441593_cover.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "deltron-3030",
-      "artist": "Deltron 3030",
-      "title": "Deltron 3030",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Sounds from a dystopian world in the year 3030: a geeky sci-fi concept with cryptic lyrics that sticks the landing thanks to the trio's symbiosis. A front-to-back futuristic gem.",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/deltron-3030/288544306",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/c5/55/fec5554c-68db-f9fb-3092-f903f4d0ed86/mzi.ehjoardc.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "3rd-eye-vision",
-      "artist": "Hieroglyphics",
-      "title": "3rd Eye Vision",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Monolithic collaboration of Del the Funky Homosapien & legends Souls of Mischief.",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/c67d6bca46a0d012265cb763cf5bc27d/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "beauty-and-the-beat",
-      "artist": "Edan",
-      "title": "Beauty and the Beat",
-      "year": 2005,
-      "country": "us",
-      "blurb": "A mix of old-school hip-hop and 60s psychedelic rock. No other album on this chart sounds quite like it — an auditory acid trip.",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/beauty-and-the-beat/125302141",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/61/31/9e/61319ec8-c260-21bf-2930-948db61eb03f/dj.cdgkmqzf.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "perfect-hair",
-      "artist": "Busdriver",
-      "title": "Perfect Hair",
-      "year": 2014,
-      "country": "us",
-      "blurb": "Weird and glitchy Kenny Segal-produced beats over which Busdriver unloads his philosophical blabber.",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/perfect-hair-bonus-track-version/889170746",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/cb/45/f2/cb45f232-76cb-108d-5560-abb423f8187d/5021392924298.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "labor-days",
-      "artist": "Aesop Rock",
-      "title": "Labor Days",
-      "year": 2001,
-      "country": "us",
-      "blurb": "This man is a human dictionary. His lyricism — which some consider overkill — will forever be Aesop Rock's trademark.",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/4d32f5e5e0672bd393da910b7b27a650/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "celestial-clockwork",
-      "artist": "Illogic",
-      "title": "Celestial Clockwork",
-      "year": 2004,
-      "country": "us",
-      "blurb": "A sombre concept album about time and destiny over uncanny and experimental beats.",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/celestial-clockwork/1463669226",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6f/53/9b/6f539b24-819d-3fd6-6dea-641f0e52dd15/193428875623.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "so-it-goes",
-      "artist": "Ratking",
-      "title": "So It Goes",
-      "year": 2014,
-      "country": "us",
-      "blurb": "Wiki's group before going solo — some great odes to the lively and rowdy city of New York.",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/f6663488e48e7b10de8edef1217cfc4f/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "so-the-flies-dont-come",
-      "artist": "Milo",
-      "title": "So the Flies Don't Come",
-      "year": 2015,
-      "country": "us",
-      "blurb": "R.A.P. Ferreira's old MC name, before rocking the acronym of his real name. Introspective conscious raps from the Hellfyre Club orbit.",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/9e78ae62a503c047d01f3ce68a7f5b68/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "brick-body-kids",
-      "artist": "Open Mike Eagle",
-      "title": "Brick Body Kids Still Daydream",
-      "year": 2017,
-      "country": "us",
-      "blurb": "Fuzzy guitar with beautiful melodies and atmosphere — a requiem for the demolished Robert Taylor Homes, jazzy, warm and mellow.",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/78fcc15f1ef05cbf1ba212363d03eb39/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "guns",
-      "artist": "Quelle Chris",
-      "title": "Guns",
-      "year": 2019,
-      "country": "us",
-      "blurb": "Another Mello Music Group artist: the deep voice of Quelle Chris over grimey jazz beats, on themes centred on gun control in America.",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/54ebd5dfdc41c18757e901d6eb5e3245/1000x1000-000000-80-0-0.jpg"
-    }
-  ]
+  {
+   "id": "some-rap-songs",
+   "artist": "Earl Sweatshirt",
+   "title": "Some Rap Songs",
+   "year": 2018,
+   "country": "us",
+   "blurb": "Twenty-five minutes of chopped soul loops and mumbled revelation — the record that redrew the map for underground rap.",
+   "startHere": true,
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/c4c207293020a9bf35c9bf25236a9fce/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "dr-octagonecologyst",
+   "artist": "Dr. Octagon",
+   "title": "Dr. Octagonecologyst",
+   "year": 1996,
+   "country": "us",
+   "blurb": "One of Kool Keith's many aliases: Dr. Octagon's mischievous humour and wacky beats juxtaposed with surgical precision.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/9fdb3ed2e925d2654117a8db984d095d/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "brass",
+   "artist": "Moor Mother & Billy Woods",
+   "title": "Brass",
+   "year": 2020,
+   "country": "us",
+   "blurb": "A grimey, slimey, dirty, pungent album that sounds exactly like the cover. Woods is top 5 rappers alive rn, don't @ me.",
+   "appleMusicUrl": "https://music.apple.com/us/album/brass/1761289482",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/e8/3d/d2e83d6a-f82a-4775-cfb5-9e9965194f76/5063549441692_cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "hiding-places",
+   "artist": "Billy Woods & Kenny Segal",
+   "title": "Hiding Places",
+   "year": 2019,
+   "country": "us",
+   "blurb": "Woods' off-kilter flow compliments Segal's production perfectly. A 10/10 album in my book.",
+   "appleMusicUrl": "https://music.apple.com/us/album/hiding-places/1761289521",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/e1/e2/e5e1e2da-5d8c-a59c-dff8-503a1426d4b0/5063549441593_cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "deltron-3030",
+   "artist": "Deltron 3030",
+   "title": "Deltron 3030",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Sounds from a dystopian world in the year 3030: a geeky sci-fi concept with cryptic lyrics that sticks the landing thanks to the trio's symbiosis. A front-to-back futuristic gem.",
+   "appleMusicUrl": "https://music.apple.com/us/album/deltron-3030/288544306",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/c5/55/fec5554c-68db-f9fb-3092-f903f4d0ed86/mzi.ehjoardc.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "3rd-eye-vision",
+   "artist": "Hieroglyphics",
+   "title": "3rd Eye Vision",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Monolithic collaboration of Del the Funky Homosapien & legends Souls of Mischief.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/c67d6bca46a0d012265cb763cf5bc27d/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "beauty-and-the-beat",
+   "artist": "Edan",
+   "title": "Beauty and the Beat",
+   "year": 2005,
+   "country": "us",
+   "blurb": "A mix of old-school hip-hop and 60s psychedelic rock. No other album on this chart sounds quite like it — an auditory acid trip.",
+   "appleMusicUrl": "https://music.apple.com/us/album/beauty-and-the-beat/125302141",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/61/31/9e/61319ec8-c260-21bf-2930-948db61eb03f/dj.cdgkmqzf.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "perfect-hair",
+   "artist": "Busdriver",
+   "title": "Perfect Hair",
+   "year": 2014,
+   "country": "us",
+   "blurb": "Weird and glitchy Kenny Segal-produced beats over which Busdriver unloads his philosophical blabber.",
+   "appleMusicUrl": "https://music.apple.com/us/album/perfect-hair-bonus-track-version/889170746",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/cb/45/f2/cb45f232-76cb-108d-5560-abb423f8187d/5021392924298.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "labor-days",
+   "artist": "Aesop Rock",
+   "title": "Labor Days",
+   "year": 2001,
+   "country": "us",
+   "blurb": "This man is a human dictionary. His lyricism — which some consider overkill — will forever be Aesop Rock's trademark.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/4d32f5e5e0672bd393da910b7b27a650/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "celestial-clockwork",
+   "artist": "Illogic",
+   "title": "Celestial Clockwork",
+   "year": 2004,
+   "country": "us",
+   "blurb": "A sombre concept album about time and destiny over uncanny and experimental beats.",
+   "appleMusicUrl": "https://music.apple.com/us/album/celestial-clockwork/1463669226",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6f/53/9b/6f539b24-819d-3fd6-6dea-641f0e52dd15/193428875623.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "so-it-goes",
+   "artist": "Ratking",
+   "title": "So It Goes",
+   "year": 2014,
+   "country": "us",
+   "blurb": "Wiki's group before going solo — some great odes to the lively and rowdy city of New York.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/f6663488e48e7b10de8edef1217cfc4f/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "so-the-flies-dont-come",
+   "artist": "Milo",
+   "title": "So the Flies Don't Come",
+   "year": 2015,
+   "country": "us",
+   "blurb": "R.A.P. Ferreira's old MC name, before rocking the acronym of his real name. Introspective conscious raps from the Hellfyre Club orbit.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/9e78ae62a503c047d01f3ce68a7f5b68/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "brick-body-kids",
+   "artist": "Open Mike Eagle",
+   "title": "Brick Body Kids Still Daydream",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Fuzzy guitar with beautiful melodies and atmosphere — a requiem for the demolished Robert Taylor Homes, jazzy, warm and mellow.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/78fcc15f1ef05cbf1ba212363d03eb39/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "guns",
+   "artist": "Quelle Chris",
+   "title": "Guns",
+   "year": 2019,
+   "country": "us",
+   "blurb": "Another Mello Music Group artist: the deep voice of Quelle Chris over grimey jazz beats, on themes centred on gun control in America.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/54ebd5dfdc41c18757e901d6eb5e3245/1000x1000-000000-80-0-0.jpg"
+  }
+ ]
 }

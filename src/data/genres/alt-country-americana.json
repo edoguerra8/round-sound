@@ -1,293 +1,213 @@
 {
-  "id": "alt-country-americana",
-  "title": "Alt-Country & Americana",
-  "family": "folk",
-  "palette": {
-    "bg": "#fef9e7",
-    "accent": "#f39c12",
-    "fg": "#1a1a1a"
+ "id": "alt-country-americana",
+ "title": "Alt-Country & Americana",
+ "family": "folk",
+ "palette": {
+  "bg": "#fef9e7",
+  "accent": "#f39c12",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Alt-Country & Americana: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Uncle Tupelo",
+   "title": "No Depression",
+   "year": 1990,
+   "country": "xx",
+   "blurb": "Punk e Carter Family: il disco che dà il nome al movimento",
+   "startHere": true,
+   "id": "uncle-tupelo-no-depression",
+   "artworkUrl": "https://i.discogs.com/S5-YLnxP2XmUiF3XSldv861Rmj4NflaOzzAHsLsXqmE/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTMy/MTYtMTQwMTMyMDM3/OS0zNzYyLmpwZWc.jpeg"
   },
-  "intro": "Alt-Country & Americana: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Uncle Tupelo",
-      "title": "No Depression",
-      "year": 1990,
-      "country": "xx",
-      "blurb": "Punk e Carter Family: il disco che dà il nome al movimento",
-      "startHere": true,
-      "id": "uncle-tupelo-no-depression",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/S5-YLnxP2XmUiF3XSldv861Rmj4NflaOzzAHsLsXqmE/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTMy/MTYtMTQwMTMyMDM3/OS0zNzYyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lucinda Williams",
-      "title": "Car Wheels on a Gravel Road",
-      "year": 1998,
-      "country": "xx",
-      "blurb": "Il vertice assoluto dell'Americana: Sud, polvere e dettagli perfetti",
-      "startHere": true,
-      "id": "lucinda-williams-car-wheels-on-a-gravel-road",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/g1koQRW-GkKCyjiGXS-B7yshkdm9H6quRdZZ7s_e5mU/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTAz/MTgtMTQ4NTM1Mjk1/OC05OTYxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Gillian Welch",
-      "title": "Time (The Revelator)",
-      "year": 2001,
-      "country": "xx",
-      "blurb": "Old-time spettrale e modernissimo: due voci, due chitarre, un capolavoro",
-      "startHere": true,
-      "id": "gillian-welch-time-the-revelator",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/tsS6wG7IYX-OZj72sIFdyTPP5m3Zre96k-Q6DKAj__M/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjQ1/MTAtMTU2Njc0NzUx/MS03ODYzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Son Volt",
-      "title": "Trace",
-      "year": 1995,
-      "country": "xx",
-      "blurb": "Farrar da solo: il suono classico dell'alt-country anni '90",
-      "startHere": true,
-      "id": "son-volt-trace",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/XyNgIpIj_wwlLMXC_5w5Knc5lmR7O_e909XJ084c3i8/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDEw/My0xNTI3MDk4NTcw/LTk1MzMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Ryan Adams",
-      "title": "Heartbreaker",
-      "year": 2000,
-      "country": "xx",
-      "blurb": "Il debutto solista che porta l'alt-country nel nuovo secolo",
-      "startHere": true,
-      "id": "ryan-adams-heartbreaker",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/jI3gAEIaswogA7Cm9-5vH-gVV-A1G94M1WyxqHgBRR4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDAw/NTYtMTUzODk0ODcy/MS05NTY1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jason Isbell",
-      "title": "Southeastern",
-      "year": 2013,
-      "country": "xx",
-      "blurb": "Sobrietà e scrittura chirurgica: il songwriter Americana del decennio",
-      "startHere": true,
-      "id": "jason-isbell-southeastern",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/KTmsyBOTbaqin6LP8RTJ385A2wYsycETmfU_gL7G4zg/rs:fit/g:sm/q:90/h:319/w:319/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNjQx/NTAtMTQ0MjAxNzU5/Mi0zNTk2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Uncle Tupelo",
-      "title": "Anodyne",
-      "year": 1993,
-      "country": "xx",
-      "blurb": "L'ultimo Uncle Tupelo: da qui nascono Wilco e Son Volt",
-      "startHere": false,
-      "id": "uncle-tupelo-anodyne",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/0espyCOBNfvE4acG_cka5F68qufz-Q_4Kxleur19mdE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjYw/NDU0LTE1NzkzMjgx/NjAtMjk3MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Whiskeytown",
-      "title": "Strangers Almanac",
-      "year": 1997,
-      "country": "xx",
-      "blurb": "Il giovane Ryan Adams tra Gram Parsons e i Replacements",
-      "startHere": false,
-      "id": "whiskeytown-strangers-almanac",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/U5fwGkK7qUXFgqeRlGL9Cfqlhl2-3MntKrgrrAGUP8o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTUw/NjgtMTQ5NDcyMDgx/Ny0xMjU3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Flying Burrito Brothers",
-      "title": "The Gilded Palace of Sin",
-      "year": 1969,
-      "country": "xx",
-      "blurb": "Il progetto di Parsons dopo i Byrds: la bibbia del country-rock deviato",
-      "startHere": false,
-      "id": "the-flying-burrito-brothers-the-gilded-palace-of-sin",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/777s16jc4mGjesoe2XR2CP87gJ5ACY3d4kqgp_xGgzU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTgz/MjI1LTE3NzE3OTA3/OTctNjEwNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Emmylou Harris",
-      "title": "Wrecking Ball",
-      "year": 1995,
-      "country": "xx",
-      "blurb": "Con Lanois: l'Americana atmosferica che riapre la carriera di Emmylou",
-      "startHere": false,
-      "id": "emmylou-harris-wrecking-ball",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/X-NbIqbzAYKN4LUvvB1z0E4hSh2dg8_YqgyLeKCy9TQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcy/NzUzLTE3NDI5MDM0/MzYtMjQxNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Uncle Tupelo",
-      "title": "March 16-20 1992",
-      "year": 1992,
-      "country": "xx",
-      "blurb": "Il capitolo acustico: folk di protesta e Appalachi via Peter Buck",
-      "startHere": false,
-      "id": "uncle-tupelo-march-16-20-1992",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Gpg25pKHusQOquSickjukx4iM8Vawcq64tYfB6AJ640/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTMy/MjEtMTYzMjA2MTU0/My0zODY0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Wilco",
-      "title": "Being There",
-      "year": 1996,
-      "country": "xx",
-      "blurb": "Il doppio che allarga l'alt-country verso il rock classico",
-      "startHere": false,
-      "id": "wilco-being-there",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/-QwnZ5RiJsyzjWarJKsPRvwe1ioiV1h7o8B9I8cg3ek/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjg0/NzAtMTI5Njc2MTk4/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Lucinda Williams",
-      "title": "Lucinda Williams",
-      "year": 1988,
-      "country": "xx",
-      "blurb": "Il songbook Rough Trade poi saccheggiato da mezza Nashville",
-      "startHere": false,
-      "id": "lucinda-williams-lucinda-williams",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/eSBqV3d3uj26eqL12aeWlYjytAHfhG3j5_MDDSlQ3Ww/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODc3/NzctMTQ5MTAzNzYz/Ni00NDU4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Johnny Cash",
-      "title": "American Recordings",
-      "year": 1994,
-      "country": "xx",
-      "blurb": "Rubin spoglia Cash: la rinascita che inaugura l'Americana matura",
-      "startHere": false,
-      "id": "johnny-cash-american-recordings",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/E8nAdmZJkeM9KNn8gLDG-SHXRptwxqvHVz1TSDSw3p4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTY4/MTItMTM5NTQxNTU5/MS04ODkyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Jayhawks",
-      "title": "Tomorrow the Green Grass",
-      "year": 1995,
-      "country": "xx",
-      "blurb": "Armonie Louris-Olson: il lato melodico e luminoso dell'alt-country",
-      "startHere": false,
-      "id": "the-jayhawks-tomorrow-the-green-grass",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/cBehAPOSya8UskBW3wUtK_6j-Y82HJspv2x8QT3_eVg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxODAz/MDktMTQxMzA3MjEz/Mi01NTA4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Drive-By Truckers",
-      "title": "Decoration Day",
-      "year": 2003,
-      "country": "xx",
-      "blurb": "Rock sudista letterario con il giovane Isbell in formazione",
-      "startHere": false,
-      "id": "drive-by-truckers-decoration-day",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/MtgUMS4mOzA7rRIivJ9WIO2PaxlUnRKjmrTBFqGtj-Y/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjMy/NTEtMTQyOTcxNzQ1/My0yNDY5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Old 97's",
-      "title": "Too Far to Care",
-      "year": 1997,
-      "country": "xx",
-      "blurb": "Il lato punk e veloce dell'alt-country texano",
-      "startHere": false,
-      "id": "old-97-s-too-far-to-care",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/gZbT-S1B0dgR5QwuFODA0_HWb1ZcDcKttsTs-SR6XsM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMTgy/Ny0xNTUzNTQzMjcx/LTc0MjguanBlZw.jpeg"
-    },
-    {
-      "artist": "Neko Case",
-      "title": "Fox Confessor Brings the Flood",
-      "year": 2006,
-      "country": "xx",
-      "blurb": "Voce enorme e noir rurale: l'Americana come racconto gotico",
-      "startHere": false,
-      "id": "neko-case-fox-confessor-brings-the-flood",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/LwFUvxB0KXgrDXcFAJ_1j72MpFpO1bhSH827z3wvF_I/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDE1/NzQ5LTE1Mjk1MDc0/NTItMTQ4NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tyler Childers",
-      "title": "Purgatory",
-      "year": 2017,
-      "country": "xx",
-      "blurb": "Appalachi autentici e produzione di Sturgill: nuova linfa al genere",
-      "startHere": false,
-      "id": "tyler-childers-purgatory",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/XURHs58w3hUElIdz3MXnSj-jpcYKETR8Pjf6qBFZQnc/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjU5/MjU0LTE1MDE4NjM5/NDUtMTY5OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Waxahatchee",
-      "title": "Saint Cloud",
-      "year": 2020,
-      "country": "xx",
-      "blurb": "L'indie incontra l'Americana: chiarezza e sobrietà post-dipendenza",
-      "startHere": false,
-      "id": "waxahatchee-saint-cloud",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/bbpB7lgz_rfgcZQWoXRZcxDBLyCc7xJi8aQhcG0v4ws/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDAw/MzExLTE2Mjk5ODU0/NDQtNjgzNC5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Lucinda Williams",
+   "title": "Car Wheels on a Gravel Road",
+   "year": 1998,
+   "country": "xx",
+   "blurb": "Il vertice assoluto dell'Americana: Sud, polvere e dettagli perfetti",
+   "startHere": true,
+   "id": "lucinda-williams-car-wheels-on-a-gravel-road",
+   "artworkUrl": "https://i.discogs.com/g1koQRW-GkKCyjiGXS-B7yshkdm9H6quRdZZ7s_e5mU/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTAz/MTgtMTQ4NTM1Mjk1/OC05OTYxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Gillian Welch",
+   "title": "Time (The Revelator)",
+   "year": 2001,
+   "country": "xx",
+   "blurb": "Old-time spettrale e modernissimo: due voci, due chitarre, un capolavoro",
+   "startHere": true,
+   "id": "gillian-welch-time-the-revelator",
+   "artworkUrl": "https://i.discogs.com/tsS6wG7IYX-OZj72sIFdyTPP5m3Zre96k-Q6DKAj__M/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjQ1/MTAtMTU2Njc0NzUx/MS03ODYzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Son Volt",
+   "title": "Trace",
+   "year": 1995,
+   "country": "xx",
+   "blurb": "Farrar da solo: il suono classico dell'alt-country anni '90",
+   "startHere": true,
+   "id": "son-volt-trace",
+   "artworkUrl": "https://i.discogs.com/XyNgIpIj_wwlLMXC_5w5Knc5lmR7O_e909XJ084c3i8/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDEw/My0xNTI3MDk4NTcw/LTk1MzMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Ryan Adams",
+   "title": "Heartbreaker",
+   "year": 2000,
+   "country": "xx",
+   "blurb": "Il debutto solista che porta l'alt-country nel nuovo secolo",
+   "startHere": true,
+   "id": "ryan-adams-heartbreaker",
+   "artworkUrl": "https://i.discogs.com/jI3gAEIaswogA7Cm9-5vH-gVV-A1G94M1WyxqHgBRR4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDAw/NTYtMTUzODk0ODcy/MS05NTY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jason Isbell",
+   "title": "Southeastern",
+   "year": 2013,
+   "country": "xx",
+   "blurb": "Sobrietà e scrittura chirurgica: il songwriter Americana del decennio",
+   "startHere": true,
+   "id": "jason-isbell-southeastern",
+   "artworkUrl": "https://i.discogs.com/KTmsyBOTbaqin6LP8RTJ385A2wYsycETmfU_gL7G4zg/rs:fit/g:sm/q:90/h:319/w:319/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNjQx/NTAtMTQ0MjAxNzU5/Mi0zNTk2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Uncle Tupelo",
+   "title": "Anodyne",
+   "year": 1993,
+   "country": "xx",
+   "blurb": "L'ultimo Uncle Tupelo: da qui nascono Wilco e Son Volt",
+   "startHere": false,
+   "id": "uncle-tupelo-anodyne",
+   "artworkUrl": "https://i.discogs.com/0espyCOBNfvE4acG_cka5F68qufz-Q_4Kxleur19mdE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjYw/NDU0LTE1NzkzMjgx/NjAtMjk3MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Whiskeytown",
+   "title": "Strangers Almanac",
+   "year": 1997,
+   "country": "xx",
+   "blurb": "Il giovane Ryan Adams tra Gram Parsons e i Replacements",
+   "startHere": false,
+   "id": "whiskeytown-strangers-almanac",
+   "artworkUrl": "https://i.discogs.com/U5fwGkK7qUXFgqeRlGL9Cfqlhl2-3MntKrgrrAGUP8o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTUw/NjgtMTQ5NDcyMDgx/Ny0xMjU3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Flying Burrito Brothers",
+   "title": "The Gilded Palace of Sin",
+   "year": 1969,
+   "country": "xx",
+   "blurb": "Il progetto di Parsons dopo i Byrds: la bibbia del country-rock deviato",
+   "startHere": false,
+   "id": "the-flying-burrito-brothers-the-gilded-palace-of-sin",
+   "artworkUrl": "https://i.discogs.com/777s16jc4mGjesoe2XR2CP87gJ5ACY3d4kqgp_xGgzU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTgz/MjI1LTE3NzE3OTA3/OTctNjEwNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Emmylou Harris",
+   "title": "Wrecking Ball",
+   "year": 1995,
+   "country": "xx",
+   "blurb": "Con Lanois: l'Americana atmosferica che riapre la carriera di Emmylou",
+   "startHere": false,
+   "id": "emmylou-harris-wrecking-ball",
+   "artworkUrl": "https://i.discogs.com/X-NbIqbzAYKN4LUvvB1z0E4hSh2dg8_YqgyLeKCy9TQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcy/NzUzLTE3NDI5MDM0/MzYtMjQxNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Uncle Tupelo",
+   "title": "March 16-20 1992",
+   "year": 1992,
+   "country": "xx",
+   "blurb": "Il capitolo acustico: folk di protesta e Appalachi via Peter Buck",
+   "startHere": false,
+   "id": "uncle-tupelo-march-16-20-1992",
+   "artworkUrl": "https://i.discogs.com/Gpg25pKHusQOquSickjukx4iM8Vawcq64tYfB6AJ640/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTMy/MjEtMTYzMjA2MTU0/My0zODY0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Wilco",
+   "title": "Being There",
+   "year": 1996,
+   "country": "xx",
+   "blurb": "Il doppio che allarga l'alt-country verso il rock classico",
+   "startHere": false,
+   "id": "wilco-being-there",
+   "artworkUrl": "https://i.discogs.com/-QwnZ5RiJsyzjWarJKsPRvwe1ioiV1h7o8B9I8cg3ek/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjg0/NzAtMTI5Njc2MTk4/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Lucinda Williams",
+   "title": "Lucinda Williams",
+   "year": 1988,
+   "country": "xx",
+   "blurb": "Il songbook Rough Trade poi saccheggiato da mezza Nashville",
+   "startHere": false,
+   "id": "lucinda-williams-lucinda-williams",
+   "artworkUrl": "https://i.discogs.com/eSBqV3d3uj26eqL12aeWlYjytAHfhG3j5_MDDSlQ3Ww/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODc3/NzctMTQ5MTAzNzYz/Ni00NDU4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Johnny Cash",
+   "title": "American Recordings",
+   "year": 1994,
+   "country": "xx",
+   "blurb": "Rubin spoglia Cash: la rinascita che inaugura l'Americana matura",
+   "startHere": false,
+   "id": "johnny-cash-american-recordings",
+   "artworkUrl": "https://i.discogs.com/E8nAdmZJkeM9KNn8gLDG-SHXRptwxqvHVz1TSDSw3p4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTY4/MTItMTM5NTQxNTU5/MS04ODkyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Jayhawks",
+   "title": "Tomorrow the Green Grass",
+   "year": 1995,
+   "country": "xx",
+   "blurb": "Armonie Louris-Olson: il lato melodico e luminoso dell'alt-country",
+   "startHere": false,
+   "id": "the-jayhawks-tomorrow-the-green-grass",
+   "artworkUrl": "https://i.discogs.com/cBehAPOSya8UskBW3wUtK_6j-Y82HJspv2x8QT3_eVg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxODAz/MDktMTQxMzA3MjEz/Mi01NTA4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Drive-By Truckers",
+   "title": "Decoration Day",
+   "year": 2003,
+   "country": "xx",
+   "blurb": "Rock sudista letterario con il giovane Isbell in formazione",
+   "startHere": false,
+   "id": "drive-by-truckers-decoration-day",
+   "artworkUrl": "https://i.discogs.com/MtgUMS4mOzA7rRIivJ9WIO2PaxlUnRKjmrTBFqGtj-Y/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjMy/NTEtMTQyOTcxNzQ1/My0yNDY5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Old 97's",
+   "title": "Too Far to Care",
+   "year": 1997,
+   "country": "xx",
+   "blurb": "Il lato punk e veloce dell'alt-country texano",
+   "startHere": false,
+   "id": "old-97-s-too-far-to-care",
+   "artworkUrl": "https://i.discogs.com/gZbT-S1B0dgR5QwuFODA0_HWb1ZcDcKttsTs-SR6XsM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMTgy/Ny0xNTUzNTQzMjcx/LTc0MjguanBlZw.jpeg"
+  },
+  {
+   "artist": "Neko Case",
+   "title": "Fox Confessor Brings the Flood",
+   "year": 2006,
+   "country": "xx",
+   "blurb": "Voce enorme e noir rurale: l'Americana come racconto gotico",
+   "startHere": false,
+   "id": "neko-case-fox-confessor-brings-the-flood",
+   "artworkUrl": "https://i.discogs.com/LwFUvxB0KXgrDXcFAJ_1j72MpFpO1bhSH827z3wvF_I/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDE1/NzQ5LTE1Mjk1MDc0/NTItMTQ4NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tyler Childers",
+   "title": "Purgatory",
+   "year": 2017,
+   "country": "xx",
+   "blurb": "Appalachi autentici e produzione di Sturgill: nuova linfa al genere",
+   "startHere": false,
+   "id": "tyler-childers-purgatory",
+   "artworkUrl": "https://i.discogs.com/XURHs58w3hUElIdz3MXnSj-jpcYKETR8Pjf6qBFZQnc/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjU5/MjU0LTE1MDE4NjM5/NDUtMTY5OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Waxahatchee",
+   "title": "Saint Cloud",
+   "year": 2020,
+   "country": "xx",
+   "blurb": "L'indie incontra l'Americana: chiarezza e sobrietà post-dipendenza",
+   "startHere": false,
+   "id": "waxahatchee-saint-cloud",
+   "artworkUrl": "https://i.discogs.com/bbpB7lgz_rfgcZQWoXRZcxDBLyCc7xJi8aQhcG0v4ws/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDAw/MzExLTE2Mjk5ODU0/NDQtNjgzNC5qcGVn.jpeg"
+  }
+ ]
 }

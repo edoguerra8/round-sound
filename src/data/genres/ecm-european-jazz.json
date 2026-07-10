@@ -1,0 +1,221 @@
+{
+ "id": "ecm-european-jazz",
+ "title": "ECM & European Jazz",
+ "family": "jazz",
+ "palette": {
+  "bg": "#fdf2e9",
+  "accent": "#d35400",
+  "fg": "#1a1a1a"
+ },
+ "intro": "ECM & Jazz europeo: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Keith Jarrett",
+   "title": "The Köln Concert",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Il piano solo più venduto di sempre: improvvisazione totale come canto",
+   "startHere": true,
+   "id": "keith-jarrett-the-koln-concert",
+   "artworkUrl": "https://i.discogs.com/OTlKHUBv0-DJA2sljMLGnnwWDdZFJn6WkpFneAGxCvg/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzU5/NzgtMTUwNTQxOTIw/MC03ODk1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Keith Jarrett",
+   "title": "Belonging",
+   "year": 1974,
+   "country": "us",
+   "blurb": "Il quartetto europeo con Garbarek: gospel nordico, scrittura ai massimi",
+   "startHere": true,
+   "id": "keith-jarrett-belonging"
+  },
+  {
+   "artist": "Krzysztof Komeda",
+   "title": "Astigmatic",
+   "year": 1966,
+   "country": "pl",
+   "blurb": "Il vertice del jazz polacco: lirismo slavo e libertà, con Stańko ventenne",
+   "startHere": true,
+   "id": "krzysztof-komeda-astigmatic",
+   "artworkUrl": "https://i.discogs.com/XAH7ae2vdOOqAOeEMyBCaZuyl5gm-6xd_iSTYp_Aq-A/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTUz/OTctMTY0NzgxODUw/Mi0xNDY4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jan Johansson",
+   "title": "Jazz på svenska",
+   "year": 1964,
+   "country": "se",
+   "blurb": "Folk svedese per piano e basso: quiete assoluta, disco jazz più venduto in Svezia",
+   "startHere": true,
+   "id": "jan-johansson-jazz-pa-svenska",
+   "artworkUrl": "https://i.discogs.com/S8FM4k95r7nliPg3VzV6owSlU71QWh_4NMu1mh-ul7o/rs:fit/g:sm/q:90/h:569/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDQy/NjItMTU5MTE4OTA4/NS04MjQyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kenny Wheeler",
+   "title": "Gnu High",
+   "year": 1976,
+   "country": "ca",
+   "blurb": "Il flicorno malinconico con Jarrett sideman: scrittura obliqua, tono unico",
+   "startHere": false,
+   "id": "kenny-wheeler-gnu-high",
+   "artworkUrl": "https://i.discogs.com/zhbMt7zTkl_XxNa96MtFdALfP8VNQLO9NWx8vl3YXm4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTUy/NC0xMjk4OTAxMTU2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dave Holland",
+   "title": "Conference of the Birds",
+   "year": 1973,
+   "country": "gb",
+   "blurb": "Con Braxton e Rivers: l'avanguardia in forma da camera, classico ECM",
+   "startHere": false,
+   "id": "dave-holland-conference-of-the-birds",
+   "artworkUrl": "https://i.discogs.com/o0zBDqI6Zyz4T1fmnHfSjOKYjPoiJHvE43CHKCZIrvA/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDE5/NjEtMTI3NDczMzg3/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Gary Burton & Chick Corea",
+   "title": "Crystal Silence",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Vibrafono e pianoforte in duo: il suono cristallino ECM fatto manifesto",
+   "startHere": false,
+   "id": "gary-burton-chick-corea-crystal-silence",
+   "artworkUrl": "https://i.discogs.com/0MmsIxNo33R5NE630Re8L4pT6aANdkA4AKyRxVzr91U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDY0/OS0xNDY0ODYzMTEy/LTEyNjYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Jan Garbarek & The Hilliard Ensemble",
+   "title": "Officium",
+   "year": 1994,
+   "country": "no",
+   "blurb": "Sax sopra polifonia sacra: il crossover ECM che riempì le cattedrali",
+   "startHere": false,
+   "id": "jan-garbarek-the-hilliard-ensemble-officium",
+   "artworkUrl": "https://i.discogs.com/9HbJfXRfEej-86U8idNt-ttA_50jtvkOGlDRLoKD4KA/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTcw/ODgtMTM1NTA4NDcy/NC0zMzI4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Keith Jarrett",
+   "title": "Facing You",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Il primo piano solo in studio: il seme di tutti i concerti a venire",
+   "startHere": false,
+   "id": "keith-jarrett-facing-you",
+   "artworkUrl": "https://i.discogs.com/X3jPjBl0bTA0Me3edLCUO_DX9rYvBa5fLHJdek-zoic/rs:fit/g:sm/q:90/h:592/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDUy/MDItMTYxNjI1NzA3/OC00MDkwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Eberhard Weber",
+   "title": "The Colours of Chloë",
+   "year": 1974,
+   "country": "de",
+   "blurb": "Il basso elettrico come violoncello: l'estetica ECM definita in un esordio",
+   "startHere": false,
+   "id": "eberhard-weber-the-colours-of-chloe",
+   "artworkUrl": "https://i.discogs.com/D2guH5oHFLT_-9qZ1hFt2s1pkvZLBt-THSHexchR5rw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTkw/NTItMTU4NjA5NzM5/OC04OTk3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Terje Rypdal",
+   "title": "Odyssey",
+   "year": 1975,
+   "country": "no",
+   "blurb": "Chitarra tra fiordi e Mahler: ambient-jazz prima che esistesse la parola",
+   "startHere": false,
+   "id": "terje-rypdal-odyssey",
+   "artworkUrl": "https://i.discogs.com/fI-z2og2bUenbFoFETcSGWX-cb4phNaAMItI7uis3Aw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTQy/NC0xNjQyOTM4ODgy/LTM4ODAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Esbjörn Svensson Trio",
+   "title": "From Gagarin's Point of View",
+   "year": 1999,
+   "country": "se",
+   "blurb": "Il trio che portò il pubblico rock al jazz: melodia pop, dinamiche da band",
+   "startHere": false,
+   "id": "esbjorn-svensson-trio-from-gagarin-s-point-of-view",
+   "artworkUrl": "https://i.discogs.com/z1iS4DOaV22ERE7i_GQJF55L1kQYhoPQZbEy9e2Dnf4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Njk3/MjAtMTM5NDU2MjQy/Ny0yNTU5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Paul Bley",
+   "title": "Open, to Love",
+   "year": 1973,
+   "country": "ca",
+   "blurb": "Piano solo di spazi e attese: l'anti-Jarrett, influenza carsica enorme",
+   "startHere": false,
+   "id": "paul-bley-open-to-love",
+   "artworkUrl": "https://i.discogs.com/8NiTZbD50WM_7N5MYLxBXvS1mesFQkWkckIjy6xWzS4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDky/Ni0xMzkxOTQzODA0/LTM4MjEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Enrico Rava",
+   "title": "The Pilgrim and the Stars",
+   "year": 1975,
+   "country": "it",
+   "blurb": "La tromba italiana su ECM: lirismo cinematografico, debutto internazionale",
+   "startHere": false,
+   "id": "enrico-rava-the-pilgrim-and-the-stars",
+   "artworkUrl": "https://i.discogs.com/d0OUQnrCdn4qgFU74XIvMe-F7h8s0EFJVMqoBbCH7PA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Mzg4/Mi0xNTQyNzM4Mzcz/LTcwODcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Pat Metheny",
+   "title": "Bright Size Life",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Esordio a 21 anni con Jaco: il vocabolario della chitarra moderna in nuce",
+   "startHere": false,
+   "id": "pat-metheny-bright-size-life",
+   "artworkUrl": "https://i.discogs.com/GUSHiW2cR8SPDvKgPiMFEzKdwKpSSOd1crJNnuAxSBM/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDA1/NzAtMTYxMjEwNDQ3/MC00MDcyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ralph Towner",
+   "title": "Solstice",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Chitarra 12 corde con Garbarek: cameristica ECM al grado di purezza massimo",
+   "startHere": false,
+   "id": "ralph-towner-solstice",
+   "artworkUrl": "https://i.discogs.com/PY5CJ3sybAMFMu_HF42MccKRY4V8NAq1WkyNTMkdfmE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mjgx/My0xNTg4NTI3MzA0/LTgxNzAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Anouar Brahem",
+   "title": "Thimar",
+   "year": 1998,
+   "country": "tn",
+   "blurb": "Oud con Surman e Holland: il Mediterraneo dentro il catalogo ECM",
+   "startHere": false,
+   "id": "anouar-brahem-thimar",
+   "artworkUrl": "https://i.discogs.com/s9GZtvB94Ie4BP1HwSuCbRMnqe75VDOZQInZXUybpog/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3Nzgw/NS0xMjMzNTE0ODM2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tomasz Stańko",
+   "title": "Litania",
+   "year": 1997,
+   "country": "pl",
+   "blurb": "Il ritorno a Komeda: la tromba fragile di Stańko come memoria nazionale",
+   "startHere": false,
+   "id": "tomasz-stanko-litania"
+  },
+  {
+   "artist": "Keith Jarrett",
+   "title": "The Survivors' Suite",
+   "year": 1977,
+   "country": "us",
+   "blurb": "Il quartetto americano al culmine: suite epica, il lato selvaggio di Jarrett",
+   "startHere": false,
+   "id": "keith-jarrett-the-survivors-suite",
+   "artworkUrl": "https://i.discogs.com/JI0VbATVeKe6GanQv3GTA0JvzYZEgmNZLQNPU4DXfY8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDkw/NS0xNTg0NzkxNzUx/LTExMTguanBlZw.jpeg"
+  },
+  {
+   "artist": "John Surman",
+   "title": "Upon Reflection",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Sassofoni e synth in solitudine: il pastorale inglese secondo ECM",
+   "startHere": false,
+   "id": "john-surman-upon-reflection",
+   "artworkUrl": "https://i.discogs.com/8YqfEXw3lnB85yyjb1eIexRc87sFBxIYc0-f8ocxqRg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTIz/MC0xMjk3NjA3MzQ0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Stefano Bollani",
+   "title": "Stone in the Water",
+   "year": 2009,
+   "country": "it",
+   "blurb": "Il trio danese di Bollani su ECM: tocco e ironia al servizio della forma",
+   "startHere": false,
+   "id": "stefano-bollani-stone-in-the-water",
+   "artworkUrl": "https://i.discogs.com/-MmHrc6hw_9_nVbJ9kfSQnpsQ_c9tv_UHMf3N-mGeMQ/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTUz/MDUtMTM3OTk2Njkw/NS02NjcwLmpwZWc.jpeg"
+  }
+ ]
+}

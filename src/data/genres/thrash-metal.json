@@ -1,363 +1,263 @@
 {
-  "id": "thrash-metal",
-  "title": "Thrash Metal",
-  "family": "metal",
-  "palette": {
-    "bg": "#fef5e7",
-    "accent": "#d68910",
-    "fg": "#1a1a1a"
+ "id": "thrash-metal",
+ "title": "Thrash Metal",
+ "family": "metal",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Thrash Metal: 25 album essenziali.",
+ "albums": [
+  {
+   "artist": "Metallica",
+   "title": "Master of Puppets",
+   "year": 1986,
+   "country": "us",
+   "blurb": "Il vertice del thrash e forse del metal: architetture epiche senza vuoti",
+   "startHere": true,
+   "id": "metallica-master-of-puppets",
+   "artworkUrl": "https://i.discogs.com/h_1XLwnh5S564RNdmzAsiIevOwkCu_ZjF0f7xtv4lQM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMjUw/NDQtMTQwOTg3NDU1/Ni0zMzg2LmpwZWc.jpeg"
   },
-  "intro": "Thrash Metal: 25 album essenziali.",
-  "albums": [
-    {
-      "artist": "Metallica",
-      "title": "Master of Puppets",
-      "year": 1986,
-      "country": "us",
-      "blurb": "Il vertice del thrash e forse del metal: architetture epiche senza vuoti",
-      "startHere": true,
-      "id": "metallica-master-of-puppets",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/h_1XLwnh5S564RNdmzAsiIevOwkCu_ZjF0f7xtv4lQM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMjUw/NDQtMTQwOTg3NDU1/Ni0zMzg2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Slayer",
-      "title": "Reign in Blood",
-      "year": 1986,
-      "country": "us",
-      "blurb": "29 minuti di violenza perfetta: il limite di velocità del thrash, mai superato",
-      "startHere": true,
-      "id": "slayer-reign-in-blood",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FjkgTKNSOOSYU-kXGhg1OBfbK5gHz9YCl1jSSx9fOQg/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxODI2/MTQtMTM4NzYzMTQ1/Ni05MzY4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Megadeth",
-      "title": "Rust in Peace",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Precisione chirurgica e soli irraggiungibili: il thrash tecnico definitivo",
-      "startHere": true,
-      "id": "megadeth-rust-in-peace",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/oLVCOzDEt_KEkMq5M8SNOv72JJkj9Y1XQNcHhdebQVU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzk1/NDMtMTY0ODEzNTQ3/NS02NTgzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Metallica",
-      "title": "Ride the Lightning",
-      "year": 1984,
-      "country": "us",
-      "blurb": "Il salto compositivo: dinamica, melodia e rabbia in equilibrio perfetto",
-      "startHere": true,
-      "id": "metallica-ride-the-lightning",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/53Fq15MYe7-DQJ-zAfD1p8jvgZbcN0FScCRavxDsRL8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODU2/NDUtMTQ2MzU1MzE1/OS0zNTM3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Metallica",
-      "title": "...And Justice for All",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Thrash progressivo, secco e cerebrale, con One come manifesto",
-      "startHere": false,
-      "id": "metallica-and-justice-for-all",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/-G7kOMQ5xaYO0bhu6FnLr-SRjkP088PF9Fnbf3Skx4o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTE2/Mi0xNTMxNTE1NTc2/LTEwOTMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Slayer",
-      "title": "Hell Awaits",
-      "year": 1985,
-      "country": "us",
-      "blurb": "Atmosfere infernali e strutture contorte: l'oscurità prima della furia pura",
-      "startHere": false,
-      "id": "slayer-hell-awaits",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/9BveJTzdTc9nY3vnAbIxmdoQwj-dMr4N8ZcG7sNVedc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDQ5/MDEtMTM1MjA0NDMz/Ny00MzUyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Slayer",
-      "title": "South of Heaven",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Rallentare per opprimere: la mossa più intelligente della loro carriera",
-      "startHere": false,
-      "id": "slayer-south-of-heaven",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ZKArKjt5fCIB2HQWVmsUxo2ARUxYwHbvglOEMyJN0sA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njky/Ny0xMzkwMjQxNDE0/LTkzMzcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Megadeth",
-      "title": "Peace Sells... but Who's Buying?",
-      "year": 1986,
-      "country": "us",
-      "blurb": "Thrash tecnico, cinico e politico: la rivincita di Mustaine",
-      "startHere": false,
-      "id": "megadeth-peace-sells-but-who-s-buying",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/5RMF0UMra8hgAe7sgUyDjNTLK--piiR3JMXCUVDVN0w/rs:fit/g:sm/q:90/h:584/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDIz/NTgtMTI4MzY1Nzc1/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Anthrax",
-      "title": "Among the Living",
-      "year": 1987,
-      "country": "us",
-      "blurb": "Il lato newyorkese: mosh, ironia e riff da stadio",
-      "startHere": false,
-      "id": "anthrax-among-the-living",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/EXB1ullIW54aR_h4SwzOcz3oujSH-SysTv9p4yCji_I/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDkz/OS0xMzk3NjQzNzcx/LTg0MjcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Exodus",
-      "title": "Bonded by Blood",
-      "year": 1985,
-      "country": "us",
-      "blurb": "Violenza da pit allo stato puro: la Bay Area prima dei contratti major",
-      "startHere": false,
-      "id": "exodus-bonded-by-blood",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/L99ll9iixdCwsG4jAQBPZLXAaxfxabpHmW4jYm_tiLA/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDI2/MjgtMTU4NjYwMDcz/OS0yNzc1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kreator",
-      "title": "Pleasure to Kill",
-      "year": 1986,
-      "country": "de",
-      "blurb": "Il thrash teutonico al confine col death: brutalità senza compromessi",
-      "startHere": false,
-      "id": "kreator-pleasure-to-kill",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/KIdNAEDjeyFNXT7yXOiRF7etdl670WZRkXpeVCc5Ki8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjYz/OC0xNDE5NTIwNDIx/LTM4NzEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sepultura",
-      "title": "Beneath the Remains",
-      "year": 1989,
-      "country": "br",
-      "blurb": "Dal Brasile il thrash-death più feroce di fine decennio",
-      "startHere": false,
-      "id": "sepultura-beneath-the-remains",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Ada0f6QVHtzdloR9q0ulMLq9bF_tTObvdN4tEljVpwA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQ1/MDEyLTE2MjczNzMz/OTEtMjcyNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Pantera",
-      "title": "Vulgar Display of Power",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Il groove metal codificato: pesantezza estrema e precisione assoluta",
-      "startHere": false,
-      "id": "pantera-vulgar-display-of-power",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/8wj12AkNQ1FAvgla_RravfN9s6SfeRejgF4T_RpxCbs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDEz/NzEtMTY0ODIxNDk0/OC0yMDA0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Metallica",
-      "title": "Kill 'Em All",
-      "year": 1983,
-      "country": "us",
-      "blurb": "La NWOBHM accelerata a livelli punk: il thrash prende nome e forma",
-      "startHere": false,
-      "id": "metallica-kill-em-all",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/NrJiRMDdrp9KtBvxZMyk3DpO07kFOQRVa-nawgxwZAA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODU2/NzktMTUxNjU2MTU2/Ni0xMDcyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Slayer",
-      "title": "Seasons in the Abyss",
-      "year": 1990,
-      "country": "us",
-      "blurb": "La sintesi tra furia e groove: l'ultimo classico indiscusso",
-      "startHere": false,
-      "id": "slayer-seasons-in-the-abyss",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/s4v58dsc9XNSmOqzvS5MSRtAg0OUvcJW1dQ9NWlQeao/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTIy/NTctMTYzOTI0MjQw/Ni0zNzc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Testament",
-      "title": "The Legacy",
-      "year": 1987,
-      "country": "us",
-      "blurb": "Il migliore della seconda linea Bay Area: melodia e ferocia",
-      "startHere": false,
-      "id": "testament-the-legacy",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/RqywXHoXhXakkN_wg1Miut11ytpdQQx6Tbz5fLK06FE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTEx/Mi0xMzU5NTU2MTc1/LTE5NDIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sodom",
-      "title": "Agent Orange",
-      "year": 1989,
-      "country": "de",
-      "blurb": "Guerra del Vietnam e riff d'assalto: il Sodom più a fuoco",
-      "startHere": false,
-      "id": "sodom-agent-orange",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/zOD_8xpCck6o8wZglB0xpY31roQq_zpnCAN1OGowoWk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjc0/Ny0xNjIxNDE0ODkw/LTY1NzguanBlZw.jpeg"
-    },
-    {
-      "artist": "Destruction",
-      "title": "Eternal Devastation",
-      "year": 1986,
-      "country": "de",
-      "blurb": "Il terzo pilastro tedesco: riff spigolosi e voce isterica",
-      "startHere": false,
-      "id": "destruction-eternal-devastation",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/0ioaA1ejGmid72djDGtVNpo7o0MWfZqvM5LYhO5WEo8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjA4/My0xMzU5MDY0Njk5/LTQ1NDUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sepultura",
-      "title": "Arise",
-      "year": 1991,
-      "country": "br",
-      "blurb": "Groove tribale in arrivo: la macchina Sepultura al massimo regime",
-      "startHere": false,
-      "id": "sepultura-arise",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Z_CXDv0wlBBDVBGRwEPoG0f7dS1bRZAFgr7zuPmM2Gg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxODIw/MS0xNTc5ODcxNzM0/LTQ3NDkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sepultura",
-      "title": "Chaos A.D.",
-      "year": 1993,
-      "country": "br",
-      "blurb": "La svolta groove: più lento, più tribale, enormemente influente",
-      "startHere": false,
-      "id": "sepultura-chaos-a-d",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/BJpmKeAD5IlgwGUwjezWTq21VAnG2T5RR8M2dzhX-1Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTk3/MDY0LTE1OTYxODg2/MDAtOTc1Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Pantera",
-      "title": "Cowboys from Hell",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Il power groove prende forma: Dimebag ridefinisce il riff anni 90",
-      "startHere": false,
-      "id": "pantera-cowboys-from-hell",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/7Rs4iAgeiKlcajXa2nHuReuNaz0guft7xXfMQqwtVeg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDEz/NjUtMTYzNTQzMjAy/NS0xNTA3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Overkill",
-      "title": "The Years of Decay",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Thrash East Coast maturo: cattiveria e songwriting finalmente pari",
-      "startHere": false,
-      "id": "overkill-the-years-of-decay",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/2EGfQZ_pVuSyKPL8E_cr8Qtcb97liAMZuDzSGWVlTXs/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTY0/OS0xNzU3MTUxNTY5/LTU4OTIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Dark Angel",
-      "title": "Darkness Descends",
-      "year": 1986,
-      "country": "us",
-      "blurb": "Velocità oltre gli Slayer: il thrash più feroce di Los Angeles",
-      "startHere": false,
-      "id": "dark-angel-darkness-descends",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/E-UqjmpAVIlaa39cCtkXt2Ev1Fj_wCur1TSwWxZ3y14/rs:fit/g:sm/q:90/h:503/w:503/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDE3/Ni0xMzg5NjM3ODcw/LTY1NjIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Coroner",
-      "title": "Mental Vortex",
-      "year": 1991,
-      "country": "xx",
-      "blurb": "Thrash tecnico da camera: eleganza svizzera applicata al riff",
-      "startHere": false,
-      "id": "coroner-mental-vortex",
-      "grid": {
-        "col": 4,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/I1Z8is0jx_ww7rSKDwVSPZO7H3lONYY0Ckz-WkuYlzg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzQ1/ODgtMTcxOTI2MTUx/OS05NDg2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Annihilator",
-      "title": "Alice in Hell",
-      "year": 1989,
-      "country": "ca",
-      "blurb": "Chitarrismo virtuoso e follia narrativa: il thrash canadese al top",
-      "startHere": false,
-      "id": "annihilator-alice-in-hell",
-      "grid": {
-        "col": 5,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/YvBhiRyyqKttqMUaCYMNAlEa1AiJrffVl0FDpFnlZnY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzQx/ODUtMTUzMDk1ODQ3/MS05NTU3LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Slayer",
+   "title": "Reign in Blood",
+   "year": 1986,
+   "country": "us",
+   "blurb": "29 minuti di violenza perfetta: il limite di velocità del thrash, mai superato",
+   "startHere": true,
+   "id": "slayer-reign-in-blood",
+   "artworkUrl": "https://i.discogs.com/FjkgTKNSOOSYU-kXGhg1OBfbK5gHz9YCl1jSSx9fOQg/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxODI2/MTQtMTM4NzYzMTQ1/Ni05MzY4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Megadeth",
+   "title": "Rust in Peace",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Precisione chirurgica e soli irraggiungibili: il thrash tecnico definitivo",
+   "startHere": true,
+   "id": "megadeth-rust-in-peace",
+   "artworkUrl": "https://i.discogs.com/oLVCOzDEt_KEkMq5M8SNOv72JJkj9Y1XQNcHhdebQVU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzk1/NDMtMTY0ODEzNTQ3/NS02NTgzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Metallica",
+   "title": "Ride the Lightning",
+   "year": 1984,
+   "country": "us",
+   "blurb": "Il salto compositivo: dinamica, melodia e rabbia in equilibrio perfetto",
+   "startHere": true,
+   "id": "metallica-ride-the-lightning",
+   "artworkUrl": "https://i.discogs.com/53Fq15MYe7-DQJ-zAfD1p8jvgZbcN0FScCRavxDsRL8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODU2/NDUtMTQ2MzU1MzE1/OS0zNTM3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Metallica",
+   "title": "...And Justice for All",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Thrash progressivo, secco e cerebrale, con One come manifesto",
+   "startHere": false,
+   "id": "metallica-and-justice-for-all",
+   "artworkUrl": "https://i.discogs.com/-G7kOMQ5xaYO0bhu6FnLr-SRjkP088PF9Fnbf3Skx4o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTE2/Mi0xNTMxNTE1NTc2/LTEwOTMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Slayer",
+   "title": "Hell Awaits",
+   "year": 1985,
+   "country": "us",
+   "blurb": "Atmosfere infernali e strutture contorte: l'oscurità prima della furia pura",
+   "startHere": false,
+   "id": "slayer-hell-awaits",
+   "artworkUrl": "https://i.discogs.com/9BveJTzdTc9nY3vnAbIxmdoQwj-dMr4N8ZcG7sNVedc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDQ5/MDEtMTM1MjA0NDMz/Ny00MzUyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Slayer",
+   "title": "South of Heaven",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Rallentare per opprimere: la mossa più intelligente della loro carriera",
+   "startHere": false,
+   "id": "slayer-south-of-heaven",
+   "artworkUrl": "https://i.discogs.com/ZKArKjt5fCIB2HQWVmsUxo2ARUxYwHbvglOEMyJN0sA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njky/Ny0xMzkwMjQxNDE0/LTkzMzcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Megadeth",
+   "title": "Peace Sells... but Who's Buying?",
+   "year": 1986,
+   "country": "us",
+   "blurb": "Thrash tecnico, cinico e politico: la rivincita di Mustaine",
+   "startHere": false,
+   "id": "megadeth-peace-sells-but-who-s-buying",
+   "artworkUrl": "https://i.discogs.com/5RMF0UMra8hgAe7sgUyDjNTLK--piiR3JMXCUVDVN0w/rs:fit/g:sm/q:90/h:584/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDIz/NTgtMTI4MzY1Nzc1/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Anthrax",
+   "title": "Among the Living",
+   "year": 1987,
+   "country": "us",
+   "blurb": "Il lato newyorkese: mosh, ironia e riff da stadio",
+   "startHere": false,
+   "id": "anthrax-among-the-living",
+   "artworkUrl": "https://i.discogs.com/EXB1ullIW54aR_h4SwzOcz3oujSH-SysTv9p4yCji_I/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDkz/OS0xMzk3NjQzNzcx/LTg0MjcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Exodus",
+   "title": "Bonded by Blood",
+   "year": 1985,
+   "country": "us",
+   "blurb": "Violenza da pit allo stato puro: la Bay Area prima dei contratti major",
+   "startHere": false,
+   "id": "exodus-bonded-by-blood",
+   "artworkUrl": "https://i.discogs.com/L99ll9iixdCwsG4jAQBPZLXAaxfxabpHmW4jYm_tiLA/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDI2/MjgtMTU4NjYwMDcz/OS0yNzc1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kreator",
+   "title": "Pleasure to Kill",
+   "year": 1986,
+   "country": "de",
+   "blurb": "Il thrash teutonico al confine col death: brutalità senza compromessi",
+   "startHere": false,
+   "id": "kreator-pleasure-to-kill",
+   "artworkUrl": "https://i.discogs.com/KIdNAEDjeyFNXT7yXOiRF7etdl670WZRkXpeVCc5Ki8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjYz/OC0xNDE5NTIwNDIx/LTM4NzEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sepultura",
+   "title": "Beneath the Remains",
+   "year": 1989,
+   "country": "br",
+   "blurb": "Dal Brasile il thrash-death più feroce di fine decennio",
+   "startHere": false,
+   "id": "sepultura-beneath-the-remains",
+   "artworkUrl": "https://i.discogs.com/Ada0f6QVHtzdloR9q0ulMLq9bF_tTObvdN4tEljVpwA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQ1/MDEyLTE2MjczNzMz/OTEtMjcyNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Pantera",
+   "title": "Vulgar Display of Power",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Il groove metal codificato: pesantezza estrema e precisione assoluta",
+   "startHere": false,
+   "id": "pantera-vulgar-display-of-power",
+   "artworkUrl": "https://i.discogs.com/8wj12AkNQ1FAvgla_RravfN9s6SfeRejgF4T_RpxCbs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDEz/NzEtMTY0ODIxNDk0/OC0yMDA0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Metallica",
+   "title": "Kill 'Em All",
+   "year": 1983,
+   "country": "us",
+   "blurb": "La NWOBHM accelerata a livelli punk: il thrash prende nome e forma",
+   "startHere": false,
+   "id": "metallica-kill-em-all",
+   "artworkUrl": "https://i.discogs.com/NrJiRMDdrp9KtBvxZMyk3DpO07kFOQRVa-nawgxwZAA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODU2/NzktMTUxNjU2MTU2/Ni0xMDcyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Slayer",
+   "title": "Seasons in the Abyss",
+   "year": 1990,
+   "country": "us",
+   "blurb": "La sintesi tra furia e groove: l'ultimo classico indiscusso",
+   "startHere": false,
+   "id": "slayer-seasons-in-the-abyss",
+   "artworkUrl": "https://i.discogs.com/s4v58dsc9XNSmOqzvS5MSRtAg0OUvcJW1dQ9NWlQeao/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTIy/NTctMTYzOTI0MjQw/Ni0zNzc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Testament",
+   "title": "The Legacy",
+   "year": 1987,
+   "country": "us",
+   "blurb": "Il migliore della seconda linea Bay Area: melodia e ferocia",
+   "startHere": false,
+   "id": "testament-the-legacy",
+   "artworkUrl": "https://i.discogs.com/RqywXHoXhXakkN_wg1Miut11ytpdQQx6Tbz5fLK06FE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTEx/Mi0xMzU5NTU2MTc1/LTE5NDIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sodom",
+   "title": "Agent Orange",
+   "year": 1989,
+   "country": "de",
+   "blurb": "Guerra del Vietnam e riff d'assalto: il Sodom più a fuoco",
+   "startHere": false,
+   "id": "sodom-agent-orange",
+   "artworkUrl": "https://i.discogs.com/zOD_8xpCck6o8wZglB0xpY31roQq_zpnCAN1OGowoWk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjc0/Ny0xNjIxNDE0ODkw/LTY1NzguanBlZw.jpeg"
+  },
+  {
+   "artist": "Destruction",
+   "title": "Eternal Devastation",
+   "year": 1986,
+   "country": "de",
+   "blurb": "Il terzo pilastro tedesco: riff spigolosi e voce isterica",
+   "startHere": false,
+   "id": "destruction-eternal-devastation",
+   "artworkUrl": "https://i.discogs.com/0ioaA1ejGmid72djDGtVNpo7o0MWfZqvM5LYhO5WEo8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjA4/My0xMzU5MDY0Njk5/LTQ1NDUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sepultura",
+   "title": "Arise",
+   "year": 1991,
+   "country": "br",
+   "blurb": "Groove tribale in arrivo: la macchina Sepultura al massimo regime",
+   "startHere": false,
+   "id": "sepultura-arise",
+   "artworkUrl": "https://i.discogs.com/Z_CXDv0wlBBDVBGRwEPoG0f7dS1bRZAFgr7zuPmM2Gg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxODIw/MS0xNTc5ODcxNzM0/LTQ3NDkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sepultura",
+   "title": "Chaos A.D.",
+   "year": 1993,
+   "country": "br",
+   "blurb": "La svolta groove: più lento, più tribale, enormemente influente",
+   "startHere": false,
+   "id": "sepultura-chaos-a-d",
+   "artworkUrl": "https://i.discogs.com/BJpmKeAD5IlgwGUwjezWTq21VAnG2T5RR8M2dzhX-1Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTk3/MDY0LTE1OTYxODg2/MDAtOTc1Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Pantera",
+   "title": "Cowboys from Hell",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Il power groove prende forma: Dimebag ridefinisce il riff anni 90",
+   "startHere": false,
+   "id": "pantera-cowboys-from-hell",
+   "artworkUrl": "https://i.discogs.com/7Rs4iAgeiKlcajXa2nHuReuNaz0guft7xXfMQqwtVeg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDEz/NjUtMTYzNTQzMjAy/NS0xNTA3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Overkill",
+   "title": "The Years of Decay",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Thrash East Coast maturo: cattiveria e songwriting finalmente pari",
+   "startHere": false,
+   "id": "overkill-the-years-of-decay",
+   "artworkUrl": "https://i.discogs.com/2EGfQZ_pVuSyKPL8E_cr8Qtcb97liAMZuDzSGWVlTXs/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTY0/OS0xNzU3MTUxNTY5/LTU4OTIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Dark Angel",
+   "title": "Darkness Descends",
+   "year": 1986,
+   "country": "us",
+   "blurb": "Velocità oltre gli Slayer: il thrash più feroce di Los Angeles",
+   "startHere": false,
+   "id": "dark-angel-darkness-descends",
+   "artworkUrl": "https://i.discogs.com/E-UqjmpAVIlaa39cCtkXt2Ev1Fj_wCur1TSwWxZ3y14/rs:fit/g:sm/q:90/h:503/w:503/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDE3/Ni0xMzg5NjM3ODcw/LTY1NjIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Coroner",
+   "title": "Mental Vortex",
+   "year": 1991,
+   "country": "xx",
+   "blurb": "Thrash tecnico da camera: eleganza svizzera applicata al riff",
+   "startHere": false,
+   "id": "coroner-mental-vortex",
+   "artworkUrl": "https://i.discogs.com/I1Z8is0jx_ww7rSKDwVSPZO7H3lONYY0Ckz-WkuYlzg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzQ1/ODgtMTcxOTI2MTUx/OS05NDg2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Annihilator",
+   "title": "Alice in Hell",
+   "year": 1989,
+   "country": "ca",
+   "blurb": "Chitarrismo virtuoso e follia narrativa: il thrash canadese al top",
+   "startHere": false,
+   "id": "annihilator-alice-in-hell",
+   "artworkUrl": "https://i.discogs.com/YvBhiRyyqKttqMUaCYMNAlEa1AiJrffVl0FDpFnlZnY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzQx/ODUtMTUzMDk1ODQ3/MS05NTU3LmpwZWc.jpeg"
+  }
+ ]
 }

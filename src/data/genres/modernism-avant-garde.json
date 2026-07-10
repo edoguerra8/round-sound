@@ -1,0 +1,216 @@
+{
+ "id": "modernism-avant-garde",
+ "title": "Modernism & the Avant-Garde",
+ "family": "classical",
+ "palette": {
+  "bg": "#e8f8f5",
+  "accent": "#16a085",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Modernismo & Avanguardie: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Igor Stravinskij",
+   "title": "La sagra della primavera (Stravinskij, Columbia SO)",
+   "year": 1960,
+   "country": "ru",
+   "blurb": "L'autore dirige il proprio scandalo: asciutto, ritmico, autorevole.",
+   "startHere": true,
+   "id": "igor-stravinskij-la-sagra-della-primavera-stravinskij-columbia-so"
+  },
+  {
+   "artist": "Béla Bartók",
+   "title": "Concerto per orchestra (Fritz Reiner, Chicago SO)",
+   "year": 1955,
+   "country": "hu",
+   "blurb": "Reiner, amico di Bartók, e la Chicago d'oro: riferimento eterno.",
+   "startHere": true,
+   "id": "bela-bartok-concerto-per-orchestra-fritz-reiner-chicago-so"
+  },
+  {
+   "artist": "Olivier Messiaen",
+   "title": "Quartetto per la fine del Tempo (Tashi)",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Scritto in un lager: i Tashi lo consegnarono alla storia del disco.",
+   "startHere": true,
+   "id": "olivier-messiaen-quartetto-per-la-fine-del-tempo-tashi"
+  },
+  {
+   "artist": "Dmitrij Šostakovič",
+   "title": "Sinfonia n.5 (Bernstein, New York Philharmonic)",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Incisa dopo la tournée a Mosca, con l'autore ad applaudire.",
+   "startHere": true,
+   "id": "dmitrij-sostakovic-sinfonia-n-5-bernstein-new-york-philharmonic"
+  },
+  {
+   "artist": "Béla Bartók",
+   "title": "Quartetti per archi (Takács Quartet)",
+   "year": 1998,
+   "country": "hu",
+   "blurb": "Il ciclo cardine del quartetto novecentesco, da mani ungheresi.",
+   "startHere": false,
+   "id": "bela-bartok-quartetti-per-archi-takacs-quartet",
+   "artworkUrl": "https://i.discogs.com/9BCpMRjooZ5JIaHIaLMM468oUOZqf7Cz0b2oPD_wkQ4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzI0/NjY1LTE3NDUwODA3/MjUtODA2Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Arnold Schönberg",
+   "title": "Pierrot Lunaire (Christine Schäfer, Boulez)",
+   "year": 1998,
+   "country": "xx",
+   "blurb": "L'espressionismo cantato-parlato in versione lucidissima.",
+   "startHere": false,
+   "id": "arnold-schonberg-pierrot-lunaire-christine-schafer-boulez"
+  },
+  {
+   "artist": "Alban Berg",
+   "title": "Concerto per violino (Isabelle Faust, Abbado)",
+   "year": 2012,
+   "country": "de",
+   "blurb": "Alla memoria di un angelo: la lettura moderna di riferimento.",
+   "startHere": false,
+   "id": "alban-berg-concerto-per-violino-isabelle-faust-abbado"
+  },
+  {
+   "artist": "Dmitrij Šostakovič",
+   "title": "Quartetto n.8 (Quartetto Borodin)",
+   "year": 1962,
+   "country": "ru",
+   "blurb": "Autobiografia in musica da camera: i Borodin ne sono la voce.",
+   "startHere": false,
+   "id": "dmitrij-sostakovic-quartetto-n-8-quartetto-borodin"
+  },
+  {
+   "artist": "Sergej Prokof'ev",
+   "title": "Concerto per pianoforte n.3 (Argerich, Abbado)",
+   "year": 1967,
+   "country": "ar",
+   "blurb": "Il debutto DG di Argerich: ferocia e charme in parti uguali.",
+   "startHere": false,
+   "id": "sergej-prokof-ev-concerto-per-pianoforte-n-3-argerich-abbado"
+  },
+  {
+   "artist": "György Ligeti",
+   "title": "Opere orchestrali (Jonathan Nott, Berliner Phil)",
+   "year": 2002,
+   "country": "xx",
+   "blurb": "Atmosphères e Lontano: le nuvole sonore rese al meglio digitale.",
+   "startHere": false,
+   "id": "gyorgy-ligeti-opere-orchestrali-jonathan-nott-berliner-phil"
+  },
+  {
+   "artist": "György Ligeti",
+   "title": "Études (Pierre-Laurent Aimard)",
+   "year": 1996,
+   "country": "fr",
+   "blurb": "Il pianoforte ripensato da zero: Aimard è l'interprete designato.",
+   "startHere": false,
+   "id": "gyorgy-ligeti-etudes-pierre-laurent-aimard",
+   "artworkUrl": "https://i.discogs.com/6mfcElElYVIqWkBWVAodnFmL-R7cUWE9kcwhQbizyYM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzUz/NjUtMTI1OTk4Njc1/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Béla Bartók",
+   "title": "Musica per archi, percussioni e celesta (Reiner)",
+   "year": 1958,
+   "country": "hu",
+   "blurb": "Notturno e geometria: ancora Reiner, ancora insuperato.",
+   "startHere": false,
+   "id": "bela-bartok-musica-per-archi-percussioni-e-celesta-reiner"
+  },
+  {
+   "artist": "Arnold Schönberg",
+   "title": "Verklärte Nacht (Karajan, Berliner Philharmoniker)",
+   "year": 1974,
+   "country": "xx",
+   "blurb": "Lo Schönberg ancora romantico, in suono di seta.",
+   "startHere": false,
+   "id": "arnold-schonberg-verklarte-nacht-karajan-berliner-philharmoniker"
+  },
+  {
+   "artist": "Anton Webern",
+   "title": "Opere complete (Pierre Boulez, CBS)",
+   "year": 1969,
+   "country": "fr",
+   "blurb": "Tutto Webern in poche ore: l'aforisma come sistema.",
+   "startHere": false,
+   "id": "anton-webern-opere-complete-pierre-boulez-cbs"
+  },
+  {
+   "artist": "Sergej Prokof'ev",
+   "title": "Romeo e Giulietta (Lorin Maazel, Cleveland)",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Il balletto integrale con precisione chirurgica e teatro vero.",
+   "startHere": false,
+   "id": "sergej-prokof-ev-romeo-e-giulietta-lorin-maazel-cleveland"
+  },
+  {
+   "artist": "Edgard Varèse",
+   "title": "Opere complete (Riccardo Chailly, Concertgebouw)",
+   "year": 1998,
+   "country": "it",
+   "blurb": "Il padre del suono organizzato in edizione definitiva Decca.",
+   "startHere": false,
+   "id": "edgard-varese-opere-complete-riccardo-chailly-concertgebouw"
+  },
+  {
+   "artist": "Charles Ives",
+   "title": "Three Places in New England (Michael Tilson Thomas)",
+   "year": 1970,
+   "country": "us",
+   "blurb": "L'America dissonante e nostalgica del suo primo vero campione.",
+   "startHere": false,
+   "id": "charles-ives-three-places-in-new-england-michael-tilson-thomas",
+   "artworkUrl": "https://i.discogs.com/uQKiDq9W-3pnh10GK7AkPug7JDL2dIujvgxzBJcuVN8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Mzgy/OTUtMTYwODA2MDY1/Ny01NTIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pierre Boulez",
+   "title": "Le Marteau sans maître (Boulez, dir. autore)",
+   "year": 1973,
+   "country": "fr",
+   "blurb": "Il manifesto del serialismo sensuale, diretto da chi lo scrisse.",
+   "startHere": false,
+   "id": "pierre-boulez-le-marteau-sans-maitre-boulez-dir-autore"
+  },
+  {
+   "artist": "Karlheinz Stockhausen",
+   "title": "Gesang der Jünglinge e Kontakte",
+   "year": 1962,
+   "country": "de",
+   "blurb": "L'elettronica che cambiò tutto, da Colonia in poi.",
+   "startHere": false,
+   "id": "karlheinz-stockhausen-gesang-der-junglinge-e-kontakte",
+   "artworkUrl": "https://i.discogs.com/kXz-W0hNX04EV_3YEkZ7NsBA2GzVadn03R2YKMwioC0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTQy/MzctMTMzMzQ2NTEy/NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "John Cage",
+   "title": "Sonatas and Interludes (Boris Berman)",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Il pianoforte preparato come gamelan da camera.",
+   "startHere": false,
+   "id": "john-cage-sonatas-and-interludes-boris-berman",
+   "artworkUrl": "https://i.discogs.com/FDCMjNl-_kpwIVAUJh8MSFeVCPCczk5c_4HRCDR_yiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQw/Mi0xNDUzMDc3MzE4/LTgxODguanBlZw.jpeg"
+  },
+  {
+   "artist": "Iannis Xenakis",
+   "title": "Metastaseis e Pithoprakta (Maurice Le Roux)",
+   "year": 1965,
+   "country": "fr",
+   "blurb": "Architettura stocastica su LP: il documento storico.",
+   "startHere": false,
+   "id": "iannis-xenakis-metastaseis-e-pithoprakta-maurice-le-roux"
+  },
+  {
+   "artist": "Krzysztof Penderecki",
+   "title": "Trenodia per le vittime di Hiroshima (dir. autore)",
+   "year": 1973,
+   "country": "pl",
+   "blurb": "Cluster d'archi come grido: l'avanguardia polacca in prima persona.",
+   "startHere": false,
+   "id": "krzysztof-penderecki-trenodia-per-le-vittime-di-hiroshima-dir-autore"
+  }
+ ]
+}

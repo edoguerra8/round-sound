@@ -1,307 +1,223 @@
 {
-  "id": "trip-hop-downtempo",
-  "title": "Trip-Hop & Downtempo",
-  "family": "electronic",
-  "palette": {
-    "bg": "#fdebd0",
-    "accent": "#e74c3c",
-    "fg": "#1a1a1a"
+ "id": "trip-hop-downtempo",
+ "title": "Trip-Hop & Downtempo",
+ "family": "electronic",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Trip-Hop & Downtempo: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Massive Attack",
+   "title": "Blue Lines",
+   "year": 1991,
+   "country": "gb",
+   "blurb": "Bristol inventa il trip-hop: soundsystem, soul e flemma cinematografica",
+   "startHere": true,
+   "id": "massive-attack-blue-lines",
+   "artworkUrl": "https://i.discogs.com/SBnoeVyTIV-SHmTNoZXzjkLG3zKmcKS-bx3JMV1xSOM/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NDI3/NzgtMTcyNjg1OTEx/OS0xODcwLmpwZWc.jpeg"
   },
-  "intro": "Trip-Hop & Downtempo: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Massive Attack",
-      "title": "Blue Lines",
-      "year": 1991,
-      "country": "gb",
-      "blurb": "Bristol inventa il trip-hop: soundsystem, soul e flemma cinematografica",
-      "startHere": true,
-      "id": "massive-attack-blue-lines",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/SBnoeVyTIV-SHmTNoZXzjkLG3zKmcKS-bx3JMV1xSOM/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NDI3/NzgtMTcyNjg1OTEx/OS0xODcwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Portishead",
-      "title": "Dummy",
-      "year": 1994,
-      "country": "gb",
-      "blurb": "Spionaggio, giradischi e la voce di Beth Gibbons: il canone assoluto",
-      "startHere": true,
-      "id": "portishead-dummy",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/pBhgkDDUQK_KPJHwvGqFVlnky6T9fpfBVu_7fAuyEdg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjY0/MzMtMTQ0ODYxMDQz/NC03Nzk5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tricky",
-      "title": "Maxinquaye",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Il lato febbrile e paranoico di Bristol: sensualità e minaccia",
-      "startHere": true,
-      "id": "tricky-maxinquaye",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/OQgRfRWWQkDH-o4T5MU4XyUkT4TyQ327lmvwUN6TPFs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzA2/ODUtMTYwMDY5NTc2/NC01MDAzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Massive Attack",
-      "title": "Mezzanine",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "La svolta dark: chitarre, dub e tensione da fine millennio",
-      "startHere": true,
-      "id": "massive-attack-mezzanine",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/gqCkCURexqaNgtuxxr1sZDNAdi6lBphQL2dfuNX_It0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzcx/ODctMTYzMjgzNjky/OC01NTkzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Air",
-      "title": "Moon Safari",
-      "year": 1998,
-      "country": "fr",
-      "blurb": "Downtempo spaziale francese: pop sintetico di grazia infinita",
-      "startHere": true,
-      "id": "air-moon-safari",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/QxsMavZoWkfRNKhrkblNR8HwHXZXysy8hFhOCR6_tac/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDE5/MzY4LTE3MzQ1Mjcx/ODMtNTEwNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Massive Attack",
-      "title": "Protection",
-      "year": 1994,
-      "country": "gb",
-      "blurb": "Il capitolo più notturno e soul: Tracey Thorn e Nicolette",
-      "startHere": false,
-      "id": "massive-attack-protection",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/DfIjVA4ITDDFnLGDTiYKHESfPfd0-tkoDNJ2iCXdbv4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Mzg0/NzktMTc0ODQ0NDAw/Mi0yMzY3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Portishead",
-      "title": "Portishead",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Più cupo e teso di Dummy: il theremin come lama",
-      "startHere": false,
-      "id": "portishead-portishead",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/eeNsY42Ylckuneif0ahUdJKs-577qTvUmP1xhsMbJ-4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODUy/NDktMTQ4NDc0Mjk5/MS0zMjM4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kruder & Dorfmeister",
-      "title": "The K&D Sessions",
-      "year": 1998,
-      "country": "xx",
-      "blurb": "Il remix come arte del divano: Vienna capitale del downtempo",
-      "startHere": false,
-      "id": "kruder-dorfmeister-the-k-d-sessions",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ejJNtY9XWYKFJat0igxEJAm21TAt_kVKdGn1iTq5jHs/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODQw/NDkzLTE2ODMyOTUw/ODgtMTc1NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Nightmares on Wax",
-      "title": "Smokers Delight",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Hip-hop strumentale in vestaglia: il classico da fumo di Leeds",
-      "startHere": false,
-      "id": "nightmares-on-wax-smokers-delight",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Iy1WvXmpt1kUQLXYFJMuHqr78OVl6P3uv4JW-3nGcl0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMDI5/MTAtMTQyMzM1NTg5/MC00MDEzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "DJ Krush",
-      "title": "Meiso",
-      "year": 1995,
-      "country": "jp",
-      "blurb": "Il trip-hop di Tokyo: polvere, silenzi e rigore da samurai",
-      "startHere": false,
-      "id": "dj-krush-meiso",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/UCO-i3Ztrpb9Q2unEKxi7ZbJT5rIr7qXA6baR1npGPg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMDMz/LTE0Mzg4NTg0NTgt/ODA0Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bonobo",
-      "title": "Black Sands",
-      "year": 2010,
-      "country": "gb",
-      "blurb": "Downtempo organico maturo: il passaporto moderno del genere",
-      "startHere": false,
-      "id": "bonobo-black-sands",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/B9qlwGG0ATq9Pre-kOxiDGJmFTR4FOmLW5nmlJ1eVBk/rs:fit/g:sm/q:90/h:570/w:574/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTE1/NzItMTQxMzg5MDIy/NC05Njc4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Moby",
-      "title": "Play",
-      "year": 1999,
-      "country": "us",
-      "blurb": "Field recordings gospel e beat da spot: il downtempo che vendette milioni",
-      "startHere": false,
-      "id": "moby-play",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/N-YN9IO1LPIBzQkipjW-scEFDZ4idB8qsKlVgQTwwKU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NjU3/MjAtMTUwMDYzNDkx/OS05Mjc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "UNKLE",
-      "title": "Psyence Fiction",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Mo' Wax al massimo dell'ambizione: ospiti stellari, esiti alterni",
-      "startHere": false,
-      "id": "unkle-psyence-fiction",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/ehgQ8SwXAJPM0zZE2JcMBlZGLWA1GG-8_MLLO-R-owY/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTUt/MDAxLmpwZw.jpeg"
-    },
-    {
-      "artist": "Morcheeba",
-      "title": "Big Calm",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Trip-hop da salotto con chitarre blues: mestiere e morbidezza",
-      "startHere": false,
-      "id": "morcheeba-big-calm",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/hEVL5_dsvAfAdRB_k-SVhNL5B96raoZmbecBRvJZuMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjc1/MjYtMTQ1MDI1MDYw/MC0zOTkyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Zero 7",
-      "title": "Simple Things",
-      "year": 2001,
-      "country": "gb",
-      "blurb": "Downtempo orchestrale e voci in seta: l'eleganza easy del 2001",
-      "startHere": false,
-      "id": "zero-7-simple-things",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/4YEY2ods2Wsjuwrg9-9liaTDsnCTQh8ZmPBJN-Xjns0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg4/NzY5LTE3MjM3OTEy/NDQtMjY4MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Thievery Corporation",
-      "title": "The Mirror Conspiracy",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Lounge globalista: dub, bossa e spionaggio da cocktail",
-      "startHere": false,
-      "id": "thievery-corporation-the-mirror-conspiracy",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/zcxksFoakgEQvmChHmzUZGPfC51fk0GBE4mgAZu9Z8E/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNDg5/NDItMTc2MjMwNTg5/MS05NzA1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Amon Tobin",
-      "title": "Bricolage",
-      "year": 1997,
-      "country": "br",
-      "blurb": "Jazz campionato e giungla da camera: sound design d'autore Ninja Tune",
-      "startHere": false,
-      "id": "amon-tobin-bricolage",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ZNxH2gqtGt0IW8KYLsAB2IwVv2TCOXuLN_agZvf9nSc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTU0/LTEzODkzMzU1NDMt/OTc3MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sneaker Pimps",
-      "title": "Becoming X",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Trip-hop in formato pop: 6 Underground e la formula da classifica",
-      "startHere": false,
-      "id": "sneaker-pimps-becoming-x",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/AtQ6qmaIzcGBDjpEH_LR1nERFhAuQam1Iz4RpuEuoug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzYz/Njg1LTE1OTczNjg1/MDYtMjkyNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Lamb",
-      "title": "Lamb",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Trip-hop e drum'n'bass in canzone: la via di Manchester",
-      "startHere": false,
-      "id": "lamb-lamb",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/TkXOWYTm6_Ogu5qJFjoG21aN1hzkaXuIzdHHKCnygcs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjUx/LTEyMzExMDQ1OTgu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Röyksopp",
-      "title": "Melody A.M.",
-      "year": 2001,
-      "country": "no",
-      "blurb": "Downtempo scandinavo luminoso: melodia prima di tutto",
-      "startHere": false,
-      "id": "royksopp-melody-a-m",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/LRmE95blpL45ytbQVm8oOpb_FuRMWBhAecVPjFizIDU/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzM5/LTE1MTgxNzQ0MjEt/MzIxNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tosca",
-      "title": "Suzuki",
-      "year": 2000,
-      "country": "xx",
-      "blurb": "Dorfmeister in modalità dub morbido: Vienna a luci basse",
-      "startHere": false,
-      "id": "tosca-suzuki",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/bnrt6iglTd220xvKpDfbpS5j4F9vRinssjv0h_6xd9M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDg1/LTE0NjE1Mjk5NjUt/MjE5NS5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Portishead",
+   "title": "Dummy",
+   "year": 1994,
+   "country": "gb",
+   "blurb": "Spionaggio, giradischi e la voce di Beth Gibbons: il canone assoluto",
+   "startHere": true,
+   "id": "portishead-dummy",
+   "artworkUrl": "https://i.discogs.com/pBhgkDDUQK_KPJHwvGqFVlnky6T9fpfBVu_7fAuyEdg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjY0/MzMtMTQ0ODYxMDQz/NC03Nzk5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tricky",
+   "title": "Maxinquaye",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Il lato febbrile e paranoico di Bristol: sensualità e minaccia",
+   "startHere": true,
+   "id": "tricky-maxinquaye",
+   "artworkUrl": "https://i.discogs.com/OQgRfRWWQkDH-o4T5MU4XyUkT4TyQ327lmvwUN6TPFs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzA2/ODUtMTYwMDY5NTc2/NC01MDAzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Massive Attack",
+   "title": "Mezzanine",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "La svolta dark: chitarre, dub e tensione da fine millennio",
+   "startHere": true,
+   "id": "massive-attack-mezzanine",
+   "artworkUrl": "https://i.discogs.com/gqCkCURexqaNgtuxxr1sZDNAdi6lBphQL2dfuNX_It0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzcx/ODctMTYzMjgzNjky/OC01NTkzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Air",
+   "title": "Moon Safari",
+   "year": 1998,
+   "country": "fr",
+   "blurb": "Downtempo spaziale francese: pop sintetico di grazia infinita",
+   "startHere": true,
+   "id": "air-moon-safari",
+   "artworkUrl": "https://i.discogs.com/QxsMavZoWkfRNKhrkblNR8HwHXZXysy8hFhOCR6_tac/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDE5/MzY4LTE3MzQ1Mjcx/ODMtNTEwNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Massive Attack",
+   "title": "Protection",
+   "year": 1994,
+   "country": "gb",
+   "blurb": "Il capitolo più notturno e soul: Tracey Thorn e Nicolette",
+   "startHere": false,
+   "id": "massive-attack-protection",
+   "artworkUrl": "https://i.discogs.com/DfIjVA4ITDDFnLGDTiYKHESfPfd0-tkoDNJ2iCXdbv4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Mzg0/NzktMTc0ODQ0NDAw/Mi0yMzY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Portishead",
+   "title": "Portishead",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Più cupo e teso di Dummy: il theremin come lama",
+   "startHere": false,
+   "id": "portishead-portishead",
+   "artworkUrl": "https://i.discogs.com/eeNsY42Ylckuneif0ahUdJKs-577qTvUmP1xhsMbJ-4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODUy/NDktMTQ4NDc0Mjk5/MS0zMjM4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kruder & Dorfmeister",
+   "title": "The K&D Sessions",
+   "year": 1998,
+   "country": "xx",
+   "blurb": "Il remix come arte del divano: Vienna capitale del downtempo",
+   "startHere": false,
+   "id": "kruder-dorfmeister-the-k-d-sessions",
+   "artworkUrl": "https://i.discogs.com/ejJNtY9XWYKFJat0igxEJAm21TAt_kVKdGn1iTq5jHs/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODQw/NDkzLTE2ODMyOTUw/ODgtMTc1NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Nightmares on Wax",
+   "title": "Smokers Delight",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Hip-hop strumentale in vestaglia: il classico da fumo di Leeds",
+   "startHere": false,
+   "id": "nightmares-on-wax-smokers-delight",
+   "artworkUrl": "https://i.discogs.com/Iy1WvXmpt1kUQLXYFJMuHqr78OVl6P3uv4JW-3nGcl0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMDI5/MTAtMTQyMzM1NTg5/MC00MDEzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "DJ Krush",
+   "title": "Meiso",
+   "year": 1995,
+   "country": "jp",
+   "blurb": "Il trip-hop di Tokyo: polvere, silenzi e rigore da samurai",
+   "startHere": false,
+   "id": "dj-krush-meiso",
+   "artworkUrl": "https://i.discogs.com/UCO-i3Ztrpb9Q2unEKxi7ZbJT5rIr7qXA6baR1npGPg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMDMz/LTE0Mzg4NTg0NTgt/ODA0Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bonobo",
+   "title": "Black Sands",
+   "year": 2010,
+   "country": "gb",
+   "blurb": "Downtempo organico maturo: il passaporto moderno del genere",
+   "startHere": false,
+   "id": "bonobo-black-sands",
+   "artworkUrl": "https://i.discogs.com/B9qlwGG0ATq9Pre-kOxiDGJmFTR4FOmLW5nmlJ1eVBk/rs:fit/g:sm/q:90/h:570/w:574/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTE1/NzItMTQxMzg5MDIy/NC05Njc4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Moby",
+   "title": "Play",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Field recordings gospel e beat da spot: il downtempo che vendette milioni",
+   "startHere": false,
+   "id": "moby-play",
+   "artworkUrl": "https://i.discogs.com/N-YN9IO1LPIBzQkipjW-scEFDZ4idB8qsKlVgQTwwKU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NjU3/MjAtMTUwMDYzNDkx/OS05Mjc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "UNKLE",
+   "title": "Psyence Fiction",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Mo' Wax al massimo dell'ambizione: ospiti stellari, esiti alterni",
+   "startHere": false,
+   "id": "unkle-psyence-fiction",
+   "artworkUrl": "https://i.discogs.com/ehgQ8SwXAJPM0zZE2JcMBlZGLWA1GG-8_MLLO-R-owY/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTUt/MDAxLmpwZw.jpeg"
+  },
+  {
+   "artist": "Morcheeba",
+   "title": "Big Calm",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Trip-hop da salotto con chitarre blues: mestiere e morbidezza",
+   "startHere": false,
+   "id": "morcheeba-big-calm",
+   "artworkUrl": "https://i.discogs.com/hEVL5_dsvAfAdRB_k-SVhNL5B96raoZmbecBRvJZuMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjc1/MjYtMTQ1MDI1MDYw/MC0zOTkyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Zero 7",
+   "title": "Simple Things",
+   "year": 2001,
+   "country": "gb",
+   "blurb": "Downtempo orchestrale e voci in seta: l'eleganza easy del 2001",
+   "startHere": false,
+   "id": "zero-7-simple-things",
+   "artworkUrl": "https://i.discogs.com/4YEY2ods2Wsjuwrg9-9liaTDsnCTQh8ZmPBJN-Xjns0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg4/NzY5LTE3MjM3OTEy/NDQtMjY4MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Thievery Corporation",
+   "title": "The Mirror Conspiracy",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Lounge globalista: dub, bossa e spionaggio da cocktail",
+   "startHere": false,
+   "id": "thievery-corporation-the-mirror-conspiracy",
+   "artworkUrl": "https://i.discogs.com/zcxksFoakgEQvmChHmzUZGPfC51fk0GBE4mgAZu9Z8E/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNDg5/NDItMTc2MjMwNTg5/MS05NzA1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Amon Tobin",
+   "title": "Bricolage",
+   "year": 1997,
+   "country": "br",
+   "blurb": "Jazz campionato e giungla da camera: sound design d'autore Ninja Tune",
+   "startHere": false,
+   "id": "amon-tobin-bricolage",
+   "artworkUrl": "https://i.discogs.com/ZNxH2gqtGt0IW8KYLsAB2IwVv2TCOXuLN_agZvf9nSc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTU0/LTEzODkzMzU1NDMt/OTc3MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sneaker Pimps",
+   "title": "Becoming X",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Trip-hop in formato pop: 6 Underground e la formula da classifica",
+   "startHere": false,
+   "id": "sneaker-pimps-becoming-x",
+   "artworkUrl": "https://i.discogs.com/AtQ6qmaIzcGBDjpEH_LR1nERFhAuQam1Iz4RpuEuoug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzYz/Njg1LTE1OTczNjg1/MDYtMjkyNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Lamb",
+   "title": "Lamb",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Trip-hop e drum'n'bass in canzone: la via di Manchester",
+   "startHere": false,
+   "id": "lamb-lamb",
+   "artworkUrl": "https://i.discogs.com/TkXOWYTm6_Ogu5qJFjoG21aN1hzkaXuIzdHHKCnygcs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjUx/LTEyMzExMDQ1OTgu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Röyksopp",
+   "title": "Melody A.M.",
+   "year": 2001,
+   "country": "no",
+   "blurb": "Downtempo scandinavo luminoso: melodia prima di tutto",
+   "startHere": false,
+   "id": "royksopp-melody-a-m",
+   "artworkUrl": "https://i.discogs.com/LRmE95blpL45ytbQVm8oOpb_FuRMWBhAecVPjFizIDU/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzM5/LTE1MTgxNzQ0MjEt/MzIxNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tosca",
+   "title": "Suzuki",
+   "year": 2000,
+   "country": "xx",
+   "blurb": "Dorfmeister in modalità dub morbido: Vienna a luci basse",
+   "startHere": false,
+   "id": "tosca-suzuki",
+   "artworkUrl": "https://i.discogs.com/bnrt6iglTd220xvKpDfbpS5j4F9vRinssjv0h_6xd9M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDg1/LTE0NjE1Mjk5NjUt/MjE5NS5qcGVn.jpeg"
+  }
+ ]
 }

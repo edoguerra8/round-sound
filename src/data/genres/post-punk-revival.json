@@ -1,321 +1,233 @@
 {
-  "id": "post-punk-revival",
-  "title": "Post-Punk Revival",
-  "family": "rock",
-  "palette": {
-    "bg": "#fdebd0",
-    "accent": "#e74c3c",
-    "fg": "#1a1a1a"
+ "id": "post-punk-revival",
+ "title": "Post-Punk Revival",
+ "family": "rock",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Post-Punk Revival: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "The Strokes",
+   "title": "Is This It",
+   "year": 2001,
+   "country": "us",
+   "blurb": "New York torna capitale del rock: undici canzoni senza un grammo di grasso",
+   "startHere": true,
+   "id": "the-strokes-is-this-it",
+   "artworkUrl": "https://i.discogs.com/FtGCP6Qdp1oEbqZylh8THWBCEyN-cO-Eidhj0oJLp1I/rs:fit/g:sm/q:90/h:420/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Nzg5/Mi0xMTQ1NDYwMTgx/LmpwZWc.jpeg"
   },
-  "intro": "Post-Punk Revival: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "The Strokes",
-      "title": "Is This It",
-      "year": 2001,
-      "country": "us",
-      "blurb": "New York torna capitale del rock: undici canzoni senza un grammo di grasso",
-      "startHere": true,
-      "id": "the-strokes-is-this-it",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FtGCP6Qdp1oEbqZylh8THWBCEyN-cO-Eidhj0oJLp1I/rs:fit/g:sm/q:90/h:420/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Nzg5/Mi0xMTQ1NDYwMTgx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Interpol",
-      "title": "Turn On the Bright Lights",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Eleganza notturna post 11 settembre: il revival nella sua forma più seria",
-      "startHere": true,
-      "id": "interpol-turn-on-the-bright-lights",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/M3JtuUlptCB3HnDF4gIAr7wKQnKYqpZcvksezvpyj0M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTk1/MDgtMTQyNjg3ODc3/NS0xNTY1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Arctic Monkeys",
-      "title": "Whatever People Say I Am, That's What I'm Not",
-      "year": 2006,
-      "country": "gb",
-      "blurb": "Cronache di Sheffield a velocità doppia: debutto UK più veloce di sempre",
-      "startHere": true,
-      "id": "arctic-monkeys-whatever-people-say-i-am-that-s-what-i-m-not",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/uw3c5_-IkZmWLUINbENQ6eO5lpMpxaWJQ-wqDWP7WPw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjk3/Mi0xNDAxMTgyOTYz/LTczMjIuanBlZw.jpeg"
-    },
-    {
-      "artist": "The White Stripes",
-      "title": "Elephant",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Seven Nation Army e blues in rosso e bianco: il garage al vertice",
-      "startHere": true,
-      "id": "the-white-stripes-elephant",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/2S5ztjZOfMOhWHniK31f25l9q_v04IKn83a50KOJ86g/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4ODEx/MTUtMTU2OTI1ODg2/Mi0xMzE3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The White Stripes",
-      "title": "White Blood Cells",
-      "year": 2001,
-      "country": "us",
-      "blurb": "Il duo di Detroit esplode: primitivismo calcolato e melodia",
-      "startHere": false,
-      "id": "the-white-stripes-white-blood-cells",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FOBDcJnRagjt6yIPUcCaI8i0avqLUYYqZuCv0dMaa-c/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTU2/ODAtMTc3NDM2Njc0/NS0zMTQ1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Yeah Yeah Yeahs",
-      "title": "Fever to Tell",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Karen O tra sfrontatezza art-punk e la tenerezza di Maps",
-      "startHere": false,
-      "id": "yeah-yeah-yeahs-fever-to-tell",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/BKyULVYHmRNk3kce_fL1Lanwe_yPOhlpVAvW2qKc-c4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDI3/NDk2LTE1MTUxODI2/NzMtMzE4NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Franz Ferdinand",
-      "title": "Franz Ferdinand",
-      "year": 2004,
-      "country": "gb",
-      "blurb": "Take Me Out e chitarre da dancefloor: il revival scozzese",
-      "startHere": false,
-      "id": "franz-ferdinand-franz-ferdinand",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Dsj9LzJ56ZqyDHZ0aB3gck1LiFPYs0lO8B9jLxob80Q/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjY2/MDIyLTE1NzEwNTk5/MDctNDMxNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Libertines",
-      "title": "Up the Bracket",
-      "year": 2002,
-      "country": "gb",
-      "blurb": "Caos romantico prodotto da Mick Jones: l'Albione secondo Doherty",
-      "startHere": false,
-      "id": "the-libertines-up-the-bracket",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/sOaCNYRC3wSHOcqmSX-UDdu7YJ6-fKxKG3HacZk7k6E/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDI4/Ni0xNDc4NzY5NjU5/LTU1ODguanBlZw.jpeg"
-    },
-    {
-      "artist": "Bloc Party",
-      "title": "Silent Alarm",
-      "year": 2005,
-      "country": "gb",
-      "blurb": "Ritmiche taglienti e ansia urbana: il debutto nervoso e definitivo",
-      "startHere": false,
-      "id": "bloc-party-silent-alarm",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/G5LUdcyPtCq-xxOKWggQphvMHCA7BKE2NDtwgHJzJgo/rs:fit/g:sm/q:90/h:643/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE5/NDc5LTE1MzkyMDY4/MjItNDI3My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Parquet Courts",
-      "title": "Light Up Gold",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Slacker-punk di Brooklyn via Texas: il revival del revival",
-      "startHere": false,
-      "id": "parquet-courts-light-up-gold",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/y3n-qX4pQOXy9x782wel1r0NEztAImPAu5biR6qc_r8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODA3/MDItMTUyNzk5MTkw/Ni00Njg3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Fontaines D.C.",
-      "title": "Dogrel",
-      "year": 2019,
-      "country": "ie",
-      "blurb": "Poesia di Dublino su post-punk teso: la nuova ondata anni dieci",
-      "startHere": false,
-      "id": "fontaines-d-c-dogrel",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/59u_1Bl0gDUBMTtLWtIl0iabgUxRdamoJoOTyazJKho/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTY2/Njg5LTE2MDI2MzE4/MzEtODI0MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Walkmen",
-      "title": "Bows + Arrows",
-      "year": 2004,
-      "country": "us",
-      "blurb": "The Rat e amplificatori vintage: il lato adulto della scena NYC",
-      "startHere": false,
-      "id": "the-walkmen-bows-arrows",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/i0tU8FZpyk9QBN7FyMm-Wvapb7989XIXfvf2Ql7j6cM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjg2/NzgtMTYyNTYyNTY0/OC04Njk0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Rapture",
-      "title": "Echoes",
-      "year": 2003,
-      "country": "us",
-      "blurb": "House of Jealous Lovers: il dance-punk targato DFA",
-      "startHere": false,
-      "id": "the-rapture-echoes",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/SKjG_h-GFD9Hg1CmF5GXCrFdC6EZKGMr-06P93i9AOc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjk1/NC0xNjU0NzYzODE2/LTc1NDUuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Hives",
-      "title": "Veni Vidi Vicious",
-      "year": 2000,
-      "country": "se",
-      "blurb": "Garage svedese in uniforme: energia teatrale e singoli fulminei",
-      "startHere": false,
-      "id": "the-hives-veni-vidi-vicious",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/tdbVB94pPk-FdPxDyADFHSwlmlUGh8Nf_e1_4QTUjX0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDM0/NTEtMTQ1ODU3OTAx/NC0xOTY5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Strokes",
-      "title": "Room on Fire",
-      "year": 2003,
-      "country": "us",
-      "blurb": "La stessa formula rifinita: sottovalutato al tempo, rivalutato poi",
-      "startHere": false,
-      "id": "the-strokes-room-on-fire",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/7SeZEDfWt_LC6TRJ_eMDM2RJNZZAQvyhdiW8QrChz2k/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTU3/MjctMTQ4NTI2OTEx/Ni04NzEzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Interpol",
-      "title": "Antics",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Più luminoso del debutto: Slow Hands e sicurezza da headliner",
-      "startHere": false,
-      "id": "interpol-antics",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/bI95vb7f2U0ggpj-QHqodMHbMKE4wZpw6tbwKw3sjR8/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDY5/Mi0xNjg5NzI4Mjc3/LTY1MTEuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Killers",
-      "title": "Hot Fuss",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Las Vegas incontra la new wave: Mr. Brightside è per sempre",
-      "startHere": false,
-      "id": "the-killers-hot-fuss",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/BqcZyer85rFQ2re-o0gfcEG-5UnjeuBRqOyKKCCfbxI/rs:fit/g:sm/q:90/h:520/w:520/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5MjYy/Ny0xMzgyNzI4ODcz/LTM0MDEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Kings of Leon",
-      "title": "Youth & Young Manhood",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Southern garage di famiglia: prima della svolta da stadio",
-      "startHere": false,
-      "id": "kings-of-leon-youth-young-manhood",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/dOlB8kOryM_QZImjjd10j34MbSo7I56RmEXsuHl3f4Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDUw/MzAtMTQ3OTk4ODEz/Mi05NDc5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Savages",
-      "title": "Silence Yourself",
-      "year": 2013,
-      "country": "gb",
-      "blurb": "Quartetto femminile londinese: intensità post-punk senza ironia",
-      "startHere": false,
-      "id": "savages-silence-yourself",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/o7qxTvrTcCV-4JtwsAJFR--qNbaijHEs4TgZ8FMBGhM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTU2/NjUtMTM2OTQ0NTE2/NC05NTI1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Protomartyr",
-      "title": "The Agent Intellect",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Detroit letteraria e cupa: la voce monologante di Joe Casey",
-      "startHere": false,
-      "id": "protomartyr-the-agent-intellect",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/_VPMtz898vu0B16mgHlOhfyYZLFKGyud6NLvFioq14w/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzg4/NTgtMTUxNDA4NTA1/Mi04NTAxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Iceage",
-      "title": "You're Nothing",
-      "year": 2013,
-      "country": "dk",
-      "blurb": "Punk danese febbrile: il collasso come forma espressiva",
-      "startHere": false,
-      "id": "iceage-you-re-nothing",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/K_jMKg86Fx9r6BtbN0O_rMVwr8ZacUNsiSnfaNDueCw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTQ3/ODAtMTYzODExMjk3/Mi02MDAxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Shame",
-      "title": "Songs of Praise",
-      "year": 2018,
-      "country": "gb",
-      "blurb": "Sudore da South London: la scena Windmill al debutto",
-      "startHere": false,
-      "id": "shame-songs-of-praise",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/7b-LAe8Gb4v1_aBOalwGqNeN7c_G9c6wr4w6919AWHg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzE1/NjYyLTE1MTY4MDU3/MDctMTQ4Ni5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Interpol",
+   "title": "Turn On the Bright Lights",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Eleganza notturna post 11 settembre: il revival nella sua forma più seria",
+   "startHere": true,
+   "id": "interpol-turn-on-the-bright-lights",
+   "artworkUrl": "https://i.discogs.com/M3JtuUlptCB3HnDF4gIAr7wKQnKYqpZcvksezvpyj0M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTk1/MDgtMTQyNjg3ODc3/NS0xNTY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Arctic Monkeys",
+   "title": "Whatever People Say I Am, That's What I'm Not",
+   "year": 2006,
+   "country": "gb",
+   "blurb": "Cronache di Sheffield a velocità doppia: debutto UK più veloce di sempre",
+   "startHere": true,
+   "id": "arctic-monkeys-whatever-people-say-i-am-that-s-what-i-m-not",
+   "artworkUrl": "https://i.discogs.com/uw3c5_-IkZmWLUINbENQ6eO5lpMpxaWJQ-wqDWP7WPw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjk3/Mi0xNDAxMTgyOTYz/LTczMjIuanBlZw.jpeg"
+  },
+  {
+   "artist": "The White Stripes",
+   "title": "Elephant",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Seven Nation Army e blues in rosso e bianco: il garage al vertice",
+   "startHere": true,
+   "id": "the-white-stripes-elephant",
+   "artworkUrl": "https://i.discogs.com/2S5ztjZOfMOhWHniK31f25l9q_v04IKn83a50KOJ86g/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4ODEx/MTUtMTU2OTI1ODg2/Mi0xMzE3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The White Stripes",
+   "title": "White Blood Cells",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Il duo di Detroit esplode: primitivismo calcolato e melodia",
+   "startHere": false,
+   "id": "the-white-stripes-white-blood-cells",
+   "artworkUrl": "https://i.discogs.com/FOBDcJnRagjt6yIPUcCaI8i0avqLUYYqZuCv0dMaa-c/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTU2/ODAtMTc3NDM2Njc0/NS0zMTQ1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Yeah Yeah Yeahs",
+   "title": "Fever to Tell",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Karen O tra sfrontatezza art-punk e la tenerezza di Maps",
+   "startHere": false,
+   "id": "yeah-yeah-yeahs-fever-to-tell",
+   "artworkUrl": "https://i.discogs.com/BKyULVYHmRNk3kce_fL1Lanwe_yPOhlpVAvW2qKc-c4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDI3/NDk2LTE1MTUxODI2/NzMtMzE4NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Franz Ferdinand",
+   "title": "Franz Ferdinand",
+   "year": 2004,
+   "country": "gb",
+   "blurb": "Take Me Out e chitarre da dancefloor: il revival scozzese",
+   "startHere": false,
+   "id": "franz-ferdinand-franz-ferdinand",
+   "artworkUrl": "https://i.discogs.com/Dsj9LzJ56ZqyDHZ0aB3gck1LiFPYs0lO8B9jLxob80Q/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjY2/MDIyLTE1NzEwNTk5/MDctNDMxNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Libertines",
+   "title": "Up the Bracket",
+   "year": 2002,
+   "country": "gb",
+   "blurb": "Caos romantico prodotto da Mick Jones: l'Albione secondo Doherty",
+   "startHere": false,
+   "id": "the-libertines-up-the-bracket",
+   "artworkUrl": "https://i.discogs.com/sOaCNYRC3wSHOcqmSX-UDdu7YJ6-fKxKG3HacZk7k6E/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDI4/Ni0xNDc4NzY5NjU5/LTU1ODguanBlZw.jpeg"
+  },
+  {
+   "artist": "Bloc Party",
+   "title": "Silent Alarm",
+   "year": 2005,
+   "country": "gb",
+   "blurb": "Ritmiche taglienti e ansia urbana: il debutto nervoso e definitivo",
+   "startHere": false,
+   "id": "bloc-party-silent-alarm",
+   "artworkUrl": "https://i.discogs.com/G5LUdcyPtCq-xxOKWggQphvMHCA7BKE2NDtwgHJzJgo/rs:fit/g:sm/q:90/h:643/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE5/NDc5LTE1MzkyMDY4/MjItNDI3My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Parquet Courts",
+   "title": "Light Up Gold",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Slacker-punk di Brooklyn via Texas: il revival del revival",
+   "startHere": false,
+   "id": "parquet-courts-light-up-gold",
+   "artworkUrl": "https://i.discogs.com/y3n-qX4pQOXy9x782wel1r0NEztAImPAu5biR6qc_r8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODA3/MDItMTUyNzk5MTkw/Ni00Njg3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Fontaines D.C.",
+   "title": "Dogrel",
+   "year": 2019,
+   "country": "ie",
+   "blurb": "Poesia di Dublino su post-punk teso: la nuova ondata anni dieci",
+   "startHere": false,
+   "id": "fontaines-d-c-dogrel",
+   "artworkUrl": "https://i.discogs.com/59u_1Bl0gDUBMTtLWtIl0iabgUxRdamoJoOTyazJKho/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTY2/Njg5LTE2MDI2MzE4/MzEtODI0MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Walkmen",
+   "title": "Bows + Arrows",
+   "year": 2004,
+   "country": "us",
+   "blurb": "The Rat e amplificatori vintage: il lato adulto della scena NYC",
+   "startHere": false,
+   "id": "the-walkmen-bows-arrows",
+   "artworkUrl": "https://i.discogs.com/i0tU8FZpyk9QBN7FyMm-Wvapb7989XIXfvf2Ql7j6cM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjg2/NzgtMTYyNTYyNTY0/OC04Njk0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Rapture",
+   "title": "Echoes",
+   "year": 2003,
+   "country": "us",
+   "blurb": "House of Jealous Lovers: il dance-punk targato DFA",
+   "startHere": false,
+   "id": "the-rapture-echoes",
+   "artworkUrl": "https://i.discogs.com/SKjG_h-GFD9Hg1CmF5GXCrFdC6EZKGMr-06P93i9AOc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjk1/NC0xNjU0NzYzODE2/LTc1NDUuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Hives",
+   "title": "Veni Vidi Vicious",
+   "year": 2000,
+   "country": "se",
+   "blurb": "Garage svedese in uniforme: energia teatrale e singoli fulminei",
+   "startHere": false,
+   "id": "the-hives-veni-vidi-vicious",
+   "artworkUrl": "https://i.discogs.com/tdbVB94pPk-FdPxDyADFHSwlmlUGh8Nf_e1_4QTUjX0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDM0/NTEtMTQ1ODU3OTAx/NC0xOTY5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Strokes",
+   "title": "Room on Fire",
+   "year": 2003,
+   "country": "us",
+   "blurb": "La stessa formula rifinita: sottovalutato al tempo, rivalutato poi",
+   "startHere": false,
+   "id": "the-strokes-room-on-fire",
+   "artworkUrl": "https://i.discogs.com/7SeZEDfWt_LC6TRJ_eMDM2RJNZZAQvyhdiW8QrChz2k/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTU3/MjctMTQ4NTI2OTEx/Ni04NzEzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Interpol",
+   "title": "Antics",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Più luminoso del debutto: Slow Hands e sicurezza da headliner",
+   "startHere": false,
+   "id": "interpol-antics",
+   "artworkUrl": "https://i.discogs.com/bI95vb7f2U0ggpj-QHqodMHbMKE4wZpw6tbwKw3sjR8/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDY5/Mi0xNjg5NzI4Mjc3/LTY1MTEuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Killers",
+   "title": "Hot Fuss",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Las Vegas incontra la new wave: Mr. Brightside è per sempre",
+   "startHere": false,
+   "id": "the-killers-hot-fuss",
+   "artworkUrl": "https://i.discogs.com/BqcZyer85rFQ2re-o0gfcEG-5UnjeuBRqOyKKCCfbxI/rs:fit/g:sm/q:90/h:520/w:520/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5MjYy/Ny0xMzgyNzI4ODcz/LTM0MDEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Kings of Leon",
+   "title": "Youth & Young Manhood",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Southern garage di famiglia: prima della svolta da stadio",
+   "startHere": false,
+   "id": "kings-of-leon-youth-young-manhood",
+   "artworkUrl": "https://i.discogs.com/dOlB8kOryM_QZImjjd10j34MbSo7I56RmEXsuHl3f4Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDUw/MzAtMTQ3OTk4ODEz/Mi05NDc5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Savages",
+   "title": "Silence Yourself",
+   "year": 2013,
+   "country": "gb",
+   "blurb": "Quartetto femminile londinese: intensità post-punk senza ironia",
+   "startHere": false,
+   "id": "savages-silence-yourself",
+   "artworkUrl": "https://i.discogs.com/o7qxTvrTcCV-4JtwsAJFR--qNbaijHEs4TgZ8FMBGhM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTU2/NjUtMTM2OTQ0NTE2/NC05NTI1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Protomartyr",
+   "title": "The Agent Intellect",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Detroit letteraria e cupa: la voce monologante di Joe Casey",
+   "startHere": false,
+   "id": "protomartyr-the-agent-intellect",
+   "artworkUrl": "https://i.discogs.com/_VPMtz898vu0B16mgHlOhfyYZLFKGyud6NLvFioq14w/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzg4/NTgtMTUxNDA4NTA1/Mi04NTAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Iceage",
+   "title": "You're Nothing",
+   "year": 2013,
+   "country": "dk",
+   "blurb": "Punk danese febbrile: il collasso come forma espressiva",
+   "startHere": false,
+   "id": "iceage-you-re-nothing",
+   "artworkUrl": "https://i.discogs.com/K_jMKg86Fx9r6BtbN0O_rMVwr8ZacUNsiSnfaNDueCw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTQ3/ODAtMTYzODExMjk3/Mi02MDAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shame",
+   "title": "Songs of Praise",
+   "year": 2018,
+   "country": "gb",
+   "blurb": "Sudore da South London: la scena Windmill al debutto",
+   "startHere": false,
+   "id": "shame-songs-of-praise",
+   "artworkUrl": "https://i.discogs.com/7b-LAe8Gb4v1_aBOalwGqNeN7c_G9c6wr4w6919AWHg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzE1/NjYyLTE1MTY4MDU3/MDctMTQ4Ni5qcGVn.jpeg"
+  }
+ ]
 }

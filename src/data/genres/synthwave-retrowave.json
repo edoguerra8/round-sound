@@ -1,307 +1,223 @@
 {
-  "id": "synthwave-retrowave",
-  "title": "Synthwave & Retrowave",
-  "family": "electronic",
-  "palette": {
-    "bg": "#f5eef8",
-    "accent": "#9b59b6",
-    "fg": "#1a1a1a"
+ "id": "synthwave-retrowave",
+ "title": "Synthwave & Retrowave",
+ "family": "electronic",
+ "palette": {
+  "bg": "#f5eef8",
+  "accent": "#9b59b6",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Synthwave & Retrowave: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Kavinsky",
+   "title": "OutRun",
+   "year": 2013,
+   "country": "fr",
+   "blurb": "Il mito del pilota risorto in Testarossa: la retrowave trova il suo emblema",
+   "startHere": true,
+   "id": "kavinsky-outrun",
+   "artworkUrl": "https://i.discogs.com/lTHVUg-9kxy9YDaqpQo0Oz-FGLJ4cbIoKlG_LoXmeoQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTg4/MjItMTYyMjI4Nzc2/MC05OTUwLmpwZWc.jpeg"
   },
-  "intro": "Synthwave & Retrowave: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Kavinsky",
-      "title": "OutRun",
-      "year": 2013,
-      "country": "fr",
-      "blurb": "Il mito del pilota risorto in Testarossa: la retrowave trova il suo emblema",
-      "startHere": true,
-      "id": "kavinsky-outrun",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/lTHVUg-9kxy9YDaqpQo0Oz-FGLJ4cbIoKlG_LoXmeoQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTg4/MjItMTYyMjI4Nzc2/MC05OTUwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Perturbator",
-      "title": "Dangerous Days",
-      "year": 2014,
-      "country": "fr",
-      "blurb": "Darksynth al vertice: distopia cyberpunk, chiesa di John Carpenter",
-      "startHere": true,
-      "id": "perturbator-dangerous-days",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/OXFXjvMpEB30T79iHlnHpO3HATqcwU18AndjwqZPS-E/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MDUz/NjUtMTQwMzE2NDMy/OC05MzQ0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "Drive OST",
-      "year": 2011,
-      "country": "us",
-      "blurb": "Il film che ha portato la synthwave al mondo: Kavinsky, College, Martinez",
-      "startHere": true,
-      "id": "aavv-drive-ost",
-      "grid": {
-        "col": 3,
-        "row": 1
-      }
-    },
-    {
-      "artist": "The Midnight",
-      "title": "Endless Summer",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Sax, nostalgia e ritornelli: il volto pop e sentimentale della scena",
-      "startHere": true,
-      "id": "the-midnight-endless-summer",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Q8z-VeYfUdrGN7W4C4PVBjXLExPL7Ya1OdXPUZABoE4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTE1/MDQxLTE1NTk1MTAy/NzMtMjgyNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "College",
-      "title": "Secret Diary",
-      "year": 2008,
-      "country": "fr",
-      "blurb": "La scena Valerie in nuce: eleganza synth-pop notturna pre-Drive",
-      "startHere": false,
-      "id": "college-secret-diary",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/hRtzRd4ifXDQzoe71ZNIfx5zT-gnfDOLeOpAi45abgU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTQ1/NTgtMTM3MDg2ODA4/NS01OTAzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Com Truise",
-      "title": "Galactic Melt",
-      "year": 2011,
-      "country": "us",
-      "blurb": "Funk robotico slow-motion: la via boards-of-canadiana alla synthwave",
-      "startHere": false,
-      "id": "com-truise-galactic-melt",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/wgLxNvjpqMo3tXukPGTsEM1YWnkVLCQL1f6TDhKfEQU/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDcy/MzU5LTE2ODE5ODgz/MjYtNjM1OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Carpenter Brut",
-      "title": "Trilogy",
-      "year": 2015,
-      "country": "fr",
-      "blurb": "Le tre EP fondative riunite: darksynth muscolare e cinematica",
-      "startHere": false,
-      "id": "carpenter-brut-trilogy",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/5qlqKiGihn4e4YuT5Oj8KWQ8eCVGpg6U2GKrcNJgAFY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTAw/MzQzLTE2NDMwMjkw/MTctNTA5Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "John Carpenter",
-      "title": "Lost Themes",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Il maestro reclama il trono: temi per film mai girati",
-      "startHere": false,
-      "id": "john-carpenter-lost-themes",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/IZX9K9ghZ4tGk8cYPIPsNSdsEz1vW4qF3CEft3MGKFU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODQ0/ODYtMTQyMjUyODkw/Ny0zNzYzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "FM-84",
-      "title": "Atlas",
-      "year": 2016,
-      "country": "gb",
-      "blurb": "Dreamwave con voci: il tramonto californiano in formato canzone",
-      "startHere": false,
-      "id": "fm-84-atlas",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/BYaZbj5oyDZxrNA9kt19zdKViu73KqJ440R5C8NIxtE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTQ0/MTgzLTE2NTI4MDk4/MjMtNjU0OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Mitch Murder",
-      "title": "Current Events",
-      "year": 2013,
-      "country": "se",
-      "blurb": "Artigianato svedese anni 80: funk FM e VHS con grazia melodica",
-      "startHere": false,
-      "id": "mitch-murder-current-events",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Rsbz-26ybvx3ZCiR7iZAXt__GAUfCab3b3_svcQbg0w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzkz/Nzc0LTE3MjkyOTQz/MDItODQ5Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Lazerhawk",
-      "title": "Redline",
-      "year": 2010,
-      "country": "us",
-      "blurb": "Outrun delle origini: motori, griglie al neon e sequencer al massimo",
-      "startHere": false,
-      "id": "lazerhawk-redline",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/qgZeQSKGbiXFVsExoEi5vGDeNO4tNkrz3OVTPRsw3qE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTA0/OTYyLTE2MTE2MTQy/NDItOTY4Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Miami Nights 1984",
-      "title": "Turbulence",
-      "year": 2010,
-      "country": "ca",
-      "blurb": "Miami Vice come stato mentale: prima ondata outrun in purezza",
-      "startHere": false,
-      "id": "miami-nights-1984-turbulence",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/G1sARtByXWTMkc4c8IrtC3__UXe1XOQLmCn5lXhVdYU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODU2/OTg4LTE2NDM5Nzgw/NjMtNDc0Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Gunship",
-      "title": "GUNSHIP",
-      "year": 2015,
-      "country": "gb",
-      "blurb": "Synthwave in formato band: epica VHS con cuore rock",
-      "startHere": false,
-      "id": "gunship-gunship",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/tlcIOaLuKftXqJLTJaqIFw3lQ2usotWTL-6gBFZEaqc/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjA3/MjQ3LTE1MzEyNDgy/MjEtODM5NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Timecop1983",
-      "title": "Night Drive",
-      "year": 2018,
-      "country": "xx",
-      "blurb": "Dreamwave romantica: la guida notturna come genere a sé",
-      "startHere": false,
-      "id": "timecop1983-night-drive",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/IRVwRVukf9KQaRXyEisU8hKs7YthoOlZawc63kd6Bwg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzkx/NDE3LTE1NDIwMjYx/OTAtMzU0OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Dance with the Dead",
-      "title": "The Shape",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Chitarre metal su griglie synth: il lato horror-muscolare della scena",
-      "startHere": false,
-      "id": "dance-with-the-dead-the-shape",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/UAifhKh49hfBMLGwH-AzEpA9ANnx0-axb_IAXewh4ws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDE5/MzI4LTE0OTAyMzkw/MTAtNDY3OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Power Glove",
-      "title": "Far Cry 3: Blood Dragon OST",
-      "year": 2013,
-      "country": "au",
-      "blurb": "Parodia e amore per gli 80: la colonna sonora che vale il gioco",
-      "startHere": false,
-      "id": "power-glove-far-cry-3-blood-dragon-ost",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cf/f2/16/cff21698-d08b-33cc-8bfa-91e84f90a6c3/3700551747474_cover.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/far-cry-3-blood-dragon-original-game-soundtrack/636431312"
-    },
-    {
-      "artist": "Electric Youth",
-      "title": "Innerworld",
-      "year": 2014,
-      "country": "ca",
-      "blurb": "La voce di Real Hero in formato album: dream-synth adolescenziale",
-      "startHere": false,
-      "id": "electric-youth-innerworld",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/tfDn59OHVCNWxk2mhS56b1zQ3QIq3JzBLzwPi9Xp4Hc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjYx/NTgtMTYyNjc4MjYy/NS04MzQzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Chromatics",
-      "title": "Kill for Love",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Italians Do It Better: synth noir e pop spettrale oltre la retromania",
-      "startHere": false,
-      "id": "chromatics-kill-for-love",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/GmdagXE3dCzazWMAJ2PzfTo-YHFUrple9ZyiqT9TfyA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzcw/MjUtMTMzOTk2MzEw/My03MTQ1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Symmetry",
-      "title": "Themes for an Imaginary Film",
-      "year": 2011,
-      "country": "us",
-      "blurb": "Johnny Jewel: due ore di score immaginario, il lato ambient del neon",
-      "startHere": false,
-      "id": "symmetry-themes-for-an-imaginary-film",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/rRX7feIHt7K7PbbmNdFo29ytB6REe5fk9SFZcf2ssoQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM3/NTEtMTQ5ODg5NTYz/My0xOTY0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Dan Terminus",
-      "title": "The Wrath of Code",
-      "year": 2015,
-      "country": "fr",
-      "blurb": "Darksynth iper-cinetica: la variante più violenta e digitale",
-      "startHere": false,
-      "id": "dan-terminus-the-wrath-of-code",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/wjDL3pPUYlF1fR3e4Ilj3mI2nAL3nBbJyWGUmRNZXhE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNTcx/MTItMTQ4NjMxOTAz/Ny0yNTI3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "HOME",
-      "title": "Odyssey",
-      "year": 2014,
-      "country": "us",
-      "blurb": "Resting state wave: il classico lo-fi che ha travalicato la scena",
-      "startHere": false,
-      "id": "home-odyssey",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/0HvqCEsIkgursUlU3szZdM0kAbX2etgT9gxOdcw0dd4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MTIz/MDUtMTQ4MDExNDE3/Ny01ODYwLmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Perturbator",
+   "title": "Dangerous Days",
+   "year": 2014,
+   "country": "fr",
+   "blurb": "Darksynth al vertice: distopia cyberpunk, chiesa di John Carpenter",
+   "startHere": true,
+   "id": "perturbator-dangerous-days",
+   "artworkUrl": "https://i.discogs.com/OXFXjvMpEB30T79iHlnHpO3HATqcwU18AndjwqZPS-E/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MDUz/NjUtMTQwMzE2NDMy/OC05MzQ0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "Drive OST",
+   "year": 2011,
+   "country": "us",
+   "blurb": "Il film che ha portato la synthwave al mondo: Kavinsky, College, Martinez",
+   "startHere": true,
+   "id": "aavv-drive-ost"
+  },
+  {
+   "artist": "The Midnight",
+   "title": "Endless Summer",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Sax, nostalgia e ritornelli: il volto pop e sentimentale della scena",
+   "startHere": true,
+   "id": "the-midnight-endless-summer",
+   "artworkUrl": "https://i.discogs.com/Q8z-VeYfUdrGN7W4C4PVBjXLExPL7Ya1OdXPUZABoE4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTE1/MDQxLTE1NTk1MTAy/NzMtMjgyNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "College",
+   "title": "Secret Diary",
+   "year": 2008,
+   "country": "fr",
+   "blurb": "La scena Valerie in nuce: eleganza synth-pop notturna pre-Drive",
+   "startHere": false,
+   "id": "college-secret-diary",
+   "artworkUrl": "https://i.discogs.com/hRtzRd4ifXDQzoe71ZNIfx5zT-gnfDOLeOpAi45abgU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTQ1/NTgtMTM3MDg2ODA4/NS01OTAzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Com Truise",
+   "title": "Galactic Melt",
+   "year": 2011,
+   "country": "us",
+   "blurb": "Funk robotico slow-motion: la via boards-of-canadiana alla synthwave",
+   "startHere": false,
+   "id": "com-truise-galactic-melt",
+   "artworkUrl": "https://i.discogs.com/wgLxNvjpqMo3tXukPGTsEM1YWnkVLCQL1f6TDhKfEQU/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDcy/MzU5LTE2ODE5ODgz/MjYtNjM1OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Carpenter Brut",
+   "title": "Trilogy",
+   "year": 2015,
+   "country": "fr",
+   "blurb": "Le tre EP fondative riunite: darksynth muscolare e cinematica",
+   "startHere": false,
+   "id": "carpenter-brut-trilogy",
+   "artworkUrl": "https://i.discogs.com/5qlqKiGihn4e4YuT5Oj8KWQ8eCVGpg6U2GKrcNJgAFY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTAw/MzQzLTE2NDMwMjkw/MTctNTA5Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "John Carpenter",
+   "title": "Lost Themes",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Il maestro reclama il trono: temi per film mai girati",
+   "startHere": false,
+   "id": "john-carpenter-lost-themes",
+   "artworkUrl": "https://i.discogs.com/IZX9K9ghZ4tGk8cYPIPsNSdsEz1vW4qF3CEft3MGKFU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODQ0/ODYtMTQyMjUyODkw/Ny0zNzYzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "FM-84",
+   "title": "Atlas",
+   "year": 2016,
+   "country": "gb",
+   "blurb": "Dreamwave con voci: il tramonto californiano in formato canzone",
+   "startHere": false,
+   "id": "fm-84-atlas",
+   "artworkUrl": "https://i.discogs.com/BYaZbj5oyDZxrNA9kt19zdKViu73KqJ440R5C8NIxtE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTQ0/MTgzLTE2NTI4MDk4/MjMtNjU0OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mitch Murder",
+   "title": "Current Events",
+   "year": 2013,
+   "country": "se",
+   "blurb": "Artigianato svedese anni 80: funk FM e VHS con grazia melodica",
+   "startHere": false,
+   "id": "mitch-murder-current-events",
+   "artworkUrl": "https://i.discogs.com/Rsbz-26ybvx3ZCiR7iZAXt__GAUfCab3b3_svcQbg0w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzkz/Nzc0LTE3MjkyOTQz/MDItODQ5Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Lazerhawk",
+   "title": "Redline",
+   "year": 2010,
+   "country": "us",
+   "blurb": "Outrun delle origini: motori, griglie al neon e sequencer al massimo",
+   "startHere": false,
+   "id": "lazerhawk-redline",
+   "artworkUrl": "https://i.discogs.com/qgZeQSKGbiXFVsExoEi5vGDeNO4tNkrz3OVTPRsw3qE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTA0/OTYyLTE2MTE2MTQy/NDItOTY4Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Miami Nights 1984",
+   "title": "Turbulence",
+   "year": 2010,
+   "country": "ca",
+   "blurb": "Miami Vice come stato mentale: prima ondata outrun in purezza",
+   "startHere": false,
+   "id": "miami-nights-1984-turbulence",
+   "artworkUrl": "https://i.discogs.com/G1sARtByXWTMkc4c8IrtC3__UXe1XOQLmCn5lXhVdYU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODU2/OTg4LTE2NDM5Nzgw/NjMtNDc0Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Gunship",
+   "title": "GUNSHIP",
+   "year": 2015,
+   "country": "gb",
+   "blurb": "Synthwave in formato band: epica VHS con cuore rock",
+   "startHere": false,
+   "id": "gunship-gunship",
+   "artworkUrl": "https://i.discogs.com/tlcIOaLuKftXqJLTJaqIFw3lQ2usotWTL-6gBFZEaqc/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjA3/MjQ3LTE1MzEyNDgy/MjEtODM5NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Timecop1983",
+   "title": "Night Drive",
+   "year": 2018,
+   "country": "xx",
+   "blurb": "Dreamwave romantica: la guida notturna come genere a sé",
+   "startHere": false,
+   "id": "timecop1983-night-drive",
+   "artworkUrl": "https://i.discogs.com/IRVwRVukf9KQaRXyEisU8hKs7YthoOlZawc63kd6Bwg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzkx/NDE3LTE1NDIwMjYx/OTAtMzU0OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Dance with the Dead",
+   "title": "The Shape",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Chitarre metal su griglie synth: il lato horror-muscolare della scena",
+   "startHere": false,
+   "id": "dance-with-the-dead-the-shape",
+   "artworkUrl": "https://i.discogs.com/UAifhKh49hfBMLGwH-AzEpA9ANnx0-axb_IAXewh4ws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDE5/MzI4LTE0OTAyMzkw/MTAtNDY3OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Power Glove",
+   "title": "Far Cry 3: Blood Dragon OST",
+   "year": 2013,
+   "country": "au",
+   "blurb": "Parodia e amore per gli 80: la colonna sonora che vale il gioco",
+   "startHere": false,
+   "id": "power-glove-far-cry-3-blood-dragon-ost",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cf/f2/16/cff21698-d08b-33cc-8bfa-91e84f90a6c3/3700551747474_cover.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/far-cry-3-blood-dragon-original-game-soundtrack/636431312"
+  },
+  {
+   "artist": "Electric Youth",
+   "title": "Innerworld",
+   "year": 2014,
+   "country": "ca",
+   "blurb": "La voce di Real Hero in formato album: dream-synth adolescenziale",
+   "startHere": false,
+   "id": "electric-youth-innerworld",
+   "artworkUrl": "https://i.discogs.com/tfDn59OHVCNWxk2mhS56b1zQ3QIq3JzBLzwPi9Xp4Hc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjYx/NTgtMTYyNjc4MjYy/NS04MzQzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Chromatics",
+   "title": "Kill for Love",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Italians Do It Better: synth noir e pop spettrale oltre la retromania",
+   "startHere": false,
+   "id": "chromatics-kill-for-love",
+   "artworkUrl": "https://i.discogs.com/GmdagXE3dCzazWMAJ2PzfTo-YHFUrple9ZyiqT9TfyA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzcw/MjUtMTMzOTk2MzEw/My03MTQ1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Symmetry",
+   "title": "Themes for an Imaginary Film",
+   "year": 2011,
+   "country": "us",
+   "blurb": "Johnny Jewel: due ore di score immaginario, il lato ambient del neon",
+   "startHere": false,
+   "id": "symmetry-themes-for-an-imaginary-film",
+   "artworkUrl": "https://i.discogs.com/rRX7feIHt7K7PbbmNdFo29ytB6REe5fk9SFZcf2ssoQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM3/NTEtMTQ5ODg5NTYz/My0xOTY0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dan Terminus",
+   "title": "The Wrath of Code",
+   "year": 2015,
+   "country": "fr",
+   "blurb": "Darksynth iper-cinetica: la variante più violenta e digitale",
+   "startHere": false,
+   "id": "dan-terminus-the-wrath-of-code",
+   "artworkUrl": "https://i.discogs.com/wjDL3pPUYlF1fR3e4Ilj3mI2nAL3nBbJyWGUmRNZXhE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNTcx/MTItMTQ4NjMxOTAz/Ny0yNTI3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "HOME",
+   "title": "Odyssey",
+   "year": 2014,
+   "country": "us",
+   "blurb": "Resting state wave: il classico lo-fi che ha travalicato la scena",
+   "startHere": false,
+   "id": "home-odyssey",
+   "artworkUrl": "https://i.discogs.com/0HvqCEsIkgursUlU3szZdM0kAbX2etgT9gxOdcw0dd4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MTIz/MDUtMTQ4MDExNDE3/Ny01ODYwLmpwZWc.jpeg"
+  }
+ ]
 }

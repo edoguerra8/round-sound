@@ -1,293 +1,213 @@
 {
-  "id": "post-hardcore",
-  "title": "Post-Hardcore",
-  "family": "punk",
-  "palette": {
-    "bg": "#ebf5fb",
-    "accent": "#2980b9",
-    "fg": "#1a1a1a"
+ "id": "post-hardcore",
+ "title": "Post-Hardcore",
+ "family": "punk",
+ "palette": {
+  "bg": "#ebf5fb",
+  "accent": "#2980b9",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Post-Hardcore: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Refused",
+   "title": "The Shape of Punk to Come",
+   "year": 1998,
+   "country": "se",
+   "blurb": "Manifesto svedese tra hardcore, elettronica e jazz: il futuro annunciato",
+   "startHere": true,
+   "id": "refused-the-shape-of-punk-to-come",
+   "artworkUrl": "https://i.discogs.com/_PWXAbzNKI7mX6jcG-lBBLEOX3t2h0wDdtl9LWRehNk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDYz/MzI5LTE2NDU5ODg2/NjUtNDg0My5qcGVn.jpeg"
   },
-  "intro": "Post-Hardcore: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Refused",
-      "title": "The Shape of Punk to Come",
-      "year": 1998,
-      "country": "se",
-      "blurb": "Manifesto svedese tra hardcore, elettronica e jazz: il futuro annunciato",
-      "startHere": true,
-      "id": "refused-the-shape-of-punk-to-come",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/_PWXAbzNKI7mX6jcG-lBBLEOX3t2h0wDdtl9LWRehNk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDYz/MzI5LTE2NDU5ODg2/NjUtNDg0My5qcGVn.jpeg"
-    },
-    {
-      "artist": "At the Drive-In",
-      "title": "Relationship of Command",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Isteria controllata e produzione enorme: il post-hardcore al vertice pop",
-      "startHere": true,
-      "id": "at-the-drive-in-relationship-of-command",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/nuOe_OmK_hpGLYsjZbATFwMWmz9RrMRsH35LiXFs1lk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTE4/Ni0xNTczNDM4NDQ2/LTQyODIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Fugazi",
-      "title": "13 Songs",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Waiting Room e il basso di Joe Lally: il dub entra nell'hardcore",
-      "startHere": false,
-      "id": "fugazi-13-songs",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/PYrlZVMLFOyGwMlFZmHL4psZvh0rXmdOWAmAw6O58zs/rs:fit/g:sm/q:90/h:400/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjg4/MTMtMTMxNDI5NTMw/NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Fugazi",
-      "title": "In on the Kill Taker",
-      "year": 1993,
-      "country": "us",
-      "blurb": "Il loro disco più abrasivo: tensione continua tra rumore e canzone",
-      "startHere": false,
-      "id": "fugazi-in-on-the-kill-taker",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/JJLZykr7GcqcPEwciLax1jsz73jphD9PNH4h1UJOX7E/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDAx/MjMtMTQ4NzE3MzYw/MC02MzIwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Fugazi",
-      "title": "The Argument",
-      "year": 2001,
-      "country": "us",
-      "blurb": "Congedo maturo e stratificato: melodia e dissonanza in equilibrio perfetto",
-      "startHere": false,
-      "id": "fugazi-the-argument",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/J9iMBSQkgjOpV7_VXjlVn6ohCGgYHoi0kmQ1fpW1Z98/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MTE1/OC0xMjUwNjc2OTM4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Unwound",
-      "title": "Repetition",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Cupo, angolare, ipnotico: il gruppo più sottovalutato degli anni '90.",
-      "startHere": false,
-      "id": "unwound-repetition",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/j1m4WaIBKQzLfW5a3mhE-aiGkFgecNvpXiHQ9pqmwwM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQw/MzItMTUwNDE3NTg0/Ny00Mzg1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Helmet",
-      "title": "Meantime",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Riff a martello e precisione chirurgica: il groove del post-hardcore.",
-      "startHere": false,
-      "id": "helmet-meantime",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/3yFhLmZx2UjrHQKEafe9x9xGo7lGVFcWl8rDmrPtEpg/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTU2/My0xMjQ4MDE4MjA5/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Embrace",
-      "title": "Embrace",
-      "year": 1987,
-      "country": "us",
-      "blurb": "MacKaye tra Minor Threat e Fugazi: il Revolution Summer in forma di LP",
-      "startHere": false,
-      "id": "embrace-embrace",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/d6Xc4YQzKA90c-G9lPuOwKRiFEJNI4TEWzCnB2DRqxc/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NDkz/NDktMTQwMDM0NzUz/My01Njk5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Quicksand",
-      "title": "Slip",
-      "year": 1993,
-      "country": "us",
-      "blurb": "Groove post-NYHC: il modello di tutto l'alternative metal onesto",
-      "startHere": false,
-      "id": "quicksand-slip",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/cRDZ3uyAkG-zJm90pQHDNf5xhtBOaB6TwOYAUPVMkSo/rs:fit/g:sm/q:90/h:596/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDg4/ODMtMTIzNDU1ODE2/NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jawbox",
-      "title": "For Your Own Special Sweetheart",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Angoli e melodia da manuale Dischord in versione major",
-      "startHere": false,
-      "id": "jawbox-for-your-own-special-sweetheart",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/-UpZIYNitY5sxbGreC7uLbVCEm4A5tqGNHxNNeN3ahQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzEy/MTgtMTI1OTY0Mzg2/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Nation of Ulysses",
-      "title": "13-Point Program to Destroy America",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Agit-prop e caos jazz-punk: stile e ideologia come armi",
-      "startHere": false,
-      "id": "the-nation-of-ulysses-13-point-program-to-destroy-america",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/WQXGaPRoH7_FCEH-LvZaOM2ZNAtYz8vOSytq-J8Qibg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjEx/NDItMTE5Mzc2NzUw/MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "mclusky",
-      "title": "mclusky Do Dallas",
-      "year": 2002,
-      "country": "gb",
-      "blurb": "Sarcasmo gallese e dinamiche alla Albini: il post-hardcore più divertente",
-      "startHere": false,
-      "id": "mclusky-mclusky-do-dallas",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/CAX54ACkQ_AvBizsdDwkceJ9zQ4Dn_eShd5AXY6MIlc/rs:fit/g:sm/q:90/h:145/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjA5/MDMtMTIzNTIyMDM0/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Touché Amoré",
-      "title": "Stage Four",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Il lutto elaborato in pubblico: la wave emotiva anni 2010 al suo apice",
-      "startHere": false,
-      "id": "touche-amore-stage-four",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/spQGz0k1K3k_ygvbSG3ZIsbXGNq5DSk-ACzwiN7jnvU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDky/NzAtMTY2MDUwNjIx/Ni0zNjkwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Shudder to Think",
-      "title": "Pony Express Record",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Post-hardcore glam e obliquo: melodie impossibili su Dischord-major.",
-      "startHere": false,
-      "id": "shudder-to-think-pony-express-record",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/2wKlhW38vmLaiAVOVeXAaXxk3cSZgv2uizmWlGiUcAI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjc2/NzQ5LTE3NDU0OTIy/MTctODMyMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Glassjaw",
-      "title": "Worship and Tribute",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Furia e melodia da Long Island: influenza enorme sul post-hardcore 2000s.",
-      "startHere": false,
-      "id": "glassjaw-worship-and-tribute",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/3QppOjHIQb5HMLdV7nH6QNHvNFSjVHvueqzQFuARM54/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDY5/NDktMTc3MDA2NTAx/MS02MDE2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Cursive",
-      "title": "Domestica",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Un divorzio raccontato a chitarre spezzate: concept lancinante.",
-      "startHere": false,
-      "id": "cursive-domestica",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/2-0OvmsmllUDkdZbPfC1Ym_RQnGScKyPH2nZwttgHHM/rs:fit/g:sm/q:90/h:694/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzky/NDktMTY0OTExOTIz/My02NTM4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "La Dispute",
-      "title": "Wildlife",
-      "year": 2011,
-      "country": "us",
-      "blurb": "Spoken word e catarsi: la terza ondata al suo apice narrativo.",
-      "startHere": false,
-      "id": "la-dispute-wildlife",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/AHvot8dce07Vb-hTCdxjBFa-6IT-Jpsn18KrDkNGDiw/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDY2/NDktMTYyMjQ5MzY1/MC0zMTY5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Title Fight",
-      "title": "Floral Green",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Dove il post-hardcore incontra lo shoegaze: ponte generazionale.",
-      "startHere": false,
-      "id": "title-fight-floral-green",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/KFYMdXGRxBnajOlxwLuNT8n_b2Ax3osW03UDx-tzFa8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDYy/MDQtMTc0OTQ4NzA5/OS02MDkwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Hot Snakes",
-      "title": "Suicide Invoice",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Reis e Froberg dopo i Jehu: più diretto, altrettanto tagliente.",
-      "startHere": false,
-      "id": "hot-snakes-suicide-invoice",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/fiTpS_C0tAw_ldXbxrykE5UXbqAXce3pXUKbxjyAsM4/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjA2/OTUtMTI1Mjc2ODQ3/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Fucked Up",
-      "title": "The Chemistry of Common Life",
-      "year": 2008,
-      "country": "ca",
-      "blurb": "Hardcore espanso e stratificato: ambizione da art rock, voce da bestia.",
-      "startHere": false,
-      "id": "fucked-up-the-chemistry-of-common-life",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/OH7-Yre6HVDEY6DsJVlsf2f3fmdFPg9meIc62xKqIas/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTI5/ODMtMTIyNTIyMDMy/Ny5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "At the Drive-In",
+   "title": "Relationship of Command",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Isteria controllata e produzione enorme: il post-hardcore al vertice pop",
+   "startHere": true,
+   "id": "at-the-drive-in-relationship-of-command",
+   "artworkUrl": "https://i.discogs.com/nuOe_OmK_hpGLYsjZbATFwMWmz9RrMRsH35LiXFs1lk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTE4/Ni0xNTczNDM4NDQ2/LTQyODIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Fugazi",
+   "title": "13 Songs",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Waiting Room e il basso di Joe Lally: il dub entra nell'hardcore",
+   "startHere": false,
+   "id": "fugazi-13-songs",
+   "artworkUrl": "https://i.discogs.com/PYrlZVMLFOyGwMlFZmHL4psZvh0rXmdOWAmAw6O58zs/rs:fit/g:sm/q:90/h:400/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjg4/MTMtMTMxNDI5NTMw/NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Fugazi",
+   "title": "In on the Kill Taker",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Il loro disco più abrasivo: tensione continua tra rumore e canzone",
+   "startHere": false,
+   "id": "fugazi-in-on-the-kill-taker",
+   "artworkUrl": "https://i.discogs.com/JJLZykr7GcqcPEwciLax1jsz73jphD9PNH4h1UJOX7E/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDAx/MjMtMTQ4NzE3MzYw/MC02MzIwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Fugazi",
+   "title": "The Argument",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Congedo maturo e stratificato: melodia e dissonanza in equilibrio perfetto",
+   "startHere": false,
+   "id": "fugazi-the-argument",
+   "artworkUrl": "https://i.discogs.com/J9iMBSQkgjOpV7_VXjlVn6ohCGgYHoi0kmQ1fpW1Z98/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MTE1/OC0xMjUwNjc2OTM4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Unwound",
+   "title": "Repetition",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Cupo, angolare, ipnotico: il gruppo più sottovalutato degli anni '90.",
+   "startHere": false,
+   "id": "unwound-repetition",
+   "artworkUrl": "https://i.discogs.com/j1m4WaIBKQzLfW5a3mhE-aiGkFgecNvpXiHQ9pqmwwM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQw/MzItMTUwNDE3NTg0/Ny00Mzg1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Helmet",
+   "title": "Meantime",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Riff a martello e precisione chirurgica: il groove del post-hardcore.",
+   "startHere": false,
+   "id": "helmet-meantime",
+   "artworkUrl": "https://i.discogs.com/3yFhLmZx2UjrHQKEafe9x9xGo7lGVFcWl8rDmrPtEpg/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTU2/My0xMjQ4MDE4MjA5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Embrace",
+   "title": "Embrace",
+   "year": 1987,
+   "country": "us",
+   "blurb": "MacKaye tra Minor Threat e Fugazi: il Revolution Summer in forma di LP",
+   "startHere": false,
+   "id": "embrace-embrace",
+   "artworkUrl": "https://i.discogs.com/d6Xc4YQzKA90c-G9lPuOwKRiFEJNI4TEWzCnB2DRqxc/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NDkz/NDktMTQwMDM0NzUz/My01Njk5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Quicksand",
+   "title": "Slip",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Groove post-NYHC: il modello di tutto l'alternative metal onesto",
+   "startHere": false,
+   "id": "quicksand-slip",
+   "artworkUrl": "https://i.discogs.com/cRDZ3uyAkG-zJm90pQHDNf5xhtBOaB6TwOYAUPVMkSo/rs:fit/g:sm/q:90/h:596/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDg4/ODMtMTIzNDU1ODE2/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jawbox",
+   "title": "For Your Own Special Sweetheart",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Angoli e melodia da manuale Dischord in versione major",
+   "startHere": false,
+   "id": "jawbox-for-your-own-special-sweetheart",
+   "artworkUrl": "https://i.discogs.com/-UpZIYNitY5sxbGreC7uLbVCEm4A5tqGNHxNNeN3ahQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzEy/MTgtMTI1OTY0Mzg2/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Nation of Ulysses",
+   "title": "13-Point Program to Destroy America",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Agit-prop e caos jazz-punk: stile e ideologia come armi",
+   "startHere": false,
+   "id": "the-nation-of-ulysses-13-point-program-to-destroy-america",
+   "artworkUrl": "https://i.discogs.com/WQXGaPRoH7_FCEH-LvZaOM2ZNAtYz8vOSytq-J8Qibg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjEx/NDItMTE5Mzc2NzUw/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "mclusky",
+   "title": "mclusky Do Dallas",
+   "year": 2002,
+   "country": "gb",
+   "blurb": "Sarcasmo gallese e dinamiche alla Albini: il post-hardcore più divertente",
+   "startHere": false,
+   "id": "mclusky-mclusky-do-dallas",
+   "artworkUrl": "https://i.discogs.com/CAX54ACkQ_AvBizsdDwkceJ9zQ4Dn_eShd5AXY6MIlc/rs:fit/g:sm/q:90/h:145/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjA5/MDMtMTIzNTIyMDM0/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Touché Amoré",
+   "title": "Stage Four",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Il lutto elaborato in pubblico: la wave emotiva anni 2010 al suo apice",
+   "startHere": false,
+   "id": "touche-amore-stage-four",
+   "artworkUrl": "https://i.discogs.com/spQGz0k1K3k_ygvbSG3ZIsbXGNq5DSk-ACzwiN7jnvU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDky/NzAtMTY2MDUwNjIx/Ni0zNjkwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shudder to Think",
+   "title": "Pony Express Record",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Post-hardcore glam e obliquo: melodie impossibili su Dischord-major.",
+   "startHere": false,
+   "id": "shudder-to-think-pony-express-record",
+   "artworkUrl": "https://i.discogs.com/2wKlhW38vmLaiAVOVeXAaXxk3cSZgv2uizmWlGiUcAI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjc2/NzQ5LTE3NDU0OTIy/MTctODMyMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Glassjaw",
+   "title": "Worship and Tribute",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Furia e melodia da Long Island: influenza enorme sul post-hardcore 2000s.",
+   "startHere": false,
+   "id": "glassjaw-worship-and-tribute",
+   "artworkUrl": "https://i.discogs.com/3QppOjHIQb5HMLdV7nH6QNHvNFSjVHvueqzQFuARM54/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDY5/NDktMTc3MDA2NTAx/MS02MDE2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Cursive",
+   "title": "Domestica",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Un divorzio raccontato a chitarre spezzate: concept lancinante.",
+   "startHere": false,
+   "id": "cursive-domestica",
+   "artworkUrl": "https://i.discogs.com/2-0OvmsmllUDkdZbPfC1Ym_RQnGScKyPH2nZwttgHHM/rs:fit/g:sm/q:90/h:694/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzky/NDktMTY0OTExOTIz/My02NTM4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "La Dispute",
+   "title": "Wildlife",
+   "year": 2011,
+   "country": "us",
+   "blurb": "Spoken word e catarsi: la terza ondata al suo apice narrativo.",
+   "startHere": false,
+   "id": "la-dispute-wildlife",
+   "artworkUrl": "https://i.discogs.com/AHvot8dce07Vb-hTCdxjBFa-6IT-Jpsn18KrDkNGDiw/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDY2/NDktMTYyMjQ5MzY1/MC0zMTY5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Title Fight",
+   "title": "Floral Green",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Dove il post-hardcore incontra lo shoegaze: ponte generazionale.",
+   "startHere": false,
+   "id": "title-fight-floral-green",
+   "artworkUrl": "https://i.discogs.com/KFYMdXGRxBnajOlxwLuNT8n_b2Ax3osW03UDx-tzFa8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDYy/MDQtMTc0OTQ4NzA5/OS02MDkwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hot Snakes",
+   "title": "Suicide Invoice",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Reis e Froberg dopo i Jehu: più diretto, altrettanto tagliente.",
+   "startHere": false,
+   "id": "hot-snakes-suicide-invoice",
+   "artworkUrl": "https://i.discogs.com/fiTpS_C0tAw_ldXbxrykE5UXbqAXce3pXUKbxjyAsM4/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjA2/OTUtMTI1Mjc2ODQ3/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Fucked Up",
+   "title": "The Chemistry of Common Life",
+   "year": 2008,
+   "country": "ca",
+   "blurb": "Hardcore espanso e stratificato: ambizione da art rock, voce da bestia.",
+   "startHere": false,
+   "id": "fucked-up-the-chemistry-of-common-life",
+   "artworkUrl": "https://i.discogs.com/OH7-Yre6HVDEY6DsJVlsf2f3fmdFPg9meIc62xKqIas/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTI5/ODMtMTIyNTIyMDMy/Ny5qcGVn.jpeg"
+  }
+ ]
 }

@@ -1,320 +1,232 @@
 {
-  "id": "dancehall-ragga",
-  "title": "Dancehall & Ragga",
-  "family": "jamaica",
-  "palette": {
-    "bg": "#f5eef8",
-    "accent": "#9b59b6",
-    "fg": "#1a1a1a"
+ "id": "dancehall-ragga",
+ "title": "Dancehall & Ragga",
+ "family": "jamaica",
+ "palette": {
+  "bg": "#f5eef8",
+  "accent": "#9b59b6",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Dancehall & Ragga: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Wayne Smith",
+   "title": "Sleng Teng",
+   "year": 1985,
+   "country": "xx",
+   "blurb": "'Under Mi Sleng Teng' su Casio di King Jammy: il riddim digitale che cambiò tutto.",
+   "startHere": true,
+   "id": "wayne-smith-sleng-teng",
+   "artworkUrl": "https://i.discogs.com/UuD7xJD_GFL72zKIOk1id01jzKZzXMSf4oidkEcYoIc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5Nzg4/MC0xNTkwMzAwMDUw/LTUyNTkuanBlZw.jpeg"
   },
-  "intro": "Dancehall & Ragga: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "Wayne Smith",
-      "title": "Sleng Teng",
-      "year": 1985,
-      "country": "xx",
-      "blurb": "'Under Mi Sleng Teng' su Casio di King Jammy: il riddim digitale che cambiò tutto.",
-      "startHere": true,
-      "id": "wayne-smith-sleng-teng",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/UuD7xJD_GFL72zKIOk1id01jzKZzXMSf4oidkEcYoIc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5Nzg4/MC0xNTkwMzAwMDUw/LTUyNTkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Yellowman",
-      "title": "Mister Yellowman",
-      "year": 1982,
-      "country": "xx",
-      "blurb": "L'albino diventato star del dancehall: slackness e ritmiche Volcano, il primo idolo dei sound.",
-      "startHere": true,
-      "id": "yellowman-mister-yellowman",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/C571ILQ83R2_fCfos2Y0tqlCYQRvLdRi11LGkLI9oB4/rs:fit/g:sm/q:90/h:599/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODU5/Ni0xMTQ1NjM4NjI2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Shabba Ranks",
-      "title": "As Raw as Ever",
-      "year": 1991,
-      "country": "xx",
-      "blurb": "Primo Grammy dancehall: la voce gutturale del ragga che sfondò negli Stati Uniti.",
-      "startHere": true,
-      "id": "shabba-ranks-as-raw-as-ever",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/X5x7WUIFrVp487KPSERs1BOwj_zV5n1sPz3sQqfCS0g/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzQw/NDQtMTE5NDgwNjQy/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Buju Banton",
-      "title": "'Til Shiloh",
-      "year": 1995,
-      "country": "xx",
-      "blurb": "La svolta rasta del deejay: dancehall che riscopre le radici roots, 'Untold Stories' in acustico.",
-      "startHere": true,
-      "id": "buju-banton-til-shiloh",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ZalnA0Ilz_pQoxz-QCJJKuvBEgCss_dYQl0R-GpqkIM/rs:fit/g:sm/q:90/h:496/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDgy/MjUtMTMzNzE5NTY1/OC04NzcyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Super Cat",
-      "title": "Si Boops Deh",
-      "year": 1985,
-      "country": "xx",
-      "blurb": "Il 'Wild Apache' su ritmiche pre-digitali: fraseggio veloce che aprì la strada al ragga.",
-      "startHere": false,
-      "id": "super-cat-si-boops-deh",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ng6SiMZdOESE0eL9sn-GcvKmljsAyVGJRiJhTeIlfyI/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NzQw/MC0xMjc2MDkyNDYy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Barrington Levy",
-      "title": "Bounty Hunter",
-      "year": 1979,
-      "country": "xx",
-      "blurb": "La voce che inaugurò il dancehall dei primi '80 su ritmiche Roots Radics di Junjo Lawes.",
-      "startHere": false,
-      "id": "barrington-levy-bounty-hunter",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ZwM4oJyPRmkW0pgzjjG75tUzWjm30JsO5OCW4OncwZY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjkz/NDEtMTI4Mzc5NTU1/NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Eek-A-Mouse",
-      "title": "Wa-Do-Dem",
-      "year": 1981,
-      "country": "xx",
-      "blurb": "Lo stile 'sing-jay' con scat 'biddy-biddy-bong': dancehall eccentrico e inconfondibile.",
-      "startHere": false,
-      "id": "eek-a-mouse-wa-do-dem",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/qBEIVxs1mBcP_u9mvrgThYTu5u3s3qE69gFe5bqVEsE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTAy/MjctMTM3MTQxMzkx/OS0zNDI1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Vybz Kartel",
-      "title": "Pon di Gaza",
-      "year": 2010,
-      "country": "xx",
-      "blurb": "Il 'Worl' Boss' definisce il dancehall moderno: flow spietato e produzione ipertecnologica.",
-      "startHere": false,
-      "id": "vybz-kartel-pon-di-gaza",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/TU0J-GrIOvnATHXGgrSBRnQdcxnicfg1SU6gntEK_sc/rs:fit/g:sm/q:90/h:455/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Njcy/NDYtMTQwMjA4MTQ1/NS03NDY5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Beenie Man",
-      "title": "Many Moods of Moses",
-      "year": 1997,
-      "country": "xx",
-      "blurb": "'Who Am I (Sim Simma)': il 'King of the Dancehall' al culmine della sua era pop.",
-      "startHere": false,
-      "id": "beenie-man-many-moods-of-moses",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/YScIpWQQqdMWKsJbvx8WRbsEic1vuzeXUE9v2snQCdQ/rs:fit/g:sm/q:90/h:380/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTYz/MzMtMTIyOTQzOTY3/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sister Nancy",
-      "title": "One, Two...",
-      "year": 1982,
-      "country": "xx",
-      "blurb": "'Bam Bam' è il campione più usato del reggae: la prima grande deejay donna.",
-      "startHere": false,
-      "id": "sister-nancy-one-two",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/mQRErqyHz-fj4-kg23TQVAvzuUXOsEN_vATW_3m3dvo/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDQ2/OS0xNDg3NTI4OTE3/LTczMzcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sean Paul",
-      "title": "Dutty Rock",
-      "year": 2002,
-      "country": "xx",
-      "blurb": "'Get Busy' e 'Gimme the Light': il dancehall conquista le classifiche pop mondiali.",
-      "startHere": false,
-      "id": "sean-paul-dutty-rock",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/uMb1w9qk0CMIaL1UNXOtiv6VeyRF888PsVsX1YOVAVU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjc1/MDctMTE4OTYxMzYz/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tenor Saw",
-      "title": "Fever",
-      "year": 1986,
-      "country": "xx",
-      "blurb": "'Ring the Alarm' è tra i riddim più campionati: voce fragile morta troppo giovane.",
-      "startHere": false,
-      "id": "tenor-saw-fever",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/RSZ-XhcTN9HPRmo-QKQwzdqVmePth4TiAaVIgKtCK04/rs:fit/g:sm/q:90/h:559/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTk5/MDctMTQyNzQxMjA4/NC03MTI2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Popcaan",
-      "title": "Where We Come From",
-      "year": 2014,
-      "country": "xx",
-      "blurb": "Erede di Vybz Kartel: dancehall melodico e atmosferico che ha attratto il pubblico indie.",
-      "startHere": false,
-      "id": "popcaan-where-we-come-from",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/TeDrPOpTVvy24gbNH76E7uTi-YwFb2h13zoZ7iYd0W4/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MDU2/NDEtMTQ0MjkxMTU4/Ni0yMzM2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Chaka Demus & Pliers",
-      "title": "Tease Me",
-      "year": 1993,
-      "country": "xx",
-      "blurb": "Il duo che portò il ragga nelle classifiche UK: 'Murder She Wrote' fu ovunque.",
-      "startHere": false,
-      "id": "chaka-demus-pliers-tease-me",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/LdWtOIdA2amP0jrWwCpLLnV7lB4FjM50PQTiCWUyI5Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDk2/MzgtMTU0NjQ2MjI0/NS03Mzg3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Cutty Ranks",
-      "title": "The Stopper",
-      "year": 1991,
-      "country": "xx",
-      "blurb": "Ex macellaio dal flow tagliente: ragga digitale che influenzò jungle e drum'n'bass.",
-      "startHere": false,
-      "id": "cutty-ranks-the-stopper",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/4G3zb69oWNWgW8q_14OmkurcOG662JAHLsOuWUrRH30/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDk5/NC0xNTI2NjUyOTMy/LTMzOTkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Elephant Man",
-      "title": "Higher Level",
-      "year": 2002,
-      "country": "xx",
-      "blurb": "Il 'Energy God': dancehall da pista con brani-tormentone come 'Pon de River'.",
-      "startHere": false,
-      "id": "elephant-man-higher-level",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/OMbnZlhw8PSksP3SUkfnuUWi5UBdyvvjTDhU5dI7cbM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTM3/MTktMTU5NDAyMjE2/Mi01OTU4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Capleton",
-      "title": "More Fire",
-      "year": 2000,
-      "country": "xx",
-      "blurb": "Il 'Fireman' rasta: dancehall militante e infuocato di fine millennio.",
-      "startHere": false,
-      "id": "capleton-more-fire",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/YxO6PG5I0xoAxe70IJ5vzMVvjlT9SLcAG80ErR1P39s/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODE5/NC0xNDcxMTM1OTMy/LTI2MzUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sizzla",
-      "title": "Da Real Thing",
-      "year": 2002,
-      "country": "xx",
-      "blurb": "Bobo Ashanti prolifico: 'Thank You Mama' e il conscious dancehall dei Firehouse Crew.",
-      "startHere": false,
-      "id": "sizzla-da-real-thing",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/uzfHBu2nGp_MB_XNwT1rv_iZAH4f3AJXO7c7_Atdga4/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzg1/OTgtMTM4MzQ5NjEz/MC03MTk2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lady Saw",
-      "title": "Give Me the Reason",
-      "year": 1996,
-      "country": "xx",
-      "blurb": "La prima regina della slackness: provocazione e talento che aprirono la scena alle donne.",
-      "startHere": false,
-      "id": "lady-saw-give-me-the-reason",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/z2EUspsuOC7el9g9mREVdubxr0X7RUsyOPHGDOIUFFk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzE5/MzItMTUzMjQwMjQ5/OS00NTExLnBuZw.jpeg"
-    },
-    {
-      "artist": "Various Artists",
-      "title": "Greensleeves Sampler",
-      "year": 1984,
-      "country": "xx",
-      "blurb": "Etichetta chiave del dancehall UK-Giamaica: fotografia dell'era Junjo/Roots Radics.",
-      "startHere": false,
-      "id": "various-artists-greensleeves-sampler",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/p9H8B-AYSV-w_K4TFxXEEtIW3S54JMXGhxvXXp6U_bA/rs:fit/g:sm/q:90/h:640/w:406/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTg2/MTYtMTQwMDM0Njg2/Mi0yMzE0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Josey Wales",
-      "title": "The Outlaw Josey Wales",
-      "year": 1983,
-      "country": "xx",
-      "blurb": "Deejay dello Stereophonic e Volcano: toasting elegante dell'età d'oro dei sound system.",
-      "startHere": false,
-      "id": "josey-wales-the-outlaw-josey-wales",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/_W4gN1VR4R7aMZz6SJCgWUMjs2w3UE4S6uPxSWrqoyg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwOTM5/MC0xNjAzNTY4Mjg0/LTgxNjcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Ninjaman",
-      "title": "Reggae Sunsplash '90",
-      "year": 1990,
-      "country": "xx",
-      "blurb": "Il 'Don Gorgon' del clash: registrazione live che cattura la sua supremazia sul palco.",
-      "startHere": false,
-      "id": "ninjaman-reggae-sunsplash-90",
-      "grid": {
-        "col": 2,
-        "row": 5
-      }
-    }
-  ]
+  {
+   "artist": "Yellowman",
+   "title": "Mister Yellowman",
+   "year": 1982,
+   "country": "xx",
+   "blurb": "L'albino diventato star del dancehall: slackness e ritmiche Volcano, il primo idolo dei sound.",
+   "startHere": true,
+   "id": "yellowman-mister-yellowman",
+   "artworkUrl": "https://i.discogs.com/C571ILQ83R2_fCfos2Y0tqlCYQRvLdRi11LGkLI9oB4/rs:fit/g:sm/q:90/h:599/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODU5/Ni0xMTQ1NjM4NjI2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shabba Ranks",
+   "title": "As Raw as Ever",
+   "year": 1991,
+   "country": "xx",
+   "blurb": "Primo Grammy dancehall: la voce gutturale del ragga che sfondò negli Stati Uniti.",
+   "startHere": true,
+   "id": "shabba-ranks-as-raw-as-ever",
+   "artworkUrl": "https://i.discogs.com/X5x7WUIFrVp487KPSERs1BOwj_zV5n1sPz3sQqfCS0g/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzQw/NDQtMTE5NDgwNjQy/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Buju Banton",
+   "title": "'Til Shiloh",
+   "year": 1995,
+   "country": "xx",
+   "blurb": "La svolta rasta del deejay: dancehall che riscopre le radici roots, 'Untold Stories' in acustico.",
+   "startHere": true,
+   "id": "buju-banton-til-shiloh",
+   "artworkUrl": "https://i.discogs.com/ZalnA0Ilz_pQoxz-QCJJKuvBEgCss_dYQl0R-GpqkIM/rs:fit/g:sm/q:90/h:496/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDgy/MjUtMTMzNzE5NTY1/OC04NzcyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Super Cat",
+   "title": "Si Boops Deh",
+   "year": 1985,
+   "country": "xx",
+   "blurb": "Il 'Wild Apache' su ritmiche pre-digitali: fraseggio veloce che aprì la strada al ragga.",
+   "startHere": false,
+   "id": "super-cat-si-boops-deh",
+   "artworkUrl": "https://i.discogs.com/ng6SiMZdOESE0eL9sn-GcvKmljsAyVGJRiJhTeIlfyI/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NzQw/MC0xMjc2MDkyNDYy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Barrington Levy",
+   "title": "Bounty Hunter",
+   "year": 1979,
+   "country": "xx",
+   "blurb": "La voce che inaugurò il dancehall dei primi '80 su ritmiche Roots Radics di Junjo Lawes.",
+   "startHere": false,
+   "id": "barrington-levy-bounty-hunter",
+   "artworkUrl": "https://i.discogs.com/ZwM4oJyPRmkW0pgzjjG75tUzWjm30JsO5OCW4OncwZY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjkz/NDEtMTI4Mzc5NTU1/NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Eek-A-Mouse",
+   "title": "Wa-Do-Dem",
+   "year": 1981,
+   "country": "xx",
+   "blurb": "Lo stile 'sing-jay' con scat 'biddy-biddy-bong': dancehall eccentrico e inconfondibile.",
+   "startHere": false,
+   "id": "eek-a-mouse-wa-do-dem",
+   "artworkUrl": "https://i.discogs.com/qBEIVxs1mBcP_u9mvrgThYTu5u3s3qE69gFe5bqVEsE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTAy/MjctMTM3MTQxMzkx/OS0zNDI1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Vybz Kartel",
+   "title": "Pon di Gaza",
+   "year": 2010,
+   "country": "xx",
+   "blurb": "Il 'Worl' Boss' definisce il dancehall moderno: flow spietato e produzione ipertecnologica.",
+   "startHere": false,
+   "id": "vybz-kartel-pon-di-gaza",
+   "artworkUrl": "https://i.discogs.com/TU0J-GrIOvnATHXGgrSBRnQdcxnicfg1SU6gntEK_sc/rs:fit/g:sm/q:90/h:455/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Njcy/NDYtMTQwMjA4MTQ1/NS03NDY5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Beenie Man",
+   "title": "Many Moods of Moses",
+   "year": 1997,
+   "country": "xx",
+   "blurb": "'Who Am I (Sim Simma)': il 'King of the Dancehall' al culmine della sua era pop.",
+   "startHere": false,
+   "id": "beenie-man-many-moods-of-moses",
+   "artworkUrl": "https://i.discogs.com/YScIpWQQqdMWKsJbvx8WRbsEic1vuzeXUE9v2snQCdQ/rs:fit/g:sm/q:90/h:380/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTYz/MzMtMTIyOTQzOTY3/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sister Nancy",
+   "title": "One, Two...",
+   "year": 1982,
+   "country": "xx",
+   "blurb": "'Bam Bam' è il campione più usato del reggae: la prima grande deejay donna.",
+   "startHere": false,
+   "id": "sister-nancy-one-two",
+   "artworkUrl": "https://i.discogs.com/mQRErqyHz-fj4-kg23TQVAvzuUXOsEN_vATW_3m3dvo/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDQ2/OS0xNDg3NTI4OTE3/LTczMzcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sean Paul",
+   "title": "Dutty Rock",
+   "year": 2002,
+   "country": "xx",
+   "blurb": "'Get Busy' e 'Gimme the Light': il dancehall conquista le classifiche pop mondiali.",
+   "startHere": false,
+   "id": "sean-paul-dutty-rock",
+   "artworkUrl": "https://i.discogs.com/uMb1w9qk0CMIaL1UNXOtiv6VeyRF888PsVsX1YOVAVU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjc1/MDctMTE4OTYxMzYz/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tenor Saw",
+   "title": "Fever",
+   "year": 1986,
+   "country": "xx",
+   "blurb": "'Ring the Alarm' è tra i riddim più campionati: voce fragile morta troppo giovane.",
+   "startHere": false,
+   "id": "tenor-saw-fever",
+   "artworkUrl": "https://i.discogs.com/RSZ-XhcTN9HPRmo-QKQwzdqVmePth4TiAaVIgKtCK04/rs:fit/g:sm/q:90/h:559/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTk5/MDctMTQyNzQxMjA4/NC03MTI2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Popcaan",
+   "title": "Where We Come From",
+   "year": 2014,
+   "country": "xx",
+   "blurb": "Erede di Vybz Kartel: dancehall melodico e atmosferico che ha attratto il pubblico indie.",
+   "startHere": false,
+   "id": "popcaan-where-we-come-from",
+   "artworkUrl": "https://i.discogs.com/TeDrPOpTVvy24gbNH76E7uTi-YwFb2h13zoZ7iYd0W4/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MDU2/NDEtMTQ0MjkxMTU4/Ni0yMzM2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Chaka Demus & Pliers",
+   "title": "Tease Me",
+   "year": 1993,
+   "country": "xx",
+   "blurb": "Il duo che portò il ragga nelle classifiche UK: 'Murder She Wrote' fu ovunque.",
+   "startHere": false,
+   "id": "chaka-demus-pliers-tease-me",
+   "artworkUrl": "https://i.discogs.com/LdWtOIdA2amP0jrWwCpLLnV7lB4FjM50PQTiCWUyI5Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDk2/MzgtMTU0NjQ2MjI0/NS03Mzg3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Cutty Ranks",
+   "title": "The Stopper",
+   "year": 1991,
+   "country": "xx",
+   "blurb": "Ex macellaio dal flow tagliente: ragga digitale che influenzò jungle e drum'n'bass.",
+   "startHere": false,
+   "id": "cutty-ranks-the-stopper",
+   "artworkUrl": "https://i.discogs.com/4G3zb69oWNWgW8q_14OmkurcOG662JAHLsOuWUrRH30/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDk5/NC0xNTI2NjUyOTMy/LTMzOTkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Elephant Man",
+   "title": "Higher Level",
+   "year": 2002,
+   "country": "xx",
+   "blurb": "Il 'Energy God': dancehall da pista con brani-tormentone come 'Pon de River'.",
+   "startHere": false,
+   "id": "elephant-man-higher-level",
+   "artworkUrl": "https://i.discogs.com/OMbnZlhw8PSksP3SUkfnuUWi5UBdyvvjTDhU5dI7cbM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTM3/MTktMTU5NDAyMjE2/Mi01OTU4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Capleton",
+   "title": "More Fire",
+   "year": 2000,
+   "country": "xx",
+   "blurb": "Il 'Fireman' rasta: dancehall militante e infuocato di fine millennio.",
+   "startHere": false,
+   "id": "capleton-more-fire",
+   "artworkUrl": "https://i.discogs.com/YxO6PG5I0xoAxe70IJ5vzMVvjlT9SLcAG80ErR1P39s/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODE5/NC0xNDcxMTM1OTMy/LTI2MzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sizzla",
+   "title": "Da Real Thing",
+   "year": 2002,
+   "country": "xx",
+   "blurb": "Bobo Ashanti prolifico: 'Thank You Mama' e il conscious dancehall dei Firehouse Crew.",
+   "startHere": false,
+   "id": "sizzla-da-real-thing",
+   "artworkUrl": "https://i.discogs.com/uzfHBu2nGp_MB_XNwT1rv_iZAH4f3AJXO7c7_Atdga4/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzg1/OTgtMTM4MzQ5NjEz/MC03MTk2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Lady Saw",
+   "title": "Give Me the Reason",
+   "year": 1996,
+   "country": "xx",
+   "blurb": "La prima regina della slackness: provocazione e talento che aprirono la scena alle donne.",
+   "startHere": false,
+   "id": "lady-saw-give-me-the-reason",
+   "artworkUrl": "https://i.discogs.com/z2EUspsuOC7el9g9mREVdubxr0X7RUsyOPHGDOIUFFk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzE5/MzItMTUzMjQwMjQ5/OS00NTExLnBuZw.jpeg"
+  },
+  {
+   "artist": "Various Artists",
+   "title": "Greensleeves Sampler",
+   "year": 1984,
+   "country": "xx",
+   "blurb": "Etichetta chiave del dancehall UK-Giamaica: fotografia dell'era Junjo/Roots Radics.",
+   "startHere": false,
+   "id": "various-artists-greensleeves-sampler",
+   "artworkUrl": "https://i.discogs.com/p9H8B-AYSV-w_K4TFxXEEtIW3S54JMXGhxvXXp6U_bA/rs:fit/g:sm/q:90/h:640/w:406/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTg2/MTYtMTQwMDM0Njg2/Mi0yMzE0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Josey Wales",
+   "title": "The Outlaw Josey Wales",
+   "year": 1983,
+   "country": "xx",
+   "blurb": "Deejay dello Stereophonic e Volcano: toasting elegante dell'età d'oro dei sound system.",
+   "startHere": false,
+   "id": "josey-wales-the-outlaw-josey-wales",
+   "artworkUrl": "https://i.discogs.com/_W4gN1VR4R7aMZz6SJCgWUMjs2w3UE4S6uPxSWrqoyg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwOTM5/MC0xNjAzNTY4Mjg0/LTgxNjcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Ninjaman",
+   "title": "Reggae Sunsplash '90",
+   "year": 1990,
+   "country": "xx",
+   "blurb": "Il 'Don Gorgon' del clash: registrazione live che cattura la sua supremazia sul palco.",
+   "startHere": false,
+   "id": "ninjaman-reggae-sunsplash-90"
+  }
+ ]
 }

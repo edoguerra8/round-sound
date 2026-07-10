@@ -1,307 +1,223 @@
 {
-  "id": "space-rock",
-  "title": "Space Rock",
-  "family": "rock",
-  "palette": {
-    "bg": "#fdf2e9",
-    "accent": "#d35400",
-    "fg": "#1a1a1a"
+ "id": "space-rock",
+ "title": "Space Rock",
+ "family": "rock",
+ "palette": {
+  "bg": "#fdf2e9",
+  "accent": "#d35400",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Space Rock: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Hawkwind",
+   "title": "Space Ritual",
+   "year": 1973,
+   "country": "gb",
+   "blurb": "Doppio live-astronave: il rito motorik che definisce lo space rock",
+   "startHere": true,
+   "id": "hawkwind-space-ritual",
+   "artworkUrl": "https://i.discogs.com/-aVoYuQQ7Fdt-jeaePJcD7vpXZsPr5yaXz7qL4WtbzE/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDQw/Ni0xNjA4MTM0NTcx/LTE0NzkuanBlZw.jpeg"
   },
-  "intro": "Space Rock: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Hawkwind",
-      "title": "Space Ritual",
-      "year": 1973,
-      "country": "gb",
-      "blurb": "Doppio live-astronave: il rito motorik che definisce lo space rock",
-      "startHere": true,
-      "id": "hawkwind-space-ritual",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/-aVoYuQQ7Fdt-jeaePJcD7vpXZsPr5yaXz7qL4WtbzE/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDQw/Ni0xNjA4MTM0NTcx/LTE0NzkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Spacemen 3",
-      "title": "Playing With Fire",
-      "year": 1989,
-      "country": "gb",
-      "blurb": "Droni, gospel e due accordi: la trascendenza secondo Rugby",
-      "startHere": true,
-      "id": "spacemen-3-playing-with-fire",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ML3SS5hTKjBRBxTuQGU30_EJPWIK_4DL0Wtj8NrziIU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Mjk4/OS0xMjI5Mzc2NTA1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Spiritualized",
-      "title": "Ladies and Gentlemen We Are Floating in Space",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Orchestra, gospel e cuore spezzato: lo space rock come sinfonia",
-      "startHere": true,
-      "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/dtq7MPPZGCCo0eUrj90271bGblb7DJ5rTcnDfWTv5g4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDkz/MDYtMTI4MjUwNzc4/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Spacemen 3",
-      "title": "The Perfect Prescription",
-      "year": 1987,
-      "country": "gb",
-      "blurb": "Il viaggio completo, salita e discesa: minimalismo devozionale",
-      "startHere": true,
-      "id": "spacemen-3-the-perfect-prescription",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/uh3VsVgFRn1d92amPmtTiw3qcp6M_qnGy5XDhz06UJ4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTIw/NS0xNDQ5MTQyNjYy/LTQyNTAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Hawkwind",
-      "title": "In Search of Space",
-      "year": 1971,
-      "country": "gb",
-      "blurb": "Il manifesto in studio: riff ipnotici e sax libero",
-      "startHere": false,
-      "id": "hawkwind-in-search-of-space",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/yvBlX4SGfHg2WX2kkT5T-I7ks96XxZh8LY4RZImGIoo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDMw/MzItMTI5NDYzNTU1/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Spiritualized",
-      "title": "Lazer Guided Melodies",
-      "year": 1992,
-      "country": "gb",
-      "blurb": "Jason Pierce dopo gli Spacemen 3: levitazione orchestrale",
-      "startHere": false,
-      "id": "spiritualized-lazer-guided-melodies",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/w0tENdf1OPF0lgAhCKsXlGyl1AooFbxUyrqwbuZoRaU/rs:fit/g:sm/q:90/h:631/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzY2/NjI4LTE2MTg4NjIw/MTMtNzc0NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Failure",
-      "title": "Fantastic Planet",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Space rock e alt-metal anni novanta: culto rivalutato in pieno",
-      "startHere": false,
-      "id": "failure-fantastic-planet",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/QRHi6yNHGT4jyUxcsPdho5pSWIir9J0TAF5RG3Tc2go/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjMz/MzAtMTMzMDAzNzg0/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Hawkwind",
-      "title": "Doremi Fasol Latido",
-      "year": 1972,
-      "country": "gb",
-      "blurb": "Il lato più pesante e marziale della nave madre",
-      "startHere": false,
-      "id": "hawkwind-doremi-fasol-latido",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/i3azC1CBSq5ieSb6vWlUjs8dbG93Xnj03SZDIuFqQDc/rs:fit/g:sm/q:90/h:626/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDQw/MC0xMjgwODQ2NDA5/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Hawkwind",
-      "title": "Warrior on the Edge of Time",
-      "year": 1975,
-      "country": "gb",
-      "blurb": "Con Moorcock: il picco fantasy-cosmico prima della svolta",
-      "startHere": false,
-      "id": "hawkwind-warrior-on-the-edge-of-time",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/e694m-nV03drMZCzISH6TNtRbLL3MrV2XMLqPbXhiuM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDQw/NC0xMjE3MjczOTcz/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Hawkwind",
-      "title": "Hall of the Mountain Grill",
-      "year": 1974,
-      "country": "gb",
-      "blurb": "Sintetizzatori e melodia: il loro disco più raffinato",
-      "startHere": false,
-      "id": "hawkwind-hall-of-the-mountain-grill",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/f8j8CLx1OqYpioDIioU79CxnZ87dt8bYf5uwQvt8NQI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2Mjc0/MC0xNjIwMTEzNDQ4/LTc1MTcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Spacemen 3",
-      "title": "Recurring",
-      "year": 1991,
-      "country": "gb",
-      "blurb": "Il congedo diviso a metà tra Pierce e Kember: addio in dissolvenza",
-      "startHere": false,
-      "id": "spacemen-3-recurring",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/utXgDCq9pRXJZoFCYsINFWYupmn3ru69WOA8unoacaM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDg5/MS0xMjEwMjY0NjIy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Spiritualized",
-      "title": "Pure Phase",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Droni gemelli e quiete: il capitolo più sperimentale",
-      "startHere": false,
-      "id": "spiritualized-pure-phase",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/2cUqPbWVD9pjDddKbBdlvJqhXrv76fVDHk4zZMhuZng/rs:fit/g:sm/q:90/h:371/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzE2/ODQtMTI2ODUyMDQz/NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Spiritualized",
-      "title": "Let It Come Down",
-      "year": 2001,
-      "country": "gb",
-      "blurb": "Cento musicisti e gospel sinfonico: l'ambizione massima di Pierce",
-      "startHere": false,
-      "id": "spiritualized-let-it-come-down",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/l6MIKoo6g_SwgutPBs0Ez8ozhuLCIcvLhryqk6Njw-w/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTU2/OTQwLTE2MzQ4NTIw/MDktNjY3MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Loop",
-      "title": "Heaven's End",
-      "year": 1987,
-      "country": "gb",
-      "blurb": "Riff circolari e fuzz ipnotico: i gemelli oscuri degli Spacemen 3",
-      "startHere": false,
-      "id": "loop-heaven-s-end",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/FlIq3yWp7K4Oo95sSl3tKPPhMj99mhhSi2pRmEH8I4w/rs:fit/g:sm/q:90/h:596/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mzgy/NS0xMjkzOTAzNTU3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Loop",
-      "title": "A Gilded Eternity",
-      "year": 1990,
-      "country": "gb",
-      "blurb": "L'ultimo giro della spirale: ripetizione come trance",
-      "startHere": false,
-      "id": "loop-a-gilded-eternity",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/ttGYBMi3xFLv_9uNUCuTIhX70OhhChXFfx7yLV-zaM4/rs:fit/g:sm/q:90/h:492/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mzgz/MC0xMjg4MjEwNzgw/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Flying Saucer Attack",
-      "title": "Further",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Space rock rurale su quattro piste: fruscio come estetica",
-      "startHere": false,
-      "id": "flying-saucer-attack-further",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/dWvxFUN1Fq2YiuWk66Voo61fuJO4VQB92KF2ROfDyC0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTE3/MC0xNzA4MjU2NzQx/LTMyNjUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Gong",
-      "title": "You",
-      "year": 1974,
-      "country": "fr",
-      "blurb": "La trilogia radiofonica di Daevid Allen: Canterbury in orbita",
-      "startHere": false,
-      "id": "gong-you",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/fKfSu3r_DBph5phUadV_KoQ2iGRqU4c4BcpvD9Fzu4U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Nzg4/My0xNDIyMTkwMjcx/LTY5OTIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Ozric Tentacles",
-      "title": "Erpland",
-      "year": 1990,
-      "country": "gb",
-      "blurb": "Festival, sintetizzatori e groove: lo space rock da free party",
-      "startHere": false,
-      "id": "ozric-tentacles-erpland",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/JTqqTIQNJp4SNh-VFU_2TYEc1H1w3B7aERLz-CBWQp8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDc0/OS0xMTk5MTk1OTIy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Comets on Fire",
-      "title": "Blue Cathedral",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Furia psichedelica californiana: il genere riacceso nei duemila",
-      "startHere": false,
-      "id": "comets-on-fire-blue-cathedral",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/fcrZsTlR2mbMJwWqKbwPmHd_o272krzS9S3USl7DZBk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDA5/Ni0xMjMyODg5ODQy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Hum",
-      "title": "You'd Prefer an Astronaut",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Chitarre siderali e quiete: Stars e il culto degli anni novanta",
-      "startHere": false,
-      "id": "hum-you-d-prefer-an-astronaut",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/doIJNDQJnQ0kO8i0fLbja8KwIMmSZpHyR9KoP8i5hFU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDE1/MDA2LTE2Mzk5NTYx/NTctNDE3Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Hum",
-      "title": "Inlet",
-      "year": 2020,
-      "country": "us",
-      "blurb": "Ritorno dopo 22 anni: pesantezza cosmica senza ruggine",
-      "startHere": false,
-      "id": "hum-inlet",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/oncY6fDvfTi2fegByzuI8XMOyOdn21rzKn42U6AXAjY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTMw/MjA1LTE2MDQwODM5/ODEtODgwNS5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Spacemen 3",
+   "title": "Playing With Fire",
+   "year": 1989,
+   "country": "gb",
+   "blurb": "Droni, gospel e due accordi: la trascendenza secondo Rugby",
+   "startHere": true,
+   "id": "spacemen-3-playing-with-fire",
+   "artworkUrl": "https://i.discogs.com/ML3SS5hTKjBRBxTuQGU30_EJPWIK_4DL0Wtj8NrziIU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Mjk4/OS0xMjI5Mzc2NTA1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Spiritualized",
+   "title": "Ladies and Gentlemen We Are Floating in Space",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Orchestra, gospel e cuore spezzato: lo space rock come sinfonia",
+   "startHere": true,
+   "id": "spiritualized-ladies-and-gentlemen-we-are-floating-in-space",
+   "artworkUrl": "https://i.discogs.com/dtq7MPPZGCCo0eUrj90271bGblb7DJ5rTcnDfWTv5g4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDkz/MDYtMTI4MjUwNzc4/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Spacemen 3",
+   "title": "The Perfect Prescription",
+   "year": 1987,
+   "country": "gb",
+   "blurb": "Il viaggio completo, salita e discesa: minimalismo devozionale",
+   "startHere": true,
+   "id": "spacemen-3-the-perfect-prescription",
+   "artworkUrl": "https://i.discogs.com/uh3VsVgFRn1d92amPmtTiw3qcp6M_qnGy5XDhz06UJ4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTIw/NS0xNDQ5MTQyNjYy/LTQyNTAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Hawkwind",
+   "title": "In Search of Space",
+   "year": 1971,
+   "country": "gb",
+   "blurb": "Il manifesto in studio: riff ipnotici e sax libero",
+   "startHere": false,
+   "id": "hawkwind-in-search-of-space",
+   "artworkUrl": "https://i.discogs.com/yvBlX4SGfHg2WX2kkT5T-I7ks96XxZh8LY4RZImGIoo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDMw/MzItMTI5NDYzNTU1/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Spiritualized",
+   "title": "Lazer Guided Melodies",
+   "year": 1992,
+   "country": "gb",
+   "blurb": "Jason Pierce dopo gli Spacemen 3: levitazione orchestrale",
+   "startHere": false,
+   "id": "spiritualized-lazer-guided-melodies",
+   "artworkUrl": "https://i.discogs.com/w0tENdf1OPF0lgAhCKsXlGyl1AooFbxUyrqwbuZoRaU/rs:fit/g:sm/q:90/h:631/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzY2/NjI4LTE2MTg4NjIw/MTMtNzc0NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Failure",
+   "title": "Fantastic Planet",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Space rock e alt-metal anni novanta: culto rivalutato in pieno",
+   "startHere": false,
+   "id": "failure-fantastic-planet",
+   "artworkUrl": "https://i.discogs.com/QRHi6yNHGT4jyUxcsPdho5pSWIir9J0TAF5RG3Tc2go/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjMz/MzAtMTMzMDAzNzg0/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Hawkwind",
+   "title": "Doremi Fasol Latido",
+   "year": 1972,
+   "country": "gb",
+   "blurb": "Il lato più pesante e marziale della nave madre",
+   "startHere": false,
+   "id": "hawkwind-doremi-fasol-latido",
+   "artworkUrl": "https://i.discogs.com/i3azC1CBSq5ieSb6vWlUjs8dbG93Xnj03SZDIuFqQDc/rs:fit/g:sm/q:90/h:626/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDQw/MC0xMjgwODQ2NDA5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hawkwind",
+   "title": "Warrior on the Edge of Time",
+   "year": 1975,
+   "country": "gb",
+   "blurb": "Con Moorcock: il picco fantasy-cosmico prima della svolta",
+   "startHere": false,
+   "id": "hawkwind-warrior-on-the-edge-of-time",
+   "artworkUrl": "https://i.discogs.com/e694m-nV03drMZCzISH6TNtRbLL3MrV2XMLqPbXhiuM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDQw/NC0xMjE3MjczOTcz/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hawkwind",
+   "title": "Hall of the Mountain Grill",
+   "year": 1974,
+   "country": "gb",
+   "blurb": "Sintetizzatori e melodia: il loro disco più raffinato",
+   "startHere": false,
+   "id": "hawkwind-hall-of-the-mountain-grill",
+   "artworkUrl": "https://i.discogs.com/f8j8CLx1OqYpioDIioU79CxnZ87dt8bYf5uwQvt8NQI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2Mjc0/MC0xNjIwMTEzNDQ4/LTc1MTcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Spacemen 3",
+   "title": "Recurring",
+   "year": 1991,
+   "country": "gb",
+   "blurb": "Il congedo diviso a metà tra Pierce e Kember: addio in dissolvenza",
+   "startHere": false,
+   "id": "spacemen-3-recurring",
+   "artworkUrl": "https://i.discogs.com/utXgDCq9pRXJZoFCYsINFWYupmn3ru69WOA8unoacaM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDg5/MS0xMjEwMjY0NjIy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Spiritualized",
+   "title": "Pure Phase",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Droni gemelli e quiete: il capitolo più sperimentale",
+   "startHere": false,
+   "id": "spiritualized-pure-phase",
+   "artworkUrl": "https://i.discogs.com/2cUqPbWVD9pjDddKbBdlvJqhXrv76fVDHk4zZMhuZng/rs:fit/g:sm/q:90/h:371/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzE2/ODQtMTI2ODUyMDQz/NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Spiritualized",
+   "title": "Let It Come Down",
+   "year": 2001,
+   "country": "gb",
+   "blurb": "Cento musicisti e gospel sinfonico: l'ambizione massima di Pierce",
+   "startHere": false,
+   "id": "spiritualized-let-it-come-down",
+   "artworkUrl": "https://i.discogs.com/l6MIKoo6g_SwgutPBs0Ez8ozhuLCIcvLhryqk6Njw-w/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTU2/OTQwLTE2MzQ4NTIw/MDktNjY3MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Loop",
+   "title": "Heaven's End",
+   "year": 1987,
+   "country": "gb",
+   "blurb": "Riff circolari e fuzz ipnotico: i gemelli oscuri degli Spacemen 3",
+   "startHere": false,
+   "id": "loop-heaven-s-end",
+   "artworkUrl": "https://i.discogs.com/FlIq3yWp7K4Oo95sSl3tKPPhMj99mhhSi2pRmEH8I4w/rs:fit/g:sm/q:90/h:596/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mzgy/NS0xMjkzOTAzNTU3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Loop",
+   "title": "A Gilded Eternity",
+   "year": 1990,
+   "country": "gb",
+   "blurb": "L'ultimo giro della spirale: ripetizione come trance",
+   "startHere": false,
+   "id": "loop-a-gilded-eternity",
+   "artworkUrl": "https://i.discogs.com/ttGYBMi3xFLv_9uNUCuTIhX70OhhChXFfx7yLV-zaM4/rs:fit/g:sm/q:90/h:492/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mzgz/MC0xMjg4MjEwNzgw/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Flying Saucer Attack",
+   "title": "Further",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Space rock rurale su quattro piste: fruscio come estetica",
+   "startHere": false,
+   "id": "flying-saucer-attack-further",
+   "artworkUrl": "https://i.discogs.com/dWvxFUN1Fq2YiuWk66Voo61fuJO4VQB92KF2ROfDyC0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTE3/MC0xNzA4MjU2NzQx/LTMyNjUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Gong",
+   "title": "You",
+   "year": 1974,
+   "country": "fr",
+   "blurb": "La trilogia radiofonica di Daevid Allen: Canterbury in orbita",
+   "startHere": false,
+   "id": "gong-you",
+   "artworkUrl": "https://i.discogs.com/fKfSu3r_DBph5phUadV_KoQ2iGRqU4c4BcpvD9Fzu4U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Nzg4/My0xNDIyMTkwMjcx/LTY5OTIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Ozric Tentacles",
+   "title": "Erpland",
+   "year": 1990,
+   "country": "gb",
+   "blurb": "Festival, sintetizzatori e groove: lo space rock da free party",
+   "startHere": false,
+   "id": "ozric-tentacles-erpland",
+   "artworkUrl": "https://i.discogs.com/JTqqTIQNJp4SNh-VFU_2TYEc1H1w3B7aERLz-CBWQp8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDc0/OS0xMTk5MTk1OTIy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Comets on Fire",
+   "title": "Blue Cathedral",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Furia psichedelica californiana: il genere riacceso nei duemila",
+   "startHere": false,
+   "id": "comets-on-fire-blue-cathedral",
+   "artworkUrl": "https://i.discogs.com/fcrZsTlR2mbMJwWqKbwPmHd_o272krzS9S3USl7DZBk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDA5/Ni0xMjMyODg5ODQy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hum",
+   "title": "You'd Prefer an Astronaut",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Chitarre siderali e quiete: Stars e il culto degli anni novanta",
+   "startHere": false,
+   "id": "hum-you-d-prefer-an-astronaut",
+   "artworkUrl": "https://i.discogs.com/doIJNDQJnQ0kO8i0fLbja8KwIMmSZpHyR9KoP8i5hFU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDE1/MDA2LTE2Mzk5NTYx/NTctNDE3Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Hum",
+   "title": "Inlet",
+   "year": 2020,
+   "country": "us",
+   "blurb": "Ritorno dopo 22 anni: pesantezza cosmica senza ruggine",
+   "startHere": false,
+   "id": "hum-inlet",
+   "artworkUrl": "https://i.discogs.com/oncY6fDvfTi2fegByzuI8XMOyOdn21rzKn42U6AXAjY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTMw/MjA1LTE2MDQwODM5/ODEtODgwNS5qcGVn.jpeg"
+  }
+ ]
 }

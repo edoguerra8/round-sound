@@ -1,279 +1,203 @@
 {
-  "id": "new-wave",
-  "title": "New Wave",
-  "family": "punk",
-  "palette": {
-    "bg": "#ebf5fb",
-    "accent": "#2980b9",
-    "fg": "#1a1a1a"
+ "id": "new-wave",
+ "title": "New Wave",
+ "family": "punk",
+ "palette": {
+  "bg": "#ebf5fb",
+  "accent": "#2980b9",
+  "fg": "#1a1a1a"
+ },
+ "intro": "New Wave: 19 album essenziali.",
+ "albums": [
+  {
+   "artist": "Elvis Costello and The Attractions",
+   "title": "This Year's Model",
+   "year": 1978,
+   "country": "gb",
+   "blurb": "Le Attractions al debutto: livore e organo Vox in overdrive",
+   "startHere": true,
+   "id": "elvis-costello-and-the-attractions-this-year-s-model",
+   "artworkUrl": "https://i.discogs.com/YC5ZkvBab4YDrswDx0vb05HsdS197-o4S5S9UaEkQzo/rs:fit/g:sm/q:90/h:350/w:332/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDI4/NTctMTI1NzAzNDIz/Mi5qcGVn.jpeg"
   },
-  "intro": "New Wave: 19 album essenziali.",
-  "albums": [
-    {
-      "artist": "Elvis Costello and The Attractions",
-      "title": "This Year's Model",
-      "year": 1978,
-      "country": "gb",
-      "blurb": "Le Attractions al debutto: livore e organo Vox in overdrive",
-      "startHere": true,
-      "id": "elvis-costello-and-the-attractions-this-year-s-model",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/YC5ZkvBab4YDrswDx0vb05HsdS197-o4S5S9UaEkQzo/rs:fit/g:sm/q:90/h:350/w:332/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDI4/NTctMTI1NzAzNDIz/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Blondie",
-      "title": "Parallel Lines",
-      "year": 1978,
-      "country": "us",
-      "blurb": "Disco, punk e pop da classifica in equilibrio perfetto: New York vince",
-      "startHere": true,
-      "id": "blondie-parallel-lines",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/YrPi-9qDsleOuFgWWjciKH9LzPdvcpVcejlXMhUbO04/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODAx/OTktMTMyNzY0OTA2/NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Devo",
-      "title": "Q: Are We Not Men? A: We Are Devo!",
-      "year": 1978,
-      "country": "us",
-      "blurb": "De-evoluzione teorizzata e suonata: satira robotica da Akron",
-      "startHere": true,
-      "id": "devo-q-are-we-not-men-a-we-are-devo",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/OOTpag0OeJ8jTIy3VfFZJKmt8VQdtpa3yOnWbEfSpHI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTcz/Mi0xMjkwMDYxMzYz/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Talking Heads",
-      "title": "More Songs About Buildings and Food",
-      "year": 1978,
-      "country": "us",
-      "blurb": "Funk bianco nervoso e Take Me to the River: la svolta con Eno",
-      "startHere": false,
-      "id": "talking-heads-more-songs-about-buildings-and-food",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/jiBRogQx0o05rwtiyS3S7IklAVFJXMBVZQCo2Uw9zEs/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTk0/OTYtMTQ1MTQ4NTA2/Ni02NjAxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Elvis Costello and The Attractions",
-      "title": "Armed Forces",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Pop barocco e fascismo quotidiano: il Costello più ambizioso",
-      "startHere": false,
-      "id": "elvis-costello-and-the-attractions-armed-forces",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/bQp06Ir7gaMXHkYPc2nADKFm09mIEw_iYjR-qennuNM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDEw/NzctMTE5MjA2OTk0/NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Cars",
-      "title": "The Cars",
-      "year": 1978,
-      "country": "us",
-      "blurb": "Ogni traccia un singolo potenziale: il power pop sintetico di Ocasek",
-      "startHere": false,
-      "id": "the-cars-the-cars",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/mQ4p8rs4QCkWGIUV36RxMK41r3w-paGDsHmPYFZwydA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDIx/OS0xMzE5MDU0ODYz/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The B-52's",
-      "title": "The B-52's",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Kitsch spaziale e chitarre surf: la festa più intelligente d'America",
-      "startHere": false,
-      "id": "the-b-52-s-the-b-52-s",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/k6MmFfyY0ZT8Ibfq18wiUSaQvUirCCGUBcH1w03JJlk/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODQw/MS0xMzA4MjE1Mjc2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "XTC",
-      "title": "Drums and Wires",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Chitarre angolari e Making Plans for Nigel: gli XTC trovano la forma",
-      "startHere": false,
-      "id": "xtc-drums-and-wires",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/fk3PZVYaBeiVdPH0JheTbZMIQhmwcYd-DW8stN8n9wE/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Nzc4/MDUtMTI5NjE4OTM1/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Pretenders",
-      "title": "Pretenders",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "Chrissie Hynde tra durezza e melodia: un debutto senza sbavature",
-      "startHere": false,
-      "id": "pretenders-pretenders",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/oVd-g22vw7i9xz3oSdJ7Peizss-TMmhPguUGMNw_X3g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDEz/NS0xMzAzMDE3ODU1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Gary Numan",
-      "title": "The Pleasure Principle",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Niente chitarre, solo Moog e alienazione: Cars indica il futuro synth",
-      "startHere": false,
-      "id": "gary-numan-the-pleasure-principle",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/kTzbddVgGcHgVsKSmG8AIf0sNtrW4y5VqWjcnovEcTc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTk2/LTE0Nzg3MTI3MTYt/MTk5OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "New Order",
-      "title": "Power Corruption and Lies",
-      "year": 1983,
-      "country": "gb",
-      "blurb": "Da Joy Division alla pista da ballo: la metamorfosi compiuta",
-      "startHere": false,
-      "id": "new-order-power-corruption-and-lies",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/B-Hwi1JHfe_Ef-1SnDwEihxjtbQpn_zQbwxbvvggtwQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDAw/OTQ4LTE2Njg3Njk0/MzUtNTYwOS5wbmc.jpeg"
-    },
-    {
-      "artist": "The Police",
-      "title": "Reggatta de Blanc",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Reggae bianco e Message in a Bottle: il trio al punto di fusione",
-      "startHere": false,
-      "id": "the-police-reggatta-de-blanc",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/m5vqfUSDTZWm7zaQV0PnuO4-ai395wP6bCIr7VSoHBI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTMy/NS0xNDUzNjY3MDcw/LTk1NDEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Squeeze",
-      "title": "East Side Story",
-      "year": 1981,
-      "country": "gb",
-      "blurb": "Songwriting da Tin Pan Alley in abiti new wave: Difford e Tilbrook al top",
-      "startHere": false,
-      "id": "squeeze-east-side-story",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/JqPglHtXb3tXSuahUVZWZ81Wj_DAi9Gm_Tay-3vAhOk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTAx/NC0xNTE0OTE3MjU1/LTg3NjYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Joe Jackson",
-      "title": "Look Sharp!",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Nervosismo e swing: il terzo angolo del triangolo con Costello e Parker",
-      "startHere": false,
-      "id": "joe-jackson-look-sharp",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/GFqmqHZ3hoj5USPO9TDyLeB066UBBdgixBvq6iupyLY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzUy/NTktMTcyOTkwNjI0/NS01OTk4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Duran Duran",
-      "title": "Rio",
-      "year": 1982,
-      "country": "gb",
-      "blurb": "La new wave come lusso pop: la sintesi perfetta dell'era MTV",
-      "startHere": false,
-      "id": "duran-duran-rio",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/IPvpGILchRDnhOpdN9AD3Agsvmu-Nc4nCiJfunHnVHg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDg0/My0xNjkwNjU4MjAz/LTQ3MTIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Graham Parker and The Rumour",
-      "title": "Squeezing Out Sparks",
-      "year": 1979,
-      "country": "gb",
-      "blurb": "Pub rock affilato dalla rabbia: il miglior Parker su disco",
-      "startHere": false,
-      "id": "graham-parker-and-the-rumour-squeezing-out-sparks",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/qfO9SSEvEOTVjX3M4fwC9RD9UouTnDeIcFUYLrhGkEY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODA0/OTMtMTQyMDEyMTk0/OC05MzYzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Ian Dury",
-      "title": "New Boots and Panties!!",
-      "year": 1977,
-      "country": "gb",
-      "blurb": "Music hall e funk cockney: Dury è un genere a sé",
-      "startHere": false,
-      "id": "ian-dury-new-boots-and-panties",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/oBUoDurcERRKisBBZoTyVtPWQl_e75dBe5uOHItyOAA/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjcz/OC0xNDc5MDI5NjUy/LTU2NDUuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Go-Go's",
-      "title": "Beauty and the Beat",
-      "year": 1981,
-      "country": "us",
-      "blurb": "Numero uno scritto e suonato da sole donne: new wave solare",
-      "startHere": false,
-      "id": "the-go-go-s-beauty-and-the-beat",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/EOsJMj_0Y7pd9jBRwUxBPh8MMLZR9SHqaRq4-W8I58M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzEz/MzMtMTY1OTk5NDc1/Mi02ODYzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Adam and The Ants",
-      "title": "Kings of the Wild Frontier",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "Doppi tamburi burundi e pirateria pop: spettacolo puro",
-      "startHere": false,
-      "id": "adam-and-the-ants-kings-of-the-wild-frontier",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/-a52WaL8VSW5woxbR3IHllleGonBZXLUEAE41RptSKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTYz/Ny0xMzg0NzczNzkz/LTk0MTMuanBlZw.jpeg"
-    }
-  ]
+  {
+   "artist": "Blondie",
+   "title": "Parallel Lines",
+   "year": 1978,
+   "country": "us",
+   "blurb": "Disco, punk e pop da classifica in equilibrio perfetto: New York vince",
+   "startHere": true,
+   "id": "blondie-parallel-lines",
+   "artworkUrl": "https://i.discogs.com/YrPi-9qDsleOuFgWWjciKH9LzPdvcpVcejlXMhUbO04/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODAx/OTktMTMyNzY0OTA2/NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Devo",
+   "title": "Q: Are We Not Men? A: We Are Devo!",
+   "year": 1978,
+   "country": "us",
+   "blurb": "De-evoluzione teorizzata e suonata: satira robotica da Akron",
+   "startHere": true,
+   "id": "devo-q-are-we-not-men-a-we-are-devo",
+   "artworkUrl": "https://i.discogs.com/OOTpag0OeJ8jTIy3VfFZJKmt8VQdtpa3yOnWbEfSpHI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTcz/Mi0xMjkwMDYxMzYz/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Talking Heads",
+   "title": "More Songs About Buildings and Food",
+   "year": 1978,
+   "country": "us",
+   "blurb": "Funk bianco nervoso e Take Me to the River: la svolta con Eno",
+   "startHere": false,
+   "id": "talking-heads-more-songs-about-buildings-and-food",
+   "artworkUrl": "https://i.discogs.com/jiBRogQx0o05rwtiyS3S7IklAVFJXMBVZQCo2Uw9zEs/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTk0/OTYtMTQ1MTQ4NTA2/Ni02NjAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Elvis Costello and The Attractions",
+   "title": "Armed Forces",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Pop barocco e fascismo quotidiano: il Costello più ambizioso",
+   "startHere": false,
+   "id": "elvis-costello-and-the-attractions-armed-forces",
+   "artworkUrl": "https://i.discogs.com/bQp06Ir7gaMXHkYPc2nADKFm09mIEw_iYjR-qennuNM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDEw/NzctMTE5MjA2OTk0/NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Cars",
+   "title": "The Cars",
+   "year": 1978,
+   "country": "us",
+   "blurb": "Ogni traccia un singolo potenziale: il power pop sintetico di Ocasek",
+   "startHere": false,
+   "id": "the-cars-the-cars",
+   "artworkUrl": "https://i.discogs.com/mQ4p8rs4QCkWGIUV36RxMK41r3w-paGDsHmPYFZwydA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDIx/OS0xMzE5MDU0ODYz/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The B-52's",
+   "title": "The B-52's",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Kitsch spaziale e chitarre surf: la festa più intelligente d'America",
+   "startHere": false,
+   "id": "the-b-52-s-the-b-52-s",
+   "artworkUrl": "https://i.discogs.com/k6MmFfyY0ZT8Ibfq18wiUSaQvUirCCGUBcH1w03JJlk/rs:fit/g:sm/q:90/h:567/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODQw/MS0xMzA4MjE1Mjc2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "XTC",
+   "title": "Drums and Wires",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Chitarre angolari e Making Plans for Nigel: gli XTC trovano la forma",
+   "startHere": false,
+   "id": "xtc-drums-and-wires",
+   "artworkUrl": "https://i.discogs.com/fk3PZVYaBeiVdPH0JheTbZMIQhmwcYd-DW8stN8n9wE/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Nzc4/MDUtMTI5NjE4OTM1/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Pretenders",
+   "title": "Pretenders",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "Chrissie Hynde tra durezza e melodia: un debutto senza sbavature",
+   "startHere": false,
+   "id": "pretenders-pretenders",
+   "artworkUrl": "https://i.discogs.com/oVd-g22vw7i9xz3oSdJ7Peizss-TMmhPguUGMNw_X3g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDEz/NS0xMzAzMDE3ODU1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Gary Numan",
+   "title": "The Pleasure Principle",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Niente chitarre, solo Moog e alienazione: Cars indica il futuro synth",
+   "startHere": false,
+   "id": "gary-numan-the-pleasure-principle",
+   "artworkUrl": "https://i.discogs.com/kTzbddVgGcHgVsKSmG8AIf0sNtrW4y5VqWjcnovEcTc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTk2/LTE0Nzg3MTI3MTYt/MTk5OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "New Order",
+   "title": "Power Corruption and Lies",
+   "year": 1983,
+   "country": "gb",
+   "blurb": "Da Joy Division alla pista da ballo: la metamorfosi compiuta",
+   "startHere": false,
+   "id": "new-order-power-corruption-and-lies",
+   "artworkUrl": "https://i.discogs.com/B-Hwi1JHfe_Ef-1SnDwEihxjtbQpn_zQbwxbvvggtwQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDAw/OTQ4LTE2Njg3Njk0/MzUtNTYwOS5wbmc.jpeg"
+  },
+  {
+   "artist": "The Police",
+   "title": "Reggatta de Blanc",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Reggae bianco e Message in a Bottle: il trio al punto di fusione",
+   "startHere": false,
+   "id": "the-police-reggatta-de-blanc",
+   "artworkUrl": "https://i.discogs.com/m5vqfUSDTZWm7zaQV0PnuO4-ai395wP6bCIr7VSoHBI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTMy/NS0xNDUzNjY3MDcw/LTk1NDEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Squeeze",
+   "title": "East Side Story",
+   "year": 1981,
+   "country": "gb",
+   "blurb": "Songwriting da Tin Pan Alley in abiti new wave: Difford e Tilbrook al top",
+   "startHere": false,
+   "id": "squeeze-east-side-story",
+   "artworkUrl": "https://i.discogs.com/JqPglHtXb3tXSuahUVZWZ81Wj_DAi9Gm_Tay-3vAhOk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTAx/NC0xNTE0OTE3MjU1/LTg3NjYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Joe Jackson",
+   "title": "Look Sharp!",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Nervosismo e swing: il terzo angolo del triangolo con Costello e Parker",
+   "startHere": false,
+   "id": "joe-jackson-look-sharp",
+   "artworkUrl": "https://i.discogs.com/GFqmqHZ3hoj5USPO9TDyLeB066UBBdgixBvq6iupyLY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzUy/NTktMTcyOTkwNjI0/NS01OTk4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Duran Duran",
+   "title": "Rio",
+   "year": 1982,
+   "country": "gb",
+   "blurb": "La new wave come lusso pop: la sintesi perfetta dell'era MTV",
+   "startHere": false,
+   "id": "duran-duran-rio",
+   "artworkUrl": "https://i.discogs.com/IPvpGILchRDnhOpdN9AD3Agsvmu-Nc4nCiJfunHnVHg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDg0/My0xNjkwNjU4MjAz/LTQ3MTIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Graham Parker and The Rumour",
+   "title": "Squeezing Out Sparks",
+   "year": 1979,
+   "country": "gb",
+   "blurb": "Pub rock affilato dalla rabbia: il miglior Parker su disco",
+   "startHere": false,
+   "id": "graham-parker-and-the-rumour-squeezing-out-sparks",
+   "artworkUrl": "https://i.discogs.com/qfO9SSEvEOTVjX3M4fwC9RD9UouTnDeIcFUYLrhGkEY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODA0/OTMtMTQyMDEyMTk0/OC05MzYzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ian Dury",
+   "title": "New Boots and Panties!!",
+   "year": 1977,
+   "country": "gb",
+   "blurb": "Music hall e funk cockney: Dury è un genere a sé",
+   "startHere": false,
+   "id": "ian-dury-new-boots-and-panties",
+   "artworkUrl": "https://i.discogs.com/oBUoDurcERRKisBBZoTyVtPWQl_e75dBe5uOHItyOAA/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjcz/OC0xNDc5MDI5NjUy/LTU2NDUuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Go-Go's",
+   "title": "Beauty and the Beat",
+   "year": 1981,
+   "country": "us",
+   "blurb": "Numero uno scritto e suonato da sole donne: new wave solare",
+   "startHere": false,
+   "id": "the-go-go-s-beauty-and-the-beat",
+   "artworkUrl": "https://i.discogs.com/EOsJMj_0Y7pd9jBRwUxBPh8MMLZR9SHqaRq4-W8I58M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzEz/MzMtMTY1OTk5NDc1/Mi02ODYzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Adam and The Ants",
+   "title": "Kings of the Wild Frontier",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "Doppi tamburi burundi e pirateria pop: spettacolo puro",
+   "startHere": false,
+   "id": "adam-and-the-ants-kings-of-the-wild-frontier",
+   "artworkUrl": "https://i.discogs.com/-a52WaL8VSW5woxbR3IHllleGonBZXLUEAE41RptSKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTYz/Ny0xMzg0NzczNzkz/LTk0MTMuanBlZw.jpeg"
+  }
+ ]
 }

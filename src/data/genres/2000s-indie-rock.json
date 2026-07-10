@@ -1,0 +1,243 @@
+{
+ "id": "2000s-indie-rock",
+ "title": "2000s Indie Rock",
+ "family": "rock",
+ "palette": {
+  "bg": "#fef9e7",
+  "accent": "#f39c12",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Indie Rock anni 2000: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "Radiohead",
+   "title": "Kid A",
+   "year": 2000,
+   "country": "gb",
+   "blurb": "La decostruzione elettronica del rock: il disco chiave del decennio",
+   "startHere": true,
+   "id": "radiohead-kid-a",
+   "artworkUrl": "https://i.discogs.com/_zg0Us0N_anqCz9hJvFGeRK2v69eDDCxQnHkd7RcgTk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NzQz/LTE1NDg5MDI2NDMt/Mzg2OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Arcade Fire",
+   "title": "Funeral",
+   "year": 2004,
+   "country": "ca",
+   "blurb": "Lutti trasformati in inni comunitari: l'indie diventa epico",
+   "startHere": true,
+   "id": "arcade-fire-funeral",
+   "artworkUrl": "https://i.discogs.com/2QYKXTbSSX6I5ofBITStYgX-KwETaqQha5lRPy0Pdfc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTM4/NDEtMTQ4OTMzMTQ3/MC03Mzk0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Wilco",
+   "title": "Yankee Hotel Foxtrot",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Americana smontata e ricomposta: rifiutato dalla label, poi classico",
+   "startHere": true,
+   "id": "wilco-yankee-hotel-foxtrot",
+   "artworkUrl": "https://i.discogs.com/IZKS_79biydM3F-Ob2KSHPH9mLTXGUXfKnXzp8QACjY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjU0/ODA5LTE3NDk1MDYw/NTMtMTg0Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sufjan Stevens",
+   "title": "Illinois",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Orchestrine, storia americana e serial killer: barocco indie totale",
+   "startHere": true,
+   "id": "sufjan-stevens-illinois",
+   "artworkUrl": "https://i.discogs.com/7GwjOgZNYChdF2LfYn5nUFeX4km_zUEo8ECW2TsvMz4/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0OTA0/Mi0xNTg2MDQ4NDA1/LTYzNzkuanBlZw.jpeg"
+  },
+  {
+   "artist": "The National",
+   "title": "Boxer",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Malinconia da colletti bianchi e batteria di Devendorf: eleganza pura",
+   "startHere": true,
+   "id": "the-national-boxer",
+   "artworkUrl": "https://i.discogs.com/5AufLczrFJcg6vjJellr4jZkm1-_vxWNI7xI5Cl74u8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjA0/OTEtMTU4MzYwNzMz/Ni05NTk5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Radiohead",
+   "title": "In Rainbows",
+   "year": 2007,
+   "country": "gb",
+   "blurb": "Pubblicato a offerta libera: il loro disco più caldo e diretto",
+   "startHere": false,
+   "id": "radiohead-in-rainbows",
+   "artworkUrl": "https://i.discogs.com/7y0jjFTZp88uBO380fsYcO36I3ex_er3lZn8COq90Vc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzQy/OTYtMTY5NzMyNzQ3/Ny0yMzQ1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Microphones",
+   "title": "The Glow Pt. 2",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Fisica del suono e fragilità: capolavoro lo-fi di Phil Elverum",
+   "startHere": false,
+   "id": "the-microphones-the-glow-pt-2",
+   "artworkUrl": "https://i.discogs.com/fP1pE4EH-0dakYQOrzaeXLlbVY0m8bGWL7SRGX0zo9M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MTY4/MzYtMTYwOTQ3NDU0/OC04NDA4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Modest Mouse",
+   "title": "The Moon & Antarctica",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Il salto in major verso lo spazio: cosmologia nevrotica",
+   "startHere": false,
+   "id": "modest-mouse-the-moon-antarctica",
+   "artworkUrl": "https://i.discogs.com/wcIryuykskhGeEidxO_A3ZDDQ9SrxG96GDkVYJKkTIs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzY5/MjktMTY0NzgxNTEy/OS0zODg4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "LCD Soundsystem",
+   "title": "Sound of Silver",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Dance-punk e mezza età: All My Friends come inno del decennio",
+   "startHere": false,
+   "id": "lcd-soundsystem-sound-of-silver",
+   "artworkUrl": "https://i.discogs.com/hIzE3Jtg4GDuWsQk3MSJbOsPRzcT6ydO1HNFqn5_Ojw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTI5/NTAtMTU4OTI0ODUy/OS0yNzM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "TV on the Radio",
+   "title": "Return to Cookie Mountain",
+   "year": 2006,
+   "country": "us",
+   "blurb": "Art rock stratificato da Brooklyn: voci e droni in tensione",
+   "startHere": false,
+   "id": "tv-on-the-radio-return-to-cookie-mountain",
+   "artworkUrl": "https://i.discogs.com/iQHPQL6o0n2_rI8QApQqI5r8IBFo1N5Oa8W7oF5txiE/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTE3/ODYzLTE1MjkyMzM4/MTYtNjg0MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Broken Social Scene",
+   "title": "You Forgot It in People",
+   "year": 2002,
+   "country": "ca",
+   "blurb": "Il collettivo di Toronto: generosità melodica e caos organizzato",
+   "startHere": false,
+   "id": "broken-social-scene-you-forgot-it-in-people",
+   "artworkUrl": "https://i.discogs.com/IUD-p7cv6mpu7j-EQfS3afDBpluci_4ni1nq7diFIR4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDY2/NS0xNDkwMjU3MDE5/LTE1NDQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Death Cab for Cutie",
+   "title": "Transatlanticism",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Distanza e desiderio: l'indie emotivo dell'era The OC",
+   "startHere": false,
+   "id": "death-cab-for-cutie-transatlanticism",
+   "artworkUrl": "https://i.discogs.com/I-WU9T6Mar9dzFEKK-EsVevdkTM5OFIQrVMUQvdwliI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDcx/MjYtMTcwNzA2ODc1/OC04Mzk3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Spoon",
+   "title": "Kill the Moonlight",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Minimalismo nervoso da Austin: ogni suono al posto giusto",
+   "startHere": false,
+   "id": "spoon-kill-the-moonlight",
+   "artworkUrl": "https://i.discogs.com/FSgsDobzm7IyE_ie3k2_P_rd2oO-CB7NWru7gbxOUFU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MzI1/MDMtMTM5MzIxNDQ1/NC04NjM0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Shins",
+   "title": "Oh, Inverted World",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Melodie sessanta rifatte in cameretta: New Slang e consacrazione",
+   "startHere": false,
+   "id": "the-shins-oh-inverted-world",
+   "artworkUrl": "https://i.discogs.com/HvSQ5-Xlpj4HuH3n7mcDr-c6CUD1MkEOZx0vkN3Ju-Q/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTc4/MTAtMTU5MjMzMDEx/Ni0yOTUwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bon Iver",
+   "title": "For Emma, Forever Ago",
+   "year": 2007,
+   "country": "us",
+   "blurb": "La baita nel Wisconsin e il falsetto: mito fondativo dell'indie folk",
+   "startHere": false,
+   "id": "bon-iver-for-emma-forever-ago",
+   "artworkUrl": "https://i.discogs.com/PdpA5o2n31ijOV9lQFgIKqXpiAzj7IB7leNqmMoE2-M/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEw/MDctMTIxMjgwNDk3/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Fleet Foxes",
+   "title": "Fleet Foxes",
+   "year": 2008,
+   "country": "us",
+   "blurb": "Armonie pastorali da Seattle: il revival folk-rock corale",
+   "startHere": false,
+   "id": "fleet-foxes-fleet-foxes",
+   "artworkUrl": "https://i.discogs.com/RKhfiLLqjrylqyHfkGDMmaK4rT_Ba5M_eHrYYM5BBro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTk5/MjctMTYyODYwNjgw/MS0xMzIwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Vampire Weekend",
+   "title": "Vampire Weekend",
+   "year": 2008,
+   "country": "us",
+   "blurb": "Afro-pop da campus Ivy League: leggerezza colta e contestata",
+   "startHere": false,
+   "id": "vampire-weekend-vampire-weekend",
+   "artworkUrl": "https://i.discogs.com/ok5vQkvlu6oXRVOz14xu5h3DC_U_jaTn8d7Y454Se9Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDQy/NDctMTM5NTY1NzMx/My04OTAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Grizzly Bear",
+   "title": "Veckatimest",
+   "year": 2009,
+   "country": "us",
+   "blurb": "Camera-pop di Brooklyn: arrangiamenti da conservatorio",
+   "startHere": false,
+   "id": "grizzly-bear-veckatimest",
+   "artworkUrl": "https://i.discogs.com/ET4_D6H5432uiAddeRaCPT4iNu88APME-2u6_dhKZc0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTI5/Njk3LTE2MzM3OTEx/MjUtNjY0NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The National",
+   "title": "Alligator",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Il disco della svolta: Abel e Mr. November, rabbia in giacca",
+   "startHere": false,
+   "id": "the-national-alligator",
+   "artworkUrl": "https://i.discogs.com/IX0dp3I7DmQsEh4AzMfkj6owmHDVNpASiVjXOEkIa8A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjA0/NzItMTM5ODg3MzA0/OS01NjY2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bright Eyes",
+   "title": "I'm Wide Awake, It's Morning",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Oberst come Dylan del Nebraska: folk politico e febbrile",
+   "startHere": false,
+   "id": "bright-eyes-i-m-wide-awake-it-s-morning",
+   "artworkUrl": "https://i.discogs.com/5ZdeUHsDTumc3Ka1N5cJkFD9OIoXBmVKTPFXmYhVs5E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDI4/MS0xNzYwODg2MTIy/LTc1NzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Wolf Parade",
+   "title": "Apologies to the Queen Mary",
+   "year": 2005,
+   "country": "ca",
+   "blurb": "Due autori in tensione: il ramo eccitabile della scena canadese",
+   "startHere": false,
+   "id": "wolf-parade-apologies-to-the-queen-mary",
+   "artworkUrl": "https://i.discogs.com/0PVtFiJ2BePkl-gIQQRk3zGW97FHJuvg_jUg3WqJYIU/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDY4/NjktMTY5NjgyNDcw/OC04NTY4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "My Morning Jacket",
+   "title": "Z",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Southern rock riverberato che si apre al dub e al pop",
+   "startHere": false,
+   "id": "my-morning-jacket-z",
+   "artworkUrl": "https://i.discogs.com/4mFNHTgWiosqPuZrE3vdUf2oBsrSTX9K3IyST8WpcoM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODM0/NDItMTQ3MTI4Njkx/Ny03MzE4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dirty Projectors",
+   "title": "Bitte Orca",
+   "year": 2009,
+   "country": "us",
+   "blurb": "Voci impossibili e chitarre africane: l'avant-indie accessibile",
+   "startHere": false,
+   "id": "dirty-projectors-bitte-orca",
+   "artworkUrl": "https://i.discogs.com/GTwe4gtMGLAzCoPqMkcdnEKfzuAB3QAhzCW-7Ze_1a4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjIy/OTM5LTE1Nzg0MTI2/NzktNjA4Ni5qcGVn.jpeg"
+  }
+ ]
+}

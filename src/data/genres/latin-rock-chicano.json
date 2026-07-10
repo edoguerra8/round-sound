@@ -1,307 +1,223 @@
 {
-  "id": "latin-rock-chicano",
-  "title": "Latin Rock & Chicano",
-  "family": "latin",
-  "palette": {
-    "bg": "#e8f8f5",
-    "accent": "#16a085",
-    "fg": "#1a1a1a"
+ "id": "latin-rock-chicano",
+ "title": "Latin Rock & Chicano",
+ "family": "latin",
+ "palette": {
+  "bg": "#e8f8f5",
+  "accent": "#16a085",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Latin Rock & Chicano: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Santana",
+   "title": "Abraxas",
+   "year": 1970,
+   "country": "us",
+   "blurb": "'Oye Como Va' e 'Black Magic Woman': la fusione definitiva di rock, blues e ritmi latini.",
+   "startHere": true,
+   "id": "santana-abraxas",
+   "artworkUrl": "https://i.discogs.com/0H9ECTW2Ohozz4OYnD_sqxlj3nm7Twp6d_z7Cv3zwRw/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MzQw/NDYtMTYxNjI2MTM0/NS01NDE0LmpwZWc.jpeg"
   },
-  "intro": "Latin Rock & Chicano: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Santana",
-      "title": "Abraxas",
-      "year": 1970,
-      "country": "us",
-      "blurb": "'Oye Como Va' e 'Black Magic Woman': la fusione definitiva di rock, blues e ritmi latini.",
-      "startHere": true,
-      "id": "santana-abraxas",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/0H9ECTW2Ohozz4OYnD_sqxlj3nm7Twp6d_z7Cv3zwRw/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MzQw/NDYtMTYxNjI2MTM0/NS01NDE0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Santana",
-      "title": "Santana",
-      "year": 1969,
-      "country": "us",
-      "blurb": "Il debutto e Woodstock: 'Soul Sacrifice' presenta al mondo il latin rock.",
-      "startHere": true,
-      "id": "santana-santana",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/_m5kIshyIsuT9OuQn_soL7pgKjxpHJSLrSiRtIpLyDI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzIy/NC0xMzc0MDc1NTU3/LTI3MjUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Café Tacvba",
-      "title": "Ré",
-      "year": 1994,
-      "country": "mx",
-      "blurb": "Il capolavoro del rock messicano: 20 tracce che attraversano ogni genere latino.",
-      "startHere": true,
-      "id": "cafe-tacvba-re",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/5smzXnUKSv-_GQvcamlG_GAkFsTkpT_ma0y7oDFLJ7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTc2/NDM1LTE2OTAwNTky/NzUtNzM4MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Soda Stereo",
-      "title": "Canción Animal",
-      "year": 1990,
-      "country": "ar",
-      "blurb": "'De Música Ligera': l'apice del più grande gruppo del rock in español.",
-      "startHere": true,
-      "id": "soda-stereo-cancion-animal",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/rYYsv6eTffZ8fTn4DdC9B9Ozzs8erNoVJLryeSwnxNw/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTY1/ODUtMTYzNTQ0NTgw/NC04OTM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Charly García",
-      "title": "Clics Modernos",
-      "year": 1983,
-      "country": "ar",
-      "blurb": "Il genio del rock argentino tra new wave e denuncia post-dittatura: capolavoro.",
-      "startHere": false,
-      "id": "charly-garcia-clics-modernos",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/PQ-DSihPlBv4Z0szfSF8GkGpw-Ly2TiKz1oBGImzVhw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg5/MTA2LTE1ODQ0NjEz/MzktMjcyNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Gustavo Cerati",
-      "title": "Bocanada",
-      "year": 1999,
-      "country": "ar",
-      "blurb": "Il capolavoro solista dell'ex Soda: pop d'autore, campioni e atmosfere sospese.",
-      "startHere": false,
-      "id": "gustavo-cerati-bocanada",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/z6MNIjo1dOWVvFHtjTpAor9x-lN5dArSO58VHbOm_hI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4ODA0/NjUtMTQ1MDc5OTA4/MS0xNjkxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Fito Páez",
-      "title": "El Amor Después del Amor",
-      "year": 1992,
-      "country": "ar",
-      "blurb": "Il disco di rock argentino più venduto di sempre, pop-rock luminoso e romantico.",
-      "startHere": false,
-      "id": "fito-paez-el-amor-despues-del-amor",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/70NPGlsvMRIhL5pIimdEhpdIaGF7w8WlrDxOPbzOMng/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzU2/ODI5LTE1NjY4NjIx/OTMtODQ4NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Soda Stereo",
-      "title": "Signos",
-      "year": 1986,
-      "country": "ar",
-      "blurb": "Il trio di Cerati definisce il post-punk latinoamericano con eleganza sonora.",
-      "startHere": false,
-      "id": "soda-stereo-signos",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Clh94xdrdq_HSXbB7VT_lSW22s5oID5hHMjr-9UIDKE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODgz/NTctMTczMTU4OTU4/Ni04NjYzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Café Tacvba",
-      "title": "Café Tacuba",
-      "year": 1992,
-      "country": "mx",
-      "blurb": "Esordio irriverente che frulla ska, punk e folklore in un caleidoscopio chilango.",
-      "startHere": false,
-      "id": "cafe-tacvba-cafe-tacuba",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/lo_2iu94AC0qglC4oDrV1I-lVWqKHN50vdoiM_0fHHQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Mzc2/NDgtMTcyMTc1NjI0/NS0zMzExLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Los Fabulosos Cadillacs",
-      "title": "El León",
-      "year": 1992,
-      "country": "ar",
-      "blurb": "Ska e rock latino militante, ponte verso 'Matador' e il successo continentale.",
-      "startHere": false,
-      "id": "los-fabulosos-cadillacs-el-leon",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/JI0ZrGS7dHR0YW8nplgizEc9vLN3ZopW1hmfE3SY3I0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDgy/NjUtMTQxMTg3NTA1/NS04OTI1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Caifanes",
-      "title": "El Silencio",
-      "year": 1992,
-      "country": "mx",
-      "blurb": "Dark rock messicano prodotto da Adrian Belew, misticismo e goticismo latino.",
-      "startHere": false,
-      "id": "caifanes-el-silencio",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/FNGuQCfVyK3A7FrJi_yrqR0w0MwpZl9naScimlnTsog/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQy/MTg5LTE1MDUxOTEy/NDMtMTc2Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Maldita Vecindad",
-      "title": "El Circo",
-      "year": 1991,
-      "country": "mx",
-      "blurb": "'Kumbala': ska, son e rock del barrio nella Città del Messico più autentica.",
-      "startHere": false,
-      "id": "maldita-vecindad-el-circo",
-      "grid": {
-        "col": 2,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Sui Generis",
-      "title": "Confesiones de Invierno",
-      "year": 1973,
-      "country": "ar",
-      "blurb": "Charly García e Nito Mestre, folk-rock che fondò la canzone rock in español.",
-      "startHere": false,
-      "id": "sui-generis-confesiones-de-invierno",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/YJkmpYiOoL4fnSz3oAXa9Ah7DbcwWzAOvLvXMotbBCc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjI3/MzktMTY5Njc5NTM2/Ny02MDEyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Aterciopelados",
-      "title": "El Dorado",
-      "year": 1995,
-      "country": "co",
-      "blurb": "Rock colombiano con radici andine e la voce iconica di Andrea Echeverri.",
-      "startHere": false,
-      "id": "aterciopelados-el-dorado",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/YJQnOBlkyIkf1KSMfvMNoiTbTIckRqswGOEu9lX1p5I/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTA2/MTgwLTE3MzAzMTky/ODItODExNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Santana",
-      "title": "Santana III",
-      "year": 1971,
-      "country": "us",
-      "blurb": "'Batuka' e 'No One to Depend On': la band originale al massimo della potenza.",
-      "startHere": false,
-      "id": "santana-santana-iii",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/OZgMO_uJ8KeD20e50qT6pbm3RUMmFtE7bBuuaM8uzdo/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzA1/NzUtMTM5NTIzNzM5/NC02Nzc0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Café Tacvba",
-      "title": "Cuatro Caminos",
-      "year": 2003,
-      "country": "mx",
-      "blurb": "Svolta più rock e introspettiva, maturità del gruppo simbolo del rock chilango.",
-      "startHere": false,
-      "id": "cafe-tacvba-cuatro-caminos",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/MYrAl98D0RhwfCrAej2TexVOfIbz96T7vIxqaYN0D_8/rs:fit/g:sm/q:90/h:450/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTE1/NTgtMTQxNTUzMDU1/Ni04OTY0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Los Prisioneros",
-      "title": "La Voz de los '80",
-      "year": 1984,
-      "country": "cl",
-      "blurb": "New wave e denuncia sociale nel Cile di Pinochet: voce di una generazione.",
-      "startHere": false,
-      "id": "los-prisioneros-la-voz-de-los-80",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/nA-3TL7orJxo1dNbjvyujlQVPc0yQbUhtDQmr2JYcdE/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTkw/NDUxLTE2MjI4NDU4/OTQtODY5Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Molotov",
-      "title": "¿Dónde Jugarán las Niñas?",
-      "year": 1997,
-      "country": "mx",
-      "blurb": "Rap-metal provocatorio e bilingue, scandalo e successo del rock messicano.",
-      "startHere": false,
-      "id": "molotov-donde-jugaran-las-ninas",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/rcd5uVK27OWcEGbk5-y9p0kcm8Ss-40ebPSbUqexjrA/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTQw/NDYwLTE3ODIyNDE4/OTItNjQzMS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Los Jaivas",
-      "title": "Los Jaivas (El Indio)",
-      "year": 1975,
-      "country": "cl",
-      "blurb": "Rock progressivo con strumenti andini, esplorazione cosmica sudamericana.",
-      "startHere": false,
-      "id": "los-jaivas-los-jaivas-el-indio",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/kvOqwkKuLS1nx_O88xVw1sjGca7cs26mz8wCaqOtGT4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTA5/MTgtMTQ3NDkwMTI0/Ny0yMDI2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Enanitos Verdes",
-      "title": "Contrarreloj",
-      "year": 1986,
-      "country": "ar",
-      "blurb": "Rock-pop di Mendoza, melodie immediate che spopolarono in tutta l'America Latina.",
-      "startHere": false,
-      "id": "enanitos-verdes-contrarreloj",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/e9/b0/cbe9b038-cedc-dc00-2467-e11cbd49c9da/mzi.ypruxoeg.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/contrarreloj/321742450"
-    },
-    {
-      "artist": "Zoé",
-      "title": "Reptilectric",
-      "year": 2008,
-      "country": "mx",
-      "blurb": "Rock alternativo spaziale e psichedelico, nuova generazione del rock messicano.",
-      "startHere": false,
-      "id": "zoe-reptilectric",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/lWkbtKq5I1SUJWAhtSWM82pdUryXd7buxqdzQW_EaIU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDUz/MDQ5LTE1MjczNTQ1/MzgtNzQ2NS5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Santana",
+   "title": "Santana",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Il debutto e Woodstock: 'Soul Sacrifice' presenta al mondo il latin rock.",
+   "startHere": true,
+   "id": "santana-santana",
+   "artworkUrl": "https://i.discogs.com/_m5kIshyIsuT9OuQn_soL7pgKjxpHJSLrSiRtIpLyDI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzIy/NC0xMzc0MDc1NTU3/LTI3MjUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Café Tacvba",
+   "title": "Ré",
+   "year": 1994,
+   "country": "mx",
+   "blurb": "Il capolavoro del rock messicano: 20 tracce che attraversano ogni genere latino.",
+   "startHere": true,
+   "id": "cafe-tacvba-re",
+   "artworkUrl": "https://i.discogs.com/5smzXnUKSv-_GQvcamlG_GAkFsTkpT_ma0y7oDFLJ7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTc2/NDM1LTE2OTAwNTky/NzUtNzM4MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Soda Stereo",
+   "title": "Canción Animal",
+   "year": 1990,
+   "country": "ar",
+   "blurb": "'De Música Ligera': l'apice del più grande gruppo del rock in español.",
+   "startHere": true,
+   "id": "soda-stereo-cancion-animal",
+   "artworkUrl": "https://i.discogs.com/rYYsv6eTffZ8fTn4DdC9B9Ozzs8erNoVJLryeSwnxNw/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTY1/ODUtMTYzNTQ0NTgw/NC04OTM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Charly García",
+   "title": "Clics Modernos",
+   "year": 1983,
+   "country": "ar",
+   "blurb": "Il genio del rock argentino tra new wave e denuncia post-dittatura: capolavoro.",
+   "startHere": false,
+   "id": "charly-garcia-clics-modernos",
+   "artworkUrl": "https://i.discogs.com/PQ-DSihPlBv4Z0szfSF8GkGpw-Ly2TiKz1oBGImzVhw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg5/MTA2LTE1ODQ0NjEz/MzktMjcyNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Gustavo Cerati",
+   "title": "Bocanada",
+   "year": 1999,
+   "country": "ar",
+   "blurb": "Il capolavoro solista dell'ex Soda: pop d'autore, campioni e atmosfere sospese.",
+   "startHere": false,
+   "id": "gustavo-cerati-bocanada",
+   "artworkUrl": "https://i.discogs.com/z6MNIjo1dOWVvFHtjTpAor9x-lN5dArSO58VHbOm_hI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4ODA0/NjUtMTQ1MDc5OTA4/MS0xNjkxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Fito Páez",
+   "title": "El Amor Después del Amor",
+   "year": 1992,
+   "country": "ar",
+   "blurb": "Il disco di rock argentino più venduto di sempre, pop-rock luminoso e romantico.",
+   "startHere": false,
+   "id": "fito-paez-el-amor-despues-del-amor",
+   "artworkUrl": "https://i.discogs.com/70NPGlsvMRIhL5pIimdEhpdIaGF7w8WlrDxOPbzOMng/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzU2/ODI5LTE1NjY4NjIx/OTMtODQ4NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Soda Stereo",
+   "title": "Signos",
+   "year": 1986,
+   "country": "ar",
+   "blurb": "Il trio di Cerati definisce il post-punk latinoamericano con eleganza sonora.",
+   "startHere": false,
+   "id": "soda-stereo-signos",
+   "artworkUrl": "https://i.discogs.com/Clh94xdrdq_HSXbB7VT_lSW22s5oID5hHMjr-9UIDKE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODgz/NTctMTczMTU4OTU4/Ni04NjYzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Café Tacvba",
+   "title": "Café Tacuba",
+   "year": 1992,
+   "country": "mx",
+   "blurb": "Esordio irriverente che frulla ska, punk e folklore in un caleidoscopio chilango.",
+   "startHere": false,
+   "id": "cafe-tacvba-cafe-tacuba",
+   "artworkUrl": "https://i.discogs.com/lo_2iu94AC0qglC4oDrV1I-lVWqKHN50vdoiM_0fHHQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Mzc2/NDgtMTcyMTc1NjI0/NS0zMzExLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Los Fabulosos Cadillacs",
+   "title": "El León",
+   "year": 1992,
+   "country": "ar",
+   "blurb": "Ska e rock latino militante, ponte verso 'Matador' e il successo continentale.",
+   "startHere": false,
+   "id": "los-fabulosos-cadillacs-el-leon",
+   "artworkUrl": "https://i.discogs.com/JI0ZrGS7dHR0YW8nplgizEc9vLN3ZopW1hmfE3SY3I0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDgy/NjUtMTQxMTg3NTA1/NS04OTI1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Caifanes",
+   "title": "El Silencio",
+   "year": 1992,
+   "country": "mx",
+   "blurb": "Dark rock messicano prodotto da Adrian Belew, misticismo e goticismo latino.",
+   "startHere": false,
+   "id": "caifanes-el-silencio",
+   "artworkUrl": "https://i.discogs.com/FNGuQCfVyK3A7FrJi_yrqR0w0MwpZl9naScimlnTsog/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQy/MTg5LTE1MDUxOTEy/NDMtMTc2Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Maldita Vecindad",
+   "title": "El Circo",
+   "year": 1991,
+   "country": "mx",
+   "blurb": "'Kumbala': ska, son e rock del barrio nella Città del Messico più autentica.",
+   "startHere": false,
+   "id": "maldita-vecindad-el-circo"
+  },
+  {
+   "artist": "Sui Generis",
+   "title": "Confesiones de Invierno",
+   "year": 1973,
+   "country": "ar",
+   "blurb": "Charly García e Nito Mestre, folk-rock che fondò la canzone rock in español.",
+   "startHere": false,
+   "id": "sui-generis-confesiones-de-invierno",
+   "artworkUrl": "https://i.discogs.com/YJkmpYiOoL4fnSz3oAXa9Ah7DbcwWzAOvLvXMotbBCc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjI3/MzktMTY5Njc5NTM2/Ny02MDEyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Aterciopelados",
+   "title": "El Dorado",
+   "year": 1995,
+   "country": "co",
+   "blurb": "Rock colombiano con radici andine e la voce iconica di Andrea Echeverri.",
+   "startHere": false,
+   "id": "aterciopelados-el-dorado",
+   "artworkUrl": "https://i.discogs.com/YJQnOBlkyIkf1KSMfvMNoiTbTIckRqswGOEu9lX1p5I/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTA2/MTgwLTE3MzAzMTky/ODItODExNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Santana",
+   "title": "Santana III",
+   "year": 1971,
+   "country": "us",
+   "blurb": "'Batuka' e 'No One to Depend On': la band originale al massimo della potenza.",
+   "startHere": false,
+   "id": "santana-santana-iii",
+   "artworkUrl": "https://i.discogs.com/OZgMO_uJ8KeD20e50qT6pbm3RUMmFtE7bBuuaM8uzdo/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzA1/NzUtMTM5NTIzNzM5/NC02Nzc0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Café Tacvba",
+   "title": "Cuatro Caminos",
+   "year": 2003,
+   "country": "mx",
+   "blurb": "Svolta più rock e introspettiva, maturità del gruppo simbolo del rock chilango.",
+   "startHere": false,
+   "id": "cafe-tacvba-cuatro-caminos",
+   "artworkUrl": "https://i.discogs.com/MYrAl98D0RhwfCrAej2TexVOfIbz96T7vIxqaYN0D_8/rs:fit/g:sm/q:90/h:450/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTE1/NTgtMTQxNTUzMDU1/Ni04OTY0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Los Prisioneros",
+   "title": "La Voz de los '80",
+   "year": 1984,
+   "country": "cl",
+   "blurb": "New wave e denuncia sociale nel Cile di Pinochet: voce di una generazione.",
+   "startHere": false,
+   "id": "los-prisioneros-la-voz-de-los-80",
+   "artworkUrl": "https://i.discogs.com/nA-3TL7orJxo1dNbjvyujlQVPc0yQbUhtDQmr2JYcdE/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTkw/NDUxLTE2MjI4NDU4/OTQtODY5Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Molotov",
+   "title": "¿Dónde Jugarán las Niñas?",
+   "year": 1997,
+   "country": "mx",
+   "blurb": "Rap-metal provocatorio e bilingue, scandalo e successo del rock messicano.",
+   "startHere": false,
+   "id": "molotov-donde-jugaran-las-ninas",
+   "artworkUrl": "https://i.discogs.com/rcd5uVK27OWcEGbk5-y9p0kcm8Ss-40ebPSbUqexjrA/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTQw/NDYwLTE3ODIyNDE4/OTItNjQzMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Los Jaivas",
+   "title": "Los Jaivas (El Indio)",
+   "year": 1975,
+   "country": "cl",
+   "blurb": "Rock progressivo con strumenti andini, esplorazione cosmica sudamericana.",
+   "startHere": false,
+   "id": "los-jaivas-los-jaivas-el-indio",
+   "artworkUrl": "https://i.discogs.com/kvOqwkKuLS1nx_O88xVw1sjGca7cs26mz8wCaqOtGT4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTA5/MTgtMTQ3NDkwMTI0/Ny0yMDI2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Enanitos Verdes",
+   "title": "Contrarreloj",
+   "year": 1986,
+   "country": "ar",
+   "blurb": "Rock-pop di Mendoza, melodie immediate che spopolarono in tutta l'America Latina.",
+   "startHere": false,
+   "id": "enanitos-verdes-contrarreloj",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/e9/b0/cbe9b038-cedc-dc00-2467-e11cbd49c9da/mzi.ypruxoeg.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/contrarreloj/321742450"
+  },
+  {
+   "artist": "Zoé",
+   "title": "Reptilectric",
+   "year": 2008,
+   "country": "mx",
+   "blurb": "Rock alternativo spaziale e psichedelico, nuova generazione del rock messicano.",
+   "startHere": false,
+   "id": "zoe-reptilectric",
+   "artworkUrl": "https://i.discogs.com/lWkbtKq5I1SUJWAhtSWM82pdUryXd7buxqdzQW_EaIU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDUz/MDQ5LTE1MjczNTQ1/MzgtNzQ2NS5qcGVn.jpeg"
+  }
+ ]
 }

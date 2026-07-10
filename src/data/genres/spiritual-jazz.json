@@ -1,223 +1,163 @@
 {
-  "id": "spiritual-jazz",
-  "title": "Spiritual Jazz",
-  "family": "jazz",
-  "palette": {
-    "bg": "#fef5e7",
-    "accent": "#d68910",
-    "fg": "#1a1a1a"
+ "id": "spiritual-jazz",
+ "title": "Spiritual Jazz",
+ "family": "jazz",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Spiritual Jazz: 15 album essenziali.",
+ "albums": [
+  {
+   "artist": "John Coltrane",
+   "title": "A Love Supreme",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Il punto d'ingresso assoluto del genere. Capolavoro totale.",
+   "startHere": true,
+   "id": "john-coltrane-a-love-supreme",
+   "artworkUrl": "https://i.discogs.com/I_NiwY25Aur461sQJg4KR-gj4sP4ENSg69YB92EQ1O8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjQ1/MzgtMTUxNDU5Njgw/Ni05OTE4LmpwZWc.jpeg"
   },
-  "intro": "Spiritual Jazz: 15 album essenziali.",
-  "albums": [
-    {
-      "artist": "John Coltrane",
-      "title": "A Love Supreme",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Il punto d'ingresso assoluto del genere. Capolavoro totale.",
-      "startHere": true,
-      "id": "john-coltrane-a-love-supreme",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/I_NiwY25Aur461sQJg4KR-gj4sP4ENSg69YB92EQ1O8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjQ1/MzgtMTUxNDU5Njgw/Ni05OTE4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pharoah Sanders",
-      "title": "Karma",
-      "year": 1969,
-      "country": "us",
-      "blurb": "'The Creator Has a Master Plan': l'essenza dello spiritual jazz.",
-      "startHere": true,
-      "id": "pharoah-sanders-karma",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/J1R01bVnyjwxuvdVOTk3Lsy4amUKC1rxaTkznNuTxCA/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzI2/MS0xNTk5NTk0MDM0/LTQzMzAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Alice Coltrane",
-      "title": "Journey in Satchidananda",
-      "year": 1971,
-      "country": "us",
-      "blurb": "Arpa, tanpura e meditazione. Tra i dischi più ipnotici di sempre.",
-      "startHere": true,
-      "id": "alice-coltrane-journey-in-satchidananda",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/3vuOpTrhTYTEjYoCZk54HQYwvIZCKsUyFSo23FhkgxY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDE2/MzQzLTE1ODU1NDQw/NzctMzcxNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "John Coltrane",
-      "title": "Meditations",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Il seguito spirituale di A Love Supreme, più libero e turbolento.",
-      "startHere": true,
-      "id": "john-coltrane-meditations",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/d7mwwCwxQta9R0ZUZixJa85Zxj9Szln3hPQI_vEwxas/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTkz/NzktMTMzMTIxMTQw/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Kamasi Washington",
-      "title": "The Epic",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Il disco che ha riportato lo spiritual jazz al grande pubblico.",
-      "startHere": true,
-      "id": "kamasi-washington-the-epic",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FQknT2LCjlCCqr6kNviLli6SdGU3PjLOA-_iWZQ8Mjk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODM0/OTktMTU0MzE1NjU0/Ny01MTc3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "John Coltrane",
-      "title": "Ascension",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Esperienza caotica e sublime, al confine col free jazz.",
-      "startHere": false,
-      "id": "john-coltrane-ascension",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/uPU4mA-Wax2skx2hGOOfveEh2Yd5szCla2w8w_wkupA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjIx/MDMtMTY5MjY2NjMx/Mi0zMjE1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pharoah Sanders",
-      "title": "Black Unity",
-      "year": 1972,
-      "country": "us",
-      "blurb": "Afro-jazz rituale, un'unica suite fluviale.",
-      "startHere": false,
-      "id": "pharoah-sanders-black-unity",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/yrq0bYicvzUrTFxiw41kx8fzZq7Dakp7gQBt9qUVV1c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzY0/NC0xMzU3Mzk0ODgy/LTE2ODcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Don Cherry",
-      "title": "Organic Music Society",
-      "year": 1972,
-      "country": "se",
-      "blurb": "Il misticismo world-jazz di Cherry (nella mappa: Don Cherry '77).",
-      "startHere": false,
-      "id": "don-cherry-organic-music-society",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/zciOcBsTsbUl65M0Hbn2QzTxgKp03mQ6SSlRwwJOF00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTYz/ODAtMTQzNTg1Mjk0/OS05Njg5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "McCoy Tyner",
-      "title": "Sahara",
-      "year": 1972,
-      "country": "us",
-      "blurb": "Il pianista di Coltrane in versione introspettiva e africana.",
-      "startHere": false,
-      "id": "mccoy-tyner-sahara",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/lSvv6xbXafJqisgTq-gAuFseVIlqhCkku391bNwNOJI/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjA5/NjA5LTE1OTg5MzI0/OTctNDAzMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sun Ra Arkestra",
-      "title": "Sleeping Beauty",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Il lato più caldo e disteso di Sun Ra.",
-      "startHere": false,
-      "id": "sun-ra-arkestra-sleeping-beauty",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/if7651F1gZeh3lpZgBptyoWRMnHfzWZvnlIVy_a_-E8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzM0/ODc3LTE2MTI4ODMz/NzQtMjM0OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sonny Sharrock",
-      "title": "Black Woman",
-      "year": 1969,
-      "country": "us",
-      "blurb": "Chitarra free e vocalizzi di Linda Sharrock. Radicale.",
-      "startHere": false,
-      "id": "sonny-sharrock-black-woman",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/iRPzd5wulvLblILjp-MXAVWzbi8-ce8tnJLEqrdQQps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDk5/ODQtMTMxNTE0ODYz/NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Pyramids",
-      "title": "King of Kings",
-      "year": 1974,
-      "country": "us",
-      "blurb": "Groove tribali e flauti impazziti, da Ohio.",
-      "startHere": false,
-      "id": "the-pyramids-king-of-kings",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/eXqi5NU8W6uri8PvGDKxm0vM3vofSiCUFZ3lktFe7c8/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjUz/NzMtMTM0OTQ0NjA4/OS0yNzM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Shabaka and the Ancestors",
-      "title": "Wisdom of Elders",
-      "year": 2016,
-      "country": "gb",
-      "blurb": "Londra incontra il jazz sudafricano.",
-      "startHere": false,
-      "id": "shabaka-and-the-ancestors-wisdom-of-elders",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/2uzyxknGhSeR6IZZXJHEz7dkLgPoTBiuHOxxAgycVAI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNzI2/NjItMTU5NzAxMzEx/Ny03MjY1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Yazz Ahmed",
-      "title": "Polyhymnia",
-      "year": 2019,
-      "country": "gb",
-      "blurb": "Spiritual jazz con tinte arabe, tromba al femminile.",
-      "startHere": false,
-      "id": "yazz-ahmed-polyhymnia",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/spxsrOqQXfoyXXX85YEFv-St-xp9-0xJFQsYqyCP9pw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjU2/MjY4LTE1ODIzMDA2/MjUtNTczNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jaubi",
-      "title": "Nafs at Peace",
-      "year": 2021,
-      "country": "pk",
-      "blurb": "Raga hindustani + jazz modale, da Lahore.",
-      "startHere": false,
-      "id": "jaubi-nafs-at-peace",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/tpsT5fFjPPmF-N8s3ljFuWJ0LOcKBzlZzq1DGtu1tu0/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTE1/Njg4LTE2NjkzNTY3/MTQtNzMzMi5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Pharoah Sanders",
+   "title": "Karma",
+   "year": 1969,
+   "country": "us",
+   "blurb": "'The Creator Has a Master Plan': l'essenza dello spiritual jazz.",
+   "startHere": true,
+   "id": "pharoah-sanders-karma",
+   "artworkUrl": "https://i.discogs.com/J1R01bVnyjwxuvdVOTk3Lsy4amUKC1rxaTkznNuTxCA/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzI2/MS0xNTk5NTk0MDM0/LTQzMzAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Alice Coltrane",
+   "title": "Journey in Satchidananda",
+   "year": 1971,
+   "country": "us",
+   "blurb": "Arpa, tanpura e meditazione. Tra i dischi più ipnotici di sempre.",
+   "startHere": true,
+   "id": "alice-coltrane-journey-in-satchidananda",
+   "artworkUrl": "https://i.discogs.com/3vuOpTrhTYTEjYoCZk54HQYwvIZCKsUyFSo23FhkgxY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDE2/MzQzLTE1ODU1NDQw/NzctMzcxNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "John Coltrane",
+   "title": "Meditations",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Il seguito spirituale di A Love Supreme, più libero e turbolento.",
+   "startHere": true,
+   "id": "john-coltrane-meditations",
+   "artworkUrl": "https://i.discogs.com/d7mwwCwxQta9R0ZUZixJa85Zxj9Szln3hPQI_vEwxas/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTkz/NzktMTMzMTIxMTQw/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Kamasi Washington",
+   "title": "The Epic",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Il disco che ha riportato lo spiritual jazz al grande pubblico.",
+   "startHere": true,
+   "id": "kamasi-washington-the-epic",
+   "artworkUrl": "https://i.discogs.com/FQknT2LCjlCCqr6kNviLli6SdGU3PjLOA-_iWZQ8Mjk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODM0/OTktMTU0MzE1NjU0/Ny01MTc3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "John Coltrane",
+   "title": "Ascension",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Esperienza caotica e sublime, al confine col free jazz.",
+   "startHere": false,
+   "id": "john-coltrane-ascension",
+   "artworkUrl": "https://i.discogs.com/uPU4mA-Wax2skx2hGOOfveEh2Yd5szCla2w8w_wkupA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjIx/MDMtMTY5MjY2NjMx/Mi0zMjE1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pharoah Sanders",
+   "title": "Black Unity",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Afro-jazz rituale, un'unica suite fluviale.",
+   "startHere": false,
+   "id": "pharoah-sanders-black-unity",
+   "artworkUrl": "https://i.discogs.com/yrq0bYicvzUrTFxiw41kx8fzZq7Dakp7gQBt9qUVV1c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzY0/NC0xMzU3Mzk0ODgy/LTE2ODcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Don Cherry",
+   "title": "Organic Music Society",
+   "year": 1972,
+   "country": "se",
+   "blurb": "Il misticismo world-jazz di Cherry (nella mappa: Don Cherry '77).",
+   "startHere": false,
+   "id": "don-cherry-organic-music-society",
+   "artworkUrl": "https://i.discogs.com/zciOcBsTsbUl65M0Hbn2QzTxgKp03mQ6SSlRwwJOF00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTYz/ODAtMTQzNTg1Mjk0/OS05Njg5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "McCoy Tyner",
+   "title": "Sahara",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Il pianista di Coltrane in versione introspettiva e africana.",
+   "startHere": false,
+   "id": "mccoy-tyner-sahara",
+   "artworkUrl": "https://i.discogs.com/lSvv6xbXafJqisgTq-gAuFseVIlqhCkku391bNwNOJI/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjA5/NjA5LTE1OTg5MzI0/OTctNDAzMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sun Ra Arkestra",
+   "title": "Sleeping Beauty",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Il lato più caldo e disteso di Sun Ra.",
+   "startHere": false,
+   "id": "sun-ra-arkestra-sleeping-beauty",
+   "artworkUrl": "https://i.discogs.com/if7651F1gZeh3lpZgBptyoWRMnHfzWZvnlIVy_a_-E8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzM0/ODc3LTE2MTI4ODMz/NzQtMjM0OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sonny Sharrock",
+   "title": "Black Woman",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Chitarra free e vocalizzi di Linda Sharrock. Radicale.",
+   "startHere": false,
+   "id": "sonny-sharrock-black-woman",
+   "artworkUrl": "https://i.discogs.com/iRPzd5wulvLblILjp-MXAVWzbi8-ce8tnJLEqrdQQps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDk5/ODQtMTMxNTE0ODYz/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Pyramids",
+   "title": "King of Kings",
+   "year": 1974,
+   "country": "us",
+   "blurb": "Groove tribali e flauti impazziti, da Ohio.",
+   "startHere": false,
+   "id": "the-pyramids-king-of-kings",
+   "artworkUrl": "https://i.discogs.com/eXqi5NU8W6uri8PvGDKxm0vM3vofSiCUFZ3lktFe7c8/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjUz/NzMtMTM0OTQ0NjA4/OS0yNzM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shabaka and the Ancestors",
+   "title": "Wisdom of Elders",
+   "year": 2016,
+   "country": "gb",
+   "blurb": "Londra incontra il jazz sudafricano.",
+   "startHere": false,
+   "id": "shabaka-and-the-ancestors-wisdom-of-elders",
+   "artworkUrl": "https://i.discogs.com/2uzyxknGhSeR6IZZXJHEz7dkLgPoTBiuHOxxAgycVAI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNzI2/NjItMTU5NzAxMzEx/Ny03MjY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Yazz Ahmed",
+   "title": "Polyhymnia",
+   "year": 2019,
+   "country": "gb",
+   "blurb": "Spiritual jazz con tinte arabe, tromba al femminile.",
+   "startHere": false,
+   "id": "yazz-ahmed-polyhymnia",
+   "artworkUrl": "https://i.discogs.com/spxsrOqQXfoyXXX85YEFv-St-xp9-0xJFQsYqyCP9pw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjU2/MjY4LTE1ODIzMDA2/MjUtNTczNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jaubi",
+   "title": "Nafs at Peace",
+   "year": 2021,
+   "country": "pk",
+   "blurb": "Raga hindustani + jazz modale, da Lahore.",
+   "startHere": false,
+   "id": "jaubi-nafs-at-peace",
+   "artworkUrl": "https://i.discogs.com/tpsT5fFjPPmF-N8s3ljFuWJ0LOcKBzlZzq1DGtu1tu0/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTE1/Njg4LTE2NjkzNTY3/MTQtNzMzMi5qcGVn.jpeg"
+  }
+ ]
 }

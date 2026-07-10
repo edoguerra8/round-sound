@@ -1,307 +1,281 @@
 {
-  "id": "alternative-r-b",
-  "title": "Alternative R&B",
-  "family": "soul-rnb",
-  "palette": {
-    "bg": "#eaf2f8",
-    "accent": "#3498db",
-    "fg": "#1a1a1a"
+ "id": "alternative-r-b",
+ "title": "Alternative R&B",
+ "family": "soul-rnb",
+ "palette": {
+  "bg": "#eaf2f8",
+  "accent": "#3498db",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Alternative R&B: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Frank Ocean",
+   "title": "Blonde",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Forma libera, voci processate, memoria: il disco più influente del decennio.",
+   "startHere": true,
+   "id": "frank-ocean-blonde",
+   "artworkUrl": "https://i.discogs.com/zMe1fzwVZTbfBimS0hONvRN8D0T5GgNXJ4lfxbIm8rI/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTAw/ODc3LTE2NzQ3Nzgy/MzgtMjgxMi5qcGVn.jpeg"
   },
-  "intro": "Alternative R&B: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Frank Ocean",
-      "title": "Blonde",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Forma libera, voci processate, memoria: il disco più influente del decennio.",
-      "startHere": true,
-      "id": "frank-ocean-blonde",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/zMe1fzwVZTbfBimS0hONvRN8D0T5GgNXJ4lfxbIm8rI/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTAw/ODc3LTE2NzQ3Nzgy/MzgtMjgxMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Frank Ocean",
-      "title": "Channel Orange",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Storytelling cinematico su R&B deviato: l'alt-R&B trova il suo autore.",
-      "startHere": true,
-      "id": "frank-ocean-channel-orange",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/tG1-ZBeghzp_yW8O2yTNoUznZbLzFs5UQcXNt5olZMY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODY2/MzAtMTQ1NDEyNTgw/MC0xODM4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Weeknd",
-      "title": "House of Balloons",
-      "year": 2011,
-      "country": "ca",
-      "blurb": "Il mixtape che inventa l'R&B notturno e tossico degli anni '10.",
-      "startHere": true,
-      "id": "the-weeknd-house-of-balloons",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/6eleMzQPrW7lhESMhxsEkp3fhhKtUvT6PZu8wLneDOc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MzA1/NjctMTY1MTQxMzMy/OC03MzE4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Beyoncé",
-      "title": "Lemonade",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Album visivo su tradimento e Black feminism: pop d'autore totale.",
-      "startHere": true,
-      "id": "beyonce-lemonade",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/G19GqAxwygvnQ02B8T67RTqiiP8GysQITU5TABz0LY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzgx/NTA4LTE1MDgyNzk1/MTItOTY4MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "SZA",
-      "title": "Ctrl",
-      "year": 2017,
-      "country": "us",
-      "blurb": "Confessioni di una millennial su beat sfocati: nuovo canone femminile.",
-      "startHere": true,
-      "id": "sza-ctrl",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/hR5dMnSuucmoGS4S5UL-J3sKSCMeTLiRVArI-MZTWdw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTUw/ODM4LTE1MTU3Nzg1/OTMtMzQ3NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Beyoncé",
-      "title": "Beyoncé",
-      "year": 2013,
-      "country": "us",
-      "blurb": "Il visual album a sorpresa che cambia le regole dell'industria.",
-      "startHere": false,
-      "id": "beyonce-beyonce",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/hgBh4QIlCWWEn70tHTSv61CasQ4EBwFTagc2SilTbFc/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTAz/ODItMTcyMzA5NzE1/NC05MDQ3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Solange",
-      "title": "A Seat at the Table",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Cranes in the Sky: neo-soul rarefatto e dignità nera, capolavoro quieto.",
-      "startHere": false,
-      "id": "solange-a-seat-at-the-table",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ccxF6gnUEVAgeJ4mVM4xTHDH7RtETeXHri60uK7Moz8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NjY1/OTYtMTcyNjcwMTMw/MS01ODcxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "FKA twigs",
-      "title": "LP1",
-      "year": 2014,
-      "country": "gb",
-      "blurb": "R&B decostruito e corpo scenico: l'avanguardia che fa scuola.",
-      "startHere": false,
-      "id": "fka-twigs-lp1",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/xEC0wyeXl6XKVGnxKDl_LvXN8gQ8U2vKNxLZZ0XtEtY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NjQx/NzctMTUzODkzNzAz/Ny03MDY1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Miguel",
-      "title": "Kaleidoscope Dream",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Adorn: psichedelia sensuale, il Prince degli anni '10.",
-      "startHere": false,
-      "id": "miguel-kaleidoscope-dream",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/wlDrR-pgNg4DQrCR8pvbhy_u88kTBF1gEex0SgjBuBo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzE2/NTctMTYzMjU5ODkx/MS0zNDQyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Janelle Monáe",
-      "title": "The ArchAndroid",
-      "year": 2010,
-      "country": "us",
-      "blurb": "Suite afrofuturista in forma di concept: ambizione fantascientifica riuscita.",
-      "startHere": false,
-      "id": "janelle-monae-the-archandroid",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/uknUntpJZDSJPg1DMEu19jKLjBh4gh5yxJxa3O4_TTY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTg2/MzgtMTI3OTg5MDM0/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Rihanna",
-      "title": "Anti",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Il disco anti-hit che diventa classico: voce sporca e scelte libere.",
-      "startHere": false,
-      "id": "rihanna-anti",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/wOLY8To_9e5wgaDqaCT-0YAErNMrph9e_YLQwfb42AY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDU4/MTk5LTE2NzY3NTc3/MjAtNTU0MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Internet",
-      "title": "Ego Death",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Syd e Steve Lacy: il gruppo-laboratorio del nuovo funk-soul californiano.",
-      "startHere": false,
-      "id": "the-internet-ego-death",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/tdokNHqWSk6W7Cq6a29WDUitdf7HdUvEfET90WUOu4M/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTYz/NzMtMTY0MjYwMjUz/OS03MTQwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "FKA twigs",
-      "title": "Magdalene",
-      "year": 2019,
-      "country": "gb",
-      "blurb": "Voce sacra e produzione fratturata: il dolore come architettura.",
-      "startHere": false,
-      "id": "fka-twigs-magdalene",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/rpdX0LkmQSbEb4BNWJ8OPNovTFJI9OZqSnHxt8QrsrU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzUz/NjQxLTE1NzI4MDkz/NTktOTI3Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Blood Orange",
-      "title": "Freetown Sound",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Dev Hynes tra memoir e ipnagogia: l'R&B come saggio personale.",
-      "startHere": false,
-      "id": "blood-orange-freetown-sound",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/rgXwtXsArOJrrCuMkY0-83vjvcpjgU2P19adAjtUNm0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjI3/NDMtMTQ3MTUzOTc4/NC01MjQ5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kelela",
-      "title": "Take Me Apart",
-      "year": 2017,
-      "country": "us",
-      "blurb": "Club music e intimismo: l'elettronica al servizio della voce.",
-      "startHere": false,
-      "id": "kelela-take-me-apart",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/3HHSi5iB3gmGHeB57iyoKj-p22HnE10jxe6307kiqdI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTU3/NDI0LTE1MDcxOTgw/MjctODA1MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Daniel Caesar",
-      "title": "Freudian",
-      "year": 2017,
-      "country": "ca",
-      "blurb": "Gospel e ballate analogiche: il lato devoto dell'alt-R&B.",
-      "startHere": false,
-      "id": "daniel-caesar-freudian",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Vq73Q7tAEqTdwTAtzuhFHO2PovxlkQqvmckcbNbNcsc/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTc4/OTQ3LTE2MTI1NTc5/NjYtODQ4OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Moses Sumney",
-      "title": "Aromanticism",
-      "year": 2017,
-      "country": "us",
-      "blurb": "Falsetto sospeso e arrangiamenti d'arte: contro il mito dell'amore romantico.",
-      "startHere": false,
-      "id": "moses-sumney-aromanticism",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/nlCIT50oPgQuRIartuTkSFXi4gOjQ6w_fqqrkG44BvQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODkz/NTA5LTE1NzI4MTU4/OTMtMjY3NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Kali Uchis",
-      "title": "Isolation",
-      "year": 2018,
-      "country": "us",
-      "blurb": "Soul, bolero e funk in un esordio camaleontico e sicuro.",
-      "startHere": false,
-      "id": "kali-uchis-isolation",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/abnxiyeq2uQ3UN11ScoeVVwdHZHBb3dnhS55PxacF00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk3/MDAwLTE1MzEyMzg4/NTYtNjYwOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jai Paul",
-      "title": "Leak 04-13 (Bait Ones)",
-      "year": 2019,
-      "country": "gb",
-      "blurb": "Il leak che influenzò un decennio prima di uscire ufficialmente.",
-      "startHere": false,
-      "id": "jai-paul-leak-04-13-bait-ones",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ZNLyEKrS-spWr9Jh_j8w6UCSLQ4cQMroOxqgTCWtrL4/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTE4/NDg2LTE3MDAwMTgx/OTUtNzM3Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sampha",
-      "title": "Process",
-      "year": 2017,
-      "country": "gb",
-      "blurb": "Piano e lutto: Mercury Prize a un songwriting di rara delicatezza.",
-      "startHere": false,
-      "id": "sampha-process",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/LMo_GicEKZYqie0Pv72ecAHT9TPG-T5Y2t1onmTPFdc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MTQ4/ODktMTQ4Njc1MTU5/Ni04MTAyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Steve Lacy",
-      "title": "Gemini Rights",
-      "year": 2022,
-      "country": "us",
-      "blurb": "Bad Habit: lo-fi funk generazionale, dal culto Internet al mainstream.",
-      "startHere": false,
-      "id": "steve-lacy-gemini-rights",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/Vb9BDmUYS6tmJen0CX8cAITHiEKP7EMhU4jhbJ401FI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzA5/ODc3LTE2Njc1ODcz/NjktMjYwNC5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Frank Ocean",
+   "title": "Channel Orange",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Storytelling cinematico su R&B deviato: l'alt-R&B trova il suo autore.",
+   "startHere": true,
+   "id": "frank-ocean-channel-orange",
+   "artworkUrl": "https://i.discogs.com/tG1-ZBeghzp_yW8O2yTNoUznZbLzFs5UQcXNt5olZMY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODY2/MzAtMTQ1NDEyNTgw/MC0xODM4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Weeknd",
+   "title": "House of Balloons",
+   "year": 2011,
+   "country": "ca",
+   "blurb": "Il mixtape che inventa l'R&B notturno e tossico degli anni '10.",
+   "startHere": true,
+   "id": "the-weeknd-house-of-balloons",
+   "artworkUrl": "https://i.discogs.com/6eleMzQPrW7lhESMhxsEkp3fhhKtUvT6PZu8wLneDOc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MzA1/NjctMTY1MTQxMzMy/OC03MzE4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Beyoncé",
+   "title": "Lemonade",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Album visivo su tradimento e Black feminism: pop d'autore totale.",
+   "startHere": true,
+   "id": "beyonce-lemonade",
+   "artworkUrl": "https://i.discogs.com/G19GqAxwygvnQ02B8T67RTqiiP8GysQITU5TABz0LY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzgx/NTA4LTE1MDgyNzk1/MTItOTY4MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "SZA",
+   "title": "Ctrl",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Confessioni di una millennial su beat sfocati: nuovo canone femminile.",
+   "startHere": true,
+   "id": "sza-ctrl",
+   "artworkUrl": "https://i.discogs.com/hR5dMnSuucmoGS4S5UL-J3sKSCMeTLiRVArI-MZTWdw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTUw/ODM4LTE1MTU3Nzg1/OTMtMzQ3NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Beyoncé",
+   "title": "Beyoncé",
+   "year": 2013,
+   "country": "us",
+   "blurb": "Il visual album a sorpresa che cambia le regole dell'industria.",
+   "startHere": false,
+   "id": "beyonce-beyonce",
+   "artworkUrl": "https://i.discogs.com/hgBh4QIlCWWEn70tHTSv61CasQ4EBwFTagc2SilTbFc/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTAz/ODItMTcyMzA5NzE1/NC05MDQ3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Solange",
+   "title": "A Seat at the Table",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Cranes in the Sky: neo-soul rarefatto e dignità nera, capolavoro quieto.",
+   "startHere": false,
+   "id": "solange-a-seat-at-the-table",
+   "artworkUrl": "https://i.discogs.com/ccxF6gnUEVAgeJ4mVM4xTHDH7RtETeXHri60uK7Moz8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NjY1/OTYtMTcyNjcwMTMw/MS01ODcxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "FKA twigs",
+   "title": "LP1",
+   "year": 2014,
+   "country": "gb",
+   "blurb": "R&B decostruito e corpo scenico: l'avanguardia che fa scuola.",
+   "startHere": false,
+   "id": "fka-twigs-lp1",
+   "artworkUrl": "https://i.discogs.com/xEC0wyeXl6XKVGnxKDl_LvXN8gQ8U2vKNxLZZ0XtEtY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NjQx/NzctMTUzODkzNzAz/Ny03MDY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Miguel",
+   "title": "Kaleidoscope Dream",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Adorn: psichedelia sensuale, il Prince degli anni '10.",
+   "startHere": false,
+   "id": "miguel-kaleidoscope-dream",
+   "artworkUrl": "https://i.discogs.com/wlDrR-pgNg4DQrCR8pvbhy_u88kTBF1gEex0SgjBuBo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzE2/NTctMTYzMjU5ODkx/MS0zNDQyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Janelle Monáe",
+   "title": "The ArchAndroid",
+   "year": 2010,
+   "country": "us",
+   "blurb": "Suite afrofuturista in forma di concept: ambizione fantascientifica riuscita.",
+   "startHere": false,
+   "id": "janelle-monae-the-archandroid",
+   "artworkUrl": "https://i.discogs.com/uknUntpJZDSJPg1DMEu19jKLjBh4gh5yxJxa3O4_TTY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTg2/MzgtMTI3OTg5MDM0/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Rihanna",
+   "title": "Anti",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Il disco anti-hit che diventa classico: voce sporca e scelte libere.",
+   "startHere": false,
+   "id": "rihanna-anti",
+   "artworkUrl": "https://i.discogs.com/wOLY8To_9e5wgaDqaCT-0YAErNMrph9e_YLQwfb42AY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDU4/MTk5LTE2NzY3NTc3/MjAtNTU0MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Internet",
+   "title": "Ego Death",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Syd e Steve Lacy: il gruppo-laboratorio del nuovo funk-soul californiano.",
+   "startHere": false,
+   "id": "the-internet-ego-death",
+   "artworkUrl": "https://i.discogs.com/tdokNHqWSk6W7Cq6a29WDUitdf7HdUvEfET90WUOu4M/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTYz/NzMtMTY0MjYwMjUz/OS03MTQwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "FKA twigs",
+   "title": "Magdalene",
+   "year": 2019,
+   "country": "gb",
+   "blurb": "Voce sacra e produzione fratturata: il dolore come architettura.",
+   "startHere": false,
+   "id": "fka-twigs-magdalene",
+   "artworkUrl": "https://i.discogs.com/rpdX0LkmQSbEb4BNWJ8OPNovTFJI9OZqSnHxt8QrsrU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzUz/NjQxLTE1NzI4MDkz/NTktOTI3Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Blood Orange",
+   "title": "Freetown Sound",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Dev Hynes tra memoir e ipnagogia: l'R&B come saggio personale.",
+   "startHere": false,
+   "id": "blood-orange-freetown-sound",
+   "artworkUrl": "https://i.discogs.com/rgXwtXsArOJrrCuMkY0-83vjvcpjgU2P19adAjtUNm0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjI3/NDMtMTQ3MTUzOTc4/NC01MjQ5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kelela",
+   "title": "Take Me Apart",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Club music e intimismo: l'elettronica al servizio della voce.",
+   "startHere": false,
+   "id": "kelela-take-me-apart",
+   "artworkUrl": "https://i.discogs.com/3HHSi5iB3gmGHeB57iyoKj-p22HnE10jxe6307kiqdI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTU3/NDI0LTE1MDcxOTgw/MjctODA1MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Daniel Caesar",
+   "title": "Freudian",
+   "year": 2017,
+   "country": "ca",
+   "blurb": "Gospel e ballate analogiche: il lato devoto dell'alt-R&B.",
+   "startHere": false,
+   "id": "daniel-caesar-freudian",
+   "artworkUrl": "https://i.discogs.com/Vq73Q7tAEqTdwTAtzuhFHO2PovxlkQqvmckcbNbNcsc/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTc4/OTQ3LTE2MTI1NTc5/NjYtODQ4OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Moses Sumney",
+   "title": "Aromanticism",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Falsetto sospeso e arrangiamenti d'arte: contro il mito dell'amore romantico.",
+   "startHere": false,
+   "id": "moses-sumney-aromanticism",
+   "artworkUrl": "https://i.discogs.com/nlCIT50oPgQuRIartuTkSFXi4gOjQ6w_fqqrkG44BvQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODkz/NTA5LTE1NzI4MTU4/OTMtMjY3NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Kali Uchis",
+   "title": "Isolation",
+   "year": 2018,
+   "country": "us",
+   "blurb": "Soul, bolero e funk in un esordio camaleontico e sicuro.",
+   "startHere": false,
+   "id": "kali-uchis-isolation",
+   "artworkUrl": "https://i.discogs.com/abnxiyeq2uQ3UN11ScoeVVwdHZHBb3dnhS55PxacF00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk3/MDAwLTE1MzEyMzg4/NTYtNjYwOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jai Paul",
+   "title": "Leak 04-13 (Bait Ones)",
+   "year": 2019,
+   "country": "gb",
+   "blurb": "Il leak che influenzò un decennio prima di uscire ufficialmente.",
+   "startHere": false,
+   "id": "jai-paul-leak-04-13-bait-ones",
+   "artworkUrl": "https://i.discogs.com/ZNLyEKrS-spWr9Jh_j8w6UCSLQ4cQMroOxqgTCWtrL4/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTE4/NDg2LTE3MDAwMTgx/OTUtNzM3Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sampha",
+   "title": "Process",
+   "year": 2017,
+   "country": "gb",
+   "blurb": "Piano e lutto: Mercury Prize a un songwriting di rara delicatezza.",
+   "startHere": false,
+   "id": "sampha-process",
+   "artworkUrl": "https://i.discogs.com/LMo_GicEKZYqie0Pv72ecAHT9TPG-T5Y2t1onmTPFdc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MTQ4/ODktMTQ4Njc1MTU5/Ni04MTAyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Steve Lacy",
+   "title": "Gemini Rights",
+   "year": 2022,
+   "country": "us",
+   "blurb": "Bad Habit: lo-fi funk generazionale, dal culto Internet al mainstream.",
+   "startHere": false,
+   "id": "steve-lacy-gemini-rights",
+   "artworkUrl": "https://i.discogs.com/Vb9BDmUYS6tmJen0CX8cAITHiEKP7EMhU4jhbJ401FI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzA5/ODc3LTE2Njc1ODcz/NjktMjYwNC5qcGVn.jpeg"
+  },
+  {
+   "id": "james-blake",
+   "artist": "James Blake",
+   "title": "James Blake",
+   "year": 2011,
+   "country": "gb",
+   "blurb": "An art pop and electronic blend of sparse, minimalistic soundscapes. Cold and melancholic, with dubstep-style drums.",
+   "appleMusicUrl": "https://music.apple.com/us/album/james-blake/1440797243",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/6b/7c/c46b7cd6-8514-2098-7efa-83790c3d4879/00602527614854.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "negro-swan",
+   "artist": "Blood Orange",
+   "title": "Negro Swan",
+   "year": 2018,
+   "country": "us",
+   "blurb": "Industrial pop and ethereal R&B: a crucial album for its queerness and purity of heart. A rich and rewarding experience — a powerful statement for marginalized communities and the desire to be loved.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/fa5abb6f1cfd800592e740d71988d4d5/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "soil",
+   "artist": "Serpentwithfeet",
+   "title": "Soil",
+   "year": 2018,
+   "country": "us",
+   "blurb": "Gospel-rooted experimentalism, tender and strange — devotion sung from the inside out.",
+   "appleMusicUrl": "https://music.apple.com/us/album/soil/1352429003",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/ad/a4/daada480-e8a3-e782-974f-10e263314f53/656605036663.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "sci-fi-1",
+   "artist": "Dijon",
+   "title": "Sci Fi 1",
+   "year": 2019,
+   "country": "us",
+   "blurb": "A sweet collection of cute tunes with Dijon's raspy and perfectly unperfect voice.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/3f9cb375ad6b286dc4398573ad098cb7/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "the-ghost-pop-tape",
+   "artist": "Devon Hendryx",
+   "title": "The Ghost Pop Tape",
+   "year": 2013,
+   "country": "us",
+   "blurb": "An amalgam of dark cloud rap, vaporwave, ambient pop and R&B: Peggy unravels his arsenal of styles, a product of his deeply tangled mind. A glimpse inside a beautiful and tortured psyche.",
+   "appleMusicUrl": "https://music.apple.com/us/album/the-ghost-pop-tape-remastered-original/1896405722",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/b3/47/b5b34733-7b1c-cd8e-538d-e7216121e73e/198091964599.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "devotion",
+   "artist": "Jessie Ware",
+   "title": "Devotion",
+   "year": 2012,
+   "country": "gb",
+   "blurb": "Subtle, textural and groove-focused beats with youthful and warm energy.",
+   "appleMusicUrl": "https://music.apple.com/us/album/devotion/1443130097",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/60/84/ac608436-5e86-c921-f990-9153e1de3ea9/00602537327577.rgb.jpg/600x600bb.jpg"
+  }
+ ]
 }

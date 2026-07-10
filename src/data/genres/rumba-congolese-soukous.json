@@ -1,317 +1,229 @@
 {
-  "id": "rumba-congolese-soukous",
-  "title": "Rumba congolese & Soukous",
-  "family": "africa",
-  "palette": {
-    "bg": "#fef9e7",
-    "accent": "#f39c12",
-    "fg": "#1a1a1a"
+ "id": "rumba-congolese-soukous",
+ "title": "Rumba congolese & Soukous",
+ "family": "africa",
+ "palette": {
+  "bg": "#fef9e7",
+  "accent": "#f39c12",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Rumba congolese & Soukous: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Franco & TPOK Jazz",
+   "title": "Originalité",
+   "year": 1956,
+   "country": "xx",
+   "blurb": "Le prime incisioni del 'Sorcier de la Guitare': la rumba congolese si forma.",
+   "startHere": true,
+   "id": "franco-tpok-jazz-originalite"
   },
-  "intro": "Rumba congolese & Soukous: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "Franco & TPOK Jazz",
-      "title": "Originalité",
-      "year": 1956,
-      "country": "xx",
-      "blurb": "Le prime incisioni del 'Sorcier de la Guitare': la rumba congolese si forma.",
-      "startHere": true,
-      "id": "franco-tpok-jazz-originalite",
-      "grid": {
-        "col": 1,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Franco & TPOK Jazz",
-      "title": "20e Anniversaire",
-      "year": 1976,
-      "country": "xx",
-      "blurb": "Il vertice dell'OK Jazz: chitarra sébène e orchestra alla massima potenza.",
-      "startHere": true,
-      "id": "franco-tpok-jazz-20e-anniversaire",
-      "grid": {
-        "col": 2,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Tabu Ley Rochereau",
-      "title": "The Voice of Lightness",
-      "year": 2007,
-      "country": "xx",
-      "blurb": "Antologia Sterns della voce più elegante della rumba: soukous cristallino.",
-      "startHere": true,
-      "id": "tabu-ley-rochereau-the-voice-of-lightness",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/MuhDq31DbAT0WT92FUeGWJyRf8m1TzOwcUts9YACb7g/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4Mzc3/MjAtMTQ2OTgyNTc5/Mi02ODg3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Le Grand Kallé & African Jazz",
-      "title": "Indépendance Cha Cha",
-      "year": 1960,
-      "country": "xx",
-      "blurb": "L'inno dell'indipendenza africana: la rumba come colonna sonora della libertà.",
-      "startHere": true,
-      "id": "le-grand-kalle-african-jazz-independance-cha-cha",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/81/db/81/81db8140-da8b-a2fb-5501-1e73b8116abf/cover.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/independance-cha-cha-vol-1/726384840"
-    },
-    {
-      "artist": "Papa Wemba",
-      "title": "Papa Wemba",
-      "year": 1977,
-      "country": "xx",
-      "blurb": "Il re della sapeur e del soukous rumba: voce alta e stile ineguagliabile.",
-      "startHere": true,
-      "id": "papa-wemba-papa-wemba",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/3SGT09a_LPeG7Cjso-im1Rak_2s-orbOZCnjnB7pRRY/rs:fit/g:sm/q:90/h:587/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDY2/NjAtMTI3ODc4Mzk1/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Franco & Le TPOK Jazz",
-      "title": "Attention na SIDA",
-      "year": 1987,
-      "country": "xx",
-      "blurb": "Uno degli ultimi capolavori: il gigante avverte l'Africa sull'AIDS.",
-      "startHere": false,
-      "id": "franco-le-tpok-jazz-attention-na-sida",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/LzDmO0LDk_s0PaH6h1ecz6J2tSW2utvmvLajQwPUw9A/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTU5/NzAtMTIyNzY0MTc3/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Zaiko Langa Langa",
-      "title": "Zaïko Langa Langa",
-      "year": 1975,
-      "country": "xx",
-      "blurb": "La generazione che velocizzò il soukous: energia giovane e sébène frenetico.",
-      "startHere": false,
-      "id": "zaiko-langa-langa-zaiko-langa-langa",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/bVeT7SqkjyHsJmRNO8U4IW1pgw6dVGPhJd0bl3JsRqs/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNDc0/NTItMTQxODA5NzM0/OC0xNDgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sam Mangwana",
-      "title": "Maria Tebbo",
-      "year": 1979,
-      "country": "xx",
-      "blurb": "Il 'pigeon voyageur' della rumba con l'African All Stars: soukous panafricano.",
-      "startHere": false,
-      "id": "sam-mangwana-maria-tebbo",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Ty5lGKVlJyzee-ZoA0NEN5NChPLKaZEfJ1DgHnL3-jY/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MjQz/MDctMTMyOTg1NzQ3/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Kanda Bongo Man",
-      "title": "Amour Fou / Crazy Love",
-      "year": 1988,
-      "country": "xx",
-      "blurb": "Il soukous più ballabile: 'kwassa kwassa' e chitarre di Diblo Dibala.",
-      "startHere": false,
-      "id": "kanda-bongo-man-amour-fou-crazy-love",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ysummOkWYJ3O4jtGRATHquswOgKwuqH647mhYjT9xBQ/rs:fit/g:sm/q:90/h:486/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzky/MzktMTI1MDU0MjM3/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Various Artists",
-      "title": "The Rough Guide to Congo Gold",
-      "year": 2008,
-      "country": "xx",
-      "blurb": "Ottima panoramica di rumba e soukous per orientarsi nel genere.",
-      "startHere": false,
-      "id": "various-artists-the-rough-guide-to-congo-gold",
-      "grid": {
-        "col": 5,
-        "row": 2
-      }
-    },
-    {
-      "artist": "Franco & TPOK Jazz",
-      "title": "Mario",
-      "year": 1985,
-      "country": "xx",
-      "blurb": "Enorme successo tardo: 15 minuti di sermone cantato sul gigolò Mario.",
-      "startHere": false,
-      "id": "franco-tpok-jazz-mario",
-      "grid": {
-        "col": 1,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Various Artists",
-      "title": "Roots of Rumba Rock: Congo Classics 1953-1955",
-      "year": 1994,
-      "country": "xx",
-      "blurb": "Le radici pre-indipendenza della rumba congolese: reperti fondativi.",
-      "startHere": false,
-      "id": "various-artists-roots-of-rumba-rock-congo-classics-1953-1955",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/66/f2/7f/mzi.sgrjmcjb.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/roots-of-rumba-rock-congo-classics-1953-1955/202344340"
-    },
-    {
-      "artist": "Pepe Kalle",
-      "title": "Larger Than Life",
-      "year": 1994,
-      "country": "xx",
-      "blurb": "L''elefante del soukous': voce potente e soukous da pista da ballo anni '90.",
-      "startHere": false,
-      "id": "pepe-kalle-larger-than-life",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/SYXWWYu2loqgZ3uNiOBakheHBMwk2xbwiEipBy1aLAc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjYw/MzctMTYyMjU3Mzk3/My01NDk4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Franco & Sam Mangwana",
-      "title": "Cooperation",
-      "year": 1982,
-      "country": "xx",
-      "blurb": "Due giganti insieme: la rumba matura al suo apice melodico.",
-      "startHere": false,
-      "id": "franco-sam-mangwana-cooperation",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/97/06/fb/9706fb34-b1d2-45a1-478d-f45ae0a41713/cover.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/coop%C3%A9ration/1066410273"
-    },
-    {
-      "artist": "Rochereau & L'Orchestre Afrisa International",
-      "title": "Africa Mokili Mobimba",
-      "year": 1990,
-      "country": "xx",
-      "blurb": "Tabu Ley all'apice della sua Afrisa: soukous orchestrale e raffinato.",
-      "startHere": false,
-      "id": "rochereau-l-orchestre-afrisa-international-africa-mokili-mobimba",
-      "grid": {
-        "col": 5,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Koffi Olomidé",
-      "title": "Haut de Gamme",
-      "year": 1992,
-      "country": "xx",
-      "blurb": "L'inventore del 'tcha tcho': soukous lento e sensuale degli anni '90.",
-      "startHere": false,
-      "id": "koffi-olomide-haut-de-gamme",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/qyi8l_BV5KQ5LR4LAAU35JuWa1BXGssWgkHBqLfmzL0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzY0/NDctMTY0NTk1NDc2/OS03NzMwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Wenge Musica",
-      "title": "Kin e Bo",
-      "year": 1993,
-      "country": "xx",
-      "blurb": "La ndombolo nascente: soukous ipercinetico della nuova Kinshasa.",
-      "startHere": false,
-      "id": "wenge-musica-kin-e-bo",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/hifyBDvHxFOINtWxXrzSbalb2e8BQkXWyz6_hqmB3Mc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDAx/MDItMTUzNjYxMjYy/NS02MjMyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Dr Nico & African Fiesta",
-      "title": "Aki Special / Eternel",
-      "year": 2000,
-      "country": "xx",
-      "blurb": "Il 'Dio della chitarra': lo stile solista che plasmò il soukous.",
-      "startHere": false,
-      "id": "dr-nico-african-fiesta-aki-special-eternel",
-      "grid": {
-        "col": 3,
-        "row": 4
-      }
-    },
-    {
-      "artist": "M'bilia Bel",
-      "title": "Contre Ma Volonté",
-      "year": 1984,
-      "country": "xx",
-      "blurb": "La prima grande diva del soukous, lanciata da Tabu Ley.",
-      "startHere": false,
-      "id": "m-bilia-bel-contre-ma-volonte",
-      "grid": {
-        "col": 4,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Les Bantous de la Capitale",
-      "title": "Merveilles du Passé",
-      "year": 2001,
-      "country": "xx",
-      "blurb": "La grande orchestra di Brazzaville: la rumba dell'altra riva del fiume.",
-      "startHere": false,
-      "id": "les-bantous-de-la-capitale-merveilles-du-passe",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/VqqoTR6iP6cKFi-bmvMij17n51xs3JyJ8AdI03kdM9o/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzg2/ODY2LTE2MzU2MDY3/ODItNjU0OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Diblo Dibala & Matchatcha",
-      "title": "Laissez Passer",
-      "year": 1993,
-      "country": "xx",
-      "blurb": "Il chitarrista soprannominato 'Machine Gun': soukous parigino velocissimo.",
-      "startHere": false,
-      "id": "diblo-dibala-matchatcha-laissez-passer",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/PyfwHRwFKHsbXc829sYBhzaI-XygZJqsHNBErs-Ru5Q/rs:fit/g:sm/q:90/h:400/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDk4/MTctMTYwMDEwMDE5/OS02OTk4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Fally Ipupa",
-      "title": "Droit Chemin",
-      "year": 2006,
-      "country": "xx",
-      "blurb": "Il soukous del nuovo millennio: pop congolese levigato per le radio.",
-      "startHere": false,
-      "id": "fally-ipupa-droit-chemin",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/p8MeUCjjVM3CK0bqeB6tKZtl5XadsTd3nYH24Dvn8zg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTA2/MDM2LTE1ODgzNTU4/ODgtMzc2Ny5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Franco & TPOK Jazz",
+   "title": "20e Anniversaire",
+   "year": 1976,
+   "country": "xx",
+   "blurb": "Il vertice dell'OK Jazz: chitarra sébène e orchestra alla massima potenza.",
+   "startHere": true,
+   "id": "franco-tpok-jazz-20e-anniversaire"
+  },
+  {
+   "artist": "Tabu Ley Rochereau",
+   "title": "The Voice of Lightness",
+   "year": 2007,
+   "country": "xx",
+   "blurb": "Antologia Sterns della voce più elegante della rumba: soukous cristallino.",
+   "startHere": true,
+   "id": "tabu-ley-rochereau-the-voice-of-lightness",
+   "artworkUrl": "https://i.discogs.com/MuhDq31DbAT0WT92FUeGWJyRf8m1TzOwcUts9YACb7g/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4Mzc3/MjAtMTQ2OTgyNTc5/Mi02ODg3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Le Grand Kallé & African Jazz",
+   "title": "Indépendance Cha Cha",
+   "year": 1960,
+   "country": "xx",
+   "blurb": "L'inno dell'indipendenza africana: la rumba come colonna sonora della libertà.",
+   "startHere": true,
+   "id": "le-grand-kalle-african-jazz-independance-cha-cha",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/81/db/81/81db8140-da8b-a2fb-5501-1e73b8116abf/cover.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/independance-cha-cha-vol-1/726384840"
+  },
+  {
+   "artist": "Papa Wemba",
+   "title": "Papa Wemba",
+   "year": 1977,
+   "country": "xx",
+   "blurb": "Il re della sapeur e del soukous rumba: voce alta e stile ineguagliabile.",
+   "startHere": true,
+   "id": "papa-wemba-papa-wemba",
+   "artworkUrl": "https://i.discogs.com/3SGT09a_LPeG7Cjso-im1Rak_2s-orbOZCnjnB7pRRY/rs:fit/g:sm/q:90/h:587/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDY2/NjAtMTI3ODc4Mzk1/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Franco & Le TPOK Jazz",
+   "title": "Attention na SIDA",
+   "year": 1987,
+   "country": "xx",
+   "blurb": "Uno degli ultimi capolavori: il gigante avverte l'Africa sull'AIDS.",
+   "startHere": false,
+   "id": "franco-le-tpok-jazz-attention-na-sida",
+   "artworkUrl": "https://i.discogs.com/LzDmO0LDk_s0PaH6h1ecz6J2tSW2utvmvLajQwPUw9A/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTU5/NzAtMTIyNzY0MTc3/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Zaiko Langa Langa",
+   "title": "Zaïko Langa Langa",
+   "year": 1975,
+   "country": "xx",
+   "blurb": "La generazione che velocizzò il soukous: energia giovane e sébène frenetico.",
+   "startHere": false,
+   "id": "zaiko-langa-langa-zaiko-langa-langa",
+   "artworkUrl": "https://i.discogs.com/bVeT7SqkjyHsJmRNO8U4IW1pgw6dVGPhJd0bl3JsRqs/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNDc0/NTItMTQxODA5NzM0/OC0xNDgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sam Mangwana",
+   "title": "Maria Tebbo",
+   "year": 1979,
+   "country": "xx",
+   "blurb": "Il 'pigeon voyageur' della rumba con l'African All Stars: soukous panafricano.",
+   "startHere": false,
+   "id": "sam-mangwana-maria-tebbo",
+   "artworkUrl": "https://i.discogs.com/Ty5lGKVlJyzee-ZoA0NEN5NChPLKaZEfJ1DgHnL3-jY/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MjQz/MDctMTMyOTg1NzQ3/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Kanda Bongo Man",
+   "title": "Amour Fou / Crazy Love",
+   "year": 1988,
+   "country": "xx",
+   "blurb": "Il soukous più ballabile: 'kwassa kwassa' e chitarre di Diblo Dibala.",
+   "startHere": false,
+   "id": "kanda-bongo-man-amour-fou-crazy-love",
+   "artworkUrl": "https://i.discogs.com/ysummOkWYJ3O4jtGRATHquswOgKwuqH647mhYjT9xBQ/rs:fit/g:sm/q:90/h:486/w:486/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzky/MzktMTI1MDU0MjM3/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Various Artists",
+   "title": "The Rough Guide to Congo Gold",
+   "year": 2008,
+   "country": "xx",
+   "blurb": "Ottima panoramica di rumba e soukous per orientarsi nel genere.",
+   "startHere": false,
+   "id": "various-artists-the-rough-guide-to-congo-gold"
+  },
+  {
+   "artist": "Franco & TPOK Jazz",
+   "title": "Mario",
+   "year": 1985,
+   "country": "xx",
+   "blurb": "Enorme successo tardo: 15 minuti di sermone cantato sul gigolò Mario.",
+   "startHere": false,
+   "id": "franco-tpok-jazz-mario"
+  },
+  {
+   "artist": "Various Artists",
+   "title": "Roots of Rumba Rock: Congo Classics 1953-1955",
+   "year": 1994,
+   "country": "xx",
+   "blurb": "Le radici pre-indipendenza della rumba congolese: reperti fondativi.",
+   "startHere": false,
+   "id": "various-artists-roots-of-rumba-rock-congo-classics-1953-1955",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/66/f2/7f/mzi.sgrjmcjb.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/roots-of-rumba-rock-congo-classics-1953-1955/202344340"
+  },
+  {
+   "artist": "Pepe Kalle",
+   "title": "Larger Than Life",
+   "year": 1994,
+   "country": "xx",
+   "blurb": "L''elefante del soukous': voce potente e soukous da pista da ballo anni '90.",
+   "startHere": false,
+   "id": "pepe-kalle-larger-than-life",
+   "artworkUrl": "https://i.discogs.com/SYXWWYu2loqgZ3uNiOBakheHBMwk2xbwiEipBy1aLAc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjYw/MzctMTYyMjU3Mzk3/My01NDk4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Franco & Sam Mangwana",
+   "title": "Cooperation",
+   "year": 1982,
+   "country": "xx",
+   "blurb": "Due giganti insieme: la rumba matura al suo apice melodico.",
+   "startHere": false,
+   "id": "franco-sam-mangwana-cooperation",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/97/06/fb/9706fb34-b1d2-45a1-478d-f45ae0a41713/cover.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/coop%C3%A9ration/1066410273"
+  },
+  {
+   "artist": "Rochereau & L'Orchestre Afrisa International",
+   "title": "Africa Mokili Mobimba",
+   "year": 1990,
+   "country": "xx",
+   "blurb": "Tabu Ley all'apice della sua Afrisa: soukous orchestrale e raffinato.",
+   "startHere": false,
+   "id": "rochereau-l-orchestre-afrisa-international-africa-mokili-mobimba"
+  },
+  {
+   "artist": "Koffi Olomidé",
+   "title": "Haut de Gamme",
+   "year": 1992,
+   "country": "xx",
+   "blurb": "L'inventore del 'tcha tcho': soukous lento e sensuale degli anni '90.",
+   "startHere": false,
+   "id": "koffi-olomide-haut-de-gamme",
+   "artworkUrl": "https://i.discogs.com/qyi8l_BV5KQ5LR4LAAU35JuWa1BXGssWgkHBqLfmzL0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzY0/NDctMTY0NTk1NDc2/OS03NzMwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Wenge Musica",
+   "title": "Kin e Bo",
+   "year": 1993,
+   "country": "xx",
+   "blurb": "La ndombolo nascente: soukous ipercinetico della nuova Kinshasa.",
+   "startHere": false,
+   "id": "wenge-musica-kin-e-bo",
+   "artworkUrl": "https://i.discogs.com/hifyBDvHxFOINtWxXrzSbalb2e8BQkXWyz6_hqmB3Mc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDAx/MDItMTUzNjYxMjYy/NS02MjMyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dr Nico & African Fiesta",
+   "title": "Aki Special / Eternel",
+   "year": 2000,
+   "country": "xx",
+   "blurb": "Il 'Dio della chitarra': lo stile solista che plasmò il soukous.",
+   "startHere": false,
+   "id": "dr-nico-african-fiesta-aki-special-eternel"
+  },
+  {
+   "artist": "M'bilia Bel",
+   "title": "Contre Ma Volonté",
+   "year": 1984,
+   "country": "xx",
+   "blurb": "La prima grande diva del soukous, lanciata da Tabu Ley.",
+   "startHere": false,
+   "id": "m-bilia-bel-contre-ma-volonte"
+  },
+  {
+   "artist": "Les Bantous de la Capitale",
+   "title": "Merveilles du Passé",
+   "year": 2001,
+   "country": "xx",
+   "blurb": "La grande orchestra di Brazzaville: la rumba dell'altra riva del fiume.",
+   "startHere": false,
+   "id": "les-bantous-de-la-capitale-merveilles-du-passe",
+   "artworkUrl": "https://i.discogs.com/VqqoTR6iP6cKFi-bmvMij17n51xs3JyJ8AdI03kdM9o/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzg2/ODY2LTE2MzU2MDY3/ODItNjU0OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Diblo Dibala & Matchatcha",
+   "title": "Laissez Passer",
+   "year": 1993,
+   "country": "xx",
+   "blurb": "Il chitarrista soprannominato 'Machine Gun': soukous parigino velocissimo.",
+   "startHere": false,
+   "id": "diblo-dibala-matchatcha-laissez-passer",
+   "artworkUrl": "https://i.discogs.com/PyfwHRwFKHsbXc829sYBhzaI-XygZJqsHNBErs-Ru5Q/rs:fit/g:sm/q:90/h:400/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDk4/MTctMTYwMDEwMDE5/OS02OTk4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Fally Ipupa",
+   "title": "Droit Chemin",
+   "year": 2006,
+   "country": "xx",
+   "blurb": "Il soukous del nuovo millennio: pop congolese levigato per le radio.",
+   "startHere": false,
+   "id": "fally-ipupa-droit-chemin",
+   "artworkUrl": "https://i.discogs.com/p8MeUCjjVM3CK0bqeB6tKZtl5XadsTd3nYH24Dvn8zg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTA2/MDM2LTE1ODgzNTU4/ODgtMzc2Ny5qcGVn.jpeg"
+  }
+ ]
 }

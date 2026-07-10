@@ -1,264 +1,192 @@
 {
-  "id": "no-wave",
-  "title": "No Wave",
-  "family": "punk",
-  "palette": {
-    "bg": "#eafaf1",
-    "accent": "#27ae60",
-    "fg": "#1a1a1a"
+ "id": "no-wave",
+ "title": "No Wave",
+ "family": "punk",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "No Wave: 18 album essenziali.",
+ "albums": [
+  {
+   "artist": "Various Artists",
+   "title": "No New York",
+   "year": 1978,
+   "country": "us",
+   "blurb": "Brian Eno documenta quattro band: il manifesto dell'anti-musica newyorkese",
+   "startHere": true,
+   "id": "various-artists-no-new-york"
   },
-  "intro": "No Wave: 18 album essenziali.",
-  "albums": [
-    {
-      "artist": "Various Artists",
-      "title": "No New York",
-      "year": 1978,
-      "country": "us",
-      "blurb": "Brian Eno documenta quattro band: il manifesto dell'anti-musica newyorkese",
-      "startHere": true,
-      "id": "various-artists-no-new-york",
-      "grid": {
-        "col": 1,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Glenn Branca",
-      "title": "The Ascension",
-      "year": 1981,
-      "country": "us",
-      "blurb": "Sei chitarre in massa orchestrale: il no wave diventa sinfonia",
-      "startHere": true,
-      "id": "glenn-branca-the-ascension",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/WVzEq3DEwYGtZfYvfe6g3jWuAjPmRZuEKqhZcvqsQZo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDAz/NS0xNTI2NDg1NjU1/LTc2NjMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Suicide",
-      "title": "Suicide",
-      "year": 1977,
-      "country": "us",
-      "blurb": "Rockabilly elettronico e Frankie Teardrop: il duo più temuto di New York",
-      "startHere": true,
-      "id": "suicide-suicide",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/dmkreIS0KSIRIzbnnqKNt7bhS4DRBdRVJbZq75Fv8E4/rs:fit/g:sm/q:90/h:599/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODU2/NDE0LTE3NjQ0NDUy/MzktNzAwOS5qcGVn.jpeg"
-    },
-    {
-      "artist": "James Chance and The Contortions",
-      "title": "Buy",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Funk isterico e sax lancinante: Chance porta James Brown all'inferno",
-      "startHere": true,
-      "id": "james-chance-and-the-contortions-buy",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/OowJl-9HIspVlc2TEI4lYALTOJ4DJK-P2kkQBodVnLM/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTY5/Mi0xMjU3NDM0MzM4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Teenage Jesus and The Jerks",
-      "title": "Teenage Jesus and The Jerks",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Lydia Lunch adolescente: slide guitar come vetro rotto, brutalità pura",
-      "startHere": false,
-      "id": "teenage-jesus-and-the-jerks-teenage-jesus-and-the-jerks",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/hcY01gvNLRxxpWZ7vrSuVxPx5GLAEMP0lB8jRpwWtLI/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjI5/Ny0xMTYwOTUwMjgw/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "DNA",
-      "title": "A Taste of DNA",
-      "year": 1981,
-      "country": "us",
-      "blurb": "Arto Lindsay senza accordi: sei brani che riscrivono la chitarra",
-      "startHere": false,
-      "id": "dna-a-taste-of-dna",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/y5VhREthdpgPh2_jVu-rBsBaWwN2epTsiFi-G69A19A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NzU0/NC0xNDk0OTU4NjEx/LTU2MjQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sonic Youth",
-      "title": "Confusion Is Sex",
-      "year": 1983,
-      "country": "us",
-      "blurb": "I Sonic Youth più neri: accordature deviate direttamente dal no wave",
-      "startHere": false,
-      "id": "sonic-youth-confusion-is-sex",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/siWVs3BnyqkuWr-RzOlUIron7_OzdNQBRdetz-gs-uQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODA3/NDUtMTY3NzI1MzAy/NC01NjgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "ESG",
-      "title": "Come Away with ESG",
-      "year": 1983,
-      "country": "us",
-      "blurb": "Le sorelle Scroggins dal Bronx: minimal funk campionato all'infinito",
-      "startHere": false,
-      "id": "esg-come-away-with-esg",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/1o7ukfYsAO_EyuGZWykfrxuTQh9OBIbKAdo4MJHS91E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjE4/LTE1MTIyNzk5OTQt/NTE2Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "James White and The Blacks",
-      "title": "Off White",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Il gemello mutante di Buy: disco music decostruita e sfrontata",
-      "startHere": false,
-      "id": "james-white-and-the-blacks-off-white",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/SD4zGEdPUGghZygEjOMP9hOEbqq2nrmsLflxczt9lkM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTQ0/LTEzNDUyMzA2NjAt/OTUzNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Lydia Lunch",
-      "title": "Queen of Siam",
-      "year": 1980,
-      "country": "us",
-      "blurb": "Dal no wave alla torch song deviata: la Lunch più ambiziosa",
-      "startHere": false,
-      "id": "lydia-lunch-queen-of-siam",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/DgiEuRhFitiU_bhBoDqmTvvMvlRziKBY3MbWs5kZZGc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjI3/Ni0xMTYxMzczMDE3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mars",
-      "title": "78",
-      "year": 1986,
-      "country": "us",
-      "blurb": "Undici tracce e disintegrazione totale del linguaggio rock",
-      "startHere": false,
-      "id": "mars-78",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/ARIAOLtDKjWfkh6LvJGxFo2lOPjqceAMKicAaUVpXd0/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMTA0/NS0xNzQwNTk3MDQ0/LTk2NTYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sonic Youth",
-      "title": "Bad Moon Rising",
-      "year": 1985,
-      "country": "us",
-      "blurb": "America gotica e feedback: il ponte tra no wave e indie rock",
-      "startHere": false,
-      "id": "sonic-youth-bad-moon-rising",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/91oM1uOhDglkVS9JaRf84vUMaqv6WmvoqM9xN5yrQMA/rs:fit/g:sm/q:90/h:497/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTU0/NS0xMTY3NzQ4MDg4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bush Tetras",
-      "title": "Boom in the Night",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Funk-punk claustrofobico inciso nel 1980-83: Too Many Creeps vale il culto",
-      "startHere": false,
-      "id": "bush-tetras-boom-in-the-night",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/wE--iaaZN72eGKWbj6zCWu0Btsc18WxlzEfAmolT9AY/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTY4/My0xMjk0OTYxNjM1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Liquid Liquid",
-      "title": "Optimo",
-      "year": 1983,
-      "country": "us",
-      "blurb": "Percussioni e basso ipnotico: Cavern genererà White Lines",
-      "startHere": false,
-      "id": "liquid-liquid-optimo",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/FIxSzNI74JIqJoJzjYGOEvqQ5US5ncgUueZ_aFArxUk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1OTg4/LTEzODkxNTA0NzIt/MTM4Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Theoretical Girls",
-      "title": "Theoretical Girls",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Branca in formato canzone: art-punk di SoHo inciso nel 1978",
-      "startHere": false,
-      "id": "theoretical-girls-theoretical-girls",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/XtNpAEt-SdqBl_85LSiKMeOW5Q0Pv-APUlfdY2YKGwk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODcy/MC0xNTcyNTY1Mzcw/LTQyMDEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Ut",
-      "title": "In Gut's House",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Trio femminile tra free jazz e post-punk: riscoperta doverosa",
-      "startHere": false,
-      "id": "ut-in-gut-s-house",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/XpHR2D-W6pKePjlQeE64zgyBU_lO_qGEhua8OagibKg/rs:fit/g:sm/q:90/h:318/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDA4/NjItMTI5MjAyMTIz/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Erase Errata",
-      "title": "Other Animals",
-      "year": 2001,
-      "country": "us",
-      "blurb": "San Francisco 2001: la lezione no wave riattivata con nervi nuovi",
-      "startHere": false,
-      "id": "erase-errata-other-animals",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/SAbUbUd-4IOPEwbuLsAU6HR0NJtQXa86Jr7g4mZHEgg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMjk4/Ny0xNjEyMjgwMDMx/LTgxNzkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Girl Band",
-      "title": "Holding Hands with Jamie",
-      "year": 2015,
-      "country": "ie",
-      "blurb": "Dublino 2015: elettronica percossa e chitarre torturate, eredità viva",
-      "startHere": false,
-      "id": "girl-band-holding-hands-with-jamie",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/7Z1gUkpYavR1Cv81qUm9BzWbKIbCTIXO34yPZfB4b_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTQ0/OTUtMTU5MzE3MzY5/MS0xOTU3LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Glenn Branca",
+   "title": "The Ascension",
+   "year": 1981,
+   "country": "us",
+   "blurb": "Sei chitarre in massa orchestrale: il no wave diventa sinfonia",
+   "startHere": true,
+   "id": "glenn-branca-the-ascension",
+   "artworkUrl": "https://i.discogs.com/WVzEq3DEwYGtZfYvfe6g3jWuAjPmRZuEKqhZcvqsQZo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDAz/NS0xNTI2NDg1NjU1/LTc2NjMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Suicide",
+   "title": "Suicide",
+   "year": 1977,
+   "country": "us",
+   "blurb": "Rockabilly elettronico e Frankie Teardrop: il duo più temuto di New York",
+   "startHere": true,
+   "id": "suicide-suicide",
+   "artworkUrl": "https://i.discogs.com/dmkreIS0KSIRIzbnnqKNt7bhS4DRBdRVJbZq75Fv8E4/rs:fit/g:sm/q:90/h:599/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODU2/NDE0LTE3NjQ0NDUy/MzktNzAwOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "James Chance and The Contortions",
+   "title": "Buy",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Funk isterico e sax lancinante: Chance porta James Brown all'inferno",
+   "startHere": true,
+   "id": "james-chance-and-the-contortions-buy",
+   "artworkUrl": "https://i.discogs.com/OowJl-9HIspVlc2TEI4lYALTOJ4DJK-P2kkQBodVnLM/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTY5/Mi0xMjU3NDM0MzM4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Teenage Jesus and The Jerks",
+   "title": "Teenage Jesus and The Jerks",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Lydia Lunch adolescente: slide guitar come vetro rotto, brutalità pura",
+   "startHere": false,
+   "id": "teenage-jesus-and-the-jerks-teenage-jesus-and-the-jerks",
+   "artworkUrl": "https://i.discogs.com/hcY01gvNLRxxpWZ7vrSuVxPx5GLAEMP0lB8jRpwWtLI/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjI5/Ny0xMTYwOTUwMjgw/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "DNA",
+   "title": "A Taste of DNA",
+   "year": 1981,
+   "country": "us",
+   "blurb": "Arto Lindsay senza accordi: sei brani che riscrivono la chitarra",
+   "startHere": false,
+   "id": "dna-a-taste-of-dna",
+   "artworkUrl": "https://i.discogs.com/y5VhREthdpgPh2_jVu-rBsBaWwN2epTsiFi-G69A19A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NzU0/NC0xNDk0OTU4NjEx/LTU2MjQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sonic Youth",
+   "title": "Confusion Is Sex",
+   "year": 1983,
+   "country": "us",
+   "blurb": "I Sonic Youth più neri: accordature deviate direttamente dal no wave",
+   "startHere": false,
+   "id": "sonic-youth-confusion-is-sex",
+   "artworkUrl": "https://i.discogs.com/siWVs3BnyqkuWr-RzOlUIron7_OzdNQBRdetz-gs-uQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODA3/NDUtMTY3NzI1MzAy/NC01NjgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "ESG",
+   "title": "Come Away with ESG",
+   "year": 1983,
+   "country": "us",
+   "blurb": "Le sorelle Scroggins dal Bronx: minimal funk campionato all'infinito",
+   "startHere": false,
+   "id": "esg-come-away-with-esg",
+   "artworkUrl": "https://i.discogs.com/1o7ukfYsAO_EyuGZWykfrxuTQh9OBIbKAdo4MJHS91E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjE4/LTE1MTIyNzk5OTQt/NTE2Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "James White and The Blacks",
+   "title": "Off White",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Il gemello mutante di Buy: disco music decostruita e sfrontata",
+   "startHere": false,
+   "id": "james-white-and-the-blacks-off-white",
+   "artworkUrl": "https://i.discogs.com/SD4zGEdPUGghZygEjOMP9hOEbqq2nrmsLflxczt9lkM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTQ0/LTEzNDUyMzA2NjAt/OTUzNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Lydia Lunch",
+   "title": "Queen of Siam",
+   "year": 1980,
+   "country": "us",
+   "blurb": "Dal no wave alla torch song deviata: la Lunch più ambiziosa",
+   "startHere": false,
+   "id": "lydia-lunch-queen-of-siam",
+   "artworkUrl": "https://i.discogs.com/DgiEuRhFitiU_bhBoDqmTvvMvlRziKBY3MbWs5kZZGc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjI3/Ni0xMTYxMzczMDE3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mars",
+   "title": "78",
+   "year": 1986,
+   "country": "us",
+   "blurb": "Undici tracce e disintegrazione totale del linguaggio rock",
+   "startHere": false,
+   "id": "mars-78",
+   "artworkUrl": "https://i.discogs.com/ARIAOLtDKjWfkh6LvJGxFo2lOPjqceAMKicAaUVpXd0/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMTA0/NS0xNzQwNTk3MDQ0/LTk2NTYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sonic Youth",
+   "title": "Bad Moon Rising",
+   "year": 1985,
+   "country": "us",
+   "blurb": "America gotica e feedback: il ponte tra no wave e indie rock",
+   "startHere": false,
+   "id": "sonic-youth-bad-moon-rising",
+   "artworkUrl": "https://i.discogs.com/91oM1uOhDglkVS9JaRf84vUMaqv6WmvoqM9xN5yrQMA/rs:fit/g:sm/q:90/h:497/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTU0/NS0xMTY3NzQ4MDg4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bush Tetras",
+   "title": "Boom in the Night",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Funk-punk claustrofobico inciso nel 1980-83: Too Many Creeps vale il culto",
+   "startHere": false,
+   "id": "bush-tetras-boom-in-the-night",
+   "artworkUrl": "https://i.discogs.com/wE--iaaZN72eGKWbj6zCWu0Btsc18WxlzEfAmolT9AY/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTY4/My0xMjk0OTYxNjM1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Liquid Liquid",
+   "title": "Optimo",
+   "year": 1983,
+   "country": "us",
+   "blurb": "Percussioni e basso ipnotico: Cavern genererà White Lines",
+   "startHere": false,
+   "id": "liquid-liquid-optimo",
+   "artworkUrl": "https://i.discogs.com/FIxSzNI74JIqJoJzjYGOEvqQ5US5ncgUueZ_aFArxUk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1OTg4/LTEzODkxNTA0NzIt/MTM4Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Theoretical Girls",
+   "title": "Theoretical Girls",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Branca in formato canzone: art-punk di SoHo inciso nel 1978",
+   "startHere": false,
+   "id": "theoretical-girls-theoretical-girls",
+   "artworkUrl": "https://i.discogs.com/XtNpAEt-SdqBl_85LSiKMeOW5Q0Pv-APUlfdY2YKGwk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODcy/MC0xNTcyNTY1Mzcw/LTQyMDEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Ut",
+   "title": "In Gut's House",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Trio femminile tra free jazz e post-punk: riscoperta doverosa",
+   "startHere": false,
+   "id": "ut-in-gut-s-house",
+   "artworkUrl": "https://i.discogs.com/XpHR2D-W6pKePjlQeE64zgyBU_lO_qGEhua8OagibKg/rs:fit/g:sm/q:90/h:318/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDA4/NjItMTI5MjAyMTIz/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Erase Errata",
+   "title": "Other Animals",
+   "year": 2001,
+   "country": "us",
+   "blurb": "San Francisco 2001: la lezione no wave riattivata con nervi nuovi",
+   "startHere": false,
+   "id": "erase-errata-other-animals",
+   "artworkUrl": "https://i.discogs.com/SAbUbUd-4IOPEwbuLsAU6HR0NJtQXa86Jr7g4mZHEgg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMjk4/Ny0xNjEyMjgwMDMx/LTgxNzkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Girl Band",
+   "title": "Holding Hands with Jamie",
+   "year": 2015,
+   "country": "ie",
+   "blurb": "Dublino 2015: elettronica percossa e chitarre torturate, eredità viva",
+   "startHere": false,
+   "id": "girl-band-holding-hands-with-jamie",
+   "artworkUrl": "https://i.discogs.com/7Z1gUkpYavR1Cv81qUm9BzWbKIbCTIXO34yPZfB4b_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTQ0/OTUtMTU5MzE3MzY5/MS0xOTU3LmpwZWc.jpeg"
+  }
+ ]
 }

@@ -1,10 +1,35 @@
+import { useCallback, useState } from "react";
 import { motion } from "framer-motion";
-import { ALL_ALBUMS, FAMILIES, GENRES, genresOfFamily } from "../../data";
+import { FAMILIES, GENRE_SUMMARIES, summariesOfFamily, TOTAL_RECORDS } from "../../data";
+import { useStacks } from "../../hooks/useGenre";
 import Marquee from "./Marquee";
 import WingSection from "./WingSection";
 import "../../styles/lobby.css";
 
+const WINGS_KEY = "diggers-museum:openWings";
+
+function loadOpenWings(): string[] {
+  try {
+    const raw = sessionStorage.getItem(WINGS_KEY);
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
 export default function Lobby() {
+  const stacks = useStacks();
+  const [openWings, setOpenWings] = useState<string[]>(loadOpenWings);
+
+  const toggleWing = useCallback((id: string) => {
+    setOpenWings((open) => {
+      const next = open.includes(id) ? open.filter((w) => w !== id) : [...open, id];
+      sessionStorage.setItem(WINGS_KEY, JSON.stringify(next));
+      return next;
+    });
+  }, []);
+
   return (
     <main className="page lobby">
       <section className="lobby__hero">
@@ -32,7 +57,7 @@ export default function Lobby() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.35, duration: 0.8 }}
         >
-          {GENRES.length} rooms, {ALL_ALBUMS.length} records — a starting point for understanding music.
+          {GENRE_SUMMARIES.length} rooms, {TOTAL_RECORDS} records — a starting point for understanding music.
           Walk the wings, pick something, and <em>press play.</em>
         </motion.p>
       </section>
@@ -40,9 +65,18 @@ export default function Lobby() {
       <Marquee />
 
       {FAMILIES.map((family) => {
-        const genres = genresOfFamily(family.id);
+        const genres = summariesOfFamily(family.id);
         if (genres.length === 0) return null;
-        return <WingSection key={family.id} family={family} genres={genres} />;
+        return (
+          <WingSection
+            key={family.id}
+            family={family}
+            genres={genres}
+            stacks={stacks}
+            expanded={openWings.includes(family.id)}
+            onToggle={() => toggleWing(family.id)}
+          />
+        );
       })}
 
       <footer className="lobby__footer">

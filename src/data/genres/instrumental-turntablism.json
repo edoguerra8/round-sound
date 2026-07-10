@@ -1,293 +1,213 @@
 {
-  "id": "instrumental-turntablism",
-  "title": "Instrumental & Turntablism",
-  "family": "hiphop",
-  "palette": {
-    "bg": "#e8f8f5",
-    "accent": "#16a085",
-    "fg": "#1a1a1a"
+ "id": "instrumental-turntablism",
+ "title": "Instrumental & Turntablism",
+ "family": "hiphop",
+ "palette": {
+  "bg": "#e8f8f5",
+  "accent": "#16a085",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Instrumental & Turntablism: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "DJ Shadow",
+   "title": "Endtroducing.....",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Interamente campionato: il monumento dell'hip-hop strumentale",
+   "startHere": true,
+   "id": "dj-shadow-endtroducing",
+   "artworkUrl": "https://i.discogs.com/64IrpeQ8UnCjCwGArcyg2BbQN0qJ7_s6jObeBiNIaNk/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTgt/MTU0OTc3ODczNS0x/MTcxLmpwZWc.jpeg"
   },
-  "intro": "Instrumental & Turntablism: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "DJ Shadow",
-      "title": "Endtroducing.....",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Interamente campionato: il monumento dell'hip-hop strumentale",
-      "startHere": true,
-      "id": "dj-shadow-endtroducing",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/64IrpeQ8UnCjCwGArcyg2BbQN0qJ7_s6jObeBiNIaNk/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTgt/MTU0OTc3ODczNS0x/MTcxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "J Dilla",
-      "title": "Donuts",
-      "year": 2006,
-      "country": "us",
-      "blurb": "31 frammenti dal letto d'ospedale: il testamento che fa scuola",
-      "startHere": true,
-      "id": "j-dilla-donuts",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/pBc8jM2dStF9OLVBHOr-fMzHc_1OYAqn0bpBaCNuUuE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTg3/Mi0xNDAzMjc2OTky/LTQ1MjIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Nujabes",
-      "title": "Modal Soul",
-      "year": 2005,
-      "country": "jp",
-      "blurb": "Jazz liquido da Tokyo: la pietra angolare del lo-fi mondiale",
-      "startHere": true,
-      "id": "nujabes-modal-soul",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/hFnCTiw0VLQIWhAj5QDxxI5yKzd7jx8uxdmdeyGIIAQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODQx/MTI3LTE3MTU1Nzg5/NTItMjEzMS5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Avalanches",
-      "title": "Since I Left You",
-      "year": 2000,
-      "country": "au",
-      "blurb": "Migliaia di campioni in un sogno pop: plunderphonics definitivo",
-      "startHere": true,
-      "id": "the-avalanches-since-i-left-you",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Y9N6c8t3CEiyPUso4MY2Jktk2CWEruClxGcr5Xc8XLo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzY3/LTE2NzkwMTUyNTIt/MjI5MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "DJ Krush",
-      "title": "Strictly Turntablized",
-      "year": 1994,
-      "country": "jp",
-      "blurb": "Astrattismo torbido da Tokyo: il trip-hop incontra il boom bap",
-      "startHere": false,
-      "id": "dj-krush-strictly-turntablized",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/gs-JCqmPyRpE1G_87B0O9UCBFZuoFrVF5qsKal9QGtc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjAy/LTEzNzIxODYyNTEt/OTk5OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "DJ Q-Bert",
-      "title": "Wave Twisters",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Lo scratch come linguaggio narrativo: virtuosismo assoluto",
-      "startHere": false,
-      "id": "dj-q-bert-wave-twisters",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/yepyV6torFkM2SqYD2vGjnkpl2Z_6GCTgAQRdizNOas/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDg0/MC0xNTg2MDM3NjUz/LTIyNzguanBlZw.jpeg"
-    },
-    {
-      "artist": "Prefuse 73",
-      "title": "One Word Extinguisher",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Voci tagliate al micron: il glitch-hop trova la sua forma",
-      "startHere": false,
-      "id": "prefuse-73-one-word-extinguisher",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/i6cjdE2eIkbRzjvAY1bdtxPq4ahQTl3C7JaNqy9XWV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDg1/OC0xNzYyMjAzNjY3/LTkzMjkuanBlZw.jpeg"
-    },
-    {
-      "artist": "RJD2",
-      "title": "Deadringer",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Campionamento cinematico su Def Jux: l'erede dichiarato di Shadow",
-      "startHere": false,
-      "id": "rjd2-deadringer",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/O1H0cg__axVm6RBmP7Rt6PSdAHzKFBsgFL88KZx6XDs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzM4/MC0xNTc2MjA1MTE0/LTgzMjEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Nujabes",
-      "title": "Metaphorical Music",
-      "year": 2003,
-      "country": "jp",
-      "blurb": "Il primo capitolo del suono Nujabes: malinconia in loop",
-      "startHere": false,
-      "id": "nujabes-metaphorical-music",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/cU7jlLBhVUD5izra7W9NnZO_YzSOitK9jYs36RECE8M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjM5/ODU0LTE2NDM3MDAw/MDktNTgzMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "The X-Ecutioners",
-      "title": "X-Pressions",
-      "year": 1997,
-      "country": "us",
-      "blurb": "Il turntablism di gruppo come disciplina: New York ai piatti",
-      "startHere": false,
-      "id": "the-x-ecutioners-x-pressions",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/H9UzuOBhCyfvla8X8hx1V8kTnU-qI14I_PjuZouMv0A/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTk5/My0xMzYyMjg3MTE3/LTU0MTcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Mix Master Mike",
-      "title": "Anti-Theft Device",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Lo scratch psichedelico del DJ dei Beastie Boys",
-      "startHere": false,
-      "id": "mix-master-mike-anti-theft-device",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/UdD3E6lz0ULu8O-mRPcACp0FsO4Y-5PUfYxWDg-LP0o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NTM3/LTE0NTA0MDU3MTMt/NTgxNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Cut Chemist",
-      "title": "The Audience's Listening",
-      "year": 2006,
-      "country": "us",
-      "blurb": "Crate digging enciclopedico dal DJ dei Jurassic 5",
-      "startHere": false,
-      "id": "cut-chemist-the-audience-s-listening",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/R_Lu1tcm_yw8iC5KO6lBpyOnZ3-ilJD99KBS6GoOIVk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQ4/NDktMTI0ODgxMTMx/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Kid Koala",
-      "title": "Carpal Tunnel Syndrome",
-      "year": 2000,
-      "country": "ca",
-      "blurb": "Umorismo e giradischi: il turntablism come cartone animato",
-      "startHere": false,
-      "id": "kid-koala-carpal-tunnel-syndrome",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/uuk0IcT0OnalN6rmS-4mARnxvk2m8T4KV7Yi571bpyo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTUy/LTE0NTA0OTI4ODUt/NDgxMS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Madlib",
-      "title": "Shades of Blue",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Gli archivi Blue Note remixati: jazz e polvere in simbiosi",
-      "startHere": false,
-      "id": "madlib-shades-of-blue",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/LOtstUOtH21At-bAPCI4oFu8nPvmIysJr4Wg6RDbZvQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE0/Mi0xNDMxNzg0NDE2/LTEwMjMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Flying Lotus",
-      "title": "Los Angeles",
-      "year": 2008,
-      "country": "us",
-      "blurb": "Il beat scene di L.A. ha il suo manifesto: bassi e statica",
-      "startHere": false,
-      "id": "flying-lotus-los-angeles",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/060QwoHsqzqQPY42qvph2cq8fAJwgOx8_75aSjVQUk4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEy/MDYtMTUxNjE0NDU0/My0xODU4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Blockhead",
-      "title": "Music by Cavelight",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Malinconia strumentale dal produttore di Aesop Rock",
-      "startHere": false,
-      "id": "blockhead-music-by-cavelight",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/BH5rCW7f2XYD8WI2aPnGQaiFE0dJiMlf5tmVusGP37k/rs:fit/g:sm/q:90/h:425/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzky/OS0xMTIxNzY3NzQ0/LmpwZw.jpeg"
-    },
-    {
-      "artist": "Knxwledge",
-      "title": "Hud Dreems",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Loop soul sbriciolati: l'eredità di Dilla nell'era Bandcamp",
-      "startHere": false,
-      "id": "knxwledge-hud-dreems",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/NT-VntPBvbrtE5xF-pk2RPENl3FhwyKxSlo_iSbtkAI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzUz/NzEtMTQzNTk0MDUw/NS03OTM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Onra",
-      "title": "Chinoiseries",
-      "year": 2007,
-      "country": "fr",
-      "blurb": "Vinili vietnamiti campionati: beatmaking come memoria familiare",
-      "startHere": false,
-      "id": "onra-chinoiseries",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/-Wt-FrQ1Nh15ZC31nfTb-NLO-KW37IX3rPAPb4T25_k/rs:fit/g:sm/q:90/h:599/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzA2/MTItMTM2MzI3MTI4/My0xMDI0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pete Rock",
-      "title": "PeteStrumentals",
-      "year": 2001,
-      "country": "us",
-      "blurb": "Il maestro del soul sample in versione puramente strumentale",
-      "startHere": false,
-      "id": "pete-rock-petestrumentals",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/yWAlPhlbWVc__SSaluxDE7OzVIec-d8D6zFoVL1lXcM/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk0/LTE0Mzk2MTY3Njct/NzYwMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "D-Styles",
-      "title": "Phantazmagorea",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Scratch music oscura e autoriale: culto dei turntablist",
-      "startHere": false,
-      "id": "d-styles-phantazmagorea",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/DpXynsm9CaYKuBPkr65Hxw-wRBwctflKRyEkVzaCrkw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MzIw/Ny0xMjg1MzcxNzY4/LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "J Dilla",
+   "title": "Donuts",
+   "year": 2006,
+   "country": "us",
+   "blurb": "31 frammenti dal letto d'ospedale: il testamento che fa scuola",
+   "startHere": true,
+   "id": "j-dilla-donuts",
+   "artworkUrl": "https://i.discogs.com/pBc8jM2dStF9OLVBHOr-fMzHc_1OYAqn0bpBaCNuUuE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTg3/Mi0xNDAzMjc2OTky/LTQ1MjIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Nujabes",
+   "title": "Modal Soul",
+   "year": 2005,
+   "country": "jp",
+   "blurb": "Jazz liquido da Tokyo: la pietra angolare del lo-fi mondiale",
+   "startHere": true,
+   "id": "nujabes-modal-soul",
+   "artworkUrl": "https://i.discogs.com/hFnCTiw0VLQIWhAj5QDxxI5yKzd7jx8uxdmdeyGIIAQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODQx/MTI3LTE3MTU1Nzg5/NTItMjEzMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Avalanches",
+   "title": "Since I Left You",
+   "year": 2000,
+   "country": "au",
+   "blurb": "Migliaia di campioni in un sogno pop: plunderphonics definitivo",
+   "startHere": true,
+   "id": "the-avalanches-since-i-left-you",
+   "artworkUrl": "https://i.discogs.com/Y9N6c8t3CEiyPUso4MY2Jktk2CWEruClxGcr5Xc8XLo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzY3/LTE2NzkwMTUyNTIt/MjI5MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "DJ Krush",
+   "title": "Strictly Turntablized",
+   "year": 1994,
+   "country": "jp",
+   "blurb": "Astrattismo torbido da Tokyo: il trip-hop incontra il boom bap",
+   "startHere": false,
+   "id": "dj-krush-strictly-turntablized",
+   "artworkUrl": "https://i.discogs.com/gs-JCqmPyRpE1G_87B0O9UCBFZuoFrVF5qsKal9QGtc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjAy/LTEzNzIxODYyNTEt/OTk5OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "DJ Q-Bert",
+   "title": "Wave Twisters",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Lo scratch come linguaggio narrativo: virtuosismo assoluto",
+   "startHere": false,
+   "id": "dj-q-bert-wave-twisters",
+   "artworkUrl": "https://i.discogs.com/yepyV6torFkM2SqYD2vGjnkpl2Z_6GCTgAQRdizNOas/rs:fit/g:sm/q:90/h:400/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDg0/MC0xNTg2MDM3NjUz/LTIyNzguanBlZw.jpeg"
+  },
+  {
+   "artist": "Prefuse 73",
+   "title": "One Word Extinguisher",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Voci tagliate al micron: il glitch-hop trova la sua forma",
+   "startHere": false,
+   "id": "prefuse-73-one-word-extinguisher",
+   "artworkUrl": "https://i.discogs.com/i6cjdE2eIkbRzjvAY1bdtxPq4ahQTl3C7JaNqy9XWV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDg1/OC0xNzYyMjAzNjY3/LTkzMjkuanBlZw.jpeg"
+  },
+  {
+   "artist": "RJD2",
+   "title": "Deadringer",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Campionamento cinematico su Def Jux: l'erede dichiarato di Shadow",
+   "startHere": false,
+   "id": "rjd2-deadringer",
+   "artworkUrl": "https://i.discogs.com/O1H0cg__axVm6RBmP7Rt6PSdAHzKFBsgFL88KZx6XDs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzM4/MC0xNTc2MjA1MTE0/LTgzMjEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Nujabes",
+   "title": "Metaphorical Music",
+   "year": 2003,
+   "country": "jp",
+   "blurb": "Il primo capitolo del suono Nujabes: malinconia in loop",
+   "startHere": false,
+   "id": "nujabes-metaphorical-music",
+   "artworkUrl": "https://i.discogs.com/cU7jlLBhVUD5izra7W9NnZO_YzSOitK9jYs36RECE8M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjM5/ODU0LTE2NDM3MDAw/MDktNTgzMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "The X-Ecutioners",
+   "title": "X-Pressions",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Il turntablism di gruppo come disciplina: New York ai piatti",
+   "startHere": false,
+   "id": "the-x-ecutioners-x-pressions",
+   "artworkUrl": "https://i.discogs.com/H9UzuOBhCyfvla8X8hx1V8kTnU-qI14I_PjuZouMv0A/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTk5/My0xMzYyMjg3MTE3/LTU0MTcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Mix Master Mike",
+   "title": "Anti-Theft Device",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Lo scratch psichedelico del DJ dei Beastie Boys",
+   "startHere": false,
+   "id": "mix-master-mike-anti-theft-device",
+   "artworkUrl": "https://i.discogs.com/UdD3E6lz0ULu8O-mRPcACp0FsO4Y-5PUfYxWDg-LP0o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NTM3/LTE0NTA0MDU3MTMt/NTgxNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Cut Chemist",
+   "title": "The Audience's Listening",
+   "year": 2006,
+   "country": "us",
+   "blurb": "Crate digging enciclopedico dal DJ dei Jurassic 5",
+   "startHere": false,
+   "id": "cut-chemist-the-audience-s-listening",
+   "artworkUrl": "https://i.discogs.com/R_Lu1tcm_yw8iC5KO6lBpyOnZ3-ilJD99KBS6GoOIVk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQ4/NDktMTI0ODgxMTMx/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Kid Koala",
+   "title": "Carpal Tunnel Syndrome",
+   "year": 2000,
+   "country": "ca",
+   "blurb": "Umorismo e giradischi: il turntablism come cartone animato",
+   "startHere": false,
+   "id": "kid-koala-carpal-tunnel-syndrome",
+   "artworkUrl": "https://i.discogs.com/uuk0IcT0OnalN6rmS-4mARnxvk2m8T4KV7Yi571bpyo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTUy/LTE0NTA0OTI4ODUt/NDgxMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Madlib",
+   "title": "Shades of Blue",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Gli archivi Blue Note remixati: jazz e polvere in simbiosi",
+   "startHere": false,
+   "id": "madlib-shades-of-blue",
+   "artworkUrl": "https://i.discogs.com/LOtstUOtH21At-bAPCI4oFu8nPvmIysJr4Wg6RDbZvQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE0/Mi0xNDMxNzg0NDE2/LTEwMjMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Flying Lotus",
+   "title": "Los Angeles",
+   "year": 2008,
+   "country": "us",
+   "blurb": "Il beat scene di L.A. ha il suo manifesto: bassi e statica",
+   "startHere": false,
+   "id": "flying-lotus-los-angeles",
+   "artworkUrl": "https://i.discogs.com/060QwoHsqzqQPY42qvph2cq8fAJwgOx8_75aSjVQUk4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEy/MDYtMTUxNjE0NDU0/My0xODU4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Blockhead",
+   "title": "Music by Cavelight",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Malinconia strumentale dal produttore di Aesop Rock",
+   "startHere": false,
+   "id": "blockhead-music-by-cavelight",
+   "artworkUrl": "https://i.discogs.com/BH5rCW7f2XYD8WI2aPnGQaiFE0dJiMlf5tmVusGP37k/rs:fit/g:sm/q:90/h:425/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzky/OS0xMTIxNzY3NzQ0/LmpwZw.jpeg"
+  },
+  {
+   "artist": "Knxwledge",
+   "title": "Hud Dreems",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Loop soul sbriciolati: l'eredità di Dilla nell'era Bandcamp",
+   "startHere": false,
+   "id": "knxwledge-hud-dreems",
+   "artworkUrl": "https://i.discogs.com/NT-VntPBvbrtE5xF-pk2RPENl3FhwyKxSlo_iSbtkAI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzUz/NzEtMTQzNTk0MDUw/NS03OTM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Onra",
+   "title": "Chinoiseries",
+   "year": 2007,
+   "country": "fr",
+   "blurb": "Vinili vietnamiti campionati: beatmaking come memoria familiare",
+   "startHere": false,
+   "id": "onra-chinoiseries",
+   "artworkUrl": "https://i.discogs.com/-Wt-FrQ1Nh15ZC31nfTb-NLO-KW37IX3rPAPb4T25_k/rs:fit/g:sm/q:90/h:599/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzA2/MTItMTM2MzI3MTI4/My0xMDI0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pete Rock",
+   "title": "PeteStrumentals",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Il maestro del soul sample in versione puramente strumentale",
+   "startHere": false,
+   "id": "pete-rock-petestrumentals",
+   "artworkUrl": "https://i.discogs.com/yWAlPhlbWVc__SSaluxDE7OzVIec-d8D6zFoVL1lXcM/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk0/LTE0Mzk2MTY3Njct/NzYwMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "D-Styles",
+   "title": "Phantazmagorea",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Scratch music oscura e autoriale: culto dei turntablist",
+   "startHere": false,
+   "id": "d-styles-phantazmagorea",
+   "artworkUrl": "https://i.discogs.com/DpXynsm9CaYKuBPkr65Hxw-wRBwctflKRyEkVzaCrkw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MzIw/Ny0xMjg1MzcxNzY4/LmpwZWc.jpeg"
+  }
+ ]
 }

@@ -1,308 +1,224 @@
 {
-  "id": "latin-jazz-afro-cuban",
-  "title": "Latin Jazz & Afro-Cuban",
-  "family": "jazz",
-  "palette": {
-    "bg": "#eaf2f8",
-    "accent": "#3498db",
-    "fg": "#1a1a1a"
+ "id": "latin-jazz-afro-cuban",
+ "title": "Latin Jazz & Afro-Cuban",
+ "family": "jazz",
+ "palette": {
+  "bg": "#eaf2f8",
+  "accent": "#3498db",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Latin Jazz & Afro-Cuban: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Stan Getz & João Gilberto",
+   "title": "Getz/Gilberto",
+   "year": 1964,
+   "country": "us",
+   "blurb": "The Girl from Ipanema e il sussurro di João: la bossa conquista il mondo",
+   "startHere": true,
+   "id": "stan-getz-joao-gilberto-getz-gilberto",
+   "artworkUrl": "https://i.discogs.com/g-zLz-KjlkAjT4130ndY7xjM_E0lmC0_aIeSrBQ2g5Q/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMTU4/NjYtMTQ3OTkwNTc2/MC05MDM5LmpwZWc.jpeg"
   },
-  "intro": "Latin Jazz & Afro-Cuban: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Stan Getz & João Gilberto",
-      "title": "Getz/Gilberto",
-      "year": 1964,
-      "country": "us",
-      "blurb": "The Girl from Ipanema e il sussurro di João: la bossa conquista il mondo",
-      "startHere": true,
-      "id": "stan-getz-joao-gilberto-getz-gilberto",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/g-zLz-KjlkAjT4130ndY7xjM_E0lmC0_aIeSrBQ2g5Q/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMTU4/NjYtMTQ3OTkwNTc2/MC05MDM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Machito",
-      "title": "Kenya",
-      "year": 1958,
-      "country": "xx",
-      "blurb": "L'afro-cuban jazz in alta definizione: percussioni e fiati senza compromessi",
-      "startHere": true,
-      "id": "machito-kenya",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/36/d0/f8/36d0f871-9cd0-f7b1-dfcc-c90c44ed3802/0724352266852_1772x1772_300dpi.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/kenya/696175088"
-    },
-    {
-      "artist": "Cachao",
-      "title": "Descargas: Cuban Jam Sessions in Miniature",
-      "year": 1957,
-      "country": "xx",
-      "blurb": "Le jam cubane che inventarono un formato: il basso di Cachao come legge",
-      "startHere": true,
-      "id": "cachao-descargas-cuban-jam-sessions-in-miniature",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bd/2e/3d/bd2e3d0b-95a0-873d-bbec-92269d7a00b6/18CRGIM07213.rgb.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/cuban-jam-sessions-in-miniature-descargas/1497394578"
-    },
-    {
-      "artist": "Tito Puente",
-      "title": "Dance Mania",
-      "year": 1958,
-      "country": "us",
-      "blurb": "Il re del timbal al massimo tiro: mambo da pista con precisione da studio",
-      "startHere": true,
-      "id": "tito-puente-dance-mania",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/MhER6rTrivFcvkfrOoUuc3rKQtqxa9Sa2NtAdzDbT-0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTEw/NjgtMTYxMDY5ODI3/Mi04NjE3LnBuZw.jpeg"
-    },
-    {
-      "artist": "Dizzy Gillespie",
-      "title": "Afro",
-      "year": 1954,
-      "country": "us",
-      "blurb": "Dizzy consolida l'asse con Cuba: Manteca Suite orchestrata da Chico O'Farrill",
-      "startHere": false,
-      "id": "dizzy-gillespie-afro",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/sCGIBus-Qsl-vFYeI7eWg3iixPSLlL70y7GEUgJUDoM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMTA0/My0xNTQ2Mzg2Mzgx/LTk4OTkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Cal Tjader",
-      "title": "Soul Sauce",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Guachi Guaro in versione hit: il vibrafono latino entra nei jukebox",
-      "startHere": false,
-      "id": "cal-tjader-soul-sauce",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/vElbcwzxJ4LgyUC_k7gK9pqXRcMGcMj4KMI6KdXzL40/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTkz/MDctMTQxMDcxODc5/MS03MDE1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Eddie Palmieri",
-      "title": "The Sun of Latin Music",
-      "year": 1974,
-      "country": "us",
-      "blurb": "Il primo Grammy latino: salsa progressiva con armonie da conservatorio",
-      "startHere": false,
-      "id": "eddie-palmieri-the-sun-of-latin-music",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/IYfUGefkvN6YECMWw_4HIhkdrLwY68cjgm78Et-BALA/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0ODAx/Ny0xNTg1OTA0NDIw/LTg0NzAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Stan Getz & Charlie Byrd",
-      "title": "Jazz Samba",
-      "year": 1962,
-      "country": "us",
-      "blurb": "Desafinado apre la porta: il disco che innescò la febbre bossa negli USA",
-      "startHere": false,
-      "id": "stan-getz-charlie-byrd-jazz-samba",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/dEaFRcoIc1OTgtZgrCseYjlDzvLjAkf7xslUqEGeasE/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjgy/OTk3LTE1NTg5NjE4/MDMtODM1NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Antonio Carlos Jobim",
-      "title": "Wave",
-      "year": 1967,
-      "country": "br",
-      "blurb": "Jobim strumentale su arrangiamenti di Ogerman: eleganza come sistema",
-      "startHere": false,
-      "id": "antonio-carlos-jobim-wave",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/n5PjY2sAcbDyHD5OUc2cF3a3prpT00mxAP-0-op_ioQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQy/NDAtMTMyNzEzNTI3/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Elis Regina & Tom Jobim",
-      "title": "Elis & Tom",
-      "year": 1974,
-      "country": "br",
-      "blurb": "Águas de Março in duetto: il vertice assoluto dell'incontro MPB-jazz",
-      "startHere": false,
-      "id": "elis-regina-tom-jobim-elis-tom",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/tn7Eej0VljH0fzKe-1pG1WD5h-oMsc8jL6BuDmWK8fs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTEz/NDQtMTUwMjU3OTY3/Mi00NjI5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mongo Santamaría",
-      "title": "Mongo",
-      "year": 1959,
-      "country": "xx",
-      "blurb": "Afro Blue nasce qui: le radici yoruba portate dentro il jazz moderno",
-      "startHere": false,
-      "id": "mongo-santamaria-mongo",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/5IL6XI5H04LWpqaGJVj1BeSAbdoS_GFmSPAwYjYyQsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTky/MjYtMTU3Mjg4OTA3/MS0zODM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Ray Barretto",
-      "title": "Acid",
-      "year": 1968,
-      "country": "us",
-      "blurb": "Boogaloo e soul latino dal Barrio: groove crudo, copertina da manifesto",
-      "startHere": false,
-      "id": "ray-barretto-acid",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/vf9c62DVoMpdhoBrYNTT00OOHLpUFX-pzcbzCdR4B-E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTE4/MzQwLTE2OTY2MzAx/NTUtODgxOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Kenny Dorham",
-      "title": "Afro-Cuban",
-      "year": 1955,
-      "country": "us",
-      "blurb": "Hard bop e clave in laboratorio Blue Note: ponte riuscito tra due mondi",
-      "startHere": false,
-      "id": "kenny-dorham-afro-cuban",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/TlWUZ0OwpauMH5BL5nUL2IhxmI_hUZt01Nt3EtZc8RA/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MzMy/MTctMTQwNjY5MDMw/Mi05NDIyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Chico O'Farrill",
-      "title": "Afro-Cuban Jazz Suite",
-      "year": 1950,
-      "country": "xx",
-      "blurb": "Con Charlie Parker solista: la suite che nobilitò il genere su partitura",
-      "startHere": false,
-      "id": "chico-o-farrill-afro-cuban-jazz-suite",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/dBzsxlpfYPxXd5kZpFsEylAx96myJAzW3gOK7qSOVY8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDAy/MTgxLTE1MjYzNDM3/NjctODM5Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Irakere",
-      "title": "Irakere",
-      "year": 1979,
-      "country": "xx",
-      "blurb": "Chucho Valdés e la fuga in avanti cubana: virtuosismo elettrico e santería",
-      "startHere": false,
-      "id": "irakere-irakere",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/gFcpL7BrRNokKmtsGQdOAlVQm_uQhBAiN3SAbNWOZYQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTM0/OTUtMTY0MDIyNzk4/MC01NzM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Airto Moreira",
-      "title": "Fingers",
-      "year": 1973,
-      "country": "br",
-      "blurb": "Il percussionista di Miles in proprio: fusion brasiliana da riscoprire",
-      "startHere": false,
-      "id": "airto-moreira-fingers",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/w_dhf6MrIwjDSNXJy1qUS3t9alyPkJyQZ2iBCGayBdc/rs:fit/g:sm/q:90/h:600/w:561/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTA1/MDgtMTQwODEwMTQ1/Ny02MDY4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Wayne Shorter",
-      "title": "Native Dancer",
-      "year": 1975,
-      "country": "us",
-      "blurb": "Con Milton Nascimento: Ponta de Areia, il Brasile come stato dell'anima",
-      "startHere": false,
-      "id": "wayne-shorter-native-dancer",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/eU93b0YvrLKG96MFxYcoP7h85FQRafH0V5a3N7k99_w/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NTM5/NS0xMjk3MjcxNTAz/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sabu Martinez",
-      "title": "Palo Congo",
-      "year": 1957,
-      "country": "us",
-      "blurb": "Tamburi e canto congo su Blue Note: il documento più crudo del catalogo",
-      "startHere": false,
-      "id": "sabu-martinez-palo-congo",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/IByexunp6iQV4SJDMqXbcoXX3wlFttt66vnPE_zh3FQ/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzE0/NjgtMTQ3NTMxNzky/MS05NTI2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jerry González",
-      "title": "Rumba Para Monk",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Monk riletto in rumba: l'idea semplice e perfetta del Fort Apache Band",
-      "startHere": false,
-      "id": "jerry-gonzalez-rumba-para-monk",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/esnoaYKHbpdHl-yx_q9c8McL35mggX7IafD8nXeK2vc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTU1/NzEtMTcyODMxMDkx/OS01MjIyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bebo Valdés & Diego El Cigala",
-      "title": "Lágrimas Negras",
-      "year": 2003,
-      "country": "xx",
-      "blurb": "Bolero e flamenco al pianoforte ottantenne: incontro tardivo, esito immenso",
-      "startHere": false,
-      "id": "bebo-valdes-diego-el-cigala-lagrimas-negras",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/6K9JYYdIrFexlKrxd8tj6Gy5i3OuPuk22dsGZ_hqfak/rs:fit/g:sm/q:90/h:460/w:536/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTg4/NjYtMTU4NTY0ODc5/Ny0xOTA3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Miguel Zenón",
-      "title": "Sonero",
-      "year": 2019,
-      "country": "xx",
-      "blurb": "Omaggio a Ismael Rivera: il songbook portoricano nel linguaggio post-bop",
-      "startHere": false,
-      "id": "miguel-zenon-sonero",
-      "grid": {
-        "col": 1,
-        "row": 5
-      }
-    }
-  ]
+  {
+   "artist": "Machito",
+   "title": "Kenya",
+   "year": 1958,
+   "country": "xx",
+   "blurb": "L'afro-cuban jazz in alta definizione: percussioni e fiati senza compromessi",
+   "startHere": true,
+   "id": "machito-kenya",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/36/d0/f8/36d0f871-9cd0-f7b1-dfcc-c90c44ed3802/0724352266852_1772x1772_300dpi.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/kenya/696175088"
+  },
+  {
+   "artist": "Cachao",
+   "title": "Descargas: Cuban Jam Sessions in Miniature",
+   "year": 1957,
+   "country": "xx",
+   "blurb": "Le jam cubane che inventarono un formato: il basso di Cachao come legge",
+   "startHere": true,
+   "id": "cachao-descargas-cuban-jam-sessions-in-miniature",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bd/2e/3d/bd2e3d0b-95a0-873d-bbec-92269d7a00b6/18CRGIM07213.rgb.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/cuban-jam-sessions-in-miniature-descargas/1497394578"
+  },
+  {
+   "artist": "Tito Puente",
+   "title": "Dance Mania",
+   "year": 1958,
+   "country": "us",
+   "blurb": "Il re del timbal al massimo tiro: mambo da pista con precisione da studio",
+   "startHere": true,
+   "id": "tito-puente-dance-mania",
+   "artworkUrl": "https://i.discogs.com/MhER6rTrivFcvkfrOoUuc3rKQtqxa9Sa2NtAdzDbT-0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTEw/NjgtMTYxMDY5ODI3/Mi04NjE3LnBuZw.jpeg"
+  },
+  {
+   "artist": "Dizzy Gillespie",
+   "title": "Afro",
+   "year": 1954,
+   "country": "us",
+   "blurb": "Dizzy consolida l'asse con Cuba: Manteca Suite orchestrata da Chico O'Farrill",
+   "startHere": false,
+   "id": "dizzy-gillespie-afro",
+   "artworkUrl": "https://i.discogs.com/sCGIBus-Qsl-vFYeI7eWg3iixPSLlL70y7GEUgJUDoM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMTA0/My0xNTQ2Mzg2Mzgx/LTk4OTkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Cal Tjader",
+   "title": "Soul Sauce",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Guachi Guaro in versione hit: il vibrafono latino entra nei jukebox",
+   "startHere": false,
+   "id": "cal-tjader-soul-sauce",
+   "artworkUrl": "https://i.discogs.com/vElbcwzxJ4LgyUC_k7gK9pqXRcMGcMj4KMI6KdXzL40/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTkz/MDctMTQxMDcxODc5/MS03MDE1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Eddie Palmieri",
+   "title": "The Sun of Latin Music",
+   "year": 1974,
+   "country": "us",
+   "blurb": "Il primo Grammy latino: salsa progressiva con armonie da conservatorio",
+   "startHere": false,
+   "id": "eddie-palmieri-the-sun-of-latin-music",
+   "artworkUrl": "https://i.discogs.com/IYfUGefkvN6YECMWw_4HIhkdrLwY68cjgm78Et-BALA/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0ODAx/Ny0xNTg1OTA0NDIw/LTg0NzAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Stan Getz & Charlie Byrd",
+   "title": "Jazz Samba",
+   "year": 1962,
+   "country": "us",
+   "blurb": "Desafinado apre la porta: il disco che innescò la febbre bossa negli USA",
+   "startHere": false,
+   "id": "stan-getz-charlie-byrd-jazz-samba",
+   "artworkUrl": "https://i.discogs.com/dEaFRcoIc1OTgtZgrCseYjlDzvLjAkf7xslUqEGeasE/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjgy/OTk3LTE1NTg5NjE4/MDMtODM1NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Antonio Carlos Jobim",
+   "title": "Wave",
+   "year": 1967,
+   "country": "br",
+   "blurb": "Jobim strumentale su arrangiamenti di Ogerman: eleganza come sistema",
+   "startHere": false,
+   "id": "antonio-carlos-jobim-wave",
+   "artworkUrl": "https://i.discogs.com/n5PjY2sAcbDyHD5OUc2cF3a3prpT00mxAP-0-op_ioQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQy/NDAtMTMyNzEzNTI3/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Elis Regina & Tom Jobim",
+   "title": "Elis & Tom",
+   "year": 1974,
+   "country": "br",
+   "blurb": "Águas de Março in duetto: il vertice assoluto dell'incontro MPB-jazz",
+   "startHere": false,
+   "id": "elis-regina-tom-jobim-elis-tom",
+   "artworkUrl": "https://i.discogs.com/tn7Eej0VljH0fzKe-1pG1WD5h-oMsc8jL6BuDmWK8fs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTEz/NDQtMTUwMjU3OTY3/Mi00NjI5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mongo Santamaría",
+   "title": "Mongo",
+   "year": 1959,
+   "country": "xx",
+   "blurb": "Afro Blue nasce qui: le radici yoruba portate dentro il jazz moderno",
+   "startHere": false,
+   "id": "mongo-santamaria-mongo",
+   "artworkUrl": "https://i.discogs.com/5IL6XI5H04LWpqaGJVj1BeSAbdoS_GFmSPAwYjYyQsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTky/MjYtMTU3Mjg4OTA3/MS0zODM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ray Barretto",
+   "title": "Acid",
+   "year": 1968,
+   "country": "us",
+   "blurb": "Boogaloo e soul latino dal Barrio: groove crudo, copertina da manifesto",
+   "startHere": false,
+   "id": "ray-barretto-acid",
+   "artworkUrl": "https://i.discogs.com/vf9c62DVoMpdhoBrYNTT00OOHLpUFX-pzcbzCdR4B-E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTE4/MzQwLTE2OTY2MzAx/NTUtODgxOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Kenny Dorham",
+   "title": "Afro-Cuban",
+   "year": 1955,
+   "country": "us",
+   "blurb": "Hard bop e clave in laboratorio Blue Note: ponte riuscito tra due mondi",
+   "startHere": false,
+   "id": "kenny-dorham-afro-cuban",
+   "artworkUrl": "https://i.discogs.com/TlWUZ0OwpauMH5BL5nUL2IhxmI_hUZt01Nt3EtZc8RA/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MzMy/MTctMTQwNjY5MDMw/Mi05NDIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Chico O'Farrill",
+   "title": "Afro-Cuban Jazz Suite",
+   "year": 1950,
+   "country": "xx",
+   "blurb": "Con Charlie Parker solista: la suite che nobilitò il genere su partitura",
+   "startHere": false,
+   "id": "chico-o-farrill-afro-cuban-jazz-suite",
+   "artworkUrl": "https://i.discogs.com/dBzsxlpfYPxXd5kZpFsEylAx96myJAzW3gOK7qSOVY8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDAy/MTgxLTE1MjYzNDM3/NjctODM5Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Irakere",
+   "title": "Irakere",
+   "year": 1979,
+   "country": "xx",
+   "blurb": "Chucho Valdés e la fuga in avanti cubana: virtuosismo elettrico e santería",
+   "startHere": false,
+   "id": "irakere-irakere",
+   "artworkUrl": "https://i.discogs.com/gFcpL7BrRNokKmtsGQdOAlVQm_uQhBAiN3SAbNWOZYQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTM0/OTUtMTY0MDIyNzk4/MC01NzM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Airto Moreira",
+   "title": "Fingers",
+   "year": 1973,
+   "country": "br",
+   "blurb": "Il percussionista di Miles in proprio: fusion brasiliana da riscoprire",
+   "startHere": false,
+   "id": "airto-moreira-fingers",
+   "artworkUrl": "https://i.discogs.com/w_dhf6MrIwjDSNXJy1qUS3t9alyPkJyQZ2iBCGayBdc/rs:fit/g:sm/q:90/h:600/w:561/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTA1/MDgtMTQwODEwMTQ1/Ny02MDY4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Wayne Shorter",
+   "title": "Native Dancer",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Con Milton Nascimento: Ponta de Areia, il Brasile come stato dell'anima",
+   "startHere": false,
+   "id": "wayne-shorter-native-dancer",
+   "artworkUrl": "https://i.discogs.com/eU93b0YvrLKG96MFxYcoP7h85FQRafH0V5a3N7k99_w/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NTM5/NS0xMjk3MjcxNTAz/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sabu Martinez",
+   "title": "Palo Congo",
+   "year": 1957,
+   "country": "us",
+   "blurb": "Tamburi e canto congo su Blue Note: il documento più crudo del catalogo",
+   "startHere": false,
+   "id": "sabu-martinez-palo-congo",
+   "artworkUrl": "https://i.discogs.com/IByexunp6iQV4SJDMqXbcoXX3wlFttt66vnPE_zh3FQ/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzE0/NjgtMTQ3NTMxNzky/MS05NTI2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jerry González",
+   "title": "Rumba Para Monk",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Monk riletto in rumba: l'idea semplice e perfetta del Fort Apache Band",
+   "startHere": false,
+   "id": "jerry-gonzalez-rumba-para-monk",
+   "artworkUrl": "https://i.discogs.com/esnoaYKHbpdHl-yx_q9c8McL35mggX7IafD8nXeK2vc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTU1/NzEtMTcyODMxMDkx/OS01MjIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bebo Valdés & Diego El Cigala",
+   "title": "Lágrimas Negras",
+   "year": 2003,
+   "country": "xx",
+   "blurb": "Bolero e flamenco al pianoforte ottantenne: incontro tardivo, esito immenso",
+   "startHere": false,
+   "id": "bebo-valdes-diego-el-cigala-lagrimas-negras",
+   "artworkUrl": "https://i.discogs.com/6K9JYYdIrFexlKrxd8tj6Gy5i3OuPuk22dsGZ_hqfak/rs:fit/g:sm/q:90/h:460/w:536/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTg4/NjYtMTU4NTY0ODc5/Ny0xOTA3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Miguel Zenón",
+   "title": "Sonero",
+   "year": 2019,
+   "country": "xx",
+   "blurb": "Omaggio a Ismael Rivera: il songbook portoricano nel linguaggio post-bop",
+   "startHere": false,
+   "id": "miguel-zenon-sonero"
+  }
+ ]
 }

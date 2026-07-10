@@ -1,0 +1,223 @@
+{
+ "id": "metalcore",
+ "title": "Metalcore",
+ "family": "metal",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Metalcore & affini: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "The Dillinger Escape Plan",
+   "title": "Calculating Infinity",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Velocità e dissonanza inumane: il mathcore raggiunge il limite",
+   "startHere": true,
+   "id": "the-dillinger-escape-plan-calculating-infinity",
+   "artworkUrl": "https://i.discogs.com/LmMaY5qL7leREwqgXXAA_a9ZKLOZwNLTXXvIQCqNVKU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzM5/NTY5LTE2OTMzNjI2/MzAtOTgwOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Converge",
+   "title": "Jane Doe",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Cuore spezzato e caos: il capolavoro emotivo dell'hardcore estremo",
+   "startHere": true,
+   "id": "converge-jane-doe",
+   "artworkUrl": "https://i.discogs.com/i3MzIyKjLrrtGD786ODI_iwpYAygiSPjyYwuZrgb7Lk/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTk0/NTEtMTU5ODE5MzI4/NC0yMDgyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Botch",
+   "title": "We Are the Romans",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Mathcore angolare e ironico: un disco di culto totale",
+   "startHere": true,
+   "id": "botch-we-are-the-romans",
+   "artworkUrl": "https://i.discogs.com/7AbDacJx5K9N3XiiLdYuxo2Frg5tO33lsW_9Sx-i1o4/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDI0/NTUyLTE2Njg5NjI1/OTEtODgwMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Killswitch Engage",
+   "title": "Alive or Just Breathing",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Il metalcore melodico codificato: Göteborg incontra il breakdown",
+   "startHere": true,
+   "id": "killswitch-engage-alive-or-just-breathing",
+   "artworkUrl": "https://i.discogs.com/tTjJ6sQT4eOapz-qMqm37vlW4zyuHo_iLZ516ZXSeX0/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDM5/MDAtMTY5ODI2MDk4/Ni02NTU5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Integrity",
+   "title": "Those Who Fear Tomorrow",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Hardcore e Slayer fusi per primi: il metalcore ha un padre",
+   "startHere": false,
+   "id": "integrity-those-who-fear-tomorrow",
+   "artworkUrl": "https://i.discogs.com/iT5EPIvwUKX9UeRSbFDHZPp42kkr110HclR6jfmDouk/rs:fit/g:sm/q:90/h:526/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODYw/MzYtMTUxNzA2Njg1/MC04MzA5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hatebreed",
+   "title": "Satisfaction Is the Death of Desire",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Il metallic hardcore ridotto all'osso: inni da pit universali",
+   "startHere": false,
+   "id": "hatebreed-satisfaction-is-the-death-of-desire",
+   "artworkUrl": "https://i.discogs.com/IWCJDQPRw-XSwBzaj_jZhNpa5scNaIYuBSWrNuF7m4I/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzIz/NDY1LTE1MTQyMjY1/ODgtOTYyMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Cave In",
+   "title": "Until Your Heart Stops",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Metalcore spaziale del Massachusetts: tecnica e melodia latente",
+   "startHere": false,
+   "id": "cave-in-until-your-heart-stops",
+   "artworkUrl": "https://i.discogs.com/bQe5RLQi_c1dD8pqyFPw2uID4iPAsB1gg_WguAYGt_w/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzI4/ODk2LTE3NjQwMDk1/NzMtNTA0Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Earth Crisis",
+   "title": "Destroy the Machines",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Vegan straight edge su riff death: la militanza anni 90",
+   "startHere": false,
+   "id": "earth-crisis-destroy-the-machines",
+   "artworkUrl": "https://i.discogs.com/g1qaO_gqUn9gOj7CPdyJgQixGqdQXw8D6eg8vB04NKE/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzA3/OTEtMTI1MjMwNzM5/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Coalesce",
+   "title": "Give Them Rope",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Caos calcolato: il mathcore prima del nome",
+   "startHere": false,
+   "id": "coalesce-give-them-rope",
+   "artworkUrl": "https://i.discogs.com/u497B2PgqF2zxMnT9uL_-_PXeCgtnUGVxdH8gP47JJE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDgy/Mi0xMjY3NjUxMDk2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shai Hulud",
+   "title": "Hearts Once Nourished with Hope and Compassion",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Melodia e filosofia nell'hardcore: influenza sotterranea enorme",
+   "startHere": false,
+   "id": "shai-hulud-hearts-once-nourished-with-hope-and-compassion",
+   "artworkUrl": "https://i.discogs.com/B0yDv9JDpHdlrRaqKT4hHTzurdTtTAfakJthQC4Zo6I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODYy/MTgtMTQwMDk0NTc3/Ny0xNzE4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Zao",
+   "title": "Where Blood and Fire Bring Rest",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Metalcore spirituale e devastato: intensità rara",
+   "startHere": false,
+   "id": "zao-where-blood-and-fire-bring-rest",
+   "artworkUrl": "https://i.discogs.com/g07Ght5zOrYL-38meaJzbHilSqLMpJq4IFRTHRKJi2E/rs:fit/g:sm/q:90/h:170/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MDU4/NS0xMTY2MzY2MjIw/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Poison the Well",
+   "title": "The Opposite of December",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Il ponte verso l'emo: durezza e ritornelli feriti",
+   "startHere": false,
+   "id": "poison-the-well-the-opposite-of-december",
+   "artworkUrl": "https://i.discogs.com/cKoM1VUvgutqCE7WOYfoxKjtKqnJPbgT0xfyLnBbKH8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTM2/My0xNjg4MDQ3ODUy/LTIxNjIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Norma Jean",
+   "title": "Bless the Martyr and Kiss the Child",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Caos sudista e fede: il metalcore artistico di Atlanta",
+   "startHere": false,
+   "id": "norma-jean-bless-the-martyr-and-kiss-the-child",
+   "artworkUrl": "https://i.discogs.com/2CRc_fJHhax2mLPGkfB3qGWnoccRr8iwPlp-3M7nLEc/rs:fit/g:sm/q:90/h:479/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTMw/Mi0xNjk1NzcxNjM4/LTgxMDcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Every Time I Die",
+   "title": "Hot Damn!",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Southern rock e mathcore da bar: divertimento feroce",
+   "startHere": false,
+   "id": "every-time-i-die-hot-damn",
+   "artworkUrl": "https://i.discogs.com/LYToiqshzdGHnPXhL7GOQ_xPqXz_m0EcqRd1Dhqwiqo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTc1/MTc1LTE3MTExMzg2/MDQtNTQ1OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Avenged Sevenfold",
+   "title": "Waking the Fallen",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Metalcore melodico ambizioso prima della svolta da arena",
+   "startHere": false,
+   "id": "avenged-sevenfold-waking-the-fallen",
+   "artworkUrl": "https://i.discogs.com/mOTwhueZclfhV-CX__-9LECbBe-w5iJAQC0VTsH18IA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTA0/Ny0xNTM3NzYxMTU0/LTg1MzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Killswitch Engage",
+   "title": "The End of Heartache",
+   "year": 2004,
+   "country": "us",
+   "blurb": "La formula con Howard Jones: potenza e melodia radiofonica",
+   "startHere": false,
+   "id": "killswitch-engage-the-end-of-heartache",
+   "artworkUrl": "https://i.discogs.com/9DPKexKB8RhH9wbBitRUc2zJV1XRJcs9t6PU4lQdVLk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzI4/MDgxLTE2Mzk0Nzg2/NTItMTc4NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Unearth",
+   "title": "The Oncoming Storm",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Riff thrash e breakdown: il mestiere del New England",
+   "startHere": false,
+   "id": "unearth-the-oncoming-storm",
+   "artworkUrl": "https://i.discogs.com/_kE06QiuFOxhv-3qGLMCot1LViwkpZSGXdeP3Qzpqug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDEx/MC0xMTU2MDExODM1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Black Dahlia Murder",
+   "title": "Nocturnal",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Melodeath americano ad altissimo regime: gli affini al loro top",
+   "startHere": false,
+   "id": "the-black-dahlia-murder-nocturnal",
+   "artworkUrl": "https://i.discogs.com/E2B0239rYz1CK6E_edC3l5Ar4ZXHJK_ow8hCZSLDNZY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjU3/NTItMTMyMzA5MDIx/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Parkway Drive",
+   "title": "Horizons",
+   "year": 2007,
+   "country": "au",
+   "blurb": "Il metalcore australiano: breakdown oceanici e nessun fronzolo",
+   "startHere": false,
+   "id": "parkway-drive-horizons",
+   "artworkUrl": "https://i.discogs.com/oPgOMNcj60yMa31nY4QshfqYg-HZ7TDvusgBk8s21qs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTM0/MTAtMTY3NzY0NTU2/MC04NTEzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "As I Lay Dying",
+   "title": "An Ocean Between Us",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Metalcore melodico di mestiere altissimo: riff e coro puliti",
+   "startHere": false,
+   "id": "as-i-lay-dying-an-ocean-between-us",
+   "artworkUrl": "https://i.discogs.com/pD6ZLy7QdiRI95-OETEVyv_TmeWc5n2XKeTVAB1gDZE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTQ2/NzItMTcwNDg0NzQ1/OC0xNDg1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bring Me the Horizon",
+   "title": "Sempiternal",
+   "year": 2013,
+   "country": "gb",
+   "blurb": "Elettronica e ritornelli enormi: il metalcore cambia decennio",
+   "startHere": false,
+   "id": "bring-me-the-horizon-sempiternal",
+   "artworkUrl": "https://i.discogs.com/Eq6urUHmbqxNIPTvZpN9Zjk_SGP7Xhn6vbj09NmAhMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NjUy/NDctMTUzNzkxMTMy/My02MDMzLmpwZWc.jpeg"
+  }
+ ]
+}

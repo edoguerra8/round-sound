@@ -1,0 +1,227 @@
+{
+ "id": "anatolian-rock-turkish-music",
+ "title": "Anatolian Rock & Turkish Music",
+ "family": "asia",
+ "palette": {
+  "bg": "#ebf5fb",
+  "accent": "#2980b9",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Anatolian Rock & musica turca: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Selda Bağcan",
+   "title": "Selda",
+   "year": 1976,
+   "country": "tr",
+   "blurb": "Voce di protesta e saz-fuzz: la 'Joan Baez turca' arrestata dai golpisti, ripubblicata da Finders Keepers.",
+   "startHere": true,
+   "id": "selda-bagcan-selda",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/81/63/c8/8163c807-9bf9-8ed9-6708-5560cf87ef40/0.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/selda-ba%C4%9Fcan-remix/1567047809"
+  },
+  {
+   "artist": "Erkin Koray",
+   "title": "Elektronik Türküler",
+   "year": 1974,
+   "country": "tr",
+   "blurb": "Padre dell'Anadolu rock: chitarra fuzz, oud elettrificato e psichedelia in 'Cemalim'.",
+   "startHere": true,
+   "id": "erkin-koray-elektronik-turkuler",
+   "artworkUrl": "https://i.discogs.com/gGMeJNpmn4jMzArpd7EEnGzd6LzX_qdpQ1vQMk7eEGE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTA4/OTUtMTQ0MjE0MDQx/Mi00MDYyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Barış Manço",
+   "title": "2023",
+   "year": 1975,
+   "country": "tr",
+   "blurb": "Prog anatolico concettuale del baffuto beniamino nazionale: synth, moog e melodie folk turche.",
+   "startHere": true,
+   "id": "baris-manco-2023",
+   "artworkUrl": "https://i.discogs.com/TwlXdAyzjRH5WQdatfqa5LpMWE7QiDoZfIp9JtTZB44/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTg0/NTQtMTU1ODk0NzM2/My04OTc1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Altın Gün",
+   "title": "On",
+   "year": 2018,
+   "country": "tr",
+   "blurb": "Il revival Anadolu dei Paesi Bassi: classici folk turchi in chiave funk-psichedelica, nomination Grammy.",
+   "startHere": true,
+   "id": "altin-gun-on",
+   "artworkUrl": "https://i.discogs.com/gVClflTcmroUBiXQBP22prNL7E3duL0qu3X-0-USthw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzU4/MTY4LTE1MjIxNzAx/MDktNDAxNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Moğollar",
+   "title": "Danses et Rythmes de la Turquie",
+   "year": 1971,
+   "country": "tr",
+   "blurb": "I pionieri strumentali dell'Anadolu pop registrati a Parigi: folk turco che incontra il rock progressivo.",
+   "startHere": false,
+   "id": "mogollar-danses-et-rythmes-de-la-turquie"
+  },
+  {
+   "artist": "Cem Karaca",
+   "title": "Nem Kaldı",
+   "year": 1974,
+   "country": "tr",
+   "blurb": "La voce baritonale del rock turco impegnato: poesia sociale su groove pesanti con i Moğollar.",
+   "startHere": false,
+   "id": "cem-karaca-nem-kaldi",
+   "artworkUrl": "https://i.discogs.com/3Z2KtXdHWweMTnTgIETwupU-jcJ87-6T2su0JWtjQu0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzM4/NjctMTQyODc5MzUy/Ny00MDIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Altın Gün",
+   "title": "Gece",
+   "year": 2019,
+   "country": "tr",
+   "blurb": "Secondo disco più groovy e sintetico: 'Süpürgesi Yoncadan', l'Anadolu che conquista i festival.",
+   "startHere": false,
+   "id": "altin-gun-gece",
+   "artworkUrl": "https://i.discogs.com/YNUKrmlU5N5ZvSaq37W244ck6bMErTZXw-0dqpuHG4g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQw/MzI0LTE2MTkyNjQ4/OTAtODMxOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Erkin Koray",
+   "title": "Erkin Koray",
+   "year": 1973,
+   "country": "tr",
+   "blurb": "Il primo album: 'Sevince' e 'Silinmeyen Hatıralar', hard rock anatolico grezzo e visionario.",
+   "startHere": false,
+   "id": "erkin-koray-erkin-koray",
+   "artworkUrl": "https://i.discogs.com/ZgjyV9AqgbqhduMqYYS-6bqSVhaNjSGg0ZuyvRXu2ss/rs:fit/g:sm/q:90/h:590/w:563/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNjY0/OTctMTc4Mjg0MzUz/Ni00MTMxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Selda Bağcan",
+   "title": "Türkülerimiz",
+   "year": 1974,
+   "country": "tr",
+   "blurb": "La sua raccolta di türkü elettrificate: folk di protesta con basso funky e organo psichedelico.",
+   "startHere": false,
+   "id": "selda-bagcan-turkulerimiz",
+   "artworkUrl": "https://i.discogs.com/pVgISuZAIEQ5IRaM0lqusVw0a5k6Ie7ZrRn0DMZG2OA/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzY0/MDc1LTE1NDE0OTQ0/ODEtNDI4OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "3 Hürel",
+   "title": "Hürel Arşivi",
+   "year": 1972,
+   "country": "tr",
+   "blurb": "Trio di fratelli con chitarra a doppio manico autocostruita: uno dei suoni più originali dell'Anadolu.",
+   "startHere": false,
+   "id": "3-hurel-hurel-arsivi",
+   "artworkUrl": "https://i.discogs.com/XwmaFCcPGqD85LMj_UeHpEFmJi4pwWPqPU5UMlf-B1o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTEz/MDQtMTQ1NzI5MTI4/NS0xNTgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Edip Akbayram",
+   "title": "Edip Akbayram ve Dostlar",
+   "year": 1977,
+   "country": "tr",
+   "blurb": "'Ince Ince' e psichedelia di protesta: una delle voci più intense del rock anatolico di sinistra.",
+   "startHere": false,
+   "id": "edip-akbayram-edip-akbayram-ve-dostlar"
+  },
+  {
+   "artist": "Barış Manço",
+   "title": "Nick the Chopper",
+   "year": 1976,
+   "country": "tr",
+   "blurb": "Versione internazionale in inglese registrata a Bruxelles: prog anatolico per il mercato europeo.",
+   "startHere": false,
+   "id": "baris-manco-nick-the-chopper",
+   "artworkUrl": "https://i.discogs.com/64kKnKKVTIsG8tB8dimanjDUsGhLaf0wZAd1_nllwn4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzQ0/MjgtMTMzMDI2MDA4/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Fikret Kızılok",
+   "title": "Nedir Ne Değildir",
+   "year": 1985,
+   "country": "tr",
+   "blurb": "Cantautore introspettivo dell'Anadolu: saz e chitarra tra folk minimale e Dylan turco.",
+   "startHere": false,
+   "id": "fikret-kizilok-nedir-ne-degildir"
+  },
+  {
+   "artist": "Mazhar ve Fuat",
+   "title": "Türküz Türkü Çağırırız",
+   "year": 1975,
+   "country": "tr",
+   "blurb": "Duo raffinato dell'Anadolu pop: armonie vocali e arrangiamenti sofisticati sul folk turco.",
+   "startHere": false,
+   "id": "mazhar-ve-fuat-turkuz-turku-cagiririz",
+   "artworkUrl": "https://i.discogs.com/F3sha4TdsjImpheE9xVslaH9uEAgRFcqoy4U18KRucc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMDkz/MDctMTU2ODgwODUx/Mi0yNjg3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ersen ve Dadaşlar",
+   "title": "Ersen",
+   "year": 1977,
+   "country": "tr",
+   "blurb": "Groove funk e voce potente: uno dei più campionati dai crate diggers dell'Anadolu.",
+   "startHere": false,
+   "id": "ersen-ve-dadaslar-ersen"
+  },
+  {
+   "artist": "Barış Manço",
+   "title": "Sakla Samanı Gelir Zamanı",
+   "year": 1981,
+   "country": "tr",
+   "blurb": "'Gülpembe', l'elegia più amata di Manço: dolcezza folk e produzione anni '80.",
+   "startHere": false,
+   "id": "baris-manco-sakla-samani-gelir-zamani",
+   "artworkUrl": "https://i.discogs.com/IBB9Tqqvx5Q8z2p_if-mGIqdoBjyHQYdNVl53BvhM_s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDY2/OTItMTY3MDQyODE1/NC02OTc4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Neşet Ertaş",
+   "title": "Neşet Ertaş",
+   "year": 2000,
+   "country": "tr",
+   "blurb": "Il maestro assoluto del bozlak e del bağlama dell'Anatolia centrale: radici del suono türkü.",
+   "startHere": false,
+   "id": "neset-ertas-neset-ertas",
+   "artworkUrl": "https://i.discogs.com/7MJdY3GoYeChWukRX6ZXJGHqxc-sL-IjcnDL7LjO8Dk/rs:fit/g:sm/q:90/h:219/w:218/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NzE5/NzYtMTQ0MjE2MTkw/OC03MzMyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "AA.VV.",
+   "title": "Hava Narghile: Turkish Rock Music 1966-1975",
+   "year": 2001,
+   "country": "tr",
+   "blurb": "La compilation che riportò alla luce l'Anadolu rock per il pubblico occidentale.",
+   "startHere": false,
+   "id": "aa-vv-hava-narghile-turkish-rock-music-1966-1975"
+  },
+  {
+   "artist": "Gaye Su Akyol",
+   "title": "Hologram İmparatorluğu",
+   "year": 2016,
+   "country": "tr",
+   "blurb": "L'erede punk-psichedelica di Selda: surf, saz e voce spettrale, l'Anadolu del nuovo secolo.",
+   "startHere": false,
+   "id": "gaye-su-akyol-hologram-imparatorlugu",
+   "artworkUrl": "https://i.discogs.com/viYy-oj2BWp-mQMJF99Ye9ga9URyc52B1mPoccVxQYM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzg1/OTYtMTQ3ODg2NzI2/MC04MTM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Barış Manço",
+   "title": "Dünden Bugüne",
+   "year": 1972,
+   "country": "tr",
+   "blurb": "'Dağlar Dağlar', il singolo che vendette milioni di copie: la nascita del mito Manço.",
+   "startHere": false,
+   "id": "baris-manco-dunden-bugune",
+   "artworkUrl": "https://i.discogs.com/FmNKZYAZJcaBbUPO5HIVH4C2WqnvoUtV3TSVySWK-Y4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTEw/NTgtMTYyOTYyNDQ5/NC00NjMzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kurtalan Ekspres",
+   "title": "Yıllar Ne Çabuk Geçiyor",
+   "year": 1979,
+   "country": "tr",
+   "blurb": "La band storica di Barış Manço in veste autonoma: strumentale prog anatolico di grande mestiere.",
+   "startHere": false,
+   "id": "kurtalan-ekspres-yillar-ne-cabuk-geciyor"
+  },
+  {
+   "artist": "Derdiyoklar",
+   "title": "Derdiyoklar Vol. 1",
+   "year": 1980,
+   "country": "tr",
+   "blurb": "Il suono elettrosaz da matrimonio anatolico: kitsch ipnotico riscoperto dai collezionisti.",
+   "startHere": false,
+   "id": "derdiyoklar-derdiyoklar-vol-1"
+  }
+ ]
+}

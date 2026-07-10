@@ -1,293 +1,213 @@
 {
-  "id": "disco",
-  "title": "Disco",
-  "family": "soul-rnb",
-  "palette": {
-    "bg": "#f4ecf7",
-    "accent": "#8e44ad",
-    "fg": "#1a1a1a"
+ "id": "disco",
+ "title": "Disco",
+ "family": "soul-rnb",
+ "palette": {
+  "bg": "#f4ecf7",
+  "accent": "#8e44ad",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Disco: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Various Artists",
+   "title": "Saturday Night Fever",
+   "year": 1977,
+   "country": "us",
+   "blurb": "La colonna sonora che porta la disco al mondo intero: 40 milioni di copie.",
+   "startHere": true,
+   "id": "various-artists-saturday-night-fever",
+   "artworkUrl": "https://i.discogs.com/SOIf9vblXx6zME_tPuqazYHMBHyOf6HRYjmqiOHK2Dk/rs:fit/g:sm/q:90/h:936/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjU3/OTU4LTE2MjA1ODA2/NDUtMzU4OC5qcGVn.jpeg"
   },
-  "intro": "Disco: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Various Artists",
-      "title": "Saturday Night Fever",
-      "year": 1977,
-      "country": "us",
-      "blurb": "La colonna sonora che porta la disco al mondo intero: 40 milioni di copie.",
-      "startHere": true,
-      "id": "various-artists-saturday-night-fever",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/SOIf9vblXx6zME_tPuqazYHMBHyOf6HRYjmqiOHK2Dk/rs:fit/g:sm/q:90/h:936/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjU3/OTU4LTE2MjA1ODA2/NDUtMzU4OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Chic",
-      "title": "Risqué",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Good Times: Rodgers ed Edwards al vertice, il basso che genera il rap.",
-      "startHere": true,
-      "id": "chic-risque",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/RHFv-cYlezGxQEeq6g9EE0ipbsoqIVxPy_I093Xy3R8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTk5/LTE1MDkxNzk5MTMt/NDUwOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Michael Jackson",
-      "title": "Off the Wall",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Quincy Jones e MJ adulti: la disco perfezionata in forma di pop.",
-      "startHere": true,
-      "id": "michael-jackson-off-the-wall",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/OAghKg3BfX-v-b0RjU28RbznG3oBnezYVrgXI-IET8E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDA5/Ni0xMzc0NzIxNDI4/LTQ4NjQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Donna Summer",
-      "title": "Bad Girls",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Doppio in stato di grazia: Moroder tra disco, rock e proto-elettronica.",
-      "startHere": true,
-      "id": "donna-summer-bad-girls",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/_gjPPKMyG4e9FRQ6xJ6wm3znHIkWRRH-6APOA_gk8OA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzI5/NDItMTQ5Njk0ODIw/Ny0zOTQ3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Chic",
-      "title": "C'est Chic",
-      "year": 1978,
-      "country": "us",
-      "blurb": "Le Freak: eleganza da studio come concetto filosofico.",
-      "startHere": false,
-      "id": "chic-c-est-chic",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/bZSxazfDeSHpShugHP-opqIXq3mkAUXfvsAGhh4m5IU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1MjAw/OS0xNzY0NTM4NTA5/LTIxNjEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Donna Summer",
-      "title": "I Remember Yesterday",
-      "year": 1977,
-      "country": "us",
-      "blurb": "I Feel Love: quattro minuti che inventano la dance elettronica.",
-      "startHere": false,
-      "id": "donna-summer-i-remember-yesterday",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/4tIHUHT-2s_a76aMaYiPRcxrM1LY-1wOZbRRLFZ17ow/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzM0/NS0xMzEzNzkxODA1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Donna Summer",
-      "title": "Once Upon a Time",
-      "year": 1977,
-      "country": "us",
-      "blurb": "Concept-fiaba su quattro facciate: la disco come opera.",
-      "startHere": false,
-      "id": "donna-summer-once-upon-a-time",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/HdWqSPIwg6zCmAskyPT-U3W8q1qeifmHmOB-bWAkeJI/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzUy/MS0xNTg3MzE5MTA3/LTM4OTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sylvester",
-      "title": "Step II",
-      "year": 1978,
-      "country": "us",
-      "blurb": "You Make Me Feel (Mighty Real): falsetto gospel e Hi-NRG nascente.",
-      "startHere": false,
-      "id": "sylvester-step-ii",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ZXkf_9jaImsRlHoumathZ7wNtMWBU5BtL-VDkOt5-xE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzgy/OS0xNzQzNTMyNDg5/LTcxOTQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sister Sledge",
-      "title": "We Are Family",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Chic al servizio delle sorelle: inno di famiglia e di comunità.",
-      "startHere": false,
-      "id": "sister-sledge-we-are-family",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/e8WJVSbtMGd9WMPlmmjbf8byWhcaM7_rhhjGTIs-bMY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzYz/Ni0xNDQ5NDM4NTE2/LTQ4NjEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Cerrone",
-      "title": "Supernature",
-      "year": 1977,
-      "country": "fr",
-      "blurb": "L'eurodisco cosmica: batteria in primo piano e synth minacciosi.",
-      "startHere": false,
-      "id": "cerrone-supernature",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/AQVF2t8i3sfeXDI2VhlxqUkD-X3W-iEnML66fowNuaM/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2OTkz/LTE0MDc4NjExMjAt/ODEyMS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Chic",
-      "title": "Chic",
-      "year": 1977,
-      "country": "us",
-      "blurb": "Dance Dance Dance: l'esordio già perfettamente a fuoco.",
-      "startHere": false,
-      "id": "chic-chic",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/5p9Y4erFb7AoVBxyiEZrBWGgdyjPDP_KSjCgiwsnQ-k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjQ1/Mi0xNjY2NTc4OTM5/LTY0NTQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Gloria Gaynor",
-      "title": "Never Can Say Goodbye",
-      "year": 1975,
-      "country": "us",
-      "blurb": "Il primo lato A mixato senza pause: nasce il DJ set su vinile.",
-      "startHere": false,
-      "id": "gloria-gaynor-never-can-say-goodbye",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/rzkQUnOESu8H3B-k3aP-8QrnVb8XOuI7FHyl94uW0LQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjQ4/OC0xNDgxOTkwOTg0/LTE0MDguanBlZw.jpeg"
-    },
-    {
-      "artist": "KC and the Sunshine Band",
-      "title": "KC and the Sunshine Band",
-      "year": 1975,
-      "country": "us",
-      "blurb": "Il funk di Miami diventa formula da classifica mondiale.",
-      "startHere": false,
-      "id": "kc-and-the-sunshine-band-kc-and-the-sunshine-band",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/ajDsL1Ovvt4TuWHlgz0Fq96qv2J-x6U2V-lbgCw7wPk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDI1/MjItMTQ2MjkwMzg0/NC0yNDM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Trammps",
-      "title": "Disco Inferno",
-      "year": 1976,
-      "country": "us",
-      "blurb": "La title track: Filadelfia brucia sulla pista da ballo.",
-      "startHere": false,
-      "id": "the-trammps-disco-inferno",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/AVwoigDWY8hRcKhRKzQWVvp6XWiJx83Evdm2EwPJdTQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjEx/LTEzNjQ3NTI5NzIt/MTMyMS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Village People",
-      "title": "Village People",
-      "year": 1977,
-      "country": "us",
-      "blurb": "Il camp come progetto industriale: piaccia o no, è storia del genere.",
-      "startHere": false,
-      "id": "village-people-village-people",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/bvgZ5jZ-Z0FQfUyK9_TKtJhcdgTeo-0OE57y12I_57A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTQ0/OTctMTY0NDA5OTQw/Ni0xNDQ3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Candi Staton",
-      "title": "Young Hearts Run Free",
-      "year": 1976,
-      "country": "us",
-      "blurb": "Dalla Fame alla pista: la title track è un inno di liberazione.",
-      "startHere": false,
-      "id": "candi-staton-young-hearts-run-free",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/-V72-zYNFqoU8wyqWXPCF2fiEKI2PoRu0q2nr7HAV1Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTA4/NC0xMzA5MDE1OTIy/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Evelyn \"Champagne\" King",
-      "title": "Smooth Talk",
-      "year": 1977,
-      "country": "us",
-      "blurb": "Shame: la voce adolescente che unisce disco e futuro boogie.",
-      "startHere": false,
-      "id": "evelyn-champagne-king-smooth-talk",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ArSpNVbnfhEhm3z-pQdI4h-WFzDkK2GXmiW4prrYyxA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjI1/MS0xMjMzNTQ2MDQ0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Boney M.",
-      "title": "Nightflight to Venus",
-      "year": 1978,
-      "country": "de",
-      "blurb": "L'eurodisco di Farian: kitsch planetario e ritornelli indistruttibili.",
-      "startHere": false,
-      "id": "boney-m-nightflight-to-venus",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/bkQvtOC6fkPTRSss6IASzFEAtGwbL8-eY6mvajZt1-o/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjY5/LTE3NjcxOTU5NjAt/OTUyNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "McFadden & Whitehead",
-      "title": "McFadden & Whitehead",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Ain't No Stoppin' Us Now: il testamento danzante di Filadelfia.",
-      "startHere": false,
-      "id": "mcfadden-whitehead-mcfadden-whitehead",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/edxfGVuCeU-CD3EjVd5ovCnXEju6IhmfQ0yNNUNPTkU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzEw/NDItMTc1MjE2MzE3/Mi04NzI5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jessie Ware",
-      "title": "What's Your Pleasure?",
-      "year": 2020,
-      "country": "gb",
-      "blurb": "Il revival disco più elegante del nuovo secolo: scrittura vera, non nostalgia.",
-      "startHere": false,
-      "id": "jessie-ware-what-s-your-pleasure",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/HfGM1_TAl1PJa0W3OY1o57nvMHWoTJoxXixAb2sRZuk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTE1/OTcwLTE1OTMzNzE5/NTYtNDc2Mi5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Chic",
+   "title": "Risqué",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Good Times: Rodgers ed Edwards al vertice, il basso che genera il rap.",
+   "startHere": true,
+   "id": "chic-risque",
+   "artworkUrl": "https://i.discogs.com/RHFv-cYlezGxQEeq6g9EE0ipbsoqIVxPy_I093Xy3R8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTk5/LTE1MDkxNzk5MTMt/NDUwOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Michael Jackson",
+   "title": "Off the Wall",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Quincy Jones e MJ adulti: la disco perfezionata in forma di pop.",
+   "startHere": true,
+   "id": "michael-jackson-off-the-wall",
+   "artworkUrl": "https://i.discogs.com/OAghKg3BfX-v-b0RjU28RbznG3oBnezYVrgXI-IET8E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDA5/Ni0xMzc0NzIxNDI4/LTQ4NjQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Donna Summer",
+   "title": "Bad Girls",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Doppio in stato di grazia: Moroder tra disco, rock e proto-elettronica.",
+   "startHere": true,
+   "id": "donna-summer-bad-girls",
+   "artworkUrl": "https://i.discogs.com/_gjPPKMyG4e9FRQ6xJ6wm3znHIkWRRH-6APOA_gk8OA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzI5/NDItMTQ5Njk0ODIw/Ny0zOTQ3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Chic",
+   "title": "C'est Chic",
+   "year": 1978,
+   "country": "us",
+   "blurb": "Le Freak: eleganza da studio come concetto filosofico.",
+   "startHere": false,
+   "id": "chic-c-est-chic",
+   "artworkUrl": "https://i.discogs.com/bZSxazfDeSHpShugHP-opqIXq3mkAUXfvsAGhh4m5IU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1MjAw/OS0xNzY0NTM4NTA5/LTIxNjEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Donna Summer",
+   "title": "I Remember Yesterday",
+   "year": 1977,
+   "country": "us",
+   "blurb": "I Feel Love: quattro minuti che inventano la dance elettronica.",
+   "startHere": false,
+   "id": "donna-summer-i-remember-yesterday",
+   "artworkUrl": "https://i.discogs.com/4tIHUHT-2s_a76aMaYiPRcxrM1LY-1wOZbRRLFZ17ow/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzM0/NS0xMzEzNzkxODA1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Donna Summer",
+   "title": "Once Upon a Time",
+   "year": 1977,
+   "country": "us",
+   "blurb": "Concept-fiaba su quattro facciate: la disco come opera.",
+   "startHere": false,
+   "id": "donna-summer-once-upon-a-time",
+   "artworkUrl": "https://i.discogs.com/HdWqSPIwg6zCmAskyPT-U3W8q1qeifmHmOB-bWAkeJI/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzUy/MS0xNTg3MzE5MTA3/LTM4OTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sylvester",
+   "title": "Step II",
+   "year": 1978,
+   "country": "us",
+   "blurb": "You Make Me Feel (Mighty Real): falsetto gospel e Hi-NRG nascente.",
+   "startHere": false,
+   "id": "sylvester-step-ii",
+   "artworkUrl": "https://i.discogs.com/ZXkf_9jaImsRlHoumathZ7wNtMWBU5BtL-VDkOt5-xE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzgy/OS0xNzQzNTMyNDg5/LTcxOTQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sister Sledge",
+   "title": "We Are Family",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Chic al servizio delle sorelle: inno di famiglia e di comunità.",
+   "startHere": false,
+   "id": "sister-sledge-we-are-family",
+   "artworkUrl": "https://i.discogs.com/e8WJVSbtMGd9WMPlmmjbf8byWhcaM7_rhhjGTIs-bMY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzYz/Ni0xNDQ5NDM4NTE2/LTQ4NjEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Cerrone",
+   "title": "Supernature",
+   "year": 1977,
+   "country": "fr",
+   "blurb": "L'eurodisco cosmica: batteria in primo piano e synth minacciosi.",
+   "startHere": false,
+   "id": "cerrone-supernature",
+   "artworkUrl": "https://i.discogs.com/AQVF2t8i3sfeXDI2VhlxqUkD-X3W-iEnML66fowNuaM/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2OTkz/LTE0MDc4NjExMjAt/ODEyMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Chic",
+   "title": "Chic",
+   "year": 1977,
+   "country": "us",
+   "blurb": "Dance Dance Dance: l'esordio già perfettamente a fuoco.",
+   "startHere": false,
+   "id": "chic-chic",
+   "artworkUrl": "https://i.discogs.com/5p9Y4erFb7AoVBxyiEZrBWGgdyjPDP_KSjCgiwsnQ-k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjQ1/Mi0xNjY2NTc4OTM5/LTY0NTQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Gloria Gaynor",
+   "title": "Never Can Say Goodbye",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Il primo lato A mixato senza pause: nasce il DJ set su vinile.",
+   "startHere": false,
+   "id": "gloria-gaynor-never-can-say-goodbye",
+   "artworkUrl": "https://i.discogs.com/rzkQUnOESu8H3B-k3aP-8QrnVb8XOuI7FHyl94uW0LQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjQ4/OC0xNDgxOTkwOTg0/LTE0MDguanBlZw.jpeg"
+  },
+  {
+   "artist": "KC and the Sunshine Band",
+   "title": "KC and the Sunshine Band",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Il funk di Miami diventa formula da classifica mondiale.",
+   "startHere": false,
+   "id": "kc-and-the-sunshine-band-kc-and-the-sunshine-band",
+   "artworkUrl": "https://i.discogs.com/ajDsL1Ovvt4TuWHlgz0Fq96qv2J-x6U2V-lbgCw7wPk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDI1/MjItMTQ2MjkwMzg0/NC0yNDM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Trammps",
+   "title": "Disco Inferno",
+   "year": 1976,
+   "country": "us",
+   "blurb": "La title track: Filadelfia brucia sulla pista da ballo.",
+   "startHere": false,
+   "id": "the-trammps-disco-inferno",
+   "artworkUrl": "https://i.discogs.com/AVwoigDWY8hRcKhRKzQWVvp6XWiJx83Evdm2EwPJdTQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjEx/LTEzNjQ3NTI5NzIt/MTMyMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Village People",
+   "title": "Village People",
+   "year": 1977,
+   "country": "us",
+   "blurb": "Il camp come progetto industriale: piaccia o no, è storia del genere.",
+   "startHere": false,
+   "id": "village-people-village-people",
+   "artworkUrl": "https://i.discogs.com/bvgZ5jZ-Z0FQfUyK9_TKtJhcdgTeo-0OE57y12I_57A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTQ0/OTctMTY0NDA5OTQw/Ni0xNDQ3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Candi Staton",
+   "title": "Young Hearts Run Free",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Dalla Fame alla pista: la title track è un inno di liberazione.",
+   "startHere": false,
+   "id": "candi-staton-young-hearts-run-free",
+   "artworkUrl": "https://i.discogs.com/-V72-zYNFqoU8wyqWXPCF2fiEKI2PoRu0q2nr7HAV1Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTA4/NC0xMzA5MDE1OTIy/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Evelyn \"Champagne\" King",
+   "title": "Smooth Talk",
+   "year": 1977,
+   "country": "us",
+   "blurb": "Shame: la voce adolescente che unisce disco e futuro boogie.",
+   "startHere": false,
+   "id": "evelyn-champagne-king-smooth-talk",
+   "artworkUrl": "https://i.discogs.com/ArSpNVbnfhEhm3z-pQdI4h-WFzDkK2GXmiW4prrYyxA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjI1/MS0xMjMzNTQ2MDQ0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Boney M.",
+   "title": "Nightflight to Venus",
+   "year": 1978,
+   "country": "de",
+   "blurb": "L'eurodisco di Farian: kitsch planetario e ritornelli indistruttibili.",
+   "startHere": false,
+   "id": "boney-m-nightflight-to-venus",
+   "artworkUrl": "https://i.discogs.com/bkQvtOC6fkPTRSss6IASzFEAtGwbL8-eY6mvajZt1-o/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjY5/LTE3NjcxOTU5NjAt/OTUyNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "McFadden & Whitehead",
+   "title": "McFadden & Whitehead",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Ain't No Stoppin' Us Now: il testamento danzante di Filadelfia.",
+   "startHere": false,
+   "id": "mcfadden-whitehead-mcfadden-whitehead",
+   "artworkUrl": "https://i.discogs.com/edxfGVuCeU-CD3EjVd5ovCnXEju6IhmfQ0yNNUNPTkU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzEw/NDItMTc1MjE2MzE3/Mi04NzI5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jessie Ware",
+   "title": "What's Your Pleasure?",
+   "year": 2020,
+   "country": "gb",
+   "blurb": "Il revival disco più elegante del nuovo secolo: scrittura vera, non nostalgia.",
+   "startHere": false,
+   "id": "jessie-ware-what-s-your-pleasure",
+   "artworkUrl": "https://i.discogs.com/HfGM1_TAl1PJa0W3OY1o57nvMHWoTJoxXixAb2sRZuk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTE1/OTcwLTE1OTMzNzE5/NTYtNDc2Mi5qcGVn.jpeg"
+  }
+ ]
 }

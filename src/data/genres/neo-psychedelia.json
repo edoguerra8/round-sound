@@ -1,225 +1,318 @@
 {
-  "id": "neo-psychedelia",
-  "title": "Neo-Psychedelia",
-  "family": "rock",
-  "tier": "A-",
-  "palette": {
-    "bg": "#a8d4f0",
-    "accent": "#2f6fb3",
-    "fg": "#0e2338"
+ "id": "neo-psychedelia",
+ "title": "Neo-Psychedelia",
+ "family": "rock",
+ "tier": "A-",
+ "palette": {
+  "bg": "#a8d4f0",
+  "accent": "#2f6fb3",
+  "fg": "#0e2338"
+ },
+ "intro": "Psychedelia reborn every decade since the 80s: jangle pop on acid, studio maximalism, Korean folktronica and Australian one-man-bands. The kaleidoscope never stopped turning.",
+ "albums": [
+  {
+   "id": "crumbling",
+   "artist": "Mid-Air Thief",
+   "title": "Crumbling",
+   "year": 2018,
+   "country": "kr",
+   "blurb": "The instrumentation is otherworldly. A mesmerizing Korean folktronica masterpiece.",
+   "appleMusicUrl": "https://music.apple.com/us/album/crumbling/1468597994",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/77/6c/be776c86-9d26-3a98-7fde-c6dda30913f2/634457840911.jpg/600x600bb.jpg"
   },
-  "intro": "Psychedelia reborn every decade since the 80s: jangle pop on acid, studio maximalism, Korean folktronica and Australian one-man-bands. The kaleidoscope never stopped turning.",
-  "albums": [
-    {
-      "id": "crumbling",
-      "artist": "Mid-Air Thief",
-      "title": "Crumbling",
-      "year": 2018,
-      "country": "kr",
-      "blurb": "The instrumentation is otherworldly. A mesmerizing Korean folktronica masterpiece.",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/crumbling/1468597994",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/77/6c/be776c86-9d26-3a98-7fde-c6dda30913f2/634457840911.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "lonerism",
-      "artist": "Tame Impala",
-      "title": "Lonerism",
-      "year": 2012,
-      "country": "au",
-      "blurb": "Kevin Parker's bedroom psychedelia at maximum saturation — the modern gateway drug to the whole kaleidoscope.",
-      "startHere": true,
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/lonerism/1440825369",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/40/9b/b7409bc6-24fa-b956-5613-4be8dc62be06/12UMGIM64219.rgb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "melodys-echo-chamber",
-      "artist": "Melody's Echo Chamber",
-      "title": "Melody's Echo Chamber",
-      "year": 2012,
-      "country": "fr",
-      "blurb": "An anachronistic daydream of loops and live instruments, produced by Kevin Parker of Tame Impala.",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/melodys-echo-chamber/1194793478",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/8e/6a/048e6ae8-8777-a19a-e743-792680a3e7d6/886446283968.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "vision-creation-newsun",
-      "artist": "Boredoms",
-      "title": "Vision Creation Newsun",
-      "year": 1999,
-      "country": "jp",
-      "blurb": "A Japanese sonic behemoth of experimental and lush tribal soundscapes. You could tell me this is a CAN album and I would've believed you.",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/VgXojSyxSNpzo0fKapfhy40Z6bdok1Hw5ItIe530wUU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTQw/MS0xNjQxMTY4Nzk3/LTQ3OTQuanBlZw.jpeg"
-    },
-    {
-      "id": "congratulations",
-      "artist": "MGMT",
-      "title": "Congratulations",
-      "year": 2010,
-      "country": "us",
-      "blurb": "More tame, less dense, but an incredibly enjoyable sophomore album — mixed by Mercury Rev's Dave Fridmann. Keep the pop-centric stuff and add surf rock vibes: Lady Dada's Nightmare.",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/congratulations/363353526",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/e1/d6/0ce1d612-34eb-07bd-58a1-3ed6d4c9e097/mzi.jtsjyyvb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "the-soft-bulletin",
-      "artist": "The Flaming Lips",
-      "title": "The Soft Bulletin",
-      "year": 1999,
-      "country": "us",
-      "blurb": "The band's departure from guitar-heavy alternative rock into a layered, intricately arranged work. Emotionally potent — like a big warm hug. Dave Fridmann produced.",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/the-soft-bulletin/1247942375",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/da/cc/ca/dacccae4-4f00-f451-6051-46d04a7d5099/093624911791.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "yerself-is-steam",
-      "artist": "Mercury Rev",
-      "title": "Yerself Is Steam",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Often seen as the Flaming Lips' sister band, swapping members for live shows. Less refined and noisier — crank up the fuzziness for a noise-pop/shoegaze psychedelic trip.",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/yerself-is-steam/155700083",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/58/22/c0/mzi.hasvxcld.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "halcyon-digest",
-      "artist": "Deerhunter",
-      "title": "Halcyon Digest",
-      "year": 2010,
-      "country": "us",
-      "blurb": "Indie rock oriented with lush electronic elements. A joy of an album.",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/halcyon-digest/1544226562",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c8/93/80/c8938060-b785-3f40-5cc5-6464265f10d6/652637303865.png/600x600bb.jpg"
-    },
-    {
-      "id": "satanic-panic-in-the-attic",
-      "artist": "Of Montreal",
-      "title": "Satanic Panic in the Attic",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Is Of Montreal from Montreal? Not even — we all got baited. Feels like the Beach Boys on LSD.",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/satanic-panic-in-the-attic/1651338948",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/da/a8/1adaa8c1-dbd1-3c9c-15e7-4443ff09dc99/644110006967.png/600x600bb.jpg"
-    },
-    {
-      "id": "black-foliage",
-      "artist": "The Olivia Tremor Control",
-      "title": "Black Foliage: Animation Music Volume One",
-      "year": 1999,
-      "country": "us",
-      "blurb": "Part of the Elephant 6 collective (with Neutral Milk Hotel, notably): the psychedelic pop aesthetic blended with sound collage and field recordings. More cryptic and abstract.",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/black-foliage-animation-music-remastered/375347157",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/f6/2a/75f62af2-b0d4-c91b-5323-e35c06510483/mzi.vkxwdvlt.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "skylarking",
-      "artist": "XTC",
-      "title": "Skylarking",
-      "year": 1986,
-      "country": "gb",
-      "blurb": "Produced by legend Todd Rundgren: catchy pop hooks with a McCartney-esque feel. Less rowdy, with stellar arrangements and progressions.",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/skylarking-remastered/1440889477",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/60/36/686036d4-baf9-ac17-e70a-54589a5ab24b/00602557412673.rgb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "logos",
-      "artist": "Atlas Sound",
-      "title": "Logos",
-      "year": 2009,
-      "country": "us",
-      "blurb": "Deerhunter frontman Bradford Cox's solo project. One of my personal favourites on this graph.",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/logos/327300080",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/b3/7a/58b37aa1-14fd-ac19-87e1-cd9f94b1461e/mzi.mdscfhqa.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "underwater-moonlight",
-      "artist": "The Soft Boys",
-      "title": "Underwater Moonlight",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "One of the first albums to be considered neo-psych — where the sound started taking its shape. A mix of upbeat psychedelic jangle pop & post-punk.",
-      "startHere": true,
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/underwater-moonlight/390659172",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/b9/08/40b90843-28bc-aafb-060b-4e86b751a46a/mzi.igylzqhb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "starfish",
-      "artist": "The Church",
-      "title": "Starfish",
-      "year": 1988,
-      "country": "au",
-      "blurb": "A more ethereal take on jangle pop — 'Under the Milky Way' still glows in the dark.",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/starfish/303081979",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a4/87/86/a48786f3-5c92-30d6-be13-de7b030d6d7e/dj.mhnucynb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "screamadelica",
-      "artist": "Primal Scream",
-      "title": "Screamadelica",
-      "year": 1991,
-      "country": "gb",
-      "blurb": "Dance-inflected alternative rock inspired by the Baggy/Madchester scene — the rave and the church congregation in one room.",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/screamadelica/302077857",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/42/b2/ac/42b2ac20-430c-9099-0704-5d50cfd6bb00/mzi.yjfmvrdv.jpg/600x600bb.jpg"
-    }
-  ]
+  {
+   "id": "lonerism",
+   "artist": "Tame Impala",
+   "title": "Lonerism",
+   "year": 2012,
+   "country": "au",
+   "blurb": "Kevin Parker's bedroom psychedelia at maximum saturation — the modern gateway drug to the whole kaleidoscope.",
+   "startHere": true,
+   "appleMusicUrl": "https://music.apple.com/us/album/lonerism/1440825369",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/40/9b/b7409bc6-24fa-b956-5613-4be8dc62be06/12UMGIM64219.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "melodys-echo-chamber",
+   "artist": "Melody's Echo Chamber",
+   "title": "Melody's Echo Chamber",
+   "year": 2012,
+   "country": "fr",
+   "blurb": "An anachronistic daydream of loops and live instruments, produced by Kevin Parker of Tame Impala.",
+   "appleMusicUrl": "https://music.apple.com/us/album/melodys-echo-chamber/1194793478",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/8e/6a/048e6ae8-8777-a19a-e743-792680a3e7d6/886446283968.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "vision-creation-newsun",
+   "artist": "Boredoms",
+   "title": "Vision Creation Newsun",
+   "year": 1999,
+   "country": "jp",
+   "blurb": "A Japanese sonic behemoth of experimental and lush tribal soundscapes. You could tell me this is a CAN album and I would've believed you.",
+   "artworkUrl": "https://i.discogs.com/VgXojSyxSNpzo0fKapfhy40Z6bdok1Hw5ItIe530wUU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTQw/MS0xNjQxMTY4Nzk3/LTQ3OTQuanBlZw.jpeg"
+  },
+  {
+   "id": "congratulations",
+   "artist": "MGMT",
+   "title": "Congratulations",
+   "year": 2010,
+   "country": "us",
+   "blurb": "More tame, less dense, but an incredibly enjoyable sophomore album — mixed by Mercury Rev's Dave Fridmann. Keep the pop-centric stuff and add surf rock vibes: Lady Dada's Nightmare.",
+   "appleMusicUrl": "https://music.apple.com/us/album/congratulations/363353526",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/e1/d6/0ce1d612-34eb-07bd-58a1-3ed6d4c9e097/mzi.jtsjyyvb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "the-soft-bulletin",
+   "artist": "The Flaming Lips",
+   "title": "The Soft Bulletin",
+   "year": 1999,
+   "country": "us",
+   "blurb": "The band's departure from guitar-heavy alternative rock into a layered, intricately arranged work. Emotionally potent — like a big warm hug. Dave Fridmann produced.",
+   "appleMusicUrl": "https://music.apple.com/us/album/the-soft-bulletin/1247942375",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/da/cc/ca/dacccae4-4f00-f451-6051-46d04a7d5099/093624911791.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "yerself-is-steam",
+   "artist": "Mercury Rev",
+   "title": "Yerself Is Steam",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Often seen as the Flaming Lips' sister band, swapping members for live shows. Less refined and noisier — crank up the fuzziness for a noise-pop/shoegaze psychedelic trip.",
+   "appleMusicUrl": "https://music.apple.com/us/album/yerself-is-steam/155700083",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/58/22/c0/mzi.hasvxcld.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "halcyon-digest",
+   "artist": "Deerhunter",
+   "title": "Halcyon Digest",
+   "year": 2010,
+   "country": "us",
+   "blurb": "Indie rock oriented with lush electronic elements. A joy of an album.",
+   "appleMusicUrl": "https://music.apple.com/us/album/halcyon-digest/1544226562",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c8/93/80/c8938060-b785-3f40-5cc5-6464265f10d6/652637303865.png/600x600bb.jpg"
+  },
+  {
+   "id": "satanic-panic-in-the-attic",
+   "artist": "Of Montreal",
+   "title": "Satanic Panic in the Attic",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Is Of Montreal from Montreal? Not even — we all got baited. Feels like the Beach Boys on LSD.",
+   "appleMusicUrl": "https://music.apple.com/us/album/satanic-panic-in-the-attic/1651338948",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/da/a8/1adaa8c1-dbd1-3c9c-15e7-4443ff09dc99/644110006967.png/600x600bb.jpg"
+  },
+  {
+   "id": "black-foliage",
+   "artist": "The Olivia Tremor Control",
+   "title": "Black Foliage: Animation Music Volume One",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Part of the Elephant 6 collective (with Neutral Milk Hotel, notably): the psychedelic pop aesthetic blended with sound collage and field recordings. More cryptic and abstract.",
+   "appleMusicUrl": "https://music.apple.com/us/album/black-foliage-animation-music-remastered/375347157",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/f6/2a/75f62af2-b0d4-c91b-5323-e35c06510483/mzi.vkxwdvlt.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "skylarking",
+   "artist": "XTC",
+   "title": "Skylarking",
+   "year": 1986,
+   "country": "gb",
+   "blurb": "Produced by legend Todd Rundgren: catchy pop hooks with a McCartney-esque feel. Less rowdy, with stellar arrangements and progressions.",
+   "appleMusicUrl": "https://music.apple.com/us/album/skylarking-remastered/1440889477",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/60/36/686036d4-baf9-ac17-e70a-54589a5ab24b/00602557412673.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "logos",
+   "artist": "Atlas Sound",
+   "title": "Logos",
+   "year": 2009,
+   "country": "us",
+   "blurb": "Deerhunter frontman Bradford Cox's solo project. One of my personal favourites on this graph.",
+   "appleMusicUrl": "https://music.apple.com/us/album/logos/327300080",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/b3/7a/58b37aa1-14fd-ac19-87e1-cd9f94b1461e/mzi.mdscfhqa.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "underwater-moonlight",
+   "artist": "The Soft Boys",
+   "title": "Underwater Moonlight",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "One of the first albums to be considered neo-psych — where the sound started taking its shape. A mix of upbeat psychedelic jangle pop & post-punk.",
+   "startHere": true,
+   "appleMusicUrl": "https://music.apple.com/us/album/underwater-moonlight/390659172",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/b9/08/40b90843-28bc-aafb-060b-4e86b751a46a/mzi.igylzqhb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "starfish",
+   "artist": "The Church",
+   "title": "Starfish",
+   "year": 1988,
+   "country": "au",
+   "blurb": "A more ethereal take on jangle pop — 'Under the Milky Way' still glows in the dark.",
+   "appleMusicUrl": "https://music.apple.com/us/album/starfish/303081979",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a4/87/86/a48786f3-5c92-30d6-be13-de7b030d6d7e/dj.mhnucynb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "screamadelica",
+   "artist": "Primal Scream",
+   "title": "Screamadelica",
+   "year": 1991,
+   "country": "gb",
+   "blurb": "Dance-inflected alternative rock inspired by the Baggy/Madchester scene — the rave and the church congregation in one room.",
+   "appleMusicUrl": "https://music.apple.com/us/album/screamadelica/302077857",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/42/b2/ac/42b2ac20-430c-9099-0704-5d50cfd6bb00/mzi.yjfmvrdv.jpg/600x600bb.jpg"
+  },
+  {
+   "artist": "Animal Collective",
+   "title": "Merriweather Post Pavilion",
+   "year": 2009,
+   "country": "us",
+   "blurb": "Psichedelia elettronica e armonie Beach Boys: il consenso unanime",
+   "id": "animal-collective-merriweather-post-pavilion",
+   "artworkUrl": "https://i.discogs.com/7PO58jL3ee8ev8st01DxesiJ41FeFkDXyZyR0R3ghdE/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTIx/MTgtMTIzMDc5OTk5/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Flaming Lips",
+   "title": "Yoshimi Battles the Pink Robots",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Fiaba elettronica su mortalità e robot: il loro picco pop",
+   "id": "the-flaming-lips-yoshimi-battles-the-pink-robots",
+   "artworkUrl": "https://i.discogs.com/G0cI03t-DWnA9b3VuyYo4t_QblGxnsiZkLIek8h3jIM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMzUy/NS0xMTcxNzM1OTA1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mercury Rev",
+   "title": "Deserter's Songs",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Fiabesco e orchestrale dai Catskills: la resurrezione della band",
+   "id": "mercury-rev-deserter-s-songs",
+   "artworkUrl": "https://i.discogs.com/3O2Ekv0FcLNr_3Diis0rZrnElLLjmilyEmsfY04lHcM/rs:fit/g:sm/q:90/h:562/w:570/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDU4/NS0xMTA1NDgzMjUx/LmpwZw.jpeg"
+  },
+  {
+   "artist": "The Olivia Tremor Control",
+   "title": "Music From the Unrealized Film Script Dusk at Cubist Castle",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Elephant 6 al gran completo: pop lisergico e collage",
+   "id": "the-olivia-tremor-control-music-from-the-unrealized-film-script-dusk-at-cubist-castle",
+   "artworkUrl": "https://i.discogs.com/3C4KDto_5U0nZy5spD2X7O45HKhch-W3LrT-25rh8xs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDMy/ODItMTUxNzI1ODUz/MS04ODUxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dungen",
+   "title": "Ta det lugnt",
+   "year": 2004,
+   "country": "se",
+   "blurb": "Psych svedese cantato in madrelingua: classico istantaneo",
+   "id": "dungen-ta-det-lugnt",
+   "artworkUrl": "https://i.discogs.com/T-p-MJ3kHljkWuodcvropilStz_2z-5_eR6ceXcptPg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNjMx/OS0xNDk1MTgwNTIx/LTU3MzQubXBv.jpeg"
+  },
+  {
+   "artist": "Tame Impala",
+   "title": "Currents",
+   "year": 2015,
+   "country": "au",
+   "blurb": "La svolta synth-pop: la psichedelia entra nelle classifiche globali",
+   "id": "tame-impala-currents",
+   "artworkUrl": "https://i.discogs.com/0m9adSJO-pWPRlWpwczRCUJfTokcREPbsmZMprEs1-o/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNTIx/MTEtMTY5NzM4MTkw/MS0yMjg3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Happy Mondays",
+   "title": "Pills 'n' Thrills and Bellyaches",
+   "year": 1990,
+   "country": "gb",
+   "blurb": "Madchester al culmine: funk sbilenco e strafottenza chimica",
+   "id": "happy-mondays-pills-n-thrills-and-bellyaches",
+   "artworkUrl": "https://i.discogs.com/nH62y4xyNsasLKWYKviHwW9QUNf0zagRW2M_x9zELcY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODQ3/LTE1NjU3ODA5ODgt/NTYzNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Brian Jonestown Massacre",
+   "title": "Take It From the Man!",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Newcombe rifà i sessanta con furia rivivalista e prolifica",
+   "id": "the-brian-jonestown-massacre-take-it-from-the-man",
+   "artworkUrl": "https://i.discogs.com/lvDtdIeiSqouMx9LV4sCWRBlK3t0rtYdX-QZubfMNhg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjg0/MzgtMTY3ODUzMjM4/OC0xNTY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tame Impala",
+   "title": "Innerspeaker",
+   "year": 2010,
+   "country": "au",
+   "blurb": "Il debutto più chitarristico: fuzz australiano in riva all'oceano",
+   "id": "tame-impala-innerspeaker",
+   "artworkUrl": "https://i.discogs.com/_1n27IdgdV0coH9QNmnVAB0SmOd5ahXXaHmvG1rxakg/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODU2/MjAtMTYxNjkzNzk5/Mi00NTI5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Deerhunter",
+   "title": "Microcastle",
+   "year": 2008,
+   "country": "us",
+   "blurb": "Il doppio volto della band: pop diretto e derive ambientali",
+   "id": "deerhunter-microcastle",
+   "artworkUrl": "https://i.discogs.com/-ivwZH9FxBCMvmmFRineSmPtR11y3wuwcTXDIgClQy4/rs:fit/g:sm/q:90/h:525/w:525/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNjQ0/MzMtMTM2MDEwNjA1/Mi03MjI5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "King Gizzard & The Lizard Wizard",
+   "title": "Nonagon Infinity",
+   "year": 2016,
+   "country": "au",
+   "blurb": "Loop infinito ad alta energia: la fabbrica australiana al meglio",
+   "id": "king-gizzard-the-lizard-wizard-nonagon-infinity",
+   "artworkUrl": "https://i.discogs.com/r93wnN4GPpRy7wwBpfUYrbKJquSojhe-j4TYT_mMsK0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzY5/NjI3LTE2MTIwNDA4/NzQtNTg3OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Unknown Mortal Orchestra",
+   "title": "II",
+   "year": 2013,
+   "country": "nz",
+   "blurb": "Funk psichedelico lo-fi e solitudine: songwriting sopraffino",
+   "id": "unknown-mortal-orchestra-ii",
+   "artworkUrl": "https://i.discogs.com/NUEmtIqJlbq60_6UEqNIpvj_pF5kXmCURaKgwlyjgmI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDUx/OTktMTQyNDM3MzMx/Mi0yMTE3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ty Segall",
+   "title": "Melted",
+   "year": 2010,
+   "country": "us",
+   "blurb": "Garage-psych californiano iperprolifico: fuzz e melodia",
+   "id": "ty-segall-melted",
+   "artworkUrl": "https://i.discogs.com/SQvnDE4KfhRuuNV3w5AwgES-0w2PiZzVvzvqtWCX8kE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODgw/ODAtMTM3MjI2OTQ5/NC0xNjc1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Thee Oh Sees",
+   "title": "Floating Coffin",
+   "year": 2013,
+   "country": "us",
+   "blurb": "Garage-psych motorizzato di San Francisco: live act leggendario",
+   "id": "thee-oh-sees-floating-coffin",
+   "artworkUrl": "https://i.discogs.com/OUjvnxX2aKMqNr0FnMnFkc7rtOFoAPX7tLixc1zywgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NTA3/NDgtMTUyODY0ODQ1/MC03NjYxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Boo Radleys",
+   "title": "Giant Steps",
+   "year": 1993,
+   "country": "gb",
+   "blurb": "Tra shoegaze e pop sinfonico: l'album totale del 1993 inglese",
+   "id": "the-boo-radleys-giant-steps",
+   "artworkUrl": "https://i.discogs.com/oP2Ig1g5UcyZ87y4frtgCcIqP55gyWKrlf4jcDhBR5A/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNDYz/MC0xNzY4NTQ2Njk4/LTQ1NzEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Broadcast",
+   "title": "Haha Sound",
+   "year": 2003,
+   "country": "gb",
+   "blurb": "Retro-futurismo da Birmingham: la voce spettrale di Trish Keenan",
+   "id": "broadcast-haha-sound",
+   "artworkUrl": "https://i.discogs.com/-0Xc6g8y_6FjzKK5WQdby0Lx05ymZqpYRlFHzjMWF2E/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MzM3/NzUtMTQyOTE1ODcw/OS0xOTA4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "of Montreal",
+   "title": "Hissing Fauna, Are You the Destroyer?",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Crollo psichico in forma di glam-funk: Elephant 6 al bivio pop",
+   "id": "of-montreal-hissing-fauna-are-you-the-destroyer",
+   "artworkUrl": "https://i.discogs.com/FyQ8WoaCOzIz33hgxjkJaIyQe2djsxX5ZB3SBeaOAqs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwODk1/OC0xNTg0MzEyMzk2/LTM5ODIuanBlZw.jpeg"
+  }
+ ]
 }

@@ -1,0 +1,233 @@
+{
+ "id": "90s-rb",
+ "title": "'90s R&B",
+ "family": "soul-rnb",
+ "palette": {
+  "bg": "#fef9e7",
+  "accent": "#f39c12",
+  "fg": "#1a1a1a"
+ },
+ "intro": "R&B anni '90: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Mary J. Blige",
+   "title": "My Life",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Dolore autobiografico su soul campionato: il vertice dell'hip hop soul.",
+   "startHere": true,
+   "id": "mary-j-blige-my-life",
+   "artworkUrl": "https://i.discogs.com/564Vkd4IfvsLnfjEi7g_xlZ5Nenecysg426jndgwqEU/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjcy/OTMtMTI5NjEyMjU1/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "TLC",
+   "title": "CrazySexyCool",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Waterfalls e Creep: il gruppo femminile definitivo del decennio.",
+   "startHere": true,
+   "id": "tlc-crazysexycool",
+   "artworkUrl": "https://i.discogs.com/67Oa3M3fuazFZ89GRG-ePHLO2ZDwAH2QUoqWj6P7hMk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNzY5/OTctMTUzMjY2MTU2/Ni0xMjgyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Aaliyah",
+   "title": "One in a Million",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Timbaland e Missy inventano il futuro: beat sincopati e voce eterea.",
+   "startHere": true,
+   "id": "aaliyah-one-in-a-million",
+   "artworkUrl": "https://i.discogs.com/sms2f5YlOF-9yyfEEpVm4eWcRC8z-wA0cmdL9tX574M/rs:fit/g:sm/q:90/h:618/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzUw/NTcxLTE3NzQ3OTc4/NTQtNzcyOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mary J. Blige",
+   "title": "What's the 411?",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Puffy battezza l'hip hop soul: la regina arriva già incoronata.",
+   "startHere": true,
+   "id": "mary-j-blige-what-s-the-411",
+   "artworkUrl": "https://i.discogs.com/Iv871QIFiJD8gA0YmXLS9In892ZrMCuArps0Cw4T0q0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDQ2/Mi0xNTgzNjQ1OTI0/LTcwMTQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Jodeci",
+   "title": "Forever My Lady",
+   "year": 1991,
+   "country": "us",
+   "blurb": "DeVante Swing e K-Ci: il gruppo maschile più imitato dei '90.",
+   "startHere": false,
+   "id": "jodeci-forever-my-lady",
+   "artworkUrl": "https://i.discogs.com/b2Qxbzf5coHQ36sKG54atbC4D6zfBeGWELxFWmrW-_k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODA1/MTgtMTQ3MDk3NzE4/Ni05MzE4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Boyz II Men",
+   "title": "II",
+   "year": 1994,
+   "country": "us",
+   "blurb": "I'll Make Love to You: le ballate Babyface dominano le classifiche.",
+   "startHere": false,
+   "id": "boyz-ii-men-ii",
+   "artworkUrl": "https://i.discogs.com/_khTcidZxtt7qye2R3dnJHA5Q3QDhH9JLqUY9nZbo6k/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjU1/MS0xNTA4OTQ0NDM4/LTY3ODkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Janet Jackson",
+   "title": "janet.",
+   "year": 1993,
+   "country": "us",
+   "blurb": "La svolta sensuale: That's the Way Love Goes e produzione impeccabile.",
+   "startHere": false,
+   "id": "janet-jackson-janet",
+   "artworkUrl": "https://i.discogs.com/v1IZptdODwsdqSQetub2D8TAq5L49_1-r8A6KyqwTzk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTE3/MTU0LTE3MjYwMDc3/MDktODI2OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Janet Jackson",
+   "title": "The Velvet Rope",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Confessioni e trip hop: il disco più oscuro e acclamato di Janet.",
+   "startHere": false,
+   "id": "janet-jackson-the-velvet-rope",
+   "artworkUrl": "https://i.discogs.com/gU1IM8nosbVb-kL4wBwW3xHjRG0AG4oZeBF-lGrky3g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTI0/NTIwLTE3MjQ1Mzcy/NzYtMTcwOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Brandy",
+   "title": "Never Say Never",
+   "year": 1998,
+   "country": "us",
+   "blurb": "The Boy Is Mine e i vocal stack di Rodney Jerkins: futuro anticipato.",
+   "startHere": false,
+   "id": "brandy-never-say-never",
+   "artworkUrl": "https://i.discogs.com/RxEnVqcF8--VFPg8hWsFWfFzhCr0TMlK_KjyDmQc8Vo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTg4/Nzc0LTE3MjI5ODI5/OTItNjI2MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "En Vogue",
+   "title": "Funky Divas",
+   "year": 1992,
+   "country": "us",
+   "blurb": "My Lovin': quattro voci e un piede nel funk classico.",
+   "startHere": false,
+   "id": "en-vogue-funky-divas",
+   "artworkUrl": "https://i.discogs.com/hN0AzSuro5q8bSi2HeVuG7-67cRfj_9qahCiU2VsyiQ/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTcy/MS0xNDQxNjQwNDcw/LTY2NjMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Missy Elliott",
+   "title": "Supa Dupa Fly",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Con Timbaland ridefinisce il rapporto tra R&B, rap e futurismo.",
+   "startHere": false,
+   "id": "missy-elliott-supa-dupa-fly",
+   "artworkUrl": "https://i.discogs.com/NSFBy-77gLoSGq_HTj1Cwomm4a_b6t2m6XXl8H3k8rM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDkx/MC0xNzM2OTQ3OTU5/LTE0MzcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Blackstreet",
+   "title": "Another Level",
+   "year": 1996,
+   "country": "us",
+   "blurb": "No Diggity: Riley aggiorna se stesso per l'era post-NJS.",
+   "startHere": false,
+   "id": "blackstreet-another-level",
+   "artworkUrl": "https://i.discogs.com/4jPC8BVg1Y81t4z67D81NC0lco0-JnrsUeZ9Q5EaUvo/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTIx/MDMtMTUwMTIxNzEz/OC05Nzc5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Destiny's Child",
+   "title": "The Writing's on the Wall",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Say My Name: il suono staccato che chiude il decennio e apre il successivo.",
+   "startHere": false,
+   "id": "destiny-s-child-the-writing-s-on-the-wall",
+   "artworkUrl": "https://i.discogs.com/0gbfzr3rgEPkJzUDa2siLUy9_kgmyS-MPOd2ENj3aUY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzQ5/NjE5LTE1ODUxNTc3/ODQtNzcxNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Aaliyah",
+   "title": "Aaliyah",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Il testamento: elettronica liquida e sussurri, ponte verso l'alt-R&B.",
+   "startHere": false,
+   "id": "aaliyah-aaliyah",
+   "artworkUrl": "https://i.discogs.com/z4lfzzw2iuGOTOkS_1e67wE-9J782KrGEm4aKQBCFo4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODIw/Njk2LTE2NzUxMTYx/MjgtNTA5MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Toni Braxton",
+   "title": "Secrets",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Un-Break My Heart: contralto e Babyface, formato ballata perfetto.",
+   "startHere": false,
+   "id": "toni-braxton-secrets",
+   "artworkUrl": "https://i.discogs.com/mnfCSXp_v6armobCuhZH7E5Y7feIgzjPb8WMEbMslLU/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTM3/Ni0xNDUzMDMwMjcx/LTI2NTguanBlZw.jpeg"
+  },
+  {
+   "artist": "SWV",
+   "title": "It's About Time",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Weak e Right Here: il trio di New York tra chiesa e strada.",
+   "startHere": false,
+   "id": "swv-it-s-about-time",
+   "artworkUrl": "https://i.discogs.com/KBRaxUE4mIealbjXnCc0dIiGY8vMxMPFIlaI2dNonyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mzky/Ni0xMzkwMTY3OTAx/LTIwMTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Faith Evans",
+   "title": "Faith",
+   "year": 1995,
+   "country": "us",
+   "blurb": "La first lady della Bad Boy: hip hop soul vellutato.",
+   "startHere": false,
+   "id": "faith-evans-faith",
+   "artworkUrl": "https://i.discogs.com/pXb0uVC6PCIaenCP9lI8CJNGHeA93lk9gY02joOkmNE/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjM4/NzgtMTUyNDY3MzQz/MS02NDAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ginuwine",
+   "title": "Ginuwine... the Bachelor",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Pony: Timbaland sperimenta sul corpo del loverman.",
+   "startHere": false,
+   "id": "ginuwine-ginuwine-the-bachelor",
+   "artworkUrl": "https://i.discogs.com/qUCKs1jOVQABbCJCMC3409qEcKl7yeLbD6zdhzXTJtI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDI4/NTk3LTE1MDg1MzAz/OTAtMjM2NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Usher",
+   "title": "My Way",
+   "year": 1997,
+   "country": "us",
+   "blurb": "You Make Me Wanna...: nasce la superstar R&B del decennio successivo.",
+   "startHere": false,
+   "id": "usher-my-way",
+   "artworkUrl": "https://i.discogs.com/a0HMFU0vx2Nq4HvO4r_sm2HxCYeT6-PUj70b84psY4A/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjIw/MTYzLTE2ODEwMDAy/NjktMTI5OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Monica",
+   "title": "The Boy Is Mine",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Voce precoce e scrittura solida: l'altra metà del duetto epocale.",
+   "startHere": false,
+   "id": "monica-the-boy-is-mine",
+   "artworkUrl": "https://i.discogs.com/n2k0cCN23HXSaJJyqEfm89TOdhptZdJC0mAGTF6tssw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzYw/OTYtMTQ3MjQyODI3/NS0zNjYyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mariah Carey",
+   "title": "Butterfly",
+   "year": 1997,
+   "country": "us",
+   "blurb": "La svolta hip hop di Mariah: melisma e beat, modello per vent'anni.",
+   "startHere": false,
+   "id": "mariah-carey-butterfly",
+   "artworkUrl": "https://i.discogs.com/MW1JhWfEL04cvVlaXOyzfBQZGTKdc6sXIJNp1Z2aUM0/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTU1/MDI2LTE2ODM0MTAy/MzEtMTgzOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Whitney Houston",
+   "title": "My Love Is Your Love",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Whitney incontra Wyclef e Darkchild: il suo album più street.",
+   "startHere": false,
+   "id": "whitney-houston-my-love-is-your-love",
+   "artworkUrl": "https://i.discogs.com/7v8OhIo2MeK_k8MMxdOLzrgFAw7SQW8404O0vGEHR7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjE1/MTAtMTI1NTgwOTY3/MC5qcGVn.jpeg"
+  }
+ ]
+}

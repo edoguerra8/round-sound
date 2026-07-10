@@ -1,308 +1,224 @@
 {
-  "id": "indie-pop-twee",
-  "title": "Indie Pop & Twee",
-  "family": "pop",
-  "palette": {
-    "bg": "#eafaf1",
-    "accent": "#27ae60",
-    "fg": "#1a1a1a"
+ "id": "indie-pop-twee",
+ "title": "Indie Pop & Twee",
+ "family": "pop",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Indie Pop & Twee: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Belle and Sebastian",
+   "title": "If You're Feeling Sinister",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Letteratura, timidezza e melodie perfette: il vangelo dell'indie pop.",
+   "startHere": true,
+   "id": "belle-and-sebastian-if-you-re-feeling-sinister",
+   "artworkUrl": "https://i.discogs.com/ExlQmI2votn0vz8b0BEbHiLPZlSVZRVGCTVkwe1eb3o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODg5/NS0xMjk1NDM0NTM2/LmpwZWc.jpeg"
   },
-  "intro": "Indie Pop & Twee: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Belle and Sebastian",
-      "title": "If You're Feeling Sinister",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Letteratura, timidezza e melodie perfette: il vangelo dell'indie pop.",
-      "startHere": true,
-      "id": "belle-and-sebastian-if-you-re-feeling-sinister",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ExlQmI2votn0vz8b0BEbHiLPZlSVZRVGCTVkwe1eb3o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODg5/NS0xMjk1NDM0NTM2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Magnetic Fields",
-      "title": "69 Love Songs",
-      "year": 1999,
-      "country": "us",
-      "blurb": "Tre dischi sull'amore come esercizio formale: Merritt songwriter totale.",
-      "startHere": true,
-      "id": "the-magnetic-fields-69-love-songs",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/niy7SzXFrKUUuV8WkkaI6jWegfOAePglIYYHMhCw_SA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTMy/NDQtMTY3NDUzNTgx/NC05MzYxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Orange Juice",
-      "title": "You Can't Hide Your Love Forever",
-      "year": 1982,
-      "country": "gb",
-      "blurb": "Postcard Records: chitarre jangle e ironia che fondano l'indie pop.",
-      "startHere": true,
-      "id": "orange-juice-you-can-t-hide-your-love-forever",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/TH_v6qiuriqUmEZnkp_a54XivVxg4aDyDGK4kmsSTII/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzIx/MS0xNDM1MDc4MDMz/LTc3MDUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Aztec Camera",
-      "title": "High Land, Hard Rain",
-      "year": 1983,
-      "country": "gb",
-      "blurb": "Roddy Frame a 19 anni: jangle pop di scrittura precocissima.",
-      "startHere": true,
-      "id": "aztec-camera-high-land-hard-rain",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Iul506pUF4orCCBdaEBw0xVkwGG7Ag6WmO7LWl7hXj8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MDg0/NDQtMTM3NjE2NTc4/NC0xMTA4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Go-Betweens",
-      "title": "16 Lovers Lane",
-      "year": 1988,
-      "country": "au",
-      "blurb": "Due songwriter al massimo: il pop letterario australiano per eccellenza.",
-      "startHere": true,
-      "id": "the-go-betweens-16-lovers-lane",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/JNbF4dUKFcO5UxgYrKUPo2QqvshhK2UvBfA3epctzWc/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzY0/MjUtMTQzMzQ0MDUx/MC01MDE3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Beat Happening",
-      "title": "Beat Happening",
-      "year": 1985,
-      "country": "us",
-      "blurb": "Calvin Johnson e il DIY come etica: il twee nasce a Olympia.",
-      "startHere": false,
-      "id": "beat-happening-beat-happening",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/hUiCCly2yRRQBSh8yxaQMsbTQ9G5hDmnJY3SaIwaHqo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzM0/OC0xNDU4Mjk0OTEw/LTY5OTIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Felt",
-      "title": "Forever Breathes the Lonely Word",
-      "year": 1986,
-      "country": "gb",
-      "blurb": "Organo, chitarra e Lawrence: dieci anni di culto in mezz'ora.",
-      "startHere": false,
-      "id": "felt-forever-breathes-the-lonely-word",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/q6BGgn_XBemDjJSJeIev_1ZfeW_WKFW1gS-ccacoRQM/rs:fit/g:sm/q:90/h:511/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTQx/ODUtMTE4NDMzMTI5/MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Belle and Sebastian",
-      "title": "Tigermilk",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Il debutto stampato in mille copie: già tutto a fuoco.",
-      "startHere": false,
-      "id": "belle-and-sebastian-tigermilk",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/LFmSuoTCKSfrcY1WIgAj__SzUtOdQ7iUUYZo2bALSGg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTI2/ODMtMTM1NTc2NDMz/NS02MDQzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Field Mice",
-      "title": "Snowball",
-      "year": 1989,
-      "country": "gb",
-      "blurb": "Sarah Records al cuore: fragilità elettrica e melodie sussurrate.",
-      "startHere": false,
-      "id": "the-field-mice-snowball",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/D7xvdjRgYJxvEGq22oiXJtZdcSWEpb9ajj8-sZ2TMFo/rs:fit/g:sm/q:90/h:300/w:285/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY1/NTYtMTUwODg1NDEy/Ni01NzI4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Vaselines",
-      "title": "The Way of the Vaselines",
-      "year": 1992,
-      "country": "gb",
-      "blurb": "L'antologia del duo amato da Cobain: candore e sporcizia insieme.",
-      "startHere": false,
-      "id": "the-vaselines-the-way-of-the-vaselines",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/QUASThq-wWEri2z8JqFAK9FTURH05kNwz3hGeb6cSSU/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzE3/NDktMTE5NDY0Mzgy/MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Camera Obscura",
-      "title": "Let's Get Out of This Country",
-      "year": 2006,
-      "country": "gb",
-      "blurb": "Il twee di Glasgow adulto: cuori infranti e archi Motown.",
-      "startHere": false,
-      "id": "camera-obscura-let-s-get-out-of-this-country",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/JY4TF3V-P3yUr8CrSJcFIiG-c4sO3tTkfsuLtTsN-b8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjY0/OTQtMTMxNDY0MTY5/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Television Personalities",
-      "title": "And Don't the Kids Just Love It",
-      "year": 1981,
-      "country": "gb",
-      "blurb": "Dan Treacy tra pop art e cameretta: il prototipo del DIY inglese.",
-      "startHere": false,
-      "id": "television-personalities-and-don-t-the-kids-just-love-it",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/xR7qjW5ktNqjDwDCTjCC_30bRl7zgjZBeN_QspAmnMo/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNzMx/OC0xMzM0NDIzMTc4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Pastels",
-      "title": "Sittin' Pretty",
-      "year": 1989,
-      "country": "gb",
-      "blurb": "Glasgow scombinata e adorabile: influenza superiore alle vendite.",
-      "startHere": false,
-      "id": "the-pastels-sittin-pretty",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/J4fAOk8rdmtQu4lGEiILYimfT3uvoFHXh-nCjB0NuzE/rs:fit/g:sm/q:90/h:340/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTQw/My0xMzExNTg2ODM2/LmdpZg.jpeg"
-    },
-    {
-      "artist": "Heavenly",
-      "title": "The Decline and Fall of Heavenly",
-      "year": 1994,
-      "country": "gb",
-      "blurb": "Amelia Fletcher e il twee militante di Sarah Records.",
-      "startHere": false,
-      "id": "heavenly-the-decline-and-fall-of-heavenly",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Dcu56QG3LJtCJPwLaW9mf2pFCKSWoTVYETOrRXcAjuM/rs:fit/g:sm/q:90/h:321/w:330/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjAz/MC0xMTYwNDIxMDE4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Talulah Gosh",
-      "title": "Backwash",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "L'antologia della band più twee di sempre: rumore e caramelle.",
-      "startHere": false,
-      "id": "talulah-gosh-backwash",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/wfrRsTkihHGLOiYqX3qIKz85ylri3KO0PGyyimWemvw/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMTg0/NS0xMTU1ODgwODA4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Various Artists",
-      "title": "C86",
-      "year": 1986,
-      "country": "gb",
-      "blurb": "La cassetta NME che dà nome a una scena intera: antologia fondativa.",
-      "startHere": false,
-      "id": "various-artists-c86",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/48/1f/d2/481fd221-e802-959a-34d0-f8ad6782bb1f/888831645559.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/c86-compact-edition/1653388313"
-    },
-    {
-      "artist": "Saint Etienne",
-      "title": "Foxbase Alpha",
-      "year": 1991,
-      "country": "gb",
-      "blurb": "Indie pop che sogna la club culture: Londra come collage.",
-      "startHere": false,
-      "id": "saint-etienne-foxbase-alpha",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/xvX7H1I1hYJ6GF9WLumOaybno-_FriNiupyoagMSQsA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODct/MTU4OTQ2NDc4My03/OTk2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jens Lekman",
-      "title": "Night Falls Over Kortedala",
-      "year": 2007,
-      "country": "se",
-      "blurb": "Campioni orchestrali e umorismo malinconico: il romantico di Göteborg.",
-      "startHere": false,
-      "id": "jens-lekman-night-falls-over-kortedala",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/6z6vwY5Z_OnWizh-9u5vxOdOlxjmfYJE_YUaC-m4sqI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDMy/MzQtMTE5MjIyNzI1/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Los Campesinos!",
-      "title": "Hold on Now, Youngster...",
-      "year": 2008,
-      "country": "gb",
-      "blurb": "Twee isterico e chiassoso: l'ultima grande band da fanzine.",
-      "startHere": false,
-      "id": "los-campesinos-hold-on-now-youngster",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Y0oQgulPEhv9uyc9tsGnEgy4vKJPYDOe8X0sjx4m2nY/rs:fit/g:sm/q:90/h:588/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjUy/NjgtMTQ5NDM0NjA1/MS05NzM3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Belle and Sebastian",
-      "title": "The Boy with the Arab Strap",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Il terzo capitolo del periodo d'oro: coralità e passo felpato.",
-      "startHere": false,
-      "id": "belle-and-sebastian-the-boy-with-the-arab-strap",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/41os57jiUiQZhYO3a28nRaWghShe9KqrkwtTExonGIM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMjk3/Ni0xNTQwNzMwNDY3/LTQ2NTMuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Magnetic Fields",
-      "title": "Holiday",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Synth-bubblegum in miniatura: Merritt prima dell'opera magna.",
-      "startHere": false,
-      "id": "the-magnetic-fields-holiday",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/2NUVb7RegiQXAN7Sa_5escVczYSwyq-X44lhzHpSsRk/rs:fit/g:sm/q:90/h:387/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTcz/MTYtMTMyMDA4NDEz/Ny5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "The Magnetic Fields",
+   "title": "69 Love Songs",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Tre dischi sull'amore come esercizio formale: Merritt songwriter totale.",
+   "startHere": true,
+   "id": "the-magnetic-fields-69-love-songs",
+   "artworkUrl": "https://i.discogs.com/niy7SzXFrKUUuV8WkkaI6jWegfOAePglIYYHMhCw_SA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTMy/NDQtMTY3NDUzNTgx/NC05MzYxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Orange Juice",
+   "title": "You Can't Hide Your Love Forever",
+   "year": 1982,
+   "country": "gb",
+   "blurb": "Postcard Records: chitarre jangle e ironia che fondano l'indie pop.",
+   "startHere": true,
+   "id": "orange-juice-you-can-t-hide-your-love-forever",
+   "artworkUrl": "https://i.discogs.com/TH_v6qiuriqUmEZnkp_a54XivVxg4aDyDGK4kmsSTII/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzIx/MS0xNDM1MDc4MDMz/LTc3MDUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Aztec Camera",
+   "title": "High Land, Hard Rain",
+   "year": 1983,
+   "country": "gb",
+   "blurb": "Roddy Frame a 19 anni: jangle pop di scrittura precocissima.",
+   "startHere": true,
+   "id": "aztec-camera-high-land-hard-rain",
+   "artworkUrl": "https://i.discogs.com/Iul506pUF4orCCBdaEBw0xVkwGG7Ag6WmO7LWl7hXj8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MDg0/NDQtMTM3NjE2NTc4/NC0xMTA4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Go-Betweens",
+   "title": "16 Lovers Lane",
+   "year": 1988,
+   "country": "au",
+   "blurb": "Due songwriter al massimo: il pop letterario australiano per eccellenza.",
+   "startHere": true,
+   "id": "the-go-betweens-16-lovers-lane",
+   "artworkUrl": "https://i.discogs.com/JNbF4dUKFcO5UxgYrKUPo2QqvshhK2UvBfA3epctzWc/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzY0/MjUtMTQzMzQ0MDUx/MC01MDE3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Beat Happening",
+   "title": "Beat Happening",
+   "year": 1985,
+   "country": "us",
+   "blurb": "Calvin Johnson e il DIY come etica: il twee nasce a Olympia.",
+   "startHere": false,
+   "id": "beat-happening-beat-happening",
+   "artworkUrl": "https://i.discogs.com/hUiCCly2yRRQBSh8yxaQMsbTQ9G5hDmnJY3SaIwaHqo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzM0/OC0xNDU4Mjk0OTEw/LTY5OTIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Felt",
+   "title": "Forever Breathes the Lonely Word",
+   "year": 1986,
+   "country": "gb",
+   "blurb": "Organo, chitarra e Lawrence: dieci anni di culto in mezz'ora.",
+   "startHere": false,
+   "id": "felt-forever-breathes-the-lonely-word",
+   "artworkUrl": "https://i.discogs.com/q6BGgn_XBemDjJSJeIev_1ZfeW_WKFW1gS-ccacoRQM/rs:fit/g:sm/q:90/h:511/w:515/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTQx/ODUtMTE4NDMzMTI5/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Belle and Sebastian",
+   "title": "Tigermilk",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Il debutto stampato in mille copie: già tutto a fuoco.",
+   "startHere": false,
+   "id": "belle-and-sebastian-tigermilk",
+   "artworkUrl": "https://i.discogs.com/LFmSuoTCKSfrcY1WIgAj__SzUtOdQ7iUUYZo2bALSGg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTI2/ODMtMTM1NTc2NDMz/NS02MDQzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Field Mice",
+   "title": "Snowball",
+   "year": 1989,
+   "country": "gb",
+   "blurb": "Sarah Records al cuore: fragilità elettrica e melodie sussurrate.",
+   "startHere": false,
+   "id": "the-field-mice-snowball",
+   "artworkUrl": "https://i.discogs.com/D7xvdjRgYJxvEGq22oiXJtZdcSWEpb9ajj8-sZ2TMFo/rs:fit/g:sm/q:90/h:300/w:285/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY1/NTYtMTUwODg1NDEy/Ni01NzI4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Vaselines",
+   "title": "The Way of the Vaselines",
+   "year": 1992,
+   "country": "gb",
+   "blurb": "L'antologia del duo amato da Cobain: candore e sporcizia insieme.",
+   "startHere": false,
+   "id": "the-vaselines-the-way-of-the-vaselines",
+   "artworkUrl": "https://i.discogs.com/QUASThq-wWEri2z8JqFAK9FTURH05kNwz3hGeb6cSSU/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzE3/NDktMTE5NDY0Mzgy/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Camera Obscura",
+   "title": "Let's Get Out of This Country",
+   "year": 2006,
+   "country": "gb",
+   "blurb": "Il twee di Glasgow adulto: cuori infranti e archi Motown.",
+   "startHere": false,
+   "id": "camera-obscura-let-s-get-out-of-this-country",
+   "artworkUrl": "https://i.discogs.com/JY4TF3V-P3yUr8CrSJcFIiG-c4sO3tTkfsuLtTsN-b8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjY0/OTQtMTMxNDY0MTY5/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Television Personalities",
+   "title": "And Don't the Kids Just Love It",
+   "year": 1981,
+   "country": "gb",
+   "blurb": "Dan Treacy tra pop art e cameretta: il prototipo del DIY inglese.",
+   "startHere": false,
+   "id": "television-personalities-and-don-t-the-kids-just-love-it",
+   "artworkUrl": "https://i.discogs.com/xR7qjW5ktNqjDwDCTjCC_30bRl7zgjZBeN_QspAmnMo/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNzMx/OC0xMzM0NDIzMTc4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Pastels",
+   "title": "Sittin' Pretty",
+   "year": 1989,
+   "country": "gb",
+   "blurb": "Glasgow scombinata e adorabile: influenza superiore alle vendite.",
+   "startHere": false,
+   "id": "the-pastels-sittin-pretty",
+   "artworkUrl": "https://i.discogs.com/J4fAOk8rdmtQu4lGEiILYimfT3uvoFHXh-nCjB0NuzE/rs:fit/g:sm/q:90/h:340/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTQw/My0xMzExNTg2ODM2/LmdpZg.jpeg"
+  },
+  {
+   "artist": "Heavenly",
+   "title": "The Decline and Fall of Heavenly",
+   "year": 1994,
+   "country": "gb",
+   "blurb": "Amelia Fletcher e il twee militante di Sarah Records.",
+   "startHere": false,
+   "id": "heavenly-the-decline-and-fall-of-heavenly",
+   "artworkUrl": "https://i.discogs.com/Dcu56QG3LJtCJPwLaW9mf2pFCKSWoTVYETOrRXcAjuM/rs:fit/g:sm/q:90/h:321/w:330/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjAz/MC0xMTYwNDIxMDE4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Talulah Gosh",
+   "title": "Backwash",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "L'antologia della band più twee di sempre: rumore e caramelle.",
+   "startHere": false,
+   "id": "talulah-gosh-backwash",
+   "artworkUrl": "https://i.discogs.com/wfrRsTkihHGLOiYqX3qIKz85ylri3KO0PGyyimWemvw/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMTg0/NS0xMTU1ODgwODA4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Various Artists",
+   "title": "C86",
+   "year": 1986,
+   "country": "gb",
+   "blurb": "La cassetta NME che dà nome a una scena intera: antologia fondativa.",
+   "startHere": false,
+   "id": "various-artists-c86",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/48/1f/d2/481fd221-e802-959a-34d0-f8ad6782bb1f/888831645559.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/c86-compact-edition/1653388313"
+  },
+  {
+   "artist": "Saint Etienne",
+   "title": "Foxbase Alpha",
+   "year": 1991,
+   "country": "gb",
+   "blurb": "Indie pop che sogna la club culture: Londra come collage.",
+   "startHere": false,
+   "id": "saint-etienne-foxbase-alpha",
+   "artworkUrl": "https://i.discogs.com/xvX7H1I1hYJ6GF9WLumOaybno-_FriNiupyoagMSQsA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODct/MTU4OTQ2NDc4My03/OTk2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jens Lekman",
+   "title": "Night Falls Over Kortedala",
+   "year": 2007,
+   "country": "se",
+   "blurb": "Campioni orchestrali e umorismo malinconico: il romantico di Göteborg.",
+   "startHere": false,
+   "id": "jens-lekman-night-falls-over-kortedala",
+   "artworkUrl": "https://i.discogs.com/6z6vwY5Z_OnWizh-9u5vxOdOlxjmfYJE_YUaC-m4sqI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDMy/MzQtMTE5MjIyNzI1/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Los Campesinos!",
+   "title": "Hold on Now, Youngster...",
+   "year": 2008,
+   "country": "gb",
+   "blurb": "Twee isterico e chiassoso: l'ultima grande band da fanzine.",
+   "startHere": false,
+   "id": "los-campesinos-hold-on-now-youngster",
+   "artworkUrl": "https://i.discogs.com/Y0oQgulPEhv9uyc9tsGnEgy4vKJPYDOe8X0sjx4m2nY/rs:fit/g:sm/q:90/h:588/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjUy/NjgtMTQ5NDM0NjA1/MS05NzM3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Belle and Sebastian",
+   "title": "The Boy with the Arab Strap",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Il terzo capitolo del periodo d'oro: coralità e passo felpato.",
+   "startHere": false,
+   "id": "belle-and-sebastian-the-boy-with-the-arab-strap",
+   "artworkUrl": "https://i.discogs.com/41os57jiUiQZhYO3a28nRaWghShe9KqrkwtTExonGIM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMjk3/Ni0xNTQwNzMwNDY3/LTQ2NTMuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Magnetic Fields",
+   "title": "Holiday",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Synth-bubblegum in miniatura: Merritt prima dell'opera magna.",
+   "startHere": false,
+   "id": "the-magnetic-fields-holiday",
+   "artworkUrl": "https://i.discogs.com/2NUVb7RegiQXAN7Sa_5escVczYSwyq-X44lhzHpSsRk/rs:fit/g:sm/q:90/h:387/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTcz/MTYtMTMyMDA4NDEz/Ny5qcGVn.jpeg"
+  }
+ ]
 }

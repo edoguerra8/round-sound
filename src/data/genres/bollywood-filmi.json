@@ -1,333 +1,241 @@
 {
-  "id": "bollywood-filmi",
-  "title": "Bollywood & Filmi",
-  "family": "asia",
-  "palette": {
-    "bg": "#f5eef8",
-    "accent": "#9b59b6",
-    "fg": "#1a1a1a"
+ "id": "bollywood-filmi",
+ "title": "Bollywood & Filmi",
+ "family": "asia",
+ "palette": {
+  "bg": "#f5eef8",
+  "accent": "#9b59b6",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Bollywood & Filmi: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "R.D. Burman",
+   "title": "Sholay (Original Soundtrack)",
+   "year": 1975,
+   "country": "in",
+   "blurb": "Colonna sonora del film più celebre del cinema indiano: 'Mehbooba Mehbooba' e il Burman più funk.",
+   "startHere": true,
+   "id": "r-d-burman-sholay-original-soundtrack",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/d9/7a/abd97a69-3c36-0763-0389-57ae8a8dac81/00044006490120.rgb.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/sholay-original-motion-picture-soundtrack/1443485527"
   },
-  "intro": "Bollywood & Filmi: 23 album essenziali.",
-  "albums": [
-    {
-      "artist": "R.D. Burman",
-      "title": "Sholay (Original Soundtrack)",
-      "year": 1975,
-      "country": "in",
-      "blurb": "Colonna sonora del film più celebre del cinema indiano: 'Mehbooba Mehbooba' e il Burman più funk.",
-      "startHere": true,
-      "id": "r-d-burman-sholay-original-soundtrack",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/d9/7a/abd97a69-3c36-0763-0389-57ae8a8dac81/00044006490120.rgb.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/sholay-original-motion-picture-soundtrack/1443485527"
-    },
-    {
-      "artist": "R.D. Burman",
-      "title": "Hare Rama Hare Krishna",
-      "year": 1971,
-      "country": "in",
-      "blurb": "'Dum Maro Dum': psichedelia filmi, sitar-funk e la voce di Asha in pieno delirio hippie.",
-      "startHere": true,
-      "id": "r-d-burman-hare-rama-hare-krishna",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/X6c9SJI3LVUZBrChVFVnWja2hE-t8BprrrgwmkhZGXE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjI2/NzEtMTUwNTc0MjYw/Ni03MzMxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "A.R. Rahman",
-      "title": "Roja",
-      "year": 1992,
-      "country": "in",
-      "blurb": "L'esordio folgorante che rivoluzionò il filmi con sintetizzatori e melodie tamil: nasce l'era Rahman.",
-      "startHere": true,
-      "id": "a-r-rahman-roja",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/-JcrW0_G29-L6V8gXxjgjOIwAXciPjgICQBX1LYPhAA/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTE0/NDY2LTE1MDY0NjE4/ODYtMzk0Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "A.R. Rahman",
-      "title": "Dil Se",
-      "year": 1998,
-      "country": "in",
-      "blurb": "'Chaiyya Chaiyya' danzata su un treno in corsa: il picco lirico e ritmico di Rahman.",
-      "startHere": true,
-      "id": "a-r-rahman-dil-se",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/79iuo7r3Eogo1B28WUyAoGpv4nUIRB9EffZE5Paf1fo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjkx/NzYtMTI2NjAyNDk3/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "S.D. Burman",
-      "title": "Guide",
-      "year": 1965,
-      "country": "in",
-      "blurb": "Il padre di R.D. firma una delle colonne sonore più raffinate dell'età d'oro: 'Aaj Phir Jeene Ki Tamanna'.",
-      "startHere": false,
-      "id": "s-d-burman-guide",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/EDiRtxqCX3APiiQ8mqtekR6dESUsVERGp8U92PIt7Sw/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MzY0/MTQtMTU1MTg3MDU1/OC0zOTcyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Shankar-Jaikishan",
-      "title": "Awaara",
-      "year": 1951,
-      "country": "in",
-      "blurb": "La colonna sonora che rese Raj Kapoor una star fino a Mosca: 'Awaara Hoon' inno di un'epoca.",
-      "startHere": false,
-      "id": "shankar-jaikishan-awaara",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/VxIlfKhIT12L_wky3nLeFw-2vQpQB0t4JFH2fT53qT8/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODYz/OTgtMTQ5MDc1MTY5/My00MTk2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Naushad",
-      "title": "Mughal-e-Azam",
-      "year": 1960,
-      "country": "in",
-      "blurb": "Kolossal classico con Lata: 'Pyar Kiya To Darna Kya' cantata negli specchi del palazzo mughal.",
-      "startHere": false,
-      "id": "naushad-mughal-e-azam",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/eadXtJ__aTYtRDVoas7BsVB9jsreSOgIxfsNfHUqRpg/rs:fit/g:sm/q:90/h:275/w:275/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDEx/NjktMTM0NDk1NTg1/Ny0xOTUzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lata Mangeshkar",
-      "title": "Meera",
-      "year": 1979,
-      "country": "in",
-      "blurb": "La voce dell'India canta i bhajan di Meera su musiche di Ravi Shankar: devozione allo stato puro.",
-      "startHere": false,
-      "id": "lata-mangeshkar-meera",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/QO4HPJs_Tw6c-Xk6iMmKUWuC7oIDl83UGxHPSD7cscU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Nzcw/NzAtMTMzNTk1OTkw/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "R.D. Burman",
-      "title": "Yaadon Ki Baaraat",
-      "year": 1973,
-      "country": "in",
-      "blurb": "Il Burman più rock'n'roll: basso pulsante, cori e la ritmica che definì il masala anni '70.",
-      "startHere": false,
-      "id": "r-d-burman-yaadon-ki-baaraat",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ZV4oQrSQchJkCScsytwLd-x0KXXVEjHxitGYtvhyfwI/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjU3/NDktMTYxNjkzNjUx/Ny01MjYxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kalyanji-Anandji",
-      "title": "Don",
-      "year": 1978,
-      "country": "in",
-      "blurb": "'Khaike Paan Banaraswala' e disco-funk indiano: la colonna sonora cult riscoperta dai crate diggers.",
-      "startHere": false,
-      "id": "kalyanji-anandji-don",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/k5Pk9EI7cHxYTnPfdQBKsrEXMIyb1YvhFBRLRg1GPX8/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjY0/ODItMTMwMDAxNjU4/MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bappi Lahiri",
-      "title": "Disco Dancer",
-      "year": 1982,
-      "country": "in",
-      "blurb": "'I Am a Disco Dancer': il re della disco indiana, gigantesco fino in URSS e Cina.",
-      "startHere": false,
-      "id": "bappi-lahiri-disco-dancer",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/zziJPy6QAtnYExFtgJ9oZm103FACkxnNOh2Jfj5pkNM/rs:fit/g:sm/q:90/h:500/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzM0/MTkwLTE1MTQ0MzMx/ODktNDQzNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "A.R. Rahman",
-      "title": "Bombay",
-      "year": 1995,
-      "country": "in",
-      "blurb": "Il tema strumentale di 'Bombay' commuove ancora: Rahman tra tenerezza e tragedia comunitaria.",
-      "startHere": false,
-      "id": "a-r-rahman-bombay",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/McPoEK9pJPsJmJva5p42gy3YsAs7cpP26c8qi_Vm5gg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjMz/MDA5LTE3NTMzOTIx/NzYtNTgzOS5qcGVn.jpeg"
-    },
-    {
-      "artist": "R.D. Burman",
-      "title": "Caravan",
-      "year": 1971,
-      "country": "in",
-      "blurb": "'Piya Tu Ab To Aaja': cabaret-funk con la voce ansimante di Asha Bhosle, capolavoro camp.",
-      "startHere": false,
-      "id": "r-d-burman-caravan",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/xwBLoA8rRBsLpmwtJbylSDPv7SEMoaSzIQFeVjayHvA/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTMz/MDk4LTE2MzY2MjEw/MTYtNjI1MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Madan Mohan",
-      "title": "Heer Raanjha",
-      "year": 1970,
-      "country": "in",
-      "blurb": "Il maestro della ghazal filmi: intero film in versi, melodie raffinatissime per Lata.",
-      "startHere": false,
-      "id": "madan-mohan-heer-raanjha",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/2mWkYVleZdG7RtAyrs7Lf_uuhtGRp4GgvcqmKIoOMtw/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzQ3/OTUtMTQ5MDQ4NzA3/Mi04NjY5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Laxmikant-Pyarelal",
-      "title": "Bobby",
-      "year": 1973,
-      "country": "in",
-      "blurb": "Il teen-romance che lanciò Rishi Kapoor: 'Main Shayar To Nahin' e pop giovanile anni '70.",
-      "startHere": false,
-      "id": "laxmikant-pyarelal-bobby",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/dU0NawrXSQRXogx2Pzal3lj-DEWVUUJRLQpT3wdd4pw/rs:fit/g:sm/q:90/h:320/w:319/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjI0/NzctMTMxODgzOTk2/NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "O.P. Nayyar",
-      "title": "Kashmir Ki Kali",
-      "year": 1964,
-      "country": "in",
-      "blurb": "Il ritmo di calesse tipico di Nayyar: 'Isharon Isharon Mein', leggerezza orchestrale in Kashmir.",
-      "startHere": false,
-      "id": "o-p-nayyar-kashmir-ki-kali",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/QtG3uiYCZfPMZsO9alREpJItLm2szb3W7GnborPt03M/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MDM0/MzItMTQyNjk1ODY0/OC04MDAzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Ilaiyaraaja",
-      "title": "Nayakan",
-      "year": 1987,
-      "country": "in",
-      "blurb": "Il gigante tamil precursore di Rahman: fusione di orchestra occidentale e melodie carnatiche.",
-      "startHere": false,
-      "id": "ilaiyaraaja-nayakan",
-      "grid": {
-        "col": 2,
-        "row": 4
-      }
-    },
-    {
-      "artist": "A.R. Rahman",
-      "title": "Taal",
-      "year": 1999,
-      "country": "in",
-      "blurb": "'Taal Se Taal Mila': Rahman fonde classica indiana e pop globale sul finire del millennio.",
-      "startHere": false,
-      "id": "a-r-rahman-taal",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/bcMzxYWsFdVr0NT31zTVQrIZ9vdAILNvEZq4gHvCxiY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDA5/MDgtMTYzNDg0NTU0/Ni0zMzg0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "AA.VV.",
-      "title": "The Rough Guide to Bollywood",
-      "year": 2002,
-      "country": "in",
-      "blurb": "Ottima porta d'ingresso: filmi funk, disco e melodie dagli anni '50 ai 2000 in un solo disco.",
-      "startHere": false,
-      "id": "aa-vv-the-rough-guide-to-bollywood",
-      "grid": {
-        "col": 4,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Mohammed Rafi",
-      "title": "The Best of Mohammed Rafi",
-      "year": 1988,
-      "country": "in",
-      "blurb": "La voce maschile più amata del playback: raccolta dei suoi grandi successi filmi.",
-      "startHere": false,
-      "id": "mohammed-rafi-the-best-of-mohammed-rafi",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Xdo-E8S6z3DJxKQ1HpSL-fdrOtuPxjNL8CCX_ygL5rs/rs:fit/g:sm/q:90/h:619/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODk5/NTY5LTE1ODM2OTg1/MjYtNzgwMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jaidev",
-      "title": "Reshma Aur Shera",
-      "year": 1971,
-      "country": "in",
-      "blurb": "Musica desertica del Rajasthan reinventata per il cinema: raffinatezza folk poco nota ma preziosa.",
-      "startHere": false,
-      "id": "jaidev-reshma-aur-shera",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/qm-YqobOzjkOE5M2zxCsQjnRNlV1n9NalRmiTBmFv78/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDIw/NzktMTQ3MzY5Njkx/MC0xNzYwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Vishal Bhardwaj",
-      "title": "Maachis",
-      "year": 1996,
-      "country": "in",
-      "blurb": "L'esordio del regista-compositore: 'Chhod Aaye Hum' malinconia post-Rahman di grande finezza.",
-      "startHere": false,
-      "id": "vishal-bhardwaj-maachis",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/GHHSHHW0kMQTkYCw-_Ek_vTcvdsb7fppJ-HhA4Znf8s/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTc4/NTM4LTE3MjQ2NzYx/MjctNjMyNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "AA.VV.",
-      "title": "Bombay the Hard Way: Guns, Cars and Sitars",
-      "year": 1998,
-      "country": "in",
-      "blurb": "Rielaborazione dub-funk di temi filmi anni '70 di Burman & co.: il cult dei collezionisti.",
-      "startHere": false,
-      "id": "aa-vv-bombay-the-hard-way-guns-cars-and-sitars",
-      "grid": {
-        "col": 3,
-        "row": 5
-      }
-    }
-  ]
+  {
+   "artist": "R.D. Burman",
+   "title": "Hare Rama Hare Krishna",
+   "year": 1971,
+   "country": "in",
+   "blurb": "'Dum Maro Dum': psichedelia filmi, sitar-funk e la voce di Asha in pieno delirio hippie.",
+   "startHere": true,
+   "id": "r-d-burman-hare-rama-hare-krishna",
+   "artworkUrl": "https://i.discogs.com/X6c9SJI3LVUZBrChVFVnWja2hE-t8BprrrgwmkhZGXE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjI2/NzEtMTUwNTc0MjYw/Ni03MzMxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "A.R. Rahman",
+   "title": "Roja",
+   "year": 1992,
+   "country": "in",
+   "blurb": "L'esordio folgorante che rivoluzionò il filmi con sintetizzatori e melodie tamil: nasce l'era Rahman.",
+   "startHere": true,
+   "id": "a-r-rahman-roja",
+   "artworkUrl": "https://i.discogs.com/-JcrW0_G29-L6V8gXxjgjOIwAXciPjgICQBX1LYPhAA/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTE0/NDY2LTE1MDY0NjE4/ODYtMzk0Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "A.R. Rahman",
+   "title": "Dil Se",
+   "year": 1998,
+   "country": "in",
+   "blurb": "'Chaiyya Chaiyya' danzata su un treno in corsa: il picco lirico e ritmico di Rahman.",
+   "startHere": true,
+   "id": "a-r-rahman-dil-se",
+   "artworkUrl": "https://i.discogs.com/79iuo7r3Eogo1B28WUyAoGpv4nUIRB9EffZE5Paf1fo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjkx/NzYtMTI2NjAyNDk3/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "S.D. Burman",
+   "title": "Guide",
+   "year": 1965,
+   "country": "in",
+   "blurb": "Il padre di R.D. firma una delle colonne sonore più raffinate dell'età d'oro: 'Aaj Phir Jeene Ki Tamanna'.",
+   "startHere": false,
+   "id": "s-d-burman-guide",
+   "artworkUrl": "https://i.discogs.com/EDiRtxqCX3APiiQ8mqtekR6dESUsVERGp8U92PIt7Sw/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MzY0/MTQtMTU1MTg3MDU1/OC0zOTcyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shankar-Jaikishan",
+   "title": "Awaara",
+   "year": 1951,
+   "country": "in",
+   "blurb": "La colonna sonora che rese Raj Kapoor una star fino a Mosca: 'Awaara Hoon' inno di un'epoca.",
+   "startHere": false,
+   "id": "shankar-jaikishan-awaara",
+   "artworkUrl": "https://i.discogs.com/VxIlfKhIT12L_wky3nLeFw-2vQpQB0t4JFH2fT53qT8/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODYz/OTgtMTQ5MDc1MTY5/My00MTk2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Naushad",
+   "title": "Mughal-e-Azam",
+   "year": 1960,
+   "country": "in",
+   "blurb": "Kolossal classico con Lata: 'Pyar Kiya To Darna Kya' cantata negli specchi del palazzo mughal.",
+   "startHere": false,
+   "id": "naushad-mughal-e-azam",
+   "artworkUrl": "https://i.discogs.com/eadXtJ__aTYtRDVoas7BsVB9jsreSOgIxfsNfHUqRpg/rs:fit/g:sm/q:90/h:275/w:275/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDEx/NjktMTM0NDk1NTg1/Ny0xOTUzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Lata Mangeshkar",
+   "title": "Meera",
+   "year": 1979,
+   "country": "in",
+   "blurb": "La voce dell'India canta i bhajan di Meera su musiche di Ravi Shankar: devozione allo stato puro.",
+   "startHere": false,
+   "id": "lata-mangeshkar-meera",
+   "artworkUrl": "https://i.discogs.com/QO4HPJs_Tw6c-Xk6iMmKUWuC7oIDl83UGxHPSD7cscU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Nzcw/NzAtMTMzNTk1OTkw/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "R.D. Burman",
+   "title": "Yaadon Ki Baaraat",
+   "year": 1973,
+   "country": "in",
+   "blurb": "Il Burman più rock'n'roll: basso pulsante, cori e la ritmica che definì il masala anni '70.",
+   "startHere": false,
+   "id": "r-d-burman-yaadon-ki-baaraat",
+   "artworkUrl": "https://i.discogs.com/ZV4oQrSQchJkCScsytwLd-x0KXXVEjHxitGYtvhyfwI/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjU3/NDktMTYxNjkzNjUx/Ny01MjYxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kalyanji-Anandji",
+   "title": "Don",
+   "year": 1978,
+   "country": "in",
+   "blurb": "'Khaike Paan Banaraswala' e disco-funk indiano: la colonna sonora cult riscoperta dai crate diggers.",
+   "startHere": false,
+   "id": "kalyanji-anandji-don",
+   "artworkUrl": "https://i.discogs.com/k5Pk9EI7cHxYTnPfdQBKsrEXMIyb1YvhFBRLRg1GPX8/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjY0/ODItMTMwMDAxNjU4/MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bappi Lahiri",
+   "title": "Disco Dancer",
+   "year": 1982,
+   "country": "in",
+   "blurb": "'I Am a Disco Dancer': il re della disco indiana, gigantesco fino in URSS e Cina.",
+   "startHere": false,
+   "id": "bappi-lahiri-disco-dancer",
+   "artworkUrl": "https://i.discogs.com/zziJPy6QAtnYExFtgJ9oZm103FACkxnNOh2Jfj5pkNM/rs:fit/g:sm/q:90/h:500/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzM0/MTkwLTE1MTQ0MzMx/ODktNDQzNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "A.R. Rahman",
+   "title": "Bombay",
+   "year": 1995,
+   "country": "in",
+   "blurb": "Il tema strumentale di 'Bombay' commuove ancora: Rahman tra tenerezza e tragedia comunitaria.",
+   "startHere": false,
+   "id": "a-r-rahman-bombay",
+   "artworkUrl": "https://i.discogs.com/McPoEK9pJPsJmJva5p42gy3YsAs7cpP26c8qi_Vm5gg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjMz/MDA5LTE3NTMzOTIx/NzYtNTgzOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "R.D. Burman",
+   "title": "Caravan",
+   "year": 1971,
+   "country": "in",
+   "blurb": "'Piya Tu Ab To Aaja': cabaret-funk con la voce ansimante di Asha Bhosle, capolavoro camp.",
+   "startHere": false,
+   "id": "r-d-burman-caravan",
+   "artworkUrl": "https://i.discogs.com/xwBLoA8rRBsLpmwtJbylSDPv7SEMoaSzIQFeVjayHvA/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTMz/MDk4LTE2MzY2MjEw/MTYtNjI1MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Madan Mohan",
+   "title": "Heer Raanjha",
+   "year": 1970,
+   "country": "in",
+   "blurb": "Il maestro della ghazal filmi: intero film in versi, melodie raffinatissime per Lata.",
+   "startHere": false,
+   "id": "madan-mohan-heer-raanjha",
+   "artworkUrl": "https://i.discogs.com/2mWkYVleZdG7RtAyrs7Lf_uuhtGRp4GgvcqmKIoOMtw/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzQ3/OTUtMTQ5MDQ4NzA3/Mi04NjY5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Laxmikant-Pyarelal",
+   "title": "Bobby",
+   "year": 1973,
+   "country": "in",
+   "blurb": "Il teen-romance che lanciò Rishi Kapoor: 'Main Shayar To Nahin' e pop giovanile anni '70.",
+   "startHere": false,
+   "id": "laxmikant-pyarelal-bobby",
+   "artworkUrl": "https://i.discogs.com/dU0NawrXSQRXogx2Pzal3lj-DEWVUUJRLQpT3wdd4pw/rs:fit/g:sm/q:90/h:320/w:319/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjI0/NzctMTMxODgzOTk2/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "O.P. Nayyar",
+   "title": "Kashmir Ki Kali",
+   "year": 1964,
+   "country": "in",
+   "blurb": "Il ritmo di calesse tipico di Nayyar: 'Isharon Isharon Mein', leggerezza orchestrale in Kashmir.",
+   "startHere": false,
+   "id": "o-p-nayyar-kashmir-ki-kali",
+   "artworkUrl": "https://i.discogs.com/QtG3uiYCZfPMZsO9alREpJItLm2szb3W7GnborPt03M/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MDM0/MzItMTQyNjk1ODY0/OC04MDAzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ilaiyaraaja",
+   "title": "Nayakan",
+   "year": 1987,
+   "country": "in",
+   "blurb": "Il gigante tamil precursore di Rahman: fusione di orchestra occidentale e melodie carnatiche.",
+   "startHere": false,
+   "id": "ilaiyaraaja-nayakan"
+  },
+  {
+   "artist": "A.R. Rahman",
+   "title": "Taal",
+   "year": 1999,
+   "country": "in",
+   "blurb": "'Taal Se Taal Mila': Rahman fonde classica indiana e pop globale sul finire del millennio.",
+   "startHere": false,
+   "id": "a-r-rahman-taal",
+   "artworkUrl": "https://i.discogs.com/bcMzxYWsFdVr0NT31zTVQrIZ9vdAILNvEZq4gHvCxiY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDA5/MDgtMTYzNDg0NTU0/Ni0zMzg0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "AA.VV.",
+   "title": "The Rough Guide to Bollywood",
+   "year": 2002,
+   "country": "in",
+   "blurb": "Ottima porta d'ingresso: filmi funk, disco e melodie dagli anni '50 ai 2000 in un solo disco.",
+   "startHere": false,
+   "id": "aa-vv-the-rough-guide-to-bollywood"
+  },
+  {
+   "artist": "Mohammed Rafi",
+   "title": "The Best of Mohammed Rafi",
+   "year": 1988,
+   "country": "in",
+   "blurb": "La voce maschile più amata del playback: raccolta dei suoi grandi successi filmi.",
+   "startHere": false,
+   "id": "mohammed-rafi-the-best-of-mohammed-rafi",
+   "artworkUrl": "https://i.discogs.com/Xdo-E8S6z3DJxKQ1HpSL-fdrOtuPxjNL8CCX_ygL5rs/rs:fit/g:sm/q:90/h:619/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODk5/NTY5LTE1ODM2OTg1/MjYtNzgwMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jaidev",
+   "title": "Reshma Aur Shera",
+   "year": 1971,
+   "country": "in",
+   "blurb": "Musica desertica del Rajasthan reinventata per il cinema: raffinatezza folk poco nota ma preziosa.",
+   "startHere": false,
+   "id": "jaidev-reshma-aur-shera",
+   "artworkUrl": "https://i.discogs.com/qm-YqobOzjkOE5M2zxCsQjnRNlV1n9NalRmiTBmFv78/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDIw/NzktMTQ3MzY5Njkx/MC0xNzYwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Vishal Bhardwaj",
+   "title": "Maachis",
+   "year": 1996,
+   "country": "in",
+   "blurb": "L'esordio del regista-compositore: 'Chhod Aaye Hum' malinconia post-Rahman di grande finezza.",
+   "startHere": false,
+   "id": "vishal-bhardwaj-maachis",
+   "artworkUrl": "https://i.discogs.com/GHHSHHW0kMQTkYCw-_Ek_vTcvdsb7fppJ-HhA4Znf8s/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTc4/NTM4LTE3MjQ2NzYx/MjctNjMyNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "AA.VV.",
+   "title": "Bombay the Hard Way: Guns, Cars and Sitars",
+   "year": 1998,
+   "country": "in",
+   "blurb": "Rielaborazione dub-funk di temi filmi anni '70 di Burman & co.: il cult dei collezionisti.",
+   "startHere": false,
+   "id": "aa-vv-bombay-the-hard-way-guns-cars-and-sitars"
+  }
+ ]
 }

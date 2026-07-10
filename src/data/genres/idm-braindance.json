@@ -1,349 +1,293 @@
 {
-  "id": "idm-braindance",
-  "title": "IDM & Braindance",
-  "family": "electronic",
-  "palette": {
-    "bg": "#fef5e7",
-    "accent": "#d68910",
-    "fg": "#1a1a1a"
+ "id": "idm-braindance",
+ "title": "IDM & Braindance",
+ "family": "electronic",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "IDM & Braindance: 24 album essenziali.",
+ "albums": [
+  {
+   "artist": "Aphex Twin",
+   "title": "Selected Ambient Works 85-92",
+   "year": 1992,
+   "country": "gb",
+   "blurb": "Techno da camera adolescente e già perfetta: l'atto di nascita dell'IDM",
+   "startHere": true,
+   "id": "aphex-twin-selected-ambient-works-85-92",
+   "artworkUrl": "https://i.discogs.com/geJx65sOZCLuuzP4OB0D0pRHj9j9OhzCOqon2RXOMEY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4ODcx/NzctMTQ4NzYzMTE0/MS00ODI4LmpwZWc.jpeg"
   },
-  "intro": "IDM & Braindance: 24 album essenziali.",
-  "albums": [
-    {
-      "artist": "Aphex Twin",
-      "title": "Selected Ambient Works 85-92",
-      "year": 1992,
-      "country": "gb",
-      "blurb": "Techno da camera adolescente e già perfetta: l'atto di nascita dell'IDM",
-      "startHere": true,
-      "id": "aphex-twin-selected-ambient-works-85-92",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/geJx65sOZCLuuzP4OB0D0pRHj9j9OhzCOqon2RXOMEY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4ODcx/NzctMTQ4NzYzMTE0/MS00ODI4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Aphex Twin",
-      "title": "Richard D. James Album",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Drill'n'bass e melodie infantili: il volto sorridente e inquietante del genio",
-      "startHere": true,
-      "id": "aphex-twin-richard-d-james-album",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/WHNQ3tFpbMDuhzqVDb3Fn_m9tbScFqj5wtwJSK9FKpA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzk2/NDMtMTM2MDUzNTk0/My00NTczLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Boards of Canada",
-      "title": "Music Has the Right to Children",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Nostalgia in VHS sbiadita: l'album IDM più amato e imitato di sempre",
-      "startHere": true,
-      "id": "boards-of-canada-music-has-the-right-to-children",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/8R1pK_WHrFD56W4XlJAAAQilpQ0pS95Fm8s9F2oC7Fo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDY5/MDgtMTUwMzkzNzYy/Ny0xNzgwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Autechre",
-      "title": "Tri Repetae",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Astrazione industriale e groove alieno: gli Autechre al punto di equilibrio",
-      "startHere": true,
-      "id": "autechre-tri-repetae",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/a-3lnu1cyTqMrGcrJz4P1xalfPFZQ52RyvxaAudPExg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMDQw/OTMtMTc4MjQxMDcx/OC05OTU5LnBuZw.jpeg"
-    },
-    {
-      "artist": "Aphex Twin",
-      "title": "...I Care Because You Do",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Orchestrale e corrosivo insieme: il James più compositore",
-      "startHere": false,
-      "id": "aphex-twin-i-care-because-you-do",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/se7v2qafsacnBaEiUT-3wavh-QNXTSq9KY3jFGfi2Wc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzk2/MDktMTM2MDU0MDY5/My03NDgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Autechre",
-      "title": "Amber",
-      "year": 1994,
-      "country": "gb",
-      "blurb": "Il lato glaciale e melodico del duo: paesaggi in scala di grigi",
-      "startHere": false,
-      "id": "autechre-amber",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/nVUPcaqR2Xd0GATeC006GNcFYVBE5a50KSTb9OiJSWw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMjY3/ODEtMTc2ODE5NDQw/OC0yMjE0LnBuZw.jpeg"
-    },
-    {
-      "artist": "Boards of Canada",
-      "title": "Geogaddi",
-      "year": 2002,
-      "country": "gb",
-      "blurb": "Il gemello occulto di Music Has the Right: matematica e inquietudine",
-      "startHere": false,
-      "id": "boards-of-canada-geogaddi",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/1JLFQKSY7x6AiWdyzANu4D7W-dDgA4W2sBWEZwkQNkg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5ODU4/NDMtMTc0NTAwODQ5/Ni04ODM5LnBuZw.jpeg"
-    },
-    {
-      "artist": "Squarepusher",
-      "title": "Feed Me Weird Things",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Fusion e drill'n'bass: il basso elettrico più veloce di Warp",
-      "startHere": false,
-      "id": "squarepusher-feed-me-weird-things",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/oF3hHHkpuZHRRdcK-JhhJQU9cejOGJSErhwJSnPW2Sg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NC0x/NDUwNzY5MDcwLTMz/NTIucG5n.jpeg"
-    },
-    {
-      "artist": "µ-Ziq",
-      "title": "Lunatic Harness",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Drill'n'bass melodico: Paradinas tra giocattoli e malinconia",
-      "startHere": false,
-      "id": "m-ziq-lunatic-harness",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/_yVTZ975nN7cLxmQGN9lia58q36wqmqDX4xzu4GRwQ0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Nzg4/LTE2MTA2NTMxMTgt/NzAyNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Black Dog",
-      "title": "Bytes",
-      "year": 1993,
-      "country": "gb",
-      "blurb": "La trinità di Artificial Intelligence: techno intelligente da ascolto",
-      "startHere": false,
-      "id": "black-dog-bytes",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/O3pdQXAE6niCBFEuMkWyHbGWSEg56LYSBUbNAMCQPWk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjMt/MTY0ODMwMjk1NC05/ODM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Oval",
-      "title": "94diskont",
-      "year": 1995,
-      "country": "de",
-      "blurb": "CD graffiati come strumento: il glitch trova la sua forma classica",
-      "startHere": false,
-      "id": "oval-94diskont",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/_cYFVb2EN5yXtla_KxwWLNexn6ATzyt3AIfjMJLjwXc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTI5/MTAtMTU1NjIyMjc2/Ny05MDMwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Four Tet",
-      "title": "Rounds",
-      "year": 2003,
-      "country": "gb",
-      "blurb": "Folktronica definitiva: campioni domestici e groove commovente",
-      "startHere": false,
-      "id": "four-tet-rounds",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/k6jBD7AW5kWxLSWgLmJQbXbyBAKFaIQg94k2EHAeQ9U/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjIw/NS0xNDI5MjA0NzYz/LTE0NjUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Aphex Twin",
-      "title": "Drukqs",
-      "year": 2001,
-      "country": "gb",
-      "blurb": "Pianole preparate e breakbeat impazziti: il doppio divisivo, oggi rivalutato",
-      "startHere": false,
-      "id": "aphex-twin-drukqs",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/6ArXDwy84c6iT2m8VTwaKKyuHt3mg16cJU3sGpnH018/rs:fit/g:sm/q:90/h:410/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTY2/LTE2ODU4OTk0NjQt/MjcxMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Aphex Twin",
-      "title": "Syro",
-      "year": 2014,
-      "country": "gb",
-      "blurb": "Il ritorno dopo 13 anni: funk analogico da laboratorio, mestiere assoluto",
-      "startHere": false,
-      "id": "aphex-twin-syro",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/krrjqXwNRS4HpsybldWbCt_PgLovSzip8bKjT1ZFn2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwOTUx/MjgtMTc0NTIwMzgy/MS0xNTYwLnBuZw.jpeg"
-    },
-    {
-      "artist": "Autechre",
-      "title": "Confield",
-      "year": 2001,
-      "country": "gb",
-      "blurb": "Algoritmi al comando: il confine estremo della musica generativa",
-      "startHere": false,
-      "id": "autechre-confield",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Ogl1GSL2w--JVrr1ziYG08mvfwscQ7lejVlCly9t2Jw/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MzQt/MTIwNDU0OTIwNC5q/cGVn.jpeg"
-    },
-    {
-      "artist": "Squarepusher",
-      "title": "Hard Normal Daddy",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Jazz-funk frantumato: Jenkinson al massimo della spavalderia",
-      "startHere": false,
-      "id": "squarepusher-hard-normal-daddy",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Scg5_Ipnc5zL1HGc_M4m4ulPydzSislCFHmt4_A6bDE/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODI5/LTE1MzYwNjgyNTUt/MjQyNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "B12",
-      "title": "Electro-Soma",
-      "year": 1993,
-      "country": "gb",
-      "blurb": "Detroit vista da Londra: eleganza sintetica della prima Warp",
-      "startHere": false,
-      "id": "b12-electro-soma",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/W8MxHDV_roU0keQSSYnOSiNcP5E9iumSTysQV0w054Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzM5/MzI0LTE1MDM0MTgw/MzgtNDM0Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Plaid",
-      "title": "Not for Threes",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Melodia obliqua e calore: l'IDM più accogliente",
-      "startHere": false,
-      "id": "plaid-not-for-threes",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/M2OfyrzwPnJSYJR5Tt2Sv6JBvEzWS0p5Md4p_kR8zZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODAw/LTEzNzQ4ODA0ODQt/ODAxNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Plug",
-      "title": "Drum 'n' Bass for Papa",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Luke Vibert smonta la giungla: umorismo e breakbeat da salotto",
-      "startHere": false,
-      "id": "plug-drum-n-bass-for-papa",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/nWST9fAuTxfCvjtRf-e25Kbf6sy8dqHg9gfUsBrWQx8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzMt/MTY0MzAyNjMwMS00/ODk3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mouse on Mars",
-      "title": "Autoditacker",
-      "year": 1997,
-      "country": "de",
-      "blurb": "Elettronica giocosa e tattile: la via tedesca al post-tutto",
-      "startHere": false,
-      "id": "mouse-on-mars-autoditacker",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Bvau10q-fuwbyRg9A2dM5n3bcxg4HfhpPkFEHDHSRFE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzIx/NS0xNjg0OTU3MzU4/LTc1NjguanBlZw.jpeg"
-    },
-    {
-      "artist": "Arovane",
-      "title": "Tides",
-      "year": 2000,
-      "country": "de",
-      "blurb": "IDM oceanica e gentile: il romanticismo della scena berlinese",
-      "startHere": false,
-      "id": "arovane-tides",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/x_bQkDtdhf5coyBpDnTArCtIpY9gAB4viga4HLZuEf4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwODg4/LTE1MjQ0MTczMzct/MzI0OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Telefon Tel Aviv",
-      "title": "Fahrenheit Fair Enough",
-      "year": 2001,
-      "country": "us",
-      "blurb": "Microprogrammazione e calore soul: IDM americana da abbracciare",
-      "startHere": false,
-      "id": "telefon-tel-aviv-fahrenheit-fair-enough",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/nxuGV5QDKdCzxKzdSWdOCtA8wIMkowyGMJoFjrLGUmY/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODE1/LTEzMzMwNzI5Njcu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Clark",
-      "title": "Body Riddle",
-      "year": 2006,
-      "country": "gb",
-      "blurb": "Batterie vere e sintesi violenta: la generazione Warp successiva",
-      "startHere": false,
-      "id": "clark-body-riddle",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/Puq61GNstNfLqs4Qq_-ZMXeIhdhewY9ThC7yByD3jYk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDEw/Mi0xNTUyNjgyNjE0/LTE5MDQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Bola",
-      "title": "Soup",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Skam e la scuola di Manchester: IDM sommersa e melodicissima",
-      "startHere": false,
-      "id": "bola-soup",
-      "grid": {
-        "col": 4,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/tfC6dbWa-DSPsgT7XYtlr2KNNCkiTb4wFcSSh2ZjdXw/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzE3/LTE0NDgzNDk2NDMt/NDYwNi5wbmc.jpeg"
-    }
-  ]
+  {
+   "artist": "Aphex Twin",
+   "title": "Richard D. James Album",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Drill'n'bass e melodie infantili: il volto sorridente e inquietante del genio",
+   "startHere": true,
+   "id": "aphex-twin-richard-d-james-album",
+   "artworkUrl": "https://i.discogs.com/WHNQ3tFpbMDuhzqVDb3Fn_m9tbScFqj5wtwJSK9FKpA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzk2/NDMtMTM2MDUzNTk0/My00NTczLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Boards of Canada",
+   "title": "Music Has the Right to Children",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Nostalgia in VHS sbiadita: l'album IDM più amato e imitato di sempre",
+   "startHere": true,
+   "id": "boards-of-canada-music-has-the-right-to-children",
+   "artworkUrl": "https://i.discogs.com/8R1pK_WHrFD56W4XlJAAAQilpQ0pS95Fm8s9F2oC7Fo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDY5/MDgtMTUwMzkzNzYy/Ny0xNzgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Autechre",
+   "title": "Tri Repetae",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Astrazione industriale e groove alieno: gli Autechre al punto di equilibrio",
+   "startHere": true,
+   "id": "autechre-tri-repetae",
+   "artworkUrl": "https://i.discogs.com/a-3lnu1cyTqMrGcrJz4P1xalfPFZQ52RyvxaAudPExg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMDQw/OTMtMTc4MjQxMDcx/OC05OTU5LnBuZw.jpeg"
+  },
+  {
+   "artist": "Aphex Twin",
+   "title": "...I Care Because You Do",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Orchestrale e corrosivo insieme: il James più compositore",
+   "startHere": false,
+   "id": "aphex-twin-i-care-because-you-do",
+   "artworkUrl": "https://i.discogs.com/se7v2qafsacnBaEiUT-3wavh-QNXTSq9KY3jFGfi2Wc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzk2/MDktMTM2MDU0MDY5/My03NDgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Autechre",
+   "title": "Amber",
+   "year": 1994,
+   "country": "gb",
+   "blurb": "Il lato glaciale e melodico del duo: paesaggi in scala di grigi",
+   "startHere": false,
+   "id": "autechre-amber",
+   "artworkUrl": "https://i.discogs.com/nVUPcaqR2Xd0GATeC006GNcFYVBE5a50KSTb9OiJSWw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMjY3/ODEtMTc2ODE5NDQw/OC0yMjE0LnBuZw.jpeg"
+  },
+  {
+   "artist": "Boards of Canada",
+   "title": "Geogaddi",
+   "year": 2002,
+   "country": "gb",
+   "blurb": "Il gemello occulto di Music Has the Right: matematica e inquietudine",
+   "startHere": false,
+   "id": "boards-of-canada-geogaddi",
+   "artworkUrl": "https://i.discogs.com/1JLFQKSY7x6AiWdyzANu4D7W-dDgA4W2sBWEZwkQNkg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5ODU4/NDMtMTc0NTAwODQ5/Ni04ODM5LnBuZw.jpeg"
+  },
+  {
+   "artist": "Squarepusher",
+   "title": "Feed Me Weird Things",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Fusion e drill'n'bass: il basso elettrico più veloce di Warp",
+   "startHere": false,
+   "id": "squarepusher-feed-me-weird-things",
+   "artworkUrl": "https://i.discogs.com/oF3hHHkpuZHRRdcK-JhhJQU9cejOGJSErhwJSnPW2Sg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NC0x/NDUwNzY5MDcwLTMz/NTIucG5n.jpeg"
+  },
+  {
+   "artist": "µ-Ziq",
+   "title": "Lunatic Harness",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Drill'n'bass melodico: Paradinas tra giocattoli e malinconia",
+   "startHere": false,
+   "id": "m-ziq-lunatic-harness",
+   "artworkUrl": "https://i.discogs.com/_yVTZ975nN7cLxmQGN9lia58q36wqmqDX4xzu4GRwQ0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Nzg4/LTE2MTA2NTMxMTgt/NzAyNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Black Dog",
+   "title": "Bytes",
+   "year": 1993,
+   "country": "gb",
+   "blurb": "La trinità di Artificial Intelligence: techno intelligente da ascolto",
+   "startHere": false,
+   "id": "black-dog-bytes",
+   "artworkUrl": "https://i.discogs.com/O3pdQXAE6niCBFEuMkWyHbGWSEg56LYSBUbNAMCQPWk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjMt/MTY0ODMwMjk1NC05/ODM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Oval",
+   "title": "94diskont",
+   "year": 1995,
+   "country": "de",
+   "blurb": "CD graffiati come strumento: il glitch trova la sua forma classica",
+   "startHere": false,
+   "id": "oval-94diskont",
+   "artworkUrl": "https://i.discogs.com/_cYFVb2EN5yXtla_KxwWLNexn6ATzyt3AIfjMJLjwXc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTI5/MTAtMTU1NjIyMjc2/Ny05MDMwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Four Tet",
+   "title": "Rounds",
+   "year": 2003,
+   "country": "gb",
+   "blurb": "Folktronica definitiva: campioni domestici e groove commovente",
+   "startHere": false,
+   "id": "four-tet-rounds",
+   "artworkUrl": "https://i.discogs.com/k6jBD7AW5kWxLSWgLmJQbXbyBAKFaIQg94k2EHAeQ9U/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjIw/NS0xNDI5MjA0NzYz/LTE0NjUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Aphex Twin",
+   "title": "Drukqs",
+   "year": 2001,
+   "country": "gb",
+   "blurb": "Pianole preparate e breakbeat impazziti: il doppio divisivo, oggi rivalutato",
+   "startHere": false,
+   "id": "aphex-twin-drukqs",
+   "artworkUrl": "https://i.discogs.com/6ArXDwy84c6iT2m8VTwaKKyuHt3mg16cJU3sGpnH018/rs:fit/g:sm/q:90/h:410/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTY2/LTE2ODU4OTk0NjQt/MjcxMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Aphex Twin",
+   "title": "Syro",
+   "year": 2014,
+   "country": "gb",
+   "blurb": "Il ritorno dopo 13 anni: funk analogico da laboratorio, mestiere assoluto",
+   "startHere": false,
+   "id": "aphex-twin-syro",
+   "artworkUrl": "https://i.discogs.com/krrjqXwNRS4HpsybldWbCt_PgLovSzip8bKjT1ZFn2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwOTUx/MjgtMTc0NTIwMzgy/MS0xNTYwLnBuZw.jpeg"
+  },
+  {
+   "artist": "Autechre",
+   "title": "Confield",
+   "year": 2001,
+   "country": "gb",
+   "blurb": "Algoritmi al comando: il confine estremo della musica generativa",
+   "startHere": false,
+   "id": "autechre-confield",
+   "artworkUrl": "https://i.discogs.com/Ogl1GSL2w--JVrr1ziYG08mvfwscQ7lejVlCly9t2Jw/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MzQt/MTIwNDU0OTIwNC5q/cGVn.jpeg"
+  },
+  {
+   "artist": "Squarepusher",
+   "title": "Hard Normal Daddy",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Jazz-funk frantumato: Jenkinson al massimo della spavalderia",
+   "startHere": false,
+   "id": "squarepusher-hard-normal-daddy",
+   "artworkUrl": "https://i.discogs.com/Scg5_Ipnc5zL1HGc_M4m4ulPydzSislCFHmt4_A6bDE/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODI5/LTE1MzYwNjgyNTUt/MjQyNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "B12",
+   "title": "Electro-Soma",
+   "year": 1993,
+   "country": "gb",
+   "blurb": "Detroit vista da Londra: eleganza sintetica della prima Warp",
+   "startHere": false,
+   "id": "b12-electro-soma",
+   "artworkUrl": "https://i.discogs.com/W8MxHDV_roU0keQSSYnOSiNcP5E9iumSTysQV0w054Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzM5/MzI0LTE1MDM0MTgw/MzgtNDM0Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Plaid",
+   "title": "Not for Threes",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Melodia obliqua e calore: l'IDM più accogliente",
+   "startHere": false,
+   "id": "plaid-not-for-threes",
+   "artworkUrl": "https://i.discogs.com/M2OfyrzwPnJSYJR5Tt2Sv6JBvEzWS0p5Md4p_kR8zZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODAw/LTEzNzQ4ODA0ODQt/ODAxNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Plug",
+   "title": "Drum 'n' Bass for Papa",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Luke Vibert smonta la giungla: umorismo e breakbeat da salotto",
+   "startHere": false,
+   "id": "plug-drum-n-bass-for-papa",
+   "artworkUrl": "https://i.discogs.com/nWST9fAuTxfCvjtRf-e25Kbf6sy8dqHg9gfUsBrWQx8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzMt/MTY0MzAyNjMwMS00/ODk3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mouse on Mars",
+   "title": "Autoditacker",
+   "year": 1997,
+   "country": "de",
+   "blurb": "Elettronica giocosa e tattile: la via tedesca al post-tutto",
+   "startHere": false,
+   "id": "mouse-on-mars-autoditacker",
+   "artworkUrl": "https://i.discogs.com/Bvau10q-fuwbyRg9A2dM5n3bcxg4HfhpPkFEHDHSRFE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzIx/NS0xNjg0OTU3MzU4/LTc1NjguanBlZw.jpeg"
+  },
+  {
+   "artist": "Arovane",
+   "title": "Tides",
+   "year": 2000,
+   "country": "de",
+   "blurb": "IDM oceanica e gentile: il romanticismo della scena berlinese",
+   "startHere": false,
+   "id": "arovane-tides",
+   "artworkUrl": "https://i.discogs.com/x_bQkDtdhf5coyBpDnTArCtIpY9gAB4viga4HLZuEf4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwODg4/LTE1MjQ0MTczMzct/MzI0OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Telefon Tel Aviv",
+   "title": "Fahrenheit Fair Enough",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Microprogrammazione e calore soul: IDM americana da abbracciare",
+   "startHere": false,
+   "id": "telefon-tel-aviv-fahrenheit-fair-enough",
+   "artworkUrl": "https://i.discogs.com/nxuGV5QDKdCzxKzdSWdOCtA8wIMkowyGMJoFjrLGUmY/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODE1/LTEzMzMwNzI5Njcu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Clark",
+   "title": "Body Riddle",
+   "year": 2006,
+   "country": "gb",
+   "blurb": "Batterie vere e sintesi violenta: la generazione Warp successiva",
+   "startHere": false,
+   "id": "clark-body-riddle",
+   "artworkUrl": "https://i.discogs.com/Puq61GNstNfLqs4Qq_-ZMXeIhdhewY9ThC7yByD3jYk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDEw/Mi0xNTUyNjgyNjE0/LTE5MDQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Bola",
+   "title": "Soup",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Skam e la scuola di Manchester: IDM sommersa e melodicissima",
+   "startHere": false,
+   "id": "bola-soup",
+   "artworkUrl": "https://i.discogs.com/tfC6dbWa-DSPsgT7XYtlr2KNNCkiTb4wFcSSh2ZjdXw/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzE3/LTE0NDgzNDk2NDMt/NDYwNi5wbmc.jpeg"
+  },
+  {
+   "id": "crush",
+   "artist": "Floating Points",
+   "title": "Crush",
+   "year": 2019,
+   "country": "gb",
+   "blurb": "More progressive and complex — buchla synths and orchestral shivers from the neuroscientist-producer.",
+   "appleMusicUrl": "https://music.apple.com/us/album/crush/1475361065",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/17/99/a61799d7-ac93-031d-e58c-44d4674576cb/5054429138481.png/600x600bb.jpg"
+  },
+  {
+   "id": "rossz-csillag",
+   "artist": "Venetian Snares",
+   "title": "Rossz Csillag Alatt Született",
+   "year": 2005,
+   "country": "ca",
+   "blurb": "Orchestral and darker: classical strings sliced into avant-garde breakcore. Budapest pigeons never sounded so tragic.",
+   "appleMusicUrl": "https://music.apple.com/us/album/rossz-csillag-alatt-sz%C3%BCletett/687479829",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9f/5d/a2/9f5da245-77f3-3f5e-cf55-dcb8059e276f/17602.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "artificial-intelligence",
+   "artist": "Various Artists",
+   "title": "Artificial Intelligence",
+   "year": 1992,
+   "country": "gb",
+   "blurb": "The beginning of IDM: the Warp compilation at the very core of the stylistic changes taking place in techno and house. You can start here too.",
+   "appleMusicUrl": "https://music.apple.com/us/album/artificial-intelligence/303978999",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ac/a1/cb/aca1cbf4-cb98-888d-c2aa-d579d5d6b384/0801061000639.png/600x600bb.jpg"
+  },
+  {
+   "id": "ultimate-care-ii",
+   "artist": "Matmos",
+   "title": "Ultimate Care II",
+   "year": 2016,
+   "country": "us",
+   "blurb": "These mfs recorded a washing machine and made an album with it. Washy machine go brrrr.",
+   "appleMusicUrl": "https://music.apple.com/us/album/ultimate-care-ii/1060815550",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/17/b1/e6/17b1e66e-baac-9ece-8223-a5caf28395db/401_1600.jpg/600x600bb.jpg"
+  }
+ ]
 }

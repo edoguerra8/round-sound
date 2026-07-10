@@ -1,307 +1,223 @@
 {
-  "id": "city-pop",
-  "title": "City Pop",
-  "family": "pop",
-  "palette": {
-    "bg": "#ebf5fb",
-    "accent": "#2980b9",
-    "fg": "#1a1a1a"
+ "id": "city-pop",
+ "title": "City Pop",
+ "family": "pop",
+ "palette": {
+  "bg": "#ebf5fb",
+  "accent": "#2980b9",
+  "fg": "#1a1a1a"
+ },
+ "intro": "City Pop: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Tatsuro Yamashita",
+   "title": "For You",
+   "year": 1982,
+   "country": "jp",
+   "blurb": "Groove, fiati e produzione impeccabile: il city pop al suo zenit.",
+   "startHere": true,
+   "id": "tatsuro-yamashita-for-you",
+   "artworkUrl": "https://i.discogs.com/89NIpTkkt8TZ1VxSDxvjbienMDRg-CYZiAVjXnjp5OA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzkz/NzQtMTcwNTc3NzA3/My0yNTcyLmpwZWc.jpeg"
   },
-  "intro": "City Pop: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Tatsuro Yamashita",
-      "title": "For You",
-      "year": 1982,
-      "country": "jp",
-      "blurb": "Groove, fiati e produzione impeccabile: il city pop al suo zenit.",
-      "startHere": true,
-      "id": "tatsuro-yamashita-for-you",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/89NIpTkkt8TZ1VxSDxvjbienMDRg-CYZiAVjXnjp5OA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzkz/NzQtMTcwNTc3NzA3/My0yNTcyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Taeko Ohnuki",
-      "title": "Sunshower",
-      "year": 1977,
-      "country": "jp",
-      "blurb": "Jazz-funk sofisticato e voce cristallina: la pietra angolare del genere.",
-      "startHere": true,
-      "id": "taeko-ohnuki-sunshower",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FMh6-MQBfhcY5bUQcNkq4ZWdKxqNO66e7H3zrHU56_U/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjc4/NTAtMTU1MzA2Njc3/MS01MDQ2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Eiichi Ohtaki",
-      "title": "A Long Vacation",
-      "year": 1981,
-      "country": "jp",
-      "blurb": "Wall of Sound in giapponese: il classico pop più amato del Giappone.",
-      "startHere": true,
-      "id": "eiichi-ohtaki-a-long-vacation",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/N_rDkaL8VITWjH1LFW64zQH3MuGAoiNc3mWopEM06po/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzYx/NzAtMTcyNDQ2ODk4/OC01MDcyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mariya Takeuchi",
-      "title": "Variety",
-      "year": 1984,
-      "country": "jp",
-      "blurb": "Contiene Plastic Love: scrittura sua, produzione Yamashita.",
-      "startHere": true,
-      "id": "mariya-takeuchi-variety",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/DolfRYhfQlb0ou3iZGHaYgs-1LGt-7xy783j2HwbSPI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjA0/MDktMTcwMzY1NTg0/OC00MDM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Anri",
-      "title": "Timely!!",
-      "year": 1983,
-      "country": "jp",
-      "blurb": "Toshiki Kadomatsu produce l'estate perfetta: funk levigato e hit.",
-      "startHere": true,
-      "id": "anri-timely",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/A-md5P4H-c7XNyep-tCn7JZYC0OArGyJPuYrByFpgr0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjY2/NjktMTYzODExNTUy/OC02NjA3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tatsuro Yamashita",
-      "title": "Ride on Time",
-      "year": 1980,
-      "country": "jp",
-      "blurb": "La title track che lo consacra: precisione ritmica assoluta.",
-      "startHere": false,
-      "id": "tatsuro-yamashita-ride-on-time",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/wtY7h_8RUzVynDNycPoLbdRZFwitAIrGQzpyAIangXY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDg5/NjgtMTY5NjMwODUx/My0zNzczLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tatsuro Yamashita",
-      "title": "Spacy",
-      "year": 1977,
-      "country": "jp",
-      "blurb": "Armonie sofisticate e sezione ritmica stellare: il culto dei musicisti.",
-      "startHere": false,
-      "id": "tatsuro-yamashita-spacy",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/YysX_C2FHfhlBwc1zwmj8StsHCvnyWH-D-ZcC7zzSVU/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDQ4/NDgtMTY3MjA4NjU5/Ni0zNzE0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sugar Babe",
-      "title": "Songs",
-      "year": 1975,
-      "country": "jp",
-      "blurb": "Yamashita e Ohnuki insieme: il big bang del city pop.",
-      "startHere": false,
-      "id": "sugar-babe-songs",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/FOqnQM7Oxq_Lp6ITzCXy1DWAwU6fvKP2m3p57CqZjvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjg5/MjAtMTU1MjY1ODY4/My04ODIwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Hiroshi Sato",
-      "title": "Awakening",
-      "year": 1982,
-      "country": "jp",
-      "blurb": "Con Wendy Matthews: AOR elettronico di raffinatezza estrema.",
-      "startHere": false,
-      "id": "hiroshi-sato-awakening",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/kZJotF7TTP9vE_P3Lns8r6O2p-HHyv2djE5BFpQCbOQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzUw/MTI5LTE3MTU0NDQw/MDUtMjYwOS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Minako Yoshida",
-      "title": "Flapper",
-      "year": 1976,
-      "country": "jp",
-      "blurb": "Songwriting jazz-soul con la crema dei sessionisti di Tokyo.",
-      "startHere": false,
-      "id": "minako-yoshida-flapper",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/4BgD_6yz7401YLU8DVyIxv5VzApbiB3mAGlbLyZT1AQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzAz/NzktMTU4NTAxOTMw/NC02MTU1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Taeko Ohnuki",
-      "title": "Mignonne",
-      "year": 1978,
-      "country": "jp",
-      "blurb": "Tra Sunshower e la svolta europea: eleganza in transizione.",
-      "startHere": false,
-      "id": "taeko-ohnuki-mignonne",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/EF4efgsSF5-HRRmrM6juYjTzEknUf-QWT1SVt5TDDBs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDYw/NDg5LTE1ODc3MzM4/NzQtMzc0OS5wbmc.jpeg"
-    },
-    {
-      "artist": "Tatsuro Yamashita",
-      "title": "Melodies",
-      "year": 1983,
-      "country": "jp",
-      "blurb": "Contiene Christmas Eve: il lato più intimo del maestro.",
-      "startHere": false,
-      "id": "tatsuro-yamashita-melodies",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/KY7-CYMXjQM1apYgf6YNMYFoZfMfWxhKlN1Hnibq3pk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTM1/ODAtMTcwMzQyODEw/My0yOTQ2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Miki Matsubara",
-      "title": "Pocket Park",
-      "year": 1980,
-      "country": "jp",
-      "blurb": "Mayonaka no Door: il singolo che ha riacceso il revival globale.",
-      "startHere": false,
-      "id": "miki-matsubara-pocket-park",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/b0nm4s_sZpt9PyRuNlbbcvWnC3UYgEjofT3xJvRm5Yk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTM4/MjU5LTE2Mzg0NDEz/NDItNTY0MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Toshiki Kadomatsu",
-      "title": "After 5 Clash",
-      "year": 1984,
-      "country": "jp",
-      "blurb": "Funk urbano notturno: il produttore chiave del decennio in proprio.",
-      "startHere": false,
-      "id": "toshiki-kadomatsu-after-5-clash",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/OuYW8v3XVDaDNd92-0jByFbTn2x4Vs1g7UY8RHjVFGw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTM2/MTYtMTU4ODc4MjUz/Mi03MDI3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Momoko Kikuchi",
-      "title": "Adventure",
-      "year": 1986,
-      "country": "jp",
-      "blurb": "Idol pop incontra city pop: synth oceanici e culto vaporwave.",
-      "startHere": false,
-      "id": "momoko-kikuchi-adventure",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/cO0cieFX9PDYZiZGdCpa1qT2ZklgUhbxwa7HV6kNTEA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODk3/MzYtMTYyNzQwMDQ5/OC0xNjk1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tomoko Aran",
-      "title": "Fuyu-Kukan",
-      "year": 1983,
-      "country": "jp",
-      "blurb": "Midnight Pretenders e atmosfere boogie sospese: riscoperta tardiva.",
-      "startHere": false,
-      "id": "tomoko-aran-fuyu-kukan",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/q6pXkEC8nrd08osmYE3Thm9qNSYKqEZQYI_a1N_XuDI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDM5/MjYtMTc2MzI4MDE2/NS00NjAzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Makoto Matsushita",
-      "title": "First Light",
-      "year": 1981,
-      "country": "jp",
-      "blurb": "AOR chitarristico di precisione maniacale: culto dei collezionisti.",
-      "startHere": false,
-      "id": "makoto-matsushita-first-light",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/jBO11GQwFoQ3CaZb4VQu2OwVKe-ADQ3j_1DVrM4bxHU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NjQw/NDktMTYyMTEwNzg2/My03MjY0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kingo Hamada",
-      "title": "Midnight Cruisin'",
-      "year": 1982,
-      "country": "jp",
-      "blurb": "Notturno urbano da tassista malinconico: classico del revival.",
-      "startHere": false,
-      "id": "kingo-hamada-midnight-cruisin",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/MjskU9pS3JGwGSEtoJJcVgOPgPgMNS2kqAQuFILwIyo/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTA1/NTctMTUyOTczNDg0/OS0xOTI1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Junko Ohashi",
-      "title": "Magical",
-      "year": 1984,
-      "country": "jp",
-      "blurb": "Voce potente su boogie e ballad: la diva del city pop.",
-      "startHere": false,
-      "id": "junko-ohashi-magical",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/88iQZ33AmdtdRUNJQjnMxW6TkukyOHf9W5KEVu8D9jc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzU4/NjYtMTYxNjQ2NjE3/NC04MjI3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Masayoshi Takanaka",
-      "title": "An Insatiable High",
-      "year": 1977,
-      "country": "jp",
-      "blurb": "Fusion tropicale chitarristica: il lato strumentale della scena.",
-      "startHere": false,
-      "id": "masayoshi-takanaka-an-insatiable-high",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/z7VCBAAYSY0BG0NiaSITlco7IxLaGH34z5dzxcT7xWo/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTMz/MTQtMTU4Nzc3NjYz/MC05MDQxLnBuZw.jpeg"
-    },
-    {
-      "artist": "Anri",
-      "title": "Bi Ki Ni",
-      "year": 1983,
-      "country": "jp",
-      "blurb": "Il seguito estivo di Timely!!: la formula Kadomatsu ancora al top.",
-      "startHere": false,
-      "id": "anri-bi-ki-ni",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/QjS2uxULUJE8cUHsw_xndilAi1tkcy-KOLR45FMvu5M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODk0/NDM2LTE1OTk3NDU0/MzMtNDE2Mi5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Taeko Ohnuki",
+   "title": "Sunshower",
+   "year": 1977,
+   "country": "jp",
+   "blurb": "Jazz-funk sofisticato e voce cristallina: la pietra angolare del genere.",
+   "startHere": true,
+   "id": "taeko-ohnuki-sunshower",
+   "artworkUrl": "https://i.discogs.com/FMh6-MQBfhcY5bUQcNkq4ZWdKxqNO66e7H3zrHU56_U/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjc4/NTAtMTU1MzA2Njc3/MS01MDQ2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Eiichi Ohtaki",
+   "title": "A Long Vacation",
+   "year": 1981,
+   "country": "jp",
+   "blurb": "Wall of Sound in giapponese: il classico pop più amato del Giappone.",
+   "startHere": true,
+   "id": "eiichi-ohtaki-a-long-vacation",
+   "artworkUrl": "https://i.discogs.com/N_rDkaL8VITWjH1LFW64zQH3MuGAoiNc3mWopEM06po/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzYx/NzAtMTcyNDQ2ODk4/OC01MDcyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mariya Takeuchi",
+   "title": "Variety",
+   "year": 1984,
+   "country": "jp",
+   "blurb": "Contiene Plastic Love: scrittura sua, produzione Yamashita.",
+   "startHere": true,
+   "id": "mariya-takeuchi-variety",
+   "artworkUrl": "https://i.discogs.com/DolfRYhfQlb0ou3iZGHaYgs-1LGt-7xy783j2HwbSPI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjA0/MDktMTcwMzY1NTg0/OC00MDM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Anri",
+   "title": "Timely!!",
+   "year": 1983,
+   "country": "jp",
+   "blurb": "Toshiki Kadomatsu produce l'estate perfetta: funk levigato e hit.",
+   "startHere": true,
+   "id": "anri-timely",
+   "artworkUrl": "https://i.discogs.com/A-md5P4H-c7XNyep-tCn7JZYC0OArGyJPuYrByFpgr0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjY2/NjktMTYzODExNTUy/OC02NjA3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tatsuro Yamashita",
+   "title": "Ride on Time",
+   "year": 1980,
+   "country": "jp",
+   "blurb": "La title track che lo consacra: precisione ritmica assoluta.",
+   "startHere": false,
+   "id": "tatsuro-yamashita-ride-on-time",
+   "artworkUrl": "https://i.discogs.com/wtY7h_8RUzVynDNycPoLbdRZFwitAIrGQzpyAIangXY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDg5/NjgtMTY5NjMwODUx/My0zNzczLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tatsuro Yamashita",
+   "title": "Spacy",
+   "year": 1977,
+   "country": "jp",
+   "blurb": "Armonie sofisticate e sezione ritmica stellare: il culto dei musicisti.",
+   "startHere": false,
+   "id": "tatsuro-yamashita-spacy",
+   "artworkUrl": "https://i.discogs.com/YysX_C2FHfhlBwc1zwmj8StsHCvnyWH-D-ZcC7zzSVU/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDQ4/NDgtMTY3MjA4NjU5/Ni0zNzE0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sugar Babe",
+   "title": "Songs",
+   "year": 1975,
+   "country": "jp",
+   "blurb": "Yamashita e Ohnuki insieme: il big bang del city pop.",
+   "startHere": false,
+   "id": "sugar-babe-songs",
+   "artworkUrl": "https://i.discogs.com/FOqnQM7Oxq_Lp6ITzCXy1DWAwU6fvKP2m3p57CqZjvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjg5/MjAtMTU1MjY1ODY4/My04ODIwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hiroshi Sato",
+   "title": "Awakening",
+   "year": 1982,
+   "country": "jp",
+   "blurb": "Con Wendy Matthews: AOR elettronico di raffinatezza estrema.",
+   "startHere": false,
+   "id": "hiroshi-sato-awakening",
+   "artworkUrl": "https://i.discogs.com/kZJotF7TTP9vE_P3Lns8r6O2p-HHyv2djE5BFpQCbOQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzUw/MTI5LTE3MTU0NDQw/MDUtMjYwOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Minako Yoshida",
+   "title": "Flapper",
+   "year": 1976,
+   "country": "jp",
+   "blurb": "Songwriting jazz-soul con la crema dei sessionisti di Tokyo.",
+   "startHere": false,
+   "id": "minako-yoshida-flapper",
+   "artworkUrl": "https://i.discogs.com/4BgD_6yz7401YLU8DVyIxv5VzApbiB3mAGlbLyZT1AQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzAz/NzktMTU4NTAxOTMw/NC02MTU1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Taeko Ohnuki",
+   "title": "Mignonne",
+   "year": 1978,
+   "country": "jp",
+   "blurb": "Tra Sunshower e la svolta europea: eleganza in transizione.",
+   "startHere": false,
+   "id": "taeko-ohnuki-mignonne",
+   "artworkUrl": "https://i.discogs.com/EF4efgsSF5-HRRmrM6juYjTzEknUf-QWT1SVt5TDDBs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDYw/NDg5LTE1ODc3MzM4/NzQtMzc0OS5wbmc.jpeg"
+  },
+  {
+   "artist": "Tatsuro Yamashita",
+   "title": "Melodies",
+   "year": 1983,
+   "country": "jp",
+   "blurb": "Contiene Christmas Eve: il lato più intimo del maestro.",
+   "startHere": false,
+   "id": "tatsuro-yamashita-melodies",
+   "artworkUrl": "https://i.discogs.com/KY7-CYMXjQM1apYgf6YNMYFoZfMfWxhKlN1Hnibq3pk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTM1/ODAtMTcwMzQyODEw/My0yOTQ2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Miki Matsubara",
+   "title": "Pocket Park",
+   "year": 1980,
+   "country": "jp",
+   "blurb": "Mayonaka no Door: il singolo che ha riacceso il revival globale.",
+   "startHere": false,
+   "id": "miki-matsubara-pocket-park",
+   "artworkUrl": "https://i.discogs.com/b0nm4s_sZpt9PyRuNlbbcvWnC3UYgEjofT3xJvRm5Yk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTM4/MjU5LTE2Mzg0NDEz/NDItNTY0MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Toshiki Kadomatsu",
+   "title": "After 5 Clash",
+   "year": 1984,
+   "country": "jp",
+   "blurb": "Funk urbano notturno: il produttore chiave del decennio in proprio.",
+   "startHere": false,
+   "id": "toshiki-kadomatsu-after-5-clash",
+   "artworkUrl": "https://i.discogs.com/OuYW8v3XVDaDNd92-0jByFbTn2x4Vs1g7UY8RHjVFGw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTM2/MTYtMTU4ODc4MjUz/Mi03MDI3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Momoko Kikuchi",
+   "title": "Adventure",
+   "year": 1986,
+   "country": "jp",
+   "blurb": "Idol pop incontra city pop: synth oceanici e culto vaporwave.",
+   "startHere": false,
+   "id": "momoko-kikuchi-adventure",
+   "artworkUrl": "https://i.discogs.com/cO0cieFX9PDYZiZGdCpa1qT2ZklgUhbxwa7HV6kNTEA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODk3/MzYtMTYyNzQwMDQ5/OC0xNjk1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tomoko Aran",
+   "title": "Fuyu-Kukan",
+   "year": 1983,
+   "country": "jp",
+   "blurb": "Midnight Pretenders e atmosfere boogie sospese: riscoperta tardiva.",
+   "startHere": false,
+   "id": "tomoko-aran-fuyu-kukan",
+   "artworkUrl": "https://i.discogs.com/q6pXkEC8nrd08osmYE3Thm9qNSYKqEZQYI_a1N_XuDI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDM5/MjYtMTc2MzI4MDE2/NS00NjAzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Makoto Matsushita",
+   "title": "First Light",
+   "year": 1981,
+   "country": "jp",
+   "blurb": "AOR chitarristico di precisione maniacale: culto dei collezionisti.",
+   "startHere": false,
+   "id": "makoto-matsushita-first-light",
+   "artworkUrl": "https://i.discogs.com/jBO11GQwFoQ3CaZb4VQu2OwVKe-ADQ3j_1DVrM4bxHU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NjQw/NDktMTYyMTEwNzg2/My03MjY0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kingo Hamada",
+   "title": "Midnight Cruisin'",
+   "year": 1982,
+   "country": "jp",
+   "blurb": "Notturno urbano da tassista malinconico: classico del revival.",
+   "startHere": false,
+   "id": "kingo-hamada-midnight-cruisin",
+   "artworkUrl": "https://i.discogs.com/MjskU9pS3JGwGSEtoJJcVgOPgPgMNS2kqAQuFILwIyo/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTA1/NTctMTUyOTczNDg0/OS0xOTI1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Junko Ohashi",
+   "title": "Magical",
+   "year": 1984,
+   "country": "jp",
+   "blurb": "Voce potente su boogie e ballad: la diva del city pop.",
+   "startHere": false,
+   "id": "junko-ohashi-magical",
+   "artworkUrl": "https://i.discogs.com/88iQZ33AmdtdRUNJQjnMxW6TkukyOHf9W5KEVu8D9jc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzU4/NjYtMTYxNjQ2NjE3/NC04MjI3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Masayoshi Takanaka",
+   "title": "An Insatiable High",
+   "year": 1977,
+   "country": "jp",
+   "blurb": "Fusion tropicale chitarristica: il lato strumentale della scena.",
+   "startHere": false,
+   "id": "masayoshi-takanaka-an-insatiable-high",
+   "artworkUrl": "https://i.discogs.com/z7VCBAAYSY0BG0NiaSITlco7IxLaGH34z5dzxcT7xWo/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTMz/MTQtMTU4Nzc3NjYz/MC05MDQxLnBuZw.jpeg"
+  },
+  {
+   "artist": "Anri",
+   "title": "Bi Ki Ni",
+   "year": 1983,
+   "country": "jp",
+   "blurb": "Il seguito estivo di Timely!!: la formula Kadomatsu ancora al top.",
+   "startHere": false,
+   "id": "anri-bi-ki-ni",
+   "artworkUrl": "https://i.discogs.com/QjS2uxULUJE8cUHsw_xndilAi1tkcy-KOLR45FMvu5M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODk0/NDM2LTE1OTk3NDU0/MzMtNDE2Mi5qcGVn.jpeg"
+  }
+ ]
 }

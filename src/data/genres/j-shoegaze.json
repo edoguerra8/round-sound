@@ -1,221 +1,161 @@
 {
-  "id": "j-shoegaze",
-  "title": "J-Shoegaze",
-  "family": "rock",
-  "palette": {
-    "bg": "#cbe25a",
-    "accent": "#7a4fb0",
-    "fg": "#1c2306"
+ "id": "j-shoegaze",
+ "title": "J-Shoegaze",
+ "family": "rock",
+ "palette": {
+  "bg": "#cbe25a",
+  "accent": "#7a4fb0",
+  "fg": "#1c2306"
+ },
+ "intro": "Japan heard My Bloody Valentine and answered with three decades of its own walls of sound — early gazers on one side, modern gazers on the other, Shimokitazawa in the middle.",
+ "albums": [
+  {
+   "id": "three-out-change",
+   "artist": "Supercar",
+   "title": "Three Out Change!!",
+   "year": 1998,
+   "country": "jp",
+   "blurb": "One of the most genre-bending shoegaze albums PERIOD: hardcore moments, surf riffs, complete barrages of guitar feedback. This band can gaze and groove.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/6c5fec7d49019b5d01971a3225ed7001/1000x1000-000000-80-0-0.jpg"
   },
-  "intro": "Japan heard My Bloody Valentine and answered with three decades of its own walls of sound — early gazers on one side, modern gazers on the other, Shimokitazawa in the middle.",
-  "albums": [
-    {
-      "id": "three-out-change",
-      "artist": "Supercar",
-      "title": "Three Out Change!!",
-      "year": 1998,
-      "country": "jp",
-      "blurb": "One of the most genre-bending shoegaze albums PERIOD: hardcore moments, surf riffs, complete barrages of guitar feedback. This band can gaze and groove.",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/6c5fec7d49019b5d01971a3225ed7001/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "drop-you-vivid-colours",
-      "artist": "Luminous Orange",
-      "title": "Drop You Vivid Colours",
-      "year": 2002,
-      "country": "jp",
-      "blurb": "Rie Takeuchi is the vehicle behind the legendary rock band from Japan. A driving alt-rock record of first-wave British shoegaze, with hints of indie pop.",
-      "startHere": true,
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/drop-you-vivid-colours/76905943",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m07/d25/h23/mzi.eartrlle.tif/600x600bb.jpg"
-    },
-    {
-      "id": "eureka",
-      "artist": "Kinoko Teikoku",
-      "title": "Eureka",
-      "year": 2013,
-      "country": "jp",
-      "blurb": "Dynamic, shifting dream pop and shoegaze — a revered release in the Japanese scene. After five albums the group called it quits in 2018, leaving behind a great catalogue.",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/eureka/594107960",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/be/5d/f2be5d42-dc02-ae67-6d8f-75946128fd29/UKDZ0139.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "submerge",
-      "artist": "Coaltar of the Deepers",
-      "title": "Submerge",
-      "year": 1998,
-      "country": "jp",
-      "blurb": "We almost didn't include this album — that would've been a mistake. A treasure of groovy, emotional shoegaze balancing alt-rock and fuzzed-out guitars with the best of them.",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/submerge/329482495",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/4a/aa/96/mzi.zztrecgn.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "luminousorangesuperplastic",
-      "artist": "Luminous Orange",
-      "title": "Luminousorangesuperplastic",
-      "year": 1999,
-      "country": "jp",
-      "blurb": "Upbeat, gritty and unafraid of off-kilter shifts: Luminous Orange's early releases are the best noisy pop coming from Japan, with neo-psychedelia and strong Stereolab influences.",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/luminousorangesuperplastic/76905567",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m07/d25/h23/mzi.gsdznjge.tif/600x600bb.jpg"
-    },
-    {
-      "id": "glitter",
-      "artist": "Pasteboard",
-      "title": "Glitter",
-      "year": 2005,
-      "country": "jp",
-      "blurb": "A cult classic of Japanese shoegaze from a side project of Roly Poly Rag Bear. A side project? This is elite songwriting — immediately captivating, relentless from the get-go.",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/glitter/294138764",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/e2/04/ffe20437-8885-654f-3d10-7c17b6091583/mzi.vdaztgcv.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "cosodorokitsune",
-      "artist": "Shojoskip",
-      "title": "Cosodorokitsune",
-      "year": 2012,
-      "country": "jp",
-      "blurb": "The Tokyo-based Shojoskip lean into melodic and dreamy worlds, balancing reverb and distortion with ease.",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/cosodorokitsune/1752576133",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/b4/58/b0b4583b-8518-6b04-3bfb-ec29dd4bbe5d/4522197116341_cover.png/600x600bb.jpg"
-    },
-    {
-      "id": "portable-audio-science",
-      "artist": "Honeydip",
-      "title": "Portable Audio Science",
-      "year": 1999,
-      "country": "jp",
-      "blurb": "Furious and frenzied: overblown production, massive crescendos, and pure bliss. Hugely inspirational for contemporary Japanese acts — and completely overlooked.",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/portable-audio-science/1874865938",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/be/fc/31befca9-ec9b-32bc-1f22-9058c00f4864/4580789753282.png/600x600bb.jpg"
-    },
-    {
-      "id": "mass-of-the-fermenting-dregs",
-      "artist": "Mass of the Fermenting Dregs",
-      "title": "Mass of the Fermenting Dregs",
-      "year": 2008,
-      "country": "jp",
-      "blurb": "If you've been infected by the YouTube music algorithm, chances are you've heard this: a bright and lean indie-rock/shoegaze release. Keep it on the down low — we can't have it blowing up again.",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/mass-of-the-fermenting-dregs/1571060373",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/4d/01/464d01e4-1b47-4d4c-4bf0-4ea0a4d43308/21UMGIM51820.rgb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "crystallize",
-      "artist": "Tokyo Shoegazer",
-      "title": "Crystallize",
-      "year": 2011,
-      "country": "jp",
-      "blurb": "Originally overlooked, Crystallize gathered enough momentum over the years to get a remaster from Abbey Road's Alex Wharton — who worked with My Bloody Valentine.",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/crystallize-remastered/1647304341",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/f2/c1/f2f2c148-c713-b128-7b9d-fffd466757f0/4526180630418_HHCD-013D_JK.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "hades",
-      "artist": "My Dead Girlfriend",
-      "title": "Hades: The Nine Stages of Change at the Deceased Remains",
-      "year": 2015,
-      "country": "jp",
-      "blurb": "Someone once said this is 'blissrock', which I will never say out loud. Well-regarded in Japan, and for good reason.",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/hades-the-nine-stages-of-change-at-the-deceased-remains/1009116697",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/98/25/ed9825e7-821d-3544-a33b-ef7300784637/11099300.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "hikari-no-kakera",
-      "artist": "Walrus",
-      "title": "Hikari no Kakera",
-      "year": 2000,
-      "country": "jp",
-      "blurb": "A challenging record on this list — the experimental and outsider influences open up to devastatingly beautiful payoffs.",
-      "grid": {
-        "col": 1,
-        "row": 4
-      }
-    },
-    {
-      "id": "hikarihimawari",
-      "artist": "Cruyff in the Bedroom",
-      "title": "Hikarihimawari",
-      "year": 2003,
-      "country": "jp",
-      "blurb": "One of the longest-running projects here, dropping records since the late 1990s, influenced by the classics and dream pop groups alike. Still recording, still playing their hometown of Shimokitazawa.",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/hikarihimawari/1468898136",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/88/11/51/8811514d-ab6b-32b9-ddd9-7f19e45d877b/4538182825419_cov.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "citrus",
-      "artist": "Asobi Seksu",
-      "title": "Citrus",
-      "year": 2006,
-      "country": "us",
-      "blurb": "Despite being a New York group, Yuki Chikudate's impact on the Japanese scene is sizable. Textured, smart songwriting and great production all play a part.",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/citrus/1280764151",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/b1/93/32b193f0-b1ef-2671-0933-fe49b32513a5/191773674151.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "nightlife-ep",
-      "artist": "Yuragi",
-      "title": "Nightlife EP",
-      "year": 2016,
-      "country": "jp",
-      "blurb": "Energetic and merely four songs — we need more. It captures the drawn-out summer days and the melting away of youthfulness. Now I'm nostalgic.",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/nightlife-ep/1221328951",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/89/35/68/8935684e-19bb-1b4e-04a2-149dd32ad546/859753455885_cover.jpg/600x600bb.jpg"
-    }
-  ]
+  {
+   "id": "drop-you-vivid-colours",
+   "artist": "Luminous Orange",
+   "title": "Drop You Vivid Colours",
+   "year": 2002,
+   "country": "jp",
+   "blurb": "Rie Takeuchi is the vehicle behind the legendary rock band from Japan. A driving alt-rock record of first-wave British shoegaze, with hints of indie pop.",
+   "startHere": true,
+   "appleMusicUrl": "https://music.apple.com/us/album/drop-you-vivid-colours/76905943",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m07/d25/h23/mzi.eartrlle.tif/600x600bb.jpg"
+  },
+  {
+   "id": "eureka",
+   "artist": "Kinoko Teikoku",
+   "title": "Eureka",
+   "year": 2013,
+   "country": "jp",
+   "blurb": "Dynamic, shifting dream pop and shoegaze — a revered release in the Japanese scene. After five albums the group called it quits in 2018, leaving behind a great catalogue.",
+   "appleMusicUrl": "https://music.apple.com/us/album/eureka/594107960",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/be/5d/f2be5d42-dc02-ae67-6d8f-75946128fd29/UKDZ0139.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "submerge",
+   "artist": "Coaltar of the Deepers",
+   "title": "Submerge",
+   "year": 1998,
+   "country": "jp",
+   "blurb": "We almost didn't include this album — that would've been a mistake. A treasure of groovy, emotional shoegaze balancing alt-rock and fuzzed-out guitars with the best of them.",
+   "appleMusicUrl": "https://music.apple.com/us/album/submerge/329482495",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/4a/aa/96/mzi.zztrecgn.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "luminousorangesuperplastic",
+   "artist": "Luminous Orange",
+   "title": "Luminousorangesuperplastic",
+   "year": 1999,
+   "country": "jp",
+   "blurb": "Upbeat, gritty and unafraid of off-kilter shifts: Luminous Orange's early releases are the best noisy pop coming from Japan, with neo-psychedelia and strong Stereolab influences.",
+   "appleMusicUrl": "https://music.apple.com/us/album/luminousorangesuperplastic/76905567",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m07/d25/h23/mzi.gsdznjge.tif/600x600bb.jpg"
+  },
+  {
+   "id": "glitter",
+   "artist": "Pasteboard",
+   "title": "Glitter",
+   "year": 2005,
+   "country": "jp",
+   "blurb": "A cult classic of Japanese shoegaze from a side project of Roly Poly Rag Bear. A side project? This is elite songwriting — immediately captivating, relentless from the get-go.",
+   "appleMusicUrl": "https://music.apple.com/us/album/glitter/294138764",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/e2/04/ffe20437-8885-654f-3d10-7c17b6091583/mzi.vdaztgcv.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "cosodorokitsune",
+   "artist": "Shojoskip",
+   "title": "Cosodorokitsune",
+   "year": 2012,
+   "country": "jp",
+   "blurb": "The Tokyo-based Shojoskip lean into melodic and dreamy worlds, balancing reverb and distortion with ease.",
+   "appleMusicUrl": "https://music.apple.com/us/album/cosodorokitsune/1752576133",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/b4/58/b0b4583b-8518-6b04-3bfb-ec29dd4bbe5d/4522197116341_cover.png/600x600bb.jpg"
+  },
+  {
+   "id": "portable-audio-science",
+   "artist": "Honeydip",
+   "title": "Portable Audio Science",
+   "year": 1999,
+   "country": "jp",
+   "blurb": "Furious and frenzied: overblown production, massive crescendos, and pure bliss. Hugely inspirational for contemporary Japanese acts — and completely overlooked.",
+   "appleMusicUrl": "https://music.apple.com/us/album/portable-audio-science/1874865938",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/be/fc/31befca9-ec9b-32bc-1f22-9058c00f4864/4580789753282.png/600x600bb.jpg"
+  },
+  {
+   "id": "mass-of-the-fermenting-dregs",
+   "artist": "Mass of the Fermenting Dregs",
+   "title": "Mass of the Fermenting Dregs",
+   "year": 2008,
+   "country": "jp",
+   "blurb": "If you've been infected by the YouTube music algorithm, chances are you've heard this: a bright and lean indie-rock/shoegaze release. Keep it on the down low — we can't have it blowing up again.",
+   "appleMusicUrl": "https://music.apple.com/us/album/mass-of-the-fermenting-dregs/1571060373",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/4d/01/464d01e4-1b47-4d4c-4bf0-4ea0a4d43308/21UMGIM51820.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "crystallize",
+   "artist": "Tokyo Shoegazer",
+   "title": "Crystallize",
+   "year": 2011,
+   "country": "jp",
+   "blurb": "Originally overlooked, Crystallize gathered enough momentum over the years to get a remaster from Abbey Road's Alex Wharton — who worked with My Bloody Valentine.",
+   "appleMusicUrl": "https://music.apple.com/us/album/crystallize-remastered/1647304341",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f2/f2/c1/f2f2c148-c713-b128-7b9d-fffd466757f0/4526180630418_HHCD-013D_JK.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "hades",
+   "artist": "My Dead Girlfriend",
+   "title": "Hades: The Nine Stages of Change at the Deceased Remains",
+   "year": 2015,
+   "country": "jp",
+   "blurb": "Someone once said this is 'blissrock', which I will never say out loud. Well-regarded in Japan, and for good reason.",
+   "appleMusicUrl": "https://music.apple.com/us/album/hades-the-nine-stages-of-change-at-the-deceased-remains/1009116697",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/98/25/ed9825e7-821d-3544-a33b-ef7300784637/11099300.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "hikari-no-kakera",
+   "artist": "Walrus",
+   "title": "Hikari no Kakera",
+   "year": 2000,
+   "country": "jp",
+   "blurb": "A challenging record on this list — the experimental and outsider influences open up to devastatingly beautiful payoffs."
+  },
+  {
+   "id": "hikarihimawari",
+   "artist": "Cruyff in the Bedroom",
+   "title": "Hikarihimawari",
+   "year": 2003,
+   "country": "jp",
+   "blurb": "One of the longest-running projects here, dropping records since the late 1990s, influenced by the classics and dream pop groups alike. Still recording, still playing their hometown of Shimokitazawa.",
+   "appleMusicUrl": "https://music.apple.com/us/album/hikarihimawari/1468898136",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/88/11/51/8811514d-ab6b-32b9-ddd9-7f19e45d877b/4538182825419_cov.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "citrus",
+   "artist": "Asobi Seksu",
+   "title": "Citrus",
+   "year": 2006,
+   "country": "us",
+   "blurb": "Despite being a New York group, Yuki Chikudate's impact on the Japanese scene is sizable. Textured, smart songwriting and great production all play a part.",
+   "appleMusicUrl": "https://music.apple.com/us/album/citrus/1280764151",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/b1/93/32b193f0-b1ef-2671-0933-fe49b32513a5/191773674151.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "nightlife-ep",
+   "artist": "Yuragi",
+   "title": "Nightlife EP",
+   "year": 2016,
+   "country": "jp",
+   "blurb": "Energetic and merely four songs — we need more. It captures the drawn-out summer days and the melting away of youthfulness. Now I'm nostalgic.",
+   "appleMusicUrl": "https://music.apple.com/us/album/nightlife-ep/1221328951",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/89/35/68/8935684e-19bb-1b4e-04a2-149dd32ad546/859753455885_cover.jpg/600x600bb.jpg"
+  }
+ ]
 }

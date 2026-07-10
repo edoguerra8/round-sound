@@ -1,300 +1,216 @@
 {
-  "id": "noise-japanoise",
-  "title": "Noise & Japanoise",
-  "family": "experimental",
-  "palette": {
-    "bg": "#fdebd0",
-    "accent": "#e74c3c",
-    "fg": "#1a1a1a"
+ "id": "noise-japanoise",
+ "title": "Noise & Japanoise",
+ "family": "experimental",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Noise & Japanoise: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Merzbow",
+   "title": "Venereology",
+   "year": 1994,
+   "country": "jp",
+   "blurb": "Uscito per Relapse, il disco che portò la Japanoise nel mondo metal.",
+   "startHere": true,
+   "id": "merzbow-venereology",
+   "artworkUrl": "https://i.discogs.com/ItMvB7VxcITSaPesbmg1MklMTdLSA3Fzoc6KTxK14nU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjgz/MTQxLTE2MDgzNTIx/MzQtNzE5MS5wbmc.jpeg"
   },
-  "intro": "Noise & Japanoise: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Merzbow",
-      "title": "Venereology",
-      "year": 1994,
-      "country": "jp",
-      "blurb": "Uscito per Relapse, il disco che portò la Japanoise nel mondo metal.",
-      "startHere": true,
-      "id": "merzbow-venereology",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ItMvB7VxcITSaPesbmg1MklMTdLSA3Fzoc6KTxK14nU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjgz/MTQxLTE2MDgzNTIx/MzQtNzE5MS5wbmc.jpeg"
-    },
-    {
-      "artist": "Masonna",
-      "title": "Inner Mind Mystique",
-      "year": 1996,
-      "country": "jp",
-      "blurb": "Esplosioni psichedeliche di feedback e urla, il noise come catarsi violenta.",
-      "startHere": true,
-      "id": "masonna-inner-mind-mystique",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Km5oM5FqQQc5RAOvvu6rCQpPY1MxRNgnx1lQrInPp9k/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDMz/NC0xNDM1NDg2MDYx/LTIxNjIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Hijokaidan",
-      "title": "Romance",
-      "year": 1990,
-      "country": "jp",
-      "blurb": "Pionieri del noise giapponese, celebri per i concerti distruttivi.",
-      "startHere": false,
-      "id": "hijokaidan-romance",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/9uTVfDZ58aZni5AFc-56Wp6cUfdYB6rEQtjjobOyyh0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjEy/MS0xNTcwNzAwMTM2/LTMwMjkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Incapacitants",
-      "title": "Feedback of NMS",
-      "year": 1994,
-      "country": "jp",
-      "blurb": "Muro di feedback impenetrabile dal duo di impiegati diurni e noiser notturni.",
-      "startHere": false,
-      "id": "incapacitants-feedback-of-nms",
-      "grid": {
-        "col": 4,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Whitehouse",
-      "title": "Bird Seed",
-      "year": 2003,
-      "country": "xx",
-      "blurb": "Power electronics tagliente: il verbo britannico che ispirò la Japanoise.",
-      "startHere": false,
-      "id": "whitehouse-bird-seed",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/X208B9wMEqYYB1IAJrL2YTXJjQP8XzvQ0FTu9fiaJjA/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzgw/MDQtMTI1MjE5MzU2/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Prurient",
-      "title": "Pleasure Ground",
-      "year": 2006,
-      "country": "us",
-      "blurb": "Power electronics americano viscerale e teatrale di Dominick Fernow.",
-      "startHere": false,
-      "id": "prurient-pleasure-ground",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/5WlB9DCYAkcSErtjE0cRHxWyNnXemvVbbjlLImKJnao/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTU3/Ny0xMzg3MDM0Njk4/LTM1NTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Merzbow",
-      "title": "1930",
-      "year": 1998,
-      "country": "jp",
-      "blurb": "Un unico blocco di rumore denso, tra i più apprezzati dai fan.",
-      "startHere": false,
-      "id": "merzbow-1930",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/LVJpyOYz-5gsnYXyEI5bhnXokZCvo_6Cb90XnG1arCA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMTE2/LTEzMTE0NzcwODQu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Boredoms",
-      "title": "Soul Discharge",
-      "year": 1989,
-      "country": "jp",
-      "blurb": "Caos schizofrenico tra punk, noise e follia: la scena Osaka in embrione.",
-      "startHere": false,
-      "id": "boredoms-soul-discharge",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/chDaX-F1mPHa9YjiFHHFa8g-R3-r_dDiZfwxbSWOszc/rs:fit/g:sm/q:90/h:553/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Mjcx/Ni0xNjQ3MDI0ODA5/LTM1NzcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Wolf Eyes",
-      "title": "Burned Mind",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Noise-rock claustrofobico del Michigan, punta del revival americano.",
-      "startHere": false,
-      "id": "wolf-eyes-burned-mind",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/k1pySCJ7TscEpEDlEqnfOt_FzGmXXyW-S58iFb1s8yo/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMzUy/MS0xNDcxMDIzOTA3/LTYyOTMuanBlZw.jpeg"
-    },
-    {
-      "artist": "C.C.C.C.",
-      "title": "Cosmic Coincidence Control Center",
-      "year": 1993,
-      "country": "jp",
-      "blurb": "Noise cosmico e sintetico, versante più 'spaziale' della Japanoise.",
-      "startHere": false,
-      "id": "c-c-c-c-cosmic-coincidence-control-center",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/hXxfCwPt4lDu-gcF1PU1yl3RCNuC5t3hT4LAp8Deqnc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzU3/My0xMzI3OTQ5MTM3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Gerogerigegege",
-      "title": "Tokyo Anal Dynamite",
-      "year": 1990,
-      "country": "jp",
-      "blurb": "Settantacinque brani-lampo tra grindcore e provocazione performativa estrema.",
-      "startHere": false,
-      "id": "the-gerogerigegege-tokyo-anal-dynamite",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/PjWEWIhR36wnBR332bB4ivAcLRRaXr7TspTixGiDHYA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MDU0/Mi0xNjc0OTg0NzUw/LTY1OTkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Aube",
-      "title": "Metal on Metal",
-      "year": 1994,
-      "country": "jp",
-      "blurb": "Akifumi Nakajima elabora un'unica fonte sonora: qui solo metallo.",
-      "startHere": false,
-      "id": "aube-metal-on-metal",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/jB1PzmdVwD8xBaNf5mUfsZUqywPcreDZMXI6oxz1qKQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTg3/NjUtMTI4NDY1NjA4/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Hanatarash",
-      "title": "Hanatarashi",
-      "year": 1985,
-      "country": "jp",
-      "blurb": "Il progetto pre-Boredoms di Eye, tristemente noto per la ruspa in concerto.",
-      "startHere": false,
-      "id": "hanatarash-hanatarashi",
-      "grid": {
-        "col": 3,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Merzbow",
-      "title": "Music for Bondage Performance",
-      "year": 1991,
-      "country": "jp",
-      "blurb": "Uno dei primi lavori a circolare in Occidente, tra rumore e ossessione.",
-      "startHere": false,
-      "id": "merzbow-music-for-bondage-performance",
-      "grid": {
-        "col": 4,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Government Alpha",
-      "title": "Rebirth of Distortion",
-      "year": 2001,
-      "country": "jp",
-      "blurb": "Harsh noise iperattivo di Yasutoshi Yoshida, tutto scarti e sussulti.",
-      "startHere": false,
-      "id": "government-alpha-rebirth-of-distortion",
-      "grid": {
-        "col": 5,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Pain Jerk",
-      "title": "Snake Eater",
-      "year": 2001,
-      "country": "jp",
-      "blurb": "Kohei Gomi: harsh noise iperveloce e frammentato all'estremo.",
-      "startHere": false,
-      "id": "pain-jerk-snake-eater",
-      "grid": {
-        "col": 1,
-        "row": 4
-      }
-    },
-    {
-      "artist": "K2",
-      "title": "Molekular Terrorism",
-      "year": 1994,
-      "country": "jp",
-      "blurb": "Junk noise costruito con rottami metallici manipolati dal vivo.",
-      "startHere": false,
-      "id": "k2-molekular-terrorism",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ocuUTVYfHncss0YsawukGErj4OJe8pPpEy9MkN_wRsM/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTI5/My0xMTM1NTAxMjQ4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Merzbow",
-      "title": "Merzbient",
-      "year": 2010,
-      "country": "jp",
-      "blurb": "Cofanetto di materiale ambient-noise inedito dai primi anni '90.",
-      "startHere": false,
-      "id": "merzbow-merzbient",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/aZYkNhQXiB9XFsreAHbdV_f2GHLY_QsdGUSLCcWIxys/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjYw/NDYtMTI4ODc5MjA2/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Ramleh",
-      "title": "Grace Factory",
-      "year": 1994,
-      "country": "xx",
-      "blurb": "Dalla power electronics al noise-rock, cerniera tra Regno Unito e Giappone.",
-      "startHere": false,
-      "id": "ramleh-grace-factory",
-      "grid": {
-        "col": 4,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Sutcliffe Jügend",
-      "title": "We Spit on Their Graves",
-      "year": 1987,
-      "country": "xx",
-      "blurb": "Cofanetto di power electronics estremo, tra i più disturbanti mai usciti.",
-      "startHere": false,
-      "id": "sutcliffe-jugend-we-spit-on-their-graves",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/4rzSvXz954Gw0GlR7PAVFtNGtmLwHA6GrgAO2DkMEHQ/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNzQ5/NjktMTQ3NDUxMjM1/MS0zNTA2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Nihilist Assault Group",
-      "title": "Nihilism",
-      "year": 1995,
-      "country": "jp",
-      "blurb": "Collaborazione tra membri di Incapacitants e affini: harsh noise puro.",
-      "startHere": false,
-      "id": "nihilist-assault-group-nihilism",
-      "grid": {
-        "col": 1,
-        "row": 5
-      }
-    }
-  ]
+  {
+   "artist": "Masonna",
+   "title": "Inner Mind Mystique",
+   "year": 1996,
+   "country": "jp",
+   "blurb": "Esplosioni psichedeliche di feedback e urla, il noise come catarsi violenta.",
+   "startHere": true,
+   "id": "masonna-inner-mind-mystique",
+   "artworkUrl": "https://i.discogs.com/Km5oM5FqQQc5RAOvvu6rCQpPY1MxRNgnx1lQrInPp9k/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDMz/NC0xNDM1NDg2MDYx/LTIxNjIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Hijokaidan",
+   "title": "Romance",
+   "year": 1990,
+   "country": "jp",
+   "blurb": "Pionieri del noise giapponese, celebri per i concerti distruttivi.",
+   "startHere": false,
+   "id": "hijokaidan-romance",
+   "artworkUrl": "https://i.discogs.com/9uTVfDZ58aZni5AFc-56Wp6cUfdYB6rEQtjjobOyyh0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjEy/MS0xNTcwNzAwMTM2/LTMwMjkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Incapacitants",
+   "title": "Feedback of NMS",
+   "year": 1994,
+   "country": "jp",
+   "blurb": "Muro di feedback impenetrabile dal duo di impiegati diurni e noiser notturni.",
+   "startHere": false,
+   "id": "incapacitants-feedback-of-nms"
+  },
+  {
+   "artist": "Whitehouse",
+   "title": "Bird Seed",
+   "year": 2003,
+   "country": "xx",
+   "blurb": "Power electronics tagliente: il verbo britannico che ispirò la Japanoise.",
+   "startHere": false,
+   "id": "whitehouse-bird-seed",
+   "artworkUrl": "https://i.discogs.com/X208B9wMEqYYB1IAJrL2YTXJjQP8XzvQ0FTu9fiaJjA/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzgw/MDQtMTI1MjE5MzU2/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Prurient",
+   "title": "Pleasure Ground",
+   "year": 2006,
+   "country": "us",
+   "blurb": "Power electronics americano viscerale e teatrale di Dominick Fernow.",
+   "startHere": false,
+   "id": "prurient-pleasure-ground",
+   "artworkUrl": "https://i.discogs.com/5WlB9DCYAkcSErtjE0cRHxWyNnXemvVbbjlLImKJnao/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTU3/Ny0xMzg3MDM0Njk4/LTM1NTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Merzbow",
+   "title": "1930",
+   "year": 1998,
+   "country": "jp",
+   "blurb": "Un unico blocco di rumore denso, tra i più apprezzati dai fan.",
+   "startHere": false,
+   "id": "merzbow-1930",
+   "artworkUrl": "https://i.discogs.com/LVJpyOYz-5gsnYXyEI5bhnXokZCvo_6Cb90XnG1arCA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMTE2/LTEzMTE0NzcwODQu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Boredoms",
+   "title": "Soul Discharge",
+   "year": 1989,
+   "country": "jp",
+   "blurb": "Caos schizofrenico tra punk, noise e follia: la scena Osaka in embrione.",
+   "startHere": false,
+   "id": "boredoms-soul-discharge",
+   "artworkUrl": "https://i.discogs.com/chDaX-F1mPHa9YjiFHHFa8g-R3-r_dDiZfwxbSWOszc/rs:fit/g:sm/q:90/h:553/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Mjcx/Ni0xNjQ3MDI0ODA5/LTM1NzcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Wolf Eyes",
+   "title": "Burned Mind",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Noise-rock claustrofobico del Michigan, punta del revival americano.",
+   "startHere": false,
+   "id": "wolf-eyes-burned-mind",
+   "artworkUrl": "https://i.discogs.com/k1pySCJ7TscEpEDlEqnfOt_FzGmXXyW-S58iFb1s8yo/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMzUy/MS0xNDcxMDIzOTA3/LTYyOTMuanBlZw.jpeg"
+  },
+  {
+   "artist": "C.C.C.C.",
+   "title": "Cosmic Coincidence Control Center",
+   "year": 1993,
+   "country": "jp",
+   "blurb": "Noise cosmico e sintetico, versante più 'spaziale' della Japanoise.",
+   "startHere": false,
+   "id": "c-c-c-c-cosmic-coincidence-control-center",
+   "artworkUrl": "https://i.discogs.com/hXxfCwPt4lDu-gcF1PU1yl3RCNuC5t3hT4LAp8Deqnc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzU3/My0xMzI3OTQ5MTM3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Gerogerigegege",
+   "title": "Tokyo Anal Dynamite",
+   "year": 1990,
+   "country": "jp",
+   "blurb": "Settantacinque brani-lampo tra grindcore e provocazione performativa estrema.",
+   "startHere": false,
+   "id": "the-gerogerigegege-tokyo-anal-dynamite",
+   "artworkUrl": "https://i.discogs.com/PjWEWIhR36wnBR332bB4ivAcLRRaXr7TspTixGiDHYA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MDU0/Mi0xNjc0OTg0NzUw/LTY1OTkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Aube",
+   "title": "Metal on Metal",
+   "year": 1994,
+   "country": "jp",
+   "blurb": "Akifumi Nakajima elabora un'unica fonte sonora: qui solo metallo.",
+   "startHere": false,
+   "id": "aube-metal-on-metal",
+   "artworkUrl": "https://i.discogs.com/jB1PzmdVwD8xBaNf5mUfsZUqywPcreDZMXI6oxz1qKQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTg3/NjUtMTI4NDY1NjA4/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Hanatarash",
+   "title": "Hanatarashi",
+   "year": 1985,
+   "country": "jp",
+   "blurb": "Il progetto pre-Boredoms di Eye, tristemente noto per la ruspa in concerto.",
+   "startHere": false,
+   "id": "hanatarash-hanatarashi"
+  },
+  {
+   "artist": "Merzbow",
+   "title": "Music for Bondage Performance",
+   "year": 1991,
+   "country": "jp",
+   "blurb": "Uno dei primi lavori a circolare in Occidente, tra rumore e ossessione.",
+   "startHere": false,
+   "id": "merzbow-music-for-bondage-performance"
+  },
+  {
+   "artist": "Government Alpha",
+   "title": "Rebirth of Distortion",
+   "year": 2001,
+   "country": "jp",
+   "blurb": "Harsh noise iperattivo di Yasutoshi Yoshida, tutto scarti e sussulti.",
+   "startHere": false,
+   "id": "government-alpha-rebirth-of-distortion"
+  },
+  {
+   "artist": "Pain Jerk",
+   "title": "Snake Eater",
+   "year": 2001,
+   "country": "jp",
+   "blurb": "Kohei Gomi: harsh noise iperveloce e frammentato all'estremo.",
+   "startHere": false,
+   "id": "pain-jerk-snake-eater"
+  },
+  {
+   "artist": "K2",
+   "title": "Molekular Terrorism",
+   "year": 1994,
+   "country": "jp",
+   "blurb": "Junk noise costruito con rottami metallici manipolati dal vivo.",
+   "startHere": false,
+   "id": "k2-molekular-terrorism",
+   "artworkUrl": "https://i.discogs.com/ocuUTVYfHncss0YsawukGErj4OJe8pPpEy9MkN_wRsM/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTI5/My0xMTM1NTAxMjQ4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Merzbow",
+   "title": "Merzbient",
+   "year": 2010,
+   "country": "jp",
+   "blurb": "Cofanetto di materiale ambient-noise inedito dai primi anni '90.",
+   "startHere": false,
+   "id": "merzbow-merzbient",
+   "artworkUrl": "https://i.discogs.com/aZYkNhQXiB9XFsreAHbdV_f2GHLY_QsdGUSLCcWIxys/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjYw/NDYtMTI4ODc5MjA2/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ramleh",
+   "title": "Grace Factory",
+   "year": 1994,
+   "country": "xx",
+   "blurb": "Dalla power electronics al noise-rock, cerniera tra Regno Unito e Giappone.",
+   "startHere": false,
+   "id": "ramleh-grace-factory"
+  },
+  {
+   "artist": "Sutcliffe Jügend",
+   "title": "We Spit on Their Graves",
+   "year": 1987,
+   "country": "xx",
+   "blurb": "Cofanetto di power electronics estremo, tra i più disturbanti mai usciti.",
+   "startHere": false,
+   "id": "sutcliffe-jugend-we-spit-on-their-graves",
+   "artworkUrl": "https://i.discogs.com/4rzSvXz954Gw0GlR7PAVFtNGtmLwHA6GrgAO2DkMEHQ/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNzQ5/NjktMTQ3NDUxMjM1/MS0zNTA2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Nihilist Assault Group",
+   "title": "Nihilism",
+   "year": 1995,
+   "country": "jp",
+   "blurb": "Collaborazione tra membri di Incapacitants e affini: harsh noise puro.",
+   "startHere": false,
+   "id": "nihilist-assault-group-nihilism"
+  }
+ ]
 }

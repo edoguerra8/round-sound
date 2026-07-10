@@ -1,349 +1,253 @@
 {
-  "id": "art-rock",
-  "title": "Art Rock",
-  "family": "rock",
-  "palette": {
-    "bg": "#fdebd0",
-    "accent": "#e74c3c",
-    "fg": "#1a1a1a"
+ "id": "art-rock",
+ "title": "Art Rock",
+ "family": "rock",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Art Rock: 24 album essenziali.",
+ "albums": [
+  {
+   "artist": "The Velvet Underground",
+   "title": "The Velvet Underground & Nico",
+   "year": 1967,
+   "country": "us",
+   "blurb": "La banana di Warhol: il disco che fonda tutto il rock alternativo",
+   "startHere": true,
+   "id": "the-velvet-underground-the-velvet-underground-nico",
+   "artworkUrl": "https://i.discogs.com/NaIEF3H4Rh1TV72Hk-7JvL0ttJqEsvVy0MuCOnLUXnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTk1/NjItMTMyOTI1ODMz/My5qcGVn.jpeg"
   },
-  "intro": "Art Rock: 24 album essenziali.",
-  "albums": [
-    {
-      "artist": "The Velvet Underground",
-      "title": "The Velvet Underground & Nico",
-      "year": 1967,
-      "country": "us",
-      "blurb": "La banana di Warhol: il disco che fonda tutto il rock alternativo",
-      "startHere": true,
-      "id": "the-velvet-underground-the-velvet-underground-nico",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/NaIEF3H4Rh1TV72Hk-7JvL0ttJqEsvVy0MuCOnLUXnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTk1/NjItMTMyOTI1ODMz/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Beach Boys",
-      "title": "Pet Sounds",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Wilson trasforma il pop in sinfonia adolescente: vertice assoluto",
-      "startHere": true,
-      "id": "the-beach-boys-pet-sounds",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/VDbRNf7Cf5uJHQTrimMhIsLRQnr1lh2ytydU9C_98QY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NDU3/MjAtMTUwNTQxMTQ1/My03MTM3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "David Bowie",
-      "title": "Low",
-      "year": 1977,
-      "country": "gb",
-      "blurb": "Berlino, Eno e la malinconia sintetica: mezzo canzoni, mezzo ambient",
-      "startHere": true,
-      "id": "david-bowie-low",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/U3pqMqj3_qkfW3A7TSy0MJCOfaPuERLdNEWjjxgFjRs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjE2/Ni0xMjc1NjI1NjQ5/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "David Bowie",
-      "title": "Hunky Dory",
-      "year": 1971,
-      "country": "gb",
-      "blurb": "Life on Mars? e la scrittura al pianoforte: il Bowie più classico",
-      "startHere": true,
-      "id": "david-bowie-hunky-dory",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/IZRdkq5nssuixWy1OaXshzUlLIYf-pWoep_zfBNxaaw/rs:fit/g:sm/q:90/h:602/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNjIw/ODgtMTQ3MDc3NDI1/NS0yOTQ0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Talking Heads",
-      "title": "Remain in Light",
-      "year": 1980,
-      "country": "us",
-      "blurb": "Afrobeat, loop e ansia moderna: Byrne ed Eno ridefiniscono il rock",
-      "startHere": true,
-      "id": "talking-heads-remain-in-light",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/rHJU3UXR0FAkeUkU4vZpdpF3XwsLoJeitBnQVCxjRQQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjQ5/MS0xNTQxOTQ1NDcy/LTQ3OTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Velvet Underground",
-      "title": "White Light/White Heat",
-      "year": 1968,
-      "country": "us",
-      "blurb": "Sister Ray: diciassette minuti di feedback come atto estetico",
-      "startHere": false,
-      "id": "the-velvet-underground-white-light-white-heat",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/3IVdrWOBYbMybKTtDESZYum5oseM0_7V3DMQB2n_R0c/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjAz/MC0xNTg5Mjk1MzU0/LTc2NzcuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Velvet Underground",
-      "title": "The Velvet Underground",
-      "year": 1969,
-      "country": "us",
-      "blurb": "La quiete dopo il rumore: intimità e Pale Blue Eyes",
-      "startHere": false,
-      "id": "the-velvet-underground-the-velvet-underground",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/6oDQBitMDP9rojiG0YJSOYpAK3E9kL51qcsJ5pzEFQk/rs:fit/g:sm/q:90/h:394/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3Nzc2/MzctMTQyNzUwMzg4/My01MjE5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "David Bowie",
-      "title": "Station to Station",
-      "year": 1976,
-      "country": "gb",
-      "blurb": "Il Duca Bianco tra funk e krautrock: transizione magistrale",
-      "startHere": false,
-      "id": "david-bowie-station-to-station",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/P9GlAOWcpU7_8C7B2GD6x6Rvna8R0tMaCjEPt-nQASc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MjU1/NDAtMTM3NDQzMTU4/My00OTgyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "David Bowie",
-      "title": "Heroes",
-      "year": 1977,
-      "country": "gb",
-      "blurb": "Il muro, Fripp e l'inno: il capitolo berlinese più epico",
-      "startHere": false,
-      "id": "david-bowie-heroes",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/CR5bSa22ssiYYrDRQimGHuQL3ewg_mzwE5NsXpcqLm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjYx/MjMtMTY1MzU1NDM5/OC0zNzY3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Roxy Music",
-      "title": "For Your Pleasure",
-      "year": 1973,
-      "country": "gb",
-      "blurb": "Ferry ed Eno all'ultimo round: l'art rock più elegante e inquieto",
-      "startHere": false,
-      "id": "roxy-music-for-your-pleasure",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/dnQBnaCOaeHx9bPhZixprdukvIdHTN39KEiunR5SgTY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDg5/OTQtMTUzMDgwMDM3/MS0zMjM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Brian Eno",
-      "title": "Another Green World",
-      "year": 1975,
-      "country": "gb",
-      "blurb": "Tra canzone e ambient: il disco più amato del primo Eno",
-      "startHere": false,
-      "id": "brian-eno-another-green-world",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/FH6iA4uqs0-aYrUzI-PSe3Xj8km_VNbfkjAe7UyUn-8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Njcw/OC0xMzg1NzY1OTgw/LTMxMzIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Captain Beefheart and His Magic Band",
-      "title": "Trout Mask Replica",
-      "year": 1969,
-      "country": "us",
-      "blurb": "Il disco più ostico del canone: blues cubista, influenza infinita",
-      "startHere": false,
-      "id": "captain-beefheart-and-his-magic-band-trout-mask-replica",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/UodLW_JKkFcJ8DXpfqleYsEwBRrtlMmvSAQP0yJB2wk/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/MzUtMTM0NDgzMTUw/Ny05NjM4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kate Bush",
-      "title": "Hounds of Love",
-      "year": 1985,
-      "country": "gb",
-      "blurb": "Due suite, un capolavoro: l'art pop femminile che fa scuola",
-      "startHere": false,
-      "id": "kate-bush-hounds-of-love",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Q5ff8RLDjCctXg_yQH1rCKoJ99js9Axd6dmNBiWdVDI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzE2/My0xNzY4MDUyNjg1/LTI1MTYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Roxy Music",
-      "title": "Roxy Music",
-      "year": 1972,
-      "country": "gb",
-      "blurb": "Retrofuturismo e kitsch colto: il debutto che spiazza tutti",
-      "startHere": false,
-      "id": "roxy-music-roxy-music",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/4lMp_d1VnE5REooa6BgfnOB86A3UFOuY-rM_bN84mz0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDE4/NjUtMTcxMDkzNjIx/NC02NTIyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Brian Eno",
-      "title": "Here Come the Warm Jets",
-      "year": 1974,
-      "country": "gb",
-      "blurb": "Pop deviato da non musicista: strategie oblique in azione",
-      "startHere": false,
-      "id": "brian-eno-here-come-the-warm-jets",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/poAQFyIzkXAabcSuzfjjSjZ-9fsouwq8MUEmbQNsYZ0/rs:fit/g:sm/q:90/h:502/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDI4/ODctMTI4ODQwOTY5/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Talking Heads",
-      "title": "Fear of Music",
-      "year": 1979,
-      "country": "us",
-      "blurb": "Paranoia urbana in tracce-lemma: il preludio teso al capolavoro",
-      "startHere": false,
-      "id": "talking-heads-fear-of-music",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/uslqEpobhNgqiLTgC7lh9dk6CQqawAgLQVd52agi-64/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjQ4/OS0xNDM0NTczMTA5/LTQ5ODkuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Mothers of Invention",
-      "title": "We're Only in It for the Money",
-      "year": 1968,
-      "country": "us",
-      "blurb": "Zappa sbeffeggia hippie e Sgt Pepper: satira e montaggio geniali",
-      "startHere": false,
-      "id": "the-mothers-of-invention-we-re-only-in-it-for-the-money",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/mAiABVO77nUkZLUjuqYXFhTl9PoR3BQN_0Ga_vMVy0U/rs:fit/g:sm/q:90/h:621/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTI1/OC0xNTU1MTgwNjA1/LTM2MzMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Peter Gabriel",
-      "title": "Peter Gabriel (Melt)",
-      "year": 1980,
-      "country": "gb",
-      "blurb": "Batteria senza piatti e Biko: l'art rock politico degli ottanta",
-      "startHere": false,
-      "id": "peter-gabriel-peter-gabriel-melt",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/eJcLqs2KAIT2kmKCVLqMiOyXTbW4nvyo9AZ3Td4jkk0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njg4/NzItMTQxNjUzMzAx/NC03MDI3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Scott Walker",
-      "title": "Scott 4",
-      "year": 1969,
-      "country": "gb",
-      "blurb": "Crooner esistenzialista e Bergman: flop epocale, oggi canone",
-      "startHere": false,
-      "id": "scott-walker-scott-4",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/I-n-SauHm0BfFbkt6dH-3LyDKqgAgRfc3CEf4Y15YpM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzQz/NDMtMTU4MDQ2MDYw/Mi0zNjAxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Nico",
-      "title": "The Marble Index",
-      "year": 1968,
-      "country": "de",
-      "blurb": "Harmonium e gelo: l'avanguardia gotica che anticipa il dark",
-      "startHere": false,
-      "id": "nico-the-marble-index",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/PwMKlH6jGM9d7tkW-xJKArHUirYW5DUXZR1hO1OzhvM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODg2/MzktMTYzNTg2NDkx/NC03NTg3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Todd Rundgren",
-      "title": "A Wizard, a True Star",
-      "year": 1973,
-      "country": "us",
-      "blurb": "Flusso pop frantumato in studio: psichedelia sintetica visionaria",
-      "startHere": false,
-      "id": "todd-rundgren-a-wizard-a-true-star",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/J_oSwV7rw0J4eXG5phGxzdLF9rD_q4gRRFOGO7eFh2Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDQ0/NC0xNjUxMDc2NTE5/LTUyNjIuanBlZw.jpeg"
-    },
-    {
-      "artist": "John Cale",
-      "title": "Paris 1919",
-      "year": 1973,
-      "country": "gb",
-      "blurb": "Il gallese dei Velvet in versione orchestrale: eleganza letteraria",
-      "startHere": false,
-      "id": "john-cale-paris-1919",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/O6JM_ZAmN5Ubr1Ra25BeIrzAgR6UmzfPI5LVCKhAWiE/rs:fit/g:sm/q:90/h:478/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg5/NDEtMTQxMzAxMDA2/NC0xNzYzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Robert Wyatt",
-      "title": "Rock Bottom",
-      "year": 1974,
-      "country": "gb",
-      "blurb": "Dopo la caduta: dolore e meraviglia in un disco unico al mondo",
-      "startHere": false,
-      "id": "robert-wyatt-rock-bottom",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/3IF4bUKii7JGb8Kp6UI0TxWEc2Z35z9Gb34k3LHPnFU/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODYx/NS0xNzUzNjE4MDM4/LTY3MjcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Laurie Anderson",
-      "title": "Big Science",
-      "year": 1982,
-      "country": "us",
-      "blurb": "O Superman: la performance art entra in classifica",
-      "startHere": false,
-      "id": "laurie-anderson-big-science",
-      "grid": {
-        "col": 4,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/zkVZQybwv5FFFPS3uJzA942obNunWymrrHeKOo59ll8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTYz/OC0xMTk5NjM4ODIy/LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "The Beach Boys",
+   "title": "Pet Sounds",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Wilson trasforma il pop in sinfonia adolescente: vertice assoluto",
+   "startHere": true,
+   "id": "the-beach-boys-pet-sounds",
+   "artworkUrl": "https://i.discogs.com/VDbRNf7Cf5uJHQTrimMhIsLRQnr1lh2ytydU9C_98QY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NDU3/MjAtMTUwNTQxMTQ1/My03MTM3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "David Bowie",
+   "title": "Low",
+   "year": 1977,
+   "country": "gb",
+   "blurb": "Berlino, Eno e la malinconia sintetica: mezzo canzoni, mezzo ambient",
+   "startHere": true,
+   "id": "david-bowie-low",
+   "artworkUrl": "https://i.discogs.com/U3pqMqj3_qkfW3A7TSy0MJCOfaPuERLdNEWjjxgFjRs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjE2/Ni0xMjc1NjI1NjQ5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "David Bowie",
+   "title": "Hunky Dory",
+   "year": 1971,
+   "country": "gb",
+   "blurb": "Life on Mars? e la scrittura al pianoforte: il Bowie più classico",
+   "startHere": true,
+   "id": "david-bowie-hunky-dory",
+   "artworkUrl": "https://i.discogs.com/IZRdkq5nssuixWy1OaXshzUlLIYf-pWoep_zfBNxaaw/rs:fit/g:sm/q:90/h:602/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNjIw/ODgtMTQ3MDc3NDI1/NS0yOTQ0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Talking Heads",
+   "title": "Remain in Light",
+   "year": 1980,
+   "country": "us",
+   "blurb": "Afrobeat, loop e ansia moderna: Byrne ed Eno ridefiniscono il rock",
+   "startHere": true,
+   "id": "talking-heads-remain-in-light",
+   "artworkUrl": "https://i.discogs.com/rHJU3UXR0FAkeUkU4vZpdpF3XwsLoJeitBnQVCxjRQQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjQ5/MS0xNTQxOTQ1NDcy/LTQ3OTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Velvet Underground",
+   "title": "White Light/White Heat",
+   "year": 1968,
+   "country": "us",
+   "blurb": "Sister Ray: diciassette minuti di feedback come atto estetico",
+   "startHere": false,
+   "id": "the-velvet-underground-white-light-white-heat",
+   "artworkUrl": "https://i.discogs.com/3IVdrWOBYbMybKTtDESZYum5oseM0_7V3DMQB2n_R0c/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjAz/MC0xNTg5Mjk1MzU0/LTc2NzcuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Velvet Underground",
+   "title": "The Velvet Underground",
+   "year": 1969,
+   "country": "us",
+   "blurb": "La quiete dopo il rumore: intimità e Pale Blue Eyes",
+   "startHere": false,
+   "id": "the-velvet-underground-the-velvet-underground",
+   "artworkUrl": "https://i.discogs.com/6oDQBitMDP9rojiG0YJSOYpAK3E9kL51qcsJ5pzEFQk/rs:fit/g:sm/q:90/h:394/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3Nzc2/MzctMTQyNzUwMzg4/My01MjE5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "David Bowie",
+   "title": "Station to Station",
+   "year": 1976,
+   "country": "gb",
+   "blurb": "Il Duca Bianco tra funk e krautrock: transizione magistrale",
+   "startHere": false,
+   "id": "david-bowie-station-to-station",
+   "artworkUrl": "https://i.discogs.com/P9GlAOWcpU7_8C7B2GD6x6Rvna8R0tMaCjEPt-nQASc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MjU1/NDAtMTM3NDQzMTU4/My00OTgyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "David Bowie",
+   "title": "Heroes",
+   "year": 1977,
+   "country": "gb",
+   "blurb": "Il muro, Fripp e l'inno: il capitolo berlinese più epico",
+   "startHere": false,
+   "id": "david-bowie-heroes",
+   "artworkUrl": "https://i.discogs.com/CR5bSa22ssiYYrDRQimGHuQL3ewg_mzwE5NsXpcqLm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjYx/MjMtMTY1MzU1NDM5/OC0zNzY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Roxy Music",
+   "title": "For Your Pleasure",
+   "year": 1973,
+   "country": "gb",
+   "blurb": "Ferry ed Eno all'ultimo round: l'art rock più elegante e inquieto",
+   "startHere": false,
+   "id": "roxy-music-for-your-pleasure",
+   "artworkUrl": "https://i.discogs.com/dnQBnaCOaeHx9bPhZixprdukvIdHTN39KEiunR5SgTY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDg5/OTQtMTUzMDgwMDM3/MS0zMjM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Brian Eno",
+   "title": "Another Green World",
+   "year": 1975,
+   "country": "gb",
+   "blurb": "Tra canzone e ambient: il disco più amato del primo Eno",
+   "startHere": false,
+   "id": "brian-eno-another-green-world",
+   "artworkUrl": "https://i.discogs.com/FH6iA4uqs0-aYrUzI-PSe3Xj8km_VNbfkjAe7UyUn-8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Njcw/OC0xMzg1NzY1OTgw/LTMxMzIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Captain Beefheart and His Magic Band",
+   "title": "Trout Mask Replica",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Il disco più ostico del canone: blues cubista, influenza infinita",
+   "startHere": false,
+   "id": "captain-beefheart-and-his-magic-band-trout-mask-replica",
+   "artworkUrl": "https://i.discogs.com/UodLW_JKkFcJ8DXpfqleYsEwBRrtlMmvSAQP0yJB2wk/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/MzUtMTM0NDgzMTUw/Ny05NjM4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kate Bush",
+   "title": "Hounds of Love",
+   "year": 1985,
+   "country": "gb",
+   "blurb": "Due suite, un capolavoro: l'art pop femminile che fa scuola",
+   "startHere": false,
+   "id": "kate-bush-hounds-of-love",
+   "artworkUrl": "https://i.discogs.com/Q5ff8RLDjCctXg_yQH1rCKoJ99js9Axd6dmNBiWdVDI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzE2/My0xNzY4MDUyNjg1/LTI1MTYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Roxy Music",
+   "title": "Roxy Music",
+   "year": 1972,
+   "country": "gb",
+   "blurb": "Retrofuturismo e kitsch colto: il debutto che spiazza tutti",
+   "startHere": false,
+   "id": "roxy-music-roxy-music",
+   "artworkUrl": "https://i.discogs.com/4lMp_d1VnE5REooa6BgfnOB86A3UFOuY-rM_bN84mz0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDE4/NjUtMTcxMDkzNjIx/NC02NTIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Brian Eno",
+   "title": "Here Come the Warm Jets",
+   "year": 1974,
+   "country": "gb",
+   "blurb": "Pop deviato da non musicista: strategie oblique in azione",
+   "startHere": false,
+   "id": "brian-eno-here-come-the-warm-jets",
+   "artworkUrl": "https://i.discogs.com/poAQFyIzkXAabcSuzfjjSjZ-9fsouwq8MUEmbQNsYZ0/rs:fit/g:sm/q:90/h:502/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDI4/ODctMTI4ODQwOTY5/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Talking Heads",
+   "title": "Fear of Music",
+   "year": 1979,
+   "country": "us",
+   "blurb": "Paranoia urbana in tracce-lemma: il preludio teso al capolavoro",
+   "startHere": false,
+   "id": "talking-heads-fear-of-music",
+   "artworkUrl": "https://i.discogs.com/uslqEpobhNgqiLTgC7lh9dk6CQqawAgLQVd52agi-64/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjQ4/OS0xNDM0NTczMTA5/LTQ5ODkuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Mothers of Invention",
+   "title": "We're Only in It for the Money",
+   "year": 1968,
+   "country": "us",
+   "blurb": "Zappa sbeffeggia hippie e Sgt Pepper: satira e montaggio geniali",
+   "startHere": false,
+   "id": "the-mothers-of-invention-we-re-only-in-it-for-the-money",
+   "artworkUrl": "https://i.discogs.com/mAiABVO77nUkZLUjuqYXFhTl9PoR3BQN_0Ga_vMVy0U/rs:fit/g:sm/q:90/h:621/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTI1/OC0xNTU1MTgwNjA1/LTM2MzMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Peter Gabriel",
+   "title": "Peter Gabriel (Melt)",
+   "year": 1980,
+   "country": "gb",
+   "blurb": "Batteria senza piatti e Biko: l'art rock politico degli ottanta",
+   "startHere": false,
+   "id": "peter-gabriel-peter-gabriel-melt",
+   "artworkUrl": "https://i.discogs.com/eJcLqs2KAIT2kmKCVLqMiOyXTbW4nvyo9AZ3Td4jkk0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njg4/NzItMTQxNjUzMzAx/NC03MDI3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Scott Walker",
+   "title": "Scott 4",
+   "year": 1969,
+   "country": "gb",
+   "blurb": "Crooner esistenzialista e Bergman: flop epocale, oggi canone",
+   "startHere": false,
+   "id": "scott-walker-scott-4",
+   "artworkUrl": "https://i.discogs.com/I-n-SauHm0BfFbkt6dH-3LyDKqgAgRfc3CEf4Y15YpM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzQz/NDMtMTU4MDQ2MDYw/Mi0zNjAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Nico",
+   "title": "The Marble Index",
+   "year": 1968,
+   "country": "de",
+   "blurb": "Harmonium e gelo: l'avanguardia gotica che anticipa il dark",
+   "startHere": false,
+   "id": "nico-the-marble-index",
+   "artworkUrl": "https://i.discogs.com/PwMKlH6jGM9d7tkW-xJKArHUirYW5DUXZR1hO1OzhvM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODg2/MzktMTYzNTg2NDkx/NC03NTg3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Todd Rundgren",
+   "title": "A Wizard, a True Star",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Flusso pop frantumato in studio: psichedelia sintetica visionaria",
+   "startHere": false,
+   "id": "todd-rundgren-a-wizard-a-true-star",
+   "artworkUrl": "https://i.discogs.com/J_oSwV7rw0J4eXG5phGxzdLF9rD_q4gRRFOGO7eFh2Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDQ0/NC0xNjUxMDc2NTE5/LTUyNjIuanBlZw.jpeg"
+  },
+  {
+   "artist": "John Cale",
+   "title": "Paris 1919",
+   "year": 1973,
+   "country": "gb",
+   "blurb": "Il gallese dei Velvet in versione orchestrale: eleganza letteraria",
+   "startHere": false,
+   "id": "john-cale-paris-1919",
+   "artworkUrl": "https://i.discogs.com/O6JM_ZAmN5Ubr1Ra25BeIrzAgR6UmzfPI5LVCKhAWiE/rs:fit/g:sm/q:90/h:478/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDg5/NDEtMTQxMzAxMDA2/NC0xNzYzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Robert Wyatt",
+   "title": "Rock Bottom",
+   "year": 1974,
+   "country": "gb",
+   "blurb": "Dopo la caduta: dolore e meraviglia in un disco unico al mondo",
+   "startHere": false,
+   "id": "robert-wyatt-rock-bottom",
+   "artworkUrl": "https://i.discogs.com/3IF4bUKii7JGb8Kp6UI0TxWEc2Z35z9Gb34k3LHPnFU/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODYx/NS0xNzUzNjE4MDM4/LTY3MjcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Laurie Anderson",
+   "title": "Big Science",
+   "year": 1982,
+   "country": "us",
+   "blurb": "O Superman: la performance art entra in classifica",
+   "startHere": false,
+   "id": "laurie-anderson-big-science",
+   "artworkUrl": "https://i.discogs.com/zkVZQybwv5FFFPS3uJzA942obNunWymrrHeKOo59ll8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTYz/OC0xMTk5NjM4ODIy/LmpwZWc.jpeg"
+  }
+ ]
 }

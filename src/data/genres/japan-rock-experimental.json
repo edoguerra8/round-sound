@@ -1,0 +1,214 @@
+{
+ "id": "japan-rock-experimental",
+ "title": "Japan: Rock & Experimentation",
+ "family": "asia",
+ "palette": {
+  "bg": "#f4ecf7",
+  "accent": "#8e44ad",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Giappone: rock & sperimentazione: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Happy End",
+   "title": "Kazemachi Roman",
+   "year": 1971,
+   "country": "jp",
+   "blurb": "Il disco che inventò il rock in giapponese: folk-rock alla West Coast e liriche di Takashi Matsumoto.",
+   "startHere": true,
+   "id": "happy-end-kazemachi-roman"
+  },
+  {
+   "artist": "Fishmans",
+   "title": "Long Season",
+   "year": 1996,
+   "country": "jp",
+   "blurb": "Un'unica suite dub-pop di 35 minuti: il capolavoro sospeso e commovente di Shinji Sato.",
+   "startHere": true,
+   "id": "fishmans-long-season",
+   "artworkUrl": "https://i.discogs.com/s_Fq8roLffQav67FxRB9IBrIpSy1zr72tDrXB6ufeJk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjIw/MzgtMTcwNDk5Mzk5/MS01NTMyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Boredoms",
+   "title": "Super æ",
+   "year": 1998,
+   "country": "jp",
+   "blurb": "Dal noise all'estasi tribale-psichedelica: batterie multiple e trance cosmica di Yamataka Eye.",
+   "startHere": true,
+   "id": "boredoms-super-ae",
+   "artworkUrl": "https://i.discogs.com/eMoH66zJ7bNBKnH_GuI2E1J6Iz1VwwaDq6ADvwobrcg/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzM2/OC0xNDM0MDMyMzU5/LTc2MzQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Fishmans",
+   "title": "Kuchu Camp",
+   "year": 1996,
+   "country": "jp",
+   "blurb": "Dub, pop e malinconia galleggiante: 'Night Cruising' e il suono più iconico della band.",
+   "startHere": false,
+   "id": "fishmans-kuchu-camp",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/41/2a/6b/412a6bcb-68ac-e2f1-9598-198ffa36cdaf/00602567908593.rgb.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/kuuchuu-camp/1416941115"
+  },
+  {
+   "artist": "Haruomi Hosono",
+   "title": "Hosono House",
+   "year": 1973,
+   "country": "jp",
+   "blurb": "L'ex Happy End registra un capolavoro folk-rock casalingo prima di inventare la techno-pop con gli YMO.",
+   "startHere": false,
+   "id": "haruomi-hosono-hosono-house",
+   "artworkUrl": "https://i.discogs.com/IXnr4j4TTydOGnRgne33thGFV7gfaiG0d4UaSmTpiEE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjMz/MjgxLTE1MzkyNTk3/ODUtNzY1Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Les Rallizes Dénudés",
+   "title": "'77 Live",
+   "year": 1991,
+   "country": "jp",
+   "blurb": "Il feedback più radicale e leggendario del Giappone underground: rock nichilista al limite del noise.",
+   "startHere": false,
+   "id": "les-rallizes-denudes-77-live",
+   "artworkUrl": "https://i.discogs.com/6Z7MVkwCwFUFrcucjQbcgdX297SJiuaUAe8uFn2-5M8/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDQy/MzMtMTYzMTYxMDg0/NS0xNzc1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Flower Travellin' Band",
+   "title": "Satori",
+   "year": 1971,
+   "country": "jp",
+   "blurb": "Heavy psych proto-metal con voce ululante e riff da raga: uno dei dischi hard più visionari dell'epoca.",
+   "startHere": false,
+   "id": "flower-travellin-band-satori",
+   "artworkUrl": "https://i.discogs.com/4FWb8YHwQ3lqBV77uGq5EhOhyM9hGBKnjPUe0S6CXJI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzcz/ODMtMTUxMDk3NTEy/Ni0zMjQzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Boris",
+   "title": "Pink",
+   "year": 2005,
+   "country": "jp",
+   "blurb": "Drone, stoner e shoegaze fusi in una parete di suono: il disco che portò i Boris nel mondo.",
+   "startHere": false,
+   "id": "boris-pink",
+   "artworkUrl": "https://i.discogs.com/SFkNLB0w0lNIeYu6b7t2xdEJmSHIa6TEdgThsVtHm10/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMjk2/NS0xNzE0MzY4NzEw/LTI1NTEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Merzbow",
+   "title": "Pulse Demon",
+   "year": 1996,
+   "country": "jp",
+   "blurb": "Il vertice del noise mondiale: Masami Akita costruisce muri di rumore puro e implacabile.",
+   "startHere": false,
+   "id": "merzbow-pulse-demon",
+   "artworkUrl": "https://i.discogs.com/AOhYKtruD0E6XlD2TriQ9KAnPVgL3tF7_RHFJb-3cSk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjUx/NDkyLTE2MDYwMDY3/NTMtODQyNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ghost",
+   "title": "Hypnotic Underworld",
+   "year": 2004,
+   "country": "jp",
+   "blurb": "Psichedelia acid-folk cosmica: il collettivo di Masaki Batoh tra raga, jazz e trance rituale.",
+   "startHere": false,
+   "id": "ghost-hypnotic-underworld",
+   "artworkUrl": "https://i.discogs.com/ySGvKeyZ55WKoNIrxkWW4NU0RWF58lu0P4HVRvGuVlM/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM1/NTQtMTQyODAxNDY3/Ni02MTYxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Acid Mothers Temple",
+   "title": "La Nòvia",
+   "year": 2000,
+   "country": "jp",
+   "blurb": "Space-rock cosmico interminabile: Kawabata Makoto e la sua orchestra psichedelica in delirio.",
+   "startHere": false,
+   "id": "acid-mothers-temple-la-novia",
+   "artworkUrl": "https://i.discogs.com/fTqlEOMD9sb3hzsk0tERSOlTjgX3KUyHoz31-zFShyQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTE1/NjMtMTQ5MTYyMDg2/MS04NDYzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pizzicato Five",
+   "title": "Made in USA",
+   "year": 1994,
+   "country": "jp",
+   "blurb": "L'esportazione dello Shibuya-kei: lounge, easy listening e ironia pop kitsch della Tokyo cool.",
+   "startHere": false,
+   "id": "pizzicato-five-made-in-usa",
+   "artworkUrl": "https://i.discogs.com/Gr4OTHabCxbMoxEXJMBwCjlxlf75k6PJSh4rYP9CRtw/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzU4/NS0xMjkzMTEyNTA5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Shintaro Sakamoto",
+   "title": "How to Live with a Phantom",
+   "year": 2011,
+   "country": "jp",
+   "blurb": "L'ex Yura Yura Teikoku vira su un pop-soul obliquo e ipnotico: eleganza aliena e straniante.",
+   "startHere": false,
+   "id": "shintaro-sakamoto-how-to-live-with-a-phantom",
+   "artworkUrl": "https://i.discogs.com/Z6OxSXX5I-829_4g577dz0cbkLbLnEp9iZjD7yz-JF0/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcz/NTQtMTM0NjY4MDA2/OS0yMjU2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Yura Yura Teikoku",
+   "title": "Yura Yura Teikoku",
+   "year": 2007,
+   "country": "jp",
+   "blurb": "Il trio psichedelico più influente del rock giapponese moderno: groove ipnotici e minimalismo acido.",
+   "startHere": false,
+   "id": "yura-yura-teikoku-yura-yura-teikoku",
+   "artworkUrl": "https://i.discogs.com/CQHgU8IB-gZW3G9APn6DwAyUfp4Z1L60HWrfKrZ4UmI/rs:fit/g:sm/q:90/h:832/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDQ3/NjM4LTE2NzEyOTE1/NzQtNDQ2Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sachiko Kanenobu",
+   "title": "Misora",
+   "year": 1972,
+   "country": "jp",
+   "blurb": "Il primo album folk femminile giapponese: fingerpicking delicato prodotto da Haruomi Hosono.",
+   "startHere": false,
+   "id": "sachiko-kanenobu-misora",
+   "artworkUrl": "https://i.discogs.com/FNRTMB5LBplReKvQ9QtUAEvQzMWpC4NkXyCGRzcIpXM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTE1/MTgwLTE2MDEwNTYw/MDItMjcwMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jacks",
+   "title": "Vacant World",
+   "year": 1968,
+   "country": "jp",
+   "blurb": "Folk-rock oscuro e teatrale: uno dei primi dischi rock giapponesi davvero originali e inquietanti.",
+   "startHere": false,
+   "id": "jacks-vacant-world",
+   "artworkUrl": "https://i.discogs.com/z-4yu7kU3soYAfzKsYJbuu0a89Rvgf5sflDVdgGHc3c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTAw/NjEtMTQ3MTcxMDA5/Ny00NzMwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Ruins",
+   "title": "Hyderomastgroningem",
+   "year": 1995,
+   "country": "jp",
+   "blurb": "Duo basso-batteria di Tatsuya Yoshida: prog spastico e frenetico cantato in lingua inventata.",
+   "startHere": false,
+   "id": "ruins-hyderomastgroningem",
+   "artworkUrl": "https://i.discogs.com/mE54EZ91YTCIwIDz9bbky_aIp_IDe5clESsHpXkuaQk/rs:fit/g:sm/q:90/h:575/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTg0/Ny0xMTQ2OTcyNjQx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Keiji Haino",
+   "title": "Watashi Dake?",
+   "year": 1981,
+   "country": "jp",
+   "blurb": "Voce e chitarra spoglie del sommo sciamano del suono giapponese: minimalismo lacerante e assoluto.",
+   "startHere": false,
+   "id": "keiji-haino-watashi-dake",
+   "artworkUrl": "https://i.discogs.com/ZqOj7WHAUG2kG7jiNNtHUfUeXh48qOvUFr228t-d3AA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDQz/ODM4LTE2NDUxMzEy/MzgtNzU5Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Far East Family Band",
+   "title": "Nipponjin",
+   "year": 1975,
+   "country": "jp",
+   "blurb": "Prog cosmico alla Pink Floyd con il giovane Kitaro alle tastiere: viaggio spaziale nipponico.",
+   "startHere": false,
+   "id": "far-east-family-band-nipponjin",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/aa/13/b4aa1313-4f5b-82d9-672d-1505e77ec178/COKM-42901.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/nipponjin/1529085528"
+  },
+  {
+   "artist": "Toshifumi Hinata",
+   "title": "Reality in Love",
+   "year": 1986,
+   "country": "jp",
+   "blurb": "Ambient-pop cinematografico oggi cult tra i fan del vaporwave e dell'ambient giapponese.",
+   "startHere": false,
+   "id": "toshifumi-hinata-reality-in-love",
+   "artworkUrl": "https://i.discogs.com/3MMLDvJHgcytLP6JWLwurbSDExoXGKC25ax_pJLOu1s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTA4/NzIwLTE3MzgyNTAz/OTEtODIyNC5qcGVn.jpeg"
+  }
+ ]
+}

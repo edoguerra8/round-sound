@@ -1,15 +1,16 @@
 import { useState } from "react";
-import type { Album } from "../../types";
 import { artworkAt } from "../../lib/appleMusic";
 
 interface Props {
-  album: Album;
+  album: { artist: string; title: string; artworkUrl?: string };
   size?: number; // requested artwork resolution
   className?: string;
+  /** eager for above-the-fold art (e.g. the booth sleeve) */
+  priority?: boolean;
 }
 
 /** Album artwork with a typographic sleeve fallback when no artwork resolved. */
-export default function AlbumCover({ album, size = 600, className }: Props) {
+export default function AlbumCover({ album, size = 600, className, priority = false }: Props) {
   const [failed, setFailed] = useState(false);
   const src = artworkAt(album.artworkUrl, size);
 
@@ -33,7 +34,10 @@ export default function AlbumCover({ album, size = 600, className }: Props) {
       className={`album-cover ${className ?? ""}`}
       src={src}
       alt={`${album.title} by ${album.artist}`}
-      loading="lazy"
+      width={size}
+      height={size}
+      loading={priority ? "eager" : "lazy"}
+      decoding="async"
       draggable={false}
       onError={() => setFailed(true)}
     />

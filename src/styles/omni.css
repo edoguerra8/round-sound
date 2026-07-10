@@ -57,11 +57,18 @@
 
 .omni__thumb {
   flex-shrink: 0;
+  display: grid;
+  place-items: center;
   width: 42px;
   height: 42px;
   border-radius: 3px;
   overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  font-family: var(--font-mono);
   font-size: 12px;
+  letter-spacing: 0.05em;
+  color: var(--fg-muted);
 }
 
 .omni__thumb--room {

@@ -1,292 +1,212 @@
 {
-  "id": "post-rock",
-  "title": "Post-Rock",
-  "family": "rock",
-  "palette": {
-    "bg": "#fef9e7",
-    "accent": "#f39c12",
-    "fg": "#1a1a1a"
+ "id": "post-rock",
+ "title": "Post-Rock",
+ "family": "rock",
+ "palette": {
+  "bg": "#fef9e7",
+  "accent": "#f39c12",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Post-Rock: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Slint",
+   "title": "Spiderland",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Sei tracce parlate e tese che fondano un genere intero: mito di Louisville",
+   "startHere": true,
+   "id": "slint-spiderland",
+   "artworkUrl": "https://i.discogs.com/2YtYP92cxQg7zW1VR8RXV8L6jN9fbTkifaIWg20MlzY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDg3/NDUtMTQ5Mjk2MTEx/My00ODc2LmpwZWc.jpeg"
   },
-  "intro": "Post-Rock: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Slint",
-      "title": "Spiderland",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Sei tracce parlate e tese che fondano un genere intero: mito di Louisville",
-      "startHere": true,
-      "id": "slint-spiderland",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/2YtYP92cxQg7zW1VR8RXV8L6jN9fbTkifaIWg20MlzY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDg3/NDUtMTQ5Mjk2MTEx/My00ODc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Talk Talk",
-      "title": "Laughing Stock",
-      "year": 1991,
-      "country": "gb",
-      "blurb": "Il silenzio come strumento: dal synth pop alla musica assoluta",
-      "startHere": true,
-      "id": "talk-talk-laughing-stock",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/LXW4Hd4dtt3TQKUD_Lvr4cZFeA-BlyKngQ4TFjWK5fY/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NzQ4/NTktMTY2MzgzMzk2/NS04OTMxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Godspeed You! Black Emperor",
-      "title": "Lift Your Skinny Fists Like Antennas to Heaven",
-      "year": 2000,
-      "country": "ca",
-      "blurb": "Quattro movimenti apocalittici: il post-rock come sinfonia politica",
-      "startHere": true,
-      "id": "godspeed-you-black-emperor-lift-your-skinny-fists-like-antennas-to-heaven",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ytQGzdHvEGjnWr3PEX36iaDeBpwRg0QhXT830ml9HHs/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MjYw/LTE2MDI0MTM5NTIt/OTc1Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Talk Talk",
-      "title": "Spirit of Eden",
-      "year": 1988,
-      "country": "gb",
-      "blurb": "Improvvisazioni scolpite in studio: il disco che anticipa tutto",
-      "startHere": true,
-      "id": "talk-talk-spirit-of-eden",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/0y4ygtcbUrNhr9tbiVoqmyp9S8Np5jHV_OHcRKGdH0U/rs:fit/g:sm/q:90/h:592/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTI5/MDktMTMzNTAxOTA4/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sigur Rós",
-      "title": "Ágaetis byrjun",
-      "year": 1999,
-      "country": "is",
-      "blurb": "Archi, falsetto e lingua inventata: il post-rock diventa celestiale",
-      "startHere": true,
-      "id": "sigur-ros-agaetis-byrjun",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/o2xBwQvj_-H0ldFR2nyaZkKem0E8Zw0OZeFGANzULeo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODk4/NTQtMTQyMjY5Mjgy/MS03NTgwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Godspeed You! Black Emperor",
-      "title": "F# A# Infinito",
-      "year": 1997,
-      "country": "ca",
-      "blurb": "Treni, deserti e voci trovate: il debutto in forma di rovina",
-      "startHere": false,
-      "id": "godspeed-you-black-emperor-f-a-infinito",
-      "grid": {
-        "col": 1,
-        "row": 2
-      }
-    },
-    {
-      "artist": "Mogwai",
-      "title": "Young Team",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Dinamiche estreme da Glasgow: Mogwai Fear Satan come manifesto",
-      "startHere": false,
-      "id": "mogwai-young-team",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/8ibvvjXnhsW4lmU8e5FOOYNXxOb3m8jHtes05e5VXlk/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDEy/MjI3LTE2NzY1NzY1/ODEtMTM5My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tortoise",
-      "title": "Millions Now Living Will Never Die",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Dub, kraut e vibrafoni da Chicago: Djed riscrive le regole",
-      "startHere": false,
-      "id": "tortoise-millions-now-living-will-never-die",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/HZ6gLXADqJ1uFhLxQWDFzlDy67LBDqetxrEF_rPHJRA/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTQy/LTEyODIyODQ5MTku/anBlZw.jpeg"
-    },
-    {
-      "artist": "Explosions in the Sky",
-      "title": "The Earth Is Not a Cold Dead Place",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Il crescendo-rock texano al massimo della commozione",
-      "startHere": false,
-      "id": "explosions-in-the-sky-the-earth-is-not-a-cold-dead-place",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/sXQO557B9BEL5ULT1w-xc1p6fYHJtDdjY5vtVc3Lizc/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NzAx/Ny0xMTMwMDY1NjU3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bark Psychosis",
-      "title": "Hex",
-      "year": 1994,
-      "country": "gb",
-      "blurb": "Il disco per cui fu coniato il termine: notturno e dettagliatissimo",
-      "startHere": false,
-      "id": "bark-psychosis-hex",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/CGF1Y1wjQnUnmfggSM0UD17IrMLbfZuEJEHUBglcFTE/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODE0/NjAzLTE1MDQ3OTMz/MTMtOTk2Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Mogwai",
-      "title": "Come On Die Young",
-      "year": 1999,
-      "country": "gb",
-      "blurb": "Il capitolo più sommesso e paziente: tensione senza esplosioni",
-      "startHere": false,
-      "id": "mogwai-come-on-die-young",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/HBntQbe1sHDfVQG0DPJ5JgF3zsEg-S79_5tSVcXB41s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDIz/MjQ2LTE2NzU5NDc5/NDAtNTEzMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tortoise",
-      "title": "TNT",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Verso il jazz e l'elettronica: eleganza da studio di Chicago",
-      "startHere": false,
-      "id": "tortoise-tnt",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/EB-9TJajMwh9GDcxYQqo9-CDBr0NnJy_APMVCvRyCVY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTUw/LTE2ODIwNDkyNTIt/NDIyMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sigur Rós",
-      "title": "( )",
-      "year": 2002,
-      "country": "is",
-      "blurb": "Otto tracce senza titolo in vonlenska: metà luce e metà buio",
-      "startHere": false,
-      "id": "sigur-ros",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/5YjFQ-02GSBqzj_CZgN6ROOPZMBO9RrfjYNaFiPdzJk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODkw/OTctMTQyODY3NDEx/My00NDE4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sigur Rós",
-      "title": "Takk...",
-      "year": 2005,
-      "country": "is",
-      "blurb": "Il capitolo più accessibile: Hoppípolla e apertura al mondo",
-      "startHere": false,
-      "id": "sigur-ros-takk",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/xEDy-gaJTyf6Z7tsOkAx9atZTK7P9FlFY1pH3WWZUQc/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NjU4/MDQtMTQ0ODcyNDI0/OC00NDAwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Disco Inferno",
-      "title": "D.I. Go Pop",
-      "year": 1994,
-      "country": "gb",
-      "blurb": "Campionatori collegati alle chitarre: sperimentazione profetica",
-      "startHere": false,
-      "id": "disco-inferno-d-i-go-pop",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/tcWcp6A64uRsu27TGFtPyeKyJ1TOZ94nLCVh0N5oGiU/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTc1/NTQzLTE1MTg3ODg2/NTItMTk2NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Stereolab",
-      "title": "Emperor Tomato Ketchup",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Kraut-pop marxista con organi vintage: laboratorio irripetibile",
-      "startHere": false,
-      "id": "stereolab-emperor-tomato-ketchup",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/X95EEgVNuChGfMJPFR2vPFpoTjQNHz9QxlJxk_Yki2w/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNDU5/LTE2MjkwMDk2OTIt/MzkwNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Godspeed You! Black Emperor",
-      "title": "Allelujah! Don't Bend! Ascend!",
-      "year": 2012,
-      "country": "ca",
-      "blurb": "Il ritorno dopo lo iato: intatta la furia liturgica",
-      "startHere": false,
-      "id": "godspeed-you-black-emperor-allelujah-don-t-bend-ascend",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/uB-CjJjXcUN6Jq0spUvHLbnKCfdVc-ehY0Aidqv6Wyo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTcy/NjMtMTM0OTI3NDIy/My0yNDgwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mono",
-      "title": "Hymn to the Immortal Wind",
-      "year": 2009,
-      "country": "jp",
-      "blurb": "Orchestra e chitarre in fiamme: il ramo giapponese del genere",
-      "startHere": false,
-      "id": "mono-hymn-to-the-immortal-wind",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/RPdzNPqmxgjsel2jXVXttla8cKNeJ6s50UuU9trjP1I/rs:fit/g:sm/q:90/h:230/w:230/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MjQz/NDQtMTIzOTM1NTUy/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Do Make Say Think",
-      "title": "& Yet & Yet",
-      "year": 2002,
-      "country": "ca",
-      "blurb": "Fiati e calore analogico: il lato jazz della scuola Constellation",
-      "startHere": false,
-      "id": "do-make-say-think-yet-yet",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/yUIFR6CaJeeU6p4EXbfgdtJ6PiDGbU333ASgdiN4ZJI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTUz/OC0xNDQ1NjM0Mjk2/LTgxNzcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Mogwai",
-      "title": "As the Love Continues",
-      "year": 2021,
-      "country": "gb",
-      "blurb": "Numero uno in UK dopo 25 anni: la longevità premiata",
-      "startHere": false,
-      "id": "mogwai-as-the-love-continues",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/nEQ0-lgIHZvWTWa5ERRYu0TTZObSNDjfeEAuetYQggg/rs:fit/g:sm/q:90/h:490/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTAx/NzE5LTE2MTM4MjA1/MjEtNTUxNi5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Talk Talk",
+   "title": "Laughing Stock",
+   "year": 1991,
+   "country": "gb",
+   "blurb": "Il silenzio come strumento: dal synth pop alla musica assoluta",
+   "startHere": true,
+   "id": "talk-talk-laughing-stock",
+   "artworkUrl": "https://i.discogs.com/LXW4Hd4dtt3TQKUD_Lvr4cZFeA-BlyKngQ4TFjWK5fY/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NzQ4/NTktMTY2MzgzMzk2/NS04OTMxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Godspeed You! Black Emperor",
+   "title": "Lift Your Skinny Fists Like Antennas to Heaven",
+   "year": 2000,
+   "country": "ca",
+   "blurb": "Quattro movimenti apocalittici: il post-rock come sinfonia politica",
+   "startHere": true,
+   "id": "godspeed-you-black-emperor-lift-your-skinny-fists-like-antennas-to-heaven",
+   "artworkUrl": "https://i.discogs.com/ytQGzdHvEGjnWr3PEX36iaDeBpwRg0QhXT830ml9HHs/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MjYw/LTE2MDI0MTM5NTIt/OTc1Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Talk Talk",
+   "title": "Spirit of Eden",
+   "year": 1988,
+   "country": "gb",
+   "blurb": "Improvvisazioni scolpite in studio: il disco che anticipa tutto",
+   "startHere": true,
+   "id": "talk-talk-spirit-of-eden",
+   "artworkUrl": "https://i.discogs.com/0y4ygtcbUrNhr9tbiVoqmyp9S8Np5jHV_OHcRKGdH0U/rs:fit/g:sm/q:90/h:592/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTI5/MDktMTMzNTAxOTA4/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sigur Rós",
+   "title": "Ágaetis byrjun",
+   "year": 1999,
+   "country": "is",
+   "blurb": "Archi, falsetto e lingua inventata: il post-rock diventa celestiale",
+   "startHere": true,
+   "id": "sigur-ros-agaetis-byrjun",
+   "artworkUrl": "https://i.discogs.com/o2xBwQvj_-H0ldFR2nyaZkKem0E8Zw0OZeFGANzULeo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODk4/NTQtMTQyMjY5Mjgy/MS03NTgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Godspeed You! Black Emperor",
+   "title": "F# A# Infinito",
+   "year": 1997,
+   "country": "ca",
+   "blurb": "Treni, deserti e voci trovate: il debutto in forma di rovina",
+   "startHere": false,
+   "id": "godspeed-you-black-emperor-f-a-infinito"
+  },
+  {
+   "artist": "Mogwai",
+   "title": "Young Team",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Dinamiche estreme da Glasgow: Mogwai Fear Satan come manifesto",
+   "startHere": false,
+   "id": "mogwai-young-team",
+   "artworkUrl": "https://i.discogs.com/8ibvvjXnhsW4lmU8e5FOOYNXxOb3m8jHtes05e5VXlk/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDEy/MjI3LTE2NzY1NzY1/ODEtMTM5My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tortoise",
+   "title": "Millions Now Living Will Never Die",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Dub, kraut e vibrafoni da Chicago: Djed riscrive le regole",
+   "startHere": false,
+   "id": "tortoise-millions-now-living-will-never-die",
+   "artworkUrl": "https://i.discogs.com/HZ6gLXADqJ1uFhLxQWDFzlDy67LBDqetxrEF_rPHJRA/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTQy/LTEyODIyODQ5MTku/anBlZw.jpeg"
+  },
+  {
+   "artist": "Explosions in the Sky",
+   "title": "The Earth Is Not a Cold Dead Place",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Il crescendo-rock texano al massimo della commozione",
+   "startHere": false,
+   "id": "explosions-in-the-sky-the-earth-is-not-a-cold-dead-place",
+   "artworkUrl": "https://i.discogs.com/sXQO557B9BEL5ULT1w-xc1p6fYHJtDdjY5vtVc3Lizc/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NzAx/Ny0xMTMwMDY1NjU3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bark Psychosis",
+   "title": "Hex",
+   "year": 1994,
+   "country": "gb",
+   "blurb": "Il disco per cui fu coniato il termine: notturno e dettagliatissimo",
+   "startHere": false,
+   "id": "bark-psychosis-hex",
+   "artworkUrl": "https://i.discogs.com/CGF1Y1wjQnUnmfggSM0UD17IrMLbfZuEJEHUBglcFTE/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODE0/NjAzLTE1MDQ3OTMz/MTMtOTk2Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mogwai",
+   "title": "Come On Die Young",
+   "year": 1999,
+   "country": "gb",
+   "blurb": "Il capitolo più sommesso e paziente: tensione senza esplosioni",
+   "startHere": false,
+   "id": "mogwai-come-on-die-young",
+   "artworkUrl": "https://i.discogs.com/HBntQbe1sHDfVQG0DPJ5JgF3zsEg-S79_5tSVcXB41s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDIz/MjQ2LTE2NzU5NDc5/NDAtNTEzMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tortoise",
+   "title": "TNT",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Verso il jazz e l'elettronica: eleganza da studio di Chicago",
+   "startHere": false,
+   "id": "tortoise-tnt",
+   "artworkUrl": "https://i.discogs.com/EB-9TJajMwh9GDcxYQqo9-CDBr0NnJy_APMVCvRyCVY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTUw/LTE2ODIwNDkyNTIt/NDIyMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sigur Rós",
+   "title": "( )",
+   "year": 2002,
+   "country": "is",
+   "blurb": "Otto tracce senza titolo in vonlenska: metà luce e metà buio",
+   "startHere": false,
+   "id": "sigur-ros",
+   "artworkUrl": "https://i.discogs.com/5YjFQ-02GSBqzj_CZgN6ROOPZMBO9RrfjYNaFiPdzJk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODkw/OTctMTQyODY3NDEx/My00NDE4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sigur Rós",
+   "title": "Takk...",
+   "year": 2005,
+   "country": "is",
+   "blurb": "Il capitolo più accessibile: Hoppípolla e apertura al mondo",
+   "startHere": false,
+   "id": "sigur-ros-takk",
+   "artworkUrl": "https://i.discogs.com/xEDy-gaJTyf6Z7tsOkAx9atZTK7P9FlFY1pH3WWZUQc/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NjU4/MDQtMTQ0ODcyNDI0/OC00NDAwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Disco Inferno",
+   "title": "D.I. Go Pop",
+   "year": 1994,
+   "country": "gb",
+   "blurb": "Campionatori collegati alle chitarre: sperimentazione profetica",
+   "startHere": false,
+   "id": "disco-inferno-d-i-go-pop",
+   "artworkUrl": "https://i.discogs.com/tcWcp6A64uRsu27TGFtPyeKyJ1TOZ94nLCVh0N5oGiU/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTc1/NTQzLTE1MTg3ODg2/NTItMTk2NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Stereolab",
+   "title": "Emperor Tomato Ketchup",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Kraut-pop marxista con organi vintage: laboratorio irripetibile",
+   "startHere": false,
+   "id": "stereolab-emperor-tomato-ketchup",
+   "artworkUrl": "https://i.discogs.com/X95EEgVNuChGfMJPFR2vPFpoTjQNHz9QxlJxk_Yki2w/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNDU5/LTE2MjkwMDk2OTIt/MzkwNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Godspeed You! Black Emperor",
+   "title": "Allelujah! Don't Bend! Ascend!",
+   "year": 2012,
+   "country": "ca",
+   "blurb": "Il ritorno dopo lo iato: intatta la furia liturgica",
+   "startHere": false,
+   "id": "godspeed-you-black-emperor-allelujah-don-t-bend-ascend",
+   "artworkUrl": "https://i.discogs.com/uB-CjJjXcUN6Jq0spUvHLbnKCfdVc-ehY0Aidqv6Wyo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTcy/NjMtMTM0OTI3NDIy/My0yNDgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mono",
+   "title": "Hymn to the Immortal Wind",
+   "year": 2009,
+   "country": "jp",
+   "blurb": "Orchestra e chitarre in fiamme: il ramo giapponese del genere",
+   "startHere": false,
+   "id": "mono-hymn-to-the-immortal-wind",
+   "artworkUrl": "https://i.discogs.com/RPdzNPqmxgjsel2jXVXttla8cKNeJ6s50UuU9trjP1I/rs:fit/g:sm/q:90/h:230/w:230/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MjQz/NDQtMTIzOTM1NTUy/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Do Make Say Think",
+   "title": "& Yet & Yet",
+   "year": 2002,
+   "country": "ca",
+   "blurb": "Fiati e calore analogico: il lato jazz della scuola Constellation",
+   "startHere": false,
+   "id": "do-make-say-think-yet-yet",
+   "artworkUrl": "https://i.discogs.com/yUIFR6CaJeeU6p4EXbfgdtJ6PiDGbU333ASgdiN4ZJI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTUz/OC0xNDQ1NjM0Mjk2/LTgxNzcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Mogwai",
+   "title": "As the Love Continues",
+   "year": 2021,
+   "country": "gb",
+   "blurb": "Numero uno in UK dopo 25 anni: la longevità premiata",
+   "startHere": false,
+   "id": "mogwai-as-the-love-continues",
+   "artworkUrl": "https://i.discogs.com/nEQ0-lgIHZvWTWa5ERRYu0TTZObSNDjfeEAuetYQggg/rs:fit/g:sm/q:90/h:490/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTAx/NzE5LTE2MTM4MjA1/MjEtNTUxNi5qcGVn.jpeg"
+  }
+ ]
 }

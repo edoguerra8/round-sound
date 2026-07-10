@@ -1,0 +1,221 @@
+{
+ "id": "k-pop-korea",
+ "title": "K-Pop & Korea",
+ "family": "pop",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "K-Pop & Corea: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "f(x)",
+   "title": "Pink Tape",
+   "year": 2013,
+   "country": "kr",
+   "blurb": "L'album che dimostra le ambizioni artistiche del K-pop: pop obliquo SM.",
+   "startHere": true,
+   "id": "f-x-pink-tape",
+   "artworkUrl": "https://i.discogs.com/jpXWPWW46LOSEQNxgVZwLe45Miw1e0WL2Cfl5kuScl8/rs:fit/g:sm/q:90/h:323/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MjAw/MjEtMTYxOTgwNjc1/Ni02NjczLnBuZw.jpeg"
+  },
+  {
+   "artist": "Seo Taiji and Boys",
+   "title": "Seo Taiji and Boys",
+   "year": 1992,
+   "country": "kr",
+   "blurb": "L'anno zero: rap, new jack swing e la nascita del pop coreano moderno.",
+   "startHere": true,
+   "id": "seo-taiji-and-boys-seo-taiji-and-boys",
+   "artworkUrl": "https://i.discogs.com/CoyPOtIt3GtChE0zS87xREDal9IvQLyZZYox3aJmnpk/rs:fit/g:sm/q:90/h:301/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzY4/NTk4LTE1NzMxMzA1/NjEtMzU0MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Red Velvet",
+   "title": "Perfect Velvet",
+   "year": 2017,
+   "country": "kr",
+   "blurb": "Il lato velvet perfezionato: R&B elettronico di scrittura superiore.",
+   "startHere": true,
+   "id": "red-velvet-perfect-velvet",
+   "artworkUrl": "https://i.discogs.com/RhQWadOs3zglULwocM5aBxUkzAz7KTtSGW3VlaA8y3Y/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzYw/OTcyLTE1NDYxMTU5/NTAtMzUwOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "BTS",
+   "title": "Wings",
+   "year": 2016,
+   "country": "kr",
+   "blurb": "Concept su Hesse e assoli solisti: il gruppo diventa fenomeno globale.",
+   "startHere": true,
+   "id": "bts-wings",
+   "artworkUrl": "https://i.discogs.com/m23KhmWBTGSlRI-mCEW40otVrpyN2_8QY-3yokQ0nfE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzEw/NDMtMTU2MzYyOTY2/MS02NTE3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "NewJeans",
+   "title": "Get Up",
+   "year": 2023,
+   "country": "kr",
+   "blurb": "Jersey club e minimalismo Y2K: la rivoluzione soft del K-pop.",
+   "startHere": true,
+   "id": "newjeans-get-up",
+   "artworkUrl": "https://i.discogs.com/6pbowAW_EbiUdaVPB56FZ-GLbpbFxEHaYv2FLVxwrY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzQx/OTY5LTE2OTIzMTQx/MTctODYxMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mid-Air Thief",
+   "title": "Crumbling",
+   "year": 2018,
+   "country": "kr",
+   "blurb": "Folktronica psichedelica anonima: il disco coreano più amato su RYM.",
+   "startHere": false,
+   "id": "mid-air-thief-crumbling",
+   "artworkUrl": "https://i.discogs.com/UFQKlnJw1bl0CigEOU5i_Ka29cFZwP6ouOikKRSzK9Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzM3/ODc0LTE2NTY1NzQ1/NTYtNjMxNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "IU",
+   "title": "Palette",
+   "year": 2017,
+   "country": "kr",
+   "blurb": "La cantautrice nazionale in equilibrio tra pop e autobiografia.",
+   "startHere": false,
+   "id": "iu-palette",
+   "artworkUrl": "https://i.discogs.com/Demq9q9dCM-PrayqjqdkoQ8unU3jZs4nvTli50N3SDo/rs:fit/g:sm/q:90/h:315/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTA3/ODYxLTE2MzcxODA4/OTgtNTUwMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "SHINee",
+   "title": "Odd",
+   "year": 2015,
+   "country": "kr",
+   "blurb": "View e il deep house in classifica: il gruppo più raffinato della SM.",
+   "startHere": false,
+   "id": "shinee-odd",
+   "artworkUrl": "https://i.discogs.com/g-t3HimPRG7-i5EsVbUwbD0D1LX80SdVQFOYJCEf9mM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDQz/OTctMTQzMzgyMjE4/OC00NjE1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "f(x)",
+   "title": "4 Walls",
+   "year": 2015,
+   "country": "kr",
+   "blurb": "House sofisticata e coesione totale: il canto del cigno del quartetto.",
+   "startHere": false,
+   "id": "f-x-4-walls",
+   "artworkUrl": "https://i.discogs.com/lSEiBVEfn-NzZtP5-R2T7xkFUkdQDGyxy066nJZQQoQ/rs:fit/g:sm/q:90/h:350/w:253/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3ODI3/NTQtMTU1NDMzMDQ0/Mi05MzM2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "BTS",
+   "title": "Love Yourself: Tear",
+   "year": 2018,
+   "country": "kr",
+   "blurb": "Il capitolo oscuro della trilogia: la loro prova più coesa.",
+   "startHere": false,
+   "id": "bts-love-yourself-tear",
+   "artworkUrl": "https://i.discogs.com/lhC_ZJeJdIeqVPvGqwWfq1Kq1HRKa9fdV_wZdKEwsNY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzIw/Njk1LTE3MTAwMzQz/ODQtNjAyMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Taemin",
+   "title": "Move",
+   "year": 2017,
+   "country": "kr",
+   "blurb": "Sensualità ambigua e coreografia come estetica sonora.",
+   "startHere": false,
+   "id": "taemin-move",
+   "artworkUrl": "https://i.discogs.com/zmAwATy65PRciY3_LfXnDCesgIjpCjqOVWOe6tn65fQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDgx/NjY4LTE1MDk1MDk0/NzktNTExMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Taeyeon",
+   "title": "My Voice",
+   "year": 2017,
+   "country": "kr",
+   "blurb": "La voce di punta SM in formato ballad e pop adulto.",
+   "startHere": false,
+   "id": "taeyeon-my-voice",
+   "artworkUrl": "https://i.discogs.com/6eY8O88V0K8ChbznkwHGturKjRXRjs6taqBhOHWREUE/rs:fit/g:sm/q:90/h:854/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzU3/NDExLTE2MDQzNTYx/OTktNTc3NS5wbmc.jpeg"
+  },
+  {
+   "artist": "2NE1",
+   "title": "Crush",
+   "year": 2014,
+   "country": "kr",
+   "blurb": "Attitudine hip hop e produzione Teddy: le apripista YG.",
+   "startHere": false,
+   "id": "2ne1-crush",
+   "artworkUrl": "https://i.discogs.com/vpPrgPVL2-MApFmS6-23dder9M_OC-KjiW5ubSrUrss/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NzA0/NTItMTQ0MDk2ODkz/MS0yOTE3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "EXO",
+   "title": "Exodus",
+   "year": 2015,
+   "country": "kr",
+   "blurb": "R&B e synth-pop di fattura SM al picco commerciale.",
+   "startHere": false,
+   "id": "exo-exodus"
+  },
+  {
+   "artist": "LOONA",
+   "title": "[+ +]",
+   "year": 2018,
+   "country": "kr",
+   "blurb": "Il progetto concettuale più ambizioso del K-pop di terza generazione.",
+   "startHere": false,
+   "id": "loona"
+  },
+  {
+   "artist": "Blackpink",
+   "title": "The Album",
+   "year": 2020,
+   "country": "kr",
+   "blurb": "Massimalismo YG in otto tracce: il girl group globale.",
+   "startHere": false,
+   "id": "blackpink-the-album",
+   "artworkUrl": "https://i.discogs.com/y_6gUvsSI80ZwmXgi-QfHgMm3tnYS0p_1Jkwje7MmUE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MjA1/MzA0LTE3MTYxODUw/NzQtNzIwOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "TWICE",
+   "title": "Twicetagram",
+   "year": 2017,
+   "country": "kr",
+   "blurb": "Il primo full-length: bubblegum di precisione JYP.",
+   "startHere": false,
+   "id": "twice-twicetagram",
+   "artworkUrl": "https://i.discogs.com/qreZTK73KRVF1yvPti9cq9uNnhykQ3VnTKrOKL_k5MM/rs:fit/g:sm/q:90/h:447/w:441/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTAz/MzIwLTE1MjQ0MzEw/NzEtNjQyNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Hyukoh",
+   "title": "23",
+   "year": 2017,
+   "country": "kr",
+   "blurb": "Indie rock e voce roca: la faccia alternativa di Seoul.",
+   "startHere": false,
+   "id": "hyukoh-23",
+   "artworkUrl": "https://i.discogs.com/cY66IJMm5agl-_7s2GMPEl-itgERU7sa1FSzqPDW5Qs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjU4/MzA2LTE1Mzk0OTkz/NDktODk0NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Black Skirts",
+   "title": "201",
+   "year": 2011,
+   "country": "kr",
+   "blurb": "Il cantautore indie più influente della scena coreana.",
+   "startHere": false,
+   "id": "the-black-skirts-201",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/59/85/0b/59850bdc-1a15-bbe8-68b2-63a11e639f22/201_cover.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/201-special-edition/1316404325"
+  },
+  {
+   "artist": "Sanulrim",
+   "title": "Sanulrim Vol. 1",
+   "year": 1977,
+   "country": "kr",
+   "blurb": "Psych-pop fondativo: la preistoria alternativa del pop coreano.",
+   "startHere": false,
+   "id": "sanulrim-sanulrim-vol-1"
+  },
+  {
+   "artist": "IU",
+   "title": "Last Fantasy",
+   "year": 2011,
+   "country": "kr",
+   "blurb": "Orchestrazioni e voce in fiore: l'idol che diventa autrice.",
+   "startHere": false,
+   "id": "iu-last-fantasy",
+   "artworkUrl": "https://i.discogs.com/S-iudshn9CDmXfjfuNeHV1gWyJXlxQpglG6T3nlX9z8/rs:fit/g:sm/q:90/h:349/w:349/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzE1/MDQtMTMyMzMwMjQ3/MS5qcGVn.jpeg"
+  }
+ ]
+}

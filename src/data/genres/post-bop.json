@@ -1,293 +1,213 @@
 {
-  "id": "post-bop",
-  "title": "Post-Bop",
-  "family": "jazz",
-  "palette": {
-    "bg": "#f4ecf7",
-    "accent": "#8e44ad",
-    "fg": "#1a1a1a"
+ "id": "post-bop",
+ "title": "Post-Bop",
+ "family": "jazz",
+ "palette": {
+  "bg": "#f4ecf7",
+  "accent": "#8e44ad",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Post-Bop: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Miles Davis",
+   "title": "Miles Smiles",
+   "year": 1967,
+   "country": "us",
+   "blurb": "Il secondo quintetto in volo: time no changes, la libertà dentro la forma",
+   "startHere": true,
+   "id": "miles-davis-miles-smiles",
+   "artworkUrl": "https://i.discogs.com/zAECvcZjJtoXPEjlZrHBth3gv-6rjBnMdGirrwkp4-k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODgx/NTYtMTY5MzExODU3/MS0zNTE0LmpwZWc.jpeg"
   },
-  "intro": "Post-Bop: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Miles Davis",
-      "title": "Miles Smiles",
-      "year": 1967,
-      "country": "us",
-      "blurb": "Il secondo quintetto in volo: time no changes, la libertà dentro la forma",
-      "startHere": true,
-      "id": "miles-davis-miles-smiles",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/zAECvcZjJtoXPEjlZrHBth3gv-6rjBnMdGirrwkp4-k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODgx/NTYtMTY5MzExODU3/MS0zNTE0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Wayne Shorter",
-      "title": "Speak No Evil",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Il songbook perfetto del post-bop: temi obliqui che suonano inevitabili",
-      "startHere": true,
-      "id": "wayne-shorter-speak-no-evil",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ZHXvpmyPq4CRkdWjsznCUDkoADegEQsqkKDV8cO7TOU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTQx/Nzc0LTE3NTk2MjMy/OTYtNjM2OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Charles Mingus",
-      "title": "Mingus Ah Um",
-      "year": 1959,
-      "country": "us",
-      "blurb": "Ellington, gospel e collera: Goodbye Pork Pie Hat e Fables of Faubus in un LP",
-      "startHere": true,
-      "id": "charles-mingus-mingus-ah-um",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/BWE5TP5oFcD5V2U3chPjjhtKWFpd5IU-FRoym_hoUyg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDgz/MjItMTQ2NzA1NDcz/NS01MTAwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Miles Davis",
-      "title": "Nefertiti",
-      "year": 1968,
-      "country": "us",
-      "blurb": "Il tema ripetuto senza assoli: la ritmica improvvisa, il quintetto capovolto",
-      "startHere": true,
-      "id": "miles-davis-nefertiti",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/BZsNea9eD5kZLUzPKBhBEDTz7moJvyfVzCuNlWnl3a0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODIw/MDMtMTUxMjAwNjQw/MS0xMDM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Miles Davis",
-      "title": "E.S.P.",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Il debutto del secondo quintetto: scrittura nuova, telepatia dichiarata nel titolo",
-      "startHere": false,
-      "id": "miles-davis-e-s-p",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/bVQ6nc9v7OvAY4JGvP-eBFu6SSc90tJZJgEN660z4Zo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTkw/MjMtMTM1NjM3Mzg4/Ni0xNTE5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Andrew Hill",
-      "title": "Point of Departure",
-      "year": 1964,
-      "country": "us",
-      "blurb": "Con Dolphy dentro e fuori la forma: il Blue Note più cerebrale e riuscito",
-      "startHere": false,
-      "id": "andrew-hill-point-of-departure",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/NtRXAzTiS9NljBfdVzEwroxPZtztgGdsgoKftyqIoKU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTkx/NDI0LTE2OTYzMTc0/NDUtODk1MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Chick Corea",
-      "title": "Now He Sings, Now He Sobs",
-      "year": 1968,
-      "country": "us",
-      "blurb": "Trio con Vitous e Haynes: Matrix, il pianismo post-bop fissato per sempre",
-      "startHere": false,
-      "id": "chick-corea-now-he-sings-now-he-sobs",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/sjzZggNTwvd1HIdvoZPyxP-tQO7px91CDj9HKzRqlLc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTgy/NDIzLTE1NDk3MzM3/MDMtMTExNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Joe Henderson",
-      "title": "Inner Urge",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Title track su vamp minaccioso: Henderson al confine tra dentro e fuori",
-      "startHere": false,
-      "id": "joe-henderson-inner-urge",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/tUlbO0o_AP1tLq0qKhmdL6TJlinXXiflsEtc2XWKpTg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjA0/MjAxLTE3NTk2NDAw/MTItODg0MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Wynton Marsalis",
-      "title": "Black Codes (From the Underground)",
-      "year": 1985,
-      "country": "us",
-      "blurb": "La risposta anni '80: il quintetto Marsalis riprende il filo del 1965",
-      "startHere": false,
-      "id": "wynton-marsalis-black-codes-from-the-underground",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/_nhust4skZJrT-nkmCcQ4dIAT9d1VvyC4zhWqdZtdLs/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTc0/Ny0xMTEyODM5MzY4/LmpwZw.jpeg"
-    },
-    {
-      "artist": "Sam Rivers",
-      "title": "Fuchsia Swing Song",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Beatrice e il tenore inside-outside: esordio tardivo, lucidità assoluta",
-      "startHere": false,
-      "id": "sam-rivers-fuchsia-swing-song",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/g1N4nNtQChQHlGxTpWrox1HIc3firWzONKBSa_AFx7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDUw/NTQwLTE2ODIyMzQx/MDEtMjIxNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bobby Hutcherson",
-      "title": "Dialogue",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Il vibrafono nel nuovo mainstream: con Hill e Rivers, avanguardia elegante",
-      "startHere": false,
-      "id": "bobby-hutcherson-dialogue",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/OoxWkNahaqgLgODHEOfdVbRHCjtM6jWLeIWkg9BwO3A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTcy/Njc4LTE3MzA1MDg3/MjQtNjQ3Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Booker Little",
-      "title": "Out Front",
-      "year": 1961,
-      "country": "us",
-      "blurb": "Morto a 23 anni: dissonanze volute e lirismo, la tromba che poteva cambiare tutto",
-      "startHere": false,
-      "id": "booker-little-out-front",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/ZZZE2r9d-cQDY_QHl3xLUrtaLW3PgdFixARRwJziKIc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzI5/NTgtMTMxNDM1ODA5/NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jackie McLean",
-      "title": "Destination... Out!",
-      "year": 1964,
-      "country": "us",
-      "blurb": "L'alto acidissimo di McLean oltre il bop: Love and Hate, culto giustificato",
-      "startHere": false,
-      "id": "jackie-mclean-destination-out",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/aAreP6Qbi39tlV8n4XwWvH7eCLRpuAHNzEy4ace82Mg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODI3/ODQyLTE2NDMxNDA3/NjAtMTg2My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Grachan Moncur III",
-      "title": "Evolution",
-      "year": 1964,
-      "country": "us",
-      "blurb": "Il trombone del nuovo corso Blue Note: lentezze lunari con Lee Morgan",
-      "startHere": false,
-      "id": "grachan-moncur-iii-evolution",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/zqY0v8kkDvtW_oXxyCnH3A2Wvb6eaviMK1jzqxsTBAg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjAw/MzE5LTE3NjU2ODc1/NzMtMTkwMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Woody Shaw",
-      "title": "Rosewood",
-      "year": 1978,
-      "country": "us",
-      "blurb": "L'ultimo grande innovatore della tromba: pentatoniche e fuoco, Grammy mancato",
-      "startHere": false,
-      "id": "woody-shaw-rosewood",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/hU9Q0bRyRfDViG_AQoViFywzGc1HDiPfOpSYQZ6LT_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODU2/NzMtMTQ4OTc2MTEw/My00Mjg5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Herbie Hancock",
-      "title": "Speak Like a Child",
-      "year": 1968,
-      "country": "us",
-      "blurb": "Flicorni e flauti come acquerello: Hancock arrangiatore sottovalutato",
-      "startHere": false,
-      "id": "herbie-hancock-speak-like-a-child",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/w-dGGzbam6zdDE8tpUYIOh2aImKcR_3BhcQkbTHsx_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA4/NC0xMzI4NzIzNDYx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Miles Davis",
-      "title": "My Funny Valentine",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Il live al Philharmonic: la ballad decostruita in tempo reale, nervi scoperti",
-      "startHere": false,
-      "id": "miles-davis-my-funny-valentine",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/HpQUsiGimNmNnDj01pepOqkE5puPo36uqcdWjXZw2uw/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NDEw/NDItMTQ4NDA3MzUy/OS01NTI4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sonny Rollins",
-      "title": "East Broadway Run Down",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Rollins con la ritmica di Coltrane: il suo disco più vicino all'abisso free",
-      "startHere": false,
-      "id": "sonny-rollins-east-broadway-run-down",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/tBRzsezx3-1NSDsF6A1lNpE6rkq1bF7RvrvGuN39K8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjE1/NDItMTY0MjMwMDMy/My0yNzI1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tony Williams",
-      "title": "Spring",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Il batterista ventenne compone: Rivers e Shorter insieme, forma aperta",
-      "startHere": false,
-      "id": "tony-williams-spring",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/yksmJ6uO3N3NExyL-qfpcimhUb0ZmZ_M6bXzLmtjBe0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTg2/NDEtMTI1OTY4OTYw/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Wayne Shorter",
-      "title": "Footprints Live!",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Il quartetto tardivo che riaprì la partita: standard propri riscritti ogni sera",
-      "startHere": false,
-      "id": "wayne-shorter-footprints-live",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/_wc22Ppn65PKUNY9Ca34RR-1x5_-_YAyow23A3O7BlI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTk1/NDYtMTY4MTE0OTM2/OC00OTg5LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Wayne Shorter",
+   "title": "Speak No Evil",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Il songbook perfetto del post-bop: temi obliqui che suonano inevitabili",
+   "startHere": true,
+   "id": "wayne-shorter-speak-no-evil",
+   "artworkUrl": "https://i.discogs.com/ZHXvpmyPq4CRkdWjsznCUDkoADegEQsqkKDV8cO7TOU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTQx/Nzc0LTE3NTk2MjMy/OTYtNjM2OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Charles Mingus",
+   "title": "Mingus Ah Um",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Ellington, gospel e collera: Goodbye Pork Pie Hat e Fables of Faubus in un LP",
+   "startHere": true,
+   "id": "charles-mingus-mingus-ah-um",
+   "artworkUrl": "https://i.discogs.com/BWE5TP5oFcD5V2U3chPjjhtKWFpd5IU-FRoym_hoUyg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDgz/MjItMTQ2NzA1NDcz/NS01MTAwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Miles Davis",
+   "title": "Nefertiti",
+   "year": 1968,
+   "country": "us",
+   "blurb": "Il tema ripetuto senza assoli: la ritmica improvvisa, il quintetto capovolto",
+   "startHere": true,
+   "id": "miles-davis-nefertiti",
+   "artworkUrl": "https://i.discogs.com/BZsNea9eD5kZLUzPKBhBEDTz7moJvyfVzCuNlWnl3a0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODIw/MDMtMTUxMjAwNjQw/MS0xMDM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Miles Davis",
+   "title": "E.S.P.",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Il debutto del secondo quintetto: scrittura nuova, telepatia dichiarata nel titolo",
+   "startHere": false,
+   "id": "miles-davis-e-s-p",
+   "artworkUrl": "https://i.discogs.com/bVQ6nc9v7OvAY4JGvP-eBFu6SSc90tJZJgEN660z4Zo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTkw/MjMtMTM1NjM3Mzg4/Ni0xNTE5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Andrew Hill",
+   "title": "Point of Departure",
+   "year": 1964,
+   "country": "us",
+   "blurb": "Con Dolphy dentro e fuori la forma: il Blue Note più cerebrale e riuscito",
+   "startHere": false,
+   "id": "andrew-hill-point-of-departure",
+   "artworkUrl": "https://i.discogs.com/NtRXAzTiS9NljBfdVzEwroxPZtztgGdsgoKftyqIoKU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTkx/NDI0LTE2OTYzMTc0/NDUtODk1MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Chick Corea",
+   "title": "Now He Sings, Now He Sobs",
+   "year": 1968,
+   "country": "us",
+   "blurb": "Trio con Vitous e Haynes: Matrix, il pianismo post-bop fissato per sempre",
+   "startHere": false,
+   "id": "chick-corea-now-he-sings-now-he-sobs",
+   "artworkUrl": "https://i.discogs.com/sjzZggNTwvd1HIdvoZPyxP-tQO7px91CDj9HKzRqlLc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTgy/NDIzLTE1NDk3MzM3/MDMtMTExNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Joe Henderson",
+   "title": "Inner Urge",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Title track su vamp minaccioso: Henderson al confine tra dentro e fuori",
+   "startHere": false,
+   "id": "joe-henderson-inner-urge",
+   "artworkUrl": "https://i.discogs.com/tUlbO0o_AP1tLq0qKhmdL6TJlinXXiflsEtc2XWKpTg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjA0/MjAxLTE3NTk2NDAw/MTItODg0MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Wynton Marsalis",
+   "title": "Black Codes (From the Underground)",
+   "year": 1985,
+   "country": "us",
+   "blurb": "La risposta anni '80: il quintetto Marsalis riprende il filo del 1965",
+   "startHere": false,
+   "id": "wynton-marsalis-black-codes-from-the-underground",
+   "artworkUrl": "https://i.discogs.com/_nhust4skZJrT-nkmCcQ4dIAT9d1VvyC4zhWqdZtdLs/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTc0/Ny0xMTEyODM5MzY4/LmpwZw.jpeg"
+  },
+  {
+   "artist": "Sam Rivers",
+   "title": "Fuchsia Swing Song",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Beatrice e il tenore inside-outside: esordio tardivo, lucidità assoluta",
+   "startHere": false,
+   "id": "sam-rivers-fuchsia-swing-song",
+   "artworkUrl": "https://i.discogs.com/g1N4nNtQChQHlGxTpWrox1HIc3firWzONKBSa_AFx7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDUw/NTQwLTE2ODIyMzQx/MDEtMjIxNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bobby Hutcherson",
+   "title": "Dialogue",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Il vibrafono nel nuovo mainstream: con Hill e Rivers, avanguardia elegante",
+   "startHere": false,
+   "id": "bobby-hutcherson-dialogue",
+   "artworkUrl": "https://i.discogs.com/OoxWkNahaqgLgODHEOfdVbRHCjtM6jWLeIWkg9BwO3A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTcy/Njc4LTE3MzA1MDg3/MjQtNjQ3Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Booker Little",
+   "title": "Out Front",
+   "year": 1961,
+   "country": "us",
+   "blurb": "Morto a 23 anni: dissonanze volute e lirismo, la tromba che poteva cambiare tutto",
+   "startHere": false,
+   "id": "booker-little-out-front",
+   "artworkUrl": "https://i.discogs.com/ZZZE2r9d-cQDY_QHl3xLUrtaLW3PgdFixARRwJziKIc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzI5/NTgtMTMxNDM1ODA5/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jackie McLean",
+   "title": "Destination... Out!",
+   "year": 1964,
+   "country": "us",
+   "blurb": "L'alto acidissimo di McLean oltre il bop: Love and Hate, culto giustificato",
+   "startHere": false,
+   "id": "jackie-mclean-destination-out",
+   "artworkUrl": "https://i.discogs.com/aAreP6Qbi39tlV8n4XwWvH7eCLRpuAHNzEy4ace82Mg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODI3/ODQyLTE2NDMxNDA3/NjAtMTg2My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Grachan Moncur III",
+   "title": "Evolution",
+   "year": 1964,
+   "country": "us",
+   "blurb": "Il trombone del nuovo corso Blue Note: lentezze lunari con Lee Morgan",
+   "startHere": false,
+   "id": "grachan-moncur-iii-evolution",
+   "artworkUrl": "https://i.discogs.com/zqY0v8kkDvtW_oXxyCnH3A2Wvb6eaviMK1jzqxsTBAg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjAw/MzE5LTE3NjU2ODc1/NzMtMTkwMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Woody Shaw",
+   "title": "Rosewood",
+   "year": 1978,
+   "country": "us",
+   "blurb": "L'ultimo grande innovatore della tromba: pentatoniche e fuoco, Grammy mancato",
+   "startHere": false,
+   "id": "woody-shaw-rosewood",
+   "artworkUrl": "https://i.discogs.com/hU9Q0bRyRfDViG_AQoViFywzGc1HDiPfOpSYQZ6LT_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODU2/NzMtMTQ4OTc2MTEw/My00Mjg5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Herbie Hancock",
+   "title": "Speak Like a Child",
+   "year": 1968,
+   "country": "us",
+   "blurb": "Flicorni e flauti come acquerello: Hancock arrangiatore sottovalutato",
+   "startHere": false,
+   "id": "herbie-hancock-speak-like-a-child",
+   "artworkUrl": "https://i.discogs.com/w-dGGzbam6zdDE8tpUYIOh2aImKcR_3BhcQkbTHsx_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA4/NC0xMzI4NzIzNDYx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Miles Davis",
+   "title": "My Funny Valentine",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Il live al Philharmonic: la ballad decostruita in tempo reale, nervi scoperti",
+   "startHere": false,
+   "id": "miles-davis-my-funny-valentine",
+   "artworkUrl": "https://i.discogs.com/HpQUsiGimNmNnDj01pepOqkE5puPo36uqcdWjXZw2uw/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NDEw/NDItMTQ4NDA3MzUy/OS01NTI4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sonny Rollins",
+   "title": "East Broadway Run Down",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Rollins con la ritmica di Coltrane: il suo disco più vicino all'abisso free",
+   "startHere": false,
+   "id": "sonny-rollins-east-broadway-run-down",
+   "artworkUrl": "https://i.discogs.com/tBRzsezx3-1NSDsF6A1lNpE6rkq1bF7RvrvGuN39K8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjE1/NDItMTY0MjMwMDMy/My0yNzI1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tony Williams",
+   "title": "Spring",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Il batterista ventenne compone: Rivers e Shorter insieme, forma aperta",
+   "startHere": false,
+   "id": "tony-williams-spring",
+   "artworkUrl": "https://i.discogs.com/yksmJ6uO3N3NExyL-qfpcimhUb0ZmZ_M6bXzLmtjBe0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTg2/NDEtMTI1OTY4OTYw/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Wayne Shorter",
+   "title": "Footprints Live!",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Il quartetto tardivo che riaprì la partita: standard propri riscritti ogni sera",
+   "startHere": false,
+   "id": "wayne-shorter-footprints-live",
+   "artworkUrl": "https://i.discogs.com/_wc22Ppn65PKUNY9Ca34RR-1x5_-_YAyow23A3O7BlI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTk1/NDYtMTY4MTE0OTM2/OC00OTg5LmpwZWc.jpeg"
+  }
+ ]
 }

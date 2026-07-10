@@ -1,307 +1,223 @@
 {
-  "id": "soul-jazz-jazz-funk",
-  "title": "Soul Jazz & Jazz-Funk",
-  "family": "jazz",
-  "palette": {
-    "bg": "#f5eef8",
-    "accent": "#9b59b6",
-    "fg": "#1a1a1a"
+ "id": "soul-jazz-jazz-funk",
+ "title": "Soul Jazz & Jazz-Funk",
+ "family": "jazz",
+ "palette": {
+  "bg": "#f5eef8",
+  "accent": "#9b59b6",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Soul Jazz & Jazz-Funk: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Herbie Hancock",
+   "title": "Head Hunters",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Chameleon e Watermelon Man rifatta: il funk jazz che riempì gli stadi",
+   "startHere": true,
+   "id": "herbie-hancock-head-hunters",
+   "artworkUrl": "https://i.discogs.com/PzhEnDeEy-u3foEvF-q1mPZDeTGt__d6k4j9XUZ7q_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzgx/LTE0MzMyNTkxNDMt/ODUyMi5qcGVn.jpeg"
   },
-  "intro": "Soul Jazz & Jazz-Funk: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Herbie Hancock",
-      "title": "Head Hunters",
-      "year": 1973,
-      "country": "us",
-      "blurb": "Chameleon e Watermelon Man rifatta: il funk jazz che riempì gli stadi",
-      "startHere": true,
-      "id": "herbie-hancock-head-hunters",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/PzhEnDeEy-u3foEvF-q1mPZDeTGt__d6k4j9XUZ7q_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzgx/LTE0MzMyNTkxNDMt/ODUyMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jimmy Smith",
-      "title": "The Sermon!",
-      "year": 1959,
-      "country": "us",
-      "blurb": "Venti minuti di title track: l'Hammond B3 come chiesa, il soul jazz ha un padre",
-      "startHere": true,
-      "id": "jimmy-smith-the-sermon",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/x7O5dirRATiUFFfEOAaBhhQIxhql4KrbgctwoQhSOug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDE0/MjgtMTM1MjQyMTYw/OS0yOTgwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Cannonball Adderley",
-      "title": "Mercy, Mercy, Mercy!",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Il piano elettrico di Zawinul e il pubblico in delirio: gospel da classifica",
-      "startHere": true,
-      "id": "cannonball-adderley-mercy-mercy-mercy",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/UtwugpxBaGfW86IgZHqK_uwcpNpOgN4mbQbwfK7JOFg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTUw/NTItMTQ2NzU5MjQw/OS05ODk1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Freddie Hubbard",
-      "title": "Red Clay",
-      "year": 1970,
-      "country": "us",
-      "blurb": "La CTI al suo apice: title track diventata standard, groove e muscoli",
-      "startHere": true,
-      "id": "freddie-hubbard-red-clay",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/_3TWAVNmWN17RcQ3I_-TamHkNvZJU962r_4kvVIjOU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMzg0/NC0xNTk4MzUyNTcw/LTUzNzUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Lou Donaldson",
-      "title": "Alligator Bogaloo",
-      "year": 1967,
-      "country": "us",
-      "blurb": "Il boogaloo come formula perfetta: Lonnie Smith e George Benson in cucina",
-      "startHere": false,
-      "id": "lou-donaldson-alligator-bogaloo",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/-cXW1cl_lr8roHr9PjEwDD6h0h9B_UVcZYgPnHT7m1c/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTc5/NzExLTE2NTkyNDgy/MDMtODc1Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Kenny Burrell",
-      "title": "Midnight Blue",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Chitarra e blues a mezzanotte: il disco Blue Note più notturno di tutti",
-      "startHere": false,
-      "id": "kenny-burrell-midnight-blue",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/aiqQic8A5jzmuhdF7A6mAnZST8J8Tu-pgo-23lNR1Wk/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTIz/ODI5LTE2Mjk0Nzky/ODAtMTYzNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Stanley Turrentine",
-      "title": "Sugar",
-      "year": 1970,
-      "country": "us",
-      "blurb": "Il tenore più zuccherino su base CTI: title track immortale nei club",
-      "startHere": false,
-      "id": "stanley-turrentine-sugar",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/CVDV4Q0b6rqA2GAc9RbPvueisSmtxZIGPbvkwu-9b_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNzU4/Ni0xMzczMjI1MzM1/LTIxNDQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Herbie Hancock",
-      "title": "Thrust",
-      "year": 1974,
-      "country": "us",
-      "blurb": "Il seguito di Head Hunters, per molti superiore: Actual Proof, funk cerebrale",
-      "startHere": false,
-      "id": "herbie-hancock-thrust",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/34bum58YyqsSO5UXiV-z5u8LI78SZx5qe5-AwCKAM-o/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzgy/LTEzOTYwNzk4Njkt/MTk0My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Roy Ayers Ubiquity",
-      "title": "Everybody Loves the Sunshine",
-      "year": 1976,
-      "country": "us",
-      "blurb": "Il vibrafono al sole: la title track più campionata della storia del jazz-funk",
-      "startHere": false,
-      "id": "roy-ayers-ubiquity-everybody-loves-the-sunshine",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/5e9bchJN_tRTrSYyS5BFcTwad255LNdRPSkPNOFTnto/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjgz/OTgtMTY3NTAyMDk2/NC0yMDM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Eddie Harris & Les McCann",
-      "title": "Swiss Movement",
-      "year": 1969,
-      "country": "us",
-      "blurb": "Compared to What a Montreux: protesta e groove registrati quasi per caso",
-      "startHere": false,
-      "id": "eddie-harris-les-mccann-swiss-movement",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/m_0lvPPEGdnIMxkF5j504qno2h2DjWD-LefBr_Y71DA/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMTUz/MC0xMzQ4NDY1ODc1/LTQ1NDkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Cannonball Adderley",
-      "title": "The Cannonball Adderley Quintet in San Francisco",
-      "year": 1959,
-      "country": "us",
-      "blurb": "This Here dal vivo: il soul jazz nasce davanti a un pubblico che risponde",
-      "startHere": false,
-      "id": "cannonball-adderley-the-cannonball-adderley-quintet-in-san-francisco",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/HvNIo0wvN_rKhJnFYxidGl9iafc6CCC3VhmU0dp_XjM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTMx/ODItMTUyNDMzNTg0/Mi03MTMyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lou Donaldson",
-      "title": "Blues Walk",
-      "year": 1958,
-      "country": "us",
-      "blurb": "Alto sax e conga: il blues con la camminata, formula mai più migliorata",
-      "startHere": false,
-      "id": "lou-donaldson-blues-walk",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Qyw5OzK7lCyAYAuGiWfdaB7Z6mRcmE2vubSsd88ze5E/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTY0/MjU4LTE2NTU0ODM3/ODQtMjIxMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Jimmy Smith",
-      "title": "Root Down",
-      "year": 1972,
-      "country": "us",
-      "blurb": "L'Hammond in versione funk anni '70: i Beastie Boys presero nota",
-      "startHere": false,
-      "id": "jimmy-smith-root-down",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/oLg8w6qAoJFoCONf6M8JI9SUjYurVpALDzMavJK7XKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzg1/MTktMTc0NjQ4MjMx/OS0xODM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Grant Green",
-      "title": "Live at the Lighthouse",
-      "year": 1972,
-      "country": "us",
-      "blurb": "Green in modalità funk totale: groove chilometrici, culto dei cratediggers",
-      "startHere": false,
-      "id": "grant-green-live-at-the-lighthouse",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/EN5_6uXeWNm5lXRhfPPBlDmO6PlbXhy78wZhrqvr16I/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzIw/MjAtMTMxNTE0NTE0/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Big John Patton",
-      "title": "Let 'Em Roll",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Organo e vibrafono di Hutcherson: il soul jazz più sofisticato del catalogo",
-      "startHere": false,
-      "id": "big-john-patton-let-em-roll",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/uVzUclm03s0_uhf5GMZhirOBijfZxe2slF_GMWK7yiA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTQw/NjEzLTE2OTM5NTA0/MzQtOTIwMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Charles Earland",
-      "title": "Black Talk!",
-      "year": 1970,
-      "country": "us",
-      "blurb": "The Mighty Burner all'organo: More Today Than Yesterday, groove di ferro",
-      "startHere": false,
-      "id": "charles-earland-black-talk",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/QzYg_Rob1xyEULyHlQU1veC7bKwdaTldmwvYcjVLpDQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg4/OTUtMTI5OTQ5NDg0/Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Idris Muhammad",
-      "title": "Power of Soul",
-      "year": 1974,
-      "country": "us",
-      "blurb": "Il batterista di New Orleans in cattedra: Loran's Dance, morbido e infinito",
-      "startHere": false,
-      "id": "idris-muhammad-power-of-soul",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/yz_l2JyCqj08eKDsdSUuM_osl49tMsdVA-6sHd4b3zA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MjQy/Ni0xNDEzMTI2Mjkx/LTExOTMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Dorothy Ashby",
-      "title": "Afro-Harping",
-      "year": 1968,
-      "country": "us",
-      "blurb": "L'arpa dentro il funk: riscoperta via campionamenti, originale ancora superiore",
-      "startHere": false,
-      "id": "dorothy-ashby-afro-harping",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/MQjf4F2qisZ3KuVyPxCkoE2bKygvOLr-O_M12WLkLuA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTMy/OTctMTQ4MzA3MzYz/Ny05Njg2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Grover Washington Jr.",
-      "title": "Mister Magic",
-      "year": 1975,
-      "country": "us",
-      "blurb": "Il ponte verso lo smooth con i piedi nel funk: title track da jukebox",
-      "startHere": false,
-      "id": "grover-washington-jr-mister-magic",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/2qOoHquCBJseAj7h5bCbYl4QUTqjP7x1m_v-jFw_zhs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODYz/Ny0xNTcwNTQyMjk3/LTc3MDYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Donald Byrd",
-      "title": "Black Byrd",
-      "year": 1973,
-      "country": "us",
-      "blurb": "Il tradimento che pagò: i fratelli Mizell e il best seller Blue Note",
-      "startHere": false,
-      "id": "donald-byrd-black-byrd",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/y383uvzUkW3q1iwfqzM_ZpGRfL8gsKUTGinEVX3Tlfs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NDg3/Ny0xMzUxNzExMjY0/LTQ1ODkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Donald Byrd",
-      "title": "Places and Spaces",
-      "year": 1975,
-      "country": "us",
-      "blurb": "Disco-jazz dei Mizell al massimo lucore: miniera di sample, gran disco comunque",
-      "startHere": false,
-      "id": "donald-byrd-places-and-spaces",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/Y3ICCM60ybV3i7HpVvPaUxCcsp--6E9q4Hzs6tFnMgo/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTA1/OC0xNjcwMTQ0MDg0/LTE2NTYuanBlZw.jpeg"
-    }
-  ]
+  {
+   "artist": "Jimmy Smith",
+   "title": "The Sermon!",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Venti minuti di title track: l'Hammond B3 come chiesa, il soul jazz ha un padre",
+   "startHere": true,
+   "id": "jimmy-smith-the-sermon",
+   "artworkUrl": "https://i.discogs.com/x7O5dirRATiUFFfEOAaBhhQIxhql4KrbgctwoQhSOug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDE0/MjgtMTM1MjQyMTYw/OS0yOTgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Cannonball Adderley",
+   "title": "Mercy, Mercy, Mercy!",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Il piano elettrico di Zawinul e il pubblico in delirio: gospel da classifica",
+   "startHere": true,
+   "id": "cannonball-adderley-mercy-mercy-mercy",
+   "artworkUrl": "https://i.discogs.com/UtwugpxBaGfW86IgZHqK_uwcpNpOgN4mbQbwfK7JOFg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTUw/NTItMTQ2NzU5MjQw/OS05ODk1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Freddie Hubbard",
+   "title": "Red Clay",
+   "year": 1970,
+   "country": "us",
+   "blurb": "La CTI al suo apice: title track diventata standard, groove e muscoli",
+   "startHere": true,
+   "id": "freddie-hubbard-red-clay",
+   "artworkUrl": "https://i.discogs.com/_3TWAVNmWN17RcQ3I_-TamHkNvZJU962r_4kvVIjOU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMzg0/NC0xNTk4MzUyNTcw/LTUzNzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Lou Donaldson",
+   "title": "Alligator Bogaloo",
+   "year": 1967,
+   "country": "us",
+   "blurb": "Il boogaloo come formula perfetta: Lonnie Smith e George Benson in cucina",
+   "startHere": false,
+   "id": "lou-donaldson-alligator-bogaloo",
+   "artworkUrl": "https://i.discogs.com/-cXW1cl_lr8roHr9PjEwDD6h0h9B_UVcZYgPnHT7m1c/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTc5/NzExLTE2NTkyNDgy/MDMtODc1Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Kenny Burrell",
+   "title": "Midnight Blue",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Chitarra e blues a mezzanotte: il disco Blue Note più notturno di tutti",
+   "startHere": false,
+   "id": "kenny-burrell-midnight-blue",
+   "artworkUrl": "https://i.discogs.com/aiqQic8A5jzmuhdF7A6mAnZST8J8Tu-pgo-23lNR1Wk/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTIz/ODI5LTE2Mjk0Nzky/ODAtMTYzNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Stanley Turrentine",
+   "title": "Sugar",
+   "year": 1970,
+   "country": "us",
+   "blurb": "Il tenore più zuccherino su base CTI: title track immortale nei club",
+   "startHere": false,
+   "id": "stanley-turrentine-sugar",
+   "artworkUrl": "https://i.discogs.com/CVDV4Q0b6rqA2GAc9RbPvueisSmtxZIGPbvkwu-9b_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNzU4/Ni0xMzczMjI1MzM1/LTIxNDQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Herbie Hancock",
+   "title": "Thrust",
+   "year": 1974,
+   "country": "us",
+   "blurb": "Il seguito di Head Hunters, per molti superiore: Actual Proof, funk cerebrale",
+   "startHere": false,
+   "id": "herbie-hancock-thrust",
+   "artworkUrl": "https://i.discogs.com/34bum58YyqsSO5UXiV-z5u8LI78SZx5qe5-AwCKAM-o/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzgy/LTEzOTYwNzk4Njkt/MTk0My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Roy Ayers Ubiquity",
+   "title": "Everybody Loves the Sunshine",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Il vibrafono al sole: la title track più campionata della storia del jazz-funk",
+   "startHere": false,
+   "id": "roy-ayers-ubiquity-everybody-loves-the-sunshine",
+   "artworkUrl": "https://i.discogs.com/5e9bchJN_tRTrSYyS5BFcTwad255LNdRPSkPNOFTnto/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjgz/OTgtMTY3NTAyMDk2/NC0yMDM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Eddie Harris & Les McCann",
+   "title": "Swiss Movement",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Compared to What a Montreux: protesta e groove registrati quasi per caso",
+   "startHere": false,
+   "id": "eddie-harris-les-mccann-swiss-movement",
+   "artworkUrl": "https://i.discogs.com/m_0lvPPEGdnIMxkF5j504qno2h2DjWD-LefBr_Y71DA/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMTUz/MC0xMzQ4NDY1ODc1/LTQ1NDkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Cannonball Adderley",
+   "title": "The Cannonball Adderley Quintet in San Francisco",
+   "year": 1959,
+   "country": "us",
+   "blurb": "This Here dal vivo: il soul jazz nasce davanti a un pubblico che risponde",
+   "startHere": false,
+   "id": "cannonball-adderley-the-cannonball-adderley-quintet-in-san-francisco",
+   "artworkUrl": "https://i.discogs.com/HvNIo0wvN_rKhJnFYxidGl9iafc6CCC3VhmU0dp_XjM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTMx/ODItMTUyNDMzNTg0/Mi03MTMyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Lou Donaldson",
+   "title": "Blues Walk",
+   "year": 1958,
+   "country": "us",
+   "blurb": "Alto sax e conga: il blues con la camminata, formula mai più migliorata",
+   "startHere": false,
+   "id": "lou-donaldson-blues-walk",
+   "artworkUrl": "https://i.discogs.com/Qyw5OzK7lCyAYAuGiWfdaB7Z6mRcmE2vubSsd88ze5E/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTY0/MjU4LTE2NTU0ODM3/ODQtMjIxMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Jimmy Smith",
+   "title": "Root Down",
+   "year": 1972,
+   "country": "us",
+   "blurb": "L'Hammond in versione funk anni '70: i Beastie Boys presero nota",
+   "startHere": false,
+   "id": "jimmy-smith-root-down",
+   "artworkUrl": "https://i.discogs.com/oLg8w6qAoJFoCONf6M8JI9SUjYurVpALDzMavJK7XKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzg1/MTktMTc0NjQ4MjMx/OS0xODM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Grant Green",
+   "title": "Live at the Lighthouse",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Green in modalità funk totale: groove chilometrici, culto dei cratediggers",
+   "startHere": false,
+   "id": "grant-green-live-at-the-lighthouse",
+   "artworkUrl": "https://i.discogs.com/EN5_6uXeWNm5lXRhfPPBlDmO6PlbXhy78wZhrqvr16I/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzIw/MjAtMTMxNTE0NTE0/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Big John Patton",
+   "title": "Let 'Em Roll",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Organo e vibrafono di Hutcherson: il soul jazz più sofisticato del catalogo",
+   "startHere": false,
+   "id": "big-john-patton-let-em-roll",
+   "artworkUrl": "https://i.discogs.com/uVzUclm03s0_uhf5GMZhirOBijfZxe2slF_GMWK7yiA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTQw/NjEzLTE2OTM5NTA0/MzQtOTIwMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Charles Earland",
+   "title": "Black Talk!",
+   "year": 1970,
+   "country": "us",
+   "blurb": "The Mighty Burner all'organo: More Today Than Yesterday, groove di ferro",
+   "startHere": false,
+   "id": "charles-earland-black-talk",
+   "artworkUrl": "https://i.discogs.com/QzYg_Rob1xyEULyHlQU1veC7bKwdaTldmwvYcjVLpDQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjg4/OTUtMTI5OTQ5NDg0/Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Idris Muhammad",
+   "title": "Power of Soul",
+   "year": 1974,
+   "country": "us",
+   "blurb": "Il batterista di New Orleans in cattedra: Loran's Dance, morbido e infinito",
+   "startHere": false,
+   "id": "idris-muhammad-power-of-soul",
+   "artworkUrl": "https://i.discogs.com/yz_l2JyCqj08eKDsdSUuM_osl49tMsdVA-6sHd4b3zA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MjQy/Ni0xNDEzMTI2Mjkx/LTExOTMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Dorothy Ashby",
+   "title": "Afro-Harping",
+   "year": 1968,
+   "country": "us",
+   "blurb": "L'arpa dentro il funk: riscoperta via campionamenti, originale ancora superiore",
+   "startHere": false,
+   "id": "dorothy-ashby-afro-harping",
+   "artworkUrl": "https://i.discogs.com/MQjf4F2qisZ3KuVyPxCkoE2bKygvOLr-O_M12WLkLuA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTMy/OTctMTQ4MzA3MzYz/Ny05Njg2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Grover Washington Jr.",
+   "title": "Mister Magic",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Il ponte verso lo smooth con i piedi nel funk: title track da jukebox",
+   "startHere": false,
+   "id": "grover-washington-jr-mister-magic",
+   "artworkUrl": "https://i.discogs.com/2qOoHquCBJseAj7h5bCbYl4QUTqjP7x1m_v-jFw_zhs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODYz/Ny0xNTcwNTQyMjk3/LTc3MDYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Donald Byrd",
+   "title": "Black Byrd",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Il tradimento che pagò: i fratelli Mizell e il best seller Blue Note",
+   "startHere": false,
+   "id": "donald-byrd-black-byrd",
+   "artworkUrl": "https://i.discogs.com/y383uvzUkW3q1iwfqzM_ZpGRfL8gsKUTGinEVX3Tlfs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NDg3/Ny0xMzUxNzExMjY0/LTQ1ODkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Donald Byrd",
+   "title": "Places and Spaces",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Disco-jazz dei Mizell al massimo lucore: miniera di sample, gran disco comunque",
+   "startHere": false,
+   "id": "donald-byrd-places-and-spaces",
+   "artworkUrl": "https://i.discogs.com/Y3ICCM60ybV3i7HpVvPaUxCcsp--6E9q4Hzs6tFnMgo/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTA1/OC0xNjcwMTQ0MDg0/LTE2NTYuanBlZw.jpeg"
+  }
+ ]
 }

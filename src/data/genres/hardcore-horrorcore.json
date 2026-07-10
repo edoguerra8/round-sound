@@ -1,307 +1,223 @@
 {
-  "id": "hardcore-horrorcore",
-  "title": "Hardcore & Horrorcore",
-  "family": "hiphop",
-  "palette": {
-    "bg": "#eafaf1",
-    "accent": "#27ae60",
-    "fg": "#1a1a1a"
+ "id": "hardcore-horrorcore",
+ "title": "Hardcore & Horrorcore",
+ "family": "hiphop",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Hardcore & Horrorcore: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Mobb Deep",
+   "title": "The Infamous",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Queensbridge sotto zero: il suono della sopravvivenza urbana",
+   "startHere": true,
+   "id": "mobb-deep-the-infamous",
+   "artworkUrl": "https://i.discogs.com/_KEoMSjeQZyPbEHdt7hNO1eTvooQGNEs4oqlqbZl94A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NTM5/OTktMTQ0ODA5Mjg5/Ni04ODI3LmpwZWc.jpeg"
   },
-  "intro": "Hardcore & Horrorcore: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Mobb Deep",
-      "title": "The Infamous",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Queensbridge sotto zero: il suono della sopravvivenza urbana",
-      "startHere": true,
-      "id": "mobb-deep-the-infamous",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/_KEoMSjeQZyPbEHdt7hNO1eTvooQGNEs4oqlqbZl94A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NTM5/OTktMTQ0ODA5Mjg5/Ni04ODI3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Eminem",
-      "title": "The Marshall Mathers LP",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Horrorcore da classifica: il disco più discusso e citato dell'era",
-      "startHere": true,
-      "id": "eminem-the-marshall-mathers-lp",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/SqnVZ6xx8gxXqwnfUOTJUF0LHNpuilA5KiHnU6eOQG4/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzc1/NC0xNzQ0NTYyMDA3/LTM1NDkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Gravediggaz",
-      "title": "6 Feet Deep",
-      "year": 1994,
-      "country": "us",
-      "blurb": "RZA e Prince Paul fondano l'horrorcore colto: macabro e ironico",
-      "startHere": true,
-      "id": "gravediggaz-6-feet-deep",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/2sFaM3g4eRc2DkYyhkYh3Cev6qEg6wmn2GT8Jopwg-0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTM4/NzQ2LTE2NTk5OTE4/MDItMjQzNC5qcGVn.jpeg"
-    },
-    {
-      "artist": "DMX",
-      "title": "It's Dark and Hell Is Hot",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Ringhio, preghiera e strada: il ritorno della durezza nel mainstream",
-      "startHere": true,
-      "id": "dmx-it-s-dark-and-hell-is-hot",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/66qxUSSGlAY4EYsVmf7wPkuXTfVNscD2JmyW-puqKWA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTEy/MDctMTY5MTYwNzg0/Mi05MzUyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "50 Cent",
-      "title": "Get Rich or Die Tryin'",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Nove proiettili e Dre: il gangsta rap come blockbuster",
-      "startHere": true,
-      "id": "50-cent-get-rich-or-die-tryin",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/euk9H4o6xnCewgmBRnkkCPqRTK_MLLgoKoQ4KXmmPnw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTEx/NC0xNjgxNDY2ODA3/LTQ4MzYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Big L",
-      "title": "Lifestylez ov da Poor & Dangerous",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Punchline letali e humour nero: il talento più crudo di Harlem",
-      "startHere": false,
-      "id": "big-l-lifestylez-ov-da-poor-dangerous",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/rIoxLqWYHGECuh9Siz0S8BZswO8wen8HK6_azB9wl4s/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTk4/Mi0xNjgxODMzOTcy/LTMzMzYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Mobb Deep",
-      "title": "Hell on Earth",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Ancora più cupo di The Infamous: Havoc produttore glaciale",
-      "startHere": false,
-      "id": "mobb-deep-hell-on-earth",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/U5yJC4lQWksSl80xDinYRLY_BYkHnlCHbfxMtLhJTI4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDA0/MS0xNjc4NzQyMzc0/LTgwNTAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Bone Thugs-N-Harmony",
-      "title": "E. 1999 Eternal",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Armonie velocissime e ombre di Cleveland: unico nel suo genere",
-      "startHere": false,
-      "id": "bone-thugs-n-harmony-e-1999-eternal",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/pm17-mJRAVPGEgeN4RQ0QlgSmiyEEy7Rf5tNndAR6ew/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTI4/Mjc4LTE2OTIwNDYy/MjktMTE1Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Eminem",
-      "title": "The Slim Shady LP",
-      "year": 1999,
-      "country": "us",
-      "blurb": "L'alter ego psicotico che rovescia il pop: Dre rilancia",
-      "startHere": false,
-      "id": "eminem-the-slim-shady-lp",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/_juteKcNiW3LFAWv5rA09j_Ex8ehH8Mi9tKyKIo3djQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjQ1/MS0xNjg4MDQ3NzU2/LTg0MDcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Big Pun",
-      "title": "Capital Punishment",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Primo platino latino: tecnica mostruosa, fiato infinito",
-      "startHere": false,
-      "id": "big-pun-capital-punishment",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/k4b5-sXOW4dVbb9lDewTPbyvD6uoPOtndyEK1Wzvv-g/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDk1/NC0xNzMzNzY2NjY5/LTI4NjkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Onyx",
-      "title": "Bacdafucup",
-      "year": 1993,
-      "country": "us",
-      "blurb": "Slam e teste rasate: l'hardcore urlato che riempie i moshpit",
-      "startHere": false,
-      "id": "onyx-bacdafucup",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/eAx6AJaW9DMpc7dJypA46eUGKlKd6N3mRH0E0zu4ZRk/rs:fit/g:sm/q:90/h:584/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODc3/MS0xMzYwNTI3OTU1/LTk5NjYuanBlZw.jpeg"
-    },
-    {
-      "artist": "M.O.P.",
-      "title": "Warriorz",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Ante Up: l'inno da rapina definitivo di Brownsville",
-      "startHere": false,
-      "id": "m-o-p-warriorz",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/hRpWYQZzDlt0wAG5UYVwV2IP5eUH_f-beXfyyIXv82o/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODQ3/My0xNjM4ODg4ODY2/LTU5OTMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Method Man",
-      "title": "Tical",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Il primo solista Wu: fumoso, ruvido, carismatico",
-      "startHere": false,
-      "id": "method-man-tical",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/y4ZzUoF0QjL1U2TVD2lQvzHdjRec6VCIcEk4Cgm6BFs/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Mjcx/NC0xNjkxNjA4NDYy/LTY4NzcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Capone-N-Noreaga",
-      "title": "The War Report",
-      "year": 1997,
-      "country": "us",
-      "blurb": "Queens militare: cronaca di guerra dell'era post-Infamous",
-      "startHere": false,
-      "id": "capone-n-noreaga-the-war-report",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/emCFtFLNzQXonQ4aB0BHPm_EjAcFu03Js2KUYUFMMXs/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzc0/My0xNzMxMjI4MTM4/LTE3NDEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Brotha Lynch Hung",
-      "title": "Season of da Siccness",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Horrorcore di Sacramento: splatter che anticipa mezzo underground",
-      "startHere": false,
-      "id": "brotha-lynch-hung-season-of-da-siccness",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/42X6zPWi23CTcc1kLuj7PGHjQxumYRwhrZb9WIm9Png/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTE5/MC0xMTI1MzMzNTA0/LmpwZw.jpeg"
-    },
-    {
-      "artist": "Jedi Mind Tricks",
-      "title": "Violent by Design",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Philadelphia occulta: Stoupe architetto di tenebra sinfonica",
-      "startHere": false,
-      "id": "jedi-mind-tricks-violent-by-design",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/TvqfKHw9ZxGZWd84TlgAoO453WJiqFG3EpPqGIjoKuU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDU1/MS0xNDU0NTg0NjE0/LTM5MjUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Cage",
-      "title": "Movies for the Blind",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Trauma e psicofarmaci su beat Def Jux: horrorcore autobiografico",
-      "startHere": false,
-      "id": "cage-movies-for-the-blind",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/4ZRb2FEWxXQBskJaSEJKhPfMz8vxTWArlRCTySiz8ek/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTYx/NC0xMzQ1MjU5ODgx/LTM1OTMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Heltah Skeltah",
-      "title": "Nocturnal",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Sean Price e Rock: il muscolo del Boot Camp Clik",
-      "startHere": false,
-      "id": "heltah-skeltah-nocturnal",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/xuTS0JX8eALbdwvS_8JODk3jY5Fng-U4oN1bDvXyhgE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Mjc4/NS0xNjA4ODIzODUx/LTEzOTYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Esham",
-      "title": "Boomin' Words from Hell",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Detroit inventa l'acid rap: il seme oscuro dell'horrorcore",
-      "startHere": false,
-      "id": "esham-boomin-words-from-hell",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/wHHKw5YO0miibRuZeU-tIaqUw47sgQT4COkqG5gqDJY/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4OTU2/OC0xMTU4OTk1MTg1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Tyler, the Creator",
-      "title": "Goblin",
-      "year": 2011,
-      "country": "us",
-      "blurb": "Odd Future e il revival horrorcore che terrorizza i genitori",
-      "startHere": false,
-      "id": "tyler-the-creator-goblin",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/v7u_PMAl9pE0E8fZ9V6-a7G3956X9H22_pPftMH7HsY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NjY0/NzctMTM4MTMzNjUy/NC0zNjc5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Styles P",
-      "title": "A Gangster and a Gentleman",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Il membro dei LOX più costante: durezza yonkers senza posa",
-      "startHere": false,
-      "id": "styles-p-a-gangster-and-a-gentleman",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/UooHWb6Wb1Dg6IR3m9KcfIDIcy4UxzcWKb7qlzsDpvQ/rs:fit/g:sm/q:90/h:542/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDc4/NzQtMTIwODM1ODUz/Mi5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Eminem",
+   "title": "The Marshall Mathers LP",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Horrorcore da classifica: il disco più discusso e citato dell'era",
+   "startHere": true,
+   "id": "eminem-the-marshall-mathers-lp",
+   "artworkUrl": "https://i.discogs.com/SqnVZ6xx8gxXqwnfUOTJUF0LHNpuilA5KiHnU6eOQG4/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzc1/NC0xNzQ0NTYyMDA3/LTM1NDkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Gravediggaz",
+   "title": "6 Feet Deep",
+   "year": 1994,
+   "country": "us",
+   "blurb": "RZA e Prince Paul fondano l'horrorcore colto: macabro e ironico",
+   "startHere": true,
+   "id": "gravediggaz-6-feet-deep",
+   "artworkUrl": "https://i.discogs.com/2sFaM3g4eRc2DkYyhkYh3Cev6qEg6wmn2GT8Jopwg-0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTM4/NzQ2LTE2NTk5OTE4/MDItMjQzNC5qcGVn.jpeg"
+  },
+  {
+   "artist": "DMX",
+   "title": "It's Dark and Hell Is Hot",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Ringhio, preghiera e strada: il ritorno della durezza nel mainstream",
+   "startHere": true,
+   "id": "dmx-it-s-dark-and-hell-is-hot",
+   "artworkUrl": "https://i.discogs.com/66qxUSSGlAY4EYsVmf7wPkuXTfVNscD2JmyW-puqKWA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTEy/MDctMTY5MTYwNzg0/Mi05MzUyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "50 Cent",
+   "title": "Get Rich or Die Tryin'",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Nove proiettili e Dre: il gangsta rap come blockbuster",
+   "startHere": true,
+   "id": "50-cent-get-rich-or-die-tryin",
+   "artworkUrl": "https://i.discogs.com/euk9H4o6xnCewgmBRnkkCPqRTK_MLLgoKoQ4KXmmPnw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTEx/NC0xNjgxNDY2ODA3/LTQ4MzYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Big L",
+   "title": "Lifestylez ov da Poor & Dangerous",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Punchline letali e humour nero: il talento più crudo di Harlem",
+   "startHere": false,
+   "id": "big-l-lifestylez-ov-da-poor-dangerous",
+   "artworkUrl": "https://i.discogs.com/rIoxLqWYHGECuh9Siz0S8BZswO8wen8HK6_azB9wl4s/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTk4/Mi0xNjgxODMzOTcy/LTMzMzYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Mobb Deep",
+   "title": "Hell on Earth",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Ancora più cupo di The Infamous: Havoc produttore glaciale",
+   "startHere": false,
+   "id": "mobb-deep-hell-on-earth",
+   "artworkUrl": "https://i.discogs.com/U5yJC4lQWksSl80xDinYRLY_BYkHnlCHbfxMtLhJTI4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDA0/MS0xNjc4NzQyMzc0/LTgwNTAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Bone Thugs-N-Harmony",
+   "title": "E. 1999 Eternal",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Armonie velocissime e ombre di Cleveland: unico nel suo genere",
+   "startHere": false,
+   "id": "bone-thugs-n-harmony-e-1999-eternal",
+   "artworkUrl": "https://i.discogs.com/pm17-mJRAVPGEgeN4RQ0QlgSmiyEEy7Rf5tNndAR6ew/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTI4/Mjc4LTE2OTIwNDYy/MjktMTE1Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Eminem",
+   "title": "The Slim Shady LP",
+   "year": 1999,
+   "country": "us",
+   "blurb": "L'alter ego psicotico che rovescia il pop: Dre rilancia",
+   "startHere": false,
+   "id": "eminem-the-slim-shady-lp",
+   "artworkUrl": "https://i.discogs.com/_juteKcNiW3LFAWv5rA09j_Ex8ehH8Mi9tKyKIo3djQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjQ1/MS0xNjg4MDQ3NzU2/LTg0MDcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Big Pun",
+   "title": "Capital Punishment",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Primo platino latino: tecnica mostruosa, fiato infinito",
+   "startHere": false,
+   "id": "big-pun-capital-punishment",
+   "artworkUrl": "https://i.discogs.com/k4b5-sXOW4dVbb9lDewTPbyvD6uoPOtndyEK1Wzvv-g/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDk1/NC0xNzMzNzY2NjY5/LTI4NjkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Onyx",
+   "title": "Bacdafucup",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Slam e teste rasate: l'hardcore urlato che riempie i moshpit",
+   "startHere": false,
+   "id": "onyx-bacdafucup",
+   "artworkUrl": "https://i.discogs.com/eAx6AJaW9DMpc7dJypA46eUGKlKd6N3mRH0E0zu4ZRk/rs:fit/g:sm/q:90/h:584/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODc3/MS0xMzYwNTI3OTU1/LTk5NjYuanBlZw.jpeg"
+  },
+  {
+   "artist": "M.O.P.",
+   "title": "Warriorz",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Ante Up: l'inno da rapina definitivo di Brownsville",
+   "startHere": false,
+   "id": "m-o-p-warriorz",
+   "artworkUrl": "https://i.discogs.com/hRpWYQZzDlt0wAG5UYVwV2IP5eUH_f-beXfyyIXv82o/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODQ3/My0xNjM4ODg4ODY2/LTU5OTMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Method Man",
+   "title": "Tical",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Il primo solista Wu: fumoso, ruvido, carismatico",
+   "startHere": false,
+   "id": "method-man-tical",
+   "artworkUrl": "https://i.discogs.com/y4ZzUoF0QjL1U2TVD2lQvzHdjRec6VCIcEk4Cgm6BFs/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Mjcx/NC0xNjkxNjA4NDYy/LTY4NzcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Capone-N-Noreaga",
+   "title": "The War Report",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Queens militare: cronaca di guerra dell'era post-Infamous",
+   "startHere": false,
+   "id": "capone-n-noreaga-the-war-report",
+   "artworkUrl": "https://i.discogs.com/emCFtFLNzQXonQ4aB0BHPm_EjAcFu03Js2KUYUFMMXs/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzc0/My0xNzMxMjI4MTM4/LTE3NDEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Brotha Lynch Hung",
+   "title": "Season of da Siccness",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Horrorcore di Sacramento: splatter che anticipa mezzo underground",
+   "startHere": false,
+   "id": "brotha-lynch-hung-season-of-da-siccness",
+   "artworkUrl": "https://i.discogs.com/42X6zPWi23CTcc1kLuj7PGHjQxumYRwhrZb9WIm9Png/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTE5/MC0xMTI1MzMzNTA0/LmpwZw.jpeg"
+  },
+  {
+   "artist": "Jedi Mind Tricks",
+   "title": "Violent by Design",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Philadelphia occulta: Stoupe architetto di tenebra sinfonica",
+   "startHere": false,
+   "id": "jedi-mind-tricks-violent-by-design",
+   "artworkUrl": "https://i.discogs.com/TvqfKHw9ZxGZWd84TlgAoO453WJiqFG3EpPqGIjoKuU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDU1/MS0xNDU0NTg0NjE0/LTM5MjUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Cage",
+   "title": "Movies for the Blind",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Trauma e psicofarmaci su beat Def Jux: horrorcore autobiografico",
+   "startHere": false,
+   "id": "cage-movies-for-the-blind",
+   "artworkUrl": "https://i.discogs.com/4ZRb2FEWxXQBskJaSEJKhPfMz8vxTWArlRCTySiz8ek/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTYx/NC0xMzQ1MjU5ODgx/LTM1OTMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Heltah Skeltah",
+   "title": "Nocturnal",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Sean Price e Rock: il muscolo del Boot Camp Clik",
+   "startHere": false,
+   "id": "heltah-skeltah-nocturnal",
+   "artworkUrl": "https://i.discogs.com/xuTS0JX8eALbdwvS_8JODk3jY5Fng-U4oN1bDvXyhgE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Mjc4/NS0xNjA4ODIzODUx/LTEzOTYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Esham",
+   "title": "Boomin' Words from Hell",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Detroit inventa l'acid rap: il seme oscuro dell'horrorcore",
+   "startHere": false,
+   "id": "esham-boomin-words-from-hell",
+   "artworkUrl": "https://i.discogs.com/wHHKw5YO0miibRuZeU-tIaqUw47sgQT4COkqG5gqDJY/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4OTU2/OC0xMTU4OTk1MTg1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tyler, the Creator",
+   "title": "Goblin",
+   "year": 2011,
+   "country": "us",
+   "blurb": "Odd Future e il revival horrorcore che terrorizza i genitori",
+   "startHere": false,
+   "id": "tyler-the-creator-goblin",
+   "artworkUrl": "https://i.discogs.com/v7u_PMAl9pE0E8fZ9V6-a7G3956X9H22_pPftMH7HsY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NjY0/NzctMTM4MTMzNjUy/NC0zNjc5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Styles P",
+   "title": "A Gangster and a Gentleman",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Il membro dei LOX più costante: durezza yonkers senza posa",
+   "startHere": false,
+   "id": "styles-p-a-gangster-and-a-gentleman",
+   "artworkUrl": "https://i.discogs.com/UooHWb6Wb1Dg6IR3m9KcfIDIcy4UxzcWKb7qlzsDpvQ/rs:fit/g:sm/q:90/h:542/w:538/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDc4/NzQtMTIwODM1ODUz/Mi5qcGVn.jpeg"
+  }
+ ]
 }

@@ -1,307 +1,223 @@
 {
-  "id": "quiet-storm-smooth-soul",
-  "title": "Quiet Storm & Smooth Soul",
-  "family": "soul-rnb",
-  "palette": {
-    "bg": "#fdebd0",
-    "accent": "#e74c3c",
-    "fg": "#1a1a1a"
+ "id": "quiet-storm-smooth-soul",
+ "title": "Quiet Storm & Smooth Soul",
+ "family": "soul-rnb",
+ "palette": {
+  "bg": "#fdebd0",
+  "accent": "#e74c3c",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Quiet Storm & Smooth Soul: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Smokey Robinson",
+   "title": "A Quiet Storm",
+   "year": 1975,
+   "country": "us",
+   "blurb": "Il disco che dà nome al formato: soul notturno, vellutato, adulto.",
+   "startHere": true,
+   "id": "smokey-robinson-a-quiet-storm",
+   "artworkUrl": "https://i.discogs.com/yvhMorGjnlxWDoEI66KXD86HfroCz1YjnX3O9Hc4goM/rs:fit/g:sm/q:90/h:511/w:511/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDc3/OTYtMTI2MDcyODc5/OS5qcGVn.jpeg"
   },
-  "intro": "Quiet Storm & Smooth Soul: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Smokey Robinson",
-      "title": "A Quiet Storm",
-      "year": 1975,
-      "country": "us",
-      "blurb": "Il disco che dà nome al formato: soul notturno, vellutato, adulto.",
-      "startHere": true,
-      "id": "smokey-robinson-a-quiet-storm",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/yvhMorGjnlxWDoEI66KXD86HfroCz1YjnX3O9Hc4goM/rs:fit/g:sm/q:90/h:511/w:511/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDc3/OTYtMTI2MDcyODc5/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Marvin Gaye",
-      "title": "Let's Get It On",
-      "year": 1973,
-      "country": "us",
-      "blurb": "L'eros come tema totale: il disco più sensuale mai inciso alla Motown.",
-      "startHere": true,
-      "id": "marvin-gaye-let-s-get-it-on",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/xAP_5NDXc9ZsPVtNdQ0lHqbF_X7OXrpI4Il4ruC1q_0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTQz/OC0xNzU3Nzk3NDY5/LTc3NDkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Luther Vandross",
-      "title": "Never Too Much",
-      "year": 1981,
-      "country": "us",
-      "blurb": "La voce maschile definitiva dell'R&B adulto: esordio già classico.",
-      "startHere": true,
-      "id": "luther-vandross-never-too-much",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/yFErZitLJl0cfQ5OPW55Sxg2M59N6F2Re-v7Aeiazb8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTA2/Mi0xMzU0OTE1MjAz/LTczMTAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Anita Baker",
-      "title": "Rapture",
-      "year": 1986,
-      "country": "us",
-      "blurb": "Contralto jazz su songwriting adulto: il quiet storm anni '80 perfetto.",
-      "startHere": true,
-      "id": "anita-baker-rapture",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/00O0pobgPPvhGaiHtEKu9D5WmOj0S4JcmDJstg_9uZg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMjU5/NDQtMTY4ODA1ODM5/MC0zOTAzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Marvin Gaye",
-      "title": "I Want You",
-      "year": 1976,
-      "country": "us",
-      "blurb": "Leon Ware disegna un unico flusso sensuale: culto crescente.",
-      "startHere": false,
-      "id": "marvin-gaye-i-want-you",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ZxEZnWfgDZxL6OHDCbPJ9A6OvDQWmgkxaFpOVGhOpO8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTM3/NTctMTQ2NTk4NjM2/OS04NjM0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Teddy Pendergrass",
-      "title": "Teddy Pendergrass",
-      "year": 1977,
-      "country": "us",
-      "blurb": "Il baritono di Philly in proprio: nasce il loverman anni '70.",
-      "startHere": false,
-      "id": "teddy-pendergrass-teddy-pendergrass",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/me3AwTgmmokdm6uozgiD-FvDrNVUFLWFLYMul8lp3_0/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjU4/My0xMjUyMDAzNjk3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Minnie Riperton",
-      "title": "Perfect Angel",
-      "year": 1974,
-      "country": "us",
-      "blurb": "Lovin' You e la produzione di Stevie: dolcezza mai zuccherosa.",
-      "startHere": false,
-      "id": "minnie-riperton-perfect-angel",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/otouxwBBcvi8e6Zr0uZyYwCCC0Sw0yYYZ7SLhKmXJPI/rs:fit/g:sm/q:90/h:601/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjE3/OC0xNTE3NjYyOTQ4/LTE2NzAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Sade",
-      "title": "Diamond Life",
-      "year": 1984,
-      "country": "gb",
-      "blurb": "Smooth Operator: sophisti-soul londinese, minimalismo e classe.",
-      "startHere": false,
-      "id": "sade-diamond-life",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/G5TKnNNufRHWDviBsFtjXzbnBZIbLxGA-wvqq788BEw/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Nzg1/MC0xNzc1ODMzOTU2/LTMwMjguanBlZw.jpeg"
-    },
-    {
-      "artist": "Sade",
-      "title": "Love Deluxe",
-      "year": 1992,
-      "country": "gb",
-      "blurb": "No Ordinary Love: la formula Sade distillata alla perfezione.",
-      "startHere": false,
-      "id": "sade-love-deluxe",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/F_ZPBmMBOUQyHasgBAxH0ac7ruqT7tGHnAs3IieB5NY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzU2/MjU5LTE3MjY2NzE4/NjQtMzIxNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bill Withers",
-      "title": "Still Bill",
-      "year": 1972,
-      "country": "us",
-      "blurb": "Use Me e Lean on Me: songwriting essenziale, groove domestico.",
-      "startHere": false,
-      "id": "bill-withers-still-bill",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/m3vFaFXlNs2JhaZm2kYQrHCQEJKJVYsk_BaB9uqy8NE/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDM5/MDYtMTY4MDIwMTM2/OC00OTA1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Roberta Flack",
-      "title": "First Take",
-      "year": 1969,
-      "country": "us",
-      "blurb": "Piano, voce e silenzi: il soul da camera che vinse tutto nel 1972.",
-      "startHere": false,
-      "id": "roberta-flack-first-take",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/a_qm4ulCVggY2HOOD1kqcbdLrnLnUTCz2jbxnLC8ZAA/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODY3/Ni0xNDEzNzgxMDQ3/LTE1NzUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Luther Vandross",
-      "title": "The Night I Fell in Love",
-      "year": 1985,
-      "country": "us",
-      "blurb": "Il mestiere del crooner R&B portato al livello di arte esatta.",
-      "startHere": false,
-      "id": "luther-vandross-the-night-i-fell-in-love",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/m3yt_LxdF0AJFQd1QZ-5uqkyp_5cXprMN_IAIpL9z7A/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNzk2/OS0xNTgxNjQ4OTM0/LTc2NDguanBlZw.jpeg"
-    },
-    {
-      "artist": "The Isley Brothers",
-      "title": "Between the Sheets",
-      "year": 1983,
-      "country": "us",
-      "blurb": "La title track: seta e drum machine, campionata all'infinito.",
-      "startHere": false,
-      "id": "the-isley-brothers-between-the-sheets",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/jXxzw97c9vQziV2qrtigtY0H7geytbmeL3w7zBmTj74/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDcz/MzctMTU3MzMxNzY0/MS04MTg0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Phyllis Hyman",
-      "title": "Living All Alone",
-      "year": 1986,
-      "country": "us",
-      "blurb": "Voce tragica e sontuosa: la diva più sottovalutata del quiet storm.",
-      "startHere": false,
-      "id": "phyllis-hyman-living-all-alone",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/L174cvUYMK9G0zIVBuwGMiTP14--SRWe7BsD-GBAe24/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMjIx/NS0xMzY4MDM5NDUy/LTg2NTEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Freddie Jackson",
-      "title": "Rock Me Tonight",
-      "year": 1985,
-      "country": "us",
-      "blurb": "Il re delle classifiche R&B di metà anni '80: formato radio perfetto.",
-      "startHere": false,
-      "id": "freddie-jackson-rock-me-tonight",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Zb9yyX8v4QfgARMzeDbQF-xFzhX8_rlkIQfWUsF_ZUI/rs:fit/g:sm/q:90/h:416/w:419/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MDY3/Ni0xMTgwNDgxODYw/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Barry White",
-      "title": "Can't Get Enough",
-      "year": 1974,
-      "country": "us",
-      "blurb": "Il basso profondo e l'orchestra Love Unlimited: lusso come genere.",
-      "startHere": false,
-      "id": "barry-white-can-t-get-enough",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ePH0e8nBVSOudmeXx0GiPF4tl-mxSLyGleWYnZN0ByI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Mzk5/Ny0xMzk5OTExNTg5/LTg3NzguanBlZw.jpeg"
-    },
-    {
-      "artist": "Donny Hathaway",
-      "title": "Extension of a Man",
-      "year": 1973,
-      "country": "us",
-      "blurb": "Someday We'll All Be Free: l'ultimo studio album, ambizioso e commovente.",
-      "startHere": false,
-      "id": "donny-hathaway-extension-of-a-man",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/YXs4_kRdsYYFRuNLlGWoFCbukUoj5Vp4f_Mk2BjBJec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Njk1/Ni0xMTc0MTY0MjQ3/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Roberta Flack & Donny Hathaway",
-      "title": "Roberta Flack & Donny Hathaway",
-      "year": 1972,
-      "country": "us",
-      "blurb": "Where Is the Love: il duetto soul come forma d'arte.",
-      "startHere": false,
-      "id": "roberta-flack-donny-hathaway-roberta-flack-donny-hathaway",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Cz0JCXV9xiGCwz0Z7LrqQPW7DJlNMJzwszQcGFh75mQ/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTMx/NzQtMTMwODg4MDc4/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bill Withers",
-      "title": "Just As I Am",
-      "year": 1971,
-      "country": "us",
-      "blurb": "Ain't No Sunshine: l'operaio che scriveva meglio di tutti.",
-      "startHere": false,
-      "id": "bill-withers-just-as-i-am",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/RAOma0pu6M0U2lbbZXjQaBpnM_e5rmjZMNro6VbGqHQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzIy/NzctMTQ0OTU2Nzky/OC0yOTY4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Deniece Williams",
-      "title": "This Is Niecy",
-      "year": 1976,
-      "country": "us",
-      "blurb": "Free: soprano leggero su produzione Maurice White, delizia assoluta.",
-      "startHere": false,
-      "id": "deniece-williams-this-is-niecy",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/TkN9VGCNNfXKS5slEzoZARQp5ZuDlQ_KispNpgL2V4I/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0Njc3/MC0xMzU1MjY2Mzcw/LTQzMjIuanBlZw.jpeg"
-    },
-    {
-      "artist": "George Benson",
-      "title": "Breezin'",
-      "year": 1976,
-      "country": "us",
-      "blurb": "Chitarra jazz in formato radio: lo smooth soul strumentale per eccellenza.",
-      "startHere": false,
-      "id": "george-benson-breezin",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/N9-CBauMnaQcSbVo-0RrrtJZ0iJHilcDkik1_iSpROE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTI1/NDUtMTQxMDg5Njk5/MC01NTQxLmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Marvin Gaye",
+   "title": "Let's Get It On",
+   "year": 1973,
+   "country": "us",
+   "blurb": "L'eros come tema totale: il disco più sensuale mai inciso alla Motown.",
+   "startHere": true,
+   "id": "marvin-gaye-let-s-get-it-on",
+   "artworkUrl": "https://i.discogs.com/xAP_5NDXc9ZsPVtNdQ0lHqbF_X7OXrpI4Il4ruC1q_0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTQz/OC0xNzU3Nzk3NDY5/LTc3NDkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Luther Vandross",
+   "title": "Never Too Much",
+   "year": 1981,
+   "country": "us",
+   "blurb": "La voce maschile definitiva dell'R&B adulto: esordio già classico.",
+   "startHere": true,
+   "id": "luther-vandross-never-too-much",
+   "artworkUrl": "https://i.discogs.com/yFErZitLJl0cfQ5OPW55Sxg2M59N6F2Re-v7Aeiazb8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTA2/Mi0xMzU0OTE1MjAz/LTczMTAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Anita Baker",
+   "title": "Rapture",
+   "year": 1986,
+   "country": "us",
+   "blurb": "Contralto jazz su songwriting adulto: il quiet storm anni '80 perfetto.",
+   "startHere": true,
+   "id": "anita-baker-rapture",
+   "artworkUrl": "https://i.discogs.com/00O0pobgPPvhGaiHtEKu9D5WmOj0S4JcmDJstg_9uZg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMjU5/NDQtMTY4ODA1ODM5/MC0zOTAzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Marvin Gaye",
+   "title": "I Want You",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Leon Ware disegna un unico flusso sensuale: culto crescente.",
+   "startHere": false,
+   "id": "marvin-gaye-i-want-you",
+   "artworkUrl": "https://i.discogs.com/ZxEZnWfgDZxL6OHDCbPJ9A6OvDQWmgkxaFpOVGhOpO8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTM3/NTctMTQ2NTk4NjM2/OS04NjM0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Teddy Pendergrass",
+   "title": "Teddy Pendergrass",
+   "year": 1977,
+   "country": "us",
+   "blurb": "Il baritono di Philly in proprio: nasce il loverman anni '70.",
+   "startHere": false,
+   "id": "teddy-pendergrass-teddy-pendergrass",
+   "artworkUrl": "https://i.discogs.com/me3AwTgmmokdm6uozgiD-FvDrNVUFLWFLYMul8lp3_0/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjU4/My0xMjUyMDAzNjk3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Minnie Riperton",
+   "title": "Perfect Angel",
+   "year": 1974,
+   "country": "us",
+   "blurb": "Lovin' You e la produzione di Stevie: dolcezza mai zuccherosa.",
+   "startHere": false,
+   "id": "minnie-riperton-perfect-angel",
+   "artworkUrl": "https://i.discogs.com/otouxwBBcvi8e6Zr0uZyYwCCC0Sw0yYYZ7SLhKmXJPI/rs:fit/g:sm/q:90/h:601/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjE3/OC0xNTE3NjYyOTQ4/LTE2NzAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Sade",
+   "title": "Diamond Life",
+   "year": 1984,
+   "country": "gb",
+   "blurb": "Smooth Operator: sophisti-soul londinese, minimalismo e classe.",
+   "startHere": false,
+   "id": "sade-diamond-life",
+   "artworkUrl": "https://i.discogs.com/G5TKnNNufRHWDviBsFtjXzbnBZIbLxGA-wvqq788BEw/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Nzg1/MC0xNzc1ODMzOTU2/LTMwMjguanBlZw.jpeg"
+  },
+  {
+   "artist": "Sade",
+   "title": "Love Deluxe",
+   "year": 1992,
+   "country": "gb",
+   "blurb": "No Ordinary Love: la formula Sade distillata alla perfezione.",
+   "startHere": false,
+   "id": "sade-love-deluxe",
+   "artworkUrl": "https://i.discogs.com/F_ZPBmMBOUQyHasgBAxH0ac7ruqT7tGHnAs3IieB5NY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzU2/MjU5LTE3MjY2NzE4/NjQtMzIxNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bill Withers",
+   "title": "Still Bill",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Use Me e Lean on Me: songwriting essenziale, groove domestico.",
+   "startHere": false,
+   "id": "bill-withers-still-bill",
+   "artworkUrl": "https://i.discogs.com/m3vFaFXlNs2JhaZm2kYQrHCQEJKJVYsk_BaB9uqy8NE/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDM5/MDYtMTY4MDIwMTM2/OC00OTA1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Roberta Flack",
+   "title": "First Take",
+   "year": 1969,
+   "country": "us",
+   "blurb": "Piano, voce e silenzi: il soul da camera che vinse tutto nel 1972.",
+   "startHere": false,
+   "id": "roberta-flack-first-take",
+   "artworkUrl": "https://i.discogs.com/a_qm4ulCVggY2HOOD1kqcbdLrnLnUTCz2jbxnLC8ZAA/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODY3/Ni0xNDEzNzgxMDQ3/LTE1NzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Luther Vandross",
+   "title": "The Night I Fell in Love",
+   "year": 1985,
+   "country": "us",
+   "blurb": "Il mestiere del crooner R&B portato al livello di arte esatta.",
+   "startHere": false,
+   "id": "luther-vandross-the-night-i-fell-in-love",
+   "artworkUrl": "https://i.discogs.com/m3yt_LxdF0AJFQd1QZ-5uqkyp_5cXprMN_IAIpL9z7A/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNzk2/OS0xNTgxNjQ4OTM0/LTc2NDguanBlZw.jpeg"
+  },
+  {
+   "artist": "The Isley Brothers",
+   "title": "Between the Sheets",
+   "year": 1983,
+   "country": "us",
+   "blurb": "La title track: seta e drum machine, campionata all'infinito.",
+   "startHere": false,
+   "id": "the-isley-brothers-between-the-sheets",
+   "artworkUrl": "https://i.discogs.com/jXxzw97c9vQziV2qrtigtY0H7geytbmeL3w7zBmTj74/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDcz/MzctMTU3MzMxNzY0/MS04MTg0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Phyllis Hyman",
+   "title": "Living All Alone",
+   "year": 1986,
+   "country": "us",
+   "blurb": "Voce tragica e sontuosa: la diva più sottovalutata del quiet storm.",
+   "startHere": false,
+   "id": "phyllis-hyman-living-all-alone",
+   "artworkUrl": "https://i.discogs.com/L174cvUYMK9G0zIVBuwGMiTP14--SRWe7BsD-GBAe24/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMjIx/NS0xMzY4MDM5NDUy/LTg2NTEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Freddie Jackson",
+   "title": "Rock Me Tonight",
+   "year": 1985,
+   "country": "us",
+   "blurb": "Il re delle classifiche R&B di metà anni '80: formato radio perfetto.",
+   "startHere": false,
+   "id": "freddie-jackson-rock-me-tonight",
+   "artworkUrl": "https://i.discogs.com/Zb9yyX8v4QfgARMzeDbQF-xFzhX8_rlkIQfWUsF_ZUI/rs:fit/g:sm/q:90/h:416/w:419/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MDY3/Ni0xMTgwNDgxODYw/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Barry White",
+   "title": "Can't Get Enough",
+   "year": 1974,
+   "country": "us",
+   "blurb": "Il basso profondo e l'orchestra Love Unlimited: lusso come genere.",
+   "startHere": false,
+   "id": "barry-white-can-t-get-enough",
+   "artworkUrl": "https://i.discogs.com/ePH0e8nBVSOudmeXx0GiPF4tl-mxSLyGleWYnZN0ByI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Mzk5/Ny0xMzk5OTExNTg5/LTg3NzguanBlZw.jpeg"
+  },
+  {
+   "artist": "Donny Hathaway",
+   "title": "Extension of a Man",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Someday We'll All Be Free: l'ultimo studio album, ambizioso e commovente.",
+   "startHere": false,
+   "id": "donny-hathaway-extension-of-a-man",
+   "artworkUrl": "https://i.discogs.com/YXs4_kRdsYYFRuNLlGWoFCbukUoj5Vp4f_Mk2BjBJec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Njk1/Ni0xMTc0MTY0MjQ3/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Roberta Flack & Donny Hathaway",
+   "title": "Roberta Flack & Donny Hathaway",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Where Is the Love: il duetto soul come forma d'arte.",
+   "startHere": false,
+   "id": "roberta-flack-donny-hathaway-roberta-flack-donny-hathaway",
+   "artworkUrl": "https://i.discogs.com/Cz0JCXV9xiGCwz0Z7LrqQPW7DJlNMJzwszQcGFh75mQ/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTMx/NzQtMTMwODg4MDc4/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bill Withers",
+   "title": "Just As I Am",
+   "year": 1971,
+   "country": "us",
+   "blurb": "Ain't No Sunshine: l'operaio che scriveva meglio di tutti.",
+   "startHere": false,
+   "id": "bill-withers-just-as-i-am",
+   "artworkUrl": "https://i.discogs.com/RAOma0pu6M0U2lbbZXjQaBpnM_e5rmjZMNro6VbGqHQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzIy/NzctMTQ0OTU2Nzky/OC0yOTY4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Deniece Williams",
+   "title": "This Is Niecy",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Free: soprano leggero su produzione Maurice White, delizia assoluta.",
+   "startHere": false,
+   "id": "deniece-williams-this-is-niecy",
+   "artworkUrl": "https://i.discogs.com/TkN9VGCNNfXKS5slEzoZARQp5ZuDlQ_KispNpgL2V4I/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0Njc3/MC0xMzU1MjY2Mzcw/LTQzMjIuanBlZw.jpeg"
+  },
+  {
+   "artist": "George Benson",
+   "title": "Breezin'",
+   "year": 1976,
+   "country": "us",
+   "blurb": "Chitarra jazz in formato radio: lo smooth soul strumentale per eccellenza.",
+   "startHere": false,
+   "id": "george-benson-breezin",
+   "artworkUrl": "https://i.discogs.com/N9-CBauMnaQcSbVo-0RrrtJZ0iJHilcDkik1_iSpROE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTI1/NDUtMTQxMDg5Njk5/MC01NTQxLmpwZWc.jpeg"
+  }
+ ]
 }

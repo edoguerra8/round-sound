@@ -1,264 +1,192 @@
 {
-  "id": "drone",
-  "title": "Drone",
-  "family": "experimental",
-  "palette": {
-    "bg": "#f5eef8",
-    "accent": "#9b59b6",
-    "fg": "#1a1a1a"
+ "id": "drone",
+ "title": "Drone",
+ "family": "experimental",
+ "palette": {
+  "bg": "#f5eef8",
+  "accent": "#9b59b6",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Drone: 18 album essenziali.",
+ "albums": [
+  {
+   "artist": "Sunn O)))",
+   "title": "Monoliths & Dimensions",
+   "year": 2009,
+   "country": "us",
+   "blurb": "Drone metal orchestrale: il loro vertice, con ottoni e cori a completare il muro.",
+   "startHere": true,
+   "id": "sunn-o-monoliths-dimensions",
+   "artworkUrl": "https://i.discogs.com/FMFGb89JjrXGI2d1UcysWzMUx3WyVNcj1zsSdln2be8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Njkz/NTgtMTMzMzE4MDE0/MC5qcGVn.jpeg"
   },
-  "intro": "Drone: 18 album essenziali.",
-  "albums": [
-    {
-      "artist": "Sunn O)))",
-      "title": "Monoliths & Dimensions",
-      "year": 2009,
-      "country": "us",
-      "blurb": "Drone metal orchestrale: il loro vertice, con ottoni e cori a completare il muro.",
-      "startHere": true,
-      "id": "sunn-o-monoliths-dimensions",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/FMFGb89JjrXGI2d1UcysWzMUx3WyVNcj1zsSdln2be8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Njkz/NTgtMTMzMzE4MDE0/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tony Conrad with Faust",
-      "title": "Outside the Dream Syndicate",
-      "year": 1972,
-      "country": "us",
-      "blurb": "Violino ipnotico e ritmo krautrock: il drone incontra il rock minimale.",
-      "startHere": true,
-      "id": "tony-conrad-with-faust-outside-the-dream-syndicate",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/e_FBtw650xBfqIredZdb1Ltn8pV98Gnkr8D5Wzw8oaE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyODAz/MDAtMTQ1ODUzOTI2/Ny0xNTkwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Earth",
-      "title": "Earth 2: Special Low Frequency Version",
-      "year": 1993,
-      "country": "us",
-      "blurb": "Il disco fondativo del drone metal: chitarra rallentata fino al magma.",
-      "startHere": true,
-      "id": "earth-earth-2-special-low-frequency-version",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/zlcRxwtlxXu-xLmhgf2-wgiDDWjRsK_M21DirLEAgq8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDM3/OS0xMzM0MjkxNTIw/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sunn O)))",
-      "title": "Black One",
-      "year": 2005,
-      "country": "us",
-      "blurb": "Drone metal più nero e claustrofobico, con la voce sepolta di Malefic.",
-      "startHere": false,
-      "id": "sunn-o-black-one",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/07V1bmhsOVNOV7EZfsQ93xL4S0WmkqL34OiZyXp3iOU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NTk2/NDItMTI5NTM4MTMx/Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Phill Niblock",
-      "title": "Four Full Flutes",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Flauti sovrapposti in microtoni che generano battimenti pulsanti.",
-      "startHere": false,
-      "id": "phill-niblock-four-full-flutes",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/HZz_UmKvJUq9BxH39G0-zK3qU_0ekp8aPCUDmA9X3uU/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTY3/MC0xNTk4NjU4MTA5/LTIxOTcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Tim Hecker",
-      "title": "Ravedeath, 1972",
-      "year": 2011,
-      "country": "ca",
-      "blurb": "Organo da chiesa registrato a Reykjavík e poi corroso in digitale.",
-      "startHere": false,
-      "id": "tim-hecker-ravedeath-1972",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/u_sMg6x0q_rAeeRobsHsWL-U3iB7xu9Sn3cV1ddPORU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDQ3/NzctMTMwNDE5OTUz/NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Boris",
-      "title": "Flood",
-      "year": 2000,
-      "country": "jp",
-      "blurb": "Un'unica marea sonora in quattro parti, dal silenzio al muro di chitarre.",
-      "startHere": false,
-      "id": "boris-flood",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/6Tk8UAUiTlcUiMCTHA1sipgrSGhOTG1wFvn_xN6pPlI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTYx/MTE5LTE2Mjk5Mzcy/NTYtNzIxMS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Coil",
-      "title": "Time Machines",
-      "year": 1998,
-      "country": "xx",
-      "blurb": "Quattro toni prolungati pensati come strumenti per il viaggio nel tempo.",
-      "startHere": false,
-      "id": "coil-time-machines",
-      "grid": {
-        "col": 3,
-        "row": 2
-      }
-    },
-    {
-      "artist": "Éliane Radigue",
-      "title": "Adnos I-III",
-      "year": 2002,
-      "country": "fr",
-      "blurb": "Cicli sintetici lentissimi che chiedono all'ascoltatore un'attenzione contemplativa.",
-      "startHere": false,
-      "id": "eliane-radigue-adnos-i-iii",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/evhurOZlGZr2-HzjYbJ0_Yl2tdU0hlS4rktRdIYpp_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTUz/MC0xMjM0MzU4MDg1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Pauline Oliveros, Stuart Dempster & Panaiotis",
-      "title": "Deep Listening",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Registrato in una cisterna con 45 secondi di riverbero naturale.",
-      "startHere": false,
-      "id": "pauline-oliveros-stuart-dempster-panaiotis-deep-listening",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Z2MqMNhU98HEK_9VdZEZg3vRDV01rEGVBAp4LkYNpls/rs:fit/g:sm/q:90/h:463/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDQ2/NjgwLTE2MDI0OTAy/NjktNTQ5OC5wbmc.jpeg"
-    },
-    {
-      "artist": "Nadja",
-      "title": "Touched",
-      "year": 2003,
-      "country": "ca",
-      "blurb": "Drone-doom oceanico e shoegaze schiacciato sotto tonnellate di distorsione.",
-      "startHere": false,
-      "id": "nadja-touched",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/R-c_RuQ2aBVum6qxwS_dcmx2ju_XqspkCBqG68x2zKQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzOTMx/OC0xMjQ3ODI5MTkx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lawrence English",
-      "title": "Wilderness of Mirrors",
-      "year": 2014,
-      "country": "au",
-      "blurb": "Drone monumentale e assordante ispirato alla disinformazione e alla guerra.",
-      "startHere": false,
-      "id": "lawrence-english-wilderness-of-mirrors",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/1AYp1OAjWY-TQwcB1EWeVML_JzyZxqsG0G9XMI80IF4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDQ3/MzItMTQwNzg1ODQ5/MC0xMzc0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kevin Drumm",
-      "title": "Sheer Hellish Miasma",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Drone corrosivo al confine col noise, tra i più temuti del genere.",
-      "startHere": false,
-      "id": "kevin-drumm-sheer-hellish-miasma",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/99YwHQzkorFk1W2LkrfctB32EOu86SdPwB0vPJLeQ34/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDg3/MDYtMTY2NzAzMDYz/MS0xODM3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sunn O)))",
-      "title": "ØØ Void",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Debutto in omaggio agli Earth: solo chitarre e amplificatori al massimo.",
-      "startHere": false,
-      "id": "sunn-o-oo-void",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Nw2Iing1I4QOp7IJNKwCUel70DkVMeC5FS-1KRaGxz0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTQ4/ODAtMTQ5NTA0MDY2/MS0yODA0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Yellow Swans",
-      "title": "Going Places",
-      "year": 2010,
-      "country": "us",
-      "blurb": "Drone noise emozionale registrato come addio del duo.",
-      "startHere": false,
-      "id": "yellow-swans-going-places",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/wPN5o8KU0u4gIs4q91FkOM2Z_12ZUK8cNiLLDJ3VRC0/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODMx/MjQ4LTE2MDI3OTM2/MzItNzkyNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Growing",
-      "title": "The Sky's Run Into the Sea",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Drone luminoso e ascensionale, versante 'positivo' del genere.",
-      "startHere": false,
-      "id": "growing-the-sky-s-run-into-the-sea",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/mwbXeXvoKVoOsljgKO32sjbyc30PHmA-8VXDfyS1v_I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDk4/Ni0xMzExMTc3NzM1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Troum",
-      "title": "Sen",
-      "year": 2004,
-      "country": "de",
-      "blurb": "Drone psichedelico e rituale dagli ex Maeror Tri.",
-      "startHere": false,
-      "id": "troum-sen",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/f52E0AKbwv2CaQv4BmNlb8uvQEiKzSV7XPSeMTgUu-A/rs:fit/g:sm/q:90/h:389/w:411/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDk5/MjQtMTIwMDkzODMz/OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Celer",
-      "title": "Discourses of the Withered",
-      "year": 2009,
-      "country": "us",
-      "blurb": "Loop d'archi eterei, memoriale intimo del duo di Los Angeles.",
-      "startHere": false,
-      "id": "celer-discourses-of-the-withered",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/iCNe49FjXnKANBoPUsHht1Fp2y3KsXiOiEtgg-cly_s/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTIy/MDctMTI0Mjk3NzIw/Ny5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Tony Conrad with Faust",
+   "title": "Outside the Dream Syndicate",
+   "year": 1972,
+   "country": "us",
+   "blurb": "Violino ipnotico e ritmo krautrock: il drone incontra il rock minimale.",
+   "startHere": true,
+   "id": "tony-conrad-with-faust-outside-the-dream-syndicate",
+   "artworkUrl": "https://i.discogs.com/e_FBtw650xBfqIredZdb1Ltn8pV98Gnkr8D5Wzw8oaE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyODAz/MDAtMTQ1ODUzOTI2/Ny0xNTkwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Earth",
+   "title": "Earth 2: Special Low Frequency Version",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Il disco fondativo del drone metal: chitarra rallentata fino al magma.",
+   "startHere": true,
+   "id": "earth-earth-2-special-low-frequency-version",
+   "artworkUrl": "https://i.discogs.com/zlcRxwtlxXu-xLmhgf2-wgiDDWjRsK_M21DirLEAgq8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDM3/OS0xMzM0MjkxNTIw/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sunn O)))",
+   "title": "Black One",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Drone metal più nero e claustrofobico, con la voce sepolta di Malefic.",
+   "startHere": false,
+   "id": "sunn-o-black-one",
+   "artworkUrl": "https://i.discogs.com/07V1bmhsOVNOV7EZfsQ93xL4S0WmkqL34OiZyXp3iOU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NTk2/NDItMTI5NTM4MTMx/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Phill Niblock",
+   "title": "Four Full Flutes",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Flauti sovrapposti in microtoni che generano battimenti pulsanti.",
+   "startHere": false,
+   "id": "phill-niblock-four-full-flutes",
+   "artworkUrl": "https://i.discogs.com/HZz_UmKvJUq9BxH39G0-zK3qU_0ekp8aPCUDmA9X3uU/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTY3/MC0xNTk4NjU4MTA5/LTIxOTcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Tim Hecker",
+   "title": "Ravedeath, 1972",
+   "year": 2011,
+   "country": "ca",
+   "blurb": "Organo da chiesa registrato a Reykjavík e poi corroso in digitale.",
+   "startHere": false,
+   "id": "tim-hecker-ravedeath-1972",
+   "artworkUrl": "https://i.discogs.com/u_sMg6x0q_rAeeRobsHsWL-U3iB7xu9Sn3cV1ddPORU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDQ3/NzctMTMwNDE5OTUz/NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Boris",
+   "title": "Flood",
+   "year": 2000,
+   "country": "jp",
+   "blurb": "Un'unica marea sonora in quattro parti, dal silenzio al muro di chitarre.",
+   "startHere": false,
+   "id": "boris-flood",
+   "artworkUrl": "https://i.discogs.com/6Tk8UAUiTlcUiMCTHA1sipgrSGhOTG1wFvn_xN6pPlI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTYx/MTE5LTE2Mjk5Mzcy/NTYtNzIxMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Coil",
+   "title": "Time Machines",
+   "year": 1998,
+   "country": "xx",
+   "blurb": "Quattro toni prolungati pensati come strumenti per il viaggio nel tempo.",
+   "startHere": false,
+   "id": "coil-time-machines"
+  },
+  {
+   "artist": "Éliane Radigue",
+   "title": "Adnos I-III",
+   "year": 2002,
+   "country": "fr",
+   "blurb": "Cicli sintetici lentissimi che chiedono all'ascoltatore un'attenzione contemplativa.",
+   "startHere": false,
+   "id": "eliane-radigue-adnos-i-iii",
+   "artworkUrl": "https://i.discogs.com/evhurOZlGZr2-HzjYbJ0_Yl2tdU0hlS4rktRdIYpp_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTUz/MC0xMjM0MzU4MDg1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Pauline Oliveros, Stuart Dempster & Panaiotis",
+   "title": "Deep Listening",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Registrato in una cisterna con 45 secondi di riverbero naturale.",
+   "startHere": false,
+   "id": "pauline-oliveros-stuart-dempster-panaiotis-deep-listening",
+   "artworkUrl": "https://i.discogs.com/Z2MqMNhU98HEK_9VdZEZg3vRDV01rEGVBAp4LkYNpls/rs:fit/g:sm/q:90/h:463/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDQ2/NjgwLTE2MDI0OTAy/NjktNTQ5OC5wbmc.jpeg"
+  },
+  {
+   "artist": "Nadja",
+   "title": "Touched",
+   "year": 2003,
+   "country": "ca",
+   "blurb": "Drone-doom oceanico e shoegaze schiacciato sotto tonnellate di distorsione.",
+   "startHere": false,
+   "id": "nadja-touched",
+   "artworkUrl": "https://i.discogs.com/R-c_RuQ2aBVum6qxwS_dcmx2ju_XqspkCBqG68x2zKQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzOTMx/OC0xMjQ3ODI5MTkx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Lawrence English",
+   "title": "Wilderness of Mirrors",
+   "year": 2014,
+   "country": "au",
+   "blurb": "Drone monumentale e assordante ispirato alla disinformazione e alla guerra.",
+   "startHere": false,
+   "id": "lawrence-english-wilderness-of-mirrors",
+   "artworkUrl": "https://i.discogs.com/1AYp1OAjWY-TQwcB1EWeVML_JzyZxqsG0G9XMI80IF4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDQ3/MzItMTQwNzg1ODQ5/MC0xMzc0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kevin Drumm",
+   "title": "Sheer Hellish Miasma",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Drone corrosivo al confine col noise, tra i più temuti del genere.",
+   "startHere": false,
+   "id": "kevin-drumm-sheer-hellish-miasma",
+   "artworkUrl": "https://i.discogs.com/99YwHQzkorFk1W2LkrfctB32EOu86SdPwB0vPJLeQ34/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDg3/MDYtMTY2NzAzMDYz/MS0xODM3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sunn O)))",
+   "title": "ØØ Void",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Debutto in omaggio agli Earth: solo chitarre e amplificatori al massimo.",
+   "startHere": false,
+   "id": "sunn-o-oo-void",
+   "artworkUrl": "https://i.discogs.com/Nw2Iing1I4QOp7IJNKwCUel70DkVMeC5FS-1KRaGxz0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTQ4/ODAtMTQ5NTA0MDY2/MS0yODA0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Yellow Swans",
+   "title": "Going Places",
+   "year": 2010,
+   "country": "us",
+   "blurb": "Drone noise emozionale registrato come addio del duo.",
+   "startHere": false,
+   "id": "yellow-swans-going-places",
+   "artworkUrl": "https://i.discogs.com/wPN5o8KU0u4gIs4q91FkOM2Z_12ZUK8cNiLLDJ3VRC0/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODMx/MjQ4LTE2MDI3OTM2/MzItNzkyNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Growing",
+   "title": "The Sky's Run Into the Sea",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Drone luminoso e ascensionale, versante 'positivo' del genere.",
+   "startHere": false,
+   "id": "growing-the-sky-s-run-into-the-sea",
+   "artworkUrl": "https://i.discogs.com/mwbXeXvoKVoOsljgKO32sjbyc30PHmA-8VXDfyS1v_I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDk4/Ni0xMzExMTc3NzM1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Troum",
+   "title": "Sen",
+   "year": 2004,
+   "country": "de",
+   "blurb": "Drone psichedelico e rituale dagli ex Maeror Tri.",
+   "startHere": false,
+   "id": "troum-sen",
+   "artworkUrl": "https://i.discogs.com/f52E0AKbwv2CaQv4BmNlb8uvQEiKzSV7XPSeMTgUu-A/rs:fit/g:sm/q:90/h:389/w:411/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDk5/MjQtMTIwMDkzODMz/OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Celer",
+   "title": "Discourses of the Withered",
+   "year": 2009,
+   "country": "us",
+   "blurb": "Loop d'archi eterei, memoriale intimo del duo di Los Angeles.",
+   "startHere": false,
+   "id": "celer-discourses-of-the-withered",
+   "artworkUrl": "https://i.discogs.com/iCNe49FjXnKANBoPUsHht1Fp2y3KsXiOiEtgg-cly_s/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTIy/MDctMTI0Mjk3NzIw/Ny5qcGVn.jpeg"
+  }
+ ]
 }

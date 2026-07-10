@@ -1,293 +1,213 @@
 {
-  "id": "pop-punk",
-  "title": "Pop Punk",
-  "family": "punk",
-  "palette": {
-    "bg": "#fef5e7",
-    "accent": "#d68910",
-    "fg": "#1a1a1a"
+ "id": "pop-punk",
+ "title": "Pop Punk",
+ "family": "punk",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Pop Punk: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Descendents",
+   "title": "Milo Goes to College",
+   "year": 1982,
+   "country": "us",
+   "blurb": "Caffeina, ragazze e velocità hardcore: il DNA di tutto il pop punk",
+   "startHere": true,
+   "id": "descendents-milo-goes-to-college",
+   "artworkUrl": "https://i.discogs.com/u_nX-UJeW9v4MaD8Tf65FlOU8gEUa61-0BDDiN7lDtM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODEy/NDAtMTc3ODQ0MTA4/Ni0zNjgxLmpwZWc.jpeg"
   },
-  "intro": "Pop Punk: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Descendents",
-      "title": "Milo Goes to College",
-      "year": 1982,
-      "country": "us",
-      "blurb": "Caffeina, ragazze e velocità hardcore: il DNA di tutto il pop punk",
-      "startHere": true,
-      "id": "descendents-milo-goes-to-college",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/u_nX-UJeW9v4MaD8Tf65FlOU8gEUa61-0BDDiN7lDtM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODEy/NDAtMTc3ODQ0MTA4/Ni0zNjgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Green Day",
-      "title": "Dookie",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Il pop punk conquista il pianeta: hook infallibili e noia suburbana",
-      "startHere": true,
-      "id": "green-day-dookie",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/zRPhXiZYEoHL16VvlhQRincpZ-55th8yF0XD-LpGO7o/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzA2/OTctMTc2NDQ0MjIz/NS0zOTE5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Blink-182",
-      "title": "Enema of the State",
-      "year": 1999,
-      "country": "us",
-      "blurb": "Produzione lucida e ritornelli chirurgici: il modello dell'era TRL",
-      "startHere": true,
-      "id": "blink-182-enema-of-the-state",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/9N-j9iDx0IhhTXYrOH0T3wlCFxP4iudClX8myMG-4Zg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNjA5/NDEtMTUxNDcyNjky/Ni05NDczLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Offspring",
-      "title": "Smash",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Il disco indie più venduto di sempre: surf-punk con nervi hardcore",
-      "startHere": true,
-      "id": "the-offspring-smash",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/pr0O3im2QOOm3jjh2rOgEWE_59aQdSmI5QnKJ68uNk4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQz/NzI2LTE0OTQzNzg1/MjQtNzQzMS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Green Day",
-      "title": "American Idiot",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Rock opera sull'America di Bush: rilancio ambizioso e vincente",
-      "startHere": false,
-      "id": "green-day-american-idiot",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/MZK1NpQQ4V2QYjchCOmpc6aZuYJVjfAWfw9c5cAp6zI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDM0/NzAtMTU3NDI2ODI2/Ni05MDM2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "NOFX",
-      "title": "Punk in Drublic",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Fat Wreck al vertice: velocità, sarcasmo e mestiere assoluto",
-      "startHere": false,
-      "id": "nofx-punk-in-drublic",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Fa7S6nWgbtNQiof1U8q4Nbm25J6BwyuNCUmJACZO5sQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNDEw/ODgtMTU5OTMwNzU5/MC01ODAxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Screeching Weasel",
-      "title": "My Brain Hurts",
-      "year": 1991,
-      "country": "us",
-      "blurb": "La scuola Lookout in formato perfetto: Ramones-core con cuore",
-      "startHere": false,
-      "id": "screeching-weasel-my-brain-hurts",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/xTxyQhzbb6aCOA5e7_TFeSTFaa1-kiuaBh41eUsDXHU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg1/MDYtMTU4NTkxMzYy/NS0yNjQzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Jeff Rosenstock",
-      "title": "WORRY.",
-      "year": 2016,
-      "country": "us",
-      "blurb": "Suite pop punk su ansia e gentrificazione: il classico moderno del genere",
-      "startHere": false,
-      "id": "jeff-rosenstock-worry",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/4f-k4Tg7bWWs6F3fehkT34ml2TRFsN_AiRPmQNJZ8ak/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDA2/MzI0LTE2NDkxODYy/OTctNTc5MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Blink-182",
-      "title": "Blink-182",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Il disco maturo: atmosfere new wave e malinconia inattesa",
-      "startHere": false,
-      "id": "blink-182-blink-182",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/ZwS7qoWV99Wdc2tr0_B8cM_2ug0aa3AVcLSRylcIuKA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNTIz/NzgtMTY1MTkzODc1/OC04MzMwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Queers",
-      "title": "Don't Back Down",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Beach Boys a tre accordi: il romanticismo sguaiato dei Queers",
-      "startHere": false,
-      "id": "the-queers-don-t-back-down",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/eq3gsKLGB78ZwaMPhOkuExDPEmEhc0AsUZc5_4SAZ1k/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTEw/MDQtMTI4MDQ1MjIy/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Alkaline Trio",
-      "title": "Goddamnit",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Whiskey e sensi di colpa: il lato oscuro di Chicago",
-      "startHere": false,
-      "id": "alkaline-trio-goddamnit",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/OS03e_pkGCg4rrQJnZ14Os0OHDzT2navBkz2WRaCk5A/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjc5/ODItMTM0NTU0ODQ0/Ni01ODY1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "New Found Glory",
-      "title": "Sticks and Stones",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Il pop punk più zuccherino e sincero dell'era Drive-Thru",
-      "startHere": false,
-      "id": "new-found-glory-sticks-and-stones",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/xet4eUQcDINpwfDQc_wvBjvLbt2QyVuoIRyPYCZzsis/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzkx/ODcxLTE3MDQ2NDgz/NDMtNjY0Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sum 41",
-      "title": "All Killer No Filler",
-      "year": 2001,
-      "country": "ca",
-      "blurb": "Fat Lip e mestiere canadese: l'estate 2001 in un disco",
-      "startHere": false,
-      "id": "sum-41-all-killer-no-filler",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/wmd2TCHVUYeUbGpcsWz6-2HqLRAS8jOcnqba1D6ydbk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MzM1/MzctMTQ4NTUyNTg4/OC03NDIwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Paramore",
-      "title": "Riot!",
-      "year": 2007,
-      "country": "us",
-      "blurb": "Hayley Williams cambia il gioco: il pop punk al femminile in classifica",
-      "startHere": false,
-      "id": "paramore-riot",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/omxEVZCO9ZV_L6lLL05m2ubLkFs8MPGHod3BHtFe21M/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzMw/OTI3LTE2MjIzODU0/ODYtMzI3OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Fall Out Boy",
-      "title": "Take This to Your Grave",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Prima delle arene: i Fall Out Boy più veloci e affamati",
-      "startHere": false,
-      "id": "fall-out-boy-take-this-to-your-grave",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/3vvniz7f6R_GAPOVoYFG_6gIHAYvV6gkH2KzXrIR_2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjgz/NjI3LTE2ODAxODUw/NDctMzEyMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Muffs",
-      "title": "The Muffs",
-      "year": 1993,
-      "country": "us",
-      "blurb": "Kim Shattuck, voce strappata e melodie garage: riscoperta dovuta",
-      "startHere": false,
-      "id": "the-muffs-the-muffs",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/np90IW3ciPE17MqwdXOTv3UL6BuMKA-AO6Aaar4r8uc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODI5/MzQwLTE3NTQyNDA5/MjYtMTIxNS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Dillinger Four",
-      "title": "Midwestern Songs of the Americas",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Minneapolis, birra e dialettica: il culto DIY per eccellenza",
-      "startHere": false,
-      "id": "dillinger-four-midwestern-songs-of-the-americas",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/atitNAdNyzId-sPjyD0lZW9YwKtX0bRxFmuZ-i-KRB0/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDk2/NDktMTI1MjE2NTgx/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Lifetime",
-      "title": "Jersey's Best Dancers",
-      "year": 1997,
-      "country": "us",
-      "blurb": "Hardcore melodico e romanticismo: il ponte verso l'emo-pop",
-      "startHere": false,
-      "id": "lifetime-jersey-s-best-dancers",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/sO1ukM8Ykjifnw-E5qMcXmhGlxlIDV4zPttF9DQ2Rxw/rs:fit/g:sm/q:90/h:375/w:375/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzI2/MDUtMTI5Mjg4ODI5/Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Joyce Manor",
-      "title": "Never Hungover Again",
-      "year": 2014,
-      "country": "us",
-      "blurb": "Dieci brani in diciannove minuti: economia perfetta del pop punk indie",
-      "startHere": false,
-      "id": "joyce-manor-never-hungover-again",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/1UwQ9yKpuWMWyNSQbDLgLh_iZJEl9NInP4xiRDueaw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5Mzkw/ODAtMTY1NzkyMTAy/NS04Mjg1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "PUP",
-      "title": "The Dream Is Over",
-      "year": 2016,
-      "country": "ca",
-      "blurb": "Toronto al vetriolo: esaurimento nervoso in forma di ritornelli",
-      "startHere": false,
-      "id": "pup-the-dream-is-over",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/dv6ifWap9cEDt2PWbxIgJRQZ7TY1NjnZ-lr1ULrpXDw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NzI5/MTYtMTQ2NDI5ODYx/NS0zMTkwLmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Green Day",
+   "title": "Dookie",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Il pop punk conquista il pianeta: hook infallibili e noia suburbana",
+   "startHere": true,
+   "id": "green-day-dookie",
+   "artworkUrl": "https://i.discogs.com/zRPhXiZYEoHL16VvlhQRincpZ-55th8yF0XD-LpGO7o/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzA2/OTctMTc2NDQ0MjIz/NS0zOTE5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Blink-182",
+   "title": "Enema of the State",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Produzione lucida e ritornelli chirurgici: il modello dell'era TRL",
+   "startHere": true,
+   "id": "blink-182-enema-of-the-state",
+   "artworkUrl": "https://i.discogs.com/9N-j9iDx0IhhTXYrOH0T3wlCFxP4iudClX8myMG-4Zg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNjA5/NDEtMTUxNDcyNjky/Ni05NDczLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Offspring",
+   "title": "Smash",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Il disco indie più venduto di sempre: surf-punk con nervi hardcore",
+   "startHere": true,
+   "id": "the-offspring-smash",
+   "artworkUrl": "https://i.discogs.com/pr0O3im2QOOm3jjh2rOgEWE_59aQdSmI5QnKJ68uNk4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQz/NzI2LTE0OTQzNzg1/MjQtNzQzMS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Green Day",
+   "title": "American Idiot",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Rock opera sull'America di Bush: rilancio ambizioso e vincente",
+   "startHere": false,
+   "id": "green-day-american-idiot",
+   "artworkUrl": "https://i.discogs.com/MZK1NpQQ4V2QYjchCOmpc6aZuYJVjfAWfw9c5cAp6zI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDM0/NzAtMTU3NDI2ODI2/Ni05MDM2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "NOFX",
+   "title": "Punk in Drublic",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Fat Wreck al vertice: velocità, sarcasmo e mestiere assoluto",
+   "startHere": false,
+   "id": "nofx-punk-in-drublic",
+   "artworkUrl": "https://i.discogs.com/Fa7S6nWgbtNQiof1U8q4Nbm25J6BwyuNCUmJACZO5sQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNDEw/ODgtMTU5OTMwNzU5/MC01ODAxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Screeching Weasel",
+   "title": "My Brain Hurts",
+   "year": 1991,
+   "country": "us",
+   "blurb": "La scuola Lookout in formato perfetto: Ramones-core con cuore",
+   "startHere": false,
+   "id": "screeching-weasel-my-brain-hurts",
+   "artworkUrl": "https://i.discogs.com/xTxyQhzbb6aCOA5e7_TFeSTFaa1-kiuaBh41eUsDXHU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg1/MDYtMTU4NTkxMzYy/NS0yNjQzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jeff Rosenstock",
+   "title": "WORRY.",
+   "year": 2016,
+   "country": "us",
+   "blurb": "Suite pop punk su ansia e gentrificazione: il classico moderno del genere",
+   "startHere": false,
+   "id": "jeff-rosenstock-worry",
+   "artworkUrl": "https://i.discogs.com/4f-k4Tg7bWWs6F3fehkT34ml2TRFsN_AiRPmQNJZ8ak/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDA2/MzI0LTE2NDkxODYy/OTctNTc5MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Blink-182",
+   "title": "Blink-182",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Il disco maturo: atmosfere new wave e malinconia inattesa",
+   "startHere": false,
+   "id": "blink-182-blink-182",
+   "artworkUrl": "https://i.discogs.com/ZwS7qoWV99Wdc2tr0_B8cM_2ug0aa3AVcLSRylcIuKA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNTIz/NzgtMTY1MTkzODc1/OC04MzMwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Queers",
+   "title": "Don't Back Down",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Beach Boys a tre accordi: il romanticismo sguaiato dei Queers",
+   "startHere": false,
+   "id": "the-queers-don-t-back-down",
+   "artworkUrl": "https://i.discogs.com/eq3gsKLGB78ZwaMPhOkuExDPEmEhc0AsUZc5_4SAZ1k/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTEw/MDQtMTI4MDQ1MjIy/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Alkaline Trio",
+   "title": "Goddamnit",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Whiskey e sensi di colpa: il lato oscuro di Chicago",
+   "startHere": false,
+   "id": "alkaline-trio-goddamnit",
+   "artworkUrl": "https://i.discogs.com/OS03e_pkGCg4rrQJnZ14Os0OHDzT2navBkz2WRaCk5A/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjc5/ODItMTM0NTU0ODQ0/Ni01ODY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "New Found Glory",
+   "title": "Sticks and Stones",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Il pop punk più zuccherino e sincero dell'era Drive-Thru",
+   "startHere": false,
+   "id": "new-found-glory-sticks-and-stones",
+   "artworkUrl": "https://i.discogs.com/xet4eUQcDINpwfDQc_wvBjvLbt2QyVuoIRyPYCZzsis/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzkx/ODcxLTE3MDQ2NDgz/NDMtNjY0Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sum 41",
+   "title": "All Killer No Filler",
+   "year": 2001,
+   "country": "ca",
+   "blurb": "Fat Lip e mestiere canadese: l'estate 2001 in un disco",
+   "startHere": false,
+   "id": "sum-41-all-killer-no-filler",
+   "artworkUrl": "https://i.discogs.com/wmd2TCHVUYeUbGpcsWz6-2HqLRAS8jOcnqba1D6ydbk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MzM1/MzctMTQ4NTUyNTg4/OC03NDIwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Paramore",
+   "title": "Riot!",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Hayley Williams cambia il gioco: il pop punk al femminile in classifica",
+   "startHere": false,
+   "id": "paramore-riot",
+   "artworkUrl": "https://i.discogs.com/omxEVZCO9ZV_L6lLL05m2ubLkFs8MPGHod3BHtFe21M/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzMw/OTI3LTE2MjIzODU0/ODYtMzI3OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Fall Out Boy",
+   "title": "Take This to Your Grave",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Prima delle arene: i Fall Out Boy più veloci e affamati",
+   "startHere": false,
+   "id": "fall-out-boy-take-this-to-your-grave",
+   "artworkUrl": "https://i.discogs.com/3vvniz7f6R_GAPOVoYFG_6gIHAYvV6gkH2KzXrIR_2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjgz/NjI3LTE2ODAxODUw/NDctMzEyMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Muffs",
+   "title": "The Muffs",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Kim Shattuck, voce strappata e melodie garage: riscoperta dovuta",
+   "startHere": false,
+   "id": "the-muffs-the-muffs",
+   "artworkUrl": "https://i.discogs.com/np90IW3ciPE17MqwdXOTv3UL6BuMKA-AO6Aaar4r8uc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODI5/MzQwLTE3NTQyNDA5/MjYtMTIxNS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Dillinger Four",
+   "title": "Midwestern Songs of the Americas",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Minneapolis, birra e dialettica: il culto DIY per eccellenza",
+   "startHere": false,
+   "id": "dillinger-four-midwestern-songs-of-the-americas",
+   "artworkUrl": "https://i.discogs.com/atitNAdNyzId-sPjyD0lZW9YwKtX0bRxFmuZ-i-KRB0/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDk2/NDktMTI1MjE2NTgx/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Lifetime",
+   "title": "Jersey's Best Dancers",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Hardcore melodico e romanticismo: il ponte verso l'emo-pop",
+   "startHere": false,
+   "id": "lifetime-jersey-s-best-dancers",
+   "artworkUrl": "https://i.discogs.com/sO1ukM8Ykjifnw-E5qMcXmhGlxlIDV4zPttF9DQ2Rxw/rs:fit/g:sm/q:90/h:375/w:375/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzI2/MDUtMTI5Mjg4ODI5/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Joyce Manor",
+   "title": "Never Hungover Again",
+   "year": 2014,
+   "country": "us",
+   "blurb": "Dieci brani in diciannove minuti: economia perfetta del pop punk indie",
+   "startHere": false,
+   "id": "joyce-manor-never-hungover-again",
+   "artworkUrl": "https://i.discogs.com/1UwQ9yKpuWMWyNSQbDLgLh_iZJEl9NInP4xiRDueaw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5Mzkw/ODAtMTY1NzkyMTAy/NS04Mjg1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "PUP",
+   "title": "The Dream Is Over",
+   "year": 2016,
+   "country": "ca",
+   "blurb": "Toronto al vetriolo: esaurimento nervoso in forma di ritornelli",
+   "startHere": false,
+   "id": "pup-the-dream-is-over",
+   "artworkUrl": "https://i.discogs.com/dv6ifWap9cEDt2PWbxIgJRQZ7TY1NjnZ-lr1ULrpXDw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NzI5/MTYtMTQ2NDI5ODYx/NS0zMTkwLmpwZWc.jpeg"
+  }
+ ]
 }

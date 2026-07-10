@@ -1,222 +1,162 @@
 {
-  "id": "avant-garde-jazz",
-  "title": "Avant-Garde Jazz",
-  "family": "jazz",
-  "tier": "B-",
-  "palette": {
-    "bg": "#f5b98a",
-    "accent": "#b3282d",
-    "fg": "#241109"
+ "id": "avant-garde-jazz",
+ "title": "Avant-Garde Jazz",
+ "family": "jazz",
+ "tier": "B-",
+ "palette": {
+  "bg": "#f5b98a",
+  "accent": "#b3282d",
+  "fg": "#241109"
+ },
+ "intro": "The room where jazz breaks its own rules. Mingus' orchestral fury, Ornette's prophecy, Sun Ra's cosmology — and the noise, protest and freedom that followed for six decades.",
+ "albums": [
+  {
+   "id": "bitches-brew",
+   "artist": "Miles Davis",
+   "title": "Bitches Brew",
+   "year": 1970,
+   "country": "us",
+   "blurb": "A great starting point to jazz, full stop: a gorgeous jazz-fusion masterpiece for the ages. Insane. Wow. Amazing.",
+   "appleMusicUrl": "https://music.apple.com/us/album/bitches-brew/168376392",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/e1/63/9be1630c-486d-760c-76cf-04282174700a/074646577424.jpg/600x600bb.jpg"
   },
-  "intro": "The room where jazz breaks its own rules. Mingus' orchestral fury, Ornette's prophecy, Sun Ra's cosmology — and the noise, protest and freedom that followed for six decades.",
-  "albums": [
-    {
-      "id": "bitches-brew",
-      "artist": "Miles Davis",
-      "title": "Bitches Brew",
-      "year": 1970,
-      "country": "us",
-      "blurb": "A great starting point to jazz, full stop: a gorgeous jazz-fusion masterpiece for the ages. Insane. Wow. Amazing.",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/bitches-brew/168376392",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/e1/63/9be1630c-486d-760c-76cf-04282174700a/074646577424.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "black-saint-sinner-lady",
-      "artist": "Charles Mingus",
-      "title": "The Black Saint and the Sinner Lady",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Truly ahead of its time. Maybe the best music ever recorded.",
-      "startHere": true,
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/the-black-saint-and-the-sinner-lady/1443280597",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/85/94/cb85949f-5a43-58d5-c866-d9d0292354bd/06UMGIM01616.rgb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "shape-of-jazz-to-come",
-      "artist": "Ornette Coleman",
-      "title": "The Shape of Jazz to Come",
-      "year": 1959,
-      "country": "us",
-      "blurb": "Ornette is the OG of the OGs. What a ballsy man, to accurately predict the future state of jazz — is this guy a wizard????",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/the-shape-of-jazz-to-come-mono/921051612",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/43/1f/68/431f684e-0963-6ff8-51b0-52d1b048bf43/dj.trywlfsp.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "sextant",
-      "artist": "Herbie Hancock",
-      "title": "Sextant",
-      "year": 1973,
-      "country": "us",
-      "blurb": "Funky, progressive electronic compositions — more jazz-fusion greatness from Hancock at his most exploratory.",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/sextant/206559103",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/b8/66/f8/b866f864-5f40-db1a-0bd3-b0df9e53e30e/dj.lctbrylw.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "space-is-the-place",
-      "artist": "Sun Ra",
-      "title": "Space Is the Place",
-      "year": 1966,
-      "country": "us",
-      "blurb": "An otherworldly sci-fi jazz album from, seemingly, the creators of the universe.",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/space-is-the-place/1443831739",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/31/78/e731786e-eba2-2d1c-6ff6-ff6e2354d48c/00011105024921.rgb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "we-insist",
-      "artist": "Max Roach",
-      "title": "We Insist!",
-      "year": 1961,
-      "country": "us",
-      "blurb": "An avant-garde, afro-jazz protest album whose power truly lies in Abbey Lincoln's raw, angry vocals. 'Triptych' is hauntingly beautiful.",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/c9291317c67ddc7dea562dbf571f7fb7/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "out-to-lunch",
-      "artist": "Eric Dolphy",
-      "title": "Out to Lunch!",
-      "year": 1964,
-      "country": "us",
-      "blurb": "One of the pioneers of the genre — truly unafraid to play with angular and unorthodox harmonic ideas.",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/out-to-lunch/1455686798",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d5/f1/41/d5f1417f-9c45-d013-392f-aa6c7c4b494c/13UABIM03210.rgb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "ask-the-ages",
-      "artist": "Sonny Sharrock",
-      "title": "Ask the Ages",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Probably one of THE jazz releases of the 90s — Sonny came back with a late masterpiece (Pharoah Sanders is on it; you know what that means).",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/ask-the-ages/1443616528",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/fc/61/90fc61c9-8cd9-38e6-9e13-1b142aa5252d/00042284895729.rgb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "coin-coin-chapter-one",
-      "artist": "Matana Roberts",
-      "title": "Coin Coin Chapter One: Gens de Couleur Libres",
-      "year": 2011,
-      "country": "us",
-      "blurb": "A powerful spoken-word record with historic references and political statements — raw, unforgiving, essential.",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/coin-coin-chapter-one-gens-de-couleur-libres/482998388",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/17/99/ac179984-9292-a733-18a1-83475da6ac82/mzi.stukagtf.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "astigmatic",
-      "artist": "Komeda Quintet",
-      "title": "Astigmatic",
-      "year": 1966,
-      "country": "pl",
-      "blurb": "Polish quintet, truly an unobtrusive gem that competes with the classics of our time. Don't sleep on this one — absolutely genius.",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/astigmatic/1122115415",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bf/dd/9e/bfdd9efd-f059-a60c-a0fd-458f83b702fb/190295936761.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "point-of-departure",
-      "artist": "Andrew Hill",
-      "title": "Point of Departure",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Dolphy on alto sax, stellar musicianship all around — one of Blue Note's boldest hours.",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/point-of-departure/1444096239",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bf/7b/09/bf7b0950-16fb-2716-e0d8-986ccb2e764f/00602547148834.rgb.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "ill-considered",
-      "artist": "Ill Considered",
-      "title": "Ill Considered",
-      "year": 2017,
-      "country": "gb",
-      "blurb": "A great modern jazz band with intricate rhythms and phrasings. Keep an eye on them — and yes, there's a Black Midi connection via Kaidi Akinnibi.",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/ill-considered/1660016795",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c7/09/f2/c709f2c1-bc58-cf15-00d4-3bcdbf0c108e/3616408225890.png/600x600bb.jpg"
-    },
-    {
-      "id": "patty-waters-sings",
-      "artist": "Patty Waters",
-      "title": "Sings",
-      "year": 1966,
-      "country": "us",
-      "blurb": "Really different from any record here. It pushes the idea of 'avant-garde': challenging, exhausting, unrelenting.",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "appleMusicUrl": "https://music.apple.com/us/album/sings/1234738223",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/5e/aa/34/5eaa343f-8bc1-2d15-3e7b-d997879f78f4/0825481010252_1448.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "willisau-quartet",
-      "artist": "Anthony Braxton",
-      "title": "Willisau (Quartet) 1991",
-      "year": 1992,
-      "country": "us",
-      "blurb": "If you're up for a challenge, try this one. Really complex and technical, even by avant-garde jazz standards.",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/8807914c64e4e3cb98f089771785ab37/1000x1000-000000-80-0-0.jpg"
-    },
-    {
-      "id": "naked-city",
-      "artist": "John Zorn",
-      "title": "Naked City",
-      "year": 1990,
-      "country": "us",
-      "blurb": "An immersive, crazy, adventurous mix of jazz-rock, grindcore, surf-rock, no-wave and noise. An eclectic masterpiece.",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/BMcrCu9PuRT0mvBsN3W9hblJe8HVYKEbYP4Qi9MWluk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDc1/My0xNTY0NjU0ODk4/LTkxMTcuanBlZw.jpeg"
-    }
-  ]
+  {
+   "id": "black-saint-sinner-lady",
+   "artist": "Charles Mingus",
+   "title": "The Black Saint and the Sinner Lady",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Truly ahead of its time. Maybe the best music ever recorded.",
+   "startHere": true,
+   "appleMusicUrl": "https://music.apple.com/us/album/the-black-saint-and-the-sinner-lady/1443280597",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/85/94/cb85949f-5a43-58d5-c866-d9d0292354bd/06UMGIM01616.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "shape-of-jazz-to-come",
+   "artist": "Ornette Coleman",
+   "title": "The Shape of Jazz to Come",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Ornette is the OG of the OGs. What a ballsy man, to accurately predict the future state of jazz — is this guy a wizard????",
+   "appleMusicUrl": "https://music.apple.com/us/album/the-shape-of-jazz-to-come-mono/921051612",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/43/1f/68/431f684e-0963-6ff8-51b0-52d1b048bf43/dj.trywlfsp.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "sextant",
+   "artist": "Herbie Hancock",
+   "title": "Sextant",
+   "year": 1973,
+   "country": "us",
+   "blurb": "Funky, progressive electronic compositions — more jazz-fusion greatness from Hancock at his most exploratory.",
+   "appleMusicUrl": "https://music.apple.com/us/album/sextant/206559103",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/b8/66/f8/b866f864-5f40-db1a-0bd3-b0df9e53e30e/dj.lctbrylw.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "space-is-the-place",
+   "artist": "Sun Ra",
+   "title": "Space Is the Place",
+   "year": 1966,
+   "country": "us",
+   "blurb": "An otherworldly sci-fi jazz album from, seemingly, the creators of the universe.",
+   "appleMusicUrl": "https://music.apple.com/us/album/space-is-the-place/1443831739",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/31/78/e731786e-eba2-2d1c-6ff6-ff6e2354d48c/00011105024921.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "we-insist",
+   "artist": "Max Roach",
+   "title": "We Insist!",
+   "year": 1961,
+   "country": "us",
+   "blurb": "An avant-garde, afro-jazz protest album whose power truly lies in Abbey Lincoln's raw, angry vocals. 'Triptych' is hauntingly beautiful.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/c9291317c67ddc7dea562dbf571f7fb7/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "out-to-lunch",
+   "artist": "Eric Dolphy",
+   "title": "Out to Lunch!",
+   "year": 1964,
+   "country": "us",
+   "blurb": "One of the pioneers of the genre — truly unafraid to play with angular and unorthodox harmonic ideas.",
+   "appleMusicUrl": "https://music.apple.com/us/album/out-to-lunch/1455686798",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d5/f1/41/d5f1417f-9c45-d013-392f-aa6c7c4b494c/13UABIM03210.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "ask-the-ages",
+   "artist": "Sonny Sharrock",
+   "title": "Ask the Ages",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Probably one of THE jazz releases of the 90s — Sonny came back with a late masterpiece (Pharoah Sanders is on it; you know what that means).",
+   "appleMusicUrl": "https://music.apple.com/us/album/ask-the-ages/1443616528",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/fc/61/90fc61c9-8cd9-38e6-9e13-1b142aa5252d/00042284895729.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "coin-coin-chapter-one",
+   "artist": "Matana Roberts",
+   "title": "Coin Coin Chapter One: Gens de Couleur Libres",
+   "year": 2011,
+   "country": "us",
+   "blurb": "A powerful spoken-word record with historic references and political statements — raw, unforgiving, essential.",
+   "appleMusicUrl": "https://music.apple.com/us/album/coin-coin-chapter-one-gens-de-couleur-libres/482998388",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/17/99/ac179984-9292-a733-18a1-83475da6ac82/mzi.stukagtf.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "astigmatic",
+   "artist": "Komeda Quintet",
+   "title": "Astigmatic",
+   "year": 1966,
+   "country": "pl",
+   "blurb": "Polish quintet, truly an unobtrusive gem that competes with the classics of our time. Don't sleep on this one — absolutely genius.",
+   "appleMusicUrl": "https://music.apple.com/us/album/astigmatic/1122115415",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bf/dd/9e/bfdd9efd-f059-a60c-a0fd-458f83b702fb/190295936761.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "point-of-departure",
+   "artist": "Andrew Hill",
+   "title": "Point of Departure",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Dolphy on alto sax, stellar musicianship all around — one of Blue Note's boldest hours.",
+   "appleMusicUrl": "https://music.apple.com/us/album/point-of-departure/1444096239",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bf/7b/09/bf7b0950-16fb-2716-e0d8-986ccb2e764f/00602547148834.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "ill-considered",
+   "artist": "Ill Considered",
+   "title": "Ill Considered",
+   "year": 2017,
+   "country": "gb",
+   "blurb": "A great modern jazz band with intricate rhythms and phrasings. Keep an eye on them — and yes, there's a Black Midi connection via Kaidi Akinnibi.",
+   "appleMusicUrl": "https://music.apple.com/us/album/ill-considered/1660016795",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c7/09/f2/c709f2c1-bc58-cf15-00d4-3bcdbf0c108e/3616408225890.png/600x600bb.jpg"
+  },
+  {
+   "id": "patty-waters-sings",
+   "artist": "Patty Waters",
+   "title": "Sings",
+   "year": 1966,
+   "country": "us",
+   "blurb": "Really different from any record here. It pushes the idea of 'avant-garde': challenging, exhausting, unrelenting.",
+   "appleMusicUrl": "https://music.apple.com/us/album/sings/1234738223",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/5e/aa/34/5eaa343f-8bc1-2d15-3e7b-d997879f78f4/0825481010252_1448.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "willisau-quartet",
+   "artist": "Anthony Braxton",
+   "title": "Willisau (Quartet) 1991",
+   "year": 1992,
+   "country": "us",
+   "blurb": "If you're up for a challenge, try this one. Really complex and technical, even by avant-garde jazz standards.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/8807914c64e4e3cb98f089771785ab37/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "naked-city",
+   "artist": "John Zorn",
+   "title": "Naked City",
+   "year": 1990,
+   "country": "us",
+   "blurb": "An immersive, crazy, adventurous mix of jazz-rock, grindcore, surf-rock, no-wave and noise. An eclectic masterpiece.",
+   "artworkUrl": "https://i.discogs.com/BMcrCu9PuRT0mvBsN3W9hblJe8HVYKEbYP4Qi9MWluk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDc1/My0xNTY0NjU0ODk4/LTkxMTcuanBlZw.jpeg"
+  }
+ ]
 }

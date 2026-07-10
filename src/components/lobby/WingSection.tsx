@@ -1,25 +1,28 @@
-import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import type { GenreMap } from "../../types";
+import type { CoverRef, GenreSummary, StackMap } from "../../data";
+import { WING_MOSAICS } from "../../data";
+import AlbumCover from "../shared/AlbumCover";
 import GenreCrate from "./GenreCrate";
 
 interface Props {
-  family: { id: string; label: string; tagline: string };
-  genres: GenreMap[];
-  defaultExpanded?: boolean;
+  family: { id: string; label: string; tagline: string; history: string };
+  genres: GenreSummary[];
+  stacks?: StackMap;
+  expanded: boolean;
+  onToggle: () => void;
 }
 
-export default function WingSection({ family, genres, defaultExpanded = false }: Props) {
-  const [expanded, setExpanded] = useState(defaultExpanded);
-  const recordCount = genres.reduce((sum, g) => sum + g.albums.length, 0);
+export default function WingSection({ family, genres, stacks, expanded, onToggle }: Props) {
+  const recordCount = genres.reduce((sum, g) => sum + g.albumCount, 0);
   const panelId = `wing-panel-${family.id}`;
+  const mosaic: CoverRef[] = WING_MOSAICS[family.id] ?? [];
 
   return (
     <section className="lobby__wing" aria-label={family.label}>
       <button
         type="button"
         className="lobby__wing-header"
-        onClick={() => setExpanded((v) => !v)}
+        onClick={onToggle}
         aria-expanded={expanded}
         aria-controls={panelId}
       >
@@ -27,6 +30,15 @@ export default function WingSection({ family, genres, defaultExpanded = false }:
           <h2 className="lobby__wing-title">{family.label}</h2>
           <span className="mono-label">{family.tagline}</span>
         </span>
+        {!expanded && mosaic.length > 0 && (
+          <span className="lobby__wing-mosaic" aria-hidden="true">
+            {mosaic.map((cover, i) => (
+              <span className="lobby__wing-mosaic-sleeve" style={{ "--i": i } as React.CSSProperties} key={i}>
+                <AlbumCover album={cover} size={160} />
+              </span>
+            ))}
+          </span>
+        )}
         <span className="lobby__wing-meta mono-label">
           {genres.length} rooms · {recordCount} records
           <span className={expanded ? "lobby__wing-chevron lobby__wing-chevron--open" : "lobby__wing-chevron"} aria-hidden="true">
@@ -48,7 +60,7 @@ export default function WingSection({ family, genres, defaultExpanded = false }:
           >
             <div className="lobby__grid">
               {genres.map((g, i) => (
-                <GenreCrate key={g.id} genre={g} index={i} />
+                <GenreCrate key={g.id} genre={g} stack={stacks?.[g.id]} index={i} />
               ))}
             </div>
           </motion.div>

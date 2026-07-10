@@ -1,337 +1,245 @@
 {
-  "id": "hard-bop",
-  "title": "Hard Bop",
-  "family": "jazz",
-  "palette": {
-    "bg": "#f4ecf7",
-    "accent": "#8e44ad",
-    "fg": "#1a1a1a"
+ "id": "hard-bop",
+ "title": "Hard Bop",
+ "family": "jazz",
+ "palette": {
+  "bg": "#f4ecf7",
+  "accent": "#8e44ad",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Hard Bop: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "Art Blakey & The Jazz Messengers",
+   "title": "Moanin'",
+   "year": 1958,
+   "country": "us",
+   "blurb": "Il manifesto hard bop: gospel, blues e la batteria che comanda la chiamata",
+   "startHere": true,
+   "id": "art-blakey-the-jazz-messengers-moanin",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/65/64/2465645a-7d7f-63a9-e0bb-097cdc6bd6a8/19UMGIM32054.rgb.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/moanin/1459438950"
   },
-  "intro": "Hard Bop: 23 album essenziali.",
-  "albums": [
-    {
-      "artist": "Art Blakey & The Jazz Messengers",
-      "title": "Moanin'",
-      "year": 1958,
-      "country": "us",
-      "blurb": "Il manifesto hard bop: gospel, blues e la batteria che comanda la chiamata",
-      "startHere": true,
-      "id": "art-blakey-the-jazz-messengers-moanin",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/65/64/2465645a-7d7f-63a9-e0bb-097cdc6bd6a8/19UMGIM32054.rgb.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/moanin/1459438950"
-    },
-    {
-      "artist": "Sonny Rollins",
-      "title": "Saxophone Colossus",
-      "year": 1956,
-      "country": "us",
-      "blurb": "St. Thomas e Blue 7: l'improvvisazione tematica elevata a sistema",
-      "startHere": true,
-      "id": "sonny-rollins-saxophone-colossus",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/BXec3xQg_uiDpaajMDbh3QTvTJ5QD7qR9tMMmPjVNPM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzQ5/MzItMTY0MzY3ODE0/NS0yMzIyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "John Coltrane",
-      "title": "Blue Train",
-      "year": 1957,
-      "country": "us",
-      "blurb": "L'unica data Blue Note di Trane: Moment's Notice, scrittura e furia insieme",
-      "startHere": true,
-      "id": "john-coltrane-blue-train",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ebbggnVeaR0P2u7UGljGIVnhx1LaxVNMMZiyLvH2VrM/rs:fit/g:sm/q:90/h:505/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjcw/MDMtMTQ1NDUyODYy/My0zNDkwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "John Coltrane",
-      "title": "Giant Steps",
-      "year": 1960,
-      "country": "us",
-      "blurb": "Il monte everest armonico: i cambi che ogni sassofonista deve scalare",
-      "startHere": true,
-      "id": "john-coltrane-giant-steps",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/EuqJKP4X-MA8JdBeMDIaNqAvqSCe3rp2i6H6RAJ32v4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MzY5/ODQtMTY4Mjc5Mzc5/NS04MTkyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Cannonball Adderley",
-      "title": "Somethin' Else",
-      "year": 1958,
-      "country": "us",
-      "blurb": "Miles ospite di lusso, Autumn Leaves definitiva: blues con il vestito buono",
-      "startHere": true,
-      "id": "cannonball-adderley-somethin-else",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/CnH5p4LgS6O0c_phFr_h-B5L4fyC8GR55iGuesjn7C8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzU1/MTgxLTE3MDk0NzMx/NzMtNjkwMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Horace Silver",
-      "title": "Song for My Father",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Groove capoverdiano e funk da chiesa: il riff che gli Steely Dan rubarono",
-      "startHere": false,
-      "id": "horace-silver-song-for-my-father",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/aPzCjmJ88PjjdtvAffvAOvZXRHQWnqwyHdMVYH8ClJA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTk1/MDUtMTU3MzY0MzQ1/My01ODA2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Clifford Brown & Max Roach",
-      "title": "Clifford Brown and Max Roach",
-      "year": 1954,
-      "country": "us",
-      "blurb": "Il quintetto perfetto dell'hard bop: Brownie, lirismo e tecnica senza pari",
-      "startHere": false,
-      "id": "clifford-brown-max-roach-clifford-brown-and-max-roach",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/LgTAmDb3kpc9MqrI1KmIHlBUF_LN-ErICQ9rbzxBSVE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDkz/NDktMTU4NjQyODMx/Ni03ODA0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Lee Morgan",
-      "title": "The Sidewinder",
-      "year": 1964,
-      "country": "us",
-      "blurb": "Il boogaloo che salvò la Blue Note: groove irresistibile, assoli affilati",
-      "startHere": false,
-      "id": "lee-morgan-the-sidewinder",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/uSGmv4Iei47c3rsG9311y2xryzXZRUEfVxzMNKc1JR8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzEy/MjM2LTE2MDcwMDI1/MjktMTEwNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Hank Mobley",
-      "title": "Soul Station",
-      "year": 1960,
-      "country": "us",
-      "blurb": "Il campione dei pesi medi al suo massimo: swing rotondo, zero sbavature",
-      "startHere": false,
-      "id": "hank-mobley-soul-station",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/PvjCueBrc4woQ4AwYQ8Jw2xnpkYhFp0-r6oZIB0agkI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDk3/NzI2LTE2MTc0NzA4/MTYtNjU4NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sonny Clark",
-      "title": "Cool Struttin'",
-      "year": 1958,
-      "country": "us",
-      "blurb": "La copertina, il passo, il blues: culto assoluto in Giappone, e con ragione",
-      "startHere": false,
-      "id": "sonny-clark-cool-struttin",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/bI2KkPLC54dvwHItls5sc1YsmMzK_34oA_-8gxj67VQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjY5/NDkwLTE2NzM5OTEx/ODQtNzY4NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Thelonious Monk",
-      "title": "Brilliant Corners",
-      "year": 1957,
-      "country": "us",
-      "blurb": "Il tema che servirono in 25 take: Monk compositore al grado di difficoltà massimo",
-      "startHere": false,
-      "id": "thelonious-monk-brilliant-corners",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/XruHSr0Mvz5WoM0EhFJnFJ0HO47zJir5VOXIr7Os8LM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzUw/NzYtMTQ3ODc4NjA4/OS0zOTQzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Dexter Gordon",
-      "title": "Go",
-      "year": 1962,
-      "country": "us",
-      "blurb": "Il ritorno di Dex: Cheese Cake, swing lungo un isolato, Blue Note al meglio",
-      "startHere": false,
-      "id": "dexter-gordon-go",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/02/04/ab0204b6-ff1e-6d25-bd85-9714ea56b299/19UMGIM32048.rgb.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/go/1459439436"
-    },
-    {
-      "artist": "Art Blakey",
-      "title": "A Night at Birdland Vol. 1",
-      "year": 1954,
-      "country": "us",
-      "blurb": "La nascita live dei Messengers con Clifford Brown: energia da documentario",
-      "startHere": false,
-      "id": "art-blakey-a-night-at-birdland-vol-1",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/_r_PZyvVShjdtg0fVG9J4DO_JrZyhQbQ0IkCBu5wQmo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDEtMTMyNzM2Mjk3/NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sonny Rollins",
-      "title": "A Night at the Village Vanguard",
-      "year": 1957,
-      "country": "us",
-      "blurb": "Trio senza rete al Vanguard: il tenore come monologo shakespeariano",
-      "startHere": false,
-      "id": "sonny-rollins-a-night-at-the-village-vanguard",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/wU0VI8ewZ8SPti-FUPo-ntj4bd9prXSxzmjPHyz8qJQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzg3/MDMtMTMyODQwMTE1/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Kenny Dorham",
-      "title": "Quiet Kenny",
-      "year": 1959,
-      "country": "us",
-      "blurb": "La tromba sottovalutata per eccellenza: ballad e blues di understatement",
-      "startHere": false,
-      "id": "kenny-dorham-quiet-kenny",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/o42i1mGoK0j5jl9xyUPTwehfwypTtdkNQSLll-TCFZs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDU2/OTcwLTE2MjM1OTk4/MjItNjk2MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Freddie Hubbard",
-      "title": "Open Sesame",
-      "year": 1960,
-      "country": "us",
-      "blurb": "L'esordio a 22 anni: tecnica insolente, con Tina Brooks a fare da specchio",
-      "startHere": false,
-      "id": "freddie-hubbard-open-sesame",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/6qO0YQN6CPglYcqD42CPrJin187eaBFXYW-glwH1pNY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzU1/MjY1LTE2MDIxMjQ3/MDItODk1OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tina Brooks",
-      "title": "True Blue",
-      "year": 1960,
-      "country": "us",
-      "blurb": "Unico LP pubblicato in vita: il segreto meglio custodito della Blue Note",
-      "startHere": false,
-      "id": "tina-brooks-true-blue",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/qoHHE3QlHKGm7aUE1_UdP3BtANWQ5qXpG4J-HEYQrcY/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTQ3/MjgwLTE3MDAyNjk4/NjMtNzMzMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Grant Green",
-      "title": "Idle Moments",
-      "year": 1965,
-      "country": "us",
-      "blurb": "Quindici minuti di title track notturna: la chitarra come lenta ipnosi",
-      "startHere": false,
-      "id": "grant-green-idle-moments",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/JKbeoBXI9uikp9QnrzGxv3rIaVSHuKm95M7lhwCSnh4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODY1/MzgwLTE3NDczNDky/MjItNzI1Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "Thelonious Monk Quartet with John Coltrane",
-      "title": "At Carnegie Hall",
-      "year": 1957,
-      "country": "us",
-      "blurb": "Nastro ritrovato nel 2005: la coppia leggendaria finalmente in alta fedeltà",
-      "startHere": false,
-      "id": "thelonious-monk-quartet-with-john-coltrane-at-carnegie-hall",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/X8NXEMYWvtJb7lD2kUVVhee5FvhrLC66gZYoXpo7HvI/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Njkz/My0xNDMyNDI2Mzc3/LTU4MjcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Horace Silver",
-      "title": "Blowin' the Blues Away",
-      "year": 1959,
-      "country": "us",
-      "blurb": "Sister Sadie e il quintetto in tiro: il funky jazz prima che fosse etichetta",
-      "startHere": false,
-      "id": "horace-silver-blowin-the-blues-away",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/7IsvPvxn-sjlWc13RohPOTIX05B0Eyq1r7d_kNQsj5E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjY4/MTAxLTE2OTQ3NzMx/NzQtNjE2My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Art Blakey & The Jazz Messengers",
-      "title": "Free for All",
-      "year": 1964,
-      "country": "us",
-      "blurb": "I Messengers con Shorter al calor bianco: l'hard bop che sente il free arrivare",
-      "startHere": false,
-      "id": "art-blakey-the-jazz-messengers-free-for-all",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/NUSaxHfU8I1L0xmXtkauZ4l3NyplaB5Ym2UOtdAqkvs/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTQy/OTYtMTM2MTQ5MzQz/OS0zMTQ0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Curtis Fuller",
-      "title": "Blues-ette",
-      "year": 1959,
-      "country": "us",
-      "blurb": "Trombone e tenore di Golson in parallelo: Five Spot After Dark, classe pura",
-      "startHere": false,
-      "id": "curtis-fuller-blues-ette",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/PlhJxNTKxkpCJYWIiK73i2bupWYSYjpA8up7rqmsFqY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTI4/NzQtMTYwMzIxOTUw/OS00NjUyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Joe Henderson",
-      "title": "Page One",
-      "year": 1963,
-      "country": "us",
-      "blurb": "Esordio con Blue Bossa e Recorda Me: due standard consegnati in un colpo solo",
-      "startHere": false,
-      "id": "joe-henderson-page-one",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/xPeXjhK_OpYob0lIMTABb-XrH8GHPaWFP7MP3_I_a2o/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzY2/MjU0LTE2MTMyMzU3/MjYtNzg2NS5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Sonny Rollins",
+   "title": "Saxophone Colossus",
+   "year": 1956,
+   "country": "us",
+   "blurb": "St. Thomas e Blue 7: l'improvvisazione tematica elevata a sistema",
+   "startHere": true,
+   "id": "sonny-rollins-saxophone-colossus",
+   "artworkUrl": "https://i.discogs.com/BXec3xQg_uiDpaajMDbh3QTvTJ5QD7qR9tMMmPjVNPM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzQ5/MzItMTY0MzY3ODE0/NS0yMzIyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "John Coltrane",
+   "title": "Blue Train",
+   "year": 1957,
+   "country": "us",
+   "blurb": "L'unica data Blue Note di Trane: Moment's Notice, scrittura e furia insieme",
+   "startHere": true,
+   "id": "john-coltrane-blue-train",
+   "artworkUrl": "https://i.discogs.com/ebbggnVeaR0P2u7UGljGIVnhx1LaxVNMMZiyLvH2VrM/rs:fit/g:sm/q:90/h:505/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjcw/MDMtMTQ1NDUyODYy/My0zNDkwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "John Coltrane",
+   "title": "Giant Steps",
+   "year": 1960,
+   "country": "us",
+   "blurb": "Il monte everest armonico: i cambi che ogni sassofonista deve scalare",
+   "startHere": true,
+   "id": "john-coltrane-giant-steps",
+   "artworkUrl": "https://i.discogs.com/EuqJKP4X-MA8JdBeMDIaNqAvqSCe3rp2i6H6RAJ32v4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MzY5/ODQtMTY4Mjc5Mzc5/NS04MTkyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Cannonball Adderley",
+   "title": "Somethin' Else",
+   "year": 1958,
+   "country": "us",
+   "blurb": "Miles ospite di lusso, Autumn Leaves definitiva: blues con il vestito buono",
+   "startHere": true,
+   "id": "cannonball-adderley-somethin-else",
+   "artworkUrl": "https://i.discogs.com/CnH5p4LgS6O0c_phFr_h-B5L4fyC8GR55iGuesjn7C8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzU1/MTgxLTE3MDk0NzMx/NzMtNjkwMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Horace Silver",
+   "title": "Song for My Father",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Groove capoverdiano e funk da chiesa: il riff che gli Steely Dan rubarono",
+   "startHere": false,
+   "id": "horace-silver-song-for-my-father",
+   "artworkUrl": "https://i.discogs.com/aPzCjmJ88PjjdtvAffvAOvZXRHQWnqwyHdMVYH8ClJA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTk1/MDUtMTU3MzY0MzQ1/My01ODA2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Clifford Brown & Max Roach",
+   "title": "Clifford Brown and Max Roach",
+   "year": 1954,
+   "country": "us",
+   "blurb": "Il quintetto perfetto dell'hard bop: Brownie, lirismo e tecnica senza pari",
+   "startHere": false,
+   "id": "clifford-brown-max-roach-clifford-brown-and-max-roach",
+   "artworkUrl": "https://i.discogs.com/LgTAmDb3kpc9MqrI1KmIHlBUF_LN-ErICQ9rbzxBSVE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDkz/NDktMTU4NjQyODMx/Ni03ODA0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Lee Morgan",
+   "title": "The Sidewinder",
+   "year": 1964,
+   "country": "us",
+   "blurb": "Il boogaloo che salvò la Blue Note: groove irresistibile, assoli affilati",
+   "startHere": false,
+   "id": "lee-morgan-the-sidewinder",
+   "artworkUrl": "https://i.discogs.com/uSGmv4Iei47c3rsG9311y2xryzXZRUEfVxzMNKc1JR8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzEy/MjM2LTE2MDcwMDI1/MjktMTEwNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Hank Mobley",
+   "title": "Soul Station",
+   "year": 1960,
+   "country": "us",
+   "blurb": "Il campione dei pesi medi al suo massimo: swing rotondo, zero sbavature",
+   "startHere": false,
+   "id": "hank-mobley-soul-station",
+   "artworkUrl": "https://i.discogs.com/PvjCueBrc4woQ4AwYQ8Jw2xnpkYhFp0-r6oZIB0agkI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDk3/NzI2LTE2MTc0NzA4/MTYtNjU4NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sonny Clark",
+   "title": "Cool Struttin'",
+   "year": 1958,
+   "country": "us",
+   "blurb": "La copertina, il passo, il blues: culto assoluto in Giappone, e con ragione",
+   "startHere": false,
+   "id": "sonny-clark-cool-struttin",
+   "artworkUrl": "https://i.discogs.com/bI2KkPLC54dvwHItls5sc1YsmMzK_34oA_-8gxj67VQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjY5/NDkwLTE2NzM5OTEx/ODQtNzY4NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Thelonious Monk",
+   "title": "Brilliant Corners",
+   "year": 1957,
+   "country": "us",
+   "blurb": "Il tema che servirono in 25 take: Monk compositore al grado di difficoltà massimo",
+   "startHere": false,
+   "id": "thelonious-monk-brilliant-corners",
+   "artworkUrl": "https://i.discogs.com/XruHSr0Mvz5WoM0EhFJnFJ0HO47zJir5VOXIr7Os8LM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzUw/NzYtMTQ3ODc4NjA4/OS0zOTQzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Dexter Gordon",
+   "title": "Go",
+   "year": 1962,
+   "country": "us",
+   "blurb": "Il ritorno di Dex: Cheese Cake, swing lungo un isolato, Blue Note al meglio",
+   "startHere": false,
+   "id": "dexter-gordon-go",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/02/04/ab0204b6-ff1e-6d25-bd85-9714ea56b299/19UMGIM32048.rgb.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/go/1459439436"
+  },
+  {
+   "artist": "Art Blakey",
+   "title": "A Night at Birdland Vol. 1",
+   "year": 1954,
+   "country": "us",
+   "blurb": "La nascita live dei Messengers con Clifford Brown: energia da documentario",
+   "startHere": false,
+   "id": "art-blakey-a-night-at-birdland-vol-1",
+   "artworkUrl": "https://i.discogs.com/_r_PZyvVShjdtg0fVG9J4DO_JrZyhQbQ0IkCBu5wQmo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDEtMTMyNzM2Mjk3/NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Sonny Rollins",
+   "title": "A Night at the Village Vanguard",
+   "year": 1957,
+   "country": "us",
+   "blurb": "Trio senza rete al Vanguard: il tenore come monologo shakespeariano",
+   "startHere": false,
+   "id": "sonny-rollins-a-night-at-the-village-vanguard",
+   "artworkUrl": "https://i.discogs.com/wU0VI8ewZ8SPti-FUPo-ntj4bd9prXSxzmjPHyz8qJQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzg3/MDMtMTMyODQwMTE1/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Kenny Dorham",
+   "title": "Quiet Kenny",
+   "year": 1959,
+   "country": "us",
+   "blurb": "La tromba sottovalutata per eccellenza: ballad e blues di understatement",
+   "startHere": false,
+   "id": "kenny-dorham-quiet-kenny",
+   "artworkUrl": "https://i.discogs.com/o42i1mGoK0j5jl9xyUPTwehfwypTtdkNQSLll-TCFZs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDU2/OTcwLTE2MjM1OTk4/MjItNjk2MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Freddie Hubbard",
+   "title": "Open Sesame",
+   "year": 1960,
+   "country": "us",
+   "blurb": "L'esordio a 22 anni: tecnica insolente, con Tina Brooks a fare da specchio",
+   "startHere": false,
+   "id": "freddie-hubbard-open-sesame",
+   "artworkUrl": "https://i.discogs.com/6qO0YQN6CPglYcqD42CPrJin187eaBFXYW-glwH1pNY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzU1/MjY1LTE2MDIxMjQ3/MDItODk1OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tina Brooks",
+   "title": "True Blue",
+   "year": 1960,
+   "country": "us",
+   "blurb": "Unico LP pubblicato in vita: il segreto meglio custodito della Blue Note",
+   "startHere": false,
+   "id": "tina-brooks-true-blue",
+   "artworkUrl": "https://i.discogs.com/qoHHE3QlHKGm7aUE1_UdP3BtANWQ5qXpG4J-HEYQrcY/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTQ3/MjgwLTE3MDAyNjk4/NjMtNzMzMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Grant Green",
+   "title": "Idle Moments",
+   "year": 1965,
+   "country": "us",
+   "blurb": "Quindici minuti di title track notturna: la chitarra come lenta ipnosi",
+   "startHere": false,
+   "id": "grant-green-idle-moments",
+   "artworkUrl": "https://i.discogs.com/JKbeoBXI9uikp9QnrzGxv3rIaVSHuKm95M7lhwCSnh4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODY1/MzgwLTE3NDczNDky/MjItNzI1Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Thelonious Monk Quartet with John Coltrane",
+   "title": "At Carnegie Hall",
+   "year": 1957,
+   "country": "us",
+   "blurb": "Nastro ritrovato nel 2005: la coppia leggendaria finalmente in alta fedeltà",
+   "startHere": false,
+   "id": "thelonious-monk-quartet-with-john-coltrane-at-carnegie-hall",
+   "artworkUrl": "https://i.discogs.com/X8NXEMYWvtJb7lD2kUVVhee5FvhrLC66gZYoXpo7HvI/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Njkz/My0xNDMyNDI2Mzc3/LTU4MjcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Horace Silver",
+   "title": "Blowin' the Blues Away",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Sister Sadie e il quintetto in tiro: il funky jazz prima che fosse etichetta",
+   "startHere": false,
+   "id": "horace-silver-blowin-the-blues-away",
+   "artworkUrl": "https://i.discogs.com/7IsvPvxn-sjlWc13RohPOTIX05B0Eyq1r7d_kNQsj5E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjY4/MTAxLTE2OTQ3NzMx/NzQtNjE2My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Art Blakey & The Jazz Messengers",
+   "title": "Free for All",
+   "year": 1964,
+   "country": "us",
+   "blurb": "I Messengers con Shorter al calor bianco: l'hard bop che sente il free arrivare",
+   "startHere": false,
+   "id": "art-blakey-the-jazz-messengers-free-for-all",
+   "artworkUrl": "https://i.discogs.com/NUSaxHfU8I1L0xmXtkauZ4l3NyplaB5Ym2UOtdAqkvs/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTQy/OTYtMTM2MTQ5MzQz/OS0zMTQ0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Curtis Fuller",
+   "title": "Blues-ette",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Trombone e tenore di Golson in parallelo: Five Spot After Dark, classe pura",
+   "startHere": false,
+   "id": "curtis-fuller-blues-ette",
+   "artworkUrl": "https://i.discogs.com/PlhJxNTKxkpCJYWIiK73i2bupWYSYjpA8up7rqmsFqY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTI4/NzQtMTYwMzIxOTUw/OS00NjUyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Joe Henderson",
+   "title": "Page One",
+   "year": 1963,
+   "country": "us",
+   "blurb": "Esordio con Blue Bossa e Recorda Me: due standard consegnati in un colpo solo",
+   "startHere": false,
+   "id": "joe-henderson-page-one",
+   "artworkUrl": "https://i.discogs.com/xPeXjhK_OpYob0lIMTABb-XrH8GHPaWFP7MP3_I_a2o/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzY2/MjU0LTE2MTMyMzU3/MjYtNzg2NS5qcGVn.jpeg"
+  }
+ ]
 }

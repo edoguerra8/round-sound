@@ -1,317 +1,229 @@
 {
-  "id": "field-recordings-sound-art",
-  "title": "Field Recordings & Sound Art",
-  "family": "experimental",
-  "palette": {
-    "bg": "#f5eef8",
-    "accent": "#9b59b6",
-    "fg": "#1a1a1a"
+ "id": "field-recordings-sound-art",
+ "title": "Field Recordings & Sound Art",
+ "family": "experimental",
+ "palette": {
+  "bg": "#f5eef8",
+  "accent": "#9b59b6",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Field Recordings & Sound Art: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Chris Watson",
+   "title": "Weather Report",
+   "year": 2003,
+   "country": "xx",
+   "blurb": "Tre ambienti naturali compressi nel tempo: dal Rift africano alla Scozia.",
+   "startHere": true,
+   "id": "chris-watson-weather-report",
+   "artworkUrl": "https://i.discogs.com/sUmywaM5oisUl6elywTTQkhVze8EQkQ8gHBckQYbFjw/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDI4/MS0xNTA3NTU5NDU2/LTU2MTEuanBlZw.jpeg"
   },
-  "intro": "Field Recordings & Sound Art: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "Chris Watson",
-      "title": "Weather Report",
-      "year": 2003,
-      "country": "xx",
-      "blurb": "Tre ambienti naturali compressi nel tempo: dal Rift africano alla Scozia.",
-      "startHere": true,
-      "id": "chris-watson-weather-report",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/sUmywaM5oisUl6elywTTQkhVze8EQkQ8gHBckQYbFjw/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDI4/MS0xNTA3NTU5NDU2/LTU2MTEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Francisco López",
-      "title": "La Selva",
-      "year": 1998,
-      "country": "es",
-      "blurb": "La foresta pluviale del Costa Rica come muro sonoro, senza montaggio narrativo.",
-      "startHere": true,
-      "id": "francisco-lopez-la-selva",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/GfvCCyw6zZWjwJQQa4yqWgNhai4DRMOAkklVLf4h_4M/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzI5/Ni0xNDAyNjc2NDEy/LTk5MjcuanBlZw.jpeg"
-    },
-    {
-      "artist": "R. Murray Schafer / World Soundscape Project",
-      "title": "The Vancouver Soundscape",
-      "year": 1973,
-      "country": "ca",
-      "blurb": "Il progetto che coniò il termine 'soundscape' e fondò l'ecologia acustica.",
-      "startHere": true,
-      "id": "r-murray-schafer-world-soundscape-project-the-vancouver-soundscape",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/MRlobWkv5as6AgmlfM9HplJVVqTDvbhFGQ5zQwVQil8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTA4/MDgtMTI0NTE4MDEw/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bernie Krause",
-      "title": "Gorillas in the Mix",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Il padre del concetto di 'biofonia' registra gli ecosistemi come orchestre.",
-      "startHere": false,
-      "id": "bernie-krause-gorillas-in-the-mix",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/C9ltdaBasNGs4M8IsNJeCNxpTB5UA97s3-Xm9BcrI4Q/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMzc5/Mi0xNDk0ODM0MjMy/LTE3NzQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Chris Watson",
-      "title": "Stepping into the Dark",
-      "year": 1996,
-      "country": "xx",
-      "blurb": "L'ex Cabaret Voltaire cattura luoghi 'con presenza', dalle grotte ai deserti.",
-      "startHere": false,
-      "id": "chris-watson-stepping-into-the-dark",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/o98eOdLIrojjet8Vx0g1ohNGwwB1gdK7bYDj8gaGemQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjIy/My0xMTc1ODc2MDk5/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Annea Lockwood",
-      "title": "A Sound Map of the Hudson River",
-      "year": 1989,
-      "country": "nz",
-      "blurb": "Il fiume Hudson dalla sorgente al mare come partitura geografica.",
-      "startHere": false,
-      "id": "annea-lockwood-a-sound-map-of-the-hudson-river",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/lR6l7UcUC0yoTK3EMS5bnSWsSMUqMJaEkoIiz4b-7Tw/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MzUx/NS0xMTQyNDU0MzUx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Luc Ferrari",
-      "title": "Les Anecdotiques",
-      "year": 2002,
-      "country": "fr",
-      "blurb": "Cartoline sonore da viaggi diversi montate come diario intimo.",
-      "startHere": false,
-      "id": "luc-ferrari-les-anecdotiques",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/vg7uLubQFLn-6YhXCGqHoPBq6kb4p9icOQbAJqSVIas/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDM5/My0xMTQyMzQ0Mzg0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Hildegard Westerkamp",
-      "title": "Transformations",
-      "year": 1996,
-      "country": "ca",
-      "blurb": "Fondatrice del soundscape acustico: 'Kits Beach Soundwalk' è un classico.",
-      "startHere": false,
-      "id": "hildegard-westerkamp-transformations",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/2hTgA7X9Jj0cGeN6zpULmC353qDUh3dvD1nFKD7z1gk/rs:fit/g:sm/q:90/h:514/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjk3/NS0xMjcwODIyNzE5/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Steven Feld",
-      "title": "Voices of the Rainforest",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Un giorno intero nella foresta dei Kaluli della Papua Nuova Guinea.",
-      "startHere": false,
-      "id": "steven-feld-voices-of-the-rainforest",
-      "grid": {
-        "col": 4,
-        "row": 2
-      }
-    },
-    {
-      "artist": "Chris Watson",
-      "title": "El Tren Fantasma",
-      "year": 2011,
-      "country": "xx",
-      "blurb": "Il viaggio di una linea ferroviaria messicana ormai scomparsa, ricostruito nel suono.",
-      "startHere": false,
-      "id": "chris-watson-el-tren-fantasma",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/b-h4O9Z7gLid91iD0BvdEyAD3bEozsaOTHFHP2Domcw/rs:fit/g:sm/q:90/h:425/w:475/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTI1/MzctMTMxODQyMjMx/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Toshiya Tsunoda",
-      "title": "O Kokos Tis Anixis",
-      "year": 2005,
-      "country": "jp",
-      "blurb": "Vibrazioni captate da superfici e recipienti: l'ascolto come microscopio.",
-      "startHere": false,
-      "id": "toshiya-tsunoda-o-kokos-tis-anixis",
-      "grid": {
-        "col": 1,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Jana Winderen",
-      "title": "The Noisiest Guys on the Planet",
-      "year": 2009,
-      "country": "no",
-      "blurb": "Idrofoni negli oceani: i suoni nascosti di creature marine invisibili.",
-      "startHere": false,
-      "id": "jana-winderen-the-noisiest-guys-on-the-planet",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/25sNRPm0gm_MEbJynQlMK8Yi3_5-jkNz7r9wszrqyBs/rs:fit/g:sm/q:90/h:600/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Njgy/OTAtMTIzNzMyODU3/OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Alan Lamb",
-      "title": "Primal Image / Beauty",
-      "year": 1995,
-      "country": "au",
-      "blurb": "Il vento che fa cantare lunghi cavi telegrafici abbandonati nell'outback.",
-      "startHere": false,
-      "id": "alan-lamb-primal-image-beauty",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/94jcTBjHLInzpCOvskG5tdV_xkXpeJo6g0_Vur6jBEk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDc5/Ni0xNDYyMzI2NDU5/LTcxMDMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Douglas Quin",
-      "title": "Antarctica",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Ghiacci, foche di Weddell e vento del continente più silenzioso.",
-      "startHere": false,
-      "id": "douglas-quin-antarctica",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/_ICo7YifKiDj6dWaGK0tCO4FPU0572B1YESmIyqMj8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjQ4/OC0xNjIyMzQyMDc5/LTcwMTguanBlZw.jpeg"
-    },
-    {
-      "artist": "Peter Cusack",
-      "title": "Sounds from Dangerous Places",
-      "year": 2012,
-      "country": "xx",
-      "blurb": "Registrazioni da Chernobyl e siti a rischio: il 'sonic journalism' in atto.",
-      "startHere": false,
-      "id": "peter-cusack-sounds-from-dangerous-places",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/pjYEajIohH_sNBSbCaSJZhCzEmVh_5jYD1BgM8zypaE/rs:fit/g:sm/q:90/h:583/w:437/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDUx/OTgtMTM0NzcxMjYx/Ny01Mjk0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Gordon Hempton",
-      "title": "The Vanishing Dawn Chorus",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Il coro dell'alba attraverso gli Stati Uniti, da un cacciatore di silenzio.",
-      "startHere": false,
-      "id": "gordon-hempton-the-vanishing-dawn-chorus",
-      "grid": {
-        "col": 1,
-        "row": 4
-      }
-    },
-    {
-      "artist": "BJ Nilsen",
-      "title": "The Invisible City",
-      "year": 2010,
-      "country": "se",
-      "blurb": "Suoni urbani e naturali fusi in composizione: il campo diventa dramma.",
-      "startHere": false,
-      "id": "bj-nilsen-the-invisible-city",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/EK6_L3kuhJSGDBjxnElM70t4NCQpyh34-CQH5P5126k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzc4/MjMtMTI2MDA5NDk0/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Chris Watson & Marcus Davidson",
-      "title": "Cross-Pollination",
-      "year": 2011,
-      "country": "xx",
-      "blurb": "Alveari e migrazioni di uccelli montati in due lunghe suite naturali.",
-      "startHere": false,
-      "id": "chris-watson-marcus-davidson-cross-pollination",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/TV7bFr1iBingSElJq3ga-wZd9F4qr3HSechQsLYCY0k/rs:fit/g:sm/q:90/h:526/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjEw/OTYtMTMwMjgxNzEz/NS5qcGVn.jpeg"
-    },
-    {
-      "artist": "David Dunn",
-      "title": "Angels & Insects",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Bioacustica e insetti amplificati: il suono nascosto sotto la corteccia.",
-      "startHere": false,
-      "id": "david-dunn-angels-insects",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/iji0BJnZR1iVKe5hh9iTu8n-fQcgu1QoeCe32jwwjns/rs:fit/g:sm/q:90/h:178/w:175/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1OTAx/MC0xMTcyODUyNjE1/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Eric La Casa",
-      "title": "Air.ratio",
-      "year": 2008,
-      "country": "fr",
-      "blurb": "L'aria negli edifici e nei condotti: architettura ascoltata dall'interno.",
-      "startHere": false,
-      "id": "eric-la-casa-air-ratio",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/5lki8qlOaHCjQbp6ld5sdRIuKmPuxu43tKw9327KwWM/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMDcy/MS0xMjU1OTgwOTI0/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Yannick Dauby",
-      "title": "Songs of the Frogs of Taiwan",
-      "year": 2010,
-      "country": "fr",
-      "blurb": "Cori anfibi taiwanesi catturati come musica notturna e territoriale.",
-      "startHere": false,
-      "id": "yannick-dauby-songs-of-the-frogs-of-taiwan",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/McGgwRLESR5Rqlm7xDi7mzUCOwHKu44mZ_dpE3oyUuU/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTEw/NjktMTI0NDk3MjI4/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Slavek Kwi (Artificial Memory Trace)",
-      "title": "Amazonia",
-      "year": 2004,
-      "country": "xx",
-      "blurb": "Immersioni sonore amazzoniche tra insetti, acqua e canopie brulicanti.",
-      "startHere": false,
-      "id": "slavek-kwi-artificial-memory-trace-amazonia",
-      "grid": {
-        "col": 2,
-        "row": 5
-      }
-    }
-  ]
+  {
+   "artist": "Francisco López",
+   "title": "La Selva",
+   "year": 1998,
+   "country": "es",
+   "blurb": "La foresta pluviale del Costa Rica come muro sonoro, senza montaggio narrativo.",
+   "startHere": true,
+   "id": "francisco-lopez-la-selva",
+   "artworkUrl": "https://i.discogs.com/GfvCCyw6zZWjwJQQa4yqWgNhai4DRMOAkklVLf4h_4M/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzI5/Ni0xNDAyNjc2NDEy/LTk5MjcuanBlZw.jpeg"
+  },
+  {
+   "artist": "R. Murray Schafer / World Soundscape Project",
+   "title": "The Vancouver Soundscape",
+   "year": 1973,
+   "country": "ca",
+   "blurb": "Il progetto che coniò il termine 'soundscape' e fondò l'ecologia acustica.",
+   "startHere": true,
+   "id": "r-murray-schafer-world-soundscape-project-the-vancouver-soundscape",
+   "artworkUrl": "https://i.discogs.com/MRlobWkv5as6AgmlfM9HplJVVqTDvbhFGQ5zQwVQil8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTA4/MDgtMTI0NTE4MDEw/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bernie Krause",
+   "title": "Gorillas in the Mix",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Il padre del concetto di 'biofonia' registra gli ecosistemi come orchestre.",
+   "startHere": false,
+   "id": "bernie-krause-gorillas-in-the-mix",
+   "artworkUrl": "https://i.discogs.com/C9ltdaBasNGs4M8IsNJeCNxpTB5UA97s3-Xm9BcrI4Q/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMzc5/Mi0xNDk0ODM0MjMy/LTE3NzQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Chris Watson",
+   "title": "Stepping into the Dark",
+   "year": 1996,
+   "country": "xx",
+   "blurb": "L'ex Cabaret Voltaire cattura luoghi 'con presenza', dalle grotte ai deserti.",
+   "startHere": false,
+   "id": "chris-watson-stepping-into-the-dark",
+   "artworkUrl": "https://i.discogs.com/o98eOdLIrojjet8Vx0g1ohNGwwB1gdK7bYDj8gaGemQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjIy/My0xMTc1ODc2MDk5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Annea Lockwood",
+   "title": "A Sound Map of the Hudson River",
+   "year": 1989,
+   "country": "nz",
+   "blurb": "Il fiume Hudson dalla sorgente al mare come partitura geografica.",
+   "startHere": false,
+   "id": "annea-lockwood-a-sound-map-of-the-hudson-river",
+   "artworkUrl": "https://i.discogs.com/lR6l7UcUC0yoTK3EMS5bnSWsSMUqMJaEkoIiz4b-7Tw/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MzUx/NS0xMTQyNDU0MzUx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Luc Ferrari",
+   "title": "Les Anecdotiques",
+   "year": 2002,
+   "country": "fr",
+   "blurb": "Cartoline sonore da viaggi diversi montate come diario intimo.",
+   "startHere": false,
+   "id": "luc-ferrari-les-anecdotiques",
+   "artworkUrl": "https://i.discogs.com/vg7uLubQFLn-6YhXCGqHoPBq6kb4p9icOQbAJqSVIas/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDM5/My0xMTQyMzQ0Mzg0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Hildegard Westerkamp",
+   "title": "Transformations",
+   "year": 1996,
+   "country": "ca",
+   "blurb": "Fondatrice del soundscape acustico: 'Kits Beach Soundwalk' è un classico.",
+   "startHere": false,
+   "id": "hildegard-westerkamp-transformations",
+   "artworkUrl": "https://i.discogs.com/2hTgA7X9Jj0cGeN6zpULmC353qDUh3dvD1nFKD7z1gk/rs:fit/g:sm/q:90/h:514/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjk3/NS0xMjcwODIyNzE5/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Steven Feld",
+   "title": "Voices of the Rainforest",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Un giorno intero nella foresta dei Kaluli della Papua Nuova Guinea.",
+   "startHere": false,
+   "id": "steven-feld-voices-of-the-rainforest"
+  },
+  {
+   "artist": "Chris Watson",
+   "title": "El Tren Fantasma",
+   "year": 2011,
+   "country": "xx",
+   "blurb": "Il viaggio di una linea ferroviaria messicana ormai scomparsa, ricostruito nel suono.",
+   "startHere": false,
+   "id": "chris-watson-el-tren-fantasma",
+   "artworkUrl": "https://i.discogs.com/b-h4O9Z7gLid91iD0BvdEyAD3bEozsaOTHFHP2Domcw/rs:fit/g:sm/q:90/h:425/w:475/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTI1/MzctMTMxODQyMjMx/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Toshiya Tsunoda",
+   "title": "O Kokos Tis Anixis",
+   "year": 2005,
+   "country": "jp",
+   "blurb": "Vibrazioni captate da superfici e recipienti: l'ascolto come microscopio.",
+   "startHere": false,
+   "id": "toshiya-tsunoda-o-kokos-tis-anixis"
+  },
+  {
+   "artist": "Jana Winderen",
+   "title": "The Noisiest Guys on the Planet",
+   "year": 2009,
+   "country": "no",
+   "blurb": "Idrofoni negli oceani: i suoni nascosti di creature marine invisibili.",
+   "startHere": false,
+   "id": "jana-winderen-the-noisiest-guys-on-the-planet",
+   "artworkUrl": "https://i.discogs.com/25sNRPm0gm_MEbJynQlMK8Yi3_5-jkNz7r9wszrqyBs/rs:fit/g:sm/q:90/h:600/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Njgy/OTAtMTIzNzMyODU3/OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Alan Lamb",
+   "title": "Primal Image / Beauty",
+   "year": 1995,
+   "country": "au",
+   "blurb": "Il vento che fa cantare lunghi cavi telegrafici abbandonati nell'outback.",
+   "startHere": false,
+   "id": "alan-lamb-primal-image-beauty",
+   "artworkUrl": "https://i.discogs.com/94jcTBjHLInzpCOvskG5tdV_xkXpeJo6g0_Vur6jBEk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDc5/Ni0xNDYyMzI2NDU5/LTcxMDMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Douglas Quin",
+   "title": "Antarctica",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Ghiacci, foche di Weddell e vento del continente più silenzioso.",
+   "startHere": false,
+   "id": "douglas-quin-antarctica",
+   "artworkUrl": "https://i.discogs.com/_ICo7YifKiDj6dWaGK0tCO4FPU0572B1YESmIyqMj8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjQ4/OC0xNjIyMzQyMDc5/LTcwMTguanBlZw.jpeg"
+  },
+  {
+   "artist": "Peter Cusack",
+   "title": "Sounds from Dangerous Places",
+   "year": 2012,
+   "country": "xx",
+   "blurb": "Registrazioni da Chernobyl e siti a rischio: il 'sonic journalism' in atto.",
+   "startHere": false,
+   "id": "peter-cusack-sounds-from-dangerous-places",
+   "artworkUrl": "https://i.discogs.com/pjYEajIohH_sNBSbCaSJZhCzEmVh_5jYD1BgM8zypaE/rs:fit/g:sm/q:90/h:583/w:437/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDUx/OTgtMTM0NzcxMjYx/Ny01Mjk0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Gordon Hempton",
+   "title": "The Vanishing Dawn Chorus",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Il coro dell'alba attraverso gli Stati Uniti, da un cacciatore di silenzio.",
+   "startHere": false,
+   "id": "gordon-hempton-the-vanishing-dawn-chorus"
+  },
+  {
+   "artist": "BJ Nilsen",
+   "title": "The Invisible City",
+   "year": 2010,
+   "country": "se",
+   "blurb": "Suoni urbani e naturali fusi in composizione: il campo diventa dramma.",
+   "startHere": false,
+   "id": "bj-nilsen-the-invisible-city",
+   "artworkUrl": "https://i.discogs.com/EK6_L3kuhJSGDBjxnElM70t4NCQpyh34-CQH5P5126k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzc4/MjMtMTI2MDA5NDk0/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Chris Watson & Marcus Davidson",
+   "title": "Cross-Pollination",
+   "year": 2011,
+   "country": "xx",
+   "blurb": "Alveari e migrazioni di uccelli montati in due lunghe suite naturali.",
+   "startHere": false,
+   "id": "chris-watson-marcus-davidson-cross-pollination",
+   "artworkUrl": "https://i.discogs.com/TV7bFr1iBingSElJq3ga-wZd9F4qr3HSechQsLYCY0k/rs:fit/g:sm/q:90/h:526/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjEw/OTYtMTMwMjgxNzEz/NS5qcGVn.jpeg"
+  },
+  {
+   "artist": "David Dunn",
+   "title": "Angels & Insects",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Bioacustica e insetti amplificati: il suono nascosto sotto la corteccia.",
+   "startHere": false,
+   "id": "david-dunn-angels-insects",
+   "artworkUrl": "https://i.discogs.com/iji0BJnZR1iVKe5hh9iTu8n-fQcgu1QoeCe32jwwjns/rs:fit/g:sm/q:90/h:178/w:175/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1OTAx/MC0xMTcyODUyNjE1/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Eric La Casa",
+   "title": "Air.ratio",
+   "year": 2008,
+   "country": "fr",
+   "blurb": "L'aria negli edifici e nei condotti: architettura ascoltata dall'interno.",
+   "startHere": false,
+   "id": "eric-la-casa-air-ratio",
+   "artworkUrl": "https://i.discogs.com/5lki8qlOaHCjQbp6ld5sdRIuKmPuxu43tKw9327KwWM/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMDcy/MS0xMjU1OTgwOTI0/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Yannick Dauby",
+   "title": "Songs of the Frogs of Taiwan",
+   "year": 2010,
+   "country": "fr",
+   "blurb": "Cori anfibi taiwanesi catturati come musica notturna e territoriale.",
+   "startHere": false,
+   "id": "yannick-dauby-songs-of-the-frogs-of-taiwan",
+   "artworkUrl": "https://i.discogs.com/McGgwRLESR5Rqlm7xDi7mzUCOwHKu44mZ_dpE3oyUuU/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTEw/NjktMTI0NDk3MjI4/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Slavek Kwi (Artificial Memory Trace)",
+   "title": "Amazonia",
+   "year": 2004,
+   "country": "xx",
+   "blurb": "Immersioni sonore amazzoniche tra insetti, acqua e canopie brulicanti.",
+   "startHere": false,
+   "id": "slavek-kwi-artificial-memory-trace-amazonia"
+  }
+ ]
 }

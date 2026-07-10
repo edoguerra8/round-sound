@@ -1,306 +1,222 @@
 {
-  "id": "house",
-  "title": "House",
-  "family": "electronic",
-  "palette": {
-    "bg": "#fdf2e9",
-    "accent": "#d35400",
-    "fg": "#1a1a1a"
+ "id": "house",
+ "title": "House",
+ "family": "electronic",
+ "palette": {
+  "bg": "#fdf2e9",
+  "accent": "#d35400",
+  "fg": "#1a1a1a"
+ },
+ "intro": "House: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Fingers Inc.",
+   "title": "Another Side",
+   "year": 1988,
+   "country": "us",
+   "blurb": "Larry Heard e Robert Owens: il primo grande album house, deep per sempre",
+   "startHere": true,
+   "id": "fingers-inc-another-side",
+   "artworkUrl": "https://i.discogs.com/cck7wwPjRVa5P7TKYLvgg0gSZTKffiK9ULTMahhxSDw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTct/MTQ1ODI3MjcwMC03/NjMyLmpwZWc.jpeg"
   },
-  "intro": "House: 21 album essenziali.",
-  "albums": [
-    {
-      "artist": "Fingers Inc.",
-      "title": "Another Side",
-      "year": 1988,
-      "country": "us",
-      "blurb": "Larry Heard e Robert Owens: il primo grande album house, deep per sempre",
-      "startHere": true,
-      "id": "fingers-inc-another-side",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/cck7wwPjRVa5P7TKYLvgg0gSZTKffiK9ULTMahhxSDw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTct/MTQ1ODI3MjcwMC03/NjMyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Moodymann",
-      "title": "Silentintroduction",
-      "year": 1997,
-      "country": "us",
-      "blurb": "Detroit house come blues: campioni sporchi, groove e orgoglio nero",
-      "startHere": true,
-      "id": "moodymann-silentintroduction",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/06tNSoQfieSC49S0FP0jYihqWTud2_kJKwaIviNsNWw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjUt/MTQwNDExOTA5NC03/OTg4LmpwZWc.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "The House Sound of Chicago",
-      "year": 1986,
-      "country": "us",
-      "blurb": "La compilation che battezza il genere e lo esporta in Europa",
-      "startHere": true,
-      "id": "aavv-the-house-sound-of-chicago",
-      "grid": {
-        "col": 3,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Disclosure",
-      "title": "Settle",
-      "year": 2013,
-      "country": "gb",
-      "blurb": "La UK house torna in classifica: porta d'ingresso moderna al genere",
-      "startHere": true,
-      "id": "disclosure-settle",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/exjkBUGwU0w9bKDlKMQh506T1eCs7ovJigYJ2wGt260/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTg2/NzUtMTY5OTQxNDkz/OS05ODA2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mr. Fingers",
-      "title": "Ammnesia",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Can You Feel It e dintorni: il suono che definisce la deep house",
-      "startHere": false,
-      "id": "mr-fingers-ammnesia",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/a5_jpGg_4-iFacbU7Cag-i1HSlXgM2kRiFnt-re7taY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTgt/MTU0MzUzMjAwMC0x/Mjc0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Theo Parrish",
-      "title": "First Floor",
-      "year": 1998,
-      "country": "us",
-      "blurb": "House ruvida e lentissima: il tempo dilatato secondo Sound Signature",
-      "startHere": false,
-      "id": "theo-parrish-first-floor",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/iJ9E7oHUWfyuxY4cFizZpTIxFVpALuxldwmMkCuUHC4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTEt/MTY3MTI3NjY0MC00/OTI0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "DJ Sprinkles",
-      "title": "Midtown 120 Blues",
-      "year": 2008,
-      "country": "us",
-      "blurb": "La deep house come memoria e critica: il capolavoro di Terre Thaemlitz",
-      "startHere": false,
-      "id": "dj-sprinkles-midtown-120-blues",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/dSSb0A6OmwIFwXOvE7QJrHMORgBEL7ZvOqixsl2LuWA/rs:fit/g:sm/q:90/h:504/w:504/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzUy/MzgtMTIzNTg1OTY4/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Masters at Work",
-      "title": "Nuyorican Soul",
-      "year": 1997,
-      "country": "us",
-      "blurb": "La house incontra salsa e jazz: progetto massimalista riuscito",
-      "startHere": false,
-      "id": "masters-at-work-nuyorican-soul",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/Nz28lh3GQhJmD1NKGFt3ZrfYWeM_Sln4pX2EkWlUib8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzc0/LTE1ODU4MTUxNTYt/NTU0My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Herbert",
-      "title": "Around the House",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Microcampioni domestici e voce di Dani Siciliano: house d'autore",
-      "startHere": false,
-      "id": "herbert-around-the-house",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/XyY5hvuSJKwDK-gM-DB2R9ON0DAIBVxJAgUPO73Q2d8/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2ODgx/LTEyODMwODI0ODQu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Basement Jaxx",
-      "title": "Remedy",
-      "year": 1999,
-      "country": "gb",
-      "blurb": "House massimalista e carnevalesca: il singolo perfetto ripetuto per un album",
-      "startHere": false,
-      "id": "basement-jaxx-remedy",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/931E6u4QvLjNKBgqFQfqWed46Jg6DFcxK_VpyRnI6hQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzct/MTIwNDYwMzA0Ni5q/cGVn.jpeg"
-    },
-    {
-      "artist": "Larry Heard",
-      "title": "Sceneries Not Songs, Volume One",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Heard in modalità paesaggista: deep house come musica da camera",
-      "startHere": false,
-      "id": "larry-heard-sceneries-not-songs-volume-one",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Z1qc50lREwqLmshgZvr7RMXP5cS5i1iRWkEjilwRLFo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYz/MzI0LTE2MDA5OTM4/ODUtNjk1OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Mr. Fingers",
-      "title": "Cerebral Hemispheres",
-      "year": 2018,
-      "country": "us",
-      "blurb": "Il ritorno del maestro: eleganza intatta trent'anni dopo",
-      "startHere": false,
-      "id": "mr-fingers-cerebral-hemispheres",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/jnGvGbsXzNej2MqEnvsO9_QK25pqdsjAxoKIG7LZSWU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODcz/MjEzLTE1MjQxNTE2/ODctMTM1OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Moodymann",
-      "title": "Forevernevermore",
-      "year": 2000,
-      "country": "us",
-      "blurb": "KDJ approfondisce la formula: gospel, jazz e polvere di vinile",
-      "startHere": false,
-      "id": "moodymann-forevernevermore",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/cj1gmb5-vdegg4H1ME-c9vURocm_oD9yG4KuIebXFag/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTUt/MDAyLmpwZw.jpeg"
-    },
-    {
-      "artist": "Inner City",
-      "title": "Paradise",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Kevin Saunderson in versione pop: Good Life e Big Fun, techno-house radiosa",
-      "startHere": false,
-      "id": "inner-city-paradise",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/BLf9Sl_AO1rL43MTghOFF2T7WjRzAncnSllGvNu10_A/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM2/LTE0NjEwMDc2MDMt/Mzk5Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Ten City",
-      "title": "Foundation",
-      "year": 1989,
-      "country": "us",
-      "blurb": "La house canta col falsetto Philly: il primo album house su major",
-      "startHere": false,
-      "id": "ten-city-foundation",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/xayF5NScoC0hieZfMTA7WdLGPeIIL2onoBW9QtZpFqg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTM2/NS0xNjA1NTE1MDc3/LTI0MDAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Deee-Lite",
-      "title": "World Clique",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Groove Is in the Heart: la house diventa pop psichedelico newyorkese",
-      "startHere": false,
-      "id": "deee-lite-world-clique",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/8TMRvMY5svRvl0_Lh9UekrLGMIdIIe1j_9sSve_z2vU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTY1/NjEtMTI4NDQ1Mzcw/MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Virgo",
-      "title": "Virgo",
-      "year": 1989,
-      "country": "us",
-      "blurb": "Chicago deep house rarefatta: culto assoluto dei collezionisti",
-      "startHere": false,
-      "id": "virgo-virgo",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/TNdtUp6BiIPq_VGpe6CvzGYgbciya3_CKPa64e49nr8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNDIw/LTE0NTg2MDQ4NDQt/NTg0Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Frankie Knuckles",
-      "title": "Beyond the Mix",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Il Padrino in studio: The Whistle Song e l'eleganza del Warehouse",
-      "startHere": false,
-      "id": "frankie-knuckles-beyond-the-mix",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/YjjAJaVjMj-ZY2d43QV5k__Ljv8Qte8buJCymEx3xrE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDQ3/NS0xNDc1MTY1MDYz/LTE0NDEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Omar-S",
-      "title": "Just Ask the Lonely",
-      "year": 2005,
-      "country": "us",
-      "blurb": "Detroit senza compromessi: grezzo, diretto, autoprodotto",
-      "startHere": false,
-      "id": "omar-s-just-ask-the-lonely",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/kY2vvGzHE73HAEfBya8xOp_HerzD9fMvbyiC_M--d2U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzEw/NC0xMjA3NzE0MTY2/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kerri Chandler",
-      "title": "Spaces and Places",
-      "year": 2022,
-      "country": "us",
-      "blurb": "Il re del deep garage registra nei club che ama: mestiere purissimo",
-      "startHere": false,
-      "id": "kerri-chandler-spaces-and-places",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/WaNs6b207koEZxbIijBRThsunaKq1OW7SV-g7YrP-Ak/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTA3/NzEyLTE2NjgwMDQx/MzEtOTc3MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Caribou",
-      "title": "Swim",
-      "year": 2010,
-      "country": "ca",
-      "blurb": "House liquida in formato canzone: il crossover indie meglio riuscito",
-      "startHere": false,
-      "id": "caribou-swim",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/MwGnRE1mCQHKR7GRYRo-AC3PkFtVCx9GrNkHoRWdbYs/rs:fit/g:sm/q:90/h:560/w:570/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzUy/NDUtMTM2OTIzNjc4/MS04MTgxLmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Moodymann",
+   "title": "Silentintroduction",
+   "year": 1997,
+   "country": "us",
+   "blurb": "Detroit house come blues: campioni sporchi, groove e orgoglio nero",
+   "startHere": true,
+   "id": "moodymann-silentintroduction",
+   "artworkUrl": "https://i.discogs.com/06tNSoQfieSC49S0FP0jYihqWTud2_kJKwaIviNsNWw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjUt/MTQwNDExOTA5NC03/OTg4LmpwZWc.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "The House Sound of Chicago",
+   "year": 1986,
+   "country": "us",
+   "blurb": "La compilation che battezza il genere e lo esporta in Europa",
+   "startHere": true,
+   "id": "aavv-the-house-sound-of-chicago"
+  },
+  {
+   "artist": "Disclosure",
+   "title": "Settle",
+   "year": 2013,
+   "country": "gb",
+   "blurb": "La UK house torna in classifica: porta d'ingresso moderna al genere",
+   "startHere": true,
+   "id": "disclosure-settle",
+   "artworkUrl": "https://i.discogs.com/exjkBUGwU0w9bKDlKMQh506T1eCs7ovJigYJ2wGt260/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTg2/NzUtMTY5OTQxNDkz/OS05ODA2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mr. Fingers",
+   "title": "Ammnesia",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Can You Feel It e dintorni: il suono che definisce la deep house",
+   "startHere": false,
+   "id": "mr-fingers-ammnesia",
+   "artworkUrl": "https://i.discogs.com/a5_jpGg_4-iFacbU7Cag-i1HSlXgM2kRiFnt-re7taY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTgt/MTU0MzUzMjAwMC0x/Mjc0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Theo Parrish",
+   "title": "First Floor",
+   "year": 1998,
+   "country": "us",
+   "blurb": "House ruvida e lentissima: il tempo dilatato secondo Sound Signature",
+   "startHere": false,
+   "id": "theo-parrish-first-floor",
+   "artworkUrl": "https://i.discogs.com/iJ9E7oHUWfyuxY4cFizZpTIxFVpALuxldwmMkCuUHC4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTEt/MTY3MTI3NjY0MC00/OTI0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "DJ Sprinkles",
+   "title": "Midtown 120 Blues",
+   "year": 2008,
+   "country": "us",
+   "blurb": "La deep house come memoria e critica: il capolavoro di Terre Thaemlitz",
+   "startHere": false,
+   "id": "dj-sprinkles-midtown-120-blues",
+   "artworkUrl": "https://i.discogs.com/dSSb0A6OmwIFwXOvE7QJrHMORgBEL7ZvOqixsl2LuWA/rs:fit/g:sm/q:90/h:504/w:504/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzUy/MzgtMTIzNTg1OTY4/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Masters at Work",
+   "title": "Nuyorican Soul",
+   "year": 1997,
+   "country": "us",
+   "blurb": "La house incontra salsa e jazz: progetto massimalista riuscito",
+   "startHere": false,
+   "id": "masters-at-work-nuyorican-soul",
+   "artworkUrl": "https://i.discogs.com/Nz28lh3GQhJmD1NKGFt3ZrfYWeM_Sln4pX2EkWlUib8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzc0/LTE1ODU4MTUxNTYt/NTU0My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Herbert",
+   "title": "Around the House",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Microcampioni domestici e voce di Dani Siciliano: house d'autore",
+   "startHere": false,
+   "id": "herbert-around-the-house",
+   "artworkUrl": "https://i.discogs.com/XyY5hvuSJKwDK-gM-DB2R9ON0DAIBVxJAgUPO73Q2d8/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2ODgx/LTEyODMwODI0ODQu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Basement Jaxx",
+   "title": "Remedy",
+   "year": 1999,
+   "country": "gb",
+   "blurb": "House massimalista e carnevalesca: il singolo perfetto ripetuto per un album",
+   "startHere": false,
+   "id": "basement-jaxx-remedy",
+   "artworkUrl": "https://i.discogs.com/931E6u4QvLjNKBgqFQfqWed46Jg6DFcxK_VpyRnI6hQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzct/MTIwNDYwMzA0Ni5q/cGVn.jpeg"
+  },
+  {
+   "artist": "Larry Heard",
+   "title": "Sceneries Not Songs, Volume One",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Heard in modalità paesaggista: deep house come musica da camera",
+   "startHere": false,
+   "id": "larry-heard-sceneries-not-songs-volume-one",
+   "artworkUrl": "https://i.discogs.com/Z1qc50lREwqLmshgZvr7RMXP5cS5i1iRWkEjilwRLFo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYz/MzI0LTE2MDA5OTM4/ODUtNjk1OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Mr. Fingers",
+   "title": "Cerebral Hemispheres",
+   "year": 2018,
+   "country": "us",
+   "blurb": "Il ritorno del maestro: eleganza intatta trent'anni dopo",
+   "startHere": false,
+   "id": "mr-fingers-cerebral-hemispheres",
+   "artworkUrl": "https://i.discogs.com/jnGvGbsXzNej2MqEnvsO9_QK25pqdsjAxoKIG7LZSWU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODcz/MjEzLTE1MjQxNTE2/ODctMTM1OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Moodymann",
+   "title": "Forevernevermore",
+   "year": 2000,
+   "country": "us",
+   "blurb": "KDJ approfondisce la formula: gospel, jazz e polvere di vinile",
+   "startHere": false,
+   "id": "moodymann-forevernevermore",
+   "artworkUrl": "https://i.discogs.com/cj1gmb5-vdegg4H1ME-c9vURocm_oD9yG4KuIebXFag/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTUt/MDAyLmpwZw.jpeg"
+  },
+  {
+   "artist": "Inner City",
+   "title": "Paradise",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Kevin Saunderson in versione pop: Good Life e Big Fun, techno-house radiosa",
+   "startHere": false,
+   "id": "inner-city-paradise",
+   "artworkUrl": "https://i.discogs.com/BLf9Sl_AO1rL43MTghOFF2T7WjRzAncnSllGvNu10_A/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM2/LTE0NjEwMDc2MDMt/Mzk5Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ten City",
+   "title": "Foundation",
+   "year": 1989,
+   "country": "us",
+   "blurb": "La house canta col falsetto Philly: il primo album house su major",
+   "startHere": false,
+   "id": "ten-city-foundation",
+   "artworkUrl": "https://i.discogs.com/xayF5NScoC0hieZfMTA7WdLGPeIIL2onoBW9QtZpFqg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTM2/NS0xNjA1NTE1MDc3/LTI0MDAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Deee-Lite",
+   "title": "World Clique",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Groove Is in the Heart: la house diventa pop psichedelico newyorkese",
+   "startHere": false,
+   "id": "deee-lite-world-clique",
+   "artworkUrl": "https://i.discogs.com/8TMRvMY5svRvl0_Lh9UekrLGMIdIIe1j_9sSve_z2vU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTY1/NjEtMTI4NDQ1Mzcw/MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Virgo",
+   "title": "Virgo",
+   "year": 1989,
+   "country": "us",
+   "blurb": "Chicago deep house rarefatta: culto assoluto dei collezionisti",
+   "startHere": false,
+   "id": "virgo-virgo",
+   "artworkUrl": "https://i.discogs.com/TNdtUp6BiIPq_VGpe6CvzGYgbciya3_CKPa64e49nr8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNDIw/LTE0NTg2MDQ4NDQt/NTg0Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Frankie Knuckles",
+   "title": "Beyond the Mix",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Il Padrino in studio: The Whistle Song e l'eleganza del Warehouse",
+   "startHere": false,
+   "id": "frankie-knuckles-beyond-the-mix",
+   "artworkUrl": "https://i.discogs.com/YjjAJaVjMj-ZY2d43QV5k__Ljv8Qte8buJCymEx3xrE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDQ3/NS0xNDc1MTY1MDYz/LTE0NDEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Omar-S",
+   "title": "Just Ask the Lonely",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Detroit senza compromessi: grezzo, diretto, autoprodotto",
+   "startHere": false,
+   "id": "omar-s-just-ask-the-lonely",
+   "artworkUrl": "https://i.discogs.com/kY2vvGzHE73HAEfBya8xOp_HerzD9fMvbyiC_M--d2U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzEw/NC0xMjA3NzE0MTY2/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kerri Chandler",
+   "title": "Spaces and Places",
+   "year": 2022,
+   "country": "us",
+   "blurb": "Il re del deep garage registra nei club che ama: mestiere purissimo",
+   "startHere": false,
+   "id": "kerri-chandler-spaces-and-places",
+   "artworkUrl": "https://i.discogs.com/WaNs6b207koEZxbIijBRThsunaKq1OW7SV-g7YrP-Ak/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTA3/NzEyLTE2NjgwMDQx/MzEtOTc3MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Caribou",
+   "title": "Swim",
+   "year": 2010,
+   "country": "ca",
+   "blurb": "House liquida in formato canzone: il crossover indie meglio riuscito",
+   "startHere": false,
+   "id": "caribou-swim",
+   "artworkUrl": "https://i.discogs.com/MwGnRE1mCQHKR7GRYRo-AC3PkFtVCx9GrNkHoRWdbYs/rs:fit/g:sm/q:90/h:560/w:570/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzUy/NDUtMTM2OTIzNjc4/MS04MTgxLmpwZWc.jpeg"
+  }
+ ]
 }

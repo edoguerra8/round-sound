@@ -1,335 +1,243 @@
 {
-  "id": "southern-memphis",
-  "title": "Southern & Memphis",
-  "family": "hiphop",
-  "palette": {
-    "bg": "#e8f8f5",
-    "accent": "#16a085",
-    "fg": "#1a1a1a"
+ "id": "southern-memphis",
+ "title": "Southern & Memphis",
+ "family": "hiphop",
+ "palette": {
+  "bg": "#e8f8f5",
+  "accent": "#16a085",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Southern & Memphis: 23 album essenziali.",
+ "albums": [
+  {
+   "artist": "OutKast",
+   "title": "Aquemini",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Funk, futurismo e radici: il Sud vince la sua scommessa artistica",
+   "startHere": true,
+   "id": "outkast-aquemini",
+   "artworkUrl": "https://i.discogs.com/L6PLT3B9qDOO-qzUDYUR-CrwcJ71YYKkyJ_fLs2FJOY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTMy/NS0xNzM2OTQ3MzAy/LTgzODYuanBlZw.jpeg"
   },
-  "intro": "Southern & Memphis: 23 album essenziali.",
-  "albums": [
-    {
-      "artist": "OutKast",
-      "title": "Aquemini",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Funk, futurismo e radici: il Sud vince la sua scommessa artistica",
-      "startHere": true,
-      "id": "outkast-aquemini",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/L6PLT3B9qDOO-qzUDYUR-CrwcJ71YYKkyJ_fLs2FJOY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTMy/NS0xNzM2OTQ3MzAy/LTgzODYuanBlZw.jpeg"
-    },
-    {
-      "artist": "UGK",
-      "title": "Ridin' Dirty",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Port Arthur, Texas: country rap tunes al massimo grado di autorevolezza",
-      "startHere": true,
-      "id": "ugk-ridin-dirty",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/ERd0i5Yt67SGVXWDjr5lQ4wvS_kfIfOiO_hDZgfd12w/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDE2/NDEtMTQyNzc0ODM0/My02NTMyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Three 6 Mafia",
-      "title": "Mystic Stylez",
-      "year": 1995,
-      "country": "us",
-      "blurb": "Occultismo lo-fi da Memphis: la matrice di trap, drill e phonk",
-      "startHere": true,
-      "id": "three-6-mafia-mystic-stylez",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/1vTqrcqP-_F-MS0BO2y-DK4g-5xwxz_TsMzBKMfS2_0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjY2/NzAtMTY2Mzk5NTQx/Mi05NzM3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "OutKast",
-      "title": "ATLiens",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Atmosfere spaziali e maturità: il duo di Atlanta trova la sua voce",
-      "startHere": true,
-      "id": "outkast-atliens",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/Rxa0x05asatQHQw_EpYWmhr-SzwvR4QDanCgxJyytsQ/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzMx/NS0xNzM3Nzk2NDY4/LTUwODMuanBlZw.jpeg"
-    },
-    {
-      "artist": "OutKast",
-      "title": "Southernplayalisticadillacmuzik",
-      "year": 1994,
-      "country": "us",
-      "blurb": "L'esordio che annuncia al mondo che il Sud ha qualcosa da dire",
-      "startHere": false,
-      "id": "outkast-southernplayalisticadillacmuzik",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/twFfuJ6IOqStMqRn_XA9zP5OBhBaFTJQ3vVYQ7Cbrc8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODM0/ODEtMTY1ODY1NDk2/Mi03MDgzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "OutKast",
-      "title": "Stankonia",
-      "year": 2000,
-      "country": "us",
-      "blurb": "B.O.B e Ms. Jackson: velocità e pop art dal pianeta Stankonia",
-      "startHere": false,
-      "id": "outkast-stankonia",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/_GkMRVfsi2mro_K63aJ-0anZ4oBg4FqMpNk9sS8DV_o/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTE4/MS0xNjU2MzY4NDE3/LTI3MjMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Goodie Mob",
-      "title": "Soul Food",
-      "year": 1995,
-      "country": "us",
-      "blurb": "La Dungeon Family spirituale: qui si pronuncia la parola Dirty South",
-      "startHere": false,
-      "id": "goodie-mob-soul-food",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/P2D4ofWYji_FJItRVPaLNF62RhNLorC1VrEjUFwjAGE/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODMy/NjQ4LTE1OTgyMjUz/MjAtNzcyMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Geto Boys",
-      "title": "We Can't Be Stopped",
-      "year": 1991,
-      "country": "us",
-      "blurb": "Houston paranoica e brutale: Mind Playing Tricks on Me è un capolavoro",
-      "startHere": false,
-      "id": "geto-boys-we-can-t-be-stopped",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/GmrZ8WmYHQPtFVUTbUBGzdBrvyln8cTmrdDvuU1wxCk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjAw/My0xNTM3ODIwNjc2/LTIzNzQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Scarface",
-      "title": "The Diary",
-      "year": 1994,
-      "country": "us",
-      "blurb": "Il più grande narratore del Sud: morte e coscienza a Houston",
-      "startHere": false,
-      "id": "scarface-the-diary",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/iVWHHAdy8oGQbrFfbdsdpZV7da04WIfeqB4T5xem35A/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjI1/MS0xNjgxNzUwMDkw/LTgxNTkuanBlZw.jpeg"
-    },
-    {
-      "artist": "Juvenile",
-      "title": "400 Degreez",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Mannie Fresh e bounce di New Orleans: Cash Money conquista il paese",
-      "startHere": false,
-      "id": "juvenile-400-degreez",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/JDkzsYpzQkqCEY_oCRiT9toSGKg58ROgY6rJ9Ww4PHc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDIy/MTU1LTE1NDY2MzA0/NjYtODkzMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "UGK",
-      "title": "Underground Kingz",
-      "year": 2007,
-      "country": "us",
-      "blurb": "Il doppio testamento con Int'l Players Anthem: consacrazione tardiva",
-      "startHere": false,
-      "id": "ugk-underground-kingz",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/jyFW4rIbcG7hPX_0N2apZa9S9hShH1PyKVINlf7W0eA/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTkx/NjMxLTE1MDc4MDc5/MjUtMjA0Ni5qcGVn.jpeg"
-    },
-    {
-      "artist": "DJ Screw",
-      "title": "3 'n the Mornin' (Part Two)",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Chopped and screwed: Houston rallentata a velocità di codeina",
-      "startHere": false,
-      "id": "dj-screw-3-n-the-mornin-part-two",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/4JXNab648IMYAS8gu5GQhJGzyfktBneVQVa6INVe6fs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNDM5/NjYtMTQ1Nzg4NDk1/Ni03NzU5LnBuZw.jpeg"
-    },
-    {
-      "artist": "8Ball & MJG",
-      "title": "Comin' Out Hard",
-      "year": 1993,
-      "country": "us",
-      "blurb": "Memphis pimp rap fondativo: eleganza sudista prima del boom",
-      "startHere": false,
-      "id": "8ball-mjg-comin-out-hard",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/ZognXVwfQfsCBWy5IjZ353uIRNa1jTrYQhOyrAWlhNU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjI3/ODM1LTE3NDAzMzAz/OTMtMjc5NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Tommy Wright III",
-      "title": "On the Run",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Lo-fi di Memphis fatto in casa: culto che ha nutrito drill e phonk",
-      "startHere": false,
-      "id": "tommy-wright-iii-on-the-run",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/lFkWjXt5qupdh6sxYwm0k4jz0RuSIBqsDHX2-Tmt-YI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNjUw/OS0xNjczMDcwNDU4/LTk0ODIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Project Pat",
-      "title": "Mista Don't Play: Everythangs Workin",
-      "year": 2001,
-      "country": "us",
-      "blurb": "Il flow più imitato di Memphis su beat Hypnotize Minds",
-      "startHere": false,
-      "id": "project-pat-mista-don-t-play-everythangs-workin",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/yh1x9PH_dvRcSpZM8Qg8rzyJxhJxosbKOiVs4m40_5E/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODU3/MjAtMTY2NDY5MTMw/My04NjE2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Three 6 Mafia",
-      "title": "When the Smoke Clears: Sixty 6, Sixty 1",
-      "year": 2000,
-      "country": "us",
-      "blurb": "La Triple 6 al picco commerciale senza perdere il marcio",
-      "startHere": false,
-      "id": "three-6-mafia-when-the-smoke-clears-sixty-6-sixty-1",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/ajIDzZk7B3U5VPXe3-orC4KPG48CLbmTo47qUaou9a0/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjc2/NTA1LTE2NzYxMzQ2/MDMtNjAwNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Lil Wayne",
-      "title": "Tha Carter II",
-      "year": 2005,
-      "country": "us",
-      "blurb": "Wayne diventa il miglior rapper vivente: penna in stato di grazia",
-      "startHere": false,
-      "id": "lil-wayne-tha-carter-ii",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/TqH__eq5PEBbRob1h2OZ3Vkl3G44J0VFue6PDvcDg9s/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njg2/NzQtMTc0MzgwNjM1/NC0zMjgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Master P",
-      "title": "Ghetto D",
-      "year": 1997,
-      "country": "us",
-      "blurb": "No Limit al culmine: l'impero indipendente di New Orleans",
-      "startHere": false,
-      "id": "master-p-ghetto-d",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/D3O9WkHUatxnGgrS2d5W-kteuaS8nEiOLNNsETmthHE/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODcw/MDQtMTYyOTQ2Mjk4/OS0xMjM4LnBuZw.jpeg"
-    },
-    {
-      "artist": "Hot Boys",
-      "title": "Guerrilla Warfare",
-      "year": 1999,
-      "country": "us",
-      "blurb": "Wayne, Juvenile, B.G. e Turk: la squadra Cash Money al completo",
-      "startHere": false,
-      "id": "hot-boys-guerrilla-warfare",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/sAgePacJfB9xxeYduLLidfRqizYXSUSeYVRQB5CFaQU/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTI5/NjktMTYzNjAyMjMy/NC01MTQzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "B.G.",
-      "title": "Chopper City in the Ghetto",
-      "year": 1999,
-      "country": "us",
-      "blurb": "Bling bling nasce qui: cronaca fredda dai quartieri di New Orleans",
-      "startHere": false,
-      "id": "b-g-chopper-city-in-the-ghetto",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/6W6taKpt6Iocehc1TUOCKCBNtC8Jw49FJoM-bli2StI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mzcz/Mi0xNDgxNTg3Nzg3/LTE3NjUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Devin the Dude",
-      "title": "Just Tryin' ta Live",
-      "year": 2002,
-      "country": "us",
-      "blurb": "L'outsider di Houston: umorismo, erba e soul da divano",
-      "startHere": false,
-      "id": "devin-the-dude-just-tryin-ta-live",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/VlZiAJyksJHSCJ1qzW9NMhBXnMG4M3L3AZhZorKyl2Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjA5/Ny0xNjAwMDk5NzIx/LTU2ODYuanBlZw.jpeg"
-    },
-    {
-      "artist": "Big K.R.I.T.",
-      "title": "K.R.I.T. Wuz Here",
-      "year": 2010,
-      "country": "us",
-      "blurb": "Il Mississippi eredita UGK e OutKast: revival sudista autoprodotto",
-      "startHere": false,
-      "id": "big-k-r-i-t-k-r-i-t-wuz-here",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/4LQ9VUbkTN2f-NvZbHSVQsKTVB0KTbaTehkZci_5274/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDk3/MzQ4LTE2MTMxNjc2/OTMtNjQ0OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Lil Jon & The East Side Boyz",
-      "title": "Kings of Crunk",
-      "year": 2002,
-      "country": "us",
-      "blurb": "Il crunk come rito collettivo: Atlanta urla e il club obbedisce",
-      "startHere": false,
-      "id": "lil-jon-the-east-side-boyz-kings-of-crunk",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/dYNg78Uu4he_gMF6CqVZT-bI_1F6zFVwTnAVNd0kqlo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mjky/MDktMTMzODAzNDA3/NS04NTI2LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "UGK",
+   "title": "Ridin' Dirty",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Port Arthur, Texas: country rap tunes al massimo grado di autorevolezza",
+   "startHere": true,
+   "id": "ugk-ridin-dirty",
+   "artworkUrl": "https://i.discogs.com/ERd0i5Yt67SGVXWDjr5lQ4wvS_kfIfOiO_hDZgfd12w/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDE2/NDEtMTQyNzc0ODM0/My02NTMyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Three 6 Mafia",
+   "title": "Mystic Stylez",
+   "year": 1995,
+   "country": "us",
+   "blurb": "Occultismo lo-fi da Memphis: la matrice di trap, drill e phonk",
+   "startHere": true,
+   "id": "three-6-mafia-mystic-stylez",
+   "artworkUrl": "https://i.discogs.com/1vTqrcqP-_F-MS0BO2y-DK4g-5xwxz_TsMzBKMfS2_0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjY2/NzAtMTY2Mzk5NTQx/Mi05NzM3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "OutKast",
+   "title": "ATLiens",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Atmosfere spaziali e maturità: il duo di Atlanta trova la sua voce",
+   "startHere": true,
+   "id": "outkast-atliens",
+   "artworkUrl": "https://i.discogs.com/Rxa0x05asatQHQw_EpYWmhr-SzwvR4QDanCgxJyytsQ/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzMx/NS0xNzM3Nzk2NDY4/LTUwODMuanBlZw.jpeg"
+  },
+  {
+   "artist": "OutKast",
+   "title": "Southernplayalisticadillacmuzik",
+   "year": 1994,
+   "country": "us",
+   "blurb": "L'esordio che annuncia al mondo che il Sud ha qualcosa da dire",
+   "startHere": false,
+   "id": "outkast-southernplayalisticadillacmuzik",
+   "artworkUrl": "https://i.discogs.com/twFfuJ6IOqStMqRn_XA9zP5OBhBaFTJQ3vVYQ7Cbrc8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODM0/ODEtMTY1ODY1NDk2/Mi03MDgzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "OutKast",
+   "title": "Stankonia",
+   "year": 2000,
+   "country": "us",
+   "blurb": "B.O.B e Ms. Jackson: velocità e pop art dal pianeta Stankonia",
+   "startHere": false,
+   "id": "outkast-stankonia",
+   "artworkUrl": "https://i.discogs.com/_GkMRVfsi2mro_K63aJ-0anZ4oBg4FqMpNk9sS8DV_o/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTE4/MS0xNjU2MzY4NDE3/LTI3MjMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Goodie Mob",
+   "title": "Soul Food",
+   "year": 1995,
+   "country": "us",
+   "blurb": "La Dungeon Family spirituale: qui si pronuncia la parola Dirty South",
+   "startHere": false,
+   "id": "goodie-mob-soul-food",
+   "artworkUrl": "https://i.discogs.com/P2D4ofWYji_FJItRVPaLNF62RhNLorC1VrEjUFwjAGE/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODMy/NjQ4LTE1OTgyMjUz/MjAtNzcyMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Geto Boys",
+   "title": "We Can't Be Stopped",
+   "year": 1991,
+   "country": "us",
+   "blurb": "Houston paranoica e brutale: Mind Playing Tricks on Me è un capolavoro",
+   "startHere": false,
+   "id": "geto-boys-we-can-t-be-stopped",
+   "artworkUrl": "https://i.discogs.com/GmrZ8WmYHQPtFVUTbUBGzdBrvyln8cTmrdDvuU1wxCk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjAw/My0xNTM3ODIwNjc2/LTIzNzQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Scarface",
+   "title": "The Diary",
+   "year": 1994,
+   "country": "us",
+   "blurb": "Il più grande narratore del Sud: morte e coscienza a Houston",
+   "startHere": false,
+   "id": "scarface-the-diary",
+   "artworkUrl": "https://i.discogs.com/iVWHHAdy8oGQbrFfbdsdpZV7da04WIfeqB4T5xem35A/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjI1/MS0xNjgxNzUwMDkw/LTgxNTkuanBlZw.jpeg"
+  },
+  {
+   "artist": "Juvenile",
+   "title": "400 Degreez",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Mannie Fresh e bounce di New Orleans: Cash Money conquista il paese",
+   "startHere": false,
+   "id": "juvenile-400-degreez",
+   "artworkUrl": "https://i.discogs.com/JDkzsYpzQkqCEY_oCRiT9toSGKg58ROgY6rJ9Ww4PHc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDIy/MTU1LTE1NDY2MzA0/NjYtODkzMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "UGK",
+   "title": "Underground Kingz",
+   "year": 2007,
+   "country": "us",
+   "blurb": "Il doppio testamento con Int'l Players Anthem: consacrazione tardiva",
+   "startHere": false,
+   "id": "ugk-underground-kingz",
+   "artworkUrl": "https://i.discogs.com/jyFW4rIbcG7hPX_0N2apZa9S9hShH1PyKVINlf7W0eA/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTkx/NjMxLTE1MDc4MDc5/MjUtMjA0Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "DJ Screw",
+   "title": "3 'n the Mornin' (Part Two)",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Chopped and screwed: Houston rallentata a velocità di codeina",
+   "startHere": false,
+   "id": "dj-screw-3-n-the-mornin-part-two",
+   "artworkUrl": "https://i.discogs.com/4JXNab648IMYAS8gu5GQhJGzyfktBneVQVa6INVe6fs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNDM5/NjYtMTQ1Nzg4NDk1/Ni03NzU5LnBuZw.jpeg"
+  },
+  {
+   "artist": "8Ball & MJG",
+   "title": "Comin' Out Hard",
+   "year": 1993,
+   "country": "us",
+   "blurb": "Memphis pimp rap fondativo: eleganza sudista prima del boom",
+   "startHere": false,
+   "id": "8ball-mjg-comin-out-hard",
+   "artworkUrl": "https://i.discogs.com/ZognXVwfQfsCBWy5IjZ353uIRNa1jTrYQhOyrAWlhNU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjI3/ODM1LTE3NDAzMzAz/OTMtMjc5NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tommy Wright III",
+   "title": "On the Run",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Lo-fi di Memphis fatto in casa: culto che ha nutrito drill e phonk",
+   "startHere": false,
+   "id": "tommy-wright-iii-on-the-run",
+   "artworkUrl": "https://i.discogs.com/lFkWjXt5qupdh6sxYwm0k4jz0RuSIBqsDHX2-Tmt-YI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNjUw/OS0xNjczMDcwNDU4/LTk0ODIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Project Pat",
+   "title": "Mista Don't Play: Everythangs Workin",
+   "year": 2001,
+   "country": "us",
+   "blurb": "Il flow più imitato di Memphis su beat Hypnotize Minds",
+   "startHere": false,
+   "id": "project-pat-mista-don-t-play-everythangs-workin",
+   "artworkUrl": "https://i.discogs.com/yh1x9PH_dvRcSpZM8Qg8rzyJxhJxosbKOiVs4m40_5E/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODU3/MjAtMTY2NDY5MTMw/My04NjE2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Three 6 Mafia",
+   "title": "When the Smoke Clears: Sixty 6, Sixty 1",
+   "year": 2000,
+   "country": "us",
+   "blurb": "La Triple 6 al picco commerciale senza perdere il marcio",
+   "startHere": false,
+   "id": "three-6-mafia-when-the-smoke-clears-sixty-6-sixty-1",
+   "artworkUrl": "https://i.discogs.com/ajIDzZk7B3U5VPXe3-orC4KPG48CLbmTo47qUaou9a0/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjc2/NTA1LTE2NzYxMzQ2/MDMtNjAwNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Lil Wayne",
+   "title": "Tha Carter II",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Wayne diventa il miglior rapper vivente: penna in stato di grazia",
+   "startHere": false,
+   "id": "lil-wayne-tha-carter-ii",
+   "artworkUrl": "https://i.discogs.com/TqH__eq5PEBbRob1h2OZ3Vkl3G44J0VFue6PDvcDg9s/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njg2/NzQtMTc0MzgwNjM1/NC0zMjgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Master P",
+   "title": "Ghetto D",
+   "year": 1997,
+   "country": "us",
+   "blurb": "No Limit al culmine: l'impero indipendente di New Orleans",
+   "startHere": false,
+   "id": "master-p-ghetto-d",
+   "artworkUrl": "https://i.discogs.com/D3O9WkHUatxnGgrS2d5W-kteuaS8nEiOLNNsETmthHE/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODcw/MDQtMTYyOTQ2Mjk4/OS0xMjM4LnBuZw.jpeg"
+  },
+  {
+   "artist": "Hot Boys",
+   "title": "Guerrilla Warfare",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Wayne, Juvenile, B.G. e Turk: la squadra Cash Money al completo",
+   "startHere": false,
+   "id": "hot-boys-guerrilla-warfare",
+   "artworkUrl": "https://i.discogs.com/sAgePacJfB9xxeYduLLidfRqizYXSUSeYVRQB5CFaQU/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTI5/NjktMTYzNjAyMjMy/NC01MTQzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "B.G.",
+   "title": "Chopper City in the Ghetto",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Bling bling nasce qui: cronaca fredda dai quartieri di New Orleans",
+   "startHere": false,
+   "id": "b-g-chopper-city-in-the-ghetto",
+   "artworkUrl": "https://i.discogs.com/6W6taKpt6Iocehc1TUOCKCBNtC8Jw49FJoM-bli2StI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mzcz/Mi0xNDgxNTg3Nzg3/LTE3NjUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Devin the Dude",
+   "title": "Just Tryin' ta Live",
+   "year": 2002,
+   "country": "us",
+   "blurb": "L'outsider di Houston: umorismo, erba e soul da divano",
+   "startHere": false,
+   "id": "devin-the-dude-just-tryin-ta-live",
+   "artworkUrl": "https://i.discogs.com/VlZiAJyksJHSCJ1qzW9NMhBXnMG4M3L3AZhZorKyl2Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjA5/Ny0xNjAwMDk5NzIx/LTU2ODYuanBlZw.jpeg"
+  },
+  {
+   "artist": "Big K.R.I.T.",
+   "title": "K.R.I.T. Wuz Here",
+   "year": 2010,
+   "country": "us",
+   "blurb": "Il Mississippi eredita UGK e OutKast: revival sudista autoprodotto",
+   "startHere": false,
+   "id": "big-k-r-i-t-k-r-i-t-wuz-here",
+   "artworkUrl": "https://i.discogs.com/4LQ9VUbkTN2f-NvZbHSVQsKTVB0KTbaTehkZci_5274/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDk3/MzQ4LTE2MTMxNjc2/OTMtNjQ0OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Lil Jon & The East Side Boyz",
+   "title": "Kings of Crunk",
+   "year": 2002,
+   "country": "us",
+   "blurb": "Il crunk come rito collettivo: Atlanta urla e il club obbedisce",
+   "startHere": false,
+   "id": "lil-jon-the-east-side-boyz-kings-of-crunk",
+   "artworkUrl": "https://i.discogs.com/dYNg78Uu4he_gMF6CqVZT-bI_1F6zFVwTnAVNd0kqlo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mjky/MDktMTMzODAzNDA3/NS04NTI2LmpwZWc.jpeg"
+  }
+ ]
 }

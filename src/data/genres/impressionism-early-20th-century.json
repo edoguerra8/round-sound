@@ -1,0 +1,207 @@
+{
+ "id": "impressionism-early-20th-century",
+ "title": "Impressionism & Early 20th Century",
+ "family": "classical",
+ "palette": {
+  "bg": "#f4ecf7",
+  "accent": "#8e44ad",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Impressionismo & primo '900: 21 album essenziali.",
+ "albums": [
+  {
+   "artist": "Claude Debussy",
+   "title": "Préludes Libro I (Arturo Benedetti Michelangeli)",
+   "year": 1978,
+   "country": "it",
+   "blurb": "Controllo del suono ai limiti del possibile: Debussy come assoluto.",
+   "startHere": true,
+   "id": "claude-debussy-preludes-libro-i-arturo-benedetti-michelangeli"
+  },
+  {
+   "artist": "Richard Strauss",
+   "title": "Quattro ultimi Lieder (Schwarzkopf, Szell)",
+   "year": 1965,
+   "country": "de",
+   "blurb": "Il congedo dal romanticismo: Schwarzkopf definitiva.",
+   "startHere": true,
+   "id": "richard-strauss-quattro-ultimi-lieder-schwarzkopf-szell"
+  },
+  {
+   "artist": "Edward Elgar",
+   "title": "Concerto per violoncello (Jacqueline du Pré, Barbirolli)",
+   "year": 1965,
+   "country": "xx",
+   "blurb": "Una ventiduenne che brucia la partitura: mito assoluto del disco.",
+   "startHere": true,
+   "id": "edward-elgar-concerto-per-violoncello-jacqueline-du-pre-barbirolli"
+  },
+  {
+   "artist": "Claude Debussy",
+   "title": "La Mer e Notturni (Karajan, Berliner Philharmoniker)",
+   "year": 1964,
+   "country": "xx",
+   "blurb": "Il mare sinfonico in versione lussuosa e precisa: classico DG.",
+   "startHere": true,
+   "id": "claude-debussy-la-mer-e-notturni-karajan-berliner-philharmoniker"
+  },
+  {
+   "artist": "Erik Satie",
+   "title": "Gymnopédies e Gnossiennes (Aldo Ciccolini)",
+   "year": 1966,
+   "country": "it",
+   "blurb": "Ciccolini riportò Satie al mondo: ironia e malinconia dosate.",
+   "startHere": true,
+   "id": "erik-satie-gymnopedies-e-gnossiennes-aldo-ciccolini",
+   "artworkUrl": "https://i.discogs.com/PfiWs6owV4QmXvKIjLBZSsyZMEesH5il5EPue7gHiLw/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NDYx/MDItMTQzMDIyMzg4/OS01ODA2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Maurice Ravel",
+   "title": "Daphnis et Chloé (Pierre Monteux, LSO)",
+   "year": 1959,
+   "country": "fr",
+   "blurb": "Monteux diresse la prima nel 1912: qui la memoria diventa disco.",
+   "startHere": false,
+   "id": "maurice-ravel-daphnis-et-chloe-pierre-monteux-lso"
+  },
+  {
+   "artist": "Maurice Ravel",
+   "title": "Concerto in sol (Michelangeli, Gracis)",
+   "year": 1957,
+   "country": "it",
+   "blurb": "Con il Rachmaninov n.4: uno dei dischi di concerto più perfetti mai incisi.",
+   "startHere": false,
+   "id": "maurice-ravel-concerto-in-sol-michelangeli-gracis",
+   "artworkUrl": "https://i.discogs.com/N1zUgxiQl618Lmdj60Mabyw40jknNYp-3DPsg8CnYB8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDE2/NjcwLTE1NTQzMTky/NTktNDk3My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Maurice Ravel",
+   "title": "Quartetti di Debussy e Ravel (Quartetto Italiano)",
+   "year": 1965,
+   "country": "it",
+   "blurb": "I due quartetti gemelli nella lettura più amata di sempre.",
+   "startHere": false,
+   "id": "maurice-ravel-quartetti-di-debussy-e-ravel-quartetto-italiano"
+  },
+  {
+   "artist": "Maurice Ravel",
+   "title": "Gaspard de la nuit (Ivo Pogorelich)",
+   "year": 1983,
+   "country": "xx",
+   "blurb": "Scarbo come incubo virtuosistico: Pogorelich al suo apice.",
+   "startHere": false,
+   "id": "maurice-ravel-gaspard-de-la-nuit-ivo-pogorelich",
+   "artworkUrl": "https://i.discogs.com/QtWQpoRv-np49ItK1bdK9e2EpqzRQDC7mfeHMQae2e8/rs:fit/g:sm/q:90/h:591/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDY0/OTAtMTM5ODk1MDA3/MS03MTgwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Jean Sibelius",
+   "title": "Sinfonie n.5 e 7 (Karajan, Berliner Philharmoniker)",
+   "year": 1965,
+   "country": "xx",
+   "blurb": "Il Sibelius di Karajan: geologia sonora, crescendo inesorabili.",
+   "startHere": false,
+   "id": "jean-sibelius-sinfonie-n-5-e-7-karajan-berliner-philharmoniker"
+  },
+  {
+   "artist": "Ralph Vaughan Williams",
+   "title": "Tallis Fantasia e The Lark Ascending (Barbirolli)",
+   "year": 1963,
+   "country": "xx",
+   "blurb": "Il pastoralismo inglese al vertice: archi come paesaggio.",
+   "startHere": false,
+   "id": "ralph-vaughan-williams-tallis-fantasia-e-the-lark-ascending-barbirolli"
+  },
+  {
+   "artist": "Gustav Holst",
+   "title": "The Planets (Adrian Boult, LPO)",
+   "year": 1978,
+   "country": "xx",
+   "blurb": "Boult, che ne diresse la prima: autorità e splendore.",
+   "startHere": false,
+   "id": "gustav-holst-the-planets-adrian-boult-lpo"
+  },
+  {
+   "artist": "Sergej Rachmaninov",
+   "title": "Concerto per pianoforte n.2 (Richter, Wisłocki)",
+   "year": 1959,
+   "country": "ru",
+   "blurb": "Il Rach 2 di riferimento: tempo dilatato, tensione insostenibile.",
+   "startHere": false,
+   "id": "sergej-rachmaninov-concerto-per-pianoforte-n-2-richter-wislocki"
+  },
+  {
+   "artist": "Sergej Rachmaninov",
+   "title": "Concerto per pianoforte n.3 (Argerich, Chailly, live)",
+   "year": 1982,
+   "country": "ar",
+   "blurb": "Il live berlinese: il Rach 3 più elettrizzante su disco.",
+   "startHere": false,
+   "id": "sergej-rachmaninov-concerto-per-pianoforte-n-3-argerich-chailly-live"
+  },
+  {
+   "artist": "George Gershwin",
+   "title": "Rhapsody in Blue (Bernstein, Columbia SO)",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Bernstein al piano e sul podio: il crossover originale.",
+   "startHere": false,
+   "id": "george-gershwin-rhapsody-in-blue-bernstein-columbia-so"
+  },
+  {
+   "artist": "Jean Sibelius",
+   "title": "Concerto per violino (Jascha Heifetz, Hendl)",
+   "year": 1959,
+   "country": "us",
+   "blurb": "Ghiaccio e fuoco: la stereofonia RCA al servizio della leggenda.",
+   "startHere": false,
+   "id": "jean-sibelius-concerto-per-violino-jascha-heifetz-hendl"
+  },
+  {
+   "artist": "Richard Strauss",
+   "title": "Also sprach Zarathustra (Karajan, Berliner Philharmoniker)",
+   "year": 1973,
+   "country": "xx",
+   "blurb": "Oltre Kubrick: opulenza orchestrale allo stato puro.",
+   "startHere": false,
+   "id": "richard-strauss-also-sprach-zarathustra-karajan-berliner-philharmoniker",
+   "artworkUrl": "https://i.discogs.com/mlPcx61jvejacxRlvmJPX3REIMsaw15K6eLIm6NNLwk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjYz/MTAtMTM3NTgwOTE2/OS0zNjQxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Leoš Janáček",
+   "title": "Sinfonietta e Taras Bulba (Mackerras, Wiener Phil)",
+   "year": 1980,
+   "country": "au",
+   "blurb": "Mackerras, massimo janáčkiano: ottoni come fanfara di libertà.",
+   "startHere": false,
+   "id": "leos-janacek-sinfonietta-e-taras-bulba-mackerras-wiener-phil"
+  },
+  {
+   "artist": "Carl Nielsen",
+   "title": "Sinfonia n.5 (Leonard Bernstein, New York Phil)",
+   "year": 1962,
+   "country": "us",
+   "blurb": "Bernstein lanciò Nielsen in Occidente: guerra e affermazione vitale.",
+   "startHere": false,
+   "id": "carl-nielsen-sinfonia-n-5-leonard-bernstein-new-york-phil"
+  },
+  {
+   "artist": "Ottorino Respighi",
+   "title": "Pini e Fontane di Roma (Toscanini, NBC)",
+   "year": 1953,
+   "country": "it",
+   "blurb": "Toscanini nel repertorio scritto per lui: documento e spettacolo.",
+   "startHere": false,
+   "id": "ottorino-respighi-pini-e-fontane-di-roma-toscanini-nbc",
+   "artworkUrl": "https://i.discogs.com/3i9HWVt13oY3u8xnKJSXkcQgtsU61RGz7M6MAzVLAvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzMz/NTYtMTY0Mjg2MDY4/Ni01NjYwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Manuel de Falla",
+   "title": "Il cappello a tre punte (Ansermet, Suisse Romande)",
+   "year": 1961,
+   "country": "xx",
+   "blurb": "Ritmo spagnolo e nitidezza Decca: un classico dell'alta fedeltà.",
+   "startHere": false,
+   "id": "manuel-de-falla-il-cappello-a-tre-punte-ansermet-suisse-romande"
+  }
+ ]
+}

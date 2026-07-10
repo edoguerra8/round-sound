@@ -1,318 +1,230 @@
 {
-  "id": "global-club-bass",
-  "title": "Global Club & Bass",
-  "family": "electronic",
-  "palette": {
-    "bg": "#eafaf1",
-    "accent": "#27ae60",
-    "fg": "#1a1a1a"
+ "id": "global-club-bass",
+ "title": "Global Club & Bass",
+ "family": "electronic",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Global Club & Bass: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "M.I.A.",
+   "title": "Arular",
+   "year": 2005,
+   "country": "gb",
+   "blurb": "Baile funk, grime e dancehall in un solo passaporto: il global bass ha un volto",
+   "startHere": true,
+   "id": "m-i-a-arular",
+   "artworkUrl": "https://i.discogs.com/AIVlbenUf4wFFz1vQn_NbyckApWit4RRAxFsRsnETec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzk3/NTctMTUyMzM3MjE4/NC03NzMwLmpwZWc.jpeg"
   },
-  "intro": "Global Club & Bass: 22 album essenziali.",
-  "albums": [
-    {
-      "artist": "M.I.A.",
-      "title": "Arular",
-      "year": 2005,
-      "country": "gb",
-      "blurb": "Baile funk, grime e dancehall in un solo passaporto: il global bass ha un volto",
-      "startHere": true,
-      "id": "m-i-a-arular",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/AIVlbenUf4wFFz1vQn_NbyckApWit4RRAxFsRsnETec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzk3/NTctMTUyMzM3MjE4/NC03NzMwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "SOPHIE",
-      "title": "Oil of Every Pearl's Un-Insides",
-      "year": 2018,
-      "country": "gb",
-      "blurb": "Plastica, corpo e club decostruito: visione radicale e commovente",
-      "startHere": true,
-      "id": "sophie-oil-of-every-pearl-s-un-insides",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/M7lT0HvCKG1PN9WNUnRxhLIt0h4rkD4E5XTN_BO-fkU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODk2/NTI1LTE1OTUxMzE3/NjItMjk3My5qcGVn.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "Gqom Oh! The Sound of Durban Vol. 1",
-      "year": 2016,
-      "country": "xx",
-      "blurb": "Il gqom rivelato al mondo: minimalismo oscuro da township",
-      "startHere": true,
-      "id": "aavv-gqom-oh-the-sound-of-durban-vol-1",
-      "grid": {
-        "col": 3,
-        "row": 1
-      }
-    },
-    {
-      "artist": "Jam City",
-      "title": "Classical Curves",
-      "year": 2012,
-      "country": "gb",
-      "blurb": "Night Slugs e il club concettuale: superfici lucide, influenza enorme",
-      "startHere": true,
-      "id": "jam-city-classical-curves",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/K8rbBPo8HQJW9sjaADaCIX6cZpeiAtPa8KfalH4f4Ms/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDI2/OTEtMTUyOTQyNjQ1/OS0yMDYyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "M.I.A.",
-      "title": "Kala",
-      "year": 2007,
-      "country": "gb",
-      "blurb": "Registrato in mezzo mondo: Paper Planes e il pop globale ribelle",
-      "startHere": false,
-      "id": "m-i-a-kala",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/EPTtCCH-bbOV3Wn95eflHBfli86EydqXaqJzHpCxzvo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTk1/MTk5LTE2MDg2ODkx/NDYtNjM4MC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Nídia",
-      "title": "Nídia É Má, Nídia É Fudida",
-      "year": 2017,
-      "country": "pt",
-      "blurb": "La scuola Príncipe: batida lisbonese cruda e giovanissima",
-      "startHere": false,
-      "id": "nidia-nidia-e-ma-nidia-e-fudida",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/10Vmg7-6j-IP2Khnj8yyAKfEdpVWUhbYbbMora-zB48/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTMy/OTMyLTE0OTkzNzA1/NTctMjM5My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Buraka Som Sistema",
-      "title": "Black Diamond",
-      "year": 2008,
-      "country": "pt",
-      "blurb": "Kuduro progressivo: Lisbona e Luanda sullo stesso dancefloor",
-      "startHere": false,
-      "id": "buraka-som-sistema-black-diamond",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/2awoZXfCZBoEeoeYeYkJPzo0ovmdNCl7RSigKUY9cx0/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjI5/MTYtMTQ0ODk0MDg4/NS05NTk0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "Shangaan Electro",
-      "year": 2010,
-      "country": "xx",
-      "blurb": "180 BPM dal Limpopo: la compilation Honest Jon's che aprì le orecchie",
-      "startHere": false,
-      "id": "aavv-shangaan-electro",
-      "grid": {
-        "col": 3,
-        "row": 2
-      }
-    },
-    {
-      "artist": "Arca",
-      "title": "Arca",
-      "year": 2017,
-      "country": "xx",
-      "blurb": "Reggaeton decostruito e canto ferito: il club come confessionale",
-      "startHere": false,
-      "id": "arca-arca",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/oS5_P6NyUDe3HhFxLZfv2WxQTyOaNQUaVUKVV-BHAKw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzkw/NDEtMTczNDI0NjE3/MS02MTgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "DJ Lag",
-      "title": "Meeting with the King",
-      "year": 2022,
-      "country": "xx",
-      "blurb": "Il re del gqom su lunga distanza: Durban in versione globale",
-      "startHere": false,
-      "id": "dj-lag-meeting-with-the-king",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/UGlKxCgfqXdhr5yiVTbGa9ExD7pCmuaMkM8zQbdC-II/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDg0/MDMzLTE2Njc4MTk3/NjYtMjUwNy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Kabza De Small",
-      "title": "I Am the King of Amapiano: Sweet & Dust",
-      "year": 2020,
-      "country": "xx",
-      "blurb": "L'amapiano al trono: log drum e pazienza sudafricana",
-      "startHere": false,
-      "id": "kabza-de-small-i-am-the-king-of-amapiano-sweet-dust",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/96/2c/80962ca1-f555-c00b-3a9a-6021ac70c799/196871158084.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/the-konka-mixtape-sweet-dust/1688706864"
-    },
-    {
-      "artist": "AAVV",
-      "title": "Sounds of Sisso",
-      "year": 2017,
-      "country": "xx",
-      "blurb": "Singeli di Dar es Salaam: velocità folle via Nyege Nyege",
-      "startHere": false,
-      "id": "aavv-sounds-of-sisso",
-      "grid": {
-        "col": 2,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Gabber Modus Operandi",
-      "title": "HOXXXYA",
-      "year": 2019,
-      "country": "id",
-      "blurb": "Gabber, dangdut e trance rituale: l'Indonesia riscrive l'hardcore",
-      "startHere": false,
-      "id": "gabber-modus-operandi-hoxxxya",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/VxAFjmAq1Yxbw4N9DBHIu4IJL6WD7IR0u3yIJhN_t2Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQx/OTc3LTE1ODcxMTE2/MzUtNTgyMC5qcGVn.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "Rio Baile Funk: Favela Booty Beats",
-      "year": 2004,
-      "country": "br",
-      "blurb": "Il funk carioca esportato: crudo, veloce, irresistibile",
-      "startHere": false,
-      "id": "aavv-rio-baile-funk-favela-booty-beats",
-      "grid": {
-        "col": 4,
-        "row": 3
-      }
-    },
-    {
-      "artist": "Fatima Al Qadiri",
-      "title": "Asiatisch",
-      "year": 2014,
-      "country": "xx",
-      "blurb": "Sino-grime immaginario: l'orientalismo digitale messo allo specchio",
-      "startHere": false,
-      "id": "fatima-al-qadiri-asiatisch",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/TyxwYIsSaEvixg5VETSINSs0xz1Wq6KQOskkYzwhTuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NTE4/NzgtMTM5ODk4ODIw/MS0zODcwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "DJ Python",
-      "title": "Mas Amable",
-      "year": 2020,
-      "country": "us",
-      "blurb": "Deep reggaeton: dembow ambientale di rara dolcezza",
-      "startHere": false,
-      "id": "dj-python-mas-amable",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/3G00WKPd2bK18pJMCuXDc7ybT0CwmsMFG-GoyF_bDzU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTA3/ODM1LTE1OTE4NzI4/MjUtNzY1Ny5qcGVn.jpeg"
-    },
-    {
-      "artist": "Chancha Vía Circuito",
-      "title": "Río Arriba",
-      "year": 2010,
-      "country": "ar",
-      "blurb": "Cumbia digitale andina: folklore rallentato e mistico",
-      "startHere": false,
-      "id": "chancha-via-circuito-rio-arriba",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/GRYxJMCxnz3TgbRhT2IBY0Yha_Y-dBhyMUnHIFVb0pA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzMz/OTUtMTU4Njk4OTA1/Ni05NTgxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kelela",
-      "title": "Cut 4 Me",
-      "year": 2013,
-      "country": "us",
-      "blurb": "R&B su strumentali Night Slugs e Fade to Mind: club futuro cantato",
-      "startHere": false,
-      "id": "kelela-cut-4-me",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/3Ur2bthN8YwM9FdYxQrtg1akPsSjC9umgLlKNWmUGjQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzU3/MzktMTc1NDE2Nzcx/Ny00MDQ3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Major Lazer",
-      "title": "Guns Don't Kill People... Lazers Do",
-      "year": 2009,
-      "country": "us",
-      "blurb": "Dancehall pop globale: l'esportazione più fortunata di Diplo",
-      "startHere": false,
-      "id": "major-lazer-guns-don-t-kill-people-lazers-do",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/9DYZhrdoX_yvzpWx4Sp53sWMPNrGU3RtRcgYWEcXAQE/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzgy/MDAtMTM0Mzg1MjIz/NS02MDIxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Equiknoxx",
-      "title": "Bird Sound Power",
-      "year": 2016,
-      "country": "xx",
-      "blurb": "Dancehall sperimentale: riddim come arte astratta",
-      "startHere": false,
-      "id": "equiknoxx-bird-sound-power",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/FWGhPuI866l-Oe-P4ewyLLa5TYaXWNR3LjJc0idEheI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MTQ4/MTktMTY3MTg4MjM4/NC04MTM5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Errorsmith",
-      "title": "Superlative Fatigue",
-      "year": 2017,
-      "country": "de",
-      "blurb": "Sintesi elastica su ritmi globali: il club come ingegneria felice",
-      "startHere": false,
-      "id": "errorsmith-superlative-fatigue",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/O2pCLg2MGAtOsVG_ENIb5qdOkYG4kjW5d3af_CdwGvo/rs:fit/g:sm/q:90/h:567/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDE0/MTUyLTE1MTQ1NjU5/ODktNDYyNi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Roska",
-      "title": "Rinse Presents: Roska",
-      "year": 2010,
-      "country": "gb",
-      "blurb": "UK funky al suo momento chiave: il ponte tra house e bass britannica",
-      "startHere": false,
-      "id": "roska-rinse-presents-roska",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/Ho_aIUvF3E1n905C_Itkgo8abEOQOPnc6j2zCWl9XTI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDA1/NTAtMTM5OTU2Mzcx/MS03ODYwLmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "SOPHIE",
+   "title": "Oil of Every Pearl's Un-Insides",
+   "year": 2018,
+   "country": "gb",
+   "blurb": "Plastica, corpo e club decostruito: visione radicale e commovente",
+   "startHere": true,
+   "id": "sophie-oil-of-every-pearl-s-un-insides",
+   "artworkUrl": "https://i.discogs.com/M7lT0HvCKG1PN9WNUnRxhLIt0h4rkD4E5XTN_BO-fkU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODk2/NTI1LTE1OTUxMzE3/NjItMjk3My5qcGVn.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "Gqom Oh! The Sound of Durban Vol. 1",
+   "year": 2016,
+   "country": "xx",
+   "blurb": "Il gqom rivelato al mondo: minimalismo oscuro da township",
+   "startHere": true,
+   "id": "aavv-gqom-oh-the-sound-of-durban-vol-1"
+  },
+  {
+   "artist": "Jam City",
+   "title": "Classical Curves",
+   "year": 2012,
+   "country": "gb",
+   "blurb": "Night Slugs e il club concettuale: superfici lucide, influenza enorme",
+   "startHere": true,
+   "id": "jam-city-classical-curves",
+   "artworkUrl": "https://i.discogs.com/K8rbBPo8HQJW9sjaADaCIX6cZpeiAtPa8KfalH4f4Ms/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDI2/OTEtMTUyOTQyNjQ1/OS0yMDYyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "M.I.A.",
+   "title": "Kala",
+   "year": 2007,
+   "country": "gb",
+   "blurb": "Registrato in mezzo mondo: Paper Planes e il pop globale ribelle",
+   "startHere": false,
+   "id": "m-i-a-kala",
+   "artworkUrl": "https://i.discogs.com/EPTtCCH-bbOV3Wn95eflHBfli86EydqXaqJzHpCxzvo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTk1/MTk5LTE2MDg2ODkx/NDYtNjM4MC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Nídia",
+   "title": "Nídia É Má, Nídia É Fudida",
+   "year": 2017,
+   "country": "pt",
+   "blurb": "La scuola Príncipe: batida lisbonese cruda e giovanissima",
+   "startHere": false,
+   "id": "nidia-nidia-e-ma-nidia-e-fudida",
+   "artworkUrl": "https://i.discogs.com/10Vmg7-6j-IP2Khnj8yyAKfEdpVWUhbYbbMora-zB48/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTMy/OTMyLTE0OTkzNzA1/NTctMjM5My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Buraka Som Sistema",
+   "title": "Black Diamond",
+   "year": 2008,
+   "country": "pt",
+   "blurb": "Kuduro progressivo: Lisbona e Luanda sullo stesso dancefloor",
+   "startHere": false,
+   "id": "buraka-som-sistema-black-diamond",
+   "artworkUrl": "https://i.discogs.com/2awoZXfCZBoEeoeYeYkJPzo0ovmdNCl7RSigKUY9cx0/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjI5/MTYtMTQ0ODk0MDg4/NS05NTk0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "Shangaan Electro",
+   "year": 2010,
+   "country": "xx",
+   "blurb": "180 BPM dal Limpopo: la compilation Honest Jon's che aprì le orecchie",
+   "startHere": false,
+   "id": "aavv-shangaan-electro"
+  },
+  {
+   "artist": "Arca",
+   "title": "Arca",
+   "year": 2017,
+   "country": "xx",
+   "blurb": "Reggaeton decostruito e canto ferito: il club come confessionale",
+   "startHere": false,
+   "id": "arca-arca",
+   "artworkUrl": "https://i.discogs.com/oS5_P6NyUDe3HhFxLZfv2WxQTyOaNQUaVUKVV-BHAKw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzkw/NDEtMTczNDI0NjE3/MS02MTgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "DJ Lag",
+   "title": "Meeting with the King",
+   "year": 2022,
+   "country": "xx",
+   "blurb": "Il re del gqom su lunga distanza: Durban in versione globale",
+   "startHere": false,
+   "id": "dj-lag-meeting-with-the-king",
+   "artworkUrl": "https://i.discogs.com/UGlKxCgfqXdhr5yiVTbGa9ExD7pCmuaMkM8zQbdC-II/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDg0/MDMzLTE2Njc4MTk3/NjYtMjUwNy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Kabza De Small",
+   "title": "I Am the King of Amapiano: Sweet & Dust",
+   "year": 2020,
+   "country": "xx",
+   "blurb": "L'amapiano al trono: log drum e pazienza sudafricana",
+   "startHere": false,
+   "id": "kabza-de-small-i-am-the-king-of-amapiano-sweet-dust",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/96/2c/80962ca1-f555-c00b-3a9a-6021ac70c799/196871158084.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/the-konka-mixtape-sweet-dust/1688706864"
+  },
+  {
+   "artist": "AAVV",
+   "title": "Sounds of Sisso",
+   "year": 2017,
+   "country": "xx",
+   "blurb": "Singeli di Dar es Salaam: velocità folle via Nyege Nyege",
+   "startHere": false,
+   "id": "aavv-sounds-of-sisso"
+  },
+  {
+   "artist": "Gabber Modus Operandi",
+   "title": "HOXXXYA",
+   "year": 2019,
+   "country": "id",
+   "blurb": "Gabber, dangdut e trance rituale: l'Indonesia riscrive l'hardcore",
+   "startHere": false,
+   "id": "gabber-modus-operandi-hoxxxya",
+   "artworkUrl": "https://i.discogs.com/VxAFjmAq1Yxbw4N9DBHIu4IJL6WD7IR0u3yIJhN_t2Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQx/OTc3LTE1ODcxMTE2/MzUtNTgyMC5qcGVn.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "Rio Baile Funk: Favela Booty Beats",
+   "year": 2004,
+   "country": "br",
+   "blurb": "Il funk carioca esportato: crudo, veloce, irresistibile",
+   "startHere": false,
+   "id": "aavv-rio-baile-funk-favela-booty-beats"
+  },
+  {
+   "artist": "Fatima Al Qadiri",
+   "title": "Asiatisch",
+   "year": 2014,
+   "country": "xx",
+   "blurb": "Sino-grime immaginario: l'orientalismo digitale messo allo specchio",
+   "startHere": false,
+   "id": "fatima-al-qadiri-asiatisch",
+   "artworkUrl": "https://i.discogs.com/TyxwYIsSaEvixg5VETSINSs0xz1Wq6KQOskkYzwhTuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NTE4/NzgtMTM5ODk4ODIw/MS0zODcwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "DJ Python",
+   "title": "Mas Amable",
+   "year": 2020,
+   "country": "us",
+   "blurb": "Deep reggaeton: dembow ambientale di rara dolcezza",
+   "startHere": false,
+   "id": "dj-python-mas-amable",
+   "artworkUrl": "https://i.discogs.com/3G00WKPd2bK18pJMCuXDc7ybT0CwmsMFG-GoyF_bDzU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTA3/ODM1LTE1OTE4NzI4/MjUtNzY1Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Chancha Vía Circuito",
+   "title": "Río Arriba",
+   "year": 2010,
+   "country": "ar",
+   "blurb": "Cumbia digitale andina: folklore rallentato e mistico",
+   "startHere": false,
+   "id": "chancha-via-circuito-rio-arriba",
+   "artworkUrl": "https://i.discogs.com/GRYxJMCxnz3TgbRhT2IBY0Yha_Y-dBhyMUnHIFVb0pA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzMz/OTUtMTU4Njk4OTA1/Ni05NTgxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kelela",
+   "title": "Cut 4 Me",
+   "year": 2013,
+   "country": "us",
+   "blurb": "R&B su strumentali Night Slugs e Fade to Mind: club futuro cantato",
+   "startHere": false,
+   "id": "kelela-cut-4-me",
+   "artworkUrl": "https://i.discogs.com/3Ur2bthN8YwM9FdYxQrtg1akPsSjC9umgLlKNWmUGjQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzU3/MzktMTc1NDE2Nzcx/Ny00MDQ3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Major Lazer",
+   "title": "Guns Don't Kill People... Lazers Do",
+   "year": 2009,
+   "country": "us",
+   "blurb": "Dancehall pop globale: l'esportazione più fortunata di Diplo",
+   "startHere": false,
+   "id": "major-lazer-guns-don-t-kill-people-lazers-do",
+   "artworkUrl": "https://i.discogs.com/9DYZhrdoX_yvzpWx4Sp53sWMPNrGU3RtRcgYWEcXAQE/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzgy/MDAtMTM0Mzg1MjIz/NS02MDIxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Equiknoxx",
+   "title": "Bird Sound Power",
+   "year": 2016,
+   "country": "xx",
+   "blurb": "Dancehall sperimentale: riddim come arte astratta",
+   "startHere": false,
+   "id": "equiknoxx-bird-sound-power",
+   "artworkUrl": "https://i.discogs.com/FWGhPuI866l-Oe-P4ewyLLa5TYaXWNR3LjJc0idEheI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MTQ4/MTktMTY3MTg4MjM4/NC04MTM5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Errorsmith",
+   "title": "Superlative Fatigue",
+   "year": 2017,
+   "country": "de",
+   "blurb": "Sintesi elastica su ritmi globali: il club come ingegneria felice",
+   "startHere": false,
+   "id": "errorsmith-superlative-fatigue",
+   "artworkUrl": "https://i.discogs.com/O2pCLg2MGAtOsVG_ENIb5qdOkYG4kjW5d3af_CdwGvo/rs:fit/g:sm/q:90/h:567/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDE0/MTUyLTE1MTQ1NjU5/ODktNDYyNi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Roska",
+   "title": "Rinse Presents: Roska",
+   "year": 2010,
+   "country": "gb",
+   "blurb": "UK funky al suo momento chiave: il ponte tra house e bass britannica",
+   "startHere": false,
+   "id": "roska-rinse-presents-roska",
+   "artworkUrl": "https://i.discogs.com/Ho_aIUvF3E1n905C_Itkgo8abEOQOPnc6j2zCWl9XTI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDA1/NTAtMTM5OTU2Mzcx/MS03ODYwLmpwZWc.jpeg"
+  }
+ ]
 }

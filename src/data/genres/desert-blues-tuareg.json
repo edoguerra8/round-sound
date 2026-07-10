@@ -1,0 +1,233 @@
+{
+ "id": "desert-blues-tuareg",
+ "title": "Desert Blues & Tuareg Music",
+ "family": "africa",
+ "palette": {
+  "bg": "#fef5e7",
+  "accent": "#d68910",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Desert Blues & Musica tuareg: 22 album essenziali.",
+ "albums": [
+  {
+   "artist": "Ali Farka Touré",
+   "title": "Talking Timbuktu",
+   "year": 1994,
+   "country": "xx",
+   "blurb": "Con Ry Cooder: il blues del deserto dialoga con il Mississippi. Grammy vinto.",
+   "startHere": true,
+   "id": "ali-farka-toure-talking-timbuktu",
+   "artworkUrl": "https://i.discogs.com/4aXetpB6nicDQ4STAFhmZFohvLsEXEpe6lT7WANE5Ns/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTA4/MjQtMTU2Mjg5MDY3/MS02MTI5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tinariwen",
+   "title": "Aman Iman: Water Is Life",
+   "year": 2007,
+   "country": "xx",
+   "blurb": "I ribelli tuareg con la chitarra elettrica: l'ipnosi del deserto diventa globale.",
+   "startHere": true,
+   "id": "tinariwen-aman-iman-water-is-life",
+   "artworkUrl": "https://i.discogs.com/F5TW0-poEFMD5KAWHIQMyrDuFydHFTHHGcH3Vd7q5zk/rs:fit/g:sm/q:90/h:416/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTQ3/MTctMTIzNDgxMzA5/Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ali Farka Touré & Toumani Diabaté",
+   "title": "In the Heart of the Moon",
+   "year": 2005,
+   "country": "xx",
+   "blurb": "Chitarra e kora in duetto meditativo: due maestri maliani, un solo respiro.",
+   "startHere": true,
+   "id": "ali-farka-toure-toumani-diabate-in-the-heart-of-the-moon",
+   "artworkUrl": "https://i.discogs.com/UrbllFhIDtBRmkUCYZrq3MyzDddAm0FaQZE5m9nOT_Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzQw/NDQtMTM2MjQ5MTAw/Ni0xMTYwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mdou Moctar",
+   "title": "Ilana: The Creator",
+   "year": 2019,
+   "country": "xx",
+   "blurb": "Il rock tuareg più elettrico e feroce: l'Hendrix del Sahel al culmine.",
+   "startHere": true,
+   "id": "mdou-moctar-ilana-the-creator",
+   "artworkUrl": "https://i.discogs.com/axjdX3wu-dEPPy5Lmq83lv54tpRJg90RPLBWhYrG_KU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDA0/NDI5LTE1NzU1NTU1/NTYtMzE4Ny5qcGVn.jpeg"
+  },
+  {
+   "artist": "Tinariwen",
+   "title": "Tassili",
+   "year": 2011,
+   "country": "xx",
+   "blurb": "Registrato acustico nel deserto algerino: Grammy per il miglior album world.",
+   "startHere": true,
+   "id": "tinariwen-tassili",
+   "artworkUrl": "https://i.discogs.com/i6q7TOSqr6jNLdkh4z5Okvbum8Cl90cqoYxFrqM6jZo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDk1/OTItMTQxNDI2MzMw/My02MDY1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tinariwen",
+   "title": "The Radio Tisdas Sessions",
+   "year": 2001,
+   "country": "xx",
+   "blurb": "Il debutto grezzo registrato a Kidal con energia solare a intermittenza.",
+   "startHere": false,
+   "id": "tinariwen-the-radio-tisdas-sessions",
+   "artworkUrl": "https://i.discogs.com/GMg1JF9HtNKZdnxzQST8mkx2z5Rmggztnthg9qVo9sM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjcy/NzctMTQxMTc0Mzgz/OS00OTYxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mdou Moctar",
+   "title": "Afrique Victime",
+   "year": 2021,
+   "country": "xx",
+   "blurb": "Assoli incandescenti e denuncia anticolonialista: il capolavoro maturo.",
+   "startHere": false,
+   "id": "mdou-moctar-afrique-victime",
+   "artworkUrl": "https://i.discogs.com/rsUNOBe-1hbalOJiXQ4ZWT4Tfc0zEDm02JEbm99LCUo/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzcy/NDY1LTE2MjE3MDcz/NzUtMjU4Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ali Farka Touré",
+   "title": "The Source",
+   "year": 1993,
+   "country": "xx",
+   "blurb": "Il blues songhai nella sua forma più pura, radicato nella terra di Niafunké.",
+   "startHere": false,
+   "id": "ali-farka-toure-the-source",
+   "artworkUrl": "https://i.discogs.com/7EWKboWA4InfHN8EiJW_h708PABygO4wSgUIAZSPu8U/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjE0/MzU4LTE1MTk5MTc0/NDEtOTI5OC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ali Farka Touré",
+   "title": "Savane",
+   "year": 2006,
+   "country": "xx",
+   "blurb": "L'ultimo album, uscito postumo: il testamento del padre del desert blues.",
+   "startHere": false,
+   "id": "ali-farka-toure-savane",
+   "artworkUrl": "https://i.discogs.com/DszAkT6i4v_vMk0oQcLKlqIufzy3rClD1hySdv2ZxLk/rs:fit/g:sm/q:90/h:555/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1ODA5/My0xMTc1MTU1OTUx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bombino",
+   "title": "Nomad",
+   "year": 2013,
+   "country": "xx",
+   "blurb": "Prodotto da Dan Auerbach: chitarra tuareg tra blues e rock del deserto.",
+   "startHere": false,
+   "id": "bombino-nomad",
+   "artworkUrl": "https://i.discogs.com/_ADezdGEuOY7vjnKGemoT3vIGxjPkHWTC77yVi9OqDI/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjU3/NjktMTM2OTkwNjI3/MS01NzQ0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Songhoy Blues",
+   "title": "Music in Exile",
+   "year": 2015,
+   "country": "xx",
+   "blurb": "Giovani fuggiti dai jihadisti del nord: il blues maliano che diventa rock urbano.",
+   "startHere": false,
+   "id": "songhoy-blues-music-in-exile",
+   "artworkUrl": "https://i.discogs.com/5Li5MC1CClDIrFbENkSY-GG9XmfgahQ0fkSogv-k9sA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTA2/MDUtMTQyNTExNzc0/OC0yNzY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tinariwen",
+   "title": "Elwan",
+   "year": 2017,
+   "country": "xx",
+   "blurb": "Ospiti americani nel deserto della California: l'esilio come tema portante.",
+   "startHere": false,
+   "id": "tinariwen-elwan",
+   "artworkUrl": "https://i.discogs.com/R6DjtREUzY_kJp3SSZlp2ZTrI68duyiZNMdghDHktrw/rs:fit/g:sm/q:90/h:472/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NzI4/NDItMTQ4NjEyMzk3/MS0yNDc3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Tamikrest",
+   "title": "Chatma",
+   "year": 2013,
+   "country": "xx",
+   "blurb": "La generazione tuareg post-Tinariwen: elettricità e malinconia del deserto.",
+   "startHere": false,
+   "id": "tamikrest-chatma",
+   "artworkUrl": "https://i.discogs.com/-XpDNomtniYJlteCyFlBAlYs0c1JD4cp7pI3xFFg9a4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjQ1/ODUtMTQwMTI2Mzk1/NC05MjUwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Terakaft",
+   "title": "Aratan N Azawad",
+   "year": 2011,
+   "country": "xx",
+   "blurb": "Costola di Tinariwen: chitarre gemelle e il richiamo dell'Azawad.",
+   "startHere": false,
+   "id": "terakaft-aratan-n-azawad",
+   "artworkUrl": "https://i.discogs.com/t9xw1Qmv-Z23WY6YKbuRkqs9CI8v6x6zXWneuJOfoM4/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzYz/MDYtMTcwOTg4NTkx/Ny0zMzYyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Vieux Farka Touré",
+   "title": "Vieux Farka Touré",
+   "year": 2007,
+   "country": "xx",
+   "blurb": "Il figlio di Ali raccoglie l'eredità con chitarra più elettrica e diretta.",
+   "startHere": false,
+   "id": "vieux-farka-toure-vieux-farka-toure",
+   "artworkUrl": "https://i.discogs.com/7e1SKskrxJbsT6ko8hwGzxXNSMzr1Ou6pnPpbzobnIQ/rs:fit/g:sm/q:90/h:537/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTU0/MjU0LTE1NzM0NjA1/NTItOTY1Ni5qcGVn.jpeg"
+  },
+  {
+   "artist": "Group Inerane",
+   "title": "Guitars from Agadez Vol. 1",
+   "year": 2007,
+   "country": "xx",
+   "blurb": "Guitar-tuareg grezzo e trance dalla scena di Agadez: distorsione del deserto.",
+   "startHere": false,
+   "id": "group-inerane-guitars-from-agadez-vol-1",
+   "artworkUrl": "https://i.discogs.com/ZgUTtvsaqYng9TI_Ncjh-tXO3tiJBp_pbNWmOCxyPLM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTY5/NDUtMTI4NTQ0NTc0/Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Various Artists",
+   "title": "Music from Saharan Cellphones",
+   "year": 2011,
+   "country": "xx",
+   "blurb": "Autotune e chitarre condivise via bluetooth: il Sahel digitale di Sahel Sounds.",
+   "startHere": false,
+   "id": "various-artists-music-from-saharan-cellphones",
+   "artworkUrl": "https://i.discogs.com/S47awQTrYlvNLi3dqdnXYZkPuIxKKeOI3QRN9q-4x6U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjc5/NjMtMTM3MDc3NTUw/NC00ODkwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mdou Moctar",
+   "title": "Funeral for Justice",
+   "year": 2024,
+   "country": "xx",
+   "blurb": "Il rock tuareg più furioso: rabbia panafricana e chitarre in fiamme.",
+   "startHere": false,
+   "id": "mdou-moctar-funeral-for-justice",
+   "artworkUrl": "https://i.discogs.com/SzGvTHlH3wIVqPPiAnDysdLD7IL2LTZgZjsCKnY4rzU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTc0/OTg3LTE3MTQ3NTY5/NjgtODYzOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ali Farka Touré & Ry Cooder",
+   "title": "Ali Farka Touré",
+   "year": 1988,
+   "country": "xx",
+   "blurb": "L'album omonimo che presentò il blues del deserto all'Occidente.",
+   "startHere": false,
+   "id": "ali-farka-toure-ry-cooder-ali-farka-toure",
+   "artworkUrl": "https://i.discogs.com/DqFJNXNGD9aUHiI2GwD2MbU0LKw5-dZ9cvnuGoG3oaM/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTM5/MDI4LTE2MjY2MjI0/MzctNTM1OS5wbmc.jpeg"
+  },
+  {
+   "artist": "Tinariwen",
+   "title": "Amatssou",
+   "year": 2023,
+   "country": "xx",
+   "blurb": "Incontro con musicisti country di Nashville: il deserto e le praterie si sfiorano.",
+   "startHere": false,
+   "id": "tinariwen-amatssou",
+   "artworkUrl": "https://i.discogs.com/yfbLXsS0hB30y2NVHgzKOlIeas8tp28Aejz-WbdKTPk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTMw/NzcwLTE2ODc1MzM3/OTgtOTk5Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Etran Finatawa",
+   "title": "Introducing Etran Finatawa",
+   "year": 2006,
+   "country": "xx",
+   "blurb": "Incontro tra tuareg e wodaabe: blues nomade e canti tradizionali.",
+   "startHere": false,
+   "id": "etran-finatawa-introducing-etran-finatawa",
+   "artworkUrl": "https://i.discogs.com/uvi8esla42w_lGiNGs4nLMussnZD5xy6bN22tVNEOls/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzgz/NTctMTM5MzE2Mzcw/My01ODQyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kel Assouf",
+   "title": "Black Tenere",
+   "year": 2019,
+   "country": "xx",
+   "blurb": "Rock tuareg pesante e psichedelico con organo: il deserto va heavy.",
+   "startHere": false,
+   "id": "kel-assouf-black-tenere",
+   "artworkUrl": "https://i.discogs.com/i4UbV-YNZLOCLyHfjxgGqziCXwMTRnk72LwO0njP_00/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjE2/MzMwLTE1NTE1NjEy/NzUtOTkyNi5wbmc.jpeg"
+  }
+ ]
+}

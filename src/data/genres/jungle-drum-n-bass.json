@@ -1,293 +1,213 @@
 {
-  "id": "jungle-drum-n-bass",
-  "title": "Jungle & Drum'n'Bass",
-  "family": "electronic",
-  "palette": {
-    "bg": "#eafaf1",
-    "accent": "#27ae60",
-    "fg": "#1a1a1a"
+ "id": "jungle-drum-n-bass",
+ "title": "Jungle & Drum'n'Bass",
+ "family": "electronic",
+ "palette": {
+  "bg": "#eafaf1",
+  "accent": "#27ae60",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Jungle & Drum'n'Bass: 20 album essenziali.",
+ "albums": [
+  {
+   "artist": "Goldie",
+   "title": "Timeless",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "La giungla diventa sinfonia: Inner City Life e l'ambizione del genere intero",
+   "startHere": true,
+   "id": "goldie-timeless",
+   "artworkUrl": "https://i.discogs.com/8gSiaXzsyr1kYYAN6HONBuKNFSN-v2w7CW3EDweBgAo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/LTE2MDAwMDkwMTct/NjM2OC5qcGVn.jpeg"
   },
-  "intro": "Jungle & Drum'n'Bass: 20 album essenziali.",
-  "albums": [
-    {
-      "artist": "Goldie",
-      "title": "Timeless",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "La giungla diventa sinfonia: Inner City Life e l'ambizione del genere intero",
-      "startHere": true,
-      "id": "goldie-timeless",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/8gSiaXzsyr1kYYAN6HONBuKNFSN-v2w7CW3EDweBgAo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/LTE2MDAwMDkwMTct/NjM2OC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Roni Size & Reprazent",
-      "title": "New Forms",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Mercury Prize al drum'n'bass: jazz, contrabbasso e futurismo di Bristol",
-      "startHere": true,
-      "id": "roni-size-reprazent-new-forms",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/w-YPWVfO54JfMcY3BmEY9WVCpymchpCd3V_iZxRJw4Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTI2/MjgtMTM3MzI5MDIx/Mi03Nzk1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "A Guy Called Gerald",
-      "title": "Black Secret Technology",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "La giungla più visionaria mai incisa: spiriti nel breakbeat",
-      "startHere": true,
-      "id": "a-guy-called-gerald-black-secret-technology",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/weYuo0Pz4TxUPNVb6pQxewEPhhPojqzFxZdgJ_NYRd8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTY4/LTE0OTQzODQ2NDkt/NjIzOC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Pendulum",
-      "title": "Hold Your Colour",
-      "year": 2005,
-      "country": "au",
-      "blurb": "Il drum'n'bass da arena: porta d'ingresso per un'intera generazione",
-      "startHere": true,
-      "id": "pendulum-hold-your-colour",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/u-bF53dXJIybZJ0vKJJa67uLwUtfAgdtvj39X8Sz1RA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5ODE2/OC0xNTExMTgxOTgy/LTgwMTMuanBlZw.jpeg"
-    },
-    {
-      "artist": "4hero",
-      "title": "Parallel Universe",
-      "year": 1994,
-      "country": "gb",
-      "blurb": "Dalla rave alla fantascienza jazz: il salto evolutivo dell'hardcore",
-      "startHere": false,
-      "id": "4hero-parallel-universe",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/f6/4d/48/mzi.rkziufbe.jpg/600x600bb.jpg",
-      "appleMusicUrl": "https://music.apple.com/us/album/parallel-universe/303065689"
-    },
-    {
-      "artist": "LTJ Bukem",
-      "title": "Logical Progression",
-      "year": 1996,
-      "country": "gb",
-      "blurb": "Atmospheric drum'n'bass: la cattedrale Good Looking in compilation",
-      "startHere": false,
-      "id": "ltj-bukem-logical-progression",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/nZ_9BTkuPJOFoLYI-EfhMfU7ac-wYi71MbBlkty9JC8/rs:fit/g:sm/q:90/h:526/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Njk2/Ni0xMjQ0MzI5ODEx/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Photek",
-      "title": "Modus Operandi",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Batterie da orologiaio e arti marziali: il lato più cerebrale del genere",
-      "startHere": false,
-      "id": "photek-modus-operandi",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/seRihGMKR50WuOeVcJc4YZVCDWqE7hwpj0t-f9fnu8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA0/LTE1MjcxOTY1MjYt/MTM4My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Ed Rush & Optical",
-      "title": "Wormhole",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Techstep definitivo: bassi neurotossici, paranoia di fine millennio",
-      "startHere": false,
-      "id": "ed-rush-optical-wormhole",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/FMSF1ieQUDIMQGNwVRfZO1gIBbe0vs3HaGbwgC01tQw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzgt/MTMxMTM4MTEzOS5q/cGVn.jpeg"
-    },
-    {
-      "artist": "Calibre",
-      "title": "Musique Concrète",
-      "year": 2001,
-      "country": "gb",
-      "blurb": "Liquid funk d'autore: soul e discrezione, il più elegante della scena",
-      "startHere": false,
-      "id": "calibre-musique-concrete",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/lXpAx8oehC__O558YSXY4uZR4xGKnz__f3B560ImRTQ/rs:fit/g:sm/q:90/h:451/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTI1/LTExMzAwMjYyOTYu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Omni Trio",
-      "title": "The Deepest Cut",
-      "year": 1995,
-      "country": "gb",
-      "blurb": "Renegade Snares: piano rave ed emotività nella giungla intelligente",
-      "startHere": false,
-      "id": "omni-trio-the-deepest-cut",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/_zzKfSk5bCz9YpSrsKGc_21XbcmF45JdjszglI0RIkM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTkt/MTY1ODM2MjU3Ni01/NDE5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Adam F",
-      "title": "Colours",
-      "year": 1997,
-      "country": "gb",
-      "blurb": "Circles e il jazz-step: la faccia levigata della scena Metalheadz",
-      "startHere": false,
-      "id": "adam-f-colours",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/AH92_RmLdVzQ2Qmw0e0tjIMzTAVDyrh2J-IgrtoScG8/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNDIz/LTE0MzAwOTY1NTEt/NDQ0OS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bad Company",
-      "title": "Inside the Machine",
-      "year": 2000,
-      "country": "gb",
-      "blurb": "Neurofunk industriale: The Nine come spartiacque del nuovo secolo",
-      "startHere": false,
-      "id": "bad-company-inside-the-machine",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/3H3hdLayM5BViZyXPuds1hGemIzaPRsm06z1M6U6YEg/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mjcx/MDItMTU4MDYwMzM0/My00NDY5LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Source Direct",
-      "title": "Exorcise the Demons",
-      "year": 1999,
-      "country": "gb",
-      "blurb": "Darkstep paranoide e cinematografico: precisione da incubo",
-      "startHere": false,
-      "id": "source-direct-exorcise-the-demons",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/jhFJZA8kvcBzosYbXm2NlDdE6Eg1NqQ_VHpIkGGSrXc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDkt/MTYzMTYwNDE1MS03/MzcxLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Photek",
-      "title": "Form & Function",
-      "year": 1998,
-      "country": "gb",
-      "blurb": "Raccolta di 12 pollici chirurgici: il metodo Photek in vetrina",
-      "startHere": false,
-      "id": "photek-form-function",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/wB3paz0BsX8ngQZde4zcrdEmAgqIkS6nV7gsZMp1gcs/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA1/LTEzMzQzMzAwNDku/anBlZw.jpeg"
-    },
-    {
-      "artist": "High Contrast",
-      "title": "True Colours",
-      "year": 2002,
-      "country": "gb",
-      "blurb": "Liquid funk cinematografico: il romanticismo gallese di Hospital",
-      "startHere": false,
-      "id": "high-contrast-true-colours",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/Wb62A1yWtmmsP1oJgF8m5eRXXTyercJojQuA_wxfZJg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMTk1/LTE1OTk3MjkyOTIt/MjIyMy5qcGVn.jpeg"
-    },
-    {
-      "artist": "Noisia",
-      "title": "Split the Atom",
-      "year": 2010,
-      "country": "xx",
-      "blurb": "Neurofunk olandese: sound design da laboratorio balistico",
-      "startHere": false,
-      "id": "noisia-split-the-atom",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/eXAfhzHCDICnSWcsacwh9S15U6G5bgsFmZWhbpQLIS8/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjI2/NDAtMTY1OTQ3NDk4/My05NzUwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "dBridge",
-      "title": "The Gemini Principle",
-      "year": 2008,
-      "country": "gb",
-      "blurb": "L'autumnal drum'n'bass: mezzitoni e malinconia post-club",
-      "startHere": false,
-      "id": "dbridge-the-gemini-principle",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/AFg4AfrHD0JyiB31ezAQ56_3spEdsUoAcVO6Q1t3DIY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzYy/NjctMTYwMjc4MTMy/OC0yNjEyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Krust",
-      "title": "Coded Language",
-      "year": 1999,
-      "country": "gb",
-      "blurb": "Bristol teorica e ossessiva: drum'n'bass come trattato di paranoia",
-      "startHere": false,
-      "id": "krust-coded-language",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/Ypv2dfc-GobLKGyKzg4y_rxwHyvrbn1RASMq892iY6w/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzM3/LTE2MDMwNTIwNjct/NTE0Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "AAVV",
-      "title": "The Dark Side: Hardcore Drum & Bass Style",
-      "year": 1993,
-      "country": "gb",
-      "blurb": "La compilation che documenta la mutazione darkcore",
-      "startHere": false,
-      "id": "aavv-the-dark-side-hardcore-drum-bass-style",
-      "grid": {
-        "col": 4,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Dillinja & Lemon D",
-      "title": "Big Bad Bass",
-      "year": 2002,
-      "country": "gb",
-      "blurb": "I costruttori di bassi per eccellenza: Valve Sound System su disco",
-      "startHere": false,
-      "id": "dillinja-lemon-d-big-bad-bass",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/zMrd9RRaNlEuFCqbs6RfzozDfogNSvBT6rhTqnuFZ88/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTUz/LTE1MjUxOTAwNzUt/ODIxMS5qcGVn.jpeg"
-    }
-  ]
+  {
+   "artist": "Roni Size & Reprazent",
+   "title": "New Forms",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Mercury Prize al drum'n'bass: jazz, contrabbasso e futurismo di Bristol",
+   "startHere": true,
+   "id": "roni-size-reprazent-new-forms",
+   "artworkUrl": "https://i.discogs.com/w-YPWVfO54JfMcY3BmEY9WVCpymchpCd3V_iZxRJw4Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTI2/MjgtMTM3MzI5MDIx/Mi03Nzk1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "A Guy Called Gerald",
+   "title": "Black Secret Technology",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "La giungla più visionaria mai incisa: spiriti nel breakbeat",
+   "startHere": true,
+   "id": "a-guy-called-gerald-black-secret-technology",
+   "artworkUrl": "https://i.discogs.com/weYuo0Pz4TxUPNVb6pQxewEPhhPojqzFxZdgJ_NYRd8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTY4/LTE0OTQzODQ2NDkt/NjIzOC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Pendulum",
+   "title": "Hold Your Colour",
+   "year": 2005,
+   "country": "au",
+   "blurb": "Il drum'n'bass da arena: porta d'ingresso per un'intera generazione",
+   "startHere": true,
+   "id": "pendulum-hold-your-colour",
+   "artworkUrl": "https://i.discogs.com/u-bF53dXJIybZJ0vKJJa67uLwUtfAgdtvj39X8Sz1RA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5ODE2/OC0xNTExMTgxOTgy/LTgwMTMuanBlZw.jpeg"
+  },
+  {
+   "artist": "4hero",
+   "title": "Parallel Universe",
+   "year": 1994,
+   "country": "gb",
+   "blurb": "Dalla rave alla fantascienza jazz: il salto evolutivo dell'hardcore",
+   "startHere": false,
+   "id": "4hero-parallel-universe",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/f6/4d/48/mzi.rkziufbe.jpg/600x600bb.jpg",
+   "appleMusicUrl": "https://music.apple.com/us/album/parallel-universe/303065689"
+  },
+  {
+   "artist": "LTJ Bukem",
+   "title": "Logical Progression",
+   "year": 1996,
+   "country": "gb",
+   "blurb": "Atmospheric drum'n'bass: la cattedrale Good Looking in compilation",
+   "startHere": false,
+   "id": "ltj-bukem-logical-progression",
+   "artworkUrl": "https://i.discogs.com/nZ_9BTkuPJOFoLYI-EfhMfU7ac-wYi71MbBlkty9JC8/rs:fit/g:sm/q:90/h:526/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Njk2/Ni0xMjQ0MzI5ODEx/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Photek",
+   "title": "Modus Operandi",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Batterie da orologiaio e arti marziali: il lato più cerebrale del genere",
+   "startHere": false,
+   "id": "photek-modus-operandi",
+   "artworkUrl": "https://i.discogs.com/seRihGMKR50WuOeVcJc4YZVCDWqE7hwpj0t-f9fnu8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA0/LTE1MjcxOTY1MjYt/MTM4My5qcGVn.jpeg"
+  },
+  {
+   "artist": "Ed Rush & Optical",
+   "title": "Wormhole",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Techstep definitivo: bassi neurotossici, paranoia di fine millennio",
+   "startHere": false,
+   "id": "ed-rush-optical-wormhole",
+   "artworkUrl": "https://i.discogs.com/FMSF1ieQUDIMQGNwVRfZO1gIBbe0vs3HaGbwgC01tQw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzgt/MTMxMTM4MTEzOS5q/cGVn.jpeg"
+  },
+  {
+   "artist": "Calibre",
+   "title": "Musique Concrète",
+   "year": 2001,
+   "country": "gb",
+   "blurb": "Liquid funk d'autore: soul e discrezione, il più elegante della scena",
+   "startHere": false,
+   "id": "calibre-musique-concrete",
+   "artworkUrl": "https://i.discogs.com/lXpAx8oehC__O558YSXY4uZR4xGKnz__f3B560ImRTQ/rs:fit/g:sm/q:90/h:451/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTI1/LTExMzAwMjYyOTYu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Omni Trio",
+   "title": "The Deepest Cut",
+   "year": 1995,
+   "country": "gb",
+   "blurb": "Renegade Snares: piano rave ed emotività nella giungla intelligente",
+   "startHere": false,
+   "id": "omni-trio-the-deepest-cut",
+   "artworkUrl": "https://i.discogs.com/_zzKfSk5bCz9YpSrsKGc_21XbcmF45JdjszglI0RIkM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTkt/MTY1ODM2MjU3Ni01/NDE5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Adam F",
+   "title": "Colours",
+   "year": 1997,
+   "country": "gb",
+   "blurb": "Circles e il jazz-step: la faccia levigata della scena Metalheadz",
+   "startHere": false,
+   "id": "adam-f-colours",
+   "artworkUrl": "https://i.discogs.com/AH92_RmLdVzQ2Qmw0e0tjIMzTAVDyrh2J-IgrtoScG8/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNDIz/LTE0MzAwOTY1NTEt/NDQ0OS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bad Company",
+   "title": "Inside the Machine",
+   "year": 2000,
+   "country": "gb",
+   "blurb": "Neurofunk industriale: The Nine come spartiacque del nuovo secolo",
+   "startHere": false,
+   "id": "bad-company-inside-the-machine",
+   "artworkUrl": "https://i.discogs.com/3H3hdLayM5BViZyXPuds1hGemIzaPRsm06z1M6U6YEg/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mjcx/MDItMTU4MDYwMzM0/My00NDY5LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Source Direct",
+   "title": "Exorcise the Demons",
+   "year": 1999,
+   "country": "gb",
+   "blurb": "Darkstep paranoide e cinematografico: precisione da incubo",
+   "startHere": false,
+   "id": "source-direct-exorcise-the-demons",
+   "artworkUrl": "https://i.discogs.com/jhFJZA8kvcBzosYbXm2NlDdE6Eg1NqQ_VHpIkGGSrXc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDkt/MTYzMTYwNDE1MS03/MzcxLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Photek",
+   "title": "Form & Function",
+   "year": 1998,
+   "country": "gb",
+   "blurb": "Raccolta di 12 pollici chirurgici: il metodo Photek in vetrina",
+   "startHere": false,
+   "id": "photek-form-function",
+   "artworkUrl": "https://i.discogs.com/wB3paz0BsX8ngQZde4zcrdEmAgqIkS6nV7gsZMp1gcs/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA1/LTEzMzQzMzAwNDku/anBlZw.jpeg"
+  },
+  {
+   "artist": "High Contrast",
+   "title": "True Colours",
+   "year": 2002,
+   "country": "gb",
+   "blurb": "Liquid funk cinematografico: il romanticismo gallese di Hospital",
+   "startHere": false,
+   "id": "high-contrast-true-colours",
+   "artworkUrl": "https://i.discogs.com/Wb62A1yWtmmsP1oJgF8m5eRXXTyercJojQuA_wxfZJg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMTk1/LTE1OTk3MjkyOTIt/MjIyMy5qcGVn.jpeg"
+  },
+  {
+   "artist": "Noisia",
+   "title": "Split the Atom",
+   "year": 2010,
+   "country": "xx",
+   "blurb": "Neurofunk olandese: sound design da laboratorio balistico",
+   "startHere": false,
+   "id": "noisia-split-the-atom",
+   "artworkUrl": "https://i.discogs.com/eXAfhzHCDICnSWcsacwh9S15U6G5bgsFmZWhbpQLIS8/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjI2/NDAtMTY1OTQ3NDk4/My05NzUwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "dBridge",
+   "title": "The Gemini Principle",
+   "year": 2008,
+   "country": "gb",
+   "blurb": "L'autumnal drum'n'bass: mezzitoni e malinconia post-club",
+   "startHere": false,
+   "id": "dbridge-the-gemini-principle",
+   "artworkUrl": "https://i.discogs.com/AFg4AfrHD0JyiB31ezAQ56_3spEdsUoAcVO6Q1t3DIY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzYy/NjctMTYwMjc4MTMy/OC0yNjEyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Krust",
+   "title": "Coded Language",
+   "year": 1999,
+   "country": "gb",
+   "blurb": "Bristol teorica e ossessiva: drum'n'bass come trattato di paranoia",
+   "startHere": false,
+   "id": "krust-coded-language",
+   "artworkUrl": "https://i.discogs.com/Ypv2dfc-GobLKGyKzg4y_rxwHyvrbn1RASMq892iY6w/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzM3/LTE2MDMwNTIwNjct/NTE0Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "AAVV",
+   "title": "The Dark Side: Hardcore Drum & Bass Style",
+   "year": 1993,
+   "country": "gb",
+   "blurb": "La compilation che documenta la mutazione darkcore",
+   "startHere": false,
+   "id": "aavv-the-dark-side-hardcore-drum-bass-style"
+  },
+  {
+   "artist": "Dillinja & Lemon D",
+   "title": "Big Bad Bass",
+   "year": 2002,
+   "country": "gb",
+   "blurb": "I costruttori di bassi per eccellenza: Valve Sound System su disco",
+   "startHere": false,
+   "id": "dillinja-lemon-d-big-bad-bass",
+   "artworkUrl": "https://i.discogs.com/zMrd9RRaNlEuFCqbs6RfzozDfogNSvBT6rhTqnuFZ88/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTUz/LTE1MjUxOTAwNzUt/ODIxMS5qcGVn.jpeg"
+  }
+ ]
 }

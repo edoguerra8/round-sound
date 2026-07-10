@@ -1,8 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import { ALL_ALBUMS, GENRES } from "../../data";
-import AlbumCover from "./AlbumCover";
+import { GENRE_SUMMARIES, loadSearchIndex, TOTAL_RECORDS, type SearchIndex } from "../../data";
 import "../../styles/omni.css";
 
 interface Props {
@@ -10,13 +9,27 @@ interface Props {
   setOpen: (v: boolean) => void;
 }
 
-type Result =
-  | { kind: "genre"; id: string; label: string; sub: string }
-  | { kind: "album"; id: string; genreId: string; albumId: string; label: string; sub: string; ref: (typeof ALL_ALBUMS)[number] };
+type Result = {
+  kind: "genre" | "album";
+  id: string;
+  to: string;
+  label: string;
+  sub: string;
+  initials: string;
+};
+
+const initialsOf = (title: string) =>
+  title
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((w) => w[0])
+    .join("")
+    .toUpperCase();
 
 export default function SearchOmni({ open, setOpen }: Props) {
   const [query, setQuery] = useState("");
   const [cursor, setCursor] = useState(0);
+  const [index, setIndex] = useState<SearchIndex | undefined>();
   const inputRef = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
 
@@ -36,6 +49,7 @@ export default function SearchOmni({ open, setOpen }: Props) {
     if (open) {
       setQuery("");
       setCursor(0);
+      loadSearchIndex().then(setIndex);
       setTimeout(() => inputRef.current?.focus(), 50);
     }
   }, [open]);
@@ -43,29 +57,38 @@ export default function SearchOmni({ open, setOpen }: Props) {
   const results = useMemo<Result[]>(() => {
     const q = query.trim().toLowerCase();
     if (!q) return [];
-    const genres: Result[] = GENRES.filter((g) => g.title.toLowerCase().includes(q))
+    const genres: Result[] = GENRE_SUMMARIES.filter((g) => g.title.toLowerCase().includes(q))
       .slice(0, 4)
-      .map((g) => ({ kind: "genre", id: `g-${g.id}`, label: g.title, sub: `room · ${g.albums.length} records` }));
-    const albums: Result[] = ALL_ALBUMS.filter((r) =>
-      `${r.album.artist} ${r.album.title}`.toLowerCase().includes(q),
-    )
-      .slice(0, 9)
-      .map((r) => ({
-        kind: "album",
-        id: r.globalId,
-        genreId: r.genre.id,
-        albumId: r.album.id,
-        label: `${r.album.artist} — ${r.album.title}`,
-        sub: `${r.album.year} · ${r.genre.title}`,
-        ref: r,
+      .map((g) => ({
+        kind: "genre",
+        id: `g-${g.id}`,
+        to: `/room/${g.id}`,
+        label: g.title,
+        sub: `room · ${g.albumCount} records`,
+        initials: "◈",
       }));
+    if (!index) return genres;
+    const albums: Result[] = [];
+    for (const [gi, albumId, artist, title, year] of index.albums) {
+      if (albums.length >= 9) break;
+      if (`${artist} ${title}`.toLowerCase().includes(q)) {
+        const genre = index.genres[gi];
+        albums.push({
+          kind: "album",
+          id: `${genre.id}:${albumId}`,
+          to: `/room/${genre.id}/album/${albumId}`,
+          label: `${artist} — ${title}`,
+          sub: `${year} · ${genre.title}`,
+          initials: initialsOf(title),
+        });
+      }
+    }
     return [...genres, ...albums];
-  }, [query]);
+  }, [query, index]);
 
   function choose(r: Result) {
     setOpen(false);
-    if (r.kind === "genre") navigate(`/room/${r.id.slice(2)}`);
-    else navigate(`/room/${r.genreId}/album/${r.albumId}`);
+    navigate(r.to);
   }
 
   function onInputKey(e: React.KeyboardEvent) {
@@ -102,7 +125,7 @@ export default function SearchOmni({ open, setOpen }: Props) {
             <input
               ref={inputRef}
               className="omni__input"
-              placeholder={`Search ${ALL_ALBUMS.length} records and ${GENRES.length} rooms…`}
+              placeholder={`Search ${TOTAL_RECORDS} records and ${GENRE_SUMMARIES.length} rooms…`}
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
@@ -121,13 +144,9 @@ export default function SearchOmni({ open, setOpen }: Props) {
                       role="option"
                       aria-selected={i === cursor}
                     >
-                      {r.kind === "album" ? (
-                        <span className="omni__thumb">
-                          <AlbumCover album={r.ref.album} size={100} />
-                        </span>
-                      ) : (
-                        <span className="omni__thumb omni__thumb--room">◈</span>
-                      )}
+                      <span className={r.kind === "album" ? "omni__thumb" : "omni__thumb omni__thumb--room"}>
+                        {r.initials}
+                      </span>
                       <span className="omni__text">
                         <span className="omni__label">{r.label}</span>
                         <span className="omni__sub mono-label">{r.sub}</span>

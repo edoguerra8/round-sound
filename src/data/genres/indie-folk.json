@@ -1,251 +1,289 @@
 {
-  "id": "indie-folk",
-  "title": "Indie Folk",
-  "family": "folk",
-  "palette": {
-    "bg": "#ebf5fb",
-    "accent": "#2980b9",
-    "fg": "#1a1a1a"
+ "id": "indie-folk",
+ "title": "Indie Folk",
+ "family": "folk",
+ "palette": {
+  "bg": "#ebf5fb",
+  "accent": "#2980b9",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Indie Folk: 17 album essenziali.",
+ "albums": [
+  {
+   "artist": "Bon Iver",
+   "title": "For Emma Forever Ago",
+   "year": 2007,
+   "country": "xx",
+   "blurb": "La baita nel Wisconsin: il falsetto che definisce l'indie folk",
+   "startHere": true,
+   "id": "bon-iver-for-emma-forever-ago",
+   "artworkUrl": "https://i.discogs.com/PdpA5o2n31ijOV9lQFgIKqXpiAzj7IB7leNqmMoE2-M/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEw/MDctMTIxMjgwNDk3/My5qcGVn.jpeg"
   },
-  "intro": "Indie Folk: 17 album essenziali.",
-  "albums": [
-    {
-      "artist": "Bon Iver",
-      "title": "For Emma Forever Ago",
-      "year": 2007,
-      "country": "xx",
-      "blurb": "La baita nel Wisconsin: il falsetto che definisce l'indie folk",
-      "startHere": true,
-      "id": "bon-iver-for-emma-forever-ago",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/PdpA5o2n31ijOV9lQFgIKqXpiAzj7IB7leNqmMoE2-M/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEw/MDctMTIxMjgwNDk3/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "Sufjan Stevens",
-      "title": "Carrie & Lowell",
-      "year": 2015,
-      "country": "xx",
-      "blurb": "Il lutto materno in forma di folk spoglio: il Sufjan essenziale",
-      "startHere": false,
-      "id": "sufjan-stevens-carrie-lowell",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/DyTCyEM7sRXTthLJiuetK74spU7LJWsGhroZtfovc-I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDky/MTUtMTQyMTgxOTEw/Mi03NTY3LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Iron & Wine",
-      "title": "Our Endless Numbered Days",
-      "year": 2004,
-      "country": "xx",
-      "blurb": "Il sussurro sudista di Sam Beam in studio: intimità rifinita",
-      "startHere": false,
-      "id": "iron-wine-our-endless-numbered-days",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/8rkql1c0KwhkdacSBvpUvBYzXOoBIMR3eRhzYOmvKlY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzkw/MDk0LTE1OTIwMDI1/MDktOTM0Mi5qcGVn.jpeg"
-    },
-    {
-      "artist": "Bonnie 'Prince' Billy",
-      "title": "I See a Darkness",
-      "year": 1999,
-      "country": "xx",
-      "blurb": "Il folk oscuro di Will Oldham: la title track piacque a Cash",
-      "startHere": false,
-      "id": "bonnie-prince-billy-i-see-a-darkness",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/PUDalgn-fHVB-8Jj7gwBP4nkouH0FeCaL9hNEDDYUmA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDc4/NC0xNjM3NTA2Njc4/LTUyMzMuanBlZw.jpeg"
-    },
-    {
-      "artist": "Bright Eyes",
-      "title": "I'm Wide Awake It's Morning",
-      "year": 2005,
-      "country": "xx",
-      "blurb": "Il folk urgente e politico di Oberst nell'America post 11 settembre",
-      "startHere": false,
-      "id": "bright-eyes-i-m-wide-awake-it-s-morning",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/5ZdeUHsDTumc3Ka1N5cJkFD9OIoXBmVKTPFXmYhVs5E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDI4/MS0xNzYwODg2MTIy/LTc1NzUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Laura Marling",
-      "title": "Once I Was an Eagle",
-      "year": 2013,
-      "country": "gb",
-      "blurb": "La songwriter inglese erede di Mitchell nel suo disco più ambizioso",
-      "startHere": false,
-      "id": "laura-marling-once-i-was-an-eagle",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/rSwmWAwpaeuEmESjvZrfglDjL56RW7u1Ed347jjP8M8/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTY2/MzgtMTQ2Njg2NDE3/MC0xOTUyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Adrianne Lenker",
-      "title": "songs",
-      "year": 2020,
-      "country": "xx",
-      "blurb": "Chitarra e voce in una baita: la scrittura più fine della sua generazione",
-      "startHere": false,
-      "id": "adrianne-lenker-songs",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/xn4KYyfq-oNDXIp0h94_XVuaKnoNiSaP4rGVIR-F2zQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzk1/MjYwLTE2MDk4Njg2/MTYtODE1MS5qcGVn.jpeg"
-    },
-    {
-      "artist": "Elliott Smith",
-      "title": "Elliott Smith",
-      "year": 1995,
-      "country": "xx",
-      "blurb": "Il capitolo più scarno e cupo del canzoniere di Smith",
-      "startHere": false,
-      "id": "elliott-smith-elliott-smith",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/1mfKCXyTYVs5sIh_ti49sCI1p_mNvcsvWuozTONpsXI/rs:fit/g:sm/q:90/h:350/w:352/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTk3/NS0xMTUxNjA3MzQz/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Sufjan Stevens",
-      "title": "Seven Swans",
-      "year": 2004,
-      "country": "xx",
-      "blurb": "Il Sufjan in banjo e fede: minimale e toccante",
-      "startHere": false,
-      "id": "sufjan-stevens-seven-swans",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/RIqDKvPggcE9mMLvDwFs06XE5eftDRfssxCAkF6dho4/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NzUx/MTItMTQ4NDU4MTEx/My01NTM0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Iron & Wine",
-      "title": "The Creek Drank the Cradle",
-      "year": 2002,
-      "country": "xx",
-      "blurb": "Il debutto casalingo su quattro piste: lo-fi rurale perfetto",
-      "startHere": false,
-      "id": "iron-wine-the-creek-drank-the-cradle",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/wWWuhOF6u7H0HfxzOfshOzQdVuu5ONCutjy8tDH808I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDEw/OS0xNDc5MTQ5MDM5/LTY3MTAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Phoebe Bridgers",
-      "title": "Stranger in the Alps",
-      "year": 2017,
-      "country": "xx",
-      "blurb": "Malinconia californiana in punta di voce: debutto generazionale",
-      "startHere": false,
-      "id": "phoebe-bridgers-stranger-in-the-alps",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/EvKJS4nAKlVmyAHAv0HjDyF-Aqh68JHmUzuBR8dnFh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTAx/Mzc3LTE3MzA0MDYx/OTEtOTUzMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "The Tallest Man on Earth",
-      "title": "The Wild Hunt",
-      "year": 2010,
-      "country": "se",
-      "blurb": "Il Dylan svedese: chitarra fingerpicking e voce ruvida",
-      "startHere": false,
-      "id": "the-tallest-man-on-earth-the-wild-hunt",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/7IlfaLKDX8Y7Zvujf0VJlgppbmbsdi7drTsFvALvqqA/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTEz/OTctMTQ3MjE0MTQ5/My05NzQyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "José González",
-      "title": "Veneer",
-      "year": 2003,
-      "country": "se",
-      "blurb": "Chitarra classica ipnotica e minimalismo pop",
-      "startHere": false,
-      "id": "jose-gonzalez-veneer",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/pJisYLHHqT6P3zbt4zRrr4rq1P4NWieB4oVp0PEDKU8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTQ5/OC0xNTM2NjI3NTIz/LTU4NTUuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Decemberists",
-      "title": "The Crane Wife",
-      "year": 2006,
-      "country": "xx",
-      "blurb": "Folk rock libresco tra prog e ballata giapponese",
-      "startHere": false,
-      "id": "the-decemberists-the-crane-wife",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/c_eBYzfrUvOfg7rIpIC6ZBojakv-4WMAGrADfDX0rl8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODc4/NS0xNDc1OTMzMTIy/LTM3MzIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Father John Misty",
-      "title": "I Love You Honeybear",
-      "year": 2015,
-      "country": "xx",
-      "blurb": "Il folk barocco e cinico di Tillman al suo meglio",
-      "startHere": false,
-      "id": "father-john-misty-i-love-you-honeybear",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/eWM_-z0UAtUXZAbj_LM3XpywpVbsuqduE4hQb_LCkmM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MzYy/OTQtMTU2MjYyMzc2/OC05MjQzLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Bill Callahan",
-      "title": "Sometimes I Wish We Were an Eagle",
-      "year": 2009,
-      "country": "xx",
-      "blurb": "Il baritono ex Smog nella sua piena maturità",
-      "startHere": false,
-      "id": "bill-callahan-sometimes-i-wish-we-were-an-eagle",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/LhLc02pyi_Uvh2frO8jcY-uP4hHRlLgeQDn4mubmGWM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzIw/NzEtMTI0ODQyNzYw/My5qcGVn.jpeg"
-    },
-    {
-      "artist": "First Aid Kit",
-      "title": "The Lion's Roar",
-      "year": 2012,
-      "country": "se",
-      "blurb": "Sorelle svedesi con armonie da Emmylou: revival americana pop",
-      "startHere": false,
-      "id": "first-aid-kit-the-lion-s-roar",
-      "grid": {
-        "col": 2,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/kfZ87O3q1RgKBY5vNsp3MvJXF84bfIzWncUuoZM2wp4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTcx/ODEtMTQ5MzkxMzcx/MC02NDQ5LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Sufjan Stevens",
+   "title": "Carrie & Lowell",
+   "year": 2015,
+   "country": "xx",
+   "blurb": "Il lutto materno in forma di folk spoglio: il Sufjan essenziale",
+   "startHere": false,
+   "id": "sufjan-stevens-carrie-lowell",
+   "artworkUrl": "https://i.discogs.com/DyTCyEM7sRXTthLJiuetK74spU7LJWsGhroZtfovc-I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDky/MTUtMTQyMTgxOTEw/Mi03NTY3LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Iron & Wine",
+   "title": "Our Endless Numbered Days",
+   "year": 2004,
+   "country": "xx",
+   "blurb": "Il sussurro sudista di Sam Beam in studio: intimità rifinita",
+   "startHere": false,
+   "id": "iron-wine-our-endless-numbered-days",
+   "artworkUrl": "https://i.discogs.com/8rkql1c0KwhkdacSBvpUvBYzXOoBIMR3eRhzYOmvKlY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzkw/MDk0LTE1OTIwMDI1/MDktOTM0Mi5qcGVn.jpeg"
+  },
+  {
+   "artist": "Bonnie 'Prince' Billy",
+   "title": "I See a Darkness",
+   "year": 1999,
+   "country": "xx",
+   "blurb": "Il folk oscuro di Will Oldham: la title track piacque a Cash",
+   "startHere": false,
+   "id": "bonnie-prince-billy-i-see-a-darkness",
+   "artworkUrl": "https://i.discogs.com/PUDalgn-fHVB-8Jj7gwBP4nkouH0FeCaL9hNEDDYUmA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDc4/NC0xNjM3NTA2Njc4/LTUyMzMuanBlZw.jpeg"
+  },
+  {
+   "artist": "Bright Eyes",
+   "title": "I'm Wide Awake It's Morning",
+   "year": 2005,
+   "country": "xx",
+   "blurb": "Il folk urgente e politico di Oberst nell'America post 11 settembre",
+   "startHere": false,
+   "id": "bright-eyes-i-m-wide-awake-it-s-morning",
+   "artworkUrl": "https://i.discogs.com/5ZdeUHsDTumc3Ka1N5cJkFD9OIoXBmVKTPFXmYhVs5E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDI4/MS0xNzYwODg2MTIy/LTc1NzUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Laura Marling",
+   "title": "Once I Was an Eagle",
+   "year": 2013,
+   "country": "gb",
+   "blurb": "La songwriter inglese erede di Mitchell nel suo disco più ambizioso",
+   "startHere": false,
+   "id": "laura-marling-once-i-was-an-eagle",
+   "artworkUrl": "https://i.discogs.com/rSwmWAwpaeuEmESjvZrfglDjL56RW7u1Ed347jjP8M8/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTY2/MzgtMTQ2Njg2NDE3/MC0xOTUyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Adrianne Lenker",
+   "title": "songs",
+   "year": 2020,
+   "country": "xx",
+   "blurb": "Chitarra e voce in una baita: la scrittura più fine della sua generazione",
+   "startHere": false,
+   "id": "adrianne-lenker-songs",
+   "artworkUrl": "https://i.discogs.com/xn4KYyfq-oNDXIp0h94_XVuaKnoNiSaP4rGVIR-F2zQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzk1/MjYwLTE2MDk4Njg2/MTYtODE1MS5qcGVn.jpeg"
+  },
+  {
+   "artist": "Elliott Smith",
+   "title": "Elliott Smith",
+   "year": 1995,
+   "country": "xx",
+   "blurb": "Il capitolo più scarno e cupo del canzoniere di Smith",
+   "startHere": false,
+   "id": "elliott-smith-elliott-smith",
+   "artworkUrl": "https://i.discogs.com/1mfKCXyTYVs5sIh_ti49sCI1p_mNvcsvWuozTONpsXI/rs:fit/g:sm/q:90/h:350/w:352/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTk3/NS0xMTUxNjA3MzQz/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Sufjan Stevens",
+   "title": "Seven Swans",
+   "year": 2004,
+   "country": "xx",
+   "blurb": "Il Sufjan in banjo e fede: minimale e toccante",
+   "startHere": false,
+   "id": "sufjan-stevens-seven-swans",
+   "artworkUrl": "https://i.discogs.com/RIqDKvPggcE9mMLvDwFs06XE5eftDRfssxCAkF6dho4/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NzUx/MTItMTQ4NDU4MTEx/My01NTM0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Iron & Wine",
+   "title": "The Creek Drank the Cradle",
+   "year": 2002,
+   "country": "xx",
+   "blurb": "Il debutto casalingo su quattro piste: lo-fi rurale perfetto",
+   "startHere": false,
+   "id": "iron-wine-the-creek-drank-the-cradle",
+   "artworkUrl": "https://i.discogs.com/wWWuhOF6u7H0HfxzOfshOzQdVuu5ONCutjy8tDH808I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDEw/OS0xNDc5MTQ5MDM5/LTY3MTAuanBlZw.jpeg"
+  },
+  {
+   "artist": "Phoebe Bridgers",
+   "title": "Stranger in the Alps",
+   "year": 2017,
+   "country": "xx",
+   "blurb": "Malinconia californiana in punta di voce: debutto generazionale",
+   "startHere": false,
+   "id": "phoebe-bridgers-stranger-in-the-alps",
+   "artworkUrl": "https://i.discogs.com/EvKJS4nAKlVmyAHAv0HjDyF-Aqh68JHmUzuBR8dnFh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTAx/Mzc3LTE3MzA0MDYx/OTEtOTUzMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "The Tallest Man on Earth",
+   "title": "The Wild Hunt",
+   "year": 2010,
+   "country": "se",
+   "blurb": "Il Dylan svedese: chitarra fingerpicking e voce ruvida",
+   "startHere": false,
+   "id": "the-tallest-man-on-earth-the-wild-hunt",
+   "artworkUrl": "https://i.discogs.com/7IlfaLKDX8Y7Zvujf0VJlgppbmbsdi7drTsFvALvqqA/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTEz/OTctMTQ3MjE0MTQ5/My05NzQyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "José González",
+   "title": "Veneer",
+   "year": 2003,
+   "country": "se",
+   "blurb": "Chitarra classica ipnotica e minimalismo pop",
+   "startHere": false,
+   "id": "jose-gonzalez-veneer",
+   "artworkUrl": "https://i.discogs.com/pJisYLHHqT6P3zbt4zRrr4rq1P4NWieB4oVp0PEDKU8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTQ5/OC0xNTM2NjI3NTIz/LTU4NTUuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Decemberists",
+   "title": "The Crane Wife",
+   "year": 2006,
+   "country": "xx",
+   "blurb": "Folk rock libresco tra prog e ballata giapponese",
+   "startHere": false,
+   "id": "the-decemberists-the-crane-wife",
+   "artworkUrl": "https://i.discogs.com/c_eBYzfrUvOfg7rIpIC6ZBojakv-4WMAGrADfDX0rl8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODc4/NS0xNDc1OTMzMTIy/LTM3MzIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Father John Misty",
+   "title": "I Love You Honeybear",
+   "year": 2015,
+   "country": "xx",
+   "blurb": "Il folk barocco e cinico di Tillman al suo meglio",
+   "startHere": false,
+   "id": "father-john-misty-i-love-you-honeybear",
+   "artworkUrl": "https://i.discogs.com/eWM_-z0UAtUXZAbj_LM3XpywpVbsuqduE4hQb_LCkmM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MzYy/OTQtMTU2MjYyMzc2/OC05MjQzLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Bill Callahan",
+   "title": "Sometimes I Wish We Were an Eagle",
+   "year": 2009,
+   "country": "xx",
+   "blurb": "Il baritono ex Smog nella sua piena maturità",
+   "startHere": false,
+   "id": "bill-callahan-sometimes-i-wish-we-were-an-eagle",
+   "artworkUrl": "https://i.discogs.com/LhLc02pyi_Uvh2frO8jcY-uP4hHRlLgeQDn4mubmGWM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzIw/NzEtMTI0ODQyNzYw/My5qcGVn.jpeg"
+  },
+  {
+   "artist": "First Aid Kit",
+   "title": "The Lion's Roar",
+   "year": 2012,
+   "country": "se",
+   "blurb": "Sorelle svedesi con armonie da Emmylou: revival americana pop",
+   "startHere": false,
+   "id": "first-aid-kit-the-lion-s-roar",
+   "artworkUrl": "https://i.discogs.com/kfZ87O3q1RgKBY5vNsp3MvJXF84bfIzWncUuoZM2wp4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTcx/ODEtMTQ5MzkxMzcx/MC02NDQ5LmpwZWc.jpeg"
+  },
+  {
+   "id": "helplessness-blues",
+   "artist": "Fleet Foxes",
+   "title": "Helplessness Blues",
+   "year": 2011,
+   "country": "us",
+   "blurb": "At the height of the indie-folk revival that brought flannel and Urban Outfitters vinyl, Fleet Foxes crushed it: chamber folk, progressive song structures, heart-pulling lyricism, existential metaphors and addicting hooks.",
+   "appleMusicUrl": "https://music.apple.com/us/album/helplessness-blues/425059566",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/06/04/db/0604db2a-2970-19e1-c550-21b2cf87dec1/098787088861.png/600x600bb.jpg"
+  },
+  {
+   "id": "bon-iver",
+   "artist": "Bon Iver",
+   "title": "Bon Iver, Bon Iver",
+   "year": 2011,
+   "country": "us",
+   "blurb": "In 2011 everyone was swooning over the heavily anticipated project by darling Justin Vernon — and for good reason. An indie folk classic.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/1457f0d27076538d484625fa706541b7/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "rocket",
+   "artist": "(Sandy) Alex G",
+   "title": "Rocket",
+   "year": 2017,
+   "country": "us",
+   "blurb": "The prolific Bandcamp maestro's wonderfully crafted folk-driven album — for many, the entry point to the artist, and one of his best. It splits itself into many layers of folklore.",
+   "artworkUrl": "https://i.discogs.com/Z3w2svSZ5-Z3jxKCcPETN-9kHd5WF6-qbTN3atXVlFw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDYx/MDA5LTE1MDU2NzI5/NDAtNTIwOS5qcGVn.jpeg"
+  },
+  {
+   "id": "a-sides",
+   "artist": "Adrianne Lenker & Buck Meek",
+   "title": "a-sides",
+   "year": 2018,
+   "country": "us",
+   "blurb": "More than a musical partnership — a singular human split across two intersecting train tracks. Dueling harmonies and palpable human emotion, before Big Thief.",
+   "appleMusicUrl": "https://music.apple.com/us/album/a-sides-and-b-sides/1852542218",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/17/0a/56170a72-adfd-06cd-04e1-f46259d1d12e/191400089860.png/600x600bb.jpg"
+  },
+  {
+   "id": "break-mirrors",
+   "artist": "Blake Mills",
+   "title": "Break Mirrors",
+   "year": 2010,
+   "country": "us",
+   "blurb": "The guitar virtuoso composed some of the most underrated folk tunes of the decade: straightforward pop songs merged with heartbreaking lyricism and cutting wit. Powerful, singular, overlooked.",
+   "artworkUrl": "https://i.discogs.com/GeEw8r7uLmn8PtAdvCb-aFQeQfrsH-z_LFOQF673DdQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTE3/OTktMTQ5NzkzMDMw/NC0yOTkyLmpwZWc.jpeg"
+  },
+  {
+   "id": "burn-your-fire",
+   "artist": "Angel Olsen",
+   "title": "Burn Your Fire for No Witness",
+   "year": 2014,
+   "country": "us",
+   "blurb": "The breakout album: Olsen revamped a lo-fi folk sound with the help of esteemed producer John Congleton. The touch of country heightens the folky foundation.",
+   "appleMusicUrl": "https://music.apple.com/us/album/burn-your-fire-for-no-witness/738001888",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/36/62/e63662cd-1f44-9ccb-2490-fd1d0090ba79/656605224466.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "on-your-own-love-again",
+   "artist": "Jessica Pratt",
+   "title": "On Your Own Love Again",
+   "year": 2015,
+   "country": "us",
+   "blurb": "There is something so soothing and distinctive about Pratt's fairy-esque, nasally high-pitched timbre — cut from the cloth of the music gods. A transcendental album.",
+   "appleMusicUrl": "https://music.apple.com/us/album/on-your-own-love-again/1785241792",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/03/1a/94031af0-f128-9818-2966-c23bb8d93221/539774.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "ufof",
+   "artist": "Big Thief",
+   "title": "U.F.O.F.",
+   "year": 2019,
+   "country": "us",
+   "blurb": "They are a family, and we are here to merely consume what they create. Adrianne's songwriting is vulnerable beyond comprehension.",
+   "appleMusicUrl": "https://music.apple.com/us/album/u-f-o-f/1452026004",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/71/2b/c2712ba8-9fb4-da63-6b2a-f1f25275e9e6/Big_Thief_UFOF.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "smoke-ring-for-my-halo",
+   "artist": "Kurt Vile",
+   "title": "Smoke Ring for My Halo",
+   "year": 2011,
+   "country": "us",
+   "blurb": "There's an edge to Vile's hazy tracks: brash humor pulled from self-doubt and cynicism, honed by the gnarliest guitar playing you've heard on a folk album.",
+   "appleMusicUrl": "https://music.apple.com/us/album/smoke-ring-for-my-halo/1589215720",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/31/e9/33/31e933fa-17bd-7446-3278-dabd1df2a516/744861093855.png/600x600bb.jpg"
+  },
+  {
+   "id": "a-crow-looked-at-me",
+   "artist": "Mount Eerie",
+   "title": "A Crow Looked at Me",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Arguably the most tragic album in existence, recorded directly after the death of Phil Elverum's wife Geneviève Castrée. Zero inhibition between the true experience of grief and the record.",
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/75b9f63a3afc3686b1cee2f1cd30f5e4/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "id": "if-blue-could-be-happiness",
+   "artist": "Florist",
+   "title": "If Blue Could Be Happiness",
+   "year": 2017,
+   "country": "us",
+   "blurb": "A stark, ethereal album where Emily Sprague confronts all the tropes of folk — grief, death, relationships — communicating naturalist beauty in a world of over-connected insincerity.",
+   "appleMusicUrl": "https://music.apple.com/us/album/if-blue-could-be-happiness/1505811811",
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/20/d8/b2/20d8b2ae-b10a-02bb-4476-8467b358974e/811774028233.jpg/600x600bb.jpg"
+  }
+ ]
 }

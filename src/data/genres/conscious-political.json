@@ -1,348 +1,252 @@
 {
-  "id": "conscious-political",
-  "title": "Conscious & Political",
-  "family": "hiphop",
-  "palette": {
-    "bg": "#e8f8f5",
-    "accent": "#16a085",
-    "fg": "#1a1a1a"
+ "id": "conscious-political",
+ "title": "Conscious & Political",
+ "family": "hiphop",
+ "palette": {
+  "bg": "#e8f8f5",
+  "accent": "#16a085",
+  "fg": "#1a1a1a"
+ },
+ "intro": "Conscious & Political: 24 album essenziali.",
+ "albums": [
+  {
+   "artist": "Public Enemy",
+   "title": "It Takes a Nation of Millions to Hold Us Back",
+   "year": 1988,
+   "country": "us",
+   "blurb": "La Bomb Squad e Chuck D: il disco politico definitivo del rap",
+   "startHere": true,
+   "id": "public-enemy-it-takes-a-nation-of-millions-to-hold-us-back",
+   "artworkUrl": "https://i.discogs.com/95HQL_1OAchh6qRqFY4oJILzjEYXqGirR5dSLaulisE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NTIy/OC0xNDQ4MTM1NDU3/LTIyNTAuanBlZw.jpeg"
   },
-  "intro": "Conscious & Political: 24 album essenziali.",
-  "albums": [
-    {
-      "artist": "Public Enemy",
-      "title": "It Takes a Nation of Millions to Hold Us Back",
-      "year": 1988,
-      "country": "us",
-      "blurb": "La Bomb Squad e Chuck D: il disco politico definitivo del rap",
-      "startHere": true,
-      "id": "public-enemy-it-takes-a-nation-of-millions-to-hold-us-back",
-      "grid": {
-        "col": 1,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/95HQL_1OAchh6qRqFY4oJILzjEYXqGirR5dSLaulisE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NTIy/OC0xNDQ4MTM1NDU3/LTIyNTAuanBlZw.jpeg"
-    },
-    {
-      "artist": "Kendrick Lamar",
-      "title": "To Pimp a Butterfly",
-      "year": 2015,
-      "country": "us",
-      "blurb": "Jazz, funk e trauma americano: il capolavoro politico del secolo",
-      "startHere": true,
-      "id": "kendrick-lamar-to-pimp-a-butterfly",
-      "grid": {
-        "col": 2,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/mzZN2JyPeiMrz8YnZd04bKifNZ36K5zMECcfHvnTzFk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTc5/NTctMTQ0Mzk4MjAy/NC01NTk2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kendrick Lamar",
-      "title": "good kid, m.A.A.d city",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Romanzo di formazione a Compton: struttura narrativa impeccabile",
-      "startHere": true,
-      "id": "kendrick-lamar-good-kid-m-a-a-d-city",
-      "grid": {
-        "col": 3,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/m8eUFdh6Dmu3VIwfNJUNI8Eht0dZfJyB9ycEYgatQdY/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzU5/NTMtMTU3MDQwNDc5/NS01Njk0LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Mos Def",
-      "title": "Black on Both Sides",
-      "year": 1999,
-      "country": "us",
-      "blurb": "Rawkus al vertice: umanesimo, groove e la voce di Brooklyn",
-      "startHere": true,
-      "id": "mos-def-black-on-both-sides",
-      "grid": {
-        "col": 4,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/LoV6nkJZhxQNDEsXgkr3ZBUy2a_rAkiJNVoysCnKaKY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzU5/Mi0xNjc5MzE5NzA0/LTk3NTcuanBlZw.jpeg"
-    },
-    {
-      "artist": "Kendrick Lamar",
-      "title": "DAMN.",
-      "year": 2017,
-      "country": "us",
-      "blurb": "Il Pulitzer al rap: peccato e redenzione in forma pop",
-      "startHere": false,
-      "id": "kendrick-lamar-damn",
-      "grid": {
-        "col": 5,
-        "row": 1
-      },
-      "artworkUrl": "https://i.discogs.com/GpKKvCvX4NB3M7KCwKBmrE9CXNH9ugMvCpe_Abco2yQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTU5/NjUxLTE1MDM2MTA4/MzQtNzIyOS5wbmc.jpeg"
-    },
-    {
-      "artist": "Public Enemy",
-      "title": "Fear of a Black Planet",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Il muro di suono della Bomb Squad al suo apice paranoico",
-      "startHere": false,
-      "id": "public-enemy-fear-of-a-black-planet",
-      "grid": {
-        "col": 1,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/iX1zU28PszoIkJJuyiP7dnV7QR5XTDAaZltOiIUttik/rs:fit/g:sm/q:90/h:588/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4OTU3/LTEyMDY1MzA5MjEu/anBlZw.jpeg"
-    },
-    {
-      "artist": "Fugees",
-      "title": "The Score",
-      "year": 1996,
-      "country": "us",
-      "blurb": "Il crossover consapevole: tre voci, un disco da venti milioni",
-      "startHere": false,
-      "id": "fugees-the-score",
-      "grid": {
-        "col": 2,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/TdZvHvYsrravtGUuejZ-5QjnI10vj8TGEEnGBnGc5FM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTEz/MjgtMTc0MjU5NjYw/MS02MzM1LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Black Star",
-      "title": "Mos Def & Talib Kweli Are Black Star",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Il manifesto dell'underground consapevole di fine anni Novanta",
-      "startHere": false,
-      "id": "black-star-mos-def-talib-kweli-are-black-star",
-      "grid": {
-        "col": 3,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/BxIMdlIIwhSIRu6pXZkT52FVGZQalXvGYuqkO8z57JI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwOTQ4/OTUtMTYzMDMzOTU0/Ny03OTA2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "The Roots",
-      "title": "Things Fall Apart",
-      "year": 1999,
-      "country": "us",
-      "blurb": "Il picco della band: Soulquarians, neo soul e coscienza",
-      "startHere": false,
-      "id": "the-roots-things-fall-apart",
-      "grid": {
-        "col": 4,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/BUIgKZt5L6Q59QKseKsU7OLb7W300I6K-boW3vPyhpA/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNjY1/NzktMTYyNzgzNjg5/Ni0yOTc2LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Common",
-      "title": "Be",
-      "year": 2005,
-      "country": "us",
-      "blurb": "Kanye e Dilla in cabina: la maturità calda del rap di Chicago",
-      "startHere": false,
-      "id": "common-be",
-      "grid": {
-        "col": 5,
-        "row": 2
-      },
-      "artworkUrl": "https://i.discogs.com/WmMYqwQlPaa-4R_gsOds9OAVcH0X8ZYqk9rQRbTX8us/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MTE5/Ni0xNzI3NDY5NTU0/LTQ1NTIuanBlZw.jpeg"
-    },
-    {
-      "artist": "Dead Prez",
-      "title": "Let's Get Free",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Socialismo rivoluzionario su bassi ipnotici: più radicali di tutti",
-      "startHere": false,
-      "id": "dead-prez-let-s-get-free",
-      "grid": {
-        "col": 1,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/f2RmcBeoDuP49w_61em9WPp6z_gZnf1zORZbgzPTVEI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTM5/NS0xMTM5NjA4NzQ4/LmpwZWc.jpeg"
-    },
-    {
-      "artist": "Kanye West",
-      "title": "The College Dropout",
-      "year": 2004,
-      "country": "us",
-      "blurb": "Soul accelerato e ironia: il rap del ceto medio nero trova voce",
-      "startHere": false,
-      "id": "kanye-west-the-college-dropout",
-      "grid": {
-        "col": 2,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/bbYRxCngKfYkzKx5TUuYKGod4DpYv535H363fx8qaKE/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzQ0/NS0xNDg5ODEwNDA0/LTk3MDEuanBlZw.jpeg"
-    },
-    {
-      "artist": "Boogie Down Productions",
-      "title": "By All Means Necessary",
-      "year": 1988,
-      "country": "us",
-      "blurb": "KRS-One diventa The Teacher dopo la morte di Scott La Rock",
-      "startHere": false,
-      "id": "boogie-down-productions-by-all-means-necessary",
-      "grid": {
-        "col": 3,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/HdTXJppfqKC8fZ5T0oOxdQvxZrnc79A4ZKXP8UgdKZ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTM1/NS0xMzUxNDI0NzQ5/LTk5NDQuanBlZw.jpeg"
-    },
-    {
-      "artist": "Paris",
-      "title": "The Devil Made Me Do It",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Pantera nera della Bay Area: militanza senza sconti",
-      "startHere": false,
-      "id": "paris-the-devil-made-me-do-it",
-      "grid": {
-        "col": 4,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/WfdkTJqBJgzI5dUJjtw_HrVQZW3Xl9LULjBHD-3HblM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDU3/Mi0xNzc0Njk4NDky/LTY1NzAuanBlZw.jpeg"
-    },
-    {
-      "artist": "The Coup",
-      "title": "Steal This Album",
-      "year": 1998,
-      "country": "us",
-      "blurb": "Boots Riley: marxismo, funk e la ballata di Me and Jesus the Pimp",
-      "startHere": false,
-      "id": "the-coup-steal-this-album",
-      "grid": {
-        "col": 5,
-        "row": 3
-      },
-      "artworkUrl": "https://i.discogs.com/sJXKc9V5YUZTn2N8fyC6zvkN63SyKxZLa-rHrUj_CSQ/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODAy/Ni0xNTk5MzE5Nzc2/LTUzNjUuanBlZw.jpeg"
-    },
-    {
-      "artist": "Arrested Development",
-      "title": "3 Years, 5 Months and 2 Days in the Life Of...",
-      "year": 1992,
-      "country": "us",
-      "blurb": "Sud rurale e spiritualità: l'alternativa hippie al gangsta",
-      "startHere": false,
-      "id": "arrested-development-3-years-5-months-and-2-days-in-the-life-of",
-      "grid": {
-        "col": 1,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/0Gy7A8RrDTmwFxX8kUoY_zh7a9bU1vOgxu91Q_Ro7I8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0OTUy/LTE0NjExOTU2Mzkt/Nzc4NC5qcGVn.jpeg"
-    },
-    {
-      "artist": "Reflection Eternal",
-      "title": "Train of Thought",
-      "year": 2000,
-      "country": "us",
-      "blurb": "Kweli e Hi-Tek: l'artigianato lirico dell'era Rawkus",
-      "startHere": false,
-      "id": "reflection-eternal-train-of-thought",
-      "grid": {
-        "col": 2,
-        "row": 4
-      }
-    },
-    {
-      "artist": "Lupe Fiasco",
-      "title": "Food & Liquor",
-      "year": 2006,
-      "country": "us",
-      "blurb": "Nerd, fede e skateboard: la terza via del rap di Chicago",
-      "startHere": false,
-      "id": "lupe-fiasco-food-liquor",
-      "grid": {
-        "col": 3,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/KKm0H4pJl8Yj8m4lAo2adayWfhcbUVP5hOQXtWteUg0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMDQy/Mi0xNjc4MjcxODcx/LTk3MzguanBlZw.jpeg"
-    },
-    {
-      "artist": "Killer Mike",
-      "title": "R.A.P. Music",
-      "year": 2012,
-      "country": "us",
-      "blurb": "Con El-P ai beat: predica sudista, rabbia e reaganomics",
-      "startHere": false,
-      "id": "killer-mike-r-a-p-music",
-      "grid": {
-        "col": 4,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/i6MDaC89PVMwlFp7iO2tg-quT0pk1i_Rwnoyz5NfJSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODg4/MTQtMTQ3MDk2MDE2/OC03NTM3LnBuZw.jpeg"
-    },
-    {
-      "artist": "J. Cole",
-      "title": "2014 Forest Hills Drive",
-      "year": 2014,
-      "country": "us",
-      "blurb": "Senza featuring, doppio platino: il conscious per le masse",
-      "startHere": false,
-      "id": "j-cole-2014-forest-hills-drive",
-      "grid": {
-        "col": 5,
-        "row": 4
-      },
-      "artworkUrl": "https://i.discogs.com/n4zBVlKQ99ivn3LIBPXGvlvcdbo_Q6DH6W6ozLEJ5K0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MzY3/OTItMTY3NzU1MTU4/My04ODAyLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Immortal Technique",
-      "title": "Revolutionary Vol. 2",
-      "year": 2003,
-      "country": "us",
-      "blurb": "Complotti e classe operaia: il rap politico più duro degli anni zero",
-      "startHere": false,
-      "id": "immortal-technique-revolutionary-vol-2",
-      "grid": {
-        "col": 1,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/iTY7GZGcMEHW81-HXfhq0pcdbWPviRWOHRcApDepuf0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDUw/NDUtMTYzMDIyNzg4/OC04NzAwLmpwZWc.jpeg"
-    },
-    {
-      "artist": "Brand Nubian",
-      "title": "One for All",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Five Percenters su groove new jack: coscienza che balla",
-      "startHere": false,
-      "id": "brand-nubian-one-for-all",
-      "grid": {
-        "col": 2,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/ocfYATBc7k7JIx5Hkt01YvMNwJTM1Xva9YIgV1kf7O0/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzIw/MTA4LTE2MDkwNDYx/MDktNzExMi5qcGVn.jpeg"
-    },
-    {
-      "artist": "X-Clan",
-      "title": "To the East, Blackwards",
-      "year": 1990,
-      "country": "us",
-      "blurb": "Afrocentrismo teatrale e funk militante: vanglorious",
-      "startHere": false,
-      "id": "x-clan-to-the-east-blackwards",
-      "grid": {
-        "col": 3,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/OVJeimmUmHf_WNW0mNUp8MmM4WKmY_5Sc_E7DdMjJkM/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODAz/LTE0MTk1NTA0MDEt/MjAyOS5qcGVn.jpeg"
-    },
-    {
-      "artist": "2Pac",
-      "title": "2Pacalypse Now",
-      "year": 1991,
-      "country": "us",
-      "blurb": "L'esordio militante: Brenda's Got a Baby annuncia il poeta",
-      "startHere": false,
-      "id": "2pac-2pacalypse-now",
-      "grid": {
-        "col": 4,
-        "row": 5
-      },
-      "artworkUrl": "https://i.discogs.com/uRG-hyItwdIrPBWsS0zMeUB7DYf8fCIWcCicYbpaVTM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzEy/MzAtMTc2NTk3Mzk4/Mi02NzM0LmpwZWc.jpeg"
-    }
-  ]
+  {
+   "artist": "Kendrick Lamar",
+   "title": "To Pimp a Butterfly",
+   "year": 2015,
+   "country": "us",
+   "blurb": "Jazz, funk e trauma americano: il capolavoro politico del secolo",
+   "startHere": true,
+   "id": "kendrick-lamar-to-pimp-a-butterfly",
+   "artworkUrl": "https://i.discogs.com/mzZN2JyPeiMrz8YnZd04bKifNZ36K5zMECcfHvnTzFk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTc5/NTctMTQ0Mzk4MjAy/NC01NTk2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "title": "good kid, m.A.A.d city",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Romanzo di formazione a Compton: struttura narrativa impeccabile",
+   "startHere": true,
+   "id": "kendrick-lamar-good-kid-m-a-a-d-city",
+   "artworkUrl": "https://i.discogs.com/m8eUFdh6Dmu3VIwfNJUNI8Eht0dZfJyB9ycEYgatQdY/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzU5/NTMtMTU3MDQwNDc5/NS01Njk0LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Mos Def",
+   "title": "Black on Both Sides",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Rawkus al vertice: umanesimo, groove e la voce di Brooklyn",
+   "startHere": true,
+   "id": "mos-def-black-on-both-sides",
+   "artworkUrl": "https://i.discogs.com/LoV6nkJZhxQNDEsXgkr3ZBUy2a_rAkiJNVoysCnKaKY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzU5/Mi0xNjc5MzE5NzA0/LTk3NTcuanBlZw.jpeg"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "title": "DAMN.",
+   "year": 2017,
+   "country": "us",
+   "blurb": "Il Pulitzer al rap: peccato e redenzione in forma pop",
+   "startHere": false,
+   "id": "kendrick-lamar-damn",
+   "artworkUrl": "https://i.discogs.com/GpKKvCvX4NB3M7KCwKBmrE9CXNH9ugMvCpe_Abco2yQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTU5/NjUxLTE1MDM2MTA4/MzQtNzIyOS5wbmc.jpeg"
+  },
+  {
+   "artist": "Public Enemy",
+   "title": "Fear of a Black Planet",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Il muro di suono della Bomb Squad al suo apice paranoico",
+   "startHere": false,
+   "id": "public-enemy-fear-of-a-black-planet",
+   "artworkUrl": "https://i.discogs.com/iX1zU28PszoIkJJuyiP7dnV7QR5XTDAaZltOiIUttik/rs:fit/g:sm/q:90/h:588/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4OTU3/LTEyMDY1MzA5MjEu/anBlZw.jpeg"
+  },
+  {
+   "artist": "Fugees",
+   "title": "The Score",
+   "year": 1996,
+   "country": "us",
+   "blurb": "Il crossover consapevole: tre voci, un disco da venti milioni",
+   "startHere": false,
+   "id": "fugees-the-score",
+   "artworkUrl": "https://i.discogs.com/TdZvHvYsrravtGUuejZ-5QjnI10vj8TGEEnGBnGc5FM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTEz/MjgtMTc0MjU5NjYw/MS02MzM1LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Black Star",
+   "title": "Mos Def & Talib Kweli Are Black Star",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Il manifesto dell'underground consapevole di fine anni Novanta",
+   "startHere": false,
+   "id": "black-star-mos-def-talib-kweli-are-black-star",
+   "artworkUrl": "https://i.discogs.com/BxIMdlIIwhSIRu6pXZkT52FVGZQalXvGYuqkO8z57JI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwOTQ4/OTUtMTYzMDMzOTU0/Ny03OTA2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "The Roots",
+   "title": "Things Fall Apart",
+   "year": 1999,
+   "country": "us",
+   "blurb": "Il picco della band: Soulquarians, neo soul e coscienza",
+   "startHere": false,
+   "id": "the-roots-things-fall-apart",
+   "artworkUrl": "https://i.discogs.com/BUIgKZt5L6Q59QKseKsU7OLb7W300I6K-boW3vPyhpA/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNjY1/NzktMTYyNzgzNjg5/Ni0yOTc2LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Common",
+   "title": "Be",
+   "year": 2005,
+   "country": "us",
+   "blurb": "Kanye e Dilla in cabina: la maturità calda del rap di Chicago",
+   "startHere": false,
+   "id": "common-be",
+   "artworkUrl": "https://i.discogs.com/WmMYqwQlPaa-4R_gsOds9OAVcH0X8ZYqk9rQRbTX8us/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MTE5/Ni0xNzI3NDY5NTU0/LTQ1NTIuanBlZw.jpeg"
+  },
+  {
+   "artist": "Dead Prez",
+   "title": "Let's Get Free",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Socialismo rivoluzionario su bassi ipnotici: più radicali di tutti",
+   "startHere": false,
+   "id": "dead-prez-let-s-get-free",
+   "artworkUrl": "https://i.discogs.com/f2RmcBeoDuP49w_61em9WPp6z_gZnf1zORZbgzPTVEI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTM5/NS0xMTM5NjA4NzQ4/LmpwZWc.jpeg"
+  },
+  {
+   "artist": "Kanye West",
+   "title": "The College Dropout",
+   "year": 2004,
+   "country": "us",
+   "blurb": "Soul accelerato e ironia: il rap del ceto medio nero trova voce",
+   "startHere": false,
+   "id": "kanye-west-the-college-dropout",
+   "artworkUrl": "https://i.discogs.com/bbYRxCngKfYkzKx5TUuYKGod4DpYv535H363fx8qaKE/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzQ0/NS0xNDg5ODEwNDA0/LTk3MDEuanBlZw.jpeg"
+  },
+  {
+   "artist": "Boogie Down Productions",
+   "title": "By All Means Necessary",
+   "year": 1988,
+   "country": "us",
+   "blurb": "KRS-One diventa The Teacher dopo la morte di Scott La Rock",
+   "startHere": false,
+   "id": "boogie-down-productions-by-all-means-necessary",
+   "artworkUrl": "https://i.discogs.com/HdTXJppfqKC8fZ5T0oOxdQvxZrnc79A4ZKXP8UgdKZ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTM1/NS0xMzUxNDI0NzQ5/LTk5NDQuanBlZw.jpeg"
+  },
+  {
+   "artist": "Paris",
+   "title": "The Devil Made Me Do It",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Pantera nera della Bay Area: militanza senza sconti",
+   "startHere": false,
+   "id": "paris-the-devil-made-me-do-it",
+   "artworkUrl": "https://i.discogs.com/WfdkTJqBJgzI5dUJjtw_HrVQZW3Xl9LULjBHD-3HblM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDU3/Mi0xNzc0Njk4NDky/LTY1NzAuanBlZw.jpeg"
+  },
+  {
+   "artist": "The Coup",
+   "title": "Steal This Album",
+   "year": 1998,
+   "country": "us",
+   "blurb": "Boots Riley: marxismo, funk e la ballata di Me and Jesus the Pimp",
+   "startHere": false,
+   "id": "the-coup-steal-this-album",
+   "artworkUrl": "https://i.discogs.com/sJXKc9V5YUZTn2N8fyC6zvkN63SyKxZLa-rHrUj_CSQ/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODAy/Ni0xNTk5MzE5Nzc2/LTUzNjUuanBlZw.jpeg"
+  },
+  {
+   "artist": "Arrested Development",
+   "title": "3 Years, 5 Months and 2 Days in the Life Of...",
+   "year": 1992,
+   "country": "us",
+   "blurb": "Sud rurale e spiritualità: l'alternativa hippie al gangsta",
+   "startHere": false,
+   "id": "arrested-development-3-years-5-months-and-2-days-in-the-life-of",
+   "artworkUrl": "https://i.discogs.com/0Gy7A8RrDTmwFxX8kUoY_zh7a9bU1vOgxu91Q_Ro7I8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0OTUy/LTE0NjExOTU2Mzkt/Nzc4NC5qcGVn.jpeg"
+  },
+  {
+   "artist": "Reflection Eternal",
+   "title": "Train of Thought",
+   "year": 2000,
+   "country": "us",
+   "blurb": "Kweli e Hi-Tek: l'artigianato lirico dell'era Rawkus",
+   "startHere": false,
+   "id": "reflection-eternal-train-of-thought"
+  },
+  {
+   "artist": "Lupe Fiasco",
+   "title": "Food & Liquor",
+   "year": 2006,
+   "country": "us",
+   "blurb": "Nerd, fede e skateboard: la terza via del rap di Chicago",
+   "startHere": false,
+   "id": "lupe-fiasco-food-liquor",
+   "artworkUrl": "https://i.discogs.com/KKm0H4pJl8Yj8m4lAo2adayWfhcbUVP5hOQXtWteUg0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMDQy/Mi0xNjc4MjcxODcx/LTk3MzguanBlZw.jpeg"
+  },
+  {
+   "artist": "Killer Mike",
+   "title": "R.A.P. Music",
+   "year": 2012,
+   "country": "us",
+   "blurb": "Con El-P ai beat: predica sudista, rabbia e reaganomics",
+   "startHere": false,
+   "id": "killer-mike-r-a-p-music",
+   "artworkUrl": "https://i.discogs.com/i6MDaC89PVMwlFp7iO2tg-quT0pk1i_Rwnoyz5NfJSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODg4/MTQtMTQ3MDk2MDE2/OC03NTM3LnBuZw.jpeg"
+  },
+  {
+   "artist": "J. Cole",
+   "title": "2014 Forest Hills Drive",
+   "year": 2014,
+   "country": "us",
+   "blurb": "Senza featuring, doppio platino: il conscious per le masse",
+   "startHere": false,
+   "id": "j-cole-2014-forest-hills-drive",
+   "artworkUrl": "https://i.discogs.com/n4zBVlKQ99ivn3LIBPXGvlvcdbo_Q6DH6W6ozLEJ5K0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MzY3/OTItMTY3NzU1MTU4/My04ODAyLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Immortal Technique",
+   "title": "Revolutionary Vol. 2",
+   "year": 2003,
+   "country": "us",
+   "blurb": "Complotti e classe operaia: il rap politico più duro degli anni zero",
+   "startHere": false,
+   "id": "immortal-technique-revolutionary-vol-2",
+   "artworkUrl": "https://i.discogs.com/iTY7GZGcMEHW81-HXfhq0pcdbWPviRWOHRcApDepuf0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDUw/NDUtMTYzMDIyNzg4/OC04NzAwLmpwZWc.jpeg"
+  },
+  {
+   "artist": "Brand Nubian",
+   "title": "One for All",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Five Percenters su groove new jack: coscienza che balla",
+   "startHere": false,
+   "id": "brand-nubian-one-for-all",
+   "artworkUrl": "https://i.discogs.com/ocfYATBc7k7JIx5Hkt01YvMNwJTM1Xva9YIgV1kf7O0/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzIw/MTA4LTE2MDkwNDYx/MDktNzExMi5qcGVn.jpeg"
+  },
+  {
+   "artist": "X-Clan",
+   "title": "To the East, Blackwards",
+   "year": 1990,
+   "country": "us",
+   "blurb": "Afrocentrismo teatrale e funk militante: vanglorious",
+   "startHere": false,
+   "id": "x-clan-to-the-east-blackwards",
+   "artworkUrl": "https://i.discogs.com/OVJeimmUmHf_WNW0mNUp8MmM4WKmY_5Sc_E7DdMjJkM/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODAz/LTE0MTk1NTA0MDEt/MjAyOS5qcGVn.jpeg"
+  },
+  {
+   "artist": "2Pac",
+   "title": "2Pacalypse Now",
+   "year": 1991,
+   "country": "us",
+   "blurb": "L'esordio militante: Brenda's Got a Baby annuncia il poeta",
+   "startHere": false,
+   "id": "2pac-2pacalypse-now",
+   "artworkUrl": "https://i.discogs.com/uRG-hyItwdIrPBWsS0zMeUB7DYf8fCIWcCicYbpaVTM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzEy/MzAtMTc2NTk3Mzk4/Mi02NzM0LmpwZWc.jpeg"
+  }
+ ]
 }
