@@ -1,4 +1,4 @@
-import type { AlbumSamples, GenreMap, SampleLink } from "../types";
+import type { GenreMap } from "../types";
 import manifest from "./manifest.json";
 import redirects from "./redirects.json";
 
@@ -113,20 +113,6 @@ let searchPromise: Promise<SearchIndex> | undefined;
 export function loadSearchIndex(): Promise<SearchIndex> {
   searchPromise ??= import("./search-index.json").then((m) => m as unknown as SearchIndex);
   return searchPromise;
-}
-
-// ---- curated sample genealogy, fetched by the listening booth ----
-
-let samplesPromise: Promise<AlbumSamples[]> | undefined;
-
-export function loadSamples(): Promise<AlbumSamples[]> {
-  samplesPromise ??= import("./samples.json").then((m) => m.default as AlbumSamples[]);
-  return samplesPromise;
-}
-
-export async function samplesFor(globalId: string): Promise<SampleLink[]> {
-  const all = await loadSamples();
-  return all.find((s) => s.albumId === globalId)?.samples ?? [];
 }
 
 // ---- shared helpers ----

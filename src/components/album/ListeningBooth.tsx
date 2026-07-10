@@ -4,7 +4,6 @@ import { m } from "framer-motion";
 import type { Album, GenreMap } from "../../types";
 import { globalAlbumId } from "../../data";
 import { toggleCrate, useCrate } from "../../lib/crate";
-import { useSamples } from "../../hooks/useGenre";
 import { useMediaQuery } from "../../hooks/useMediaQuery";
 import Flag from "../shared/Flag";
 import AlbumCover from "../shared/AlbumCover";
@@ -23,7 +22,6 @@ export default function ListeningBooth({ genre, album }: Props) {
   const isMobile = useMediaQuery("(max-width: 700px)");
   const gid = globalAlbumId(genre.id, album.id);
   const inCrate = crate.includes(gid);
-  const samples = useSamples(gid);
 
   const close = () => navigate(`/room/${genre.id}`);
 
@@ -95,7 +93,7 @@ export default function ListeningBooth({ genre, album }: Props) {
             </button>
           </div>
 
-          <SampleDNA album={album} samples={samples} />
+          <SampleDNA album={album} />
         </div>
       </m.aside>
     </>

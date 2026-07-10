@@ -1,55 +1,33 @@
-import type { Album, SampleLink } from "../../types";
+import type { Album } from "../../types";
 import { whoSampledAlbumSearchUrl } from "../../lib/whoSampled";
 
-interface Props {
-  album: Album;
-  samples: SampleLink[];
-}
-
 /**
- * The sample genealogy panel. WhoSampled forbids embedding, so curated
- * entries link out directly and the gateway button opens the full tree.
+ * The doorway to the sample genealogy. WhoSampled forbids embedding,
+ * so this is just a pastel pencil line and one quiet button that opens
+ * the album's search over there.
  */
-export default function SampleDNA({ album, samples }: Props) {
+export default function SampleDNA({ album }: { album: Album }) {
   return (
     <section className="sample-dna" aria-label="Sample DNA">
-      <h3 className="sample-dna__title mono-label">Sample DNA</h3>
-      {samples.length > 0 ? (
-        <ul className="sample-dna__list">
-          {samples.map((s, i) => (
-            <li key={i} className="sample-dna__item">
-              <span className="sample-dna__direction mono-label">
-                {s.direction === "sampled_in" ? "sampled in" : "samples"}
-              </span>
-              <a
-                href={s.whoSampledUrl ?? whoSampledAlbumSearchUrl(album)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="sample-dna__link"
-              >
-                {s.direction === "sampled_in" ? (
-                  <>
-                    &ldquo;{s.trackTitle}&rdquo; → {s.byArtist}, &ldquo;{s.inTrack}&rdquo;
-                  </>
-                ) : (
-                  <>
-                    &ldquo;{s.trackTitle}&rdquo; ← {s.byArtist}, &ldquo;{s.inTrack}&rdquo;
-                  </>
-                )}
-              </a>
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <p className="sample-dna__empty">No curated lineage yet — the tree may still run deep.</p>
-      )}
+      <span className="pencil-line sample-dna__rule" aria-hidden="true" />
       <a
-        className="sample-dna__gateway"
+        className="sample-dna__btn"
         href={whoSampledAlbumSearchUrl(album)}
         target="_blank"
         rel="noopener noreferrer"
       >
-        WhoSampled ↗
+        <svg
+          className="sample-dna__icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <g fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+            <circle cx="10.5" cy="10.5" r="6.2" />
+            <path d="M15.2 15.4 L20 20.2" />
+          </g>
+        </svg>
+        whosampled
       </a>
     </section>
   );

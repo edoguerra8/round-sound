@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import type { GenreMap, SampleLink } from "../types";
-import { cachedGenre, loadGenre, loadStacks, samplesFor, type StackMap } from "../data";
+import type { GenreMap } from "../types";
+import { cachedGenre, loadGenre, loadStacks, type StackMap } from "../data";
 
 /** The per-room cover stacks for the lobby previews (single lazy chunk, cached). */
 export function useStacks(): StackMap | undefined {
@@ -75,19 +75,4 @@ export function useCrateItems(globalIds: string[]): CrateItem[] {
   }, [globalIds]);
 
   return items;
-}
-
-/** Curated sample links for one album (lazy chunk, cached). */
-export function useSamples(globalId: string): SampleLink[] {
-  const [samples, setSamples] = useState<SampleLink[]>([]);
-
-  useEffect(() => {
-    let alive = true;
-    samplesFor(globalId).then((s) => alive && setSamples(s));
-    return () => {
-      alive = false;
-    };
-  }, [globalId]);
-
-  return samples;
 }
