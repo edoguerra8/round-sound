@@ -1,14 +1,14 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import MuseumBadge from "../shared/MuseumBadge";
+import SpiralMark from "../shared/SpiralMark";
 import "../../styles/about.css";
 
 /** Room 0 — the manifesto. The philosophy of the place, hung like wall-text. */
 export default function About() {
   useEffect(() => {
-    document.title = "Room 0: The Manifesto — Diggers' Museum";
+    document.title = "Room 0: The Manifesto — Round Sound";
     return () => {
-      document.title = "Diggers' Museum — nothing is for sale";
+      document.title = "Round Sound — choose, and listen";
     };
   }, []);
 
@@ -22,7 +22,7 @@ export default function About() {
           <p className="wall-text">
             This is a record shop with no till. Every sleeve on these walls was dug up, listened
             to, argued over and finally hung — not to be sold, but to be found. Where a shop would
-            say <em>buy</em>, this museum says <em>listen</em>.
+            say <em>buy</em>, this place says <em>listen</em>.
           </p>
           <p className="wall-text">
             There is no algorithm in the building. No autoplay, no &ldquo;because you liked&rdquo;,
@@ -36,14 +36,16 @@ export default function About() {
           </p>
           <p className="wall-text">
             Admission is free. The checkout prints a receipt for a total of 0.00 —{" "}
-            <strong>paid in curiosity</strong>. Dig deeper.
+            <span className="hand-note">paid in curiosity</span>. Dig deeper.
           </p>
         </div>
 
-        <MuseumBadge className="about__badge" />
+        <div className="about__mark" aria-hidden="true">
+          <SpiralMark />
+        </div>
 
-        <Link to="/" className="header-btn about__back">
-          Enter the lobby →
+        <Link to="/" className="mono-label about__back">
+          ← enter the lobby
         </Link>
       </article>
     </main>

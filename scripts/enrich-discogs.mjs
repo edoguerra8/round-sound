@@ -51,7 +51,7 @@ function similarity(a, b) {
 async function search(album, attempt = 1) {
   const q = encodeURIComponent(`${album.artist} ${album.title}`);
   const url = `https://api.discogs.com/database/search?q=${q}&type=release&per_page=10&token=${TOKEN}`;
-  const res = await fetch(url, { headers: { "User-Agent": "DiggersMuseum/1.0" } });
+  const res = await fetch(url, { headers: { "User-Agent": "RoundSound/1.0" } });
   if (res.status === 429) {
     if (attempt > 4) throw new Error(`HTTP 429 after ${attempt} attempts`);
     const wait = 20000 * attempt;

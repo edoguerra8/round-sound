@@ -1,67 +1,42 @@
-.crate-drawer {
-  position: fixed;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: min(420px, 100%);
-  background: var(--bg-elevated);
-  border-left: 1px solid var(--line);
-  box-shadow: var(--shadow-drawer);
-  z-index: var(--z-drawer);
-  display: flex;
-  flex-direction: column;
-}
-
-.crate-drawer__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: var(--space-3) var(--space-4);
-  border-bottom: 1px solid var(--line);
-}
-
-.crate-drawer__title {
-  font-size: var(--text-lg);
-  text-transform: uppercase;
-}
-
-.crate-drawer__empty {
-  padding: var(--space-5) var(--space-4);
-}
+/* ——— the crate: same panel as the booth, rows + receipt footer ——— */
+/* the drawer shell (.booth) and topbar styles live in booth.css */
 
 .crate-drawer__scroll {
   overflow-y: auto;
-  padding: var(--space-4);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
+  padding: 20px 26px 44px;
+  flex: 1;
   overscroll-behavior: contain;
+}
+
+.crate-drawer__empty {
+  font-size: 24px;
+  color: var(--fg-muted);
+  text-align: center;
+  margin: 60px 0;
+  transform: rotate(-1deg);
 }
 
 .crate-drawer__list {
   list-style: none;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
 }
 
 .crate-item {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 14px;
   align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-2);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  background: var(--surface);
+  padding: 10px 0;
+  border-bottom: 1px dotted var(--line-dotted);
 }
 
 .crate-item__cover {
-  flex-shrink: 0;
-  width: 56px;
-  border-radius: 3px;
+  display: block;
+  width: 54px;
+  aspect-ratio: 1;
   overflow: hidden;
-  font-size: 16px;
+  border: 1px solid var(--sleeve-border);
+  font-size: 15px; /* scales the fallback typography */
 }
 
 .crate-item__info {
@@ -69,117 +44,69 @@
   flex-direction: column;
   gap: 2px;
   min-width: 0;
-  flex: 1;
 }
 
 .crate-item__title {
-  font-size: var(--text-sm);
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: var(--weight-strong);
   line-height: 1.3;
 }
 
-.crate-item__room {
-  color: var(--gold);
+.crate-item__meta {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
 }
 
 .crate-item__actions {
   display: flex;
-  gap: var(--space-1);
+  align-items: center;
+  gap: 4px;
 }
 
 .crate-item__discover,
 .crate-item__remove {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 1px solid var(--line-strong);
-  color: var(--fg-muted);
-  transition: all var(--dur-fast) ease;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--fg-faint);
+  padding: 6px;
+  transition: color var(--dur-fast) ease;
 }
 
-.crate-item__discover:hover {
-  border-color: var(--accent);
+.crate-item__discover:hover,
+.crate-item__remove:hover {
   color: var(--accent);
 }
 
-.crate-item__remove:hover {
-  border-color: var(--fg);
-  color: var(--fg);
-}
-
-/* ——— the receipt ——— */
+/* ——— the receipt footer ——— */
 .receipt {
-  align-self: center;
-  width: 100%;
-  max-width: 300px;
-  background: #fdfbf4;
-  color: #26221a;
+  margin-top: 28px;
+  border-top: 1.5px dashed var(--fg-veryfaint);
+  padding-top: 16px;
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  line-height: 1.7;
-  padding: var(--space-4) var(--space-3);
-  box-shadow: var(--shadow-sleeve);
-  animation: receipt-print var(--dur-slow) var(--ease-out-expo);
-  /* jagged bottom edge */
-  clip-path: polygon(
-    0 0, 100% 0, 100% calc(100% - 8px),
-    95% 100%, 90% calc(100% - 8px), 85% 100%, 80% calc(100% - 8px),
-    75% 100%, 70% calc(100% - 8px), 65% 100%, 60% calc(100% - 8px),
-    55% 100%, 50% calc(100% - 8px), 45% 100%, 40% calc(100% - 8px),
-    35% 100%, 30% calc(100% - 8px), 25% 100%, 20% calc(100% - 8px),
-    15% 100%, 10% calc(100% - 8px), 5% 100%, 0 calc(100% - 8px)
-  );
+  font-size: 11.5px;
+  color: #5d5240;
 }
 
-.receipt__row {
+.receipt__total {
   display: flex;
   justify-content: space-between;
   gap: var(--space-2);
 }
 
-.receipt__row--center {
-  justify-content: center;
-  letter-spacing: 0.14em;
-}
-
-.receipt__row--item .receipt__item-name {
-  max-width: 75%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.receipt__row--total {
-  font-weight: 700;
-}
-
-.receipt__divider {
-  overflow: hidden;
-  white-space: nowrap;
-  opacity: 0.6;
-}
-
-.receipt__paid {
-  margin-top: var(--space-2);
-  font-weight: 700;
-  letter-spacing: 0.2em;
-}
-
 .receipt__copy {
   display: block;
-  width: 100%;
-  margin-top: var(--space-3);
-  padding: 10px;
-  border: 1px dashed #26221a;
+  margin-top: 14px;
   font-family: inherit;
-  font-size: inherit;
+  font-size: 10px;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  transition: background var(--dur-fast) ease;
+  letter-spacing: 0.14em;
+  color: var(--fg-muted);
+  transition: color var(--dur-fast) ease;
 }
 
 .receipt__copy:hover {
-  background: #efe9d8;
+  color: var(--accent);
 }

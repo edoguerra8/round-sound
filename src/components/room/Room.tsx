@@ -1,17 +1,15 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
-import { resolveGenreId, yearRange } from "../../data";
+import { FAMILIES, resolveGenreId, yearRange } from "../../data";
 import { useGenre } from "../../hooks/useGenre";
 import RoomShelf from "./RoomShelf";
 import RoomCorridor from "./RoomCorridor";
-import RoomFilters, { albumMatches, EMPTY_FILTERS, filtersActive, type Filters } from "./RoomFilters";
 import ListeningBooth from "../album/ListeningBooth";
 import "../../styles/room.css";
 
 export default function Room() {
   const { genreId, albumId } = useParams();
-  const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
   const [showHistory, setShowHistory] = useState(false);
   const { genre, missing } = useGenre(genreId);
 
@@ -22,11 +20,9 @@ export default function Room() {
 
   useEffect(() => {
     if (!genre) return;
-    document.title = `${genre.title} — Diggers' Museum`;
-    document.documentElement.style.setProperty("--vinyl-accent", genre.palette.accent);
+    document.title = `${genre.title} — Round Sound`;
     return () => {
-      document.title = "Diggers' Museum — nothing is for sale";
-      document.documentElement.style.removeProperty("--vinyl-accent");
+      document.title = "Round Sound — choose, and listen";
     };
   }, [genre]);
 
@@ -40,8 +36,8 @@ export default function Room() {
     return (
       <main className="page room room--missing">
         <p className="wall-text">This room doesn&rsquo;t exist (yet).</p>
-        <Link to="/" className="header-btn">
-          Back to the lobby
+        <Link to="/" className="mono-label room__missing-back">
+          ← back to the lobby
         </Link>
       </main>
     );
@@ -65,58 +61,58 @@ export default function Room() {
 
   const [from, to] = yearRange(genre);
   const album = albumId ? genre.albums.find((a) => a.id === albumId) : undefined;
+  const wing = FAMILIES.find((f) => f.id === genre.family);
 
   return (
-    <main
-      className="page room"
-      style={
-        {
-          "--room-accent": genre.palette.accent,
-          "--room-bg": genre.palette.bg,
-        } as React.CSSProperties
-      }
-    >
-      <div className="room__wash" aria-hidden="true" />
-
+    <main className="page room">
       <header className="room__header">
-        <div className="room__heading">
-          <nav className="mono-label room__breadcrumb">
-            <Link to="/">lobby</Link> / {genre.family.replace("-", " & ")} wing
-          </nav>
-          <h1 className="room__title">{genre.title}</h1>
-          <p className="mono-label room__meta">
-            {genre.albums.length} records · {from}–{to}
-            {genre.tier && <span className="room__tier"> · tier {genre.tier}</span>}
+        <Link to="/" className="mono-label room__breadcrumb">
+          ← lobby / {(wing?.label ?? genre.family).toLowerCase()} wing
+        </Link>
+        <h1 className="room__title" key={genre.id}>
+          {genre.title}
+          <svg
+            className="room__squiggle"
+            viewBox="0 0 300 16"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 10 C 40 4, 70 13, 105 8 S 175 4, 210 9 S 270 6, 296 9"
+              pathLength={1}
+            />
+          </svg>
+        </h1>
+        <p className="room__meta">
+          {genre.albums.length} records · {from}–{to}
+        </p>
+        <p className="wall-text room__intro">{genre.intro}</p>
+        {genre.history && (
+          <>
+            <button
+              className="mono-label room__read-more"
+              onClick={() => setShowHistory((v) => !v)}
+              aria-expanded={showHistory}
+            >
+              {showHistory ? "− read less" : "+ read the wall text"}
+            </button>
+            {showHistory && (
+              <div className="room__history">
+                {genre.history.split("\n\n").map((para, i) => (
+                  <p key={i}>{para}</p>
+                ))}
+              </div>
+            )}
+          </>
+        )}
+        {genre.albums.some((a) => a.path) && (
+          <p className="mono-label room__path-hint">
+            the numbered sleeves mark a listening path — walk it in order
           </p>
-          <p className="wall-text room__intro">{genre.intro}</p>
-          {genre.history && (
-            <>
-              <button
-                className="mono-label room__read-more"
-                onClick={() => setShowHistory((v) => !v)}
-                aria-expanded={showHistory}
-              >
-                {showHistory ? "− read less" : "+ read more"}
-              </button>
-              {showHistory && (
-                <div className="wall-text room__history">
-                  {genre.history.split("\n\n").map((para, i) => (
-                    <p key={i}>{para}</p>
-                  ))}
-                </div>
-              )}
-            </>
-          )}
-          {genre.albums.some((a) => a.path) && (
-            <p className="mono-label room__path-hint">
-              the numbered sleeves mark a listening path — walk it in order
-            </p>
-          )}
-        </div>
-        <RoomFilters genre={genre} filters={filters} onChange={setFilters} />
+        )}
       </header>
 
-      <RoomShelf genre={genre} matches={(a) => albumMatches(filters, a)} filtersActive={filtersActive(filters)} />
+      <RoomShelf genre={genre} />
 
       <RoomCorridor genreId={genre.id} family={genre.family} />
 

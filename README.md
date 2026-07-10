@@ -1,4 +1,4 @@
-# Diggers' Museum
+# Round Sound
 
 **A record shop where nothing is for sale.**
 240 rooms · 5,000+ records — a starting point for understanding music.
@@ -22,10 +22,12 @@ the album on Apple Music. No algorithm, no queue: just choose, and listen.
 
 ## Design
 
-Paper & ink, inspired by vintage record-shop print: warm shop-paper light theme, warm-ink dark
-theme, self-hosted **Fraunces** display type, a circular museum badge, and a vinyl at the page
-edge that turns as you scroll (tinted by the room you're in). All graphics are original inline
-SVG; no external assets, fonts included.
+Warm-paper minimalism with a hand-drawn artist's touch (light only): one paper, one ink, one
+accent (needle-drop rust). The logo is a precise Archimedean spiral — a vinyl groove — generated
+programmatically as inline SVG (`SpiralMark.tsx`), drawn in on the lobby hero and slowly turning
+in the header. Self-hosted **Mansalva** for display and body, **Caveat** for handwritten margin
+notes, **Space Mono** for tiny uppercase labels. Light weights everywhere — never bold. All
+graphics are original inline SVG; no external assets, fonts included.
 
 ## Performance
 

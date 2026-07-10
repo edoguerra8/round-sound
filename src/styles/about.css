@@ -2,12 +2,12 @@
 .about {
   display: grid;
   place-items: center;
-  padding-bottom: var(--space-6);
+  padding: 0 var(--gutter) 90px;
 }
 
 .about__panel {
   max-width: 640px;
-  padding: clamp(2rem, 8vh, 5rem) var(--space-4) 0;
+  padding-top: clamp(2rem, 8vh, 5rem);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -19,26 +19,39 @@
 }
 
 .about__title {
-  font-size: var(--text-xl);
-  font-weight: 900;
-  font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1;
+  font-size: clamp(38px, 7vw, 64px);
+  line-height: 1;
 }
 
 .about__text {
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
-  border-left: 2px solid var(--line-strong);
+  border-left: 2px solid var(--accent);
   padding-left: var(--space-4);
 }
 
-.about__badge {
-  width: 84px;
-  height: 84px;
+.about__mark {
+  width: 64px;
+  height: 64px;
   align-self: center;
   margin-top: var(--space-3);
+  opacity: 0.6;
+  animation: spin-slow 60s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about__mark {
+    animation: none;
+  }
 }
 
 .about__back {
   align-self: center;
+  color: var(--fg-muted);
+  transition: color var(--dur-fast) ease;
+}
+
+.about__back:hover {
+  color: var(--accent);
 }

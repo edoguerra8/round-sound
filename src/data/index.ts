@@ -19,14 +19,7 @@ export interface GenreSummary {
   yearTo: number;
 }
 
-export interface CoverRef {
-  artist: string;
-  title: string;
-  artworkUrl?: string;
-}
-
 export const GENRE_SUMMARIES = manifest.genres as GenreSummary[];
-export const WING_MOSAICS = manifest.mosaics as Record<string, CoverRef[]>;
 export const TOTAL_RECORDS = GENRE_SUMMARIES.reduce((n, g) => n + g.albumCount, 0);
 
 const summaryIndex = new Map(GENRE_SUMMARIES.map((g) => [g.id, g]));
@@ -39,24 +32,24 @@ export function summariesOfFamily(family: string): GenreSummary[] {
   return GENRE_SUMMARIES.filter((g) => g.family === family);
 }
 
-export const FAMILIES: { id: string; label: string; tagline: string; history: string }[] = [
-  { id: "rock", label: "The Rock Wing", tagline: "Fuzz, distortion & rebellion", history: "" },
-  { id: "metal", label: "The Metal Wing", tagline: "Heavier, darker, louder", history: "" },
-  { id: "punk", label: "The Punk Wing", tagline: "Three chords, no rules", history: "" },
-  { id: "pop", label: "The Pop Wing", tagline: "Hooks built to last", history: "" },
-  { id: "hiphop", label: "The Hip-Hop Wing", tagline: "Kick, snare, dictionary", history: "" },
-  { id: "electronic", label: "The Electronic Wing", tagline: "Machines that dream", history: "" },
-  { id: "jazz", label: "The Jazz Wing", tagline: "From cool to cosmic", history: "" },
-  { id: "blues", label: "The Blues Wing", tagline: "Twelve bars, one truth", history: "" },
-  { id: "soul-rnb", label: "The Soul, Funk & R&B Wing", tagline: "Gospel gone electric", history: "" },
-  { id: "folk", label: "The Country & Folk Wing", tagline: "Wood, wire & grief", history: "" },
-  { id: "classical", label: "The Classical Wing", tagline: "Centuries of craft", history: "" },
-  { id: "jamaica", label: "The Reggae & Caribbean Wing", tagline: "Roots & echo", history: "" },
-  { id: "latin", label: "The Latin America Wing", tagline: "Clave & saudade", history: "" },
-  { id: "africa", label: "The Africa Wing", tagline: "Rhythms & spirits", history: "" },
-  { id: "asia", label: "The Asia & Middle East Wing", tagline: "Ancient & electric", history: "" },
-  { id: "europe", label: "The Europe & Mediterranean Wing", tagline: "Old world songs", history: "" },
-  { id: "experimental", label: "The Experimental Wing", tagline: "Boundaries pushed", history: "" },
+export const FAMILIES: { id: string; label: string }[] = [
+  { id: "rock", label: "Rock" },
+  { id: "metal", label: "Metal" },
+  { id: "punk", label: "Punk" },
+  { id: "pop", label: "Pop" },
+  { id: "hiphop", label: "Hip-Hop" },
+  { id: "electronic", label: "Electronic" },
+  { id: "jazz", label: "Jazz" },
+  { id: "blues", label: "Blues" },
+  { id: "soul-rnb", label: "Soul, Funk & R&B" },
+  { id: "folk", label: "Country & Folk" },
+  { id: "classical", label: "Classical" },
+  { id: "jamaica", label: "Reggae & Caribbean" },
+  { id: "latin", label: "Latin America" },
+  { id: "africa", label: "Africa" },
+  { id: "asia", label: "Asia & Middle East" },
+  { id: "europe", label: "Europe & Mediterranean" },
+  { id: "experimental", label: "Experimental" },
 ];
 
 // ---- rooms merged or renamed during reorganization keep working via redirects ----
@@ -85,16 +78,6 @@ export async function loadGenre(rawId: string): Promise<GenreMap | undefined> {
 
 export function cachedGenre(rawId: string): GenreMap | undefined {
   return genreCache.get(resolveGenreId(rawId));
-}
-
-// ---- crate stacks for the lobby, fetched when a wing first expands ----
-
-export type StackMap = Record<string, CoverRef[]>;
-let stacksPromise: Promise<StackMap> | undefined;
-
-export function loadStacks(): Promise<StackMap> {
-  stacksPromise ??= import("./stacks.json").then((m) => m.default as StackMap);
-  return stacksPromise;
 }
 
 // ---- compact search index, fetched when ⌘K opens ----

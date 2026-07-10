@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { m } from "framer-motion";
 import type { Album, GenreMap } from "../../types";
 import { globalAlbumId } from "../../data";
@@ -7,7 +7,7 @@ import { toggleCrate, useCrate } from "../../lib/crate";
 import { useSamples } from "../../hooks/useGenre";
 import { useMediaQuery } from "../../hooks/useMediaQuery";
 import Flag from "../shared/Flag";
-import SleeveArt from "./SleeveArt";
+import AlbumCover from "../shared/AlbumCover";
 import DiscoverButton from "./DiscoverButton";
 import SampleDNA from "./SampleDNA";
 import "../../styles/booth.css";
@@ -49,46 +49,49 @@ export default function ListeningBooth({ genre, album }: Props) {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
+        transition={{ duration: 0.3 }}
       />
       <m.aside
         className="booth"
         role="dialog"
         aria-label={`${album.title} by ${album.artist}`}
         {...drawerMotion}
-        transition={{ type: "spring", damping: 30, stiffness: 260 }}
+        transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
       >
         <header className="booth__topbar">
-          <span className="mono-label">
-            listening booth · <Link to={`/room/${genre.id}`}>{genre.title}</Link>
-          </span>
+          <span className="mono-label">listening booth</span>
           <button className="booth__close" onClick={close} aria-label="Close">
             ✕
           </button>
         </header>
 
         <div className="booth__scroll">
-          <SleeveArt album={album} />
+          <div className="booth__sleeve">
+            <AlbumCover album={album} size={600} priority />
+          </div>
 
           <div className="booth__heading">
             <p className="mono-label booth__artist">
               {album.artist} <Flag country={album.country} />
             </p>
             <h2 className="booth__title">{album.title}</h2>
-            <p className="mono-label booth__year">
-              {album.year}
-              {album.startHere && <span className="booth__start-chip"> · start here</span>}
-            </p>
+            <p className="booth__year">{album.year}</p>
+            {album.startHere && (
+              <p className="hand-note booth__start-note" aria-hidden="true">
+                start the room here
+              </p>
+            )}
           </div>
 
-          <p className="wall-text booth__blurb">{album.blurb}</p>
+          <p className="booth__blurb">{album.blurb}</p>
 
           <div className="booth__actions">
             <DiscoverButton album={album} />
             <button
-              className={inCrate ? "crate-toggle crate-toggle--in" : "crate-toggle"}
+              className="hand-note booth__crate-toggle"
               onClick={() => toggleCrate(gid)}
             >
-              {inCrate ? "✓ In your crate" : "+ Add to crate"}
+              {inCrate ? "✓ in your crate" : "+ add to the crate"}
             </button>
           </div>
 

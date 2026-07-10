@@ -1,50 +1,37 @@
-/* shared keyframes — vinyl physics & museum light */
+/* shared keyframes — the complete motion vocabulary of Round Sound */
 
-@keyframes vinyl-spin {
+/* spiral rotation (header 80s, footer 60s — set duration where used) */
+@keyframes spin-slow {
   to {
     transform: rotate(360deg);
   }
 }
 
-@keyframes spotlight-pulse {
-  0%,
-  100% {
-    box-shadow: 0 0 0 0 var(--spotlight), var(--shadow-sleeve);
-  }
-  50% {
-    box-shadow: 0 0 0 22px transparent, var(--shadow-sleeve);
+/* stroke draw-in for the spiral and the squiggle underline */
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
   }
 }
 
-@keyframes marquee-scroll {
+/* staggered hero entrance */
+@keyframes rise {
   from {
-    transform: translateX(0);
+    opacity: 0;
+    transform: translateY(18px);
   }
   to {
-    transform: translateX(-50%);
-  }
-}
-
-@keyframes needle-drop {
-  0% {
-    transform: rotate(-14deg);
-  }
-  60% {
-    transform: rotate(2deg);
-  }
-  100% {
-    transform: rotate(0deg);
-  }
-}
-
-@keyframes receipt-print {
-  from {
-    clip-path: inset(0 0 100% 0);
-    transform: translateY(-12px);
-  }
-  to {
-    clip-path: inset(0 0 0 0);
+    opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }
 

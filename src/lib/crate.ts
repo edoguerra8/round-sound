@@ -2,7 +2,7 @@ import { useSyncExternalStore } from "react";
 
 /** the personal crate — a wishlist where checkout costs nothing but curiosity */
 
-const STORAGE_KEY = "diggers-museum:crate";
+const STORAGE_KEY = "round-sound:crate";
 
 type Listener = () => void;
 const listeners = new Set<Listener>();
@@ -36,7 +36,11 @@ export function removeFromCrate(albumId: string) {
 }
 
 export function toggleCrate(albumId: string) {
-  crate.includes(albumId) ? removeFromCrate(albumId) : addToCrate(albumId);
+  if (crate.includes(albumId)) {
+    removeFromCrate(albumId);
+  } else {
+    addToCrate(albumId);
+  }
 }
 
 export function useCrate(): string[] {

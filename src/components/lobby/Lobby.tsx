@@ -1,13 +1,11 @@
 import { useCallback, useState } from "react";
 import { Link } from "react-router-dom";
-import { m } from "framer-motion";
 import { FAMILIES, GENRE_SUMMARIES, summariesOfFamily, TOTAL_RECORDS } from "../../data";
-import { useStacks } from "../../hooks/useGenre";
-import Marquee from "./Marquee";
+import SpiralMark from "../shared/SpiralMark";
 import WingSection from "./WingSection";
 import "../../styles/lobby.css";
 
-const WINGS_KEY = "diggers-museum:openWings";
+const WINGS_KEY = "round-sound:openWings";
 
 function loadOpenWings(): string[] {
   try {
@@ -20,7 +18,6 @@ function loadOpenWings(): string[] {
 }
 
 export default function Lobby() {
-  const stacks = useStacks();
   const [openWings, setOpenWings] = useState<string[]>(loadOpenWings);
 
   const toggleWing = useCallback((id: string) => {
@@ -31,59 +28,44 @@ export default function Lobby() {
     });
   }, []);
 
+  const wings = FAMILIES.map((family) => ({
+    family,
+    genres: summariesOfFamily(family.id),
+  })).filter((w) => w.genres.length > 0);
+
   return (
     <main className="page lobby">
       <section className="lobby__hero">
-        <m.p
-          className="mono-label lobby__kicker"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.15, duration: 0.8 }}
-        >
-          a record shop where nothing is for sale
-        </m.p>
-        <m.h1
-          className="lobby__title"
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-        >
-          DIGGERS&rsquo;
+        <div className="lobby__mark" aria-hidden="true">
+          <SpiralMark drawIn />
+        </div>
+        <h1 className="lobby__title">
+          Round
           <br />
-          MUSEUM
-        </m.h1>
-        <m.p
-          className="wall-text lobby__intro"
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.35, duration: 0.8 }}
-        >
-          {GENRE_SUMMARIES.length} rooms, {TOTAL_RECORDS} records — a starting point for understanding music.
-          Walk the wings, pick something, and <em>press play.</em>
-        </m.p>
+          Sound
+        </h1>
+        <p className="lobby__tagline">choose, and listen</p>
+        <p className="lobby__count">
+          {GENRE_SUMMARIES.length} rooms · {TOTAL_RECORDS} records
+        </p>
       </section>
 
-      <Marquee />
-
-      {FAMILIES.map((family) => {
-        const genres = summariesOfFamily(family.id);
-        if (genres.length === 0) return null;
-        return (
+      <section className="lobby__wings" aria-label="The wings">
+        {wings.map((w, i) => (
           <WingSection
-            key={family.id}
-            family={family}
-            genres={genres}
-            stacks={stacks}
-            expanded={openWings.includes(family.id)}
-            onToggle={() => toggleWing(family.id)}
+            key={w.family.id}
+            family={w.family}
+            genres={w.genres}
+            num={String(i + 1).padStart(2, "0")}
+            expanded={openWings.includes(w.family.id)}
+            onToggle={() => toggleWing(w.family.id)}
           />
-        );
-      })}
+        ))}
+      </section>
 
       <footer className="lobby__footer">
-        <p className="mono-label">no algorithm, no queue — just choose, and listen</p>
-        <Link to="/about" className="mono-label lobby__footer-link">
-          room 0: the manifesto →
+        <Link to="/about" className="lobby__footer-mark" aria-label="Room 0: the manifesto">
+          <SpiralMark />
         </Link>
       </footer>
     </main>

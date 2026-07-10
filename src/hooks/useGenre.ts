@@ -1,13 +1,6 @@
 import { useEffect, useState } from "react";
 import type { GenreMap, SampleLink } from "../types";
-import {
-  cachedGenre,
-  loadGenre,
-  loadStacks,
-  samplesFor,
-  type CoverRef,
-  type StackMap,
-} from "../data";
+import { cachedGenre, loadGenre, samplesFor } from "../data";
 
 /** Full room data, loaded on demand and cached. `missing` means the id resolves to nothing. */
 export function useGenre(genreId?: string): { genre?: GenreMap; missing: boolean } {
@@ -83,20 +76,3 @@ export function useSamples(globalId: string): SampleLink[] {
 
   return samples;
 }
-
-/** The 5-sleeve crate stacks for the lobby (single lazy chunk, cached). */
-export function useStacks(): StackMap | undefined {
-  const [stacks, setStacks] = useState<StackMap | undefined>();
-
-  useEffect(() => {
-    let alive = true;
-    loadStacks().then((s) => alive && setStacks(s));
-    return () => {
-      alive = false;
-    };
-  }, []);
-
-  return stacks;
-}
-
-export type { CoverRef };

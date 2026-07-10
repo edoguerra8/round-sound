@@ -1,9 +1,12 @@
+/* ——— the listening booth: right drawer on desktop, bottom sheet on a phone ——— */
+
 .booth-scrim {
   position: fixed;
   inset: 0;
-  background: color-mix(in srgb, var(--bg-sunken) 55%, transparent);
-  backdrop-filter: blur(3px);
-  z-index: calc(var(--z-drawer) - 1);
+  background: var(--scrim);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  z-index: var(--z-scrim);
   cursor: pointer;
 }
 
@@ -12,9 +15,9 @@
   top: 0;
   right: 0;
   bottom: 0;
-  width: min(480px, 100%);
-  background: var(--bg-elevated);
-  border-left: 1px solid var(--line);
+  width: min(470px, 92vw);
+  background: var(--bg);
+  border-left: 1.5px solid var(--line-strong);
   box-shadow: var(--shadow-drawer);
   z-index: var(--z-drawer);
   display: flex;
@@ -25,238 +28,189 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: var(--space-3) var(--space-4);
-  border-bottom: 1px solid var(--line);
+  padding: 18px 26px 0;
 }
 
-.booth__topbar a:hover {
-  color: var(--room-accent, var(--accent));
+.booth__topbar .mono-label {
+  font-size: 10px;
+  letter-spacing: 0.2em;
 }
 
 .booth__close {
-  font-size: var(--text-md);
+  font-size: 19px;
   color: var(--fg-muted);
   padding: 4px 8px;
+  transition: color var(--dur-fast) ease;
 }
 
 .booth__close:hover {
-  color: var(--fg);
+  color: var(--accent);
 }
 
 .booth__scroll {
   overflow-y: auto;
-  padding: var(--space-4);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
+  padding: 24px 26px 44px;
+  flex: 1;
   overscroll-behavior: contain;
 }
 
-/* ——— sleeve with vinyl peek ——— */
-.sleeve-art {
-  position: relative;
-  margin-top: var(--space-2);
-}
-
-.sleeve-art__jacket {
-  position: relative;
-  border-radius: 4px;
-  overflow: hidden;
-  box-shadow: var(--shadow-sleeve);
-  transition: transform var(--dur-fast) ease-out;
-  will-change: transform;
-  z-index: 2;
-  font-size: 64px;
-}
-
-.sleeve-art__vinyl {
-  position: absolute;
-  top: 4%;
-  right: 0;
-  width: 92%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at center,
-      var(--gold) 0 8%,
-      #111 9% 30%,
-      #1c1c1c 31% 33%,
-      #111 34% 52%,
-      #191919 53% 55%,
-      #111 56% 100%);
-  z-index: 1;
-  transition: transform var(--dur-slow) var(--ease-out-expo);
-}
-
-.sleeve-art:hover .sleeve-art__vinyl {
-  transform: translateX(18%) rotate(80deg);
-}
-
-.sleeve-art__price-tag {
-  position: absolute;
-  top: 14px;
-  left: -6px;
-  background: var(--accent);
-  color: var(--accent-ink);
-  padding: 6px 14px 6px 18px;
-  clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%);
-  letter-spacing: 0.22em;
-  z-index: 3;
-  box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.5);
+/* ——— the sleeve, hung slightly askew ——— */
+.booth__sleeve {
+  width: min(100%, 370px);
+  margin: 0 auto;
+  border: 1px solid var(--sleeve-border);
+  background: var(--sleeve-bg);
+  box-shadow: var(--shadow-booth);
+  transform: rotate(-1.2deg);
+  font-size: 64px; /* scales the fallback typography */
 }
 
 /* ——— heading ——— */
+.booth__heading {
+  text-align: center;
+  margin-top: 28px;
+}
+
 .booth__artist {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: var(--space-2);
-  color: var(--room-accent, var(--accent));
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
 }
 
 .booth__title {
-  font-size: var(--text-xl);
-  margin-top: 4px;
+  font-size: clamp(26px, 6vw, 36px);
+  font-weight: 440;
+  letter-spacing: -0.015em;
+  line-height: 1.05;
+  margin-top: 8px;
+  color: var(--fg);
 }
 
 .booth__year {
-  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--fg-faint);
+  margin-top: 12px;
 }
 
-.booth__start-chip {
-  color: var(--gold);
+.booth__start-note {
+  font-size: 22px;
+  margin-top: 8px;
+  transform: rotate(-1.5deg);
 }
 
 .booth__blurb {
-  border-left: 3px solid var(--room-accent, var(--accent));
-  padding-left: var(--space-3);
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--fg-body-strong);
+  margin: 20px auto 0;
+  max-width: 42ch;
+  text-align: center;
+  text-wrap: pretty;
 }
 
 /* ——— actions ——— */
 .booth__actions {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
 }
 
 .discover-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  min-height: 48px;
-  padding: 12px 20px;
-  border-radius: 999px;
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 440;
+  color: var(--accent-ink);
   background: var(--fg);
-  color: var(--bg);
-  font-weight: 640;
-  font-size: var(--text-md);
-  transition: background var(--dur-fast) ease, transform var(--dur-fast) var(--ease-spring), box-shadow var(--dur-med) ease;
+  padding: 13px 32px;
+  border-radius: 999px;
+  transition: transform 0.3s var(--ease-spring), background var(--dur-fast) ease;
 }
 
 .discover-btn:hover {
   background: var(--accent);
-  color: var(--accent-ink);
+  transform: scale(1.04) rotate(-1deg);
 }
 
-.discover-btn__play {
-  font-size: 0.72em;
+.booth__crate-toggle {
+  font-size: 22px;
+  transform: rotate(-1deg);
+  transition: color var(--dur-fast) ease;
 }
 
-.discover-btn:hover {
-  transform: translateY(-2px) scale(1.01);
-  box-shadow: var(--shadow-sleeve);
-}
-
-.discover-btn__arrow {
-  font-size: 1em;
-  opacity: 0.75;
-}
-
-.crate-toggle {
-  padding: 12px;
-  border-radius: var(--radius-md);
-  border: 1px dashed var(--line-strong);
-  color: var(--fg-muted);
-  font-family: var(--font-mono);
-  font-size: var(--text-sm);
-  transition: all var(--dur-fast) ease;
-}
-
-.crate-toggle:hover {
-  border-color: var(--gold);
+.booth__crate-toggle:hover {
   color: var(--fg);
 }
 
-.crate-toggle--in {
-  border-style: solid;
-  border-color: var(--gold);
-  color: var(--gold);
-}
-
-/* ——— sample DNA ——— */
+/* ——— sample DNA: mono labels, dotted rules, no box ——— */
 .sample-dna {
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  padding: var(--space-3);
-  background: var(--surface);
+  margin-top: 44px;
+  border-top: 1.5px solid var(--line-strong);
+  padding-top: 16px;
 }
 
 .sample-dna__title {
-  color: var(--room-accent, var(--accent));
-  margin-bottom: var(--space-2);
+  font-size: 10px;
+  letter-spacing: 0.2em;
 }
 
 .sample-dna__list {
   list-style: none;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-  margin-bottom: var(--space-3);
+  margin-top: 6px;
 }
 
 .sample-dna__item {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  padding: 10px 0;
+  border-bottom: 1px dotted var(--line-dotted);
 }
 
 .sample-dna__direction {
-  color: var(--gold);
+  font-size: 9.5px;
+  color: var(--fg-faint);
 }
 
 .sample-dna__link {
-  font-size: var(--text-sm);
-  line-height: 1.4;
+  font-size: 14px;
+  line-height: 1.45;
+  transition: color var(--dur-fast) ease;
 }
 
 .sample-dna__link:hover {
-  color: var(--room-accent, var(--accent));
+  color: var(--accent);
 }
 
 .sample-dna__empty {
-  font-size: var(--text-sm);
+  font-size: 14px;
   color: var(--fg-muted);
-  margin-bottom: var(--space-3);
+  margin-top: 10px;
 }
 
 .sample-dna__gateway {
   display: inline-block;
+  margin-top: 16px;
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 10.5px;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  padding: 10px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--line-strong);
-  transition: all var(--dur-fast) ease;
+  letter-spacing: 0.14em;
+  color: var(--fg-muted);
+  transition: color var(--dur-fast) ease;
 }
 
 .sample-dna__gateway:hover {
-  border-color: var(--room-accent, var(--accent));
-  color: var(--room-accent, var(--accent));
+  color: var(--accent);
 }
 
+/* ——— bottom sheet on a phone ——— */
 @media (max-width: 700px) {
   .booth {
     top: auto;
@@ -264,33 +218,10 @@
     right: 0;
     bottom: 0;
     width: 100%;
-    height: 86dvh;
+    max-height: 90dvh;
     border-left: none;
-    border-top: 1px solid var(--line);
-    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    border-top: 1.5px solid var(--line-strong);
+    border-radius: 18px 18px 0 0;
+    overflow: hidden;
   }
-}
-
-
-/* quiet secondary: the WhoSampled doorway */
-.sample-dna__gateway {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: var(--space-3);
-  min-height: 44px;
-  padding: 10px 18px;
-  border: 1.5px solid var(--line-strong);
-  border-radius: 999px;
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--fg-muted);
-  transition: border-color var(--dur-fast) ease, color var(--dur-fast) ease;
-}
-
-.sample-dna__gateway:hover {
-  border-color: var(--fg);
-  color: var(--fg);
 }

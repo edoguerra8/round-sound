@@ -1,21 +1,23 @@
 /* ————————————————————————————————————————————
-   DIGGERS' MUSEUM — design tokens
-   A record shop where nothing is for sale.
-   Paper & ink: warm shop-paper by day, warm ink by night.
+   ROUND SOUND — design tokens
+   Warm-paper minimalism with a hand-drawn touch.
+   One paper, one ink, one accent. Light only.
    ———————————————————————————————————————————— */
 
 :root {
+  color-scheme: light;
+
   /* type */
-  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --font-body: "Archivo", system-ui, sans-serif;
+  --font-display: "Mansalva", "Shantell Sans", cursive;
+  --font-body: var(--font-display);
+  --font-hand: "Caveat", cursive;
   --font-mono: "Space Mono", "SF Mono", ui-monospace, monospace;
 
-  --text-xs: 0.6875rem;
-  --text-sm: 0.8125rem;
-  --text-md: 1rem;
-  --text-lg: 1.375rem;
-  --text-xl: clamp(1.75rem, 4vw, 2.75rem);
-  --text-hero: clamp(2.75rem, 9vw, 7.5rem);
+  /* weights are LIGHT everywhere — never bold */
+  --weight-heading: 320;
+  --weight-subhead: 340;
+  --weight-body: 380;
+  --weight-strong: 420;
 
   /* rhythm */
   --space-1: 0.25rem;
@@ -25,64 +27,49 @@
   --space-5: 2.5rem;
   --space-6: 4rem;
 
-  --radius-sm: 4px;
-  --radius-md: 10px;
-  --radius-lg: 20px;
+  --gutter: clamp(20px, 5vw, 60px);
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-draw: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-fast: 180ms;
   --dur-med: 420ms;
   --dur-slow: 900ms;
 
-  --header-h: 64px;
-  --z-drawer: 40;
-  --z-header: 50;
-  --z-omni: 60;
-  --z-noise: 80;
-}
+  --z-drawer: 61;
+  --z-scrim: 60;
+  --z-omni: 70;
+  --z-noise: 90;
 
-/* paper — the shop by day (default) */
-:root,
-[data-theme="light"] {
-  color-scheme: light;
-  --bg: #f1e6cf;              /* shop paper */
-  --bg-elevated: #f7efdd;
-  --bg-sunken: #e5d6b6;
-  --surface: #fbf5e7;
-  --line: #d6c5a0;
-  --line-strong: #ab9a72;
-  --fg: #211b12;              /* warm ink */
-  --fg-muted: #5f5340;
-  --fg-faint: #94856388;
-  --accent: #c2491d;          /* needle-drop rust */
-  --accent-ink: #fbf5e7;
-  --gold: #9c7327;            /* ochre plaque */
-  --spotlight: rgba(194, 73, 29, 0.1);
-  --shadow-sleeve: 0 20px 50px -20px rgba(70, 50, 20, 0.45);
-  --shadow-drawer: -30px 0 80px -30px rgba(70, 50, 20, 0.4);
+  /* paper & ink */
+  --bg: #f6efdf;               /* warm paper */
+  --fg: #57492f;               /* ink */
+  --fg-heading: #6f6045;       /* headings, a shade lighter */
+  --fg-body-strong: #4c4232;   /* long-form reading text */
+  --fg-soft: #8a7a58;          /* the "choose, and listen" tone */
+  --fg-muted: #7a6b51;
+  --fg-faint: #b3a17c;
+  --fg-veryfaint: #c3b28c;
+
+  --line: #ddceac;
+  --line-strong: #a8946c;
+  --line-dotted: #e4d7b8;
+
+  --sleeve-bg: #ece0c2;
+  --sleeve-border: #d9caa6;
+
+  --accent: #c9541e;           /* needle-drop rust */
+  --accent-ink: #f6efdf;
+
+  --selection: #ecd9b4;
+  --scrim: rgba(42, 35, 24, 0.38);
+
+  --shadow-sleeve: 0 16px 34px -18px rgba(74, 56, 24, 0.55);
+  --shadow-sleeve-hover: 0 26px 44px -18px rgba(74, 56, 24, 0.6);
+  --shadow-booth: 0 28px 52px -24px rgba(74, 56, 24, 0.6);
+  --shadow-drawer: -30px 0 80px -30px rgba(60, 45, 18, 0.5);
+
   --grain-opacity: 0.05;
-}
-
-/* ink — the museum at night */
-[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #14100b;
-  --bg-elevated: #1c1710;
-  --bg-sunken: #0b0906;
-  --surface: #241e15;
-  --line: #372c1f;
-  --line-strong: #55482f;
-  --fg: #efe3c8;
-  --fg-muted: #ab9c7d;
-  --fg-faint: #716450;
-  --accent: #e86234;
-  --accent-ink: #170702;
-  --gold: #cfa759;
-  --spotlight: rgba(232, 98, 52, 0.14);
-  --shadow-sleeve: 0 24px 60px -18px rgba(0, 0, 0, 0.75);
-  --shadow-drawer: -30px 0 80px -20px rgba(0, 0, 0, 0.8);
-  --grain-opacity: 0.06;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -8,7 +8,7 @@ import { useLocation, useNavigationType } from "react-router-dom";
  * is an overlay on its room, so opening/closing it never moves the scroll.
  */
 
-const keyFor = (pathname: string) => `diggers-museum:scroll:${pathname.replace(/\/album\/.*$/, "")}`;
+const keyFor = (pathname: string) => `round-sound:scroll:${pathname.replace(/\/album\/.*$/, "")}`;
 
 if ("scrollRestoration" in window.history) {
   window.history.scrollRestoration = "manual";
