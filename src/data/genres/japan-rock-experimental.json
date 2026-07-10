@@ -7,14 +7,14 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Giappone: rock & sperimentazione: 20 album essenziali.",
+ "intro": "Japanese rock built an experimental tradition running parallel to, and often more extreme than, its Western counterparts, from the late-1960s folk-rock underground through noise, psychedelia and free improvisation. It absorbed Western rock, psych and prog while filtering them through distinctly Japanese ideas about repetition, ritual and extremity. The result is a decades-long lineage that treats sound itself, whether feedback, drone or silence, as the primary material of rock.",
  "albums": [
   {
    "artist": "Happy End",
    "title": "Kazemachi Roman",
    "year": 1971,
    "country": "jp",
-   "blurb": "Il disco che inventò il rock in giapponese: folk-rock alla West Coast e liriche di Takashi Matsumoto.",
+   "blurb": "The record that invented Japanese-language rock: West Coast folk-rock and Takashi Matsumoto's lyrics",
    "startHere": true,
    "id": "happy-end-kazemachi-roman"
   },
@@ -23,7 +23,7 @@
    "title": "Long Season",
    "year": 1996,
    "country": "jp",
-   "blurb": "Un'unica suite dub-pop di 35 minuti: il capolavoro sospeso e commovente di Shinji Sato.",
+   "blurb": "A single 35-minute dub-pop suite: Shinji Sato's suspended, moving masterpiece",
    "id": "fishmans-long-season",
    "artworkUrl": "https://i.discogs.com/s_Fq8roLffQav67FxRB9IBrIpSy1zr72tDrXB6ufeJk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjIw/MzgtMTcwNDk5Mzk5/MS01NTMyLmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Super æ",
    "year": 1998,
    "country": "jp",
-   "blurb": "Dal noise all'estasi tribale-psichedelica: batterie multiple e trance cosmica di Yamataka Eye.",
+   "blurb": "From noise to tribal-psychedelic ecstasy: Yamataka Eye's multiple drums and cosmic trance",
    "id": "boredoms-super-ae",
    "artworkUrl": "https://i.discogs.com/eMoH66zJ7bNBKnH_GuI2E1J6Iz1VwwaDq6ADvwobrcg/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzM2/OC0xNDM0MDMyMzU5/LTc2MzQuanBlZw.jpeg"
   },
@@ -41,7 +41,7 @@
    "title": "Kuchu Camp",
    "year": 1996,
    "country": "jp",
-   "blurb": "Dub, pop e malinconia galleggiante: 'Night Cruising' e il suono più iconico della band.",
+   "blurb": "Dub, pop and floating melancholy: 'Night Cruising' and the band's most iconic sound",
    "startHere": false,
    "id": "fishmans-kuchu-camp",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/41/2a/6b/412a6bcb-68ac-e2f1-9598-198ffa36cdaf/00602567908593.rgb.jpg/600x600bb.jpg",
@@ -52,7 +52,7 @@
    "title": "Hosono House",
    "year": 1973,
    "country": "jp",
-   "blurb": "L'ex Happy End registra un capolavoro folk-rock casalingo prima di inventare la techno-pop con gli YMO.",
+   "blurb": "The ex-Happy End member cuts a homemade folk-rock masterpiece before inventing techno-pop with YMO",
    "startHere": false,
    "id": "haruomi-hosono-hosono-house",
    "artworkUrl": "https://i.discogs.com/IXnr4j4TTydOGnRgne33thGFV7gfaiG0d4UaSmTpiEE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjMz/MjgxLTE1MzkyNTk3/ODUtNzY1Ny5qcGVn.jpeg"
@@ -62,7 +62,7 @@
    "title": "'77 Live",
    "year": 1991,
    "country": "jp",
-   "blurb": "Il feedback più radicale e leggendario del Giappone underground: rock nichilista al limite del noise.",
+   "blurb": "The most radical, legendary feedback of underground Japan: nihilist rock on the edge of noise",
    "startHere": false,
    "id": "les-rallizes-denudes-77-live",
    "artworkUrl": "https://i.discogs.com/6Z7MVkwCwFUFrcucjQbcgdX297SJiuaUAe8uFn2-5M8/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDQy/MzMtMTYzMTYxMDg0/NS0xNzc1LmpwZWc.jpeg"
@@ -72,7 +72,7 @@
    "title": "Satori",
    "year": 1971,
    "country": "jp",
-   "blurb": "Heavy psych proto-metal con voce ululante e riff da raga: uno dei dischi hard più visionari dell'epoca.",
+   "blurb": "Heavy psych proto-metal with a howling voice and raga riffs: one of the era's most visionary hard records",
    "startHere": false,
    "id": "flower-travellin-band-satori",
    "artworkUrl": "https://i.discogs.com/4FWb8YHwQ3lqBV77uGq5EhOhyM9hGBKnjPUe0S6CXJI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzcz/ODMtMTUxMDk3NTEy/Ni0zMjQzLmpwZWc.jpeg"
@@ -82,7 +82,7 @@
    "title": "Pink",
    "year": 2005,
    "country": "jp",
-   "blurb": "Drone, stoner e shoegaze fusi in una parete di suono: il disco che portò i Boris nel mondo.",
+   "blurb": "Drone, stoner and shoegaze fused into a wall of sound: the record that took Boris global",
    "startHere": false,
    "id": "boris-pink",
    "artworkUrl": "https://i.discogs.com/SFkNLB0w0lNIeYu6b7t2xdEJmSHIa6TEdgThsVtHm10/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMjk2/NS0xNzE0MzY4NzEw/LTI1NTEuanBlZw.jpeg"
@@ -92,7 +92,7 @@
    "title": "Pulse Demon",
    "year": 1996,
    "country": "jp",
-   "blurb": "Il vertice del noise mondiale: Masami Akita costruisce muri di rumore puro e implacabile.",
+   "blurb": "The summit of world noise: Masami Akita builds walls of pure, relentless sound",
    "startHere": false,
    "id": "merzbow-pulse-demon",
    "artworkUrl": "https://i.discogs.com/AOhYKtruD0E6XlD2TriQ9KAnPVgL3tF7_RHFJb-3cSk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjUx/NDkyLTE2MDYwMDY3/NTMtODQyNS5qcGVn.jpeg"
@@ -102,7 +102,7 @@
    "title": "Hypnotic Underworld",
    "year": 2004,
    "country": "jp",
-   "blurb": "Psichedelia acid-folk cosmica: il collettivo di Masaki Batoh tra raga, jazz e trance rituale.",
+   "blurb": "Cosmic acid-folk psychedelia: Masaki Batoh's collective between raga, jazz and ritual trance",
    "startHere": false,
    "id": "ghost-hypnotic-underworld",
    "artworkUrl": "https://i.discogs.com/ySGvKeyZ55WKoNIrxkWW4NU0RWF58lu0P4HVRvGuVlM/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM1/NTQtMTQyODAxNDY3/Ni02MTYxLmpwZWc.jpeg"
@@ -112,7 +112,7 @@
    "title": "La Nòvia",
    "year": 2000,
    "country": "jp",
-   "blurb": "Space-rock cosmico interminabile: Kawabata Makoto e la sua orchestra psichedelica in delirio.",
+   "blurb": "Endless cosmic space-rock: Kawabata Makoto and his psychedelic orchestra in delirium",
    "startHere": false,
    "id": "acid-mothers-temple-la-novia",
    "artworkUrl": "https://i.discogs.com/fTqlEOMD9sb3hzsk0tERSOlTjgX3KUyHoz31-zFShyQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTE1/NjMtMTQ5MTYyMDg2/MS04NDYzLmpwZWc.jpeg"
@@ -122,7 +122,7 @@
    "title": "Made in USA",
    "year": 1994,
    "country": "jp",
-   "blurb": "L'esportazione dello Shibuya-kei: lounge, easy listening e ironia pop kitsch della Tokyo cool.",
+   "blurb": "The Shibuya-kei export: lounge, easy listening and kitschy pop irony from cool Tokyo",
    "startHere": false,
    "id": "pizzicato-five-made-in-usa",
    "artworkUrl": "https://i.discogs.com/Gr4OTHabCxbMoxEXJMBwCjlxlf75k6PJSh4rYP9CRtw/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzU4/NS0xMjkzMTEyNTA5/LmpwZWc.jpeg"
@@ -132,7 +132,7 @@
    "title": "How to Live with a Phantom",
    "year": 2011,
    "country": "jp",
-   "blurb": "L'ex Yura Yura Teikoku vira su un pop-soul obliquo e ipnotico: eleganza aliena e straniante.",
+   "blurb": "The ex-Yura Yura Teikoku member turns to oblique, hypnotic pop-soul: alien, disorienting elegance",
    "startHere": false,
    "id": "shintaro-sakamoto-how-to-live-with-a-phantom",
    "artworkUrl": "https://i.discogs.com/Z6OxSXX5I-829_4g577dz0cbkLbLnEp9iZjD7yz-JF0/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcz/NTQtMTM0NjY4MDA2/OS0yMjU2LmpwZWc.jpeg"
@@ -142,7 +142,7 @@
    "title": "Yura Yura Teikoku",
    "year": 2007,
    "country": "jp",
-   "blurb": "Il trio psichedelico più influente del rock giapponese moderno: groove ipnotici e minimalismo acido.",
+   "blurb": "The most influential psychedelic trio in modern Japanese rock: hypnotic grooves and acid minimalism",
    "startHere": false,
    "id": "yura-yura-teikoku-yura-yura-teikoku",
    "artworkUrl": "https://i.discogs.com/CQHgU8IB-gZW3G9APn6DwAyUfp4Z1L60HWrfKrZ4UmI/rs:fit/g:sm/q:90/h:832/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDQ3/NjM4LTE2NzEyOTE1/NzQtNDQ2Ni5qcGVn.jpeg"
@@ -152,7 +152,7 @@
    "title": "Misora",
    "year": 1972,
    "country": "jp",
-   "blurb": "Il primo album folk femminile giapponese: fingerpicking delicato prodotto da Haruomi Hosono.",
+   "blurb": "The first Japanese female folk album: delicate fingerpicking produced by Haruomi Hosono",
    "startHere": false,
    "id": "sachiko-kanenobu-misora",
    "artworkUrl": "https://i.discogs.com/FNRTMB5LBplReKvQ9QtUAEvQzMWpC4NkXyCGRzcIpXM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTE1/MTgwLTE2MDEwNTYw/MDItMjcwMy5qcGVn.jpeg"
@@ -162,7 +162,7 @@
    "title": "Vacant World",
    "year": 1968,
    "country": "jp",
-   "blurb": "Folk-rock oscuro e teatrale: uno dei primi dischi rock giapponesi davvero originali e inquietanti.",
+   "blurb": "Dark, theatrical folk-rock: one of the first truly original and unsettling Japanese rock records",
    "startHere": false,
    "id": "jacks-vacant-world",
    "artworkUrl": "https://i.discogs.com/z-4yu7kU3soYAfzKsYJbuu0a89Rvgf5sflDVdgGHc3c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTAw/NjEtMTQ3MTcxMDA5/Ny00NzMwLmpwZWc.jpeg"
@@ -172,7 +172,7 @@
    "title": "Hyderomastgroningem",
    "year": 1995,
    "country": "jp",
-   "blurb": "Duo basso-batteria di Tatsuya Yoshida: prog spastico e frenetico cantato in lingua inventata.",
+   "blurb": "Tatsuya Yoshida's bass-drums duo: spastic, frenetic prog sung in an invented language",
    "startHere": false,
    "id": "ruins-hyderomastgroningem",
    "artworkUrl": "https://i.discogs.com/mE54EZ91YTCIwIDz9bbky_aIp_IDe5clESsHpXkuaQk/rs:fit/g:sm/q:90/h:575/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTg0/Ny0xMTQ2OTcyNjQx/LmpwZWc.jpeg"
@@ -182,7 +182,7 @@
    "title": "Watashi Dake?",
    "year": 1981,
    "country": "jp",
-   "blurb": "Voce e chitarra spoglie del sommo sciamano del suono giapponese: minimalismo lacerante e assoluto.",
+   "blurb": "Bare voice and guitar from the supreme shaman of Japanese sound: searing, absolute minimalism",
    "startHere": false,
    "id": "keiji-haino-watashi-dake",
    "artworkUrl": "https://i.discogs.com/ZqOj7WHAUG2kG7jiNNtHUfUeXh48qOvUFr228t-d3AA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDQz/ODM4LTE2NDUxMzEy/MzgtNzU5Ni5qcGVn.jpeg"
@@ -192,7 +192,7 @@
    "title": "Nipponjin",
    "year": 1975,
    "country": "jp",
-   "blurb": "Prog cosmico alla Pink Floyd con il giovane Kitaro alle tastiere: viaggio spaziale nipponico.",
+   "blurb": "Pink Floyd-style cosmic prog with a young Kitaro on keys: a Japanese space voyage",
    "startHere": false,
    "id": "far-east-family-band-nipponjin",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/aa/13/b4aa1313-4f5b-82d9-672d-1505e77ec178/COKM-42901.jpg/600x600bb.jpg",
@@ -203,10 +203,11 @@
    "title": "Reality in Love",
    "year": 1986,
    "country": "jp",
-   "blurb": "Ambient-pop cinematografico oggi cult tra i fan del vaporwave e dell'ambient giapponese.",
+   "blurb": "Cinematic ambient-pop now a cult favorite among vaporwave and Japanese ambient fans",
    "startHere": false,
    "id": "toshifumi-hinata-reality-in-love",
    "artworkUrl": "https://i.discogs.com/3MMLDvJHgcytLP6JWLwurbSDExoXGKC25ax_pJLOu1s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTA4/NzIwLTE3MzgyNTAz/OTEtODIyNC5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Happy End's 1971 fusion of West Coast folk-rock with Japanese lyrics settled a long debate over whether rock could be sung authentically in Japanese, opening the door for Haruomi Hosono's parallel path from folk singer-songwriter to techno-pop pioneer with Yellow Magic Orchestra. Alongside that lineage, a more extreme underground took shape: Les Rallizes Dénudés turned feedback into ritual nihilism, Flower Travellin' Band forged a visionary heavy psych, and free-improv and noise figures like Keiji Haino and Merzbow pushed Japanese music toward the outer edges of sound itself.\n\nThe 1990s and 2000s saw this experimental impulse diversify further: Fishmans folded dub and pop into aching, suspended song structures, Boredoms moved from noise chaos to tribal-psychedelic trance, and Boris, Acid Mothers Temple and Ghost carried drone, space-rock and acid-folk psychedelia to new extremes and international audiences. Together with Shibuya-kei's ironic pop collage and later figures like Yura Yura Teikoku, this body of work established Japan as one of rock's most consistently radical and self-sufficient experimental cultures."
 }

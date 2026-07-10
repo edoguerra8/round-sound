@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Rock psichedelico: 23 album essenziali.",
+ "intro": "Psychedelic Rock translated the era's expanded consciousness into music through backward tapes, sitars, fuzz-toned guitars and studio experimentation, blooming in San Francisco and London between 1966 and 1969. The Beatles' studio adventurism, Pink Floyd's cosmic whimsy and Jimi Hendrix's reinvented guitar language all trace back to this brief, dazzlingly inventive moment.",
+ "history": "Psychedelic rock emerged as musicians sought sounds to match the era's drug culture and expanding studio technology. The Beatles' Revolver introduced backward tape loops and Indian instrumentation, while Sgt. Pepper's treated the album itself as a unified artistic statement, a shift felt across the genre from Pink Floyd's Syd Barrett-led whimsy to The Doors' shadowy, poetic California sound. San Francisco's ballroom scene, centered on the Fillmore and Jefferson Airplane, Grateful Dead and Quicksilver Messenger Service, developed a looser, more improvisational strand tied directly to the 1967 Summer of Love, while Jimi Hendrix redefined electric guitar technique almost single-handedly.\n\nThe genre quickly went global and eclectic: Brazil's Os Mutantes fused tropicalismo with studio psychedelia, Texas's 13th Floor Elevators pursued a more evangelical, jug-driven lysergic vision, and Britain produced its own baroque strand through The Zombies and Small Faces. By 1969-70 the era's optimism curdled, with the Manson murders and Altamont often cited as symbolic endpoints, but psychedelia's studio techniques and expanded harmonic palette fed directly into progressive rock, krautrock and decades of subsequent psych revivals.",
  "albums": [
   {
    "artist": "The Beatles",
    "title": "Revolver",
    "year": 1966,
    "country": "gb",
-   "blurb": "Nastri al contrario e Tomorrow Never Knows: lo studio diventa strumento",
+   "blurb": "Backward tapes and Tomorrow Never Knows: the studio becomes an instrument",
    "startHere": true,
    "id": "the-beatles-revolver",
    "artworkUrl": "https://i.discogs.com/F0b4RjNU5mGz9FPhYgtDLKoMNwOPkecN-jZwrd59PiU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjU0/MTc4LTE1MDE3NjQ4/OTQtMTkzMS5qcGVn.jpeg",
@@ -25,7 +26,7 @@
    "title": "Sgt. Pepper's Lonely Hearts Club Band",
    "year": 1967,
    "country": "gb",
-   "blurb": "L'album come opera totale: il 1967 ruota attorno a questo disco",
+   "blurb": "The album as total artwork: 1967 revolves around this record",
    "id": "the-beatles-sgt-pepper-s-lonely-hearts-club-band",
    "artworkUrl": "https://i.discogs.com/JNbAKGFjLM_LrPZVRlNtWlYTgpUwXTZcqbC5okuCP-M/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTQ5/Ny0xNDU2MDQ3Mzgz/LTk0ODkuanBlZw.jpeg"
   },
@@ -34,7 +35,7 @@
    "title": "The Piper at the Gates of Dawn",
    "year": 1967,
    "country": "gb",
-   "blurb": "La psichedelia inglese di Barrett: fiabe spaziali e caos controllato",
+   "blurb": "Barrett's English psychedelia: space fairy tales and controlled chaos",
    "id": "pink-floyd-the-piper-at-the-gates-of-dawn",
    "artworkUrl": "https://i.discogs.com/F010ow9i7Nal3gtgMfOFeBl64tpYYEdIHEYhUKNrA0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTM1/MjEtMTYzNzE2NDY5/NS04NDY2LmpwZWc.jpeg",
    "path": 2
@@ -44,7 +45,7 @@
    "title": "Are You Experienced",
    "year": 1967,
    "country": "us",
-   "blurb": "La chitarra elettrica riscritta da zero: debutto senza precedenti",
+   "blurb": "The electric guitar rewritten from scratch: an unprecedented debut",
    "id": "the-jimi-hendrix-experience-are-you-experienced",
    "artworkUrl": "https://i.discogs.com/2RjtnKmDEIJLK6idih_zTYkgiLFiW4VlrBDDh9w1snI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzUz/ODQtMTczMDIyODY0/NS04NTk1LmpwZWc.jpeg",
    "path": 3
@@ -54,7 +55,7 @@
    "title": "Forever Changes",
    "year": 1967,
    "country": "us",
-   "blurb": "Orchestrazioni agrodolci e paranoia: il capolavoro segreto del 1967",
+   "blurb": "Bittersweet orchestration and paranoia: the secret masterpiece of 1967",
    "id": "love-forever-changes",
    "artworkUrl": "https://i.discogs.com/5vwzwWrEoMGLEpOL6XcX6A8UEnFUtumkEXDW0nL4pSQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTcz/MDMtMTI2NDQ0NDkw/NC5qcGVn.jpeg",
    "path": 5
@@ -64,7 +65,7 @@
    "title": "Electric Ladyland",
    "year": 1968,
    "country": "us",
-   "blurb": "Il laboratorio totale di Hendrix: blues cosmico e studio-craft",
+   "blurb": "Hendrix's total laboratory: cosmic blues and studio craft",
    "startHere": false,
    "id": "the-jimi-hendrix-experience-electric-ladyland",
    "artworkUrl": "https://i.discogs.com/q2MiePIJn20pTfIO87jBFG--zvyFq41vGN1IOub6IDw/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NzY5/MjMtMTUyMjUyNzk2/Ny02MDYzLmpwZWc.jpeg"
@@ -74,7 +75,7 @@
    "title": "The Doors",
    "year": 1967,
    "country": "us",
-   "blurb": "Organo, poesia maledetta e The End: il lato oscuro della California",
+   "blurb": "Organ, dark poetry and The End: the shadow side of California",
    "startHere": false,
    "id": "the-doors-the-doors",
    "artworkUrl": "https://i.discogs.com/RgwvEQj9d-c-ZZwTTQd_51liBGDGx-1Mwi4slUyacI0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDg5/MzItMTUyNTM3Mjcz/NC01MzAxLmpwZWc.jpeg"
@@ -84,7 +85,7 @@
    "title": "Surrealistic Pillow",
    "year": 1967,
    "country": "us",
-   "blurb": "White Rabbit e la Summer of Love: San Francisco al suo apice pop",
+   "blurb": "White Rabbit and the Summer of Love: San Francisco at its pop peak",
    "startHere": false,
    "id": "jefferson-airplane-surrealistic-pillow",
    "artworkUrl": "https://i.discogs.com/RTSLfu4tB-EDaKa978COzRAPwJwY-od93OKiQAtv45M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDg1/MDYtMTI4MjM5NDY3/Ni5qcGVn.jpeg"
@@ -94,7 +95,7 @@
    "title": "Live/Dead",
    "year": 1969,
    "country": "us",
-   "blurb": "Dark Star: l'improvvisazione psichedelica catturata al suo vertice",
+   "blurb": "Dark Star: psychedelic improvisation captured at its peak",
    "startHere": false,
    "id": "grateful-dead-live-dead",
    "artworkUrl": "https://i.discogs.com/FKaIeLFZeV7gtqUCMNw6lQREP0OjOoXl6vHeTfe6VEY/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzg4/ODctMTI3ODAxNjcz/NS5qcGVn.jpeg"
@@ -104,7 +105,7 @@
    "title": "Disraeli Gears",
    "year": 1967,
    "country": "gb",
-   "blurb": "Blues in technicolor: wah-wah, Clapton e la psichedelia londinese",
+   "blurb": "Blues in technicolor: wah-wah, Clapton and London psychedelia",
    "startHere": false,
    "id": "cream-disraeli-gears",
    "artworkUrl": "https://i.discogs.com/3i9yh27yZwwWj4xXgWO7ETHh8u4wbDYvQEBBl9-32Ec/rs:fit/g:sm/q:90/h:619/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTg2/NTktMTQ5NjA1NTE2/MS03NTcyLmpwZWc.jpeg"
@@ -114,7 +115,7 @@
    "title": "Odessey and Oracle",
    "year": 1968,
    "country": "gb",
-   "blurb": "Mellotron e malinconia: pop barocco perfetto, ignorato all'uscita",
+   "blurb": "Mellotron and melancholy: perfect baroque pop, ignored on release",
    "startHere": false,
    "id": "the-zombies-odessey-and-oracle",
    "artworkUrl": "https://i.discogs.com/Mnai8UAK_V39cNChFvlAeiwbBFCSKcjygg1fjYbu0no/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc5/NjYtMTY4OTUyNTE0/Ny0zMTAxLmpwZWc.jpeg"
@@ -124,7 +125,7 @@
    "title": "Ogdens' Nut Gone Flake",
    "year": 1968,
    "country": "gb",
-   "blurb": "Concept cockney in scatola di tabacco: psichedelia da music hall",
+   "blurb": "A cockney concept album in a tobacco tin: music-hall psychedelia",
    "startHere": false,
    "id": "small-faces-ogdens-nut-gone-flake",
    "artworkUrl": "https://i.discogs.com/hNUYHpLokQrzc5R5Otqc3MkCbCZuulmiIpn9xyKQcKE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MzUx/NjYtMTM3MzgyNTU2/MC0zOTkzLmpwZWc.jpeg"
@@ -134,7 +135,7 @@
    "title": "S.F. Sorrow",
    "year": 1968,
    "country": "gb",
-   "blurb": "La prima rock opera: precede Tommy e paga il conto dell'anticipo",
+   "blurb": "The first rock opera: it precedes Tommy and pays the price of being early",
    "startHere": false,
    "id": "the-pretty-things-s-f-sorrow",
    "artworkUrl": "https://i.discogs.com/GCQJXACIAc9Pn27pAw29tfxgTJ5WJRT-UAXDo8Db-kU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTg0/NTctMTIwNTAzNTQ0/OS5qcGVn.jpeg"
@@ -144,7 +145,7 @@
    "title": "The Notorious Byrd Brothers",
    "year": 1968,
    "country": "us",
-   "blurb": "Studio, Moog e armonie: il disco più levigato e strano dei Byrds",
+   "blurb": "Studio, Moog and harmonies: the Byrds' most polished, strangest record",
    "startHere": false,
    "id": "the-byrds-the-notorious-byrd-brothers",
    "artworkUrl": "https://i.discogs.com/sHitS3GrXBrwCku4XgOpT2w4vZBUnEeOrc_IA31iNa0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTY2/NjEtMTI3MTE5MDI5/OS5qcGVn.jpeg"
@@ -154,7 +155,7 @@
    "title": "Easter Everywhere",
    "year": 1967,
    "country": "us",
-   "blurb": "Il vangelo lisergico di Roky Erickson: più profondo del debutto",
+   "blurb": "Roky Erickson's lysergic gospel: deeper than the debut",
    "startHere": false,
    "id": "13th-floor-elevators-easter-everywhere",
    "artworkUrl": "https://i.discogs.com/GvTBZpIizGB0iz_ApdNCHjbk4mtc7Gcm7rjCF9JDe7Q/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NjYx/OS0xNTgwOTU2NTA3/LTU3MDguanBlZw.jpeg",
@@ -165,7 +166,7 @@
    "title": "The United States of America",
    "year": 1968,
    "country": "us",
-   "blurb": "Elettronica e avanguardia senza chitarre: psichedelia cerebrale",
+   "blurb": "Electronics and avant-garde with no guitars: cerebral psychedelia",
    "startHere": false,
    "id": "the-united-states-of-america-the-united-states-of-america",
    "artworkUrl": "https://i.discogs.com/oOVRwbBng96nQfzKgLSc2XQeW9nkoobcEVSC0I8nY9c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTM0/Mi0xMzM4ODYwMzIz/LTYyMzcuanBlZw.jpeg"
@@ -175,7 +176,7 @@
    "title": "Silver Apples",
    "year": 1968,
    "country": "us",
-   "blurb": "Oscillatori e batteria ipnotica: mezzo secolo avanti sul tempo",
+   "blurb": "Oscillators and hypnotic drums: half a century ahead of its time",
    "startHere": false,
    "id": "silver-apples-silver-apples",
    "artworkUrl": "https://i.discogs.com/qzmUr5arJPQvKJeyDfy4DgXpEe2JBFgJylj-oEo2PSE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNjcx/Ny0xNTg0MjcwMzI2/LTg4MTYuanBlZw.jpeg"
@@ -185,7 +186,7 @@
    "title": "Mr. Fantasy",
    "year": 1967,
    "country": "gb",
-   "blurb": "Il cottage nel Berkshire: psichedelia pastorale con flauto e sitar",
+   "blurb": "The Berkshire cottage: pastoral psychedelia with flute and sitar",
    "startHere": false,
    "id": "traffic-mr-fantasy",
    "artworkUrl": "https://i.discogs.com/xDp88umqvVXWK9dAe8CGLHbyOXR683JB1O0gl18yHL4/rs:fit/g:sm/q:90/h:593/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjM2/NTAtMTM3NDY2NDcw/Ni03ODkwLmpwZWc.jpeg"
@@ -195,7 +196,7 @@
    "title": "Os Mutantes",
    "year": 1968,
    "country": "br",
-   "blurb": "Tropicalismo e dada: la psichedelia brasiliana che stupì il mondo",
+   "blurb": "Tropicalismo and dada: Brazilian psychedelia that stunned the world",
    "startHere": false,
    "id": "os-mutantes-os-mutantes",
    "artworkUrl": "https://i.discogs.com/zvJEXkmDH2QDTijtZgxZXU2cIfkjkE-_GVFA9T5uAW8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjUz/MDItMTY3MDk2Njgx/Ny05NDQxLmpwZWc.jpeg"
@@ -205,7 +206,7 @@
    "title": "Happy Trails",
    "year": 1969,
    "country": "us",
-   "blurb": "Who Do You Love in mezz'ora: la chitarra di Cipollina in gloria",
+   "blurb": "Who Do You Love stretched to half an hour: Cipollina's guitar in glory",
    "startHere": false,
    "id": "quicksilver-messenger-service-happy-trails",
    "artworkUrl": "https://i.discogs.com/CXXwljPulCRqfi4eCox-xYZ07CbE6cEx15kfp9jwHb0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDM0/OTgtMTMxNjg4OTEx/Ni5qcGVn.jpeg"
@@ -215,7 +216,7 @@
    "title": "The Who Sell Out",
    "year": 1967,
    "country": "gb",
-   "blurb": "Radio pirata e jingle finti: il concept pop-art più spiritoso dell'era",
+   "blurb": "Pirate radio and fake jingles: the wittiest pop-art concept of the era",
    "startHere": false,
    "id": "the-who-the-who-sell-out",
    "artworkUrl": "https://i.discogs.com/gj75UuQwJMxfrFYLftHss1Gl_k7kqblPo3R-x-Yzyho/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDMx/OTkyLTE2ODQwOTUz/MzgtMTI0NS5qcGVn.jpeg"
@@ -225,7 +226,7 @@
    "title": "Electric Music for the Mind and Body",
    "year": 1967,
    "country": "us",
-   "blurb": "Organo acido e satira di Berkeley: il suono autentico del 67 west coast",
+   "blurb": "Acid organ and Berkeley satire: the authentic sound of '67 West Coast",
    "startHere": false,
    "id": "country-joe-and-the-fish-electric-music-for-the-mind-and-body",
    "artworkUrl": "https://i.discogs.com/pHdyDbPn-eYqnxCYy_bNE-RVpkX40piov06BSCmPYF0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODkw/MTYtMTU4MDAxNDI2/MC0yMTk1LmpwZWc.jpeg"
@@ -235,7 +236,7 @@
    "title": "Twelve Dreams of Dr. Sardonicus",
    "year": 1970,
    "country": "us",
-   "blurb": "Jazz, pop e chitarre di Randy California: gemma sottovalutata",
+   "blurb": "Jazz, pop and Randy California's guitar: an underrated gem",
    "startHere": false,
    "id": "spirit-twelve-dreams-of-dr-sardonicus",
    "artworkUrl": "https://i.discogs.com/nDUP9I-cgnjVvX9hjlFaIjC3ak7k-O2iOmBDmpUdN34/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTU5/MzAtMTE4NDk1MDQx/OC5qcGVn.jpeg"

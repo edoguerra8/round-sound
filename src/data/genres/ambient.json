@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Ambient: 23 album essenziali.",
+ "intro": "Ambient music treats sound as atmosphere rather than narrative — music designed, in Brian Eno's words, to be \"as ignorable as it is interesting.\" Born from Eno's 1970s experiments with tape loops and generative systems, it grew into a global tradition spanning Japanese environmental music, drone minimalism and the chill-out rooms of acid house.",
+ "history": "Brian Eno coined the term and its founding philosophy with 1978's Music for Airports, building on his earlier tape-loop experiments on Discreet Music to argue that music could function as environment rather than event. His Ambient series, featuring collaborators like Harold Budd and Laraaji, established the genre's tonal range from lyrical piano impressionism to shimmering, rhythmic zither. In Japan, Hiroshi Yoshimura and Midori Takada developed a parallel, independently evolved strain of environmental music, or kankyo ongaku, designed for corporate showrooms and domestic spaces, only rediscovered by Western audiences decades later.\n\nAcid house's comedown culture gave ambient a second life in the early 1990s: the Orb and the KLF built entire chill-out mythologies from dub, samples and cosmic humor, while Aphex Twin's Selected Ambient Works Volume II turned the form inward into something closer to lucid dreaming. American drone artists Stars of the Lid and William Basinski pursued a slower, more mournful register — Basinski's Disintegration Loops, recorded as decaying tape literally fell apart during transfer, became an accidental elegy for September 11. Contemporary practitioners like Tim Hecker and The Caretaker have pushed ambient toward digital corrosion and conceptual extremity, while the genre's oldest guard — Éliane Radigue, Pauline Oliveros — treat sustained listening itself as a spiritual discipline.",
  "albums": [
   {
    "artist": "Brian Eno",
    "title": "Ambient 1: Music for Airports",
    "year": 1978,
    "country": "gb",
-   "blurb": "Manifesto e battesimo dell'ambient: musica come luogo, non come evento",
+   "blurb": "Ambient's manifesto and christening: music as place, not event",
    "startHere": true,
    "id": "brian-eno-ambient-1-music-for-airports",
    "artworkUrl": "https://i.discogs.com/d41_s27jGX2hLNZvSlsMvpJgDf4nUBOemHgcWasA6Pk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODAw/NjgzLTE1NDIyODAy/MDktNjE4OC5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Selected Ambient Works Volume II",
    "year": 1994,
    "country": "gb",
-   "blurb": "Ambient come sogno lucido: 160 minuti sospesi, il capolavoro notturno di James",
+   "blurb": "Ambient as lucid dream: 160 suspended minutes, James's nocturnal masterpiece",
    "id": "aphex-twin-selected-ambient-works-volume-ii",
    "artworkUrl": "https://i.discogs.com/kyuzMCchvpiODmAk1cp9ngUJdcWC5FdN4D60Ew2pbv8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/MTE1LTE3MjY2OTEy/OTktNzY0Ny5qcGVn.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Substrata",
    "year": 1997,
    "country": "no",
-   "blurb": "Artico interiore: per il consenso critico la vetta dell'ambient isolazionista",
+   "blurb": "An inner Arctic: by critical consensus the peak of isolationist ambient",
    "id": "biosphere-substrata",
    "artworkUrl": "https://i.discogs.com/QagPT8RJkNnKn8pTwW99y59mjoSJeGDhP8xvToMkBM0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDc5/MTgtMTc0ODI4ODEx/Ni04NDI1LnBuZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "The Orb's Adventures Beyond the Ultraworld",
    "year": 1991,
    "country": "gb",
-   "blurb": "Ambient house definitivo: dub, campioni e umorismo cosmico da chill-out room",
+   "blurb": "Definitive ambient house: dub, samples and cosmic chill-out humor",
    "id": "the-orb-the-orb-s-adventures-beyond-the-ultraworld",
    "artworkUrl": "https://i.discogs.com/g1p4otqxiPlZpCXL_dghnm9hUElsO7vB83lsgo11exo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDQ5/OTM3LTE1MDkyMDU5/ODItMTU5Mi5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "76:14",
    "year": 1994,
    "country": "gb",
-   "blurb": "Ambient techno inglese al suo apice: caldo, malinconico, perfettamente dosato",
+   "blurb": "English ambient techno at its peak: warm, melancholic, perfectly measured",
    "id": "global-communication-76-14",
    "artworkUrl": "https://i.discogs.com/2cTV6eS4rvch-0yV3_Fb-QjZs0RgLrfjW0NW6z3VZSU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTUy/OS0xNDU3OTY0MTQ4/LTg0MzAuanBlZw.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Discreet Music",
    "year": 1975,
    "country": "gb",
-   "blurb": "Sistemi generativi ante litteram: l'album che inventa il metodo ambient",
+   "blurb": "Generative systems ahead of their time: the album that invents the ambient method",
    "startHere": false,
    "id": "brian-eno-discreet-music",
    "artworkUrl": "https://i.discogs.com/jwbvELBALF1CzHDUmR3z6bdFFMixA8t5unTUgcp5ouw/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzMz/OS0xMjcwMTQ5ODcx/LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "Chill Out",
    "year": 1990,
    "country": "gb",
-   "blurb": "Viaggio notturno immaginario nel Sud americano: ambient house come radiodramma",
+   "blurb": "An imaginary nocturnal journey through the American South: ambient house as radio play",
    "startHere": false,
    "id": "the-klf-chill-out",
    "artworkUrl": "https://i.discogs.com/bKvgXaPsSnp3H-YzgQgjfVaPUvYJbPum7hfdyp96ZvE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzI0/LTE3NzI1MzY2MzEt/MTM0NC5qcGVn.jpeg"
@@ -80,7 +81,7 @@
    "title": "The Tired Sounds of Stars of the Lid",
    "year": 2001,
    "country": "us",
-   "blurb": "Droni orchestrali al rallentatore: quiete monumentale texana",
+   "blurb": "Orchestral drones in slow motion: monumental Texan stillness",
    "startHere": false,
    "id": "stars-of-the-lid-the-tired-sounds-of-stars-of-the-lid",
    "artworkUrl": "https://i.discogs.com/-KtDH5gHu3Nabzz5yii7-ha-Bm3AGbPKgepisB_tA1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTA2/MDgtMTQ0NTAxMTQ4/NC05ODM0LmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "The Disintegration Loops",
    "year": 2002,
    "country": "us",
-   "blurb": "Nastri che muoiono in loop: elegia accidentale divenuta monumento",
+   "blurb": "Tape loops dying in real time: an accidental elegy turned monument",
    "startHere": false,
    "id": "william-basinski-the-disintegration-loops",
    "artworkUrl": "https://i.discogs.com/gSWDtwQKSzathh_tRsA2mUe7dYF_g3i386fyI3BjGbQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODAz/ODYtMTM1NDU0NzA2/MS0zOTg0LmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Pop",
    "year": 2000,
    "country": "de",
-   "blurb": "Foresta e cassa dritta sepolta: il culmine del progetto ambient di Voigt",
+   "blurb": "Forest and a buried four-on-the-floor: the peak of Voigt's ambient project",
    "startHere": false,
    "id": "gas-pop",
    "artworkUrl": "https://i.discogs.com/bYoXZg0AxJncBf-ERBHjuOdSdvImF4GOYubFTEhr0UA/rs:fit/g:sm/q:90/h:250/w:252/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjIw/LTAwMS5qcGc.jpeg"
@@ -110,7 +111,7 @@
    "title": "Green",
    "year": 1986,
    "country": "jp",
-   "blurb": "Kankyo ongaku cristallina: il minimalismo ambientale giapponese riscoperto",
+   "blurb": "Crystalline kankyo ongaku: rediscovered Japanese environmental minimalism",
    "startHere": false,
    "id": "hiroshi-yoshimura-green",
    "artworkUrl": "https://i.discogs.com/fNF_dS2yWnQa04dYjpQj64R1qjgPla8fjxX4Yn0zhMw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1OTYz/Mi0xNzYzMjg4ODAx/LTU4MTkuanBlZw.jpeg"
@@ -120,7 +121,7 @@
    "title": "Through the Looking Glass",
    "year": 1983,
    "country": "jp",
-   "blurb": "Percussioni e respiro: ambient organico giapponese, oggi culto assoluto",
+   "blurb": "Percussion and breath: organic Japanese ambient, now an absolute cult record",
    "startHere": false,
    "id": "midori-takada-through-the-looking-glass",
    "artworkUrl": "https://i.discogs.com/b9_4DjTVwKM63KWJDC1n1PTFFMKqA0QCHSMO6WlbnNA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NzUz/NjQtMTQ4OTUxNjQ3/My01ODg0LmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Everywhere at the End of Time",
    "year": 2019,
    "country": "gb",
-   "blurb": "Sei stadi di demenza in musica: ballroom spettrale, concept estremo e amato",
+   "blurb": "Six stages of dementia in music: spectral ballroom, an extreme and beloved concept",
    "startHere": false,
    "id": "the-caretaker-everywhere-at-the-end-of-time",
    "artworkUrl": "https://i.discogs.com/VqRTdv81ZGiLcgQAnGTRXr18g2VlUfVpWM7zj0gAvsA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwODg1/NzYtMTQ3NDU3MTEx/Ny0yODUzLmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Ambient 4: On Land",
    "year": 1982,
    "country": "gb",
-   "blurb": "Paesaggi memoriali più che musica: l'ambient si fa geografia oscura",
+   "blurb": "Memorial landscapes more than music: ambient becomes dark geography",
    "startHere": false,
    "id": "brian-eno-ambient-4-on-land",
    "artworkUrl": "https://i.discogs.com/j7KZgePVXpyCs8typa6pEb_7VFtyQL8aaaPzACoUsB8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzEy/LTEzNDUwMDAxMTct/OTYyOC5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "Ambient 2: The Plateaux of Mirror",
    "year": 1980,
    "country": "gb",
-   "blurb": "Piano sospeso nel riverbero: la via lirica e impressionista all'ambient",
+   "blurb": "Piano suspended in reverb: the lyrical, impressionist path into ambient",
    "startHere": false,
    "id": "harold-budd-brian-eno-ambient-2-the-plateaux-of-mirror",
    "artworkUrl": "https://i.discogs.com/Z9nKuADLeuUa9HTn1_-z5e26ropvTuxSKDLpy4_CvNs/rs:fit/g:sm/q:90/h:388/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjc2/MzUtMTI5Mzk3MzE5/MS5qcGVn.jpeg"
@@ -160,7 +161,7 @@
    "title": "Lifeforms",
    "year": 1994,
    "country": "gb",
-   "blurb": "Ecosistema sintetico lussureggiante: l'ambient come biologia immaginaria",
+   "blurb": "A lush synthetic ecosystem: ambient as imaginary biology",
    "startHere": false,
    "id": "the-future-sound-of-london-lifeforms",
    "artworkUrl": "https://i.discogs.com/N7RbDe4TT1GUFgQjTBuRTL40Ex-Bn2hbPzJzz8ktJhw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjct/MTI2NjM2Mzc5NC5q/cGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "And Their Refinement of the Decline",
    "year": 2007,
    "country": "us",
-   "blurb": "Il gemello crepuscolare di Tired Sounds: dissolvenza infinita",
+   "blurb": "Tired Sounds' twilight twin: infinite fade-out",
    "startHere": false,
    "id": "stars-of-the-lid-and-their-refinement-of-the-decline",
    "artworkUrl": "https://i.discogs.com/lv_vCZQ1mWXC0crpujhsy1691IkYJjtZ2CASt6_CgfQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1Mzgw/MC0xMzUzMjk0MDcy/LTY0NTkuanBlZw.jpeg"
@@ -180,7 +181,7 @@
    "title": "Sakura",
    "year": 2000,
    "country": "jp",
-   "blurb": "Loop delicati tra ambient e folklore: il giardino segreto di Yokota",
+   "blurb": "Delicate loops between ambient and folklore: Yokota's secret garden",
    "startHere": false,
    "id": "susumu-yokota-sakura",
    "artworkUrl": "https://i.discogs.com/9GN3ZDIJZhXqCJ0GJFyTglAOWYkr7YoNYu4VhyBZBgo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTIz/LTE3Nzk4NTQxODct/OTQ3My5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Structures from Silence",
    "year": 1984,
    "country": "us",
-   "blurb": "Respiro sintetico lentissimo: pietra angolare dell'ambient americano",
+   "blurb": "Extremely slow synthetic breathing: a cornerstone of American ambient",
    "startHere": false,
    "id": "steve-roach-structures-from-silence",
    "artworkUrl": "https://i.discogs.com/6pFY9bD7zXgzc1E6pbBlSBNmzOobfPEAlbkLP8ClLoc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg0/NTMtMTU2MjQzMTMz/NS02MDk3LmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Ambient 3: Day of Radiance",
    "year": 1980,
    "country": "us",
-   "blurb": "Zither trattata da Eno: l'unico capitolo luminoso e ritmico della serie",
+   "blurb": "Zither treated by Eno: the series' only luminous, rhythmic chapter",
    "startHere": false,
    "id": "laraaji-ambient-3-day-of-radiance",
    "artworkUrl": "https://i.discogs.com/cNRY79X-eCI1vJVyN-s4aooWfsQgRgWp3ao9R_eujE4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNTc4/NDItMTczODA3MjEy/Ny02NzcxLmpwZWc.jpeg"
@@ -210,7 +211,7 @@
    "title": "Trilogie de la Mort",
    "year": 1998,
    "country": "fr",
-   "blurb": "Tre ore di ARP 2500: il drone come pratica spirituale, severità totale",
+   "blurb": "Three hours of ARP 2500: drone as spiritual practice, total austerity",
    "startHere": false,
    "id": "eliane-radigue-trilogie-de-la-mort",
    "artworkUrl": "https://i.discogs.com/ZWgixQ-AtHkQYHBtKp6krCkbmCUEnw0emHG9X-Kzq3I/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTcz/MS0xMjM0NzAwMDYx/LmpwZWc.jpeg"
@@ -220,7 +221,7 @@
    "title": "Deep Listening",
    "year": 1989,
    "country": "us",
-   "blurb": "Registrato in una cisterna: l'ascolto profondo fatto disciplina",
+   "blurb": "Recorded in a cistern: deep listening turned into discipline",
    "startHere": false,
    "id": "pauline-oliveros-deep-listening",
    "artworkUrl": "https://i.discogs.com/Z2MqMNhU98HEK_9VdZEZg3vRDV01rEGVBAp4LkYNpls/rs:fit/g:sm/q:90/h:463/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDQ2/NjgwLTE2MDI0OTAy/NjktNTQ5OC5wbmc.jpeg"
@@ -230,7 +231,7 @@
    "title": "Harmony in Ultraviolet",
    "year": 2006,
    "country": "ca",
-   "blurb": "Drone digitale corroso: l'ambient dell'era del laptop al massimo peso",
+   "blurb": "Corroded digital drone: laptop-era ambient at its heaviest",
    "startHere": false,
    "id": "tim-hecker-harmony-in-ultraviolet",
    "artworkUrl": "https://i.discogs.com/Y8XNPJQoY_U6T6K-5pnc2xQFeH-OmOfx6LpjkaQd0kE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTg5/NjktMTQyNzA0OTEy/OC0xODQwLmpwZWc.jpeg"

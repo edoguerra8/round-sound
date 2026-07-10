@@ -7,14 +7,14 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Ethio-Jazz: 22 album essenziali.",
+ "intro": "Ethio-jazz fuses Ethiopian pentatonic scales and traditional modes with jazz harmony, funk rhythm, and Latin groove. Vibraphonist and composer Mulatu Astatke forged it in the 1960s and 70s, working between Addis Ababa, New York, and Boston, right as Emperor Haile Selassie's modernizing capital produced a golden age of nightclub bands and orchestras. Frozen by the 1974 revolution's curfews and censorship, the sound was rediscovered decades later through the Ethiopiques reissue series and became a global touchstone for crate diggers and film composers alike.",
  "albums": [
   {
    "artist": "Mulatu Astatke",
    "title": "Mulatu of Ethiopia",
    "year": 1972,
    "country": "xx",
-   "blurb": "L'atto fondativo dell'ethio-jazz: vibrafono, scale pentatoniche e groove latino.",
+   "blurb": "The founding act of ethio-jazz: vibraphone, pentatonic scales, and Latin groove",
    "startHere": true,
    "id": "mulatu-astatke-mulatu-of-ethiopia",
    "artworkUrl": "https://i.discogs.com/fhI8RLem8eYoFxToUf598r9vfGCy-KRUKHZBqo2bq_4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzk5/OTUtMTQwMzc5MTUz/NC00Njc2LmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "Éthiopiques 4: Ethio Jazz & Musique Instrumentale",
    "year": 1998,
    "country": "xx",
-   "blurb": "Il volume Mulatu della serie Buda: la porta d'ingresso all'ethio-jazz.",
+   "blurb": "The Mulatu volume of the Buda series: the gateway into ethio-jazz",
    "id": "various-artists-ethiopiques-4-ethio-jazz-musique-instrumentale",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/cf/af/48cfaf43-c9f5-cd66-65e5-868eafe1e537/cover.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/%C3%A9thiopiques-vol-10-ethiopian-blues-ballads/78938117"
@@ -34,7 +34,7 @@
    "title": "Ethiopiques 7: Erè Mèla Mèla",
    "year": 1999,
    "country": "xx",
-   "blurb": "La voce d'oro di Addis: soul etiope che ipnotizzò l'Europa negli anni '80.",
+   "blurb": "The golden voice of Addis: Ethiopian soul that hypnotized Europe in the 80s",
    "id": "mahmoud-ahmed-ethiopiques-7-ere-mela-mela",
    "artworkUrl": "https://i.discogs.com/AIdgwKHv1MJ-AKP0q-D2njijWvovOeh7udVlA5tiXNo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTEx/NTktMTQzMDQzMjE0/OS0yNDE1LmpwZWc.jpeg"
   },
@@ -43,7 +43,7 @@
    "title": "Éthiopiques 8: Swinging Addis",
    "year": 1999,
    "country": "xx",
-   "blurb": "L'età dell'oro pop di Addis 1969-74: soul, funk e organo prima della carestia.",
+   "blurb": "Addis's pop golden age, 1969-74: soul, funk, and organ before the famine",
    "id": "various-artists-ethiopiques-8-swinging-addis",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dc/38/6b/dc386b6c-60a7-9201-1faa-bee2e10b2b9b/cover.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/%C3%A9thiopiques-vol-8-swinging-addis-1969-1974/78934984"
@@ -53,7 +53,7 @@
    "title": "Ethiopiques 14: Negus of Ethiopian Sax",
    "year": 2003,
    "country": "xx",
-   "blurb": "Il sax selvaggio che anticipò il free jazz partendo dal canto di guerra shellela.",
+   "blurb": "The wild sax that anticipated free jazz, rooted in shellela war chant",
    "startHere": false,
    "id": "getatchew-mekurya-ethiopiques-14-negus-of-ethiopian-sax",
    "artworkUrl": "https://i.discogs.com/TbXb6_06Lm0bCzMd12331-GRXA-MPTD6h2bQYWR9g0c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODU1/Ny0xNjE5NjY5ODEz/LTE4OTkuanBlZw.jpeg"
@@ -63,7 +63,7 @@
    "title": "Tche Belew",
    "year": 1977,
    "country": "xx",
-   "blurb": "Organo Farfisa e groove strumentale: contiene la celebre 'Musicawi Silt'.",
+   "blurb": "Farfisa organ and instrumental groove, featuring the famed 'Musicawi Silt'",
    "startHere": false,
    "id": "hailu-mergia-the-walias-tche-belew",
    "artworkUrl": "https://i.discogs.com/3Wtm1jzuNsmSue_h3gWjb-elXEJf-2MtGTynExvmDgY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzM4/MjgtMTQ3MTUyNzU4/OC0xNDg1LmpwZWc.jpeg"
@@ -73,7 +73,7 @@
    "title": "Hailu Mergia & His Classical Instrument",
    "year": 1985,
    "country": "xx",
-   "blurb": "Registrato da tassista a Washington: accordion e drum machine, tenerezza in esilio.",
+   "blurb": "Recorded by a cab driver in Washington: accordion and drum machine, tenderness in exile",
    "startHere": false,
    "id": "hailu-mergia-hailu-mergia-his-classical-instrument",
    "artworkUrl": "https://i.discogs.com/QgCSmwflW-zAU-c1H48nSw5VjiGvDvBbHusHTMRWTyk/rs:fit/g:sm/q:90/h:589/w:465/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MTI5/OTgtMTM3OTI0ODgx/OS00MTEzLmpwZWc.jpeg"
@@ -83,7 +83,7 @@
    "title": "Éthiopiques 17: Tlahoun Gèssèssè",
    "year": 2004,
    "country": "xx",
-   "blurb": "La voce più amata dell'Etiopia: il crooner dell'età dell'oro di Addis.",
+   "blurb": "Ethiopia's most beloved voice: the crooner of Addis's golden age",
    "startHere": false,
    "id": "tlahoun-gessesse-ethiopiques-17-tlahoun-gessesse",
    "artworkUrl": "https://i.discogs.com/Cb9huRLq2WrISTG5uElVZAlwM1Gp_ts5gsE6SDizxPc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNDM4/Ni0xNzIzMzAxMzMx/LTk5MDYuanBlZw.jpeg"
@@ -93,7 +93,7 @@
    "title": "Ethiopiques 9: Alèmayèhu Eshèté",
    "year": 2000,
    "country": "xx",
-   "blurb": "L''Elvis etiope': rock'n'roll e soul con voce ruvida e swing di Addis.",
+   "blurb": "The 'Ethiopian Elvis': rock'n'roll and soul with a rough voice and Addis swing",
    "startHere": false,
    "id": "alemayehu-eshete-ethiopiques-9-alemayehu-eshete",
    "artworkUrl": "https://i.discogs.com/k4BuSSE4iRyiBFrHqZ4ldxYklRvT0sQRicy2l1nsUIo/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzMz/ODItMTYwNDI0MjM1/MS0xNzg2LmpwZWc.jpeg"
@@ -103,7 +103,7 @@
    "title": "Inspiration Information 3",
    "year": 2009,
    "country": "xx",
-   "blurb": "Il padre dell'ethio-jazz incontra il collettivo londinese: fusione psichedelica.",
+   "blurb": "Ethio-jazz's father meets the London collective: psychedelic fusion",
    "startHere": false,
    "id": "mulatu-astatke-the-heliocentrics-inspiration-information-3",
    "artworkUrl": "https://i.discogs.com/rYh6uRvkRI16iuETFQQVpRbgdVmxgKxaw79mvS0Zy7w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODQ1/NzMxLTE3MzY4OTM4/NzMtOTYyMy5qcGVn.jpeg"
@@ -113,7 +113,7 @@
    "title": "Éthiopiques 21: Piano Solo",
    "year": 2006,
    "country": "xx",
-   "blurb": "La monaca pianista: valzer malinconici tra classica europea e blues etiope.",
+   "blurb": "The piano-playing nun: melancholy waltzes between European classical and Ethiopian blues",
    "startHere": false,
    "id": "emahoy-tsegue-maryam-guebrou-ethiopiques-21-piano-solo",
    "artworkUrl": "https://i.discogs.com/KWU_NG_FdiK89kqpb-aUU5LK0RY709l_KWPxQCC1kRY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzQ5/ODItMTUwMDQ1ODc1/Ny00NjM0LmpwZWc.jpeg"
@@ -123,7 +123,7 @@
    "title": "Ethio Jazz",
    "year": 1974,
    "country": "xx",
-   "blurb": "Il disco che diede il nome al genere: il vibrafono definisce un'estetica.",
+   "blurb": "The record that named the genre: vibraphone defines an aesthetic",
    "startHere": false,
    "id": "mulatu-astatke-ethio-jazz",
    "artworkUrl": "https://i.discogs.com/sQQ6nIOUzXicyXjTR6b3hspPv6db3DunfZQ-1BPUkqE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NDkx/MC0xNDM1NzM3MTU1/LTU0MTEuanBlZw.jpeg"
@@ -133,7 +133,7 @@
    "title": "Éthiopiques 1: Golden Years of Modern Ethiopian Music",
    "year": 1997,
    "country": "xx",
-   "blurb": "Il volume che inaugurò la leggendaria serie di Francis Falceto.",
+   "blurb": "The volume that launched Francis Falceto's legendary series",
    "startHere": false,
    "id": "various-artists-ethiopiques-1-golden-years-of-modern-ethiopian-music",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/b0/1b/62b01bd0-1fb6-b788-017d-d9d0418a33d8/cover.jpg/600x600bb.jpg",
@@ -144,7 +144,7 @@
    "title": "Éthiopiques 30: Mistakes on Purpose",
    "year": 2017,
    "country": "xx",
-   "blurb": "Il ritorno del pianista-arrangiatore con Akalé Wubé: eleganza ritrovata.",
+   "blurb": "The pianist-arranger's return with Akalé Wubé: elegance regained",
    "startHere": false,
    "id": "girma-beyene-ethiopiques-30-mistakes-on-purpose",
    "artworkUrl": "https://i.discogs.com/1rTvMvfTL8dLEAWZY28DNzKw2-2mGCyXgMMp3mj5c18/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MDg1/NzMtMTQ4NzIzODI1/NC01MjQxLmpwZWc.jpeg"
@@ -154,7 +154,7 @@
    "title": "Sketches of Ethiopia",
    "year": 2013,
    "country": "xx",
-   "blurb": "Il maestro ottantenne rilancia l'ethio-jazz con band internazionale.",
+   "blurb": "The eighty-year-old master relaunches ethio-jazz with an international band",
    "startHere": false,
    "id": "mulatu-astatke-sketches-of-ethiopia",
    "artworkUrl": "https://i.discogs.com/CUe5CfxK0CMd-6UWYIGdgWg7e-oA7Ux9W4gj0i3Q4eE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTYw/MjItMTQ4MjU3NTk2/OS0yMDkwLmpwZWc.jpeg"
@@ -164,7 +164,7 @@
    "title": "Éthiopiques 13: The Golden Seventies",
    "year": 2001,
    "country": "xx",
-   "blurb": "Rarità strumentali e band d'accompagnamento dell'era d'oro di Addis.",
+   "blurb": "Instrumental rarities and backing bands of the Addis golden era",
    "startHere": false,
    "id": "various-artists-ethiopiques-13-the-golden-seventies",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/73/26/ed732655-397c-9db2-9dd1-fb816d2d518a/cover.jpg/600x600bb.jpg",
@@ -175,7 +175,7 @@
    "title": "Moa Anbessa",
    "year": 2006,
    "country": "xx",
-   "blurb": "Il vecchio sassofonista incontra il punk olandese: incendio intergenerazionale.",
+   "blurb": "The veteran saxophonist meets Dutch punk: intergenerational fire",
    "startHere": false,
    "id": "getatchew-mekurya-the-ex-moa-anbessa"
   },
@@ -184,7 +184,7 @@
    "title": "Lala Belu",
    "year": 2018,
    "country": "xx",
-   "blurb": "Ritorno in studio dopo decenni: l'accordion di Addis suona di nuovo dal vivo.",
+   "blurb": "Back in the studio after decades: the Addis accordion plays live again",
    "startHere": false,
    "id": "hailu-mergia-lala-belu",
    "artworkUrl": "https://i.discogs.com/pDBgQrrrd5av4FczEMeDzYQbMkgtdbA7BNpVDcJ7_C4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjE2/OTMwLTE1MjE3NTE3/NjktMzk4MC5qcGVn.jpeg"
@@ -194,7 +194,7 @@
    "title": "Hasabe (My Worries)",
    "year": 2020,
    "country": "xx",
-   "blurb": "Funk etiope inedito degli anni '70 riesumato da Now-Again: groove ritrovato.",
+   "blurb": "Unreleased 1970s Ethiopian funk exhumed by Now-Again: groove rediscovered",
    "startHere": false,
    "id": "ayalew-mesfin-hasabe-my-worries",
    "artworkUrl": "https://i.discogs.com/A0LUzDlJECQPmfGb3stS_0HL2uWvv4Uo1tB_jbt80ug/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTQ0/MjY5LTE3NDA5ODU3/NzgtMzg0MC5qcGVn.jpeg"
@@ -204,7 +204,7 @@
    "title": "Éthiopiques 16: The Lady with the Krar",
    "year": 2003,
    "country": "xx",
-   "blurb": "Voce e lira krar di un'attrice-cantante: azmari tradizionale ipnotico e crudo.",
+   "blurb": "Voice and krar lyre of an actress-singer: hypnotic, raw traditional azmari",
    "startHere": false,
    "id": "asnaqetch-werqu-ethiopiques-16-the-lady-with-the-krar",
    "artworkUrl": "https://i.discogs.com/1rptga2UZCl0DyVpggDeIkP8igD0V2kcLZf5i-IEBnU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzgy/NTYtMTYxMjIxNDcx/My0zNzUxLmpwZWc.jpeg"
@@ -214,7 +214,7 @@
    "title": "Akalé Wubé",
    "year": 2010,
    "country": "fr",
-   "blurb": "Giovani parigini rifanno l'ethio-jazz con rispetto filologico e verve.",
+   "blurb": "Young Parisians remake ethio-jazz with philological respect and verve",
    "startHere": false,
    "id": "akale-wube-akale-wube",
    "artworkUrl": "https://i.discogs.com/uc5DQKr7eWCfdGCUMyHbInIl63wW-gUgCZTaIhxqzKQ/rs:fit/g:sm/q:90/h:594/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODI3/NDItMTMxMTI4NTg5/OS5qcGVn.jpeg"
@@ -224,10 +224,11 @@
    "title": "Mercato",
    "year": 2011,
    "country": "xx",
-   "blurb": "Rilettura elettronica e psichedelica dei classici di Addis dalla Svizzera.",
+   "blurb": "An electronic, psychedelic reworking of Addis classics from Switzerland",
    "startHere": false,
    "id": "imperial-tiger-orchestra-mercato",
    "artworkUrl": "https://i.discogs.com/f-2nIMUU1bjZ4Rb0QX8lIE4AbbclTNH8-vyKGvLKHRE/rs:fit/g:sm/q:90/h:541/w:542/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjAy/OTQtMTMyMjc4NDk4/NS5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Mulatu Astatke, trained in London and Boston's Berklee College of Music, brought conservatory jazz technique home to Addis Ababa and grafted it onto Ethiopian qenet modes, releasing foundational albums like 'Mulatu of Ethiopia' and 'Ethio Jazz' in the early 1970s. He worked alongside a thriving scene of Addis nightclub bands, brass-driven soul singers like Mahmoud Ahmed and Alèmayèhu Eshèté, and instrumental combos like Hailu Mergia's Walias Band, all recording for local labels during what became known as the golden age of Addis swing.\n\nThe 1974 Derg revolution imposed curfews and cultural restrictions that scattered musicians and silenced the scene for nearly two decades. French producer Francis Falceto's Éthiopiques series, launched in 1997, excavated this buried catalog and introduced it to Western listeners, fueling Jim Jarmusch soundtracks, Éthiopiques-sampling hip-hop, and collaborations like Mulatu Astatke's work with The Heliocentrics and Akalé Wubé's Paris-based revivalism. Ethio-jazz's legacy now spans reissue culture, film scoring, and a new generation of Ethiopian and diaspora musicians reclaiming the sound."
 }

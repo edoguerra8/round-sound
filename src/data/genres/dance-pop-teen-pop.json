@@ -7,14 +7,15 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Dance-Pop & Teen Pop: 20 album essenziali.",
+ "intro": "From ABBA's Swedish melodic engineering to Max Martin's Cheiron Studios hit factory, dance-pop and teen pop turned disciplined songcraft and club rhythm into the most reliably commercial sound in popular music. Madonna proved a woman could control her own pop image at scale, while boy bands and girl groups of the late 1990s made teenage fandom into a billion-dollar industry. This room covers four decades of chart-built, meticulously engineered pop.",
+ "history": "Dance-pop's commercial template took shape with ABBA's precision-tooled Swedish songwriting in the 1970s and Madonna's 1980s run, which fused club rhythm, image control, and personal reinvention into a new model of pop stardom, one she carried into electronic territory with William Orbit on Ray of Light. The genre's teen-facing branch exploded in the late 1990s through Sweden's Cheiron Studios, where Max Martin and collaborators engineered global hits for Britney Spears, Backstreet Boys, and NSYNC, turning teenage fandom into an industrial-scale business alongside Britain's Spice Girls, who packaged girl-group harmony as an explicit feminist marketing message.\n\nAs the 2000s progressed, several of these teen stars pushed toward more adult, personally authored music: Christina Aguilera's Stripped and Justin Timberlake's FutureSex/LoveSounds, produced with Timbaland, showed former teen idols asserting authorial control, while Britney Spears's Blackout found unexpected avant-pop edge amid personal crisis. Max Martin's songwriting influence stretched across decades, resurfacing on Taylor Swift's 1989 as she left country behind entirely for synth-pop. More recently, Dua Lipa's Future Nostalgia proved that meticulously crafted, disco-indebted dance-pop could still dominate the charts in an algorithmic streaming era, closing a loop back to ABBA's original melodic engineering.",
  "albums": [
   {
    "artist": "Madonna",
    "title": "Like a Prayer",
    "year": 1989,
    "country": "us",
-   "blurb": "Sacro, profano e songwriting maturo: il capolavoro di Madonna.",
+   "blurb": "Sacred, profane, and mature songwriting: Madonna's masterpiece",
    "startHere": true,
    "id": "madonna-like-a-prayer",
    "artworkUrl": "https://i.discogs.com/aB4LeOcyO015bCbFJ02ap3qrE71aHY0n6vX5ghNI-KE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjIz/Ny0xNzI3OTUxMTY3/LTcwMTkuanBlZw.jpeg"
@@ -24,7 +25,7 @@
    "title": "Fever",
    "year": 2001,
    "country": "au",
-   "blurb": "Can't Get You Out of My Head: il dance-pop europeo al suo apice.",
+   "blurb": "Can't Get You Out of My Head: European dance-pop at its peak",
    "id": "kylie-minogue-fever",
    "artworkUrl": "https://i.discogs.com/uLlwaYvGVj27JvtWoAw_pu7p7G3v_KppG_6c1WDaau8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDM5/MS0xMzAyNTIyNjU4/LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "...Baby One More Time",
    "year": 1999,
    "country": "us",
-   "blurb": "Max Martin definisce il teen pop moderno: la fabbrica svedese al lavoro.",
+   "blurb": "Max Martin defines modern teen pop: the Swedish factory at work",
    "id": "britney-spears-baby-one-more-time",
    "artworkUrl": "https://i.discogs.com/zHOlUmpKhBDzr7w9mtNHErf-tpBJAIO6nYfCtR7ki0E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTM3/NjIzLTE1NDQ5MDc2/MjktMTUzOS5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "1989",
    "year": 2014,
    "country": "us",
-   "blurb": "L'addio al country riuscito: synth-pop da manuale con Max Martin.",
+   "blurb": "The successful goodbye to country: textbook synth-pop with Max Martin",
    "id": "taylor-swift-1989",
    "artworkUrl": "https://i.discogs.com/5uvL4lkM6gdMC45FLubIB58NWhRaZLpBWVG8UTR5aY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTIw/NjAtMTQzMDU4MzM4/OC05NjQxLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Ray of Light",
    "year": 1998,
    "country": "us",
-   "blurb": "Con William Orbit l'elettronica europea entra nel mainstream americano.",
+   "blurb": "With William Orbit, European electronica enters the American mainstream",
    "startHere": false,
    "id": "madonna-ray-of-light",
    "artworkUrl": "https://i.discogs.com/H6YXjfg-IR6Xp1Iy8oq6hegsIPJFJlogdRQQIOmTQYg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MDI3/LTE3MzU3NjQ4NzUt/OTU4My5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "Blackout",
    "year": 2007,
    "country": "us",
-   "blurb": "Nel caos personale il suo disco più avanti: elettronica abrasiva e pop.",
+   "blurb": "Amid personal chaos, her most forward-looking record: abrasive electronics and pop",
    "startHere": false,
    "id": "britney-spears-blackout",
    "artworkUrl": "https://i.discogs.com/tzNo0kbTbA9RtC6jjgSgasbrFVeggfnZudzDiqNzDrk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDc0/NDQ4LTE2MTAwNjcy/ODAtMTQyMi5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "Arrival",
    "year": 1976,
    "country": "se",
-   "blurb": "Dancing Queen: l'ingegneria melodica svedese che fonda tutto il dopo.",
+   "blurb": "Dancing Queen: the Swedish melodic engineering that founds everything after",
    "startHere": false,
    "id": "abba-arrival",
    "artworkUrl": "https://i.discogs.com/HbVLld3bdJl171NknKOC0ViXdwOE44NuBK2KNINNpUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTE2/NS0xNDc5NzUzODY1/LTE4MDQuanBlZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "Future Nostalgia",
    "year": 2020,
    "country": "gb",
-   "blurb": "Disco revival senza un grammo di grasso: il dance-pop anni venti.",
+   "blurb": "A disco revival with not an ounce of fat: dance-pop of the twenties",
    "startHere": false,
    "id": "dua-lipa-future-nostalgia",
    "artworkUrl": "https://i.discogs.com/EfJ5HzCstwqy-3WJRmpC_x6qMfYtsJOcUk9xA_w2Uv0/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDUz/MjY2LTE2MTU1ODEz/ODQtODg3Mi5qcGVn.jpeg"
@@ -91,7 +92,7 @@
    "title": "Faith",
    "year": 1987,
    "country": "gb",
-   "blurb": "Da teen idol ad autore totale in un solo passo.",
+   "blurb": "From teen idol to complete author in a single step",
    "startHere": false,
    "id": "george-michael-faith",
    "artworkUrl": "https://i.discogs.com/sWzkNllW20g7VfSqgQrlvCTKBqt-jUoGGoUs2uNHb3M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzMx/NS0xNzM2NTEzODQ4/LTcxNTAuanBlZw.jpeg"
@@ -101,7 +102,7 @@
    "title": "True Blue",
    "year": 1986,
    "country": "us",
-   "blurb": "La consacrazione: tre numeri uno e mestiere pop assoluto.",
+   "blurb": "The consecration: three number ones and absolute pop craft",
    "startHere": false,
    "id": "madonna-true-blue",
    "artworkUrl": "https://i.discogs.com/4GXYloisz-NbfnOggkSSp8ZyobywJwDRfCdFhkf0BoQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjY4/Mi0xNzI3OTUzMjc5/LTI2NDIuanBlZw.jpeg"
@@ -111,7 +112,7 @@
    "title": "She's So Unusual",
    "year": 1983,
    "country": "us",
-   "blurb": "Voce irripetibile e singoli perfetti: l'alternativa eccentrica a Madonna.",
+   "blurb": "An unrepeatable voice and perfect singles: the eccentric alternative to Madonna",
    "startHere": false,
    "id": "cyndi-lauper-she-s-so-unusual",
    "artworkUrl": "https://i.discogs.com/lKrUoizw-ca8JiN0KF0ImFVRbgUYyEsT4E0YB0wM4Kw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDY1/NTAtMTc1MTM0Njk0/MC00MjI2LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Whitney Houston",
    "year": 1985,
    "country": "us",
-   "blurb": "Il debutto che impone la più grande voce pop del decennio.",
+   "blurb": "The debut that establishes the decade's greatest pop voice",
    "startHere": false,
    "id": "whitney-houston-whitney-houston",
    "artworkUrl": "https://i.discogs.com/6TB3Ff2kwHzGR5V9_SXIkPUicM1iEmfmy3D3QXFmeUA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NTY4/NjEtMTQwNDYxOTQ2/Mi02NjkzLmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Make It Big",
    "year": 1984,
    "country": "gb",
-   "blurb": "Esuberanza anni ottanta in purezza: George Michael impara facendo hit.",
+   "blurb": "Pure 80s exuberance: George Michael learns his craft by writing hits",
    "startHere": false,
    "id": "wham-make-it-big",
    "artworkUrl": "https://i.discogs.com/hRNw8lDHzlYOYdcIz48nb799L5Q5juBJ9IAA-V6VuHs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjcx/OC0xMzg1MjMwMTky/LTMwMjEuanBlZw.jpeg"
@@ -141,7 +142,7 @@
    "title": "Spice",
    "year": 1996,
    "country": "gb",
-   "blurb": "Girl power e cinque hit: il teen pop britannico come fenomeno mondiale.",
+   "blurb": "Girl power and five hits: British teen pop as a global phenomenon",
    "startHere": false,
    "id": "spice-girls-spice",
    "artworkUrl": "https://i.discogs.com/6FuqV-Wf2G1eKKihkCH4f5e8VALzb-qCkBPU7OCO8mQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxOTYz/MTgtMTUyNzkyNTYy/Mi02NDUyLmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Millennium",
    "year": 1999,
    "country": "us",
-   "blurb": "Il vertice commerciale delle boy band: Cheiron Studios a pieno regime.",
+   "blurb": "The commercial peak of boy bands: Cheiron Studios in full swing",
    "startHere": false,
    "id": "backstreet-boys-millennium",
    "artworkUrl": "https://i.discogs.com/wBCPqAuek15XGHaKHNHIuuLzXx-XZB8T10D_BFLG3Cw/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDAw/ODc4LTE1NjYzMDcx/MzgtMTA2My5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "No Strings Attached",
    "year": 2000,
    "country": "us",
-   "blurb": "Record di vendite in una settimana: il teen pop al suo picco storico.",
+   "blurb": "A one-week sales record: teen pop at its historical peak",
    "startHere": false,
    "id": "nsync-no-strings-attached",
    "artworkUrl": "https://i.discogs.com/afSWbOzHNf36F9tXHekYDvQe2rfEj0TwQyvNNS4Prrc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjM0/NDk4LTE2MTczMTUy/NDUtMTIwMy5qcGVn.jpeg"
@@ -171,7 +172,7 @@
    "title": "Stripped",
    "year": 2002,
    "country": "us",
-   "blurb": "La voce più grande della sua generazione cerca ed esige libertà.",
+   "blurb": "The biggest voice of her generation seeks and demands freedom",
    "startHere": false,
    "id": "christina-aguilera-stripped",
    "artworkUrl": "https://i.discogs.com/DTrO5Pq4je1geXdk1MDM-9J5EpyZWwogGtUJkMC-UDk/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjIz/MzEtMTQ2NDM4Mjk2/OC0yNzE1LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "FutureSex/LoveSounds",
    "year": 2006,
    "country": "us",
-   "blurb": "Con Timbaland il teen idol diventa autore di pop futurista.",
+   "blurb": "With Timbaland, the teen idol becomes an author of futurist pop",
    "startHere": false,
    "id": "justin-timberlake-futuresex-lovesounds",
    "artworkUrl": "https://i.discogs.com/TC-uyaWeLvNNDNKD9WYwlwhRZkB_KrtqYsb-hIykFxs/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTI0/NzI4LTE3MDg0MzQ4/ODgtMzQwNS5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "The Sign",
    "year": 1993,
    "country": "se",
-   "blurb": "Reggae-pop sintetico svedese: onnipresente e più solido della sua fama.",
+   "blurb": "Swedish synthetic reggae-pop: omnipresent and sturdier than its reputation",
    "startHere": false,
    "id": "ace-of-base-the-sign",
    "artworkUrl": "https://i.discogs.com/rmGMTOoyLxvZldi48N0vHj0wtnGXt5VC6EN3VR7tiQc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMTA2/NTktMTQ0NjE3OTY0/OS00ODQ1LmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "The Visitors",
    "year": 1981,
    "country": "se",
-   "blurb": "Il commiato freddo e adulto: divorzi e guerra fredda in formato pop.",
+   "blurb": "The cold, adult farewell: divorces and the Cold War in pop form",
    "startHere": false,
    "id": "abba-the-visitors",
    "artworkUrl": "https://i.discogs.com/4SekY0b6MLLSGtkJ1BtZL6jFWZYcQXMMi7LT0T1nsCo/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDgx/NDYtMTMzNjM5OTMz/Ny5qcGVn.jpeg"

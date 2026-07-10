@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Nord Africa: rai & gnawa: 22 album essenziali.",
+ "intro": "Rai grew out of the bars and wedding halls of Oran, Algeria, giving voice to working-class desire, exile and defiance, while gnawa descends from the Sufi brotherhoods of Morocco, using the guembri lute and iron castanets to summon trance in overnight healing ceremonies called lila. Together they represent North Africa's two great popular spiritual and secular musical traditions, both now heard worldwide.",
+ "history": "Rai emerged in early 20th-century Oran from Bedouin poetic traditions, sung by cheikhas like Rimitti with frank, often scandalous lyrics about love, alcohol and everyday hardship. Electrified in the 1970s and 80s by artists like Khaled and Cheb Hasni, it became Algeria's most popular export, drawing international attention through Rachid Taha's punk-inflected reinventions and Khaled's 1992 Don Was-produced breakthrough, which brought 'Didi' to radios worldwide.\n\nGnawa music descends from West African spiritual practices brought to Morocco by enslaved peoples, absorbed into Sufi brotherhoods centered on Essaouira and Marrakech. Maalems like Mahmoud Ghania lead all-night lila ceremonies using the three-stringed guembri and qraqeb castanets to induce trance and healing. Collaborations with jazz musicians such as Pharoah Sanders, and festivals like the Essaouira Gnaoua Festival, have carried gnawa far beyond ritual context into world music and jazz fusion circles.",
  "albums": [
   {
    "artist": "Khaled",
    "title": "Khaled",
    "year": 1992,
    "country": "xx",
-   "blurb": "Prodotto da Don Was: 'Didi' portò il rai algerino sulle radio del mondo.",
+   "blurb": "Produced by Don Was: 'Didi' brought Algerian rai to radios worldwide",
    "id": "khaled-khaled",
    "artworkUrl": "https://i.discogs.com/DPXlEKyL22--jSzomCv3KqZtj8uop2YAxMi7JHBqbTA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2OTU0/OC0xMTY3NDM0NDgy/LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Sidi Mansour",
    "year": 1994,
    "country": "xx",
-   "blurb": "La madre del rai: voce ruvida e testi sfacciati della tradizione oranese.",
+   "blurb": "The mother of rai: raw voice and brazen lyrics from Oran tradition",
    "id": "cheikha-rimitti-sidi-mansour",
    "artworkUrl": "https://i.discogs.com/fhsn_-QkncnGuwUXrRZK4i2qwP0tNhgzlPx9gv5qwZk/rs:fit/g:sm/q:90/h:930/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTEx/MTYtMTQwMjc2NTg5/NC02OTUxLmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "The Trance of Seven Colors",
    "year": 1994,
    "country": "ma",
-   "blurb": "Il maestro gnawa incontra il sax spirituale: trance ipnotica e mistica.",
+   "blurb": "The gnawa master meets the spiritual sax: hypnotic, mystical trance",
    "id": "maleem-mahmoud-ghania-pharoah-sanders-the-trance-of-seven-colors",
    "artworkUrl": "https://i.discogs.com/Zfxg-6GqVsSowHQAq76DoJ6jiYvuERzUadzdlM_DFNs/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzUw/MzU5LTE1OTAxNDk2/NDktNjE5My5qcGVn.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "Nass El Ghiwane",
    "year": 1974,
    "country": "ma",
-   "blurb": "I 'Rolling Stones africani': gnawa e poesia popolare che scossero il Marocco.",
+   "blurb": "The 'African Rolling Stones': gnawa and popular poetry that shook Morocco",
    "startHere": true,
    "id": "nass-el-ghiwane-nass-el-ghiwane",
    "artworkUrl": "https://i.discogs.com/5Qnv6IsG53MRII9hrkNpOCvc9oWBl9ZPFtTq7bLwDns/rs:fit/g:sm/q:90/h:567/w:561/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTcy/NTctMTM4MjQ4NjQx/Ny0xODQ0LmdpZg.jpeg"
@@ -51,7 +52,7 @@
    "title": "Rai Rebels",
    "year": 1988,
    "country": "xx",
-   "blurb": "La compilation Earthworks che presentò il rai moderno all'Occidente.",
+   "blurb": "The Earthworks compilation that introduced modern rai to the West",
    "id": "various-artists-rai-rebels",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/5d/35/a9/mzi.tbhdgacv.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/rai-rebels/203731977"
@@ -61,7 +62,7 @@
    "title": "Diwân",
    "year": 1998,
    "country": "xx",
-   "blurb": "Rivisitazione punk-rock del patrimonio arabo-algerino: contiene 'Ya Rayah'.",
+   "blurb": "A punk-rock reworking of Arab-Algerian heritage: includes 'Ya Rayah'",
    "id": "rachid-taha-diwan",
    "artworkUrl": "https://i.discogs.com/vneI-K79Iv6Kc-O2INkEY5bA_D3r1n8SSwycPOqzvuk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDQ5/NzQtMTQ2MzkxMTEx/Ny03NjI5LmpwZWc.jpeg"
   },
@@ -70,7 +71,7 @@
    "title": "Meli Meli",
    "year": 1998,
    "country": "xx",
-   "blurb": "Il 'principe del rai': voce acuta che poi duettò con Sting in 'Desert Rose'.",
+   "blurb": "The 'prince of rai': the soaring voice that later duetted with Sting on 'Desert Rose'",
    "startHere": false,
    "id": "cheb-mami-meli-meli",
    "artworkUrl": "https://i.discogs.com/BGUKaN9CzYQ5XiMCXckaTtHO9Ep5y1Z7Bc9j77KIlgQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTk4/OTktMTY1Mjc4MDg4/Ny00MjI5LmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "N'ssi N'ssi",
    "year": 1993,
    "country": "xx",
-   "blurb": "Il seguito del successo mondiale: rai pop levigato e trascinante.",
+   "blurb": "The follow-up to global success: polished, irresistible pop rai",
    "startHere": false,
    "id": "khaled-n-ssi-n-ssi",
    "artworkUrl": "https://i.discogs.com/UzcxT9VVQaCRsMGd41EGCejIYp2FQEGNQWqR383TXuo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTgy/MjYtMTU3NDM2Mjc1/Ny02MDMxLmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "Best of Cheb Hasni",
    "year": 2000,
    "country": "xx",
-   "blurb": "Il 'rossignol du rai', ucciso a 26 anni: il rai sentimentale d'amore.",
+   "blurb": "The 'nightingale of rai', killed at 26: sentimental love-song rai",
    "startHere": false,
    "id": "cheb-hasni-best-of-cheb-hasni",
    "artworkUrl": "https://i.discogs.com/1Bco6rnV_QNVpb-rMwmAZiWMuQvxti8XgrwkLz43NEk/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDMx/NzU1LTE1NjY0NjQ0/NTQtOTQ1NS5qcGVn.jpeg"
@@ -100,7 +101,7 @@
    "title": "Kutché",
    "year": 1988,
    "country": "xx",
-   "blurb": "Rai jazzato e sperimentale: il ponte tra tradizione oranese e produzione moderna.",
+   "blurb": "Jazzed, experimental rai: the bridge between Oran tradition and modern production",
    "startHere": false,
    "id": "cheb-khaled-safy-boutella-kutche",
    "artworkUrl": "https://i.discogs.com/DYz_3q3bEU75mvAgZb6k_oRfN10i603nicEFNEGqDQw/rs:fit/g:sm/q:90/h:391/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTgw/NzQtMTM2ODAxNTkz/Ni0xODgzLmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "Gnawa Music of Marrakesh: Night Spirit Masters",
    "year": 1990,
    "country": "ma",
-   "blurb": "Registrazioni sul campo di una lila notturna: la trance gnawa allo stato puro.",
+   "blurb": "Field recordings of a night-long lila: gnawa trance in its purest state",
    "startHere": false,
    "id": "bill-laswell-various-gnawa-music-of-marrakesh-night-spirit-masters"
   },
@@ -119,7 +120,7 @@
    "title": "Djazair Johara",
    "year": 2001,
    "country": "xx",
-   "blurb": "La rara gnawa donna del Sahara: chitarra, guembri e voce di sabbia.",
+   "blurb": "The rare woman of Saharan gnawa: guitar, guembri and a voice of sand",
    "startHere": false,
    "id": "hasna-el-becharia-djazair-johara",
    "artworkUrl": "https://i.discogs.com/BZDDAfoZUbEBM5cYFVXwTTQHZJWcNphBwNy-1aFnzzI/rs:fit/g:sm/q:90/h:397/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzY3/NDYtMTIyMjY2MzE5/My5qcGVn.jpeg"
@@ -129,7 +130,7 @@
    "title": "Made in Medina",
    "year": 2000,
    "country": "xx",
-   "blurb": "Rock-rai elettrico e globale: il ribelle algerino di Parigi al meglio.",
+   "blurb": "Electric, global rock-rai: the Algerian rebel of Paris at his best",
    "startHere": false,
    "id": "rachid-taha-made-in-medina",
    "artworkUrl": "https://i.discogs.com/E8tYeB7dKWCpLrdoP2gdtGhQ54GstYjXjhb14E-nWR4/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNDc5/OC0xMTczNDI2ODg0/LmpwZWc.jpeg"
@@ -139,7 +140,7 @@
    "title": "Colours of the Night",
    "year": 2015,
    "country": "ma",
-   "blurb": "Registrazioni gnawa pure del maestro di Essaouira: guembri e trance rituale.",
+   "blurb": "Pure gnawa recordings from the Essaouira master: guembri and ritual trance",
    "startHere": false,
    "id": "maleem-mahmoud-ghania-colours-of-the-night",
    "artworkUrl": "https://i.discogs.com/ylom3nuyIr8vSIFeHfcdt1xUktOs67ZsTUE7XM-Pyes/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODcw/NjIyLTE1MDU2NzY1/ODMtMTA4NC5qcGVn.jpeg"
@@ -149,7 +150,7 @@
    "title": "Best of Hamid El Kasri",
    "year": 2010,
    "country": "ma",
-   "blurb": "Uno dei maâlem più venerati: la lila gnawa nella sua forma più potente.",
+   "blurb": "One of the most revered maalems: gnawa lila at its most powerful",
    "startHere": false,
    "id": "hamid-el-kasri-best-of-hamid-el-kasri"
   },
@@ -158,7 +159,7 @@
    "title": "You Are Mine",
    "year": 1988,
    "country": "xx",
-   "blurb": "'N'sel Fik' fu l'inno del rai pop: il duo che modernizzò il genere.",
+   "blurb": "'N'sel Fik' was the anthem of pop rai: the duo who modernized the genre",
    "startHere": false,
    "id": "chaba-fadela-cheb-sahraoui-you-are-mine",
    "artworkUrl": "https://i.discogs.com/VyL7vyLclSsENLYMmkQAUH-fnL-ww7IsIjwZBckDgDo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjQ0/MTQtMTU4MzYxNTcy/NC0zMjExLmpwZWc.jpeg"
@@ -168,7 +169,7 @@
    "title": "The Rough Guide to the Music of Morocco",
    "year": 2002,
    "country": "ma",
-   "blurb": "Panoramica di gnawa, andaluso e berbero: buon punto di partenza.",
+   "blurb": "A survey of gnawa, Andalusian and Berber music: a good starting point",
    "startHere": false,
    "id": "various-artists-the-rough-guide-to-the-music-of-morocco"
   },
@@ -177,7 +178,7 @@
    "title": "Hada Raykoum",
    "year": 1986,
    "country": "xx",
-   "blurb": "Il rai elettrico oranese prima del successo internazionale: energia grezza.",
+   "blurb": "Electric Oranese rai before international success: raw energy",
    "startHere": false,
    "id": "cheb-khaled-hada-raykoum",
    "artworkUrl": "https://i.discogs.com/MsbqstbqjU_l5XoxU5TEd-AZqrzcKvDiPFm0XcrlarI/rs:fit/g:sm/q:90/h:427/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTk0/MjMtMTI4MTA2MDU4/NC5qcGVn.jpeg"
@@ -187,7 +188,7 @@
    "title": "Sabil 'a' Salaam",
    "year": 1998,
    "country": "ma",
-   "blurb": "Gnawa di Marrakech aperto a influenze mediterranee: trance più melodica.",
+   "blurb": "Marrakech gnawa open to Mediterranean influence: more melodic trance",
    "startHere": false,
    "id": "nass-marrakech-sabil-a-salaam",
    "artworkUrl": "https://i.discogs.com/UaZ5X-d9amHIPPf3VmblDW_OdM7JHiXqmheYDK77-Po/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjA5/NDItMTQ3MTUxMTAy/Ny0zNTU4LmpwZWc.jpeg"
@@ -197,7 +198,7 @@
    "title": "Zine Zinou",
    "year": 2003,
    "country": "xx",
-   "blurb": "Rai popolare degli anni 2000: melodie da matrimonio e testi quotidiani.",
+   "blurb": "Popular 2000s rai: wedding-hall melodies and everyday lyrics",
    "startHere": false,
    "id": "cheb-bilal-zine-zinou"
   },
@@ -206,7 +207,7 @@
    "title": "Egyptian Classic Music",
    "year": 1995,
    "country": "ma",
-   "blurb": "Maqam arabo raffinato: la voce colta del Nord Africa mediterraneo.",
+   "blurb": "Refined Arab maqam: the learned voice of Mediterranean North Africa",
    "startHere": false,
    "id": "aicha-redouane-egyptian-classic-music"
   },
@@ -215,7 +216,7 @@
    "title": "Baïda",
    "year": 1997,
    "country": "xx",
-   "blurb": "Il giovane 'petit prince du rai' cresciuto in Francia: rai pop generazionale.",
+   "blurb": "The young 'petit prince du rai' raised in France: generational rai pop",
    "startHere": false,
    "id": "faudel-baida",
    "artworkUrl": "https://i.discogs.com/yMPLDc6tOkyWtjRH8zTLCCqznKWC1N9PQ5Ck_rbNLSc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzAy/NTUtMTYyNDYzOTQz/Ny04MDExLmpwZWc.jpeg"

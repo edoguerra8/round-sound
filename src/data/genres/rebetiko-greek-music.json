@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Rebetiko & musica greca: 21 album essenziali.",
+ "intro": "Rebetiko is the urban folk music of Greek port cities and refugee communities, born among the hashish dens of Piraeus and Smyrna-refugee neighborhoods in the early 20th century, played on bouzouki with themes of exile, poverty and defiance. It later fed into laïko popular song and the art-song traditions of Theodorakis and Hadjidakis, shaping modern Greek music's entire identity.",
+ "history": "Rebetiko developed in two overlapping strands: the Smyrna-style music of Greek refugees from Asia Minor, featuring violin, oud and singers like Roza Eskenazi and Rita Abatzi after the 1922 population exchange, and the harder-edged Piraeus style of hashish-den musicians like Markos Vamvakaris, who established bouzouki as the genre's defining instrument. Vassilis Tsitsanis became rebetiko's most important composer, bridging both strands and mentoring singers like Sotiria Bellou and Stelios Kazantzidis into the postwar laïko era.\n\nIn the 1960s, composers Mikis Theodorakis and Manos Hadjidakis elevated rebetiko's melodic vocabulary into large-scale art song, setting poetry by Ritsos and others to bouzouki-driven orchestral arrangements, while Theodorakis's Zorba the Greek score carried Greek music to international audiences. Rebetiko itself, once dismissed as lowlife music associated with hashish and prison culture, was later reclaimed as authentic folk heritage through compilations and revivalist singers like Haris Alexiou and Giorgos Dalaras, cementing its status as the root of virtually all modern Greek popular song.",
  "albums": [
   {
    "artist": "Vassilis Tsitsanis",
    "title": "The Best of Vassilis Tsitsanis",
    "year": 1937,
    "country": "gr",
-   "blurb": "Le incisioni fondative del più grande compositore rebetiko, dal 1937 in poi.",
+   "blurb": "The founding recordings of rebetiko's greatest composer, from 1937 onward",
    "id": "vassilis-tsitsanis-the-best-of-vassilis-tsitsanis"
   },
   {
@@ -22,7 +23,7 @@
    "title": "Bouzouki Pioneer 1932-1940",
    "year": 1932,
    "country": "gr",
-   "blurb": "Il patriarca del rebetiko del Pireo: le registrazioni che fondarono il genere.",
+   "blurb": "The patriarch of Piraeus rebetiko: the recordings that founded the genre",
    "startHere": true,
    "id": "markos-vamvakaris-bouzouki-pioneer-1932-1940",
    "artworkUrl": "https://i.discogs.com/f4GGwUqeOde3PJcC8t6yn0mCbw0hIf7XRcRYTGr3MmE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2Nzgy/MzYtMTQ0NjU1MDI5/OC02NTI4LmpwZWc.jpeg"
@@ -32,7 +33,7 @@
    "title": "Zorba the Greek",
    "year": 1965,
    "country": "gr",
-   "blurb": "Il sirtaki della colonna sonora: la musica greca conquista il mondo.",
+   "blurb": "The sirtaki from the film score: Greek music conquers the world",
    "id": "mikis-theodorakis-zorba-the-greek",
    "artworkUrl": "https://i.discogs.com/vKov4SCMUMi3lwJKl7RQMqFrDYP7Im9cUenOV0Yry1Q/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDEz/MTAtMTMwOTEwNjIx/MS5qcGVn.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "Epitaphios",
    "year": 1960,
    "country": "gr",
-   "blurb": "Poesia di Ritsos e bouzouki di Hiotis: il rebetiko diventa arte alta.",
+   "blurb": "Ritsos's poetry and Hiotis's bouzouki: rebetiko becomes high art",
    "id": "mikis-theodorakis-epitaphios"
   },
   {
@@ -49,7 +50,7 @@
    "title": "666",
    "year": 1972,
    "country": "gr",
-   "blurb": "Vangelis e Demis Roussos: prog-rock apocalittico, cult greco internazionale.",
+   "blurb": "Vangelis and Demis Roussos: apocalyptic prog rock, an international Greek cult record",
    "id": "aphrodite-s-child-666",
    "artworkUrl": "https://i.discogs.com/hn4BnLy_Naa1MOwinZayzPh8WUvUfXkn-AQnlG3kRIw/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDE1/MzItMTYxMzA5MDEy/OC00NzA0LmpwZWc.jpeg"
   },
@@ -58,7 +59,7 @@
    "title": "Rembetissa",
    "year": 1997,
    "country": "gr",
-   "blurb": "Antologia della grande voce sefardita del rebetiko di Smirne anni '30.",
+   "blurb": "Anthology of the great Sephardic voice of 1930s Smyrna rebetiko",
    "id": "roza-eskenazi-rembetissa",
    "artworkUrl": "https://i.discogs.com/CYYhjUSJhK1nviKR47IYZs8S8csBSwh_PQBkb4USWnk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjMz/NDQyLTE1OTQ5MTc3/NzQtMjUwNi5qcGVn.jpeg"
   },
@@ -67,7 +68,7 @@
    "title": "Rita Abatzi 1933-1938",
    "year": 1933,
    "country": "gr",
-   "blurb": "Una delle grandi voci femminili del rebetiko smirneico anteguerra.",
+   "blurb": "One of the great female voices of pre-war Smyrna-style rebetiko",
    "startHere": false,
    "id": "rita-abatzi-rita-abatzi-1933-1938"
   },
@@ -76,7 +77,7 @@
    "title": "Gioconda's Smile",
    "year": 1965,
    "country": "gr",
-   "blurb": "Il raffinato compositore di 'I figli del Pireo' in veste orchestrale.",
+   "blurb": "The refined composer of 'Children of Piraeus' in orchestral guise",
    "startHere": false,
    "id": "manos-hadjidakis-gioconda-s-smile",
    "artworkUrl": "https://i.discogs.com/y91C9l0QKTokJzd_i12weXBFoYgiEmt1u_cW2AZv9g4/rs:fit/g:sm/q:90/h:560/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjgy/MTEtMTMyMTM3NzUw/Ni5qcGVn.jpeg"
@@ -86,7 +87,7 @@
    "title": "Epitafios / Epifania",
    "year": 1963,
    "country": "gr",
-   "blurb": "La voce popolare per eccellenza dei cicli di canzoni di Theodorakis.",
+   "blurb": "The definitive popular voice for Theodorakis's song cycles",
    "startHere": false,
    "id": "grigoris-bithikotsis-epitafios-epifania"
   },
@@ -95,7 +96,7 @@
    "title": "I Zoi mou Oli",
    "year": 1975,
    "country": "gr",
-   "blurb": "La voce del dolore laïko: idolo assoluto delle classi popolari greche.",
+   "blurb": "The voice of laïko sorrow: an absolute idol of the Greek working class",
    "startHere": false,
    "id": "stelios-kazantzidis-i-zoi-mou-oli",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/14/e6/4c/14e64c1e-c71e-d9ee-fc12-dfd0dea48197/00602567853145.rgb.jpg/600x600bb.jpg",
@@ -106,7 +107,7 @@
    "title": "Sotiria Bellou",
    "year": 1970,
    "country": "gr",
-   "blurb": "La più grande interprete femminile del rebetiko del dopoguerra.",
+   "blurb": "The greatest female interpreter of postwar rebetiko",
    "startHere": false,
    "id": "sotiria-bellou-sotiria-bellou",
    "artworkUrl": "https://i.discogs.com/ZYhQwJs7mV1Mgj32dlBlcvcRGd-u4mX1Jp-cRn938Y0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NDgz/MzYtMTQ0NTg5Mjc4/Mi03MTk5LmpwZWc.jpeg"
@@ -116,7 +117,7 @@
    "title": "End of the World",
    "year": 1968,
    "country": "gr",
-   "blurb": "'Rain and Tears': l'esordio pop-psichedelico della band di Vangelis.",
+   "blurb": "'Rain and Tears': the psychedelic pop debut of Vangelis's band",
    "startHere": false,
    "id": "aphrodite-s-child-end-of-the-world",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/d8/cb/40d8cb79-5ce2-60a3-0b09-b84fe55e9721/5206999034360.jpg/600x600bb.jpg",
@@ -127,7 +128,7 @@
    "title": "To Perivoli tou Trelou",
    "year": 1969,
    "country": "gr",
-   "blurb": "Il 'Dylan greco': folk-rock e satira politica sotto la dittatura.",
+   "blurb": "The 'Greek Dylan': folk-rock and political satire under the dictatorship",
    "startHere": false,
    "id": "dionysis-savvopoulos-to-perivoli-tou-trelou",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/30/7f/8f/307f8fd3-5f1f-ae60-6aa9-4040f4c2a792/cover.jpg/600x600bb.jpg",
@@ -138,7 +139,7 @@
    "title": "12 Laïka Tragoudia",
    "year": 1975,
    "country": "gr",
-   "blurb": "L'esordio della grande voce del laïko contemporaneo con Tsitsanis.",
+   "blurb": "The debut of contemporary laïko's great voice, with Tsitsanis",
    "startHere": false,
    "id": "haris-alexiou-12-laika-tragoudia",
    "artworkUrl": "https://i.discogs.com/0KNrBWYI7AzFNjBbR4c0a__UAXx7wwfwYaMi0338604/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDk1/NDQtMTQ4MDA3MzY5/OS0zMDQxLmpwZWc.jpeg"
@@ -148,7 +149,7 @@
    "title": "50 Chronia Rebetiko Tragoudi",
    "year": 1975,
    "country": "gr",
-   "blurb": "Il tributo che riportò il rebetiko classico alle nuove generazioni.",
+   "blurb": "The tribute that brought classic rebetiko to new generations",
    "startHere": false,
    "id": "giorgos-dalaras-50-chronia-rebetiko-tragoudi",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b6/bd/6d/b6bd6d74-016a-04d8-cafa-19df8a269cfd/00602557718829.rgb.jpg/600x600bb.jpg",
@@ -159,7 +160,7 @@
    "title": "Rembetika: Songs of the Greek Underground",
    "year": 1991,
    "country": "gr",
-   "blurb": "Antologia essenziale del rebetiko d'anteguerra: la migliore porta d'ingresso.",
+   "blurb": "The essential anthology of pre-war rebetiko: the best entry point",
    "startHere": false,
    "id": "various-artists-rembetika-songs-of-the-greek-underground"
   },
@@ -168,7 +169,7 @@
    "title": "Ta Tragoudia tou Dromou",
    "year": 1974,
    "country": "gr",
-   "blurb": "Melodie del cantautorato greco impegnato del dopo-giunta.",
+   "blurb": "Melodies of committed Greek singer-songwriting after the junta",
    "startHere": false,
    "id": "manos-loizos-ta-tragoudia-tou-dromou",
    "artworkUrl": "https://i.discogs.com/C16DT3gv3XMiSPdCfXgkZlBN9toxK3QA6dzDtfT1T0s/rs:fit/g:sm/q:90/h:790/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDc1/MjA5LTE1NjczNjQ5/MTEtMzE2MC5qcGVn.jpeg"
@@ -178,7 +179,7 @@
    "title": "Archontorebetes 1936-1946",
    "year": 1946,
    "country": "gr",
-   "blurb": "Raccolta storica delle incisioni del maestro con Marika Ninou.",
+   "blurb": "A historic collection of the master's recordings with Marika Ninou",
    "startHere": false,
    "id": "vassilis-tsitsanis-archontorebetes-1936-1946"
   },
@@ -187,7 +188,7 @@
    "title": "Greek Popular and Rebetic Music 1919-1934",
    "year": 1919,
    "country": "gr",
-   "blurb": "Registrazioni pionieristiche del café aman greco-americano.",
+   "blurb": "Pioneering recordings of the Greek-American café aman scene",
    "startHere": false,
    "id": "marika-papagika-greek-popular-and-rebetic-music-1919-1934"
   },
@@ -196,7 +197,7 @@
    "title": "Ta Kormia kai ta Macheria",
    "year": 1994,
    "country": "gr",
-   "blurb": "Voce femminile che rinnova il laïko con eleganza contemporanea.",
+   "blurb": "A female voice renewing laïko with contemporary elegance",
    "startHere": false,
    "id": "eleftheria-arvanitaki-ta-kormia-kai-ta-macheria",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/5b/9f/3f5b9ff3-45b6-e506-fbd3-858167945849/0602498596197.jpg/600x600bb.jpg",
@@ -207,7 +208,7 @@
    "title": "Smyrneiko Minore",
    "year": 1928,
    "country": "gr",
-   "blurb": "Il grande compositore della scuola smirneica del rebetiko classico.",
+   "blurb": "The great composer of the classic Smyrna school of rebetiko",
    "startHere": false,
    "id": "panagiotis-tountas-smyrneiko-minore"
   }

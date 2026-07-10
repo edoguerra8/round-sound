@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Brasile: funk, boogie & oltre: 22 album essenziali.",
+ "intro": "Brazilian soul, funk, and boogie fused American Black music, James Brown grit and Motown sweetness, with samba rhythm and Portuguese songcraft, producing a parallel Black-Brazilian pop tradition alongside bossa nova and MPB. It spans early-1970s Rio soul, disco-era boogie, and the Recife-born manguebeat scene that reinvented the lineage in the 1990s.",
+ "history": "Brazilian soul and funk emerged in the early 1970s as artists like Tim Maia, who had lived in the United States and absorbed American R&B firsthand, and Jorge Ben, who electrified samba with rock and funk rhythm, built a Black Brazilian pop tradition parallel to bossa nova's white middle-class sound. Bands like Banda Black Rio and Trio Mocotó gave the movement instrumental muscle with horn-driven samba-funk, while singers like Cassiano, Toni Tornado, and Gerson King Combo channeled explicit Black pride and James Brown-style showmanship. Tim Maia's mystical, self-released Racional albums became one of Brazilian music's great cult legends, a commercial gamble that flopped in its time but is now revered.\n\nAs disco and boogie reshaped American Black music in the late 1970s and 80s, Brazilian artists like Marcos Valle, Robson Jorge & Lincoln Olivetti, and Sandra Sá built a parallel synth-funk and boogie scene, much of it later rediscovered by international crate diggers hunting rare Brazilian pressings. Ed Motta carried the soul lineage into the late 1980s with a more jazz-inflected sophistication. In the 1990s, Chico Science & Nação Zumbi's manguebeat movement fused Recife's maracatu percussion with hip-hop, rock, and funk, proving the tradition of hybridizing Black diasporic music with Brazilian rhythm was still generating new forms decades after Tim Maia's debut.",
  "albums": [
   {
    "artist": "Tim Maia",
    "title": "Tim Maia",
    "year": 1970,
    "country": "br",
-   "blurb": "Il padrino del soul brasiliano debutta portando James Brown e Motown a Rio.",
+   "blurb": "The godfather of Brazilian soul debuts, bringing James Brown and Motown to Rio",
    "startHere": true,
    "id": "tim-maia-tim-maia",
    "artworkUrl": "https://i.discogs.com/qgVAXCAwDgDpzUo7l9RdVTs1nkyS_CMyHLyBrEo9P4Q/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzk2/OC0xNzQ4Nzg2NzIz/LTgwNDUuanBlZw.jpeg"
@@ -24,7 +25,7 @@
    "title": "Racional Vol. 1",
    "year": 1975,
    "country": "br",
-   "blurb": "Il leggendario disco della fase mistica: funk cosmico e culto, ritirato e mitizzato.",
+   "blurb": "The legendary mystical-phase album: cosmic cult funk, withdrawn and mythologized",
    "id": "tim-maia-racional-vol-1",
    "artworkUrl": "https://i.discogs.com/T91VrANKhvK5vHr9w8YK2HHJtGlwwQzGxzayM2PNT4M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDAz/Mi0xMzQxODAyNjY3/LTczOTAuanBlZw.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "África Brasil",
    "year": 1976,
    "country": "br",
-   "blurb": "Samba-rock elettrificato e funk africano: 'Xica da Silva' e groove irresistibile.",
+   "blurb": "Electrified samba-rock and African funk: 'Xica da Silva' and an irresistible groove",
    "id": "jorge-ben-africa-brasil",
    "artworkUrl": "https://i.discogs.com/6iaaK0ucho07mof7_I9tj7dgbVLGeQ78ASAsdd1GlCY/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODU1/MTI4LTE1NjM3NjUx/MTctODA5My5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Maria Fumaça",
    "year": 1977,
    "country": "br",
-   "blurb": "Il capolavoro del samba-funk strumentale: fiati infuocati e groove di Rio soul.",
+   "blurb": "The masterpiece of instrumental samba-funk: blazing horns and Rio soul groove",
    "id": "banda-black-rio-maria-fumaca",
    "artworkUrl": "https://i.discogs.com/ndEKJ4eIHOtDCwnv5nmm_33H0wLU-mNDoBSRAui1yUg/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MjU1/MzQtMTQ3MTM4NjI4/OS00NTg1LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Da Lama ao Caos",
    "year": 1994,
    "country": "br",
-   "blurb": "Il manifesto del manguebeat: maracatu di Recife fuso con hip-hop e rock alternativo.",
+   "blurb": "The manguebeat manifesto: Recife's maracatu fused with hip-hop and alternative rock",
    "id": "chico-science-nacao-zumbi-da-lama-ao-caos",
    "artworkUrl": "https://i.discogs.com/yfnW6LQ-QsvxAQOa_EbnT6gIxtr2tih0lobttAEs4DA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyODEy/NjYtMTQ1Nzk2MzM2/MC04NzY4LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Light as a Feather",
    "year": 1979,
    "country": "br",
-   "blurb": "'Jazz Carnival': samba-jazz-funk elettronico che sfondò nelle discoteche mondiali.",
+   "blurb": "'Jazz Carnival': electronic samba-jazz-funk that broke into dance floors worldwide",
    "startHere": false,
    "id": "azymuth-light-as-a-feather",
    "artworkUrl": "https://i.discogs.com/8FVGOMl4KNkulotf8VEkWnbKypnGduH6TPBQ4UmV3I8/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTM5/My0xNTA5OTEwMDcw/LTYwNzUuanBlZw.jpeg"
@@ -70,7 +71,7 @@
    "title": "Jorge Ben",
    "year": 1969,
    "country": "br",
-   "blurb": "'Que Pena' e 'Take It Easy My Brother Charles': il samba-rock trova la sua forma.",
+   "blurb": "'Que Pena' and 'Take It Easy My Brother Charles': samba-rock finds its form",
    "startHere": false,
    "id": "jorge-ben-jorge-ben",
    "artworkUrl": "https://i.discogs.com/jARE4nHUHfPe9h71i4QuGbOjt5LklPZgmmiEew7ypk0/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MzM1/NC0xNzYxOTE2NzAz/LTczNTcuanBlZw.jpeg"
@@ -80,7 +81,7 @@
    "title": "Imã",
    "year": 1976,
    "country": "br",
-   "blurb": "Soul brasiliano di rara dolcezza, orchestrazioni curatissime e voce vellutata.",
+   "blurb": "Brazilian soul of rare sweetness, meticulous orchestration, a velvet voice",
    "startHere": false,
    "id": "cassiano-ima"
   },
@@ -89,7 +90,7 @@
    "title": "Tim Maia (1973)",
    "year": 1973,
    "country": "br",
-   "blurb": "Contiene 'Réu Confesso': soul-pop maturo prima della svolta razionale.",
+   "blurb": "Contains 'Réu Confesso': mature soul-pop before the Racional turn",
    "startHere": false,
    "id": "tim-maia-tim-maia-1973",
    "artworkUrl": "https://i.discogs.com/qgVAXCAwDgDpzUo7l9RdVTs1nkyS_CMyHLyBrEo9P4Q/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzk2/OC0xNzQ4Nzg2NzIz/LTgwNDUuanBlZw.jpeg"
@@ -99,7 +100,7 @@
    "title": "Marcos Valle",
    "year": 1970,
    "country": "br",
-   "blurb": "Bossa che si fa groove psichedelico, ponte cruciale verso il funk brasiliano.",
+   "blurb": "Bossa turning into psychedelic groove, a crucial bridge to Brazilian funk",
    "startHere": false,
    "id": "marcos-valle-marcos-valle",
    "artworkUrl": "https://i.discogs.com/PyVgL3YhG79WVEXYmD6S6zOHYWHN-feIgytIlvks2IM/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzQ4/MzAtMTUyMDI3NTE4/OS0xNTQ2LmpwZWc.jpeg"
@@ -109,7 +110,7 @@
    "title": "Afrociberdelia",
    "year": 1996,
    "country": "br",
-   "blurb": "Secondo e ultimo disco del genio del mangue, sintesi definitiva prima della morte.",
+   "blurb": "The mangue genius's second and final album, a definitive synthesis before his death",
    "startHere": false,
    "id": "chico-science-nacao-zumbi-afrociberdelia",
    "artworkUrl": "https://i.discogs.com/N_QDYfvz1dB2zbv1kPe39IRwx5v2b2z5IFfQEQrXkfM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTE1/NzQtMTQ5ODkxOTk1/MS0zMzAxLmpwZWc.jpeg"
@@ -119,7 +120,7 @@
    "title": "Robson Jorge & Lincoln Olivetti",
    "year": 1982,
    "country": "br",
-   "blurb": "Boogie-funk strumentale sintetico, sacro Graal riscoperto dai crate-digger.",
+   "blurb": "Synthetic instrumental boogie-funk, a holy grail rediscovered by crate diggers",
    "startHere": false,
    "id": "robson-jorge-lincoln-olivetti-robson-jorge-lincoln-olivetti",
    "artworkUrl": "https://i.discogs.com/-feEePE57pMJz_S6Me9iCALsK3zGMzq9aNtnKqOFSC8/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MDQx/Ny0xNjI4MDEwNDgy/LTU3NzMuanBlZw.jpeg"
@@ -129,7 +130,7 @@
    "title": "Lô Borges",
    "year": 1972,
    "country": "br",
-   "blurb": "Il 'disco del tênis': pop-rock mineiro visionario, cult del Clube da Esquina.",
+   "blurb": "The 'sneaker album': visionary Minas Gerais pop-rock, a Clube da Esquina cult record",
    "startHere": false,
    "id": "lo-borges-lo-borges",
    "artworkUrl": "https://i.discogs.com/NXqv5TIbzbVJJjdGf43u9dCFys9sYh69PpgWLpYxvPQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjEy/NDktMTI4NTM0NTMw/Mi5qcGVn.jpeg"
@@ -139,7 +140,7 @@
    "title": "Na Rua, Na Chuva, Na Fazenda",
    "year": 1975,
    "country": "br",
-   "blurb": "Soul brasiliano bucolico e romantico dal produttore-chitarrista di Rio.",
+   "blurb": "Bucolic, romantic Brazilian soul from Rio's producer-guitarist",
    "startHere": false,
    "id": "hyldon-na-rua-na-chuva-na-fazenda",
    "artworkUrl": "https://i.discogs.com/67gO5g5R2vT6RhFHCDEmQOiDqsRr4shfapu2sU-jnpM/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzI0/MDktMTMzMDE4MjY3/MC5qcGVn.jpeg"
@@ -149,7 +150,7 @@
    "title": "Gerson King Combo",
    "year": 1977,
    "country": "br",
-   "blurb": "L'auto-proclamato 're del funk' brasiliano, orgoglio black in stile James Brown.",
+   "blurb": "The self-proclaimed 'king of Brazilian funk,' Black pride in James Brown style",
    "startHere": false,
    "id": "gerson-king-combo-gerson-king-combo",
    "artworkUrl": "https://i.discogs.com/LSZ472XPYKTw9Nyz0XNMsgilcx3Y1OXCF1i5mrYKUNo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDU1/MTEtMTI1MzgxMTEw/MS5qcGVn.jpeg"
@@ -159,7 +160,7 @@
    "title": "Vontade de Rever Você",
    "year": 1981,
    "country": "br",
-   "blurb": "Boogie e AOR carioca soleggiato, cult per i collezionisti di groove anni '80.",
+   "blurb": "Sunny Rio boogie and AOR, a cult item for 80s groove collectors",
    "startHere": false,
    "id": "marcos-valle-vontade-de-rever-voce",
    "artworkUrl": "https://i.discogs.com/NrWMtNSruukxFAfJ59tCMlhfscm-jm3g3rDiJptN6gQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0ODY1/NS0xNjEwMjE1MTA5/LTY4NjIuanBlZw.jpeg"
@@ -169,7 +170,7 @@
    "title": "Muita Zorra!",
    "year": 1973,
    "country": "br",
-   "blurb": "Samba-funk percussivo, storica band di accompagnamento di Jorge Ben.",
+   "blurb": "Percussive samba-funk from Jorge Ben's historic backing band",
    "startHere": false,
    "id": "trio-mocoto-muita-zorra"
   },
@@ -178,7 +179,7 @@
    "title": "B.R.-3",
    "year": 1972,
    "country": "br",
-   "blurb": "Soul e funk militante nero, voce potente della black music brasiliana.",
+   "blurb": "Militant Black soul and funk, a powerful voice in Brazilian Black music",
    "startHere": false,
    "id": "toni-tornado-b-r-3",
    "artworkUrl": "https://i.discogs.com/nLtJxBJCr3YYz8npfgnfADHEPSEZgrfGt5JxOexEm_0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDAz/NjUtMTYwNTU4MTMy/Mi04MjYyLmpwZWc.jpeg"
@@ -188,7 +189,7 @@
    "title": "Emílio Santiago",
    "year": 1975,
    "country": "br",
-   "blurb": "Soul carioca elegante, contiene la celebre 'Bananeira' di João Donato.",
+   "blurb": "Elegant Rio soul, featuring João Donato's celebrated 'Bananeira'",
    "startHere": false,
    "id": "emilio-santiago-emilio-santiago",
    "artworkUrl": "https://i.discogs.com/lqq4ymr_nQ9k-TGGe2NPqKCEccXYJMxB2QrZrQZBy2Q/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODU3/MDctMTU4NjAxOTMw/NS00NDMyLmpwZWc.jpeg"
@@ -198,7 +199,7 @@
    "title": "AABB (Um Certo Alguém)",
    "year": 1988,
    "country": "br",
-   "blurb": "Il nipote di Tim Maia debutta portando soul e funk sofisticato in classifica.",
+   "blurb": "Tim Maia's nephew debuts, bringing sophisticated soul and funk into the charts",
    "startHere": false,
    "id": "ed-motta-aabb-um-certo-alguem"
   },
@@ -207,7 +208,7 @@
    "title": "Tim Maia Disco Club",
    "year": 1978,
    "country": "br",
-   "blurb": "Il gigante abbraccia la disco, con groove ballabili e la sua voce inconfondibile.",
+   "blurb": "The giant embraces disco, danceable grooves and his unmistakable voice",
    "startHere": false,
    "id": "tim-maia-tim-maia-disco-club",
    "artworkUrl": "https://i.discogs.com/fZ_szJ-qVz2q8VNMWhYaZC1ZV9SFPvZUTkLcxoc_zwY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjEy/MDY5LTE1NTAzNTMx/OTItOTIyOS5qcGVn.jpeg"
@@ -217,7 +218,7 @@
    "title": "Vale Tudo",
    "year": 1988,
    "country": "br",
-   "blurb": "'Olhos Coloridos': black music e boogie brasiliano degli anni '80.",
+   "blurb": "'Olhos Coloridos': Black music and Brazilian boogie in the 1980s",
    "startHere": false,
    "id": "sandra-sa-vale-tudo",
    "artworkUrl": "https://i.discogs.com/SveJG6d6UWujzBIlxGCkvsNZ88_sxcTYqFFb906mZG0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTg0/NzM0LTE2OTQyNjQ4/OTUtNTI3OS5qcGVn.jpeg"

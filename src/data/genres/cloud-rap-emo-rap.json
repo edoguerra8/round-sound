@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Cloud Rap & Emo Rap: 20 album essenziali.",
+ "intro": "Cloud rap replaced trap's hard-edged menace with reverb, hazy samples, and a druggy sense of drift, pioneered by producers like Clams Casino and rappers like A$AP Rocky in the early 2010s. Its emotionally raw cousin, emo rap, fused that atmosphere with pop-punk melody and confessional lyrics about depression and heartbreak. Together they built the aesthetic that Soundcloud-era rap and a generation of young, online listeners grew up inside.",
+ "history": "Cloud rap emerged around 2010-2011 through producers like Clams Casino, whose reverb-soaked, ambient beats for A$AP Rocky and Main Attrakionz turned rap production into something diffuse and psychedelic rather than aggressive. Kid Cudi's Man on the Moon had already opened space for melodic, melancholic rap vocals two years earlier, while Kanye West's 808s & Heartbreak normalized Auto-Tuned vulnerability at a major-label scale. Lil B's prolific, genre-scrambling output and radical positivity gave the loose Based movement its philosophical center, and Swedish teenager Yung Lean's meme-fueled Unknown Death 2002 showed how far the aesthetic could travel online.\n\nBy the mid-2010s, emo rap crystallized as cloud rap's more confessional, guitar-sampling offshoot: Lil Peep fused emo and pop-punk hooks directly with trap drums, XXXTentacion's stark, lo-fi 17 turned depression into a commercial phenomenon, and Juice WRLD's melodic runs brought the sound to pop radio just as Lil Peep and XXXTentacion's early deaths made the genre's darker themes tragically literal. Playboi Carti and the Drain Gang collective (Bladee, Yung Lean's later work) pushed the aesthetic toward abstraction and digital fragility, while $uicideboy$ carried a nihilistic, DIY version of the sound to a devoted underground audience, cementing SoundCloud as the genre's defining distribution platform.",
  "albums": [
   {
    "artist": "A$AP Rocky",
    "title": "Live.Love.A$AP",
    "year": 2011,
    "country": "us",
-   "blurb": "Harlem incontra Houston e Clams Casino: il cloud rap ha il suo astro",
+   "blurb": "Harlem meets Houston and Clams Casino: cloud rap gets its star",
    "id": "a-ap-rocky-live-love-a-ap",
    "artworkUrl": "https://i.discogs.com/lzJTBBvJ6SU2TNHvFIxYucsW0LR0oWDu5nSu7LKi_Q8/rs:fit/g:sm/q:90/h:551/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDQ4/NTYtMTU0NjU5MjEx/NC05OTc4LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Man on the Moon: The End of Day",
    "year": 2009,
    "country": "us",
-   "blurb": "Solitudine e hum melodico: il progenitore di tutto l'emo rap",
+   "blurb": "Loneliness and melodic hum: the progenitor of all emo rap",
    "startHere": true,
    "id": "kid-cudi-man-on-the-moon-the-end-of-day",
    "artworkUrl": "https://i.discogs.com/gTEUgQe3qDUyV_UNSilcfOxzT0tfan0WT5CVkC_DAIw/rs:fit/g:sm/q:90/h:355/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Nzkx/NTctMTUwNTc4OTE3/Mi05NzYzLmpwZWc.jpeg"
@@ -33,7 +34,7 @@
    "title": "Come Over When You're Sober, Pt. 1",
    "year": 2017,
    "country": "us",
-   "blurb": "Emo e trap saldati definitivamente: la voce di una generazione",
+   "blurb": "Emo and trap fused for good: the voice of a generation",
    "id": "lil-peep-come-over-when-you-re-sober-pt-1",
    "artworkUrl": "https://i.discogs.com/19gmVR6QAk0K0xo4yqP_1nIM5ojZEpgsCdc8crQJJFM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTc0/MjQ4LTE3NTQzMzE4/ODItNTQ4Mi5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "17",
    "year": 2017,
    "country": "us",
-   "blurb": "Lo-fi depressivo in mezz'ora: impatto enorme sull'estetica emo",
+   "blurb": "Depressive lo-fi in half an hour: enormous impact on emo aesthetics",
    "id": "xxxtentacion-17",
    "artworkUrl": "https://i.discogs.com/-8x5vgPuBsuM3y4XamTXtWijGD-V9uaiCCqnfggeWh4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzU1/NDM3LTE2MDQ5Njk2/NjctNDQwMi5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Take Care",
    "year": 2011,
    "country": "ca",
-   "blurb": "Malinconia notturna con 40: il modello emotivo del decennio",
+   "blurb": "Nocturnal melancholy with 40: the emotional blueprint of the decade",
    "id": "drake-take-care",
    "artworkUrl": "https://i.discogs.com/8KIbJwJP-bGy6cIAFcXtTCEiFm2Viq5UKk2sgr3LtJE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTQ1/OTgtMTczMzU3OTgw/OC01ODgyLmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Instrumentals",
    "year": 2011,
    "country": "us",
-   "blurb": "Il suono sommerso che definisce il cloud rap: beat come nebbia",
+   "blurb": "The submerged sound that defines cloud rap: beats like fog",
    "startHere": false,
    "id": "clams-casino-instrumentals",
    "artworkUrl": "https://i.discogs.com/5jU0QRacdDlofimXUeWsqTtaPN9E2ryt7_8XhIj4lTI/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTY2/NzktMTMxMDk4MzQ2/NC5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "808s & Dark Grapes II",
    "year": 2011,
    "country": "us",
-   "blurb": "Bay Area lo-fi: il cloud rap nella sua forma più pura",
+   "blurb": "Bay Area lo-fi: cloud rap in its purest form",
    "startHere": false,
    "id": "main-attrakionz-808s-dark-grapes-ii",
    "artworkUrl": "https://i.discogs.com/be9cG9lopfXyiR-OrYl5yIzjWcWkJddjx4c_Xbm06fI/rs:fit/g:sm/q:90/h:578/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MzA2/NTgtMTM3MjI1OTQ0/MC00NzM0LmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Stranger",
    "year": 2017,
    "country": "se",
-   "blurb": "Il sad boy svedese matura: synth artici e malinconia vera",
+   "blurb": "The Swedish sad boy matures: arctic synths and real melancholy",
    "startHere": false,
    "id": "yung-lean-stranger",
    "artworkUrl": "https://i.discogs.com/hTUqqWmWmc58dJhK1rt9Fe4_UKtQi4ooJ_qb9dU8eLE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDY4/NTA2LTE1NDk2Njg4/MzAtNDcwMi5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "Goodbye & Good Riddance",
    "year": 2018,
    "country": "us",
-   "blurb": "Lucid Dreams: l'emo rap melodico conquista le classifiche",
+   "blurb": "Lucid Dreams: melodic emo rap conquers the charts",
    "startHere": false,
    "id": "juice-wrld-goodbye-good-riddance",
    "artworkUrl": "https://i.discogs.com/5wsUucDe5S2y-b1fDUH0FXRP5BSJDesi0MPmrOL0KyU/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzI2/NDY0LTE2NDg2Nzg0/MDgtNzk1Ni5qcGVn.jpeg"
@@ -100,7 +101,7 @@
    "title": "Luv Is Rage 2",
    "year": 2017,
    "country": "us",
-   "blurb": "XO Tour Llif3 come inno generazionale: pop punk in forma trap",
+   "blurb": "XO Tour Llif3 as a generational anthem: pop punk in trap form",
    "startHere": false,
    "id": "lil-uzi-vert-luv-is-rage-2",
    "artworkUrl": "https://i.discogs.com/VNWGOkv6Grt637VysZqmprJ0LAkUL_UuqczUAOTE6RA/rs:fit/g:sm/q:90/h:482/w:489/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDc2/NjAyLTE2OTMwNjY4/NDItODA4Mi5wbmc.jpeg"
@@ -110,7 +111,7 @@
    "title": "808s & Heartbreak",
    "year": 2008,
    "country": "us",
-   "blurb": "Autotune e lutto: il disco che sdogana la vulnerabilità nel rap",
+   "blurb": "Autotune and grief: the album that legitimizes vulnerability in rap",
    "startHere": false,
    "id": "kanye-west-808s-heartbreak",
    "artworkUrl": "https://i.discogs.com/mvvxUQukXN23iuZSMub01nj_auoQ5hndDn3nrKCBl5Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDg2/ODgtMTU0MzU3NDI4/My01NzE2LmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "I'm Gay (I'm Happy)",
    "year": 2011,
    "country": "us",
-   "blurb": "Il Based God al suo disco più serio: positività radicale",
+   "blurb": "The Based God's most serious record: radical positivity",
    "startHere": false,
    "id": "lil-b-i-m-gay-i-m-happy"
   },
@@ -129,7 +130,7 @@
    "title": "Hellboy",
    "year": 2016,
    "country": "us",
-   "blurb": "Il mixtape di culto: campioni emo e romanticismo tossico",
+   "blurb": "The cult mixtape: emo samples and toxic romance",
    "startHere": false,
    "id": "lil-peep-hellboy",
    "artworkUrl": "https://i.discogs.com/Hg4bE81mFVgMGpCmgQFAdO1Px95_yg4Q48kRuzuu-VA/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDQw/Mzg4LTE3NDYyMTYy/MTYtOTA0NS5qcGVn.jpeg"
@@ -139,7 +140,7 @@
    "title": "Blvcklvnd Rvdix 66.6 (1991)",
    "year": 2011,
    "country": "us",
-   "blurb": "Memphis rievocata in chiave cloud: il ponte verso il phonk",
+   "blurb": "Memphis revisited in cloud form: the bridge toward phonk",
    "startHere": false,
    "id": "spaceghostpurrp-blvcklvnd-rvdix-66-6-1991",
    "artworkUrl": "https://i.discogs.com/8cMQkeT3WTSDJ3Ohamsy9pB_vUVT3CoPCAn65KMZ8LE/rs:fit/g:sm/q:90/h:580/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Njcx/MzAtMTM4MDg0ODk1/Ni03MTkwLmpwZWc.jpeg"
@@ -149,7 +150,7 @@
    "title": "Unknown Death 2002",
    "year": 2013,
    "country": "se",
-   "blurb": "Arizona iced tea e Windows 95: il meme che diventa movimento",
+   "blurb": "Arizona iced tea and Windows 95: the meme that becomes a movement",
    "startHere": false,
    "id": "yung-lean-unknown-death-2002",
    "artworkUrl": "https://i.discogs.com/CW6TKefAgKhFOApfGxODcor5q3U1cIw9tOm2q0h42xs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDY4/NDUzLTE1NDk1NzI3/MDgtMzY4My5qcGVn.jpeg"
@@ -159,7 +160,7 @@
    "title": "A Love Letter to You",
    "year": 2017,
    "country": "us",
-   "blurb": "Voce elastica e cuore spezzato: emo rap dell'Ohio",
+   "blurb": "Elastic voice and a broken heart: emo rap from Ohio",
    "startHere": false,
    "id": "trippie-redd-a-love-letter-to-you",
    "artworkUrl": "https://i.discogs.com/lxeUsBf0F1q2Q6se_g9PUQ3jlduD26l1sVZGPmW95MQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTMx/Mjg3LTE2Mzc5NDc2/MzEtMzcwMS5qcGVn.jpeg"
@@ -169,7 +170,7 @@
    "title": "I Want to Die in New Orleans",
    "year": 2018,
    "country": "us",
-   "blurb": "Memphis revival e nichilismo: il culto indipendente più grande",
+   "blurb": "Memphis revival and nihilism: the biggest independent cult following",
    "startHere": false,
    "id": "uicideboy-i-want-to-die-in-new-orleans",
    "artworkUrl": "https://i.discogs.com/nSTvHZBXu1qBqqJkU5QNWVIFN0Oi6G3NFqXxKP_vUVw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzQy/Mzc0LTE1ODY0Mzc4/OTQtNDU2MC5qcGVn.jpeg"
@@ -179,7 +180,7 @@
    "title": "Eversince",
    "year": 2016,
    "country": "se",
-   "blurb": "Drain Gang: estetica digitale e fragilità post-cloud",
+   "blurb": "Drain Gang: digital aesthetics and post-cloud fragility",
    "startHere": false,
    "id": "bladee-eversince",
    "artworkUrl": "https://i.discogs.com/Xc0oRtp7Gw3tkRsGk9_vqmrdNNa9-N6jmnF_v2mXUWU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDY3/NzI0LTE2NTQ3OTAx/MTYtMzMwOC5qcGVn.jpeg"
@@ -189,7 +190,7 @@
    "title": "Playboi Carti",
    "year": 2017,
    "country": "us",
-   "blurb": "Magnolia e minimalismo vaporoso: il mixtape che lancia Carti",
+   "blurb": "Magnolia and hazy minimalism: the mixtape that launches Carti",
    "startHere": false,
    "id": "playboi-carti-playboi-carti",
    "artworkUrl": "https://i.discogs.com/AZofPy4QhYMLTBHafJj0Hn9FdkYgSqDIDL4SIPcavms/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTUw/NjM5LTE3NjY0MTE1/NzctOTA1MS5qcGVn.jpeg"
@@ -199,7 +200,7 @@
    "title": "At.Long.Last.A$AP",
    "year": 2015,
    "country": "us",
-   "blurb": "Psichedelia di lusso: il cloud rap in alta definizione",
+   "blurb": "Luxury psychedelia: cloud rap in high definition",
    "startHere": false,
    "id": "a-ap-rocky-at-long-last-a-ap",
    "artworkUrl": "https://i.discogs.com/Bxy1VA9IKeCSRm3DIAz6cEbew7ipq8WCDCDl88j1Ahg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NTg1/NzctMTcyNzUyMDM4/OS04MTMzLmpwZWc.jpeg"

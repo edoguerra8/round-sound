@@ -7,14 +7,14 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Hard Bop: 23 album essenziali.",
+ "intro": "Hard bop reinjected bebop with the blues, gospel fervor, and R&B groove that cool jazz had smoothed away, becoming the dominant East Coast jazz sound of the mid-to-late 1950s. Art Blakey's Jazz Messengers and Horace Silver's bands built its earthy, funky vocabulary around Blue Note Records, while Sonny Rollins and John Coltrane pushed its harmonic and improvisational ambitions to virtuosic extremes. The style produced jazz's densest run of classic albums and remained the music's working vocabulary well into the 1960s.",
  "albums": [
   {
    "artist": "Art Blakey & The Jazz Messengers",
    "title": "Moanin'",
    "year": 1958,
    "country": "us",
-   "blurb": "Il manifesto hard bop: gospel, blues e la batteria che comanda la chiamata",
+   "blurb": "The hard bop manifesto: gospel, blues, and drums that lead the call",
    "id": "art-blakey-the-jazz-messengers-moanin",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/24/65/64/2465645a-7d7f-63a9-e0bb-097cdc6bd6a8/19UMGIM32054.rgb.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/moanin/1459438950"
@@ -24,7 +24,7 @@
    "title": "Saxophone Colossus",
    "year": 1956,
    "country": "us",
-   "blurb": "St. Thomas e Blue 7: l'improvvisazione tematica elevata a sistema",
+   "blurb": "St. Thomas and Blue 7: thematic improvisation raised to a system",
    "startHere": true,
    "id": "sonny-rollins-saxophone-colossus",
    "artworkUrl": "https://i.discogs.com/BXec3xQg_uiDpaajMDbh3QTvTJ5QD7qR9tMMmPjVNPM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzQ5/MzItMTY0MzY3ODE0/NS0yMzIyLmpwZWc.jpeg"
@@ -34,7 +34,7 @@
    "title": "Blue Train",
    "year": 1957,
    "country": "us",
-   "blurb": "L'unica data Blue Note di Trane: Moment's Notice, scrittura e furia insieme",
+   "blurb": "Trane's only Blue Note date: Moment's Notice, writing and fury together",
    "id": "john-coltrane-blue-train",
    "artworkUrl": "https://i.discogs.com/ebbggnVeaR0P2u7UGljGIVnhx1LaxVNMMZiyLvH2VrM/rs:fit/g:sm/q:90/h:505/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjcw/MDMtMTQ1NDUyODYy/My0zNDkwLmpwZWc.jpeg"
   },
@@ -43,7 +43,7 @@
    "title": "Giant Steps",
    "year": 1960,
    "country": "us",
-   "blurb": "Il monte everest armonico: i cambi che ogni sassofonista deve scalare",
+   "blurb": "The harmonic Everest: the changes every saxophonist must climb",
    "id": "john-coltrane-giant-steps",
    "artworkUrl": "https://i.discogs.com/EuqJKP4X-MA8JdBeMDIaNqAvqSCe3rp2i6H6RAJ32v4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MzY5/ODQtMTY4Mjc5Mzc5/NS04MTkyLmpwZWc.jpeg"
   },
@@ -52,7 +52,7 @@
    "title": "Somethin' Else",
    "year": 1958,
    "country": "us",
-   "blurb": "Miles ospite di lusso, Autumn Leaves definitiva: blues con il vestito buono",
+   "blurb": "Miles as a luxury guest, the definitive Autumn Leaves: blues in its Sunday best",
    "id": "cannonball-adderley-somethin-else",
    "artworkUrl": "https://i.discogs.com/CnH5p4LgS6O0c_phFr_h-B5L4fyC8GR55iGuesjn7C8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzU1/MTgxLTE3MDk0NzMx/NzMtNjkwMC5qcGVn.jpeg"
   },
@@ -61,7 +61,7 @@
    "title": "Song for My Father",
    "year": 1965,
    "country": "us",
-   "blurb": "Groove capoverdiano e funk da chiesa: il riff che gli Steely Dan rubarono",
+   "blurb": "Cape Verdean groove and church funk: the riff Steely Dan stole",
    "startHere": false,
    "id": "horace-silver-song-for-my-father",
    "artworkUrl": "https://i.discogs.com/aPzCjmJ88PjjdtvAffvAOvZXRHQWnqwyHdMVYH8ClJA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTk1/MDUtMTU3MzY0MzQ1/My01ODA2LmpwZWc.jpeg"
@@ -71,7 +71,7 @@
    "title": "Clifford Brown and Max Roach",
    "year": 1954,
    "country": "us",
-   "blurb": "Il quintetto perfetto dell'hard bop: Brownie, lirismo e tecnica senza pari",
+   "blurb": "Hard bop's perfect quintet: Brownie, lyricism, and unmatched technique",
    "startHere": false,
    "id": "clifford-brown-max-roach-clifford-brown-and-max-roach",
    "artworkUrl": "https://i.discogs.com/LgTAmDb3kpc9MqrI1KmIHlBUF_LN-ErICQ9rbzxBSVE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDkz/NDktMTU4NjQyODMx/Ni03ODA0LmpwZWc.jpeg"
@@ -81,7 +81,7 @@
    "title": "The Sidewinder",
    "year": 1964,
    "country": "us",
-   "blurb": "Il boogaloo che salvò la Blue Note: groove irresistibile, assoli affilati",
+   "blurb": "The boogaloo that saved Blue Note: irresistible groove, razor-sharp solos",
    "startHere": false,
    "id": "lee-morgan-the-sidewinder",
    "artworkUrl": "https://i.discogs.com/uSGmv4Iei47c3rsG9311y2xryzXZRUEfVxzMNKc1JR8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzEy/MjM2LTE2MDcwMDI1/MjktMTEwNy5qcGVn.jpeg"
@@ -91,7 +91,7 @@
    "title": "Soul Station",
    "year": 1960,
    "country": "us",
-   "blurb": "Il campione dei pesi medi al suo massimo: swing rotondo, zero sbavature",
+   "blurb": "The middleweight champion at his peak: round swing, zero blemishes",
    "startHere": false,
    "id": "hank-mobley-soul-station",
    "artworkUrl": "https://i.discogs.com/PvjCueBrc4woQ4AwYQ8Jw2xnpkYhFp0-r6oZIB0agkI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDk3/NzI2LTE2MTc0NzA4/MTYtNjU4NC5qcGVn.jpeg"
@@ -101,7 +101,7 @@
    "title": "Cool Struttin'",
    "year": 1958,
    "country": "us",
-   "blurb": "La copertina, il passo, il blues: culto assoluto in Giappone, e con ragione",
+   "blurb": "The cover, the walk, the blues: an absolute cult record in Japan, deservedly",
    "startHere": false,
    "id": "sonny-clark-cool-struttin",
    "artworkUrl": "https://i.discogs.com/bI2KkPLC54dvwHItls5sc1YsmMzK_34oA_-8gxj67VQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjY5/NDkwLTE2NzM5OTEx/ODQtNzY4NS5qcGVn.jpeg"
@@ -111,7 +111,7 @@
    "title": "Brilliant Corners",
    "year": 1957,
    "country": "us",
-   "blurb": "Il tema che servirono in 25 take: Monk compositore al grado di difficoltà massimo",
+   "blurb": "The theme they pieced together from 25 takes: Monk composing at maximum difficulty",
    "startHere": false,
    "id": "thelonious-monk-brilliant-corners",
    "artworkUrl": "https://i.discogs.com/XruHSr0Mvz5WoM0EhFJnFJ0HO47zJir5VOXIr7Os8LM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzUw/NzYtMTQ3ODc4NjA4/OS0zOTQzLmpwZWc.jpeg"
@@ -121,7 +121,7 @@
    "title": "Go",
    "year": 1962,
    "country": "us",
-   "blurb": "Il ritorno di Dex: Cheese Cake, swing lungo un isolato, Blue Note al meglio",
+   "blurb": "Dex's return: Cheese Cake, a block-long swing, Blue Note at its best",
    "startHere": false,
    "id": "dexter-gordon-go",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/02/04/ab0204b6-ff1e-6d25-bd85-9714ea56b299/19UMGIM32048.rgb.jpg/600x600bb.jpg",
@@ -132,7 +132,7 @@
    "title": "A Night at Birdland Vol. 1",
    "year": 1954,
    "country": "us",
-   "blurb": "La nascita live dei Messengers con Clifford Brown: energia da documentario",
+   "blurb": "The live birth of the Messengers with Clifford Brown: documentary-grade energy",
    "startHere": false,
    "id": "art-blakey-a-night-at-birdland-vol-1",
    "artworkUrl": "https://i.discogs.com/_r_PZyvVShjdtg0fVG9J4DO_JrZyhQbQ0IkCBu5wQmo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDgz/NDEtMTMyNzM2Mjk3/NS5qcGVn.jpeg"
@@ -142,7 +142,7 @@
    "title": "A Night at the Village Vanguard",
    "year": 1957,
    "country": "us",
-   "blurb": "Trio senza rete al Vanguard: il tenore come monologo shakespeariano",
+   "blurb": "A trio without a net at the Vanguard: the tenor as Shakespearean monologue",
    "startHere": false,
    "id": "sonny-rollins-a-night-at-the-village-vanguard",
    "artworkUrl": "https://i.discogs.com/wU0VI8ewZ8SPti-FUPo-ntj4bd9prXSxzmjPHyz8qJQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzg3/MDMtMTMyODQwMTE1/OC5qcGVn.jpeg"
@@ -152,7 +152,7 @@
    "title": "Quiet Kenny",
    "year": 1959,
    "country": "us",
-   "blurb": "La tromba sottovalutata per eccellenza: ballad e blues di understatement",
+   "blurb": "The most underrated trumpeter of all: ballads and blues of understatement",
    "startHere": false,
    "id": "kenny-dorham-quiet-kenny",
    "artworkUrl": "https://i.discogs.com/o42i1mGoK0j5jl9xyUPTwehfwypTtdkNQSLll-TCFZs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDU2/OTcwLTE2MjM1OTk4/MjItNjk2MC5qcGVn.jpeg"
@@ -162,7 +162,7 @@
    "title": "Open Sesame",
    "year": 1960,
    "country": "us",
-   "blurb": "L'esordio a 22 anni: tecnica insolente, con Tina Brooks a fare da specchio",
+   "blurb": "The debut at 22: insolent technique, mirrored by Tina Brooks",
    "startHere": false,
    "id": "freddie-hubbard-open-sesame",
    "artworkUrl": "https://i.discogs.com/6qO0YQN6CPglYcqD42CPrJin187eaBFXYW-glwH1pNY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzU1/MjY1LTE2MDIxMjQ3/MDItODk1OS5qcGVn.jpeg"
@@ -172,7 +172,7 @@
    "title": "True Blue",
    "year": 1960,
    "country": "us",
-   "blurb": "Unico LP pubblicato in vita: il segreto meglio custodito della Blue Note",
+   "blurb": "His only LP released in his lifetime: Blue Note's best-kept secret",
    "startHere": false,
    "id": "tina-brooks-true-blue",
    "artworkUrl": "https://i.discogs.com/qoHHE3QlHKGm7aUE1_UdP3BtANWQ5qXpG4J-HEYQrcY/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTQ3/MjgwLTE3MDAyNjk4/NjMtNzMzMC5qcGVn.jpeg"
@@ -182,7 +182,7 @@
    "title": "Idle Moments",
    "year": 1965,
    "country": "us",
-   "blurb": "Quindici minuti di title track notturna: la chitarra come lenta ipnosi",
+   "blurb": "Fifteen minutes of a nocturnal title track: guitar as slow hypnosis",
    "startHere": false,
    "id": "grant-green-idle-moments",
    "artworkUrl": "https://i.discogs.com/JKbeoBXI9uikp9QnrzGxv3rIaVSHuKm95M7lhwCSnh4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODY1/MzgwLTE3NDczNDky/MjItNzI1Ni5qcGVn.jpeg"
@@ -192,7 +192,7 @@
    "title": "At Carnegie Hall",
    "year": 1957,
    "country": "us",
-   "blurb": "Nastro ritrovato nel 2005: la coppia leggendaria finalmente in alta fedeltà",
+   "blurb": "A tape found in 2005: the legendary pairing finally in high fidelity",
    "startHere": false,
    "id": "thelonious-monk-quartet-with-john-coltrane-at-carnegie-hall",
    "artworkUrl": "https://i.discogs.com/X8NXEMYWvtJb7lD2kUVVhee5FvhrLC66gZYoXpo7HvI/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Njkz/My0xNDMyNDI2Mzc3/LTU4MjcuanBlZw.jpeg"
@@ -202,7 +202,7 @@
    "title": "Blowin' the Blues Away",
    "year": 1959,
    "country": "us",
-   "blurb": "Sister Sadie e il quintetto in tiro: il funky jazz prima che fosse etichetta",
+   "blurb": "Sister Sadie and the quintet in top form: funky jazz before the label existed",
    "startHere": false,
    "id": "horace-silver-blowin-the-blues-away",
    "artworkUrl": "https://i.discogs.com/7IsvPvxn-sjlWc13RohPOTIX05B0Eyq1r7d_kNQsj5E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjY4/MTAxLTE2OTQ3NzMx/NzQtNjE2My5qcGVn.jpeg"
@@ -212,7 +212,7 @@
    "title": "Free for All",
    "year": 1964,
    "country": "us",
-   "blurb": "I Messengers con Shorter al calor bianco: l'hard bop che sente il free arrivare",
+   "blurb": "The Messengers with Shorter at white heat: hard bop sensing free jazz arrive",
    "startHere": false,
    "id": "art-blakey-the-jazz-messengers-free-for-all",
    "artworkUrl": "https://i.discogs.com/NUSaxHfU8I1L0xmXtkauZ4l3NyplaB5Ym2UOtdAqkvs/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTQy/OTYtMTM2MTQ5MzQz/OS0zMTQ0LmpwZWc.jpeg"
@@ -222,7 +222,7 @@
    "title": "Blues-ette",
    "year": 1959,
    "country": "us",
-   "blurb": "Trombone e tenore di Golson in parallelo: Five Spot After Dark, classe pura",
+   "blurb": "Trombone and Golson's tenor in parallel: Five Spot After Dark, pure class",
    "startHere": false,
    "id": "curtis-fuller-blues-ette",
    "artworkUrl": "https://i.discogs.com/PlhJxNTKxkpCJYWIiK73i2bupWYSYjpA8up7rqmsFqY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTI4/NzQtMTYwMzIxOTUw/OS00NjUyLmpwZWc.jpeg"
@@ -232,10 +232,11 @@
    "title": "Page One",
    "year": 1963,
    "country": "us",
-   "blurb": "Esordio con Blue Bossa e Recorda Me: due standard consegnati in un colpo solo",
+   "blurb": "A debut with Blue Bossa and Recorda Me: two standards delivered at once",
    "startHere": false,
    "id": "joe-henderson-page-one",
    "artworkUrl": "https://i.discogs.com/xPeXjhK_OpYob0lIMTABb-XrH8GHPaWFP7MP3_I_a2o/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzY2/MjU0LTE2MTMyMzU3/MjYtNzg2NS5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Hard bop emerged in the mid-1950s as a reaction to cool jazz's West Coast restraint, with Art Blakey and Horace Silver's collaborations in the original Jazz Messengers reintroducing gospel and blues feeling into bebop's harmonic sophistication. Clifford Brown and Max Roach's quintet paired lyrical trumpet virtuosity with driving rhythm, and the style found its natural home at Blue Note Records, where Alfred Lion's productions by Lee Morgan, Hank Mobley, Sonny Clark, and dozens of others built a signature catalog of blues-drenched, impeccably swinging small-group jazz.\n\nSonny Rollins and John Coltrane pushed hard bop's improvisational and harmonic ambitions furthest, Rollins through thematic, narrative solos on 'Saxophone Colossus' and Coltrane through the punishing chord changes of 'Giant Steps,' pointing the music toward modal jazz and eventually free jazz. Horace Silver's compositions fused hard bop with Latin and gospel-funk grooves that anticipated soul jazz, while Lee Morgan's 'The Sidewinder' proved the style could also produce genuine commercial hits. By the mid-1960s, hard bop's harmonic density and rhythmic drive had become the baseline vocabulary jazz musicians worked from and against, echoing through soul jazz, post-bop, and beyond."
 }

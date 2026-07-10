@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Pop Punk: 20 album essenziali.",
+ "intro": "Pop Punk sped up power-pop hooks with punk's simplicity and youthful energy, developing through Southern California hardcore bands like Descendents in the early 1980s before exploding commercially with Green Day and The Offspring in 1994. Built on melody, adolescent subject matter and buzzsaw guitars, it became one of the most consistently commercially successful punk offshoots for three decades running.",
+ "history": "Pop punk's foundations lie with Descendents, whose 1982 debut Milo Goes to College paired hardcore speed with melodic hooks and lyrics about girls, coffee and suburban boredom, a template followed by Screeching Weasel and the Lookout! Records scene through the late 1980s and early 90s. Green Day's Dookie and The Offspring's Smash both broke in 1994, turning pop punk into a massive commercial force and setting the stage for Fat Wreck Chords bands like NOFX to thrive on the same combination of speed, sarcasm and hooks.\n\nBlink-182's Enema of the State (1999) brought the genre to its glossiest, most radio-ready peak, spawning an early-2000s wave of Drive-Thru Records and Warped Tour acts including New Found Glory and Sum 41, while emo-adjacent bands like Alkaline Trio and Fall Out Boy pushed the sound toward darker or more theatrical territory. Green Day's American Idiot (2004) proved pop punk could carry ambitious concept-album weight, and 2010s bands like Joyce Manor and PUP continued refining the formula's economy and emotional bite for a new indie-adjacent generation.",
  "albums": [
   {
    "artist": "Descendents",
    "title": "Milo Goes to College",
    "year": 1982,
    "country": "us",
-   "blurb": "Caffeina, ragazze e velocità hardcore: il DNA di tutto il pop punk",
+   "blurb": "Caffeine, girls and hardcore speed: the DNA of all pop punk",
    "startHere": true,
    "id": "descendents-milo-goes-to-college",
    "artworkUrl": "https://i.discogs.com/u_nX-UJeW9v4MaD8Tf65FlOU8gEUa61-0BDDiN7lDtM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODEy/NDAtMTc3ODQ0MTA4/Ni0zNjgxLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Dookie",
    "year": 1994,
    "country": "us",
-   "blurb": "Il pop punk conquista il pianeta: hook infallibili e noia suburbana",
+   "blurb": "Pop punk conquers the planet: flawless hooks and suburban boredom",
    "id": "green-day-dookie",
    "artworkUrl": "https://i.discogs.com/zRPhXiZYEoHL16VvlhQRincpZ-55th8yF0XD-LpGO7o/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzA2/OTctMTc2NDQ0MjIz/NS0zOTE5LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Enema of the State",
    "year": 1999,
    "country": "us",
-   "blurb": "Produzione lucida e ritornelli chirurgici: il modello dell'era TRL",
+   "blurb": "Glossy production and surgical hooks: the model for the TRL era",
    "id": "blink-182-enema-of-the-state",
    "artworkUrl": "https://i.discogs.com/9N-j9iDx0IhhTXYrOH0T3wlCFxP4iudClX8myMG-4Zg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNjA5/NDEtMTUxNDcyNjky/Ni05NDczLmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Smash",
    "year": 1994,
    "country": "us",
-   "blurb": "Il disco indie più venduto di sempre: surf-punk con nervi hardcore",
+   "blurb": "The best-selling independent album ever: surf-punk with hardcore nerves",
    "id": "the-offspring-smash",
    "artworkUrl": "https://i.discogs.com/pr0O3im2QOOm3jjh2rOgEWE_59aQdSmI5QnKJ68uNk4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQz/NzI2LTE0OTQzNzg1/MjQtNzQzMS5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "American Idiot",
    "year": 2004,
    "country": "us",
-   "blurb": "Rock opera sull'America di Bush: rilancio ambizioso e vincente",
+   "blurb": "A rock opera about Bush's America: an ambitious, winning relaunch",
    "startHere": false,
    "id": "green-day-american-idiot",
    "artworkUrl": "https://i.discogs.com/MZK1NpQQ4V2QYjchCOmpc6aZuYJVjfAWfw9c5cAp6zI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDM0/NzAtMTU3NDI2ODI2/Ni05MDM2LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Punk in Drublic",
    "year": 1994,
    "country": "us",
-   "blurb": "Fat Wreck al vertice: velocità, sarcasmo e mestiere assoluto",
+   "blurb": "Fat Wreck at its peak: speed, sarcasm and total craft",
    "startHere": false,
    "id": "nofx-punk-in-drublic",
    "artworkUrl": "https://i.discogs.com/Fa7S6nWgbtNQiof1U8q4Nbm25J6BwyuNCUmJACZO5sQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNDEw/ODgtMTU5OTMwNzU5/MC01ODAxLmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "My Brain Hurts",
    "year": 1991,
    "country": "us",
-   "blurb": "La scuola Lookout in formato perfetto: Ramones-core con cuore",
+   "blurb": "The Lookout school in perfect form: Ramones-core with heart",
    "startHere": false,
    "id": "screeching-weasel-my-brain-hurts",
    "artworkUrl": "https://i.discogs.com/xTxyQhzbb6aCOA5e7_TFeSTFaa1-kiuaBh41eUsDXHU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg1/MDYtMTU4NTkxMzYy/NS0yNjQzLmpwZWc.jpeg"
@@ -81,7 +82,7 @@
    "title": "WORRY.",
    "year": 2016,
    "country": "us",
-   "blurb": "Suite pop punk su ansia e gentrificazione: il classico moderno del genere",
+   "blurb": "A pop punk suite on anxiety and gentrification: the genre's modern classic",
    "startHere": false,
    "id": "jeff-rosenstock-worry",
    "artworkUrl": "https://i.discogs.com/4f-k4Tg7bWWs6F3fehkT34ml2TRFsN_AiRPmQNJZ8ak/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDA2/MzI0LTE2NDkxODYy/OTctNTc5MC5qcGVn.jpeg"
@@ -91,7 +92,7 @@
    "title": "Blink-182",
    "year": 2003,
    "country": "us",
-   "blurb": "Il disco maturo: atmosfere new wave e malinconia inattesa",
+   "blurb": "The mature record: new wave atmospheres and unexpected melancholy",
    "startHere": false,
    "id": "blink-182-blink-182",
    "artworkUrl": "https://i.discogs.com/ZwS7qoWV99Wdc2tr0_B8cM_2ug0aa3AVcLSRylcIuKA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNTIz/NzgtMTY1MTkzODc1/OC04MzMwLmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Don't Back Down",
    "year": 1996,
    "country": "us",
-   "blurb": "Beach Boys a tre accordi: il romanticismo sguaiato dei Queers",
+   "blurb": "Beach Boys on three chords: the Queers' brash romanticism",
    "startHere": false,
    "id": "the-queers-don-t-back-down",
    "artworkUrl": "https://i.discogs.com/eq3gsKLGB78ZwaMPhOkuExDPEmEhc0AsUZc5_4SAZ1k/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTEw/MDQtMTI4MDQ1MjIy/MC5qcGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "Goddamnit",
    "year": 1998,
    "country": "us",
-   "blurb": "Whiskey e sensi di colpa: il lato oscuro di Chicago",
+   "blurb": "Whiskey and guilt: the dark side of Chicago",
    "startHere": false,
    "id": "alkaline-trio-goddamnit",
    "artworkUrl": "https://i.discogs.com/OS03e_pkGCg4rrQJnZ14Os0OHDzT2navBkz2WRaCk5A/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjc5/ODItMTM0NTU0ODQ0/Ni01ODY1LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Sticks and Stones",
    "year": 2002,
    "country": "us",
-   "blurb": "Il pop punk più zuccherino e sincero dell'era Drive-Thru",
+   "blurb": "The sweetest, most sincere pop punk of the Drive-Thru era",
    "startHere": false,
    "id": "new-found-glory-sticks-and-stones",
    "artworkUrl": "https://i.discogs.com/xet4eUQcDINpwfDQc_wvBjvLbt2QyVuoIRyPYCZzsis/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzkx/ODcxLTE3MDQ2NDgz/NDMtNjY0Mi5qcGVn.jpeg"
@@ -131,7 +132,7 @@
    "title": "All Killer No Filler",
    "year": 2001,
    "country": "ca",
-   "blurb": "Fat Lip e mestiere canadese: l'estate 2001 in un disco",
+   "blurb": "Fat Lip and Canadian craft: the summer of 2001 in one record",
    "startHere": false,
    "id": "sum-41-all-killer-no-filler",
    "artworkUrl": "https://i.discogs.com/wmd2TCHVUYeUbGpcsWz6-2HqLRAS8jOcnqba1D6ydbk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MzM1/MzctMTQ4NTUyNTg4/OC03NDIwLmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Riot!",
    "year": 2007,
    "country": "us",
-   "blurb": "Hayley Williams cambia il gioco: il pop punk al femminile in classifica",
+   "blurb": "Hayley Williams changes the game: chart-topping pop punk fronted by a woman",
    "startHere": false,
    "id": "paramore-riot",
    "artworkUrl": "https://i.discogs.com/omxEVZCO9ZV_L6lLL05m2ubLkFs8MPGHod3BHtFe21M/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzMw/OTI3LTE2MjIzODU0/ODYtMzI3OC5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Take This to Your Grave",
    "year": 2003,
    "country": "us",
-   "blurb": "Prima delle arene: i Fall Out Boy più veloci e affamati",
+   "blurb": "Before the arenas: Fall Out Boy at their fastest and hungriest",
    "startHere": false,
    "id": "fall-out-boy-take-this-to-your-grave",
    "artworkUrl": "https://i.discogs.com/3vvniz7f6R_GAPOVoYFG_6gIHAYvV6gkH2KzXrIR_2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjgz/NjI3LTE2ODAxODUw/NDctMzEyMi5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "The Muffs",
    "year": 1993,
    "country": "us",
-   "blurb": "Kim Shattuck, voce strappata e melodie garage: riscoperta dovuta",
+   "blurb": "Kim Shattuck, torn vocals and garage melodies: a deserved rediscovery",
    "startHere": false,
    "id": "the-muffs-the-muffs",
    "artworkUrl": "https://i.discogs.com/np90IW3ciPE17MqwdXOTv3UL6BuMKA-AO6Aaar4r8uc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODI5/MzQwLTE3NTQyNDA5/MjYtMTIxNS5qcGVn.jpeg"
@@ -171,7 +172,7 @@
    "title": "Midwestern Songs of the Americas",
    "year": 1998,
    "country": "us",
-   "blurb": "Minneapolis, birra e dialettica: il culto DIY per eccellenza",
+   "blurb": "Minneapolis, beer and dialectics: the ultimate DIY cult record",
    "startHere": false,
    "id": "dillinger-four-midwestern-songs-of-the-americas",
    "artworkUrl": "https://i.discogs.com/atitNAdNyzId-sPjyD0lZW9YwKtX0bRxFmuZ-i-KRB0/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDk2/NDktMTI1MjE2NTgx/MC5qcGVn.jpeg"
@@ -181,7 +182,7 @@
    "title": "Jersey's Best Dancers",
    "year": 1997,
    "country": "us",
-   "blurb": "Hardcore melodico e romanticismo: il ponte verso l'emo-pop",
+   "blurb": "Melodic hardcore and romanticism: the bridge to emo-pop",
    "startHere": false,
    "id": "lifetime-jersey-s-best-dancers",
    "artworkUrl": "https://i.discogs.com/sO1ukM8Ykjifnw-E5qMcXmhGlxlIDV4zPttF9DQ2Rxw/rs:fit/g:sm/q:90/h:375/w:375/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzI2/MDUtMTI5Mjg4ODI5/Mi5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "Never Hungover Again",
    "year": 2014,
    "country": "us",
-   "blurb": "Dieci brani in diciannove minuti: economia perfetta del pop punk indie",
+   "blurb": "Ten songs in nineteen minutes: pop punk's perfect economy",
    "startHere": false,
    "id": "joyce-manor-never-hungover-again",
    "artworkUrl": "https://i.discogs.com/1UwQ9yKpuWMWyNSQbDLgLh_iZJEl9NInP4xiRDueaw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5Mzkw/ODAtMTY1NzkyMTAy/NS04Mjg1LmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "The Dream Is Over",
    "year": 2016,
    "country": "ca",
-   "blurb": "Toronto al vetriolo: esaurimento nervoso in forma di ritornelli",
+   "blurb": "Toronto at its most caustic: a nervous breakdown made of choruses",
    "startHere": false,
    "id": "pup-the-dream-is-over",
    "artworkUrl": "https://i.discogs.com/dv6ifWap9cEDt2PWbxIgJRQZ7TY1NjnZ-lr1ULrpXDw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NzI5/MTYtMTQ2NDI5ODYx/NS0zMTkwLmpwZWc.jpeg"

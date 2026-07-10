@@ -7,14 +7,14 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Modernismo & Avanguardie: 22 album essenziali.",
+ "intro": "Musical modernism broke decisively with 19th-century Romantic harmony and form, embracing dissonance, irregular rhythm and, eventually, atonality and serialism as legitimate compositional language rather than transgression. It emerged in the early 20th century from Vienna, Paris and Russia and splintered across the century into dozens of competing avant-gardes, from strict twelve-tone systems to chance operations and electronic sound. The result reshaped what concert music could sound like, permanently expanding the vocabulary of Western composition.",
  "albums": [
   {
    "artist": "Igor Stravinskij",
    "title": "La sagra della primavera (Stravinskij, Columbia SO)",
    "year": 1960,
    "country": "ru",
-   "blurb": "L'autore dirige il proprio scandalo: asciutto, ritmico, autorevole.",
+   "blurb": "The composer conducts his own scandal: dry, rhythmic, authoritative",
    "id": "igor-stravinskij-la-sagra-della-primavera-stravinskij-columbia-so"
   },
   {
@@ -22,7 +22,7 @@
    "title": "Concerto per orchestra (Fritz Reiner, Chicago SO)",
    "year": 1955,
    "country": "hu",
-   "blurb": "Reiner, amico di Bartók, e la Chicago d'oro: riferimento eterno.",
+   "blurb": "Reiner, Bartók's friend, and the golden-era Chicago Symphony: an eternal reference",
    "startHere": true,
    "id": "bela-bartok-concerto-per-orchestra-fritz-reiner-chicago-so"
   },
@@ -31,7 +31,7 @@
    "title": "Quartetto per la fine del Tempo (Tashi)",
    "year": 1976,
    "country": "us",
-   "blurb": "Scritto in un lager: i Tashi lo consegnarono alla storia del disco.",
+   "blurb": "Written in a POW camp: Tashi delivered it into recorded history",
    "id": "olivier-messiaen-quartetto-per-la-fine-del-tempo-tashi"
   },
   {
@@ -39,7 +39,7 @@
    "title": "Sinfonia n.5 (Bernstein, New York Philharmonic)",
    "year": 1959,
    "country": "us",
-   "blurb": "Incisa dopo la tournée a Mosca, con l'autore ad applaudire.",
+   "blurb": "Recorded after the Moscow tour, with the composer applauding",
    "id": "dmitrij-sostakovic-sinfonia-n-5-bernstein-new-york-philharmonic"
   },
   {
@@ -47,7 +47,7 @@
    "title": "Quartetti per archi (Takács Quartet)",
    "year": 1998,
    "country": "hu",
-   "blurb": "Il ciclo cardine del quartetto novecentesco, da mani ungheresi.",
+   "blurb": "The cornerstone cycle of the 20th-century string quartet, from Hungarian hands",
    "startHere": false,
    "id": "bela-bartok-quartetti-per-archi-takacs-quartet",
    "artworkUrl": "https://i.discogs.com/9BCpMRjooZ5JIaHIaLMM468oUOZqf7Cz0b2oPD_wkQ4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzI0/NjY1LTE3NDUwODA3/MjUtODA2Ni5qcGVn.jpeg"
@@ -57,7 +57,7 @@
    "title": "Pierrot Lunaire (Christine Schäfer, Boulez)",
    "year": 1998,
    "country": "xx",
-   "blurb": "L'espressionismo cantato-parlato in versione lucidissima.",
+   "blurb": "Sung-spoken expressionism in its most lucid version",
    "startHere": false,
    "id": "arnold-schonberg-pierrot-lunaire-christine-schafer-boulez"
   },
@@ -66,7 +66,7 @@
    "title": "Concerto per violino (Isabelle Faust, Abbado)",
    "year": 2012,
    "country": "de",
-   "blurb": "Alla memoria di un angelo: la lettura moderna di riferimento.",
+   "blurb": "To the memory of an angel: the modern reference reading",
    "startHere": false,
    "id": "alban-berg-concerto-per-violino-isabelle-faust-abbado"
   },
@@ -75,7 +75,7 @@
    "title": "Quartetto n.8 (Quartetto Borodin)",
    "year": 1962,
    "country": "ru",
-   "blurb": "Autobiografia in musica da camera: i Borodin ne sono la voce.",
+   "blurb": "Autobiography in chamber music: the Borodin Quartet gives it voice",
    "startHere": false,
    "id": "dmitrij-sostakovic-quartetto-n-8-quartetto-borodin"
   },
@@ -84,7 +84,7 @@
    "title": "Concerto per pianoforte n.3 (Argerich, Abbado)",
    "year": 1967,
    "country": "ar",
-   "blurb": "Il debutto DG di Argerich: ferocia e charme in parti uguali.",
+   "blurb": "Argerich's DG debut: ferocity and charm in equal measure",
    "startHere": false,
    "id": "sergej-prokof-ev-concerto-per-pianoforte-n-3-argerich-abbado"
   },
@@ -93,7 +93,7 @@
    "title": "Opere orchestrali (Jonathan Nott, Berliner Phil)",
    "year": 2002,
    "country": "xx",
-   "blurb": "Atmosphères e Lontano: le nuvole sonore rese al meglio digitale.",
+   "blurb": "Atmosphères and Lontano: sonic clouds rendered at digital's best",
    "startHere": false,
    "id": "gyorgy-ligeti-opere-orchestrali-jonathan-nott-berliner-phil"
   },
@@ -102,7 +102,7 @@
    "title": "Études (Pierre-Laurent Aimard)",
    "year": 1996,
    "country": "fr",
-   "blurb": "Il pianoforte ripensato da zero: Aimard è l'interprete designato.",
+   "blurb": "The piano rethought from scratch: Aimard is the designated interpreter",
    "startHere": false,
    "id": "gyorgy-ligeti-etudes-pierre-laurent-aimard",
    "artworkUrl": "https://i.discogs.com/6mfcElElYVIqWkBWVAodnFmL-R7cUWE9kcwhQbizyYM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzUz/NjUtMTI1OTk4Njc1/MS5qcGVn.jpeg"
@@ -112,7 +112,7 @@
    "title": "Musica per archi, percussioni e celesta (Reiner)",
    "year": 1958,
    "country": "hu",
-   "blurb": "Notturno e geometria: ancora Reiner, ancora insuperato.",
+   "blurb": "Nocturne and geometry: Reiner again, still unsurpassed",
    "startHere": false,
    "id": "bela-bartok-musica-per-archi-percussioni-e-celesta-reiner"
   },
@@ -121,7 +121,7 @@
    "title": "Verklärte Nacht (Karajan, Berliner Philharmoniker)",
    "year": 1974,
    "country": "xx",
-   "blurb": "Lo Schönberg ancora romantico, in suono di seta.",
+   "blurb": "The still-Romantic Schoenberg, in silken sound",
    "startHere": false,
    "id": "arnold-schonberg-verklarte-nacht-karajan-berliner-philharmoniker"
   },
@@ -130,7 +130,7 @@
    "title": "Opere complete (Pierre Boulez, CBS)",
    "year": 1969,
    "country": "fr",
-   "blurb": "Tutto Webern in poche ore: l'aforisma come sistema.",
+   "blurb": "All of Webern in a few hours: the aphorism as a system",
    "startHere": false,
    "id": "anton-webern-opere-complete-pierre-boulez-cbs"
   },
@@ -139,7 +139,7 @@
    "title": "Romeo e Giulietta (Lorin Maazel, Cleveland)",
    "year": 1973,
    "country": "us",
-   "blurb": "Il balletto integrale con precisione chirurgica e teatro vero.",
+   "blurb": "The complete ballet with surgical precision and real theatre",
    "startHere": false,
    "id": "sergej-prokof-ev-romeo-e-giulietta-lorin-maazel-cleveland"
   },
@@ -148,7 +148,7 @@
    "title": "Opere complete (Riccardo Chailly, Concertgebouw)",
    "year": 1998,
    "country": "it",
-   "blurb": "Il padre del suono organizzato in edizione definitiva Decca.",
+   "blurb": "The father of organized sound in the definitive Decca edition",
    "startHere": false,
    "id": "edgard-varese-opere-complete-riccardo-chailly-concertgebouw"
   },
@@ -157,7 +157,7 @@
    "title": "Three Places in New England (Michael Tilson Thomas)",
    "year": 1970,
    "country": "us",
-   "blurb": "L'America dissonante e nostalgica del suo primo vero campione.",
+   "blurb": "The dissonant, nostalgic America of its first true champion",
    "startHere": false,
    "id": "charles-ives-three-places-in-new-england-michael-tilson-thomas",
    "artworkUrl": "https://i.discogs.com/uQKiDq9W-3pnh10GK7AkPug7JDL2dIujvgxzBJcuVN8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Mzgy/OTUtMTYwODA2MDY1/Ny01NTIyLmpwZWc.jpeg"
@@ -167,7 +167,7 @@
    "title": "Le Marteau sans maître (Boulez, dir. autore)",
    "year": 1973,
    "country": "fr",
-   "blurb": "Il manifesto del serialismo sensuale, diretto da chi lo scrisse.",
+   "blurb": "The manifesto of sensual serialism, conducted by its own author",
    "startHere": false,
    "id": "pierre-boulez-le-marteau-sans-maitre-boulez-dir-autore"
   },
@@ -176,7 +176,7 @@
    "title": "Gesang der Jünglinge e Kontakte",
    "year": 1962,
    "country": "de",
-   "blurb": "L'elettronica che cambiò tutto, da Colonia in poi.",
+   "blurb": "The electronic music that changed everything, from Cologne onward",
    "startHere": false,
    "id": "karlheinz-stockhausen-gesang-der-junglinge-e-kontakte",
    "artworkUrl": "https://i.discogs.com/kXz-W0hNX04EV_3YEkZ7NsBA2GzVadn03R2YKMwioC0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTQy/MzctMTMzMzQ2NTEy/NS5qcGVn.jpeg"
@@ -186,7 +186,7 @@
    "title": "Sonatas and Interludes (Boris Berman)",
    "year": 1999,
    "country": "us",
-   "blurb": "Il pianoforte preparato come gamelan da camera.",
+   "blurb": "The prepared piano as a chamber gamelan",
    "startHere": false,
    "id": "john-cage-sonatas-and-interludes-boris-berman",
    "artworkUrl": "https://i.discogs.com/FDCMjNl-_kpwIVAUJh8MSFeVCPCczk5c_4HRCDR_yiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQw/Mi0xNDUzMDc3MzE4/LTgxODguanBlZw.jpeg"
@@ -196,7 +196,7 @@
    "title": "Metastaseis e Pithoprakta (Maurice Le Roux)",
    "year": 1965,
    "country": "fr",
-   "blurb": "Architettura stocastica su LP: il documento storico.",
+   "blurb": "Stochastic architecture on LP: the historic document",
    "startHere": false,
    "id": "iannis-xenakis-metastaseis-e-pithoprakta-maurice-le-roux"
   },
@@ -205,9 +205,10 @@
    "title": "Trenodia per le vittime di Hiroshima (dir. autore)",
    "year": 1973,
    "country": "pl",
-   "blurb": "Cluster d'archi come grido: l'avanguardia polacca in prima persona.",
+   "blurb": "String clusters as a scream: Polish avant-garde in the first person",
    "startHere": false,
    "id": "krzysztof-penderecki-trenodia-per-le-vittime-di-hiroshima-dir-autore"
   }
- ]
+ ],
+ "history": "Igor Stravinsky's The Rite of Spring (1913) detonated Romantic convention with its violent rhythms and dissonant harmony, while in Vienna, Arnold Schoenberg and his students Alban Berg and Anton Webern developed atonality and eventually twelve-tone serialism, treating all notes as equal rather than organized around a home key. Béla Bartók fused that modernist rigor with Hungarian folk material, and Igor Stravinsky's countrymen Sergei Prokofiev and Dmitri Shostakovich navigated modernist technique under Soviet political pressure, the latter's symphonies and quartets becoming coded autobiography.\n\nAfter World War II, a new generation pushed modernism toward total organization and technology: Pierre Boulez and Karlheinz Stockhausen extended serialism to rhythm and timbre while Stockhausen pioneered electronic composition in Cologne, and Edgard Varèse and Iannis Xenakis explored organized noise and mathematically derived, stochastic textures. John Cage's prepared piano and chance procedures offered a radically different path away from control altogether, while György Ligeti's dense tone clusters and Krzysztof Penderecki's shrieking string masses proved modernism could still register visceral, historically urgent emotion, as in Penderecki's memorial to Hiroshima's victims."
 }

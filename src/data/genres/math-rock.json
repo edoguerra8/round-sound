@@ -7,14 +7,14 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Math Rock: 21 album essenziali.",
+ "intro": "Math rock treats rock instrumentation as a vehicle for compositional puzzle-solving, favoring odd time signatures, angular guitar interlocking and abrupt structural shifts over verse-chorus convention. It grew out of American post-hardcore's more technical wing in the late 1980s and early 1990s before spreading internationally, particularly to Japan, where it developed a gentler, melodic counterpart. Precision and unpredictability define the genre equally, whether expressed as combative noise-rock angularity or as intricate, almost delicate interlocking melody.",
  "albums": [
   {
    "artist": "Battles",
    "title": "Mirrored",
    "year": 2007,
    "country": "us",
-   "blurb": "Loop, precisione inumana e Atlas: il math rock diventa futurista",
+   "blurb": "Loops, inhuman precision and Atlas: math rock turns futurist",
    "id": "battles-mirrored",
    "artworkUrl": "https://i.discogs.com/P7PyRiOq9CBbomBbxEEEsDbL_R4DJxyGbgY1FNyBrMI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MDIz/Ni0xMTgwNTI0Njgw/LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "American Don",
    "year": 2000,
    "country": "us",
-   "blurb": "Tapping e poliritmi senza voce: il vertice tecnico del genere",
+   "blurb": "Tapping and polyrhythms with no vocals: the genre's technical peak",
    "id": "don-caballero-american-don",
    "artworkUrl": "https://i.discogs.com/hP5R1f6LjBL-ulf5d9iiv7ecQZeswyKWudvf3o5amyE/rs:fit/g:sm/q:90/h:599/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjU0/Mi0xMzYzMjcxMTcy/LTk1ODUuanBlZw.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Yank Crime",
    "year": 1994,
    "country": "us",
-   "blurb": "Post-hardcore chilometrico e urlato: ponte tra furia e geometria",
+   "blurb": "Mile-long, screamed post-hardcore: a bridge between fury and geometry",
    "startHere": true,
    "id": "drive-like-jehu-yank-crime",
    "artworkUrl": "https://i.discogs.com/f8RxPzV0TauSwBP34i7MrGYF6IAxClHjE4Z-2oT44ZM/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTE2/NTctMTM5MjI1MTIy/NS0xMzMxLmpwZWc.jpeg"
@@ -42,7 +42,7 @@
    "title": "The Book About My Idle Plot on a Vague Anxiety",
    "year": 2005,
    "country": "jp",
-   "blurb": "Il math rock giapponese pulito e malinconico: scuola per una generazione",
+   "blurb": "Clean, melancholic Japanese math rock: a school for a generation",
    "id": "toe-the-book-about-my-idle-plot-on-a-vague-anxiety",
    "artworkUrl": "https://i.discogs.com/IvMB_f6zdCJz9PdrQFcqNNs2AiA9IuFxWCEjiLEMwXg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzc3/MjA1LTE2NzAyNTg1/MjktOTI2NC5qcGVn.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "What Burns Never Returns",
    "year": 1998,
    "country": "us",
-   "blurb": "Damon Che come forza della natura: batteria protagonista assoluta",
+   "blurb": "Damon Che as a force of nature: drums as absolute protagonist",
    "startHere": false,
    "id": "don-caballero-what-burns-never-returns",
    "artworkUrl": "https://i.discogs.com/bvUFTMbFfFZ6EmyfXmvwC-VDEGACnK25GnlUS9hLdjM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTg2/NDctMTU4ODU0NDAy/My0zMTEyLmpwZWc.jpeg"
@@ -61,7 +61,7 @@
    "title": "Hold Your Horse Is",
    "year": 2002,
    "country": "us",
-   "blurb": "Duo chitarra-batteria in overdrive: caos calcolato al millisecondo",
+   "blurb": "A guitar-drum duo in overdrive: calculated chaos down to the millisecond",
    "startHere": false,
    "id": "hella-hold-your-horse-is",
    "artworkUrl": "https://i.discogs.com/2vEC4A69rzm2_fkgk5pNWxCf5KNMy5HEC3hlbCGkAVM/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODM5/MzItMTcxMzA2MDU3/My0xNjQ3LmpwZWc.jpeg"
@@ -71,7 +71,7 @@
    "title": "Today's Active Lifestyles",
    "year": 1993,
    "country": "us",
-   "blurb": "Accordature storte da Chapel Hill: il math rock indie originario",
+   "blurb": "Crooked tunings from Chapel Hill: the original indie math rock",
    "startHere": false,
    "id": "polvo-today-s-active-lifestyles",
    "artworkUrl": "https://i.discogs.com/xNintFP1oiEzAtp6gJXfxj46tWheqkKgtEn6K6uE2Xg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjUw/Ni0xNTE4NjIxNjY2/LTg4OTAuanBlZw.jpeg"
@@ -81,7 +81,7 @@
    "title": "Rusty",
    "year": 1994,
    "country": "us",
-   "blurb": "Da Louisville dopo gli Slint: quiete e detonazione in equilibrio",
+   "blurb": "From Louisville after Slint: calm and detonation in balance",
    "startHere": false,
    "id": "rodan-rusty",
    "artworkUrl": "https://i.discogs.com/bYD4REPmbzzcwh2lfaIMDOzFmzk52yj0uKU5FS7SrpE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDU5/NC0xNTczMjI3ODQ1/LTU3ODguanBlZw.jpeg"
@@ -91,7 +91,7 @@
    "title": "Schlagenheim",
    "year": 2019,
    "country": "gb",
-   "blurb": "Prodigi londinesi: math, no wave e imprevedibilità totale",
+   "blurb": "London prodigies: math, no wave and total unpredictability",
    "startHere": false,
    "id": "black-midi-schlagenheim",
    "artworkUrl": "https://i.discogs.com/jTm06Lon0xUiQPU3dPVzuR0PFLdQBhlurKlqtlxmTkY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzc2/NTYzLTE1NjU4MDAx/NzAtMzkzNS5qcGVn.jpeg"
@@ -101,7 +101,7 @@
    "title": "2",
    "year": 1995,
    "country": "us",
-   "blurb": "Il primo assalto compiuto: pesantezza ancora vicina al noise",
+   "blurb": "The first fully-formed assault: heaviness still close to noise",
    "startHere": false,
    "id": "don-caballero-2",
    "artworkUrl": "https://i.discogs.com/BFR6sgpBVfueAWAxh5lqMKRh_18uxqMK8pmXkRxDDKk/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0OTc5/OC0xMjQ4MzYxODY5/LmpwZWc.jpeg"
@@ -111,7 +111,7 @@
    "title": "Exploded Drawing",
    "year": 1996,
    "country": "us",
-   "blurb": "Doppio labirintico: la loro dichiarazione più ambiziosa",
+   "blurb": "A labyrinthine double album: their most ambitious statement",
    "startHere": false,
    "id": "polvo-exploded-drawing",
    "artworkUrl": "https://i.discogs.com/HgkLt0at67SWDRZ6mM4JSt5CX-Th93lvhMoK9NLT0vU/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MzUx/Mi0xNjkxODI2ODQy/LTU0OTIuanBlZw.jpeg"
@@ -121,7 +121,7 @@
    "title": "Ride the Fader",
    "year": 1996,
    "country": "us",
-   "blurb": "Riff angolari e melodie vere: il lato canzone della matematica",
+   "blurb": "Angular riffs and real melodies: the song side of the math",
    "startHere": false,
    "id": "chavez-ride-the-fader",
    "artworkUrl": "https://i.discogs.com/jmf2qdx6AwUOLATBO0pctI64GCfo4q23-M0hMoHVihI/rs:fit/g:sm/q:90/h:458/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzky/MDAtMTIyMjc2ODMx/OS5qcGVn.jpeg"
@@ -131,7 +131,7 @@
    "title": "Umber",
    "year": 1989,
    "country": "us",
-   "blurb": "Proto-math con Sooyoung Park: anello mancante verso gli Slint",
+   "blurb": "Proto-math with Sooyoung Park: the missing link to Slint",
    "startHere": false,
    "id": "bitch-magnet-umber",
    "artworkUrl": "https://i.discogs.com/RmJVZyFYVJrDhT3FpOXG1MOItYUaoE7SsbboHujlPE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTY2/MS0xNjE3MjMwODIx/LTk4NDMuanBlZw.jpeg"
@@ -141,7 +141,7 @@
    "title": "The View From This Tower",
    "year": 2000,
    "country": "us",
-   "blurb": "Scuola Dischord: contrappunto e pulizia chirurgica",
+   "blurb": "The Dischord school: counterpoint and surgical cleanliness",
    "startHere": false,
    "id": "faraquet-the-view-from-this-tower",
    "artworkUrl": "https://i.discogs.com/5lBt5VffvDLYBbHmZ8UoXNTpEvTedkWrSqEkKKIixC0/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTQ0/MzEtMTYzMjE0ODc3/MC01NTU0LmpwZWc.jpeg"
@@ -151,7 +151,7 @@
    "title": "Animals",
    "year": 2008,
    "country": "gb",
-   "blurb": "Tapping gentile e tempi dispari: pilastro del ramo twinkly",
+   "blurb": "Gentle tapping and odd time signatures: a pillar of the twinkly branch",
    "startHere": false,
    "id": "ttng-animals",
    "artworkUrl": "https://i.discogs.com/0Ss2Oj9aJhOUhSMI24ysMHJtOwv_8HNeMD10D1PUs3U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODU2/NjE3LTE1OTkwNjI2/NDUtNzQzMy5wbmc.jpeg"
@@ -161,7 +161,7 @@
    "title": "Patagonian Rats",
    "year": 2010,
    "country": "us",
-   "blurb": "Math-pop iperattivo californiano: virtuosismo con ritornelli",
+   "blurb": "Hyperactive Californian math-pop: virtuosity with choruses",
    "startHere": false,
    "id": "tera-melos-patagonian-rats",
    "artworkUrl": "https://i.discogs.com/45KaGPvQzOFZYGAaiqB__wBk0xB1M0IsXRnjnv0DgGE/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTQ1/OTEtMTYwMDgwNzk0/Ni03NTUxLmpwZWc.jpeg"
@@ -171,7 +171,7 @@
    "title": "T H E",
    "year": 2013,
    "country": "jp",
-   "blurb": "Trio di Kyoto: poliritmi e pop vocale in collisione felice",
+   "blurb": "A Kyoto trio: polyrhythm and vocal pop colliding happily",
    "startHere": false,
    "id": "tricot-t-h-e",
    "artworkUrl": "https://i.discogs.com/yB_AJ2BEpwjAIFJDQzjI7XraTzf9rpfLtpOArLKh3Sk/rs:fit/g:sm/q:90/h:616/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTEz/NDU4LTE2MDkwMDA2/NTktNDg2My5qcGVn.jpeg"
@@ -181,7 +181,7 @@
    "title": "Phantasia",
    "year": 2016,
    "country": "jp",
-   "blurb": "Groove e precisione da Tokyo: il genere in versione muscolare",
+   "blurb": "Groove and precision from Tokyo: the genre's muscular version",
    "startHere": false,
    "id": "lite-phantasia"
   },
@@ -190,7 +190,7 @@
    "title": "Effloresce",
    "year": 2018,
    "country": "us",
-   "blurb": "Il tapping cristallino di Yvette Young: la scena internet",
+   "blurb": "Yvette Young's crystalline tapping: the internet-era scene",
    "startHere": false,
    "id": "covet-effloresce",
    "artworkUrl": "https://i.discogs.com/6SQWevW8elz9wymohEYdo1fxK-F_vP360TXnZl8SUwU/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzAw/MTc0LTE2ODAyODc3/MTQtNzY4NC5qcGVn.jpeg"
@@ -200,7 +200,7 @@
    "title": "More Skin With Milk-Mouth",
    "year": 2007,
    "country": "us",
-   "blurb": "Duo esuberante: il math rock come gioco pirotecnico",
+   "blurb": "An exuberant duo: math rock as pyrotechnic play",
    "startHere": false,
    "id": "giraffes-giraffes-more-skin-with-milk-mouth",
    "artworkUrl": "https://i.discogs.com/Iad7g8FLBbbrjgApCZuo-pEuRwK2P0sUpcyY8KMu7C8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NzMz/NTItMTQ0NDMyNDA1/MS04MDY4LmpwZWc.jpeg"
@@ -210,11 +210,12 @@
    "title": "Trees, Swallows, Houses",
    "year": 2007,
    "country": "us",
-   "blurb": "Tecnica folk-math da Chicago: EP-album di culto",
+   "blurb": "Folk-math technique from Chicago: a cult EP-album",
    "startHere": false,
    "id": "maps-atlases-trees-swallows-houses",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/e8/16/05e816c0-688e-c9d0-8b85-bd8a98a8645f/114121.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/tree-swallows-houses/1808578093"
   }
- ]
+ ],
+ "history": "Chicago's Bitch Magnet and Chapel Hill's Polvo laid the genre's groundwork in the late 1980s and early '90s, twisting hardcore's aggression into detuned, mathematically knotted riffs, a lineage Louisville's Rodan and Slint pushed toward tense dynamic contrast. Pittsburgh's Don Caballero, anchored by Damon Che's explosive drumming, and San Diego's Drive Like Jehu turned that same technicality into vocal-less instrumental spectacle and screamed post-hardcore respectively, cementing math rock's American 1990s core alongside Washington D.C.'s Dischord-affiliated Faraquet.\n\nBy the 2000s the genre split into distinct lineages: heavier, noise-inflected acts like Hella and Battles pushed toward loop-based, almost electronic precision, while a gentler 'twinkly' strand, popularized by bands like TTNG and later Covet, emphasized delicate tapping and major-key melody. Japan built a parallel and hugely influential scene of its own, with Toe, tricot and Lite refining math rock's technicality into cleaner, more melodic forms that in turn shaped a new generation of Western bands discovering the genre through the internet."
 }

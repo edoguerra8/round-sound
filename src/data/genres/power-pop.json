@@ -7,14 +7,15 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Power Pop: 21 album essenziali.",
+ "intro": "Power Pop distilled the British Invasion's melodic craft, Byrds-style jangle and The Who's muscular chords into concise, hook-driven songs, coalescing around Big Star in Memphis and Badfinger in Britain in the early 1970s. Consistently adored by critics and fellow musicians yet rarely a commercial force itself, the genre became one of rock's most influential undercurrents, shaping new wave, college rock and power pop's own repeated revivals.",
+ "history": "Power pop's founding text is Big Star's #1 Record (1972), where Alex Chilton and Chris Bell fused Beatles-esque melody with jangling guitars to critical acclaim and commercial indifference, a pattern that would define the genre for decades. Badfinger, mentored directly by the Beatles on Apple Records, and Raspberries, led by Eric Carmen, brought similar craft to a slightly wider audience, while Todd Rundgren's prodigious solo work and Cheap Trick's arena-scaled hooks proved the style could occasionally break through commercially.\n\nThe late-1970s new wave explosion gave power pop a second life: The Knack's 'My Sharona' became an unlikely chart-topper, while The Records, Shoes and Marshall Crenshaw kept the genre's classicist songwriting alive on smaller labels through the early 1980s. Squeeze and The dB's bridged power pop toward more sophisticated British songwriting and American college rock respectively. Though never a dominant commercial force, power pop's DNA runs directly through indie rock, and Big Star in particular became one of the most influential 'commercial failures' in rock history, cited by R.E.M., The Replacements and countless bands since.",
  "albums": [
   {
    "artist": "Big Star",
    "title": "#1 Record",
    "year": 1972,
    "country": "us",
-   "blurb": "Chilton e Bell: il power pop nasce già perfetto e già ignorato",
+   "blurb": "Chilton and Bell: power pop is born already perfect, and already ignored",
    "startHere": true,
    "id": "big-star-1-record",
    "artworkUrl": "https://i.discogs.com/7tDqMmpAsNRsn4v1mg7lub0K-8sV-PIZh5f0wiyVyp8/rs:fit/g:sm/q:90/h:475/w:475/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTMy/NTQtMTMzMDk5MjA0/My5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Radio City",
    "year": 1974,
    "country": "us",
-   "blurb": "September Gurls: lo standard segreto di tutto l'indie a venire",
+   "blurb": "September Gurls: the secret standard for all indie rock to come",
    "id": "big-star-radio-city",
    "artworkUrl": "https://i.discogs.com/RkPQxdh13E4Y1EVVOAB3fTm8yIm8RzcWzzQ40g9qxNo/rs:fit/g:sm/q:90/h:475/w:475/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTIz/NTAtMTMzMDk4OTE2/Mi5qcGVn.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "At Budokan",
    "year": 1978,
    "country": "us",
-   "blurb": "Il live in Giappone che li consacra: energia e ritornelli infallibili",
+   "blurb": "The Japanese live album that made them stars: energy and flawless hooks",
    "id": "cheap-trick-at-budokan",
    "artworkUrl": "https://i.discogs.com/ZtEOSbh9X2r1XArYc219GGlhh-NzISssGucQOOg6huY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1OTY5/OS0xMjgwNjY2MDcw/LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Shake Some Action",
    "year": 1976,
    "country": "us",
-   "blurb": "Il ponte tra British Invasion e punk: title track immortale",
+   "blurb": "The bridge between British Invasion and punk: an immortal title track",
    "id": "flamin-groovies-shake-some-action",
    "artworkUrl": "https://i.discogs.com/YPwebhyqvU09T6k16v3fS0jQXddEt3SHsEVeB-TosCs/rs:fit/g:sm/q:90/h:493/w:496/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTEw/MTktMTM1NDM2MzI1/OS00NDcwLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Third/Sister Lovers",
    "year": 1978,
    "country": "us",
-   "blurb": "Il crollo bellissimo: pop in disfacimento, influenza sterminata",
+   "blurb": "The beautiful collapse: pop falling apart, endless influence",
    "startHere": false,
    "id": "big-star-third-sister-lovers",
    "artworkUrl": "https://i.discogs.com/zzIU0Uxc92FDPK87n8Hm2SC7Kxk0r9GzX7W1f9Xzrro/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzMw/ODctMTQ1NDYxODQz/Ni03NTg1LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Straight Up",
    "year": 1971,
    "country": "gb",
-   "blurb": "I protetti dei Beatles al vertice: Baby Blue e Day After Day",
+   "blurb": "The Beatles' proteges at their peak: Baby Blue and Day After Day",
    "startHere": false,
    "id": "badfinger-straight-up",
    "artworkUrl": "https://i.discogs.com/m8Qi7kyNEwiIIRq5qw81CCc4NWY_4Kv8iS-fe37JtaM/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjMz/NDctMTI0OTQ5MzA3/NS5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "Raspberries",
    "year": 1972,
    "country": "us",
-   "blurb": "Go All the Way: Carmen riporta il 1965 nell'era dei capelloni",
+   "blurb": "Go All the Way: Carmen brings 1965 back into the shaggy-haired era",
    "startHere": false,
    "id": "raspberries-raspberries",
    "artworkUrl": "https://i.discogs.com/DI1DCpw-G0uKYRjBVWLvi94WRBfMZn_96VUO9temnFY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTk5/ODctMTQ1MTc3MDUy/My02NzE5LnBuZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "In Color",
    "year": 1977,
    "country": "us",
-   "blurb": "Melodie beatlesiane e muscoli hard: la formula power pop perfetta",
+   "blurb": "Beatlesque melodies and hard-rock muscle: the perfect power pop formula",
    "startHere": false,
    "id": "cheap-trick-in-color",
    "artworkUrl": "https://i.discogs.com/21zVdK2DQ9KMZLYzw7N0YQ3jGQ3PVXOxYzK34W2_7RE/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjAy/NzUtMTc0MzQ0NTY5/Ny00Mjc0LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Jesus of Cool",
    "year": 1978,
    "country": "gb",
-   "blurb": "Pub rock, ironia e mestiere: il produttore del punk in proprio",
+   "blurb": "Pub rock, irony and craft: the punk producer steps out on his own",
    "startHere": false,
    "id": "nick-lowe-jesus-of-cool",
    "artworkUrl": "https://i.discogs.com/FVyMkVlXDTsphGoxntIJXgshA_fCU_IRV5k1wfUR2_k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NzEx/Ny0xNTI0NzQ0MTYy/LTUyODQuanBlZw.jpeg"
@@ -101,7 +102,7 @@
    "title": "Something/Anything?",
    "year": 1972,
    "country": "us",
-   "blurb": "Doppio quasi tutto suonato da solo: I Saw the Light e mille idee",
+   "blurb": "A double album nearly all played solo: I Saw the Light and a thousand ideas",
    "startHere": false,
    "id": "todd-rundgren-something-anything",
    "artworkUrl": "https://i.discogs.com/Utl6QfIgqRviQxq6LniIB5le7Wu_xARbMJJIcBbNDZM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMzI3/NDAtMTQ4MzkwMDQ4/OS0xODUzLnBuZw.jpeg"
@@ -111,7 +112,7 @@
    "title": "Get the Knack",
    "year": 1979,
    "country": "us",
-   "blurb": "My Sharona e il boom commerciale del genere: furbo ma efficace",
+   "blurb": "My Sharona and the genre's commercial boom: cynical but effective",
    "startHere": false,
    "id": "the-knack-get-the-knack",
    "artworkUrl": "https://i.discogs.com/ExiQOk_vBv5h_AaBntyk7eCHNzoKoPxP8od9HUokDeI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjU4/OC0xMjg0Njk0MjQ4/LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "20/20",
    "year": 1979,
    "country": "us",
-   "blurb": "Gemma di Los Angeles: new wave e armonie, culto dei collezionisti",
+   "blurb": "A Los Angeles gem: new wave and harmonies, a collector's cult favorite",
    "startHere": false,
    "id": "20-20-20-20",
    "artworkUrl": "https://i.discogs.com/ZXqG3uvWU4_II8anOrNoHzqzFny3zXqFPbWDBvFZeXo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTMy/MTAtMTc4MTUzNjcz/NC00NDYwLmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Black Vinyl Shoes",
    "year": 1977,
    "country": "us",
-   "blurb": "Registrato in salotto: il power pop DIY prima dell'indie",
+   "blurb": "Recorded in a living room: DIY power pop before indie existed",
    "startHere": false,
    "id": "shoes-black-vinyl-shoes",
    "artworkUrl": "https://i.discogs.com/204gxc-7rG0buMpXS3dSjZISwqBk6o4FhPLzo5EYeXY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NDQ1/NzAtMTM2NTA2NDk4/Ny05MTQ1LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Sincerely",
    "year": 1976,
    "country": "us",
-   "blurb": "Tulsa, echi Sun e melodia: I'm on Fire e un culto meritato",
+   "blurb": "Tulsa, Sun Records echoes and melody: I'm on Fire and a deserved cult",
    "startHere": false,
    "id": "dwight-twilley-band-sincerely",
    "artworkUrl": "https://i.discogs.com/fwqxwkMCyN_cqu9xndv_xbHYTN9srZTsW-3jYol1bhU/rs:fit/g:sm/q:90/h:389/w:388/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODcz/ODAtMTM5MDgwMjg2/OS04ODEwLmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Shades in Bed",
    "year": 1979,
    "country": "gb",
-   "blurb": "Starry Eyes: la risposta inglese, jangle e cinismo da music biz",
+   "blurb": "Starry Eyes: the English answer, jangle and music-biz cynicism",
    "startHere": false,
    "id": "the-records-shades-in-bed",
    "artworkUrl": "https://i.discogs.com/ehOpNXOIkTJw1mQpVZEkWxikpxa7YgxlXAKFDQVW0wc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODc1/NzEtMTM3ODE4OTM3/Ni04NDMyLmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "The Beat",
    "year": 1979,
    "country": "us",
-   "blurb": "Paul Collins e l'essenzialità: power pop nervoso senza fronzoli",
+   "blurb": "Paul Collins and essentialism: nervy power pop with no frills",
    "startHere": false,
    "id": "the-beat-the-beat",
    "artworkUrl": "https://i.discogs.com/TKcrOhCClh18UvO-2DmRk7uQ5T9U9cPIgjzF9oG1fG8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDk5/MjAtMTcwNjkyODQ2/Mi0xNDI2LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "The Romantics",
    "year": 1980,
    "country": "us",
-   "blurb": "What I Like About You: Detroit in giacche di pelle rosse",
+   "blurb": "What I Like About You: Detroit in red leather jackets",
    "startHere": false,
    "id": "the-romantics-the-romantics",
    "artworkUrl": "https://i.discogs.com/c3ALW2yX7FRUMzRbgLltRjjedokRsM8o4N3tk82485Q/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTU3/Mi0xMTg5ODIyMDUw/LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Stands for Decibels",
    "year": 1981,
    "country": "us",
-   "blurb": "Jangle obliquo dal North Carolina: anello verso il college rock",
+   "blurb": "Oblique jangle from North Carolina: a link toward college rock",
    "startHere": false,
    "id": "the-db-s-stands-for-decibels",
    "artworkUrl": "https://i.discogs.com/Vqp812ab1Z11HSiISpFO5ZfjXp53b1-bJN5XgRnP-90/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzQ4/NDktMTM0OTY0NTg2/OC0zODE4LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Marshall Crenshaw",
    "year": 1982,
    "country": "us",
-   "blurb": "Classicismo Buddy Holly negli anni ottanta: scrittura cristallina",
+   "blurb": "Buddy Holly classicism in the 1980s: crystalline songwriting",
    "startHere": false,
    "id": "marshall-crenshaw-marshall-crenshaw",
    "artworkUrl": "https://i.discogs.com/hKvUUicZ8d3y7bB7CKQMyfHjd8zVycqDhnNFQVLQxI4/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzA5/OTAtMTM0OTMwMzIw/MC0xNjc1LmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "Emitt Rhodes",
    "year": 1970,
    "country": "us",
-   "blurb": "Il McCartney di Hawthorne: inciso in casa, riscoperta doverosa",
+   "blurb": "The McCartney of Hawthorne: recorded at home, a deserved rediscovery",
    "startHere": false,
    "id": "emitt-rhodes-emitt-rhodes",
    "artworkUrl": "https://i.discogs.com/aAbeVvyEDxGIi6usZx6yuJI-AYYm1RAXJEQp5NC0c5Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDc1/NTYtMTMyOTU0MDAx/MS5qcGVn.jpeg"
@@ -211,7 +212,7 @@
    "title": "Argybargy",
    "year": 1980,
    "country": "gb",
-   "blurb": "Difford e Tilbrook: la scrittura pop inglese più sottovalutata",
+   "blurb": "Difford and Tilbrook: England's most underrated pop songwriting",
    "startHere": false,
    "id": "squeeze-argybargy",
    "artworkUrl": "https://i.discogs.com/5VyvVhmCE14ZrdWfSi3gCOusyFF8enuYAqJHE1m7oWY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4ODU4/Mi0xMzI5ODgxNzEw/LmpwZWc.jpeg"

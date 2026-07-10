@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Progressive Metal: 22 album essenziali.",
+ "intro": "Progressive Metal merges heavy metal's weight with progressive rock's odd meters, extended forms and virtuosic musicianship, codified by Dream Theater's Images and Words in 1992 after earlier steps by Queensrÿche and Fates Warning. Its later branches, from Opeth's death-metal literariness to Meshuggah's polyrhythmic machine music, show how far a genre built on technical ambition can stretch.",
+ "history": "Progressive metal's roots lie with Rush's technical hard rock and early-1980s bands like Fates Warning and Queensrÿche, who paired metal's aggression with concept-album ambition and unusual structures; Queensrÿche's Operation: Mindcrime (1988) proved metal could sustain a fully realized dystopian narrative. Dream Theater's Images and Words (1992) then codified the genre's mature template: virtuosic instrumental interplay, complex time signatures and melodic vocal hooks in careful balance, a formula the band expanded into sprawling concept records like Metropolis Pt. 2.\n\nThrough the 1990s the genre fractured productively: Meshuggah's Destroy Erase Improve introduced machine-like polyrhythms years ahead of their time, Cynic and later Opeth fused death metal extremity with jazz harmony and acoustic folk passages, and Tool brought progressive structures to mainstream alternative rock audiences. The 2000s saw further hybridization, Gojira's ecological death-prog, Between the Buried and Me's genre-blending suites, and Meshuggah's ObZen essentially founding djent, a rhythmically obsessive metal subgenre that groups like Haken later folded back into a more melodic, Gentle Giant-influenced progressive style.",
  "albums": [
   {
    "artist": "Dream Theater",
    "title": "Images and Words",
    "year": 1992,
    "country": "us",
-   "blurb": "Il prog metal codificato: virtuosismo e melodia in equilibrio irripetibile",
+   "blurb": "Prog metal codified: virtuosity and melody in unrepeatable balance",
    "id": "dream-theater-images-and-words",
    "artworkUrl": "https://i.discogs.com/TuWnZDILCIffevn6YCBhdtw_7Eb87ywt-8ajAFakdHc/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDIw/MC0xMjI3NDQ2MzQy/LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Blackwater Park",
    "year": 2001,
    "country": "se",
-   "blurb": "Death progressivo come letteratura: il loro capolavoro riconosciuto",
+   "blurb": "Progressive death metal as literature: their acknowledged masterpiece",
    "id": "opeth-blackwater-park",
    "artworkUrl": "https://i.discogs.com/7TzDXNzcFT7Jtk7G_IAFp_JaW4IV76ns56tB4jcdYJ0/rs:fit/g:sm/q:90/h:507/w:505/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTM4/NzctMTM0NTQ0OTI2/My04OTk5LmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Operation: Mindcrime",
    "year": 1988,
    "country": "us",
-   "blurb": "Concept distopico perfetto: il prog metal impara a raccontare",
+   "blurb": "A perfect dystopian concept album: prog metal learns to tell a story",
    "startHere": true,
    "id": "queensryche-operation-mindcrime",
    "artworkUrl": "https://i.discogs.com/J1umbb61S9zzA3Sf7OWghoRN21AhQyt03SNrP_mZTE8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTQ4/MC0xNzc3ODI0MzM4/LTkxMzkuanBlZw.jpeg"
@@ -42,7 +43,7 @@
    "title": "Ænima",
    "year": 1996,
    "country": "us",
-   "blurb": "Rabbia, sarcasmo e geometrie: l'alt-prog che conquista il mondo",
+   "blurb": "Rage, sarcasm and geometry: alt-prog that conquers the world",
    "id": "tool-aenima",
    "artworkUrl": "https://i.discogs.com/n72sPdmr5qv9osyPKm7dJtcWB-IDoBhMtMub5GPP3YE/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDk0/MC0xNDkzNjI3MjQ1/LTk3MjEuanBlZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Metropolis Pt. 2: Scenes from a Memory",
    "year": 1999,
    "country": "us",
-   "blurb": "Concept-labirinto: la loro opera più completa e amata",
+   "blurb": "A labyrinthine concept album: their most complete, beloved work",
    "startHere": false,
    "id": "dream-theater-metropolis-pt-2-scenes-from-a-memory",
    "artworkUrl": "https://i.discogs.com/__3zrcBjoX5Bzei8AFBaHcjSfhLFUbsf2FPyQB1HS2I/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTU5/MDQtMTE4ODU5MTY5/My5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "Dimension Hatröss",
    "year": 1988,
    "country": "ca",
-   "blurb": "Fantascienza e accordi alieni: il prog thrash dei canadesi visionari",
+   "blurb": "Science fiction and alien chords: the Canadian visionaries' prog thrash",
    "startHere": false,
    "id": "voivod-dimension-hatross",
    "artworkUrl": "https://i.discogs.com/i_9XuEe4JJXmQkUXHFtjA6jsbo2KWOEvEOfRiCQTCqw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTA5/NS0xNTAzOTQyNTQ5/LTIxMjkuanBlZw.jpeg"
@@ -71,7 +72,7 @@
    "title": "Awake",
    "year": 1994,
    "country": "us",
-   "blurb": "Il capitolo più scuro e denso: tecnica al servizio del peso",
+   "blurb": "Their darkest, densest chapter: technique in service of weight",
    "startHere": false,
    "id": "dream-theater-awake",
    "artworkUrl": "https://i.discogs.com/2PcAvWbdSSjVzaTvniQc3smxCSJmerxNEPlpzQm8vRI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTY0/MS0xNTA3NDM3MjE5/LTcyNTIuanBlZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "Focus",
    "year": 1993,
    "country": "us",
-   "blurb": "Death, jazz e spiritualità: un disco arrivato da un altro pianeta",
+   "blurb": "Death metal, jazz and spirituality: a record from another planet",
    "startHere": false,
    "id": "cynic-focus",
    "artworkUrl": "https://i.discogs.com/M7ti81w_ZFhTEjg4y5JVeQI5A50YhZzrTzZlzjBZJ4c/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTA3/MTEtMTQ4NjM3MjE1/Ni0yNDAzLmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Destroy Erase Improve",
    "year": 1995,
    "country": "se",
-   "blurb": "Poliritmie da macchina utensile: il futuro del metal con 15 anni d'anticipo",
+   "blurb": "Machine-tool polyrhythms: metal's future, fifteen years early",
    "startHere": false,
    "id": "meshuggah-destroy-erase-improve",
    "artworkUrl": "https://i.discogs.com/9Gq1TOqf42zJXvBNdHgDBHGF1_f5qzXKtBqB2MzgQ20/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzY2/NDQtMTQ4MTc3MDU0/MS00NzA0LmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Still Life",
    "year": 1999,
    "country": "se",
-   "blurb": "Concept gotico tra death e folk: la scrittura di Åkerfeldt matura",
+   "blurb": "A gothic concept between death and folk: Åkerfeldt's writing matures",
    "startHere": false,
    "id": "opeth-still-life",
    "artworkUrl": "https://i.discogs.com/Yh0FIlUiqkCSNCekLCNEEv0ZAZdIflZTpOd67mpoJGI/rs:fit/g:sm/q:90/h:553/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzg1/OTQtMTM1MTY5OTYw/Ni0xMzkxLmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "Lateralus",
    "year": 2001,
    "country": "us",
-   "blurb": "Fibonacci e trascendenza: il prog cerimoniale dei Tool al culmine",
+   "blurb": "Fibonacci and transcendence: Tool's ceremonial prog at its peak",
    "startHere": false,
    "id": "tool-lateralus",
    "artworkUrl": "https://i.discogs.com/4r3CDKkXduv9zBfx9wkQtmVyIO-cduRIGzJSQWwE48I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzU5/NC0xNjQwNzE0MDM4/LTY3NzcuanBlZw.jpeg"
@@ -121,7 +122,7 @@
    "title": "Remedy Lane",
    "year": 2002,
    "country": "se",
-   "blurb": "Concept autobiografico: il prog emotivo più maturo d'Europa",
+   "blurb": "An autobiographical concept album: Europe's most mature emotional prog",
    "startHere": false,
    "id": "pain-of-salvation-remedy-lane",
    "artworkUrl": "https://i.discogs.com/r38uUujjXl-wRO8L6b2rHzGBqL0k9KpV8_PkcRSdEww/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1OTE4/NS0xNDc5MTk1OTIz/LTY0NTUuanBlZw.jpeg"
@@ -131,7 +132,7 @@
    "title": "From Mars to Sirius",
    "year": 2005,
    "country": "fr",
-   "blurb": "Groove tellurico ed ecologia: il death progressivo francese che sfonda",
+   "blurb": "Telluric groove and ecology: French progressive death metal breaks through",
    "startHere": false,
    "id": "gojira-from-mars-to-sirius",
    "artworkUrl": "https://i.discogs.com/CUcL7xCfP6weP12wrIBLmuQTZ7GL5c0bGqHZS6IE0FE/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTgx/MzMwLTE2ODEzNjY2/NjUtNjE5My5qcGVn.jpeg"
@@ -141,7 +142,7 @@
    "title": "Colors",
    "year": 2007,
    "country": "us",
-   "blurb": "Suite ininterrotta tra core e prog: la nuova generazione alza l'asticella",
+   "blurb": "An unbroken suite of core and prog: a new generation raises the bar",
    "startHere": false,
    "id": "between-the-buried-and-me-colors",
    "artworkUrl": "https://i.discogs.com/fgXH4c2VGLLcDeBj0z1k4DRGe_v6q3xmS6cgLXWtpxM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODg1/MzIyLTE1MDU5MzUw/NjgtOTk3MS5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Awaken the Guardian",
    "year": 1986,
    "country": "us",
-   "blurb": "Prog metal prima del nome: liriche oblique e la voce eterea di Arch",
+   "blurb": "Prog metal before the name existed: oblique lyrics and Arch's ethereal voice",
    "startHere": false,
    "id": "fates-warning-awaken-the-guardian",
    "artworkUrl": "https://i.discogs.com/qPeVZPvOExPo-QJSZcA_drg6qGFszDYHZErU_PNk8A4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODYx/NDItMTY0ODc3NzIx/OC0yODQ4LmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Control and Resistance",
    "year": 1989,
    "country": "us",
-   "blurb": "Tecnica vertiginosa ante litteram: il seme del prog estremo",
+   "blurb": "Vertiginous technique ahead of its time: the seed of extreme prog",
    "startHere": false,
    "id": "watchtower-control-and-resistance",
    "artworkUrl": "https://i.discogs.com/lbf55iMhmjXUWfOIbsPADNXhXxiqjcOZ0ZzjxzA8vwA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQ3/NzktMTQ2ODA3MzQy/Ny05NDk4LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Parallels",
    "year": 1991,
    "country": "us",
-   "blurb": "La svolta accessibile: prog metal emotivo e misurato",
+   "blurb": "The accessible turn: emotional, measured prog metal",
    "startHere": false,
    "id": "fates-warning-parallels",
    "artworkUrl": "https://i.discogs.com/jaSSuiXBKvb_hQGcHpj4Xl5gE0MGcpe0G_u5WTAVOg4/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDQ3/MzYtMTY3NjQ5Nzgx/Ni03NTExLmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "ObZen",
    "year": 2008,
    "country": "se",
-   "blurb": "Bleed e il groove impossibile reso perfetto: il djent parte da qui",
+   "blurb": "Bleed and the impossible groove made perfect: djent starts here",
    "startHere": false,
    "id": "meshuggah-obzen",
    "artworkUrl": "https://i.discogs.com/7rukxz_VyAmR9dY5bi98r1ZFu7RF_L1GIq2MjV2EwbI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDgx/OTItMTI5Mjk1MDA1/My5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "Ghost Reveries",
    "year": 2005,
    "country": "se",
-   "blurb": "L'ultimo grande capitolo estremo prima della svolta vintage",
+   "blurb": "The last great extreme chapter before the vintage turn",
    "startHere": false,
    "id": "opeth-ghost-reveries",
    "artworkUrl": "https://i.discogs.com/gxD_RaHWhmUhZRwMpMtEfWrSooJmEkjQqKNdcQFgyXc/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTM0/NDA2LTE2MDQxMzY0/MDYtNjYwNC5qcGVn.jpeg"
@@ -201,7 +202,7 @@
    "title": "Ocean Machine: Biomech",
    "year": 1997,
    "country": "ca",
-   "blurb": "Muri di suono ed emotività: il progetto più umano di Townsend",
+   "blurb": "Walls of sound and emotion: Townsend's most human project",
    "startHere": false,
    "id": "devin-townsend-ocean-machine-biomech",
    "artworkUrl": "https://i.discogs.com/r6I69sKvOwYHNMxL2qfI5EpZMXR5dgsTxXbuS11EQ6g/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDc3/Ny0xMzc4MTY1OTQ5/LTcyMTIuanBlZw.jpeg"
@@ -211,7 +212,7 @@
    "title": "The Divine Wings of Tragedy",
    "year": 1997,
    "country": "us",
-   "blurb": "Prog-power neoclassico: barocco americano ad alto tasso tecnico",
+   "blurb": "Neoclassical prog-power: American baroque at high technical rate",
    "startHere": false,
    "id": "symphony-x-the-divine-wings-of-tragedy",
    "artworkUrl": "https://i.discogs.com/oTow4mJk81OhzyclcnC8dV8t-WPtKWlAiOLlIWcc5oM/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTI2/OC0xNDg1NTYxMjIz/LTE2NTEuanBlZw.jpeg"
@@ -221,7 +222,7 @@
    "title": "The Mountain",
    "year": 2013,
    "country": "gb",
-   "blurb": "Il prog moderno inglese: i Gentle Giant incontrano il djent",
+   "blurb": "Modern English prog: Gentle Giant meets djent",
    "startHere": false,
    "id": "haken-the-mountain",
    "artworkUrl": "https://i.discogs.com/ZGnihEvkdLnZBU-uda-09MukK_2Pib1cQQMTBvi100M/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTYx/NDItMTM5ODM4NDgx/Ni02NjA2LmpwZWc.jpeg"

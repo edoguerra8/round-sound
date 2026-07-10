@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Electro: 15 album essenziali.",
+ "intro": "Electro is the sound of machines learning to feel: synthesizers, drum computers, and vocoders assembled into stark, funky futurism. It crystallized in the early 1980s between Düsseldorf and New York/Detroit, where Kraftwerk's robotic pop met electro-funk block-party breakbeats. The result reshaped hip-hop, techno, and electronic pop for the decades that followed.",
+ "history": "Electro's DNA runs through Kraftwerk's Düsseldorf studio, where 'Trans-Europe Express' and 'The Man-Machine' fused pop melody with rigid machine rhythm. That template crossed the Atlantic and collided with New York electro-funk and Detroit's post-industrial soul: Afrika Bambaataa's 'Planet Rock' welded Kraftwerk's 'Trans-Europe Express' and 'Numbers' into a Bronx block-party anthem, while Cybotron's Juan Atkins and Rick Davis translated the same machine logic into what would become techno.\n\nThrough the 1980s electro spread via vocoder-heavy singles on labels like Tommy Boy and Streetsounds, feeding directly into hip-hop's early sound before breakdancing culture moved on. The genre went underground in the 1990s, kept alive by Detroit descendants like Drexciya and Aux 88, who pushed its themes into Afrofuturist mythology, and by German revivalists like Anthony Rother and Dopplereffekt, who stripped it to cold, minimal essentials. Electro's DNA now runs through techno, electro-funk revival scenes, and any music built on the tension between machine precision and human groove.",
  "albums": [
   {
    "artist": "Kraftwerk",
    "title": "Trans-Europe Express",
    "year": 1977,
    "country": "de",
-   "blurb": "L'Europa in movimento: l'album che fonda electro, techno e hip-hop macchinico",
+   "blurb": "Europe in motion: the album that founds electro, techno, and machine hip-hop",
    "startHere": true,
    "id": "kraftwerk-trans-europe-express",
    "artworkUrl": "https://i.discogs.com/06z4YSKmOhod6o_BWaIlZGESNJ7mcyrs1HtlM9jz0Bw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTI2/LTEzNTMxNTU0NTkt/NzcxNy5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "The Man-Machine",
    "year": 1978,
    "country": "de",
-   "blurb": "Il robot-pop perfetto: ogni traccia un archetipo dell'elettronica a venire",
+   "blurb": "The perfect robot-pop: every track an archetype of electronics to come",
    "id": "kraftwerk-the-man-machine",
    "artworkUrl": "https://i.discogs.com/ivDqktuYnTeUTz_pyaW8F8aSnhWP3PZJOhcghy0iXnQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTgz/MzQtMTM3MzgwOTY5/My02MDYwLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Computer World",
    "year": 1981,
    "country": "de",
-   "blurb": "Preveggenza assoluta: il mondo digitale descritto prima che esistesse",
+   "blurb": "Absolute foresight: the digital world described before it existed",
    "id": "kraftwerk-computer-world",
    "artworkUrl": "https://i.discogs.com/DSyoPJcUZLEQPR8-mSio96Czq06iXFH9bxAEI7JYQQI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzAw/LTEyMjExNDI4NjAu/anBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Enter",
    "year": 1983,
    "country": "us",
-   "blurb": "Atkins e Davis: Clear è la pietra di fondazione di Detroit",
+   "blurb": "Atkins and Davis: Clear is the cornerstone of Detroit",
    "id": "cybotron-enter",
    "artworkUrl": "https://i.discogs.com/9RrL7Qy-svWWn8QDrmYw9uZv-izDgqs61qcHswLwfBA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDc2/MjgtMTI5NjY2Nzcy/My5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Neptune's Lair",
    "year": 1999,
    "country": "us",
-   "blurb": "Mitologia sottomarina e funk macchinico: l'electro come mondo segreto",
+   "blurb": "Underwater mythology and machine funk: electro as a secret world",
    "startHere": false,
    "id": "drexciya-neptune-s-lair",
    "artworkUrl": "https://i.discogs.com/3r9oawa7UvEN3gRqME_r-v5McdedJ8rbyyEYzoJWxLo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODY2/LTE1NDE0MzA3ODct/NzM3MC5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "Lifestyles of the Laptop Café",
    "year": 2001,
    "country": "us",
-   "blurb": "Stinson in modalità intima: l'electro più caldo e malinconico mai inciso",
+   "blurb": "Stinson in intimate mode: the warmest, most melancholy electro ever cut",
    "startHere": false,
    "id": "the-other-people-place-lifestyles-of-the-laptop-cafe",
    "artworkUrl": "https://i.discogs.com/wb_vMaRYORFbCDfaU40Sm4ajN9jXZ7Jo5CD3xZbOjJE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTcy/NTItMTQ4ODkzNjA4/NC0xMDc3LmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "Gesamtkunstwerk",
    "year": 1999,
    "country": "de",
-   "blurb": "Scienza fredda e demografia: minimalismo electro di culto assoluto",
+   "blurb": "Cold science and demographics: minimalist electro of absolute cult status",
    "startHere": false,
    "id": "dopplereffekt-gesamtkunstwerk",
    "artworkUrl": "https://i.discogs.com/SeSUtyHcxM44soiM2Ld4b6qe6-crcI4r1S3EIKbNzU8/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NS0x/MzY4OTE0NzcyLTY3/NzcuanBlZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "Solid State Survivor",
    "year": 1979,
    "country": "jp",
-   "blurb": "Il technopop giapponese al vertice: Behind the Mask e oltre",
+   "blurb": "Japanese technopop at its peak: Behind the Mask and beyond",
    "startHere": false,
    "id": "yellow-magic-orchestra-solid-state-survivor",
    "artworkUrl": "https://i.discogs.com/yVUURxu2qtLrC3UxAmRbkjlOduooSj_4FnUGKEKieZw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTEz/ODEtMTU1NzQyOTc1/Mi00OTI1LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Harnessed the Storm",
    "year": 2002,
    "country": "us",
-   "blurb": "L'ultimo grande atto drexciyano: tempeste elettroniche in purezza",
+   "blurb": "Drexciya's last great statement: electronic storms in pure form",
    "startHere": false,
    "id": "drexciya-harnessed-the-storm",
    "artworkUrl": "https://i.discogs.com/dy1_I5p2bNgRDsIMSjph4VNtvc9JK2nDKucw490CmWY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODEy/LTE0MTMxNDgxNTUt/MjUzOS5qcGVn.jpeg"
@@ -101,7 +102,7 @@
    "title": "BGM",
    "year": 1981,
    "country": "jp",
-   "blurb": "La svolta cupa e sperimentale: la TR-808 debutta su disco",
+   "blurb": "The dark, experimental turn: the TR-808 debuts on record",
    "startHere": false,
    "id": "yellow-magic-orchestra-bgm",
    "artworkUrl": "https://i.discogs.com/s8SoN0wui4Lv7GJf9KgB2fBir3DnFoXnVP-s5VWNbjs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDcx/NzUtMTQwMDA2MDkw/NC01MTYwLmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "B-2 Unit",
    "year": 1980,
    "country": "jp",
-   "blurb": "Riot in Lagos anticipa l'electro di anni: laboratorio solista radicale",
+   "blurb": "Riot in Lagos anticipates electro by years: a radical solo laboratory",
    "startHere": false,
    "id": "ryuichi-sakamoto-b-2-unit",
    "artworkUrl": "https://i.discogs.com/mfvJKV74k6SqFqXdyC7WgDqlU983QV3le8yjjwS8FmY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTMy/MS0xMjAyNTY1Mzcw/LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Sex with the Machines",
    "year": 1997,
    "country": "de",
-   "blurb": "La rinascita europea dell'electro: vocoder e paranoia digitale",
+   "blurb": "Europe's electro revival: vocoders and digital paranoia",
    "startHere": false,
    "id": "anthony-rother-sex-with-the-machines",
    "artworkUrl": "https://i.discogs.com/5QfvG7nRr2MYk2YyHuV0iZgS3JPCg3isMphMuHDUkY4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NDct/MTEyNzkwNjE2NC5q/cGVn.jpeg"
@@ -131,7 +132,7 @@
    "title": "Lost in Space",
    "year": 1983,
    "country": "us",
-   "blurb": "P-funk trasferito nello spazio: vocoder e casse dritte da block party",
+   "blurb": "P-funk transplanted into space: vocoders and four-on-the-floor block-party beats",
    "startHere": false,
    "id": "jonzun-crew-lost-in-space",
    "artworkUrl": "https://i.discogs.com/J8pe8Mvd_7J8aJRE-A2vYJL08tFAbY6e8hjxl1cvSE0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTc4/LTE1NTIzNDk4ODIt/OTgyMi5qcGVn.jpeg"
@@ -141,7 +142,7 @@
    "title": "Xeo-Genetic",
    "year": 1996,
    "country": "us",
-   "blurb": "Detroit techno-bass: la seconda generazione electro della Motor City",
+   "blurb": "Detroit techno-bass: electro's second generation from the Motor City",
    "startHere": false,
    "id": "aux-88-xeo-genetic",
    "artworkUrl": "https://i.discogs.com/3JjZCo1-2lBqGP8Hz0JC7ZXgPO9e-GinI1INhULPwBA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDk2/LTE1ODU0ODcyNDIt/NTY5Mi5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Street Sounds Crucial Electro",
    "year": 1984,
    "country": "gb",
-   "blurb": "La compilation che ha insegnato l'electro all'Inghilterra",
+   "blurb": "The compilation that taught England electro",
    "startHere": false,
    "id": "aavv-street-sounds-crucial-electro"
   }

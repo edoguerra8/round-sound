@@ -7,14 +7,14 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Funk: 23 album essenziali.",
+ "intro": "Funk stripped soul music down to rhythm itself, prioritizing the syncopated groove of bass, drums, and guitar over melody or harmony. James Brown codified the sound in the late 1960s by treating every instrument as a percussion element locked into the downbeat, and by the 1970s a whole ecosystem of bands, from Sly and the Family Stone to Parliament-Funkadelic's collaborators and New Orleans's The Meters, had built entire careers on the groove. Funk's rhythmic DNA became the bedrock of disco, hip-hop, and virtually all sample-based music that followed.",
  "albums": [
   {
    "artist": "James Brown",
    "title": "The Payback",
    "year": 1973,
    "country": "us",
-   "blurb": "Funk minimale e vendicativo su doppio LP: il solco su cui balla l'hip hop.",
+   "blurb": "Minimal, vengeful funk across a double LP: the groove hip-hop danced on",
    "id": "james-brown-the-payback",
    "artworkUrl": "https://i.discogs.com/nvd652CyPPIdQRaHOtZ5YXPYNQXEpzU9oP9GOzX2js4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTg3/Ny0xMjQ3ODcwNzUw/LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Superfly",
    "year": 1972,
    "country": "us",
-   "blurb": "La colonna sonora che critica il film: il vertice del funk cinematografico.",
+   "blurb": "The soundtrack that critiques the film: cinematic funk's peak",
    "id": "curtis-mayfield-superfly",
    "artworkUrl": "https://i.discogs.com/3MYq2UR0zXEm87miV7HPW21FDwSBLECYSUSEdOQ8ZNY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzU3/MTA3LTE2NjA1MDcz/MzUtMjQ0Ny5qcGVn.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Sex Machine",
    "year": 1970,
    "country": "us",
-   "blurb": "I JB's con Bootsy: il funk al suo punto di ebollizione dal vivo.",
+   "blurb": "The J.B.'s with Bootsy: funk at its boiling point, live",
    "startHere": true,
    "id": "james-brown-sex-machine",
    "artworkUrl": "https://i.discogs.com/tc7WpdQhubngDlCSKpwUvJHewIuRV6r0ZPmlJ_mXw9s/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMzYx/MS0xNDUxMTAxMTI3/LTk5OTkuanBlZw.jpeg"
@@ -42,7 +42,7 @@
    "title": "In the Jungle Groove",
    "year": 1986,
    "country": "us",
-   "blurb": "Antologia dei groove 1969-71: Funky Drummer, il breakbeat più citato di sempre.",
+   "blurb": "An anthology of 1969-71 grooves: Funky Drummer, the most sampled break ever",
    "startHere": false,
    "id": "james-brown-in-the-jungle-groove",
    "artworkUrl": "https://i.discogs.com/JFfV-hxgvTujZizYykaUEM-RtQzlr3knR62pGOgESnQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjU3/MjEtMTM0MzYxMzIw/OS01ODU4LmpwZWc.jpeg"
@@ -52,7 +52,7 @@
    "title": "Fresh",
    "year": 1973,
    "country": "us",
-   "blurb": "In Time e il funk scheletrico: il basso slap di Graham fa scuola eterna.",
+   "blurb": "In Time and skeletal funk: Graham's slap bass sets an eternal standard",
    "startHere": false,
    "id": "sly-the-family-stone-fresh",
    "artworkUrl": "https://i.discogs.com/9v-5gmvyD-n0BDsRkE9ICI19uUIV23gBkQLvpQw4sxE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDk2/NC0xNjA5ODY0MDMz/LTQwMjcuanBlZw.jpeg"
@@ -62,7 +62,7 @@
    "title": "Look-Ka Py Py",
    "year": 1969,
    "country": "us",
-   "blurb": "New Orleans in quattro strumenti: il funk più sincopato mai inciso.",
+   "blurb": "New Orleans in four instruments: the most syncopated funk ever cut",
    "startHere": false,
    "id": "the-meters-look-ka-py-py",
    "artworkUrl": "https://i.discogs.com/5d5J7_2Cqo9z8jNnIajeqXkjCzxvVV4KCIV5h-SryL4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTAz/NC0xNjEwOTc3NjM2/LTkwOTAuanBlZw.jpeg"
@@ -72,7 +72,7 @@
    "title": "The World Is a Ghetto",
    "year": 1972,
    "country": "us",
-   "blurb": "Funk latino e malinconia urbana: l'album più venduto del 1973.",
+   "blurb": "Latin funk and urban melancholy: the best-selling album of 1973",
    "startHere": false,
    "id": "war-the-world-is-a-ghetto",
    "artworkUrl": "https://i.discogs.com/jlgmQ4T1D9EpUZBsAu_AhChrDehDuraEpzjBCgpnIF8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODA2/Mi0xNTM2NjA5ODk3/LTc0MjUuanBlZw.jpeg"
@@ -82,7 +82,7 @@
    "title": "Wild and Peaceful",
    "year": 1973,
    "country": "us",
-   "blurb": "Jungle Boogie e Hollywood Swinging: fiati del New Jersey in stato di grazia.",
+   "blurb": "Jungle Boogie and Hollywood Swinging: New Jersey horns in a state of grace",
    "startHere": false,
    "id": "kool-the-gang-wild-and-peaceful",
    "artworkUrl": "https://i.discogs.com/ON-CjZ0LpAYAGI38yRXGNb12c9-4yB45WSnN4U2kgP0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzkx/MDktMTMzMzkzNTM0/MS5qcGVn.jpeg"
@@ -92,7 +92,7 @@
    "title": "Honey",
    "year": 1975,
    "country": "us",
-   "blurb": "Love Rollercoaster e copertine leggendarie: funk dell'Ohio al vertice.",
+   "blurb": "Love Rollercoaster and legendary cover art: Ohio funk at its peak",
    "startHere": false,
    "id": "ohio-players-honey",
    "artworkUrl": "https://i.discogs.com/4MYACRGe3D40O9_-FTxSDmR0ttdxsWA-mYIX7b088X4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MzAy/OS0xNDU0MDY3MDIw/LTc4MDkuanBlZw.jpeg"
@@ -102,7 +102,7 @@
    "title": "3+3",
    "year": 1973,
    "country": "us",
-   "blurb": "La chitarra hendrixiana di Ernie: il funk-rock di famiglia si reinventa.",
+   "blurb": "Ernie's Hendrix-inspired guitar: the family's funk-rock reinvented",
    "startHere": false,
    "id": "the-isley-brothers-3-3",
    "artworkUrl": "https://i.discogs.com/v9IFbL0LEgl_vuv0tvjps51Orz5W-hrT5zu4_gFchv0/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQy/NjctMTYxMTg2NDYw/Ny01OTM4LmpwZWc.jpeg"
@@ -112,7 +112,7 @@
    "title": "That's the Way of the World",
    "year": 1975,
    "country": "us",
-   "blurb": "Maurice White tra funk, jazz e spiritualità: Shining Star e Reasons.",
+   "blurb": "Maurice White between funk, jazz, and spirituality: Shining Star and Reasons",
    "startHere": false,
    "id": "earth-wind-fire-that-s-the-way-of-the-world",
    "artworkUrl": "https://i.discogs.com/xpsRjjXa0zRCbt-5o0Lz8Ml6H0Y2T0TXGg6Twkzoj1E/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMDI3/NDktMTYxOTk1NDAy/Ni03NzY1LmpwZWc.jpeg"
@@ -122,7 +122,7 @@
    "title": "Rejuvenation",
    "year": 1974,
    "country": "us",
-   "blurb": "People Say e Hey Pocky A-Way: il capitolo più song-oriented.",
+   "blurb": "People Say and Hey Pocky A-Way: their most song-oriented chapter",
    "startHere": false,
    "id": "the-meters-rejuvenation",
    "artworkUrl": "https://i.discogs.com/0PQOdEC4s5kFGKf21lGosOz3AAbV-Rz_5iP95JU_pRw/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTkz/OC0xMjkyNDgzMzY4/LmpwZWc.jpeg"
@@ -132,7 +132,7 @@
    "title": "All 'n All",
    "year": 1977,
    "country": "us",
-   "blurb": "Fantasy e fiati brasiliani: la macchina EWF a pieno regime.",
+   "blurb": "Fantasy and Brazilian horns: the EWF machine at full power",
    "startHere": false,
    "id": "earth-wind-fire-all-n-all",
    "artworkUrl": "https://i.discogs.com/W0ACf8BG299vl28HlScB1_aG_clLGBFGZW8BpAnXHaQ/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjA3/MS0xNTEwNTM5Mzky/LTc4NTcuanBlZw.jpeg"
@@ -142,7 +142,7 @@
    "title": "Back to Oakland",
    "year": 1974,
    "country": "us",
-   "blurb": "La sezione fiati più chirurgica del funk: Squib Cakes insegna.",
+   "blurb": "Funk's most surgical horn section: a lesson called Squib Cakes",
    "startHere": false,
    "id": "tower-of-power-back-to-oakland",
    "artworkUrl": "https://i.discogs.com/p-9Ly0RHVlAoF4bDoMRiZhcdn-vR2g-bBEnH09-BcUc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODg1/ODYtMTQ3OTMxMDA4/My00OTIyLmpwZWc.jpeg"
@@ -152,7 +152,7 @@
    "title": "AWB",
    "year": 1974,
    "country": "us",
-   "blurb": "Scozzesi bianchi con groove nero certificato: Pick Up the Pieces.",
+   "blurb": "White Scots with certified Black groove: Pick Up the Pieces",
    "startHere": false,
    "id": "average-white-band-awb",
    "artworkUrl": "https://i.discogs.com/_INEYbHu0pZ_GtKK7T2r5Q93MsnTmO0n0ZpGdacavGI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MDU1/NTgtMTQ2OTE0MTM3/MC0zODIyLmpwZWc.jpeg"
@@ -162,7 +162,7 @@
    "title": "Release Yourself",
    "year": 1974,
    "country": "us",
-   "blurb": "Larry Graham a capotavola: lo slap come religione di stato.",
+   "blurb": "Larry Graham at the head of the table: slap bass as state religion",
    "startHere": false,
    "id": "graham-central-station-release-yourself",
    "artworkUrl": "https://i.discogs.com/VGaj4iUuDJkkUq28iazqlcpfZaD55RfOcBcaa0R33H0/rs:fit/g:sm/q:90/h:400/w:398/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzIy/NS0xMjM3NDk2NjY3/LmpwZWc.jpeg"
@@ -172,7 +172,7 @@
    "title": "They Say I'm Different",
    "year": 1974,
    "country": "us",
-   "blurb": "Funk femminile ferocissimo, troppo avanti per il 1974: riscoperta doverosa.",
+   "blurb": "Ferocious female funk, too far ahead for 1974: a rediscovery long overdue",
    "startHere": false,
    "id": "betty-davis-they-say-i-m-different",
    "artworkUrl": "https://i.discogs.com/_puU6ofk4HVhLrzhpKxA1OUL4Q0Fd7rbK8LVosvg1Jg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNTc4/NS0xMjc5MTI2OTk4/LmpwZWc.jpeg"
@@ -182,7 +182,7 @@
    "title": "Cymande",
    "year": 1972,
    "country": "gb",
-   "blurb": "Funk caraibico-londinese campionatissimo: la riscoperta più fertile del genere.",
+   "blurb": "Heavily sampled Caribbean-London funk: the genre's most fertile rediscovery",
    "startHere": false,
    "id": "cymande-cymande",
    "artworkUrl": "https://i.discogs.com/3VXPBtWzQ7BniROFnfQ_KHIFbTHBIVZtCJm8xYf7S8w/rs:fit/g:sm/q:90/h:585/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMTUx/Ny0xMTQxMzc1NDQ5/LmpwZWc.jpeg"
@@ -192,7 +192,7 @@
    "title": "Rags to Rufus",
    "year": 1974,
    "country": "us",
-   "blurb": "Tell Me Something Good: Chaka Khan irrompe sulla scena.",
+   "blurb": "Tell Me Something Good: Chaka Khan bursts onto the scene",
    "startHere": false,
    "id": "rufus-rags-to-rufus"
   },
@@ -201,7 +201,7 @@
    "title": "Machine Gun",
    "year": 1974,
    "country": "us",
-   "blurb": "I Commodores prima delle ballate: strumentali funk da manuale.",
+   "blurb": "The Commodores before the ballads: textbook funk instrumentals",
    "startHere": false,
    "id": "commodores-machine-gun",
    "artworkUrl": "https://i.discogs.com/iCKqMffW8PBDblDUmUEsY8jALgN8y0Ex2ZoIG0k-280/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyOTky/OS0xMTcxMzEyNjA2/LmpwZWc.jpeg"
@@ -211,7 +211,7 @@
    "title": "Nightbirds",
    "year": 1974,
    "country": "us",
-   "blurb": "Lady Marmalade con Allen Toussaint: glam-funk di New Orleans.",
+   "blurb": "Lady Marmalade with Allen Toussaint: New Orleans glam-funk",
    "startHere": false,
    "id": "labelle-nightbirds",
    "artworkUrl": "https://i.discogs.com/OnSN571LIaOQk5P6IqtBhShepQO66RCiNeScODLctHY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTk3/NC0xNDM4OTI1Nzkz/LTE3NDMuanBlZw.jpeg"
@@ -221,7 +221,7 @@
    "title": "Doing It to Death",
    "year": 1973,
    "country": "us",
-   "blurb": "La band di Brown in proprio: Fred Wesley e groove senza fronzoli.",
+   "blurb": "Brown's band on its own: Fred Wesley and groove without frills",
    "startHere": false,
    "id": "the-j-b-s-doing-it-to-death",
    "artworkUrl": "https://i.discogs.com/B0hLLxs1WFEmEl_GzNO45HSzn2IC6_UwRngc8gG41Tc/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MzY0/MDctMTM3OTk0MzAw/Mi0zNzM3LmpwZWc.jpeg"
@@ -231,10 +231,11 @@
    "title": "100 Days, 100 Nights",
    "year": 2007,
    "country": "us",
-   "blurb": "Daptone riporta il funk analogico in vita senza nostalgia da museo.",
+   "blurb": "Daptone brings analog funk back to life without museum nostalgia",
    "startHere": false,
    "id": "sharon-jones-the-dap-kings-100-days-100-nights",
    "artworkUrl": "https://i.discogs.com/I_vEUEXMXSGlm_N1fcVEOo6m0WxZcSplTXiKvvvnDI0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDQ3/OTYtMTMxOTc5MTcy/OS5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "James Brown's mid-to-late-1960s band, driven by the interlocking rhythms of bassist Bootsy Collins and drummer Clyde Stubblefield, invented funk's core aesthetic: stripped-back, endlessly repeating grooves locked to the downbeat, organizing every instrument's interplay around it. Sly and the Family Stone brought psychedelic experimentation and racially integrated band lineups to the sound, while New Orleans's The Meters developed a looser, syncopated variant that became foundational to the city's music. By the early-to-mid 1970s, funk had splintered into regional dialects: Ohio's Ohio Players, New Jersey's Kool & the Gang, and the horn-driven sophistication of Earth, Wind & Fire and Tower of Power each carved distinct sonic identities.\n\nFunk fed directly into blaxploitation film scoring through Curtis Mayfield's 'Superfly,' while James Brown's own splinter group, the J.B.'s, became a laboratory for the genre's rhythmic vocabulary under Fred Wesley's musical direction. British and Caribbean-diaspora acts like Cymande and blue-eyed soul groups like the Average White Band proved the groove traveled far beyond its American origins. By the late 1970s many funk pioneers pivoted toward disco, but the genre's rhythmic DNA never disappeared: it became the essential raw material for hip-hop sampling and, decades later, for retro-soul revivalists like Sharon Jones & the Dap-Kings, who proved the analog groove could still sound vital."
 }

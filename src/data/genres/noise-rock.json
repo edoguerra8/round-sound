@@ -7,14 +7,15 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Noise Rock: 21 album essenziali.",
+ "intro": "Noise Rock fuses rock song structure with dissonance, alternate tunings and abrasive production, emerging from mid-1980s American underground scenes around Sonic Youth, Big Black and the Amphetamine Reptile and Touch and Go labels. It treats distortion and detuning as expressive tools rather than obstacles, birthing a sound that is both violent and rigorously composed.",
+ "history": "Noise rock crystallized in the early-to-mid 1980s as No Wave's dissonance met punk and hardcore's song structure. Sonic Youth's alternate-tuned guitars redefined what rock guitar could sound like, while Steve Albini's Big Black brought drum machines and industrial coldness to a genre otherwise built on human noise. Chicago's Touch and Go and Minneapolis's Amphetamine Reptile labels became hubs, hosting The Jesus Lizard, Cows and Melvins, whose slowed-down riffs seeded sludge and grunge.\n\nThrough the 1990s and 2000s the genre kept mutating: Albini's Shellac refined a mathematical minimalism, Providence's Lightning Bolt pushed noise rock into duo-format extremity, and Swans expanded it into overwhelming, ritualistic scale. Contemporary bands like METZ, Pissed Jeans and Chat Pile prove the template's durability, channeling noise rock's controlled chaos into new anxieties, from office drudgery to American decay.",
  "albums": [
   {
    "artist": "Sonic Youth",
    "title": "Daydream Nation",
    "year": 1988,
    "country": "us",
-   "blurb": "Accordature aliene e utopia urbana: il monumento del noise americano",
+   "blurb": "Alien tunings and urban utopia: the monument of American noise",
    "id": "sonic-youth-daydream-nation",
    "artworkUrl": "https://i.discogs.com/0QLVSaCsVSnH9nTexUu64IP0Tzphgnj7GaUIR-N4u7g/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDYx/MTEtMTY5MzI2NjAz/NC00NTk5LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Goat",
    "year": 1991,
    "country": "us",
-   "blurb": "Albini, groove ossessivo e Yow posseduto: ferocia allo stato puro",
+   "blurb": "Albini, obsessive groove and a possessed Yow: ferocity in its purest form",
    "id": "the-jesus-lizard-goat",
    "artworkUrl": "https://i.discogs.com/W5CY5iBzaHWRPjcxxB5J7518P7C57Mdxqf7bW9wGtEY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzIw/NzEtMTQxMTM1OTE3/MS02Mjk2LmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Sister",
    "year": 1987,
    "country": "us",
-   "blurb": "Il primo equilibrio perfetto tra dissonanza e canzone",
+   "blurb": "The first perfect balance of dissonance and song",
    "startHere": true,
    "id": "sonic-youth-sister",
    "artworkUrl": "https://i.discogs.com/lxSf4eyYrZqTMY2LUdFUR6H61T5MeRfSTpsPCyeyeIQ/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMjQ2/NjItMTQ1NzQ2MjY2/OS0xNTY0LmpwZWc.jpeg"
@@ -42,7 +43,7 @@
    "title": "At Action Park",
    "year": 1994,
    "country": "us",
-   "blurb": "Geometria, acciaio e sarcasmo: il minimalismo rock di Albini maturo",
+   "blurb": "Geometry, steel and sarcasm: Albini's mature rock minimalism",
    "id": "shellac-at-action-park",
    "artworkUrl": "https://i.discogs.com/S1evfP15GIonyzrU4VRs8wi_UE41eTCR3-B-8FT_i1o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTM5/NS0xNTM4NzU2MjUx/LTYyOTIuanBlZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "To Be Kind",
    "year": 2014,
    "country": "us",
-   "blurb": "Due ore di trance percussiva: Gira riporta il rumore alla grandezza epica",
+   "blurb": "Two hours of percussive trance: Gira restores noise to epic scale",
    "id": "swans-to-be-kind",
    "artworkUrl": "https://i.discogs.com/et1xQFBrflXxHmD9aQseCqz8joFbyQJm55cNaBC8IIk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2OTAw/OTAtMTYwNzMwMzIw/Mi0yNzE5LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Atomizer",
    "year": 1986,
    "country": "us",
-   "blurb": "Drum machine e chitarre come lamiere: il nichilismo secondo Albini",
+   "blurb": "Drum machines and guitars like sheet metal: nihilism according to Albini",
    "startHere": false,
    "id": "big-black-atomizer",
    "artworkUrl": "https://i.discogs.com/uYZLcljvXqM7TcJUET3CRCFYMtwktd0YJReoxcL_rsQ/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODg1/My0xNTc5NTczNDkw/LTc5MjguanBlZw.jpeg"
@@ -70,7 +71,7 @@
    "title": "Locust Abortion Technician",
    "year": 1987,
    "country": "us",
-   "blurb": "Acido texano e orrore comico: il disco più malato dell'epoca",
+   "blurb": "Texan acid and comic horror: the sickest record of the era",
    "startHere": false,
    "id": "butthole-surfers-locust-abortion-technician",
    "artworkUrl": "https://i.discogs.com/4LtV4yM5RaFtqbGFJyFt1keMtKs88gazaKlTOiPkAwM/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTg5/MjctMTIwMDE2MDI1/Mi5qcGVn.jpeg"
@@ -80,7 +81,7 @@
    "title": "Leaves Turn Inside You",
    "year": 2001,
    "country": "us",
-   "blurb": "Congedo espanso e crepuscolare: il capolavoro segreto del post-hardcore",
+   "blurb": "An expansive, twilit farewell: post-hardcore's secret masterpiece",
    "startHere": false,
    "id": "unwound-leaves-turn-inside-you",
    "artworkUrl": "https://i.discogs.com/a1omoMRYid8XZqRtRuuxijAjPZb9C7RQndpCaGfsDps/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4OTA3/NS0xNjAxMTU3NDg1/LTY3NDQuanBlZw.jpeg"
@@ -90,7 +91,7 @@
    "title": "Wonderful Rainbow",
    "year": 2003,
    "country": "us",
-   "blurb": "Basso e batteria a velocità impossibile: l'estasi del rumore",
+   "blurb": "Bass and drums at impossible speed: the ecstasy of noise",
    "startHere": false,
    "id": "lightning-bolt-wonderful-rainbow",
    "artworkUrl": "https://i.discogs.com/13_cbmj1hUWWJy4gkNDrG0_vqnb2V3g2m13i3TlU-tI/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Nzg0/MS0xMjkzNTYzODA4/LmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Public Strain",
    "year": 2010,
    "country": "ca",
-   "blurb": "Gelo canadese tra pop e larsen: culto crescente del decennio",
+   "blurb": "Canadian chill between pop and feedback: a cult growing by the decade",
    "startHere": false,
    "id": "women-public-strain",
    "artworkUrl": "https://i.discogs.com/hsrCRYvxhrdZzBYcAkIaP8hkMA-ylhW_Bl5S7nRN3Ck/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mzgx/MjEtMTI4NTM2OTE2/My5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "You Won't Get What You Want",
    "year": 2018,
    "country": "us",
-   "blurb": "Ritorno terrorizzante: noise industriale e teatro del disagio",
+   "blurb": "A terrifying return: industrial noise and theater of unease",
    "startHere": false,
    "id": "daughters-you-won-t-get-what-you-want",
    "artworkUrl": "https://i.discogs.com/6icxFPKdCe3U0QEbdHMJsT4rXtu9OwTBb1_rO1ClWcU/rs:fit/g:sm/q:90/h:598/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzA3/NjM1LTE2MjMyODcy/NzMtNTA2NS5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Songs About Fucking",
    "year": 1987,
    "country": "us",
-   "blurb": "Il congedo più cattivo: brutalismo sonoro senza concessioni",
+   "blurb": "The nastiest farewell: sonic brutalism without concession",
    "startHere": false,
    "id": "big-black-songs-about-fucking",
    "artworkUrl": "https://i.discogs.com/fxc9XWlV6V1MoFgTq-hMTYkimn6S7SWdNMBsI6qGyLw/rs:fit/g:sm/q:90/h:575/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDU2/My0xNDU4OTUwMjkw/LTMyNTMuanBlZw.jpeg"
@@ -130,7 +131,7 @@
    "title": "Goo",
    "year": 1990,
    "country": "us",
-   "blurb": "L'ingresso in major senza addomesticarsi: Kool Thing e pop art",
+   "blurb": "Signing to a major without taming: Kool Thing and pop art",
    "startHere": false,
    "id": "sonic-youth-goo",
    "artworkUrl": "https://i.discogs.com/sMv7tWRlBEmK4HIVjGqJpM_R1HBwa_a3-sPIwPx0S6k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTI5/MC0xNjg4NDk3NjUw/LTQ1NzEuanBlZw.jpeg"
@@ -140,7 +141,7 @@
    "title": "Liar",
    "year": 1992,
    "country": "us",
-   "blurb": "La macchina al massimo regime: precisione chirurgica e violenza",
+   "blurb": "The machine at full throttle: surgical precision and violence",
    "startHere": false,
    "id": "the-jesus-lizard-liar",
    "artworkUrl": "https://i.discogs.com/XxNr2QdhmMnsWPqv4tDYxM6xrq9IAs1da32RqELIlUU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODYx/NzQtMTY0NDg2MzI5/Ni02OTI0LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Filth",
    "year": 1983,
    "country": "us",
-   "blurb": "Colpi di maglio e voce come minaccia: l'anno zero della band",
+   "blurb": "Sledgehammer blows and a voice like a threat: the band's year zero",
    "startHere": false,
    "id": "swans-filth",
    "artworkUrl": "https://i.discogs.com/a8HctEJxpH3Qnbl0Uk_j8HGAKJYAsMtU6uph5s9PmQg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMDcx/NzItMTYxOTEzMDI5/Ni01OTE2LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Cop",
    "year": 1984,
    "country": "us",
-   "blurb": "Lentezza punitiva e peso insostenibile: oltre il limite del genere",
+   "blurb": "Punishing slowness and unbearable weight: past the genre's limit",
    "startHere": false,
    "id": "swans-cop",
    "artworkUrl": "https://i.discogs.com/ZXM2Rd_OmUhYDV7_Of0RACBA7qeRuvlUzchM_lkEp98/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzc1/Ni0xNjAwNzg0ODgy/LTg3OTEuanBlZw.jpeg"
@@ -170,7 +171,7 @@
    "title": "Bullhead",
    "year": 1991,
    "country": "us",
-   "blurb": "Riff rallentati fino allo sludge: lezione fondativa per tutti i pesanti",
+   "blurb": "Riffs slowed to sludge: a founding lesson for every heavy band after",
    "startHere": false,
    "id": "melvins-bullhead",
    "artworkUrl": "https://i.discogs.com/JHP0Hjy1XyCtY0UsFALH9eB63aGYVHgrcQLvYANsG6A/rs:fit/g:sm/q:90/h:451/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDA1/NzEwLTE1Mjg2MzIy/NTgtNTczMS5qcGVn.jpeg"
@@ -180,7 +181,7 @@
    "title": "1000 Hurts",
    "year": 2000,
    "country": "us",
-   "blurb": "Prayer to God e rancore matematico: l'essenziale senza grasso",
+   "blurb": "Prayer to God and mathematical resentment: essential, no fat",
    "startHere": false,
    "id": "shellac-1000-hurts",
    "artworkUrl": "https://i.discogs.com/cOh7W8INrfbqGW1WRp-Z000roA5AQbaGKvYvsKGpslQ/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODk4/OS0xMTQ3OTU1MTI3/LmpwZWc.jpeg"
@@ -190,7 +191,7 @@
    "title": "METZ",
    "year": 2012,
    "country": "ca",
-   "blurb": "Sub Pop ritrova il fragore: debutto compatto e devastante",
+   "blurb": "Sub Pop rediscovers the roar: a tight, devastating debut",
    "startHere": false,
    "id": "metz-metz",
    "artworkUrl": "https://i.discogs.com/4zr4FAmlkNAXo2ORIcW6jO0stqG0nrBrFf742-7xOr8/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzIz/NTMtMTY2ODIyMzY1/NS0yNjkxLmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Honeys",
    "year": 2013,
    "country": "us",
-   "blurb": "Il rumore come satira della vita d'ufficio: sudore e autoironia",
+   "blurb": "Noise as satire of office life: sweat and self-mockery",
    "startHere": false,
    "id": "pissed-jeans-honeys",
    "artworkUrl": "https://i.discogs.com/wLHegAlhABBy-4X-AqsyaF_tn_B6B99j1rVoK9zLTk4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTQz/NDItMTM2MTIzNDgz/Mi0xMjYwLmpwZWc.jpeg"
@@ -210,7 +211,7 @@
    "title": "God's Country",
    "year": 2022,
    "country": "us",
-   "blurb": "Sludge-noise dall'Oklahoma: il disagio americano contemporaneo",
+   "blurb": "Sludge-noise from Oklahoma: contemporary American unease",
    "startHere": false,
    "id": "chat-pile-god-s-country",
    "artworkUrl": "https://i.discogs.com/Q5_9riKjxXZ3hfiKB-BO4UqrL1q3faJLGEAnIziMmmE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODM1/NTAzLTE3NjU1NzE1/MzYtOTMwNi5qcGVn.jpeg"

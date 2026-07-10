@@ -7,14 +7,14 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Global Club & Bass: 22 album essenziali.",
+ "intro": "Global club and bass music treats the internet-era dancefloor as a borderless space, splicing baile funk, dancehall, gqom, kuduro, and grime into a genuinely worldwide dance language. M.I.A.'s 2005 debut 'Arular' announced the aesthetic to Western audiences, but the sound's real engine has been decentralized: producers in Durban, Lisbon, Rio, and Kingston building regional bass scenes that circulate globally through labels, blogs, and platforms like Nyege Nyege. The result is dance music that refuses a single geographic center or genre label.",
  "albums": [
   {
    "artist": "M.I.A.",
    "title": "Arular",
    "year": 2005,
    "country": "gb",
-   "blurb": "Baile funk, grime e dancehall in un solo passaporto: il global bass ha un volto",
+   "blurb": "Baile funk, grime, and dancehall in one passport: global bass gets a face",
    "startHere": true,
    "id": "m-i-a-arular",
    "artworkUrl": "https://i.discogs.com/AIVlbenUf4wFFz1vQn_NbyckApWit4RRAxFsRsnETec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzk3/NTctMTUyMzM3MjE4/NC03NzMwLmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "Oil of Every Pearl's Un-Insides",
    "year": 2018,
    "country": "gb",
-   "blurb": "Plastica, corpo e club decostruito: visione radicale e commovente",
+   "blurb": "Plastic, body, and deconstructed club: a radical, moving vision",
    "id": "sophie-oil-of-every-pearl-s-un-insides",
    "artworkUrl": "https://i.discogs.com/M7lT0HvCKG1PN9WNUnRxhLIt0h4rkD4E5XTN_BO-fkU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODk2/NTI1LTE1OTUxMzE3/NjItMjk3My5qcGVn.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Gqom Oh! The Sound of Durban Vol. 1",
    "year": 2016,
    "country": "xx",
-   "blurb": "Il gqom rivelato al mondo: minimalismo oscuro da township",
+   "blurb": "Gqom revealed to the world: dark township minimalism",
    "id": "aavv-gqom-oh-the-sound-of-durban-vol-1"
   },
   {
@@ -41,7 +41,7 @@
    "title": "Classical Curves",
    "year": 2012,
    "country": "gb",
-   "blurb": "Night Slugs e il club concettuale: superfici lucide, influenza enorme",
+   "blurb": "Night Slugs and conceptual club: glossy surfaces, enormous influence",
    "id": "jam-city-classical-curves",
    "artworkUrl": "https://i.discogs.com/K8rbBPo8HQJW9sjaADaCIX6cZpeiAtPa8KfalH4f4Ms/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDI2/OTEtMTUyOTQyNjQ1/OS0yMDYyLmpwZWc.jpeg"
   },
@@ -50,7 +50,7 @@
    "title": "Kala",
    "year": 2007,
    "country": "gb",
-   "blurb": "Registrato in mezzo mondo: Paper Planes e il pop globale ribelle",
+   "blurb": "Recorded across half the world: Paper Planes and rebellious global pop",
    "startHere": false,
    "id": "m-i-a-kala",
    "artworkUrl": "https://i.discogs.com/EPTtCCH-bbOV3Wn95eflHBfli86EydqXaqJzHpCxzvo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTk1/MTk5LTE2MDg2ODkx/NDYtNjM4MC5qcGVn.jpeg"
@@ -60,7 +60,7 @@
    "title": "Nídia É Má, Nídia É Fudida",
    "year": 2017,
    "country": "pt",
-   "blurb": "La scuola Príncipe: batida lisbonese cruda e giovanissima",
+   "blurb": "The Principe school: raw, young Lisbon batida",
    "startHere": false,
    "id": "nidia-nidia-e-ma-nidia-e-fudida",
    "artworkUrl": "https://i.discogs.com/10Vmg7-6j-IP2Khnj8yyAKfEdpVWUhbYbbMora-zB48/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTMy/OTMyLTE0OTkzNzA1/NTctMjM5My5qcGVn.jpeg"
@@ -70,7 +70,7 @@
    "title": "Black Diamond",
    "year": 2008,
    "country": "pt",
-   "blurb": "Kuduro progressivo: Lisbona e Luanda sullo stesso dancefloor",
+   "blurb": "Progressive kuduro: Lisbon and Luanda on the same dancefloor",
    "startHere": false,
    "id": "buraka-som-sistema-black-diamond",
    "artworkUrl": "https://i.discogs.com/2awoZXfCZBoEeoeYeYkJPzo0ovmdNCl7RSigKUY9cx0/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjI5/MTYtMTQ0ODk0MDg4/NS05NTk0LmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "Shangaan Electro",
    "year": 2010,
    "country": "xx",
-   "blurb": "180 BPM dal Limpopo: la compilation Honest Jon's che aprì le orecchie",
+   "blurb": "180 BPM from Limpopo: the Honest Jon's compilation that opened ears",
    "startHere": false,
    "id": "aavv-shangaan-electro"
   },
@@ -89,7 +89,7 @@
    "title": "Arca",
    "year": 2017,
    "country": "xx",
-   "blurb": "Reggaeton decostruito e canto ferito: il club come confessionale",
+   "blurb": "Deconstructed reggaeton and wounded singing: the club as confessional",
    "startHere": false,
    "id": "arca-arca",
    "artworkUrl": "https://i.discogs.com/oS5_P6NyUDe3HhFxLZfv2WxQTyOaNQUaVUKVV-BHAKw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzkw/NDEtMTczNDI0NjE3/MS02MTgxLmpwZWc.jpeg"
@@ -99,7 +99,7 @@
    "title": "Meeting with the King",
    "year": 2022,
    "country": "xx",
-   "blurb": "Il re del gqom su lunga distanza: Durban in versione globale",
+   "blurb": "Gqom's king at album length: Durban goes global",
    "startHere": false,
    "id": "dj-lag-meeting-with-the-king",
    "artworkUrl": "https://i.discogs.com/UGlKxCgfqXdhr5yiVTbGa9ExD7pCmuaMkM8zQbdC-II/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDg0/MDMzLTE2Njc4MTk3/NjYtMjUwNy5qcGVn.jpeg"
@@ -109,7 +109,7 @@
    "title": "I Am the King of Amapiano: Sweet & Dust",
    "year": 2020,
    "country": "xx",
-   "blurb": "L'amapiano al trono: log drum e pazienza sudafricana",
+   "blurb": "Amapiano crowned: log drum and South African patience",
    "startHere": false,
    "id": "kabza-de-small-i-am-the-king-of-amapiano-sweet-dust",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/96/2c/80962ca1-f555-c00b-3a9a-6021ac70c799/196871158084.jpg/600x600bb.jpg",
@@ -120,7 +120,7 @@
    "title": "Sounds of Sisso",
    "year": 2017,
    "country": "xx",
-   "blurb": "Singeli di Dar es Salaam: velocità folle via Nyege Nyege",
+   "blurb": "Singeli from Dar es Salaam: insane speed via Nyege Nyege",
    "startHere": false,
    "id": "aavv-sounds-of-sisso"
   },
@@ -129,7 +129,7 @@
    "title": "HOXXXYA",
    "year": 2019,
    "country": "id",
-   "blurb": "Gabber, dangdut e trance rituale: l'Indonesia riscrive l'hardcore",
+   "blurb": "Gabber, dangdut, and ritual trance: Indonesia rewrites hardcore",
    "startHere": false,
    "id": "gabber-modus-operandi-hoxxxya",
    "artworkUrl": "https://i.discogs.com/VxAFjmAq1Yxbw4N9DBHIu4IJL6WD7IR0u3yIJhN_t2Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQx/OTc3LTE1ODcxMTE2/MzUtNTgyMC5qcGVn.jpeg"
@@ -139,7 +139,7 @@
    "title": "Rio Baile Funk: Favela Booty Beats",
    "year": 2004,
    "country": "br",
-   "blurb": "Il funk carioca esportato: crudo, veloce, irresistibile",
+   "blurb": "Carioca funk exported: raw, fast, irresistible",
    "startHere": false,
    "id": "aavv-rio-baile-funk-favela-booty-beats"
   },
@@ -148,7 +148,7 @@
    "title": "Asiatisch",
    "year": 2014,
    "country": "xx",
-   "blurb": "Sino-grime immaginario: l'orientalismo digitale messo allo specchio",
+   "blurb": "Imaginary sino-grime: digital orientalism held up to a mirror",
    "startHere": false,
    "id": "fatima-al-qadiri-asiatisch",
    "artworkUrl": "https://i.discogs.com/TyxwYIsSaEvixg5VETSINSs0xz1Wq6KQOskkYzwhTuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NTE4/NzgtMTM5ODk4ODIw/MS0zODcwLmpwZWc.jpeg"
@@ -158,7 +158,7 @@
    "title": "Mas Amable",
    "year": 2020,
    "country": "us",
-   "blurb": "Deep reggaeton: dembow ambientale di rara dolcezza",
+   "blurb": "Deep reggaeton: ambient dembow of rare sweetness",
    "startHere": false,
    "id": "dj-python-mas-amable",
    "artworkUrl": "https://i.discogs.com/3G00WKPd2bK18pJMCuXDc7ybT0CwmsMFG-GoyF_bDzU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTA3/ODM1LTE1OTE4NzI4/MjUtNzY1Ny5qcGVn.jpeg"
@@ -168,7 +168,7 @@
    "title": "Río Arriba",
    "year": 2010,
    "country": "ar",
-   "blurb": "Cumbia digitale andina: folklore rallentato e mistico",
+   "blurb": "Digital Andean cumbia: slowed-down, mystical folklore",
    "startHere": false,
    "id": "chancha-via-circuito-rio-arriba",
    "artworkUrl": "https://i.discogs.com/GRYxJMCxnz3TgbRhT2IBY0Yha_Y-dBhyMUnHIFVb0pA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzMz/OTUtMTU4Njk4OTA1/Ni05NTgxLmpwZWc.jpeg"
@@ -178,7 +178,7 @@
    "title": "Cut 4 Me",
    "year": 2013,
    "country": "us",
-   "blurb": "R&B su strumentali Night Slugs e Fade to Mind: club futuro cantato",
+   "blurb": "R&B over Night Slugs and Fade to Mind instrumentals: sung future club",
    "startHere": false,
    "id": "kelela-cut-4-me",
    "artworkUrl": "https://i.discogs.com/3Ur2bthN8YwM9FdYxQrtg1akPsSjC9umgLlKNWmUGjQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzU3/MzktMTc1NDE2Nzcx/Ny00MDQ3LmpwZWc.jpeg"
@@ -188,7 +188,7 @@
    "title": "Guns Don't Kill People... Lazers Do",
    "year": 2009,
    "country": "us",
-   "blurb": "Dancehall pop globale: l'esportazione più fortunata di Diplo",
+   "blurb": "Global dancehall pop: Diplo's most successful export",
    "startHere": false,
    "id": "major-lazer-guns-don-t-kill-people-lazers-do",
    "artworkUrl": "https://i.discogs.com/9DYZhrdoX_yvzpWx4Sp53sWMPNrGU3RtRcgYWEcXAQE/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzgy/MDAtMTM0Mzg1MjIz/NS02MDIxLmpwZWc.jpeg"
@@ -198,7 +198,7 @@
    "title": "Bird Sound Power",
    "year": 2016,
    "country": "xx",
-   "blurb": "Dancehall sperimentale: riddim come arte astratta",
+   "blurb": "Experimental dancehall: riddim as abstract art",
    "startHere": false,
    "id": "equiknoxx-bird-sound-power",
    "artworkUrl": "https://i.discogs.com/FWGhPuI866l-Oe-P4ewyLLa5TYaXWNR3LjJc0idEheI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MTQ4/MTktMTY3MTg4MjM4/NC04MTM5LmpwZWc.jpeg"
@@ -208,7 +208,7 @@
    "title": "Superlative Fatigue",
    "year": 2017,
    "country": "de",
-   "blurb": "Sintesi elastica su ritmi globali: il club come ingegneria felice",
+   "blurb": "Elastic synthesis over global rhythms: club as joyful engineering",
    "startHere": false,
    "id": "errorsmith-superlative-fatigue",
    "artworkUrl": "https://i.discogs.com/O2pCLg2MGAtOsVG_ENIb5qdOkYG4kjW5d3af_CdwGvo/rs:fit/g:sm/q:90/h:567/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDE0/MTUyLTE1MTQ1NjU5/ODktNDYyNi5qcGVn.jpeg"
@@ -218,10 +218,11 @@
    "title": "Rinse Presents: Roska",
    "year": 2010,
    "country": "gb",
-   "blurb": "UK funky al suo momento chiave: il ponte tra house e bass britannica",
+   "blurb": "UK funky at its key moment: the bridge between house and British bass",
    "startHere": false,
    "id": "roska-rinse-presents-roska",
    "artworkUrl": "https://i.discogs.com/Ho_aIUvF3E1n905C_Itkgo8abEOQOPnc6j2zCWl9XTI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDA1/NTAtMTM5OTU2Mzcx/MS03ODYwLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "M.I.A.'s 'Arular' fused baile funk, dancehall, and grime into a single restless pop language, opening Western ears to global bass rhythms just as internet-era blogs and labels like Diplo's Mad Decent began circulating regional club sounds worldwide. South Africa's gqom, a minimal, percussive strain of house from Durban's townships, and Portugal's Principe label, documenting Lisbon's Angolan-diaspora batida and kuduro scenes, became key nodes in this networked underground, while Brazilian baile funk and Angolan kuduro fed directly into Western club productions via compilations like 'Rio Baile Funk' and 'Shangaan Electro.'\n\nLondon's Night Slugs and Fade to Mind labels built a conceptual, futuristic strain of club music (Jam City, Kelela) that bridged UK funky, ballroom, and R&B, while South African amapiano's slow, log-drum-driven house sound and Tanzania's frenetic singeli, championed by the Nyege Nyege label, expanded the map further into African club innovation. Latin American producers reworked cumbia and reggaeton into ambient, deconstructed forms (Chancha Via Circuito, DJ Python), and artists like Arca and SOPHIE pushed club music's rhythmic vocabulary into deeply personal, avant-garde territory, proving the genre's borderless logic could carry both party music and radical artistic statement."
 }

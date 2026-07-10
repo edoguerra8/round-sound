@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Afrobeat: 23 album essenziali.",
+ "intro": "Afrobeat fused Yoruba percussion, highlife, jazz and James Brown funk into extended, hypnotic grooves built for both dancing and political confrontation. Invented in Lagos by Fela Kuti and drummer Tony Allen in the early 1970s, it turned the bandstand into a pulpit, indicting Nigeria's military government one twenty-minute song at a time.",
+ "history": "Fela Kuti developed afrobeat after returning to Lagos from a formative stay in Los Angeles, where exposure to the Black Power movement and James Brown's funk reshaped his sense of what African music could say. With drummer Tony Allen's polyrhythmic innovations driving the band Africa 70, Fela built extended compositions layered with call-and-response vocals, biting horn charts and pidgin-English lyrics attacking corruption, police brutality and Nigeria's military rulers. The 1977 army raid on his Kalakuta Republic compound, which killed his mother and left him severely beaten, only sharpened the confrontation captured on records like Zombie and Coffin for Head of State.\n\nTony Allen's departure and later solo career carried afrobeat's rhythmic language into jazz, dub and electronic collaboration, while Fela's sons Femi and Seun Kuti each inherited and reinterpreted the family's political fire with their own bands. Ghanaian highlife veterans like Ebo Taylor fed parallel currents into the genre's DNA, and a 2000s revival — led by Brooklyn's Antibalas and Daptone-adjacent groups like the Budos Band — introduced afrobeat's brass-driven groove to a new generation far from Lagos. Today the genre stands as one of the clearest examples of music functioning as direct, undiluted protest.",
  "albums": [
   {
    "artist": "Fela Kuti",
    "title": "Zombie",
    "year": 1976,
    "country": "ng",
-   "blurb": "Attacco frontale all'esercito nigeriano: il groove che scatenò la rappresaglia di Kalakuta.",
+   "blurb": "A frontal attack on the Nigerian army: the groove that provoked the Kalakuta raid",
    "id": "fela-kuti-zombie",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/aa/9b/6baa9b5e-d508-63ac-7327-e29043205984/720841206194_Cover.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/zombie/559710299"
@@ -24,7 +25,7 @@
    "title": "Expensive Shit",
    "year": 1975,
    "country": "ng",
-   "blurb": "Due lunghe suite nate dall'arresto per marijuana: satira sociale e ritmo implacabile.",
+   "blurb": "Two long suites born from a marijuana arrest: social satire and relentless rhythm",
    "id": "fela-kuti-expensive-shit",
    "artworkUrl": "https://i.discogs.com/1x4Kt4JA_BtoEyrs9bBQ3UZHRljqxA9uuDLiCqHHRsc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MTQw/MjMtMTUwNzMwNjI3/Mi04Mzg2LnBuZw.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Gentleman",
    "year": 1973,
    "country": "ng",
-   "blurb": "Il manifesto anticolonialista sull'orgoglio africano, con Tony Allen alla batteria.",
+   "blurb": "The anticolonial manifesto on African pride, with Tony Allen on drums",
    "startHere": true,
    "id": "fela-kuti-gentleman"
   },
@@ -42,7 +43,7 @@
    "title": "Black Voices",
    "year": 1999,
    "country": "ng",
-   "blurb": "Il batterista di Fela reinventa l'afrobeat con elettronica e dub: il ponte verso il futuro.",
+   "blurb": "Fela's drummer reinvents afrobeat with electronics and dub: a bridge to the future",
    "id": "tony-allen-black-voices",
    "artworkUrl": "https://i.discogs.com/Haf_A6Xx6wT-DrUa4-SY4btkRfL-TTT-k68RlPw6YWU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODUw/Mi0xNTg4MzQyNzc0/LTQyMjUuanBlZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Sorrow Tears and Blood",
    "year": 1977,
    "country": "ng",
-   "blurb": "Denuncia della repressione poliziesca in Africa, incisa dopo il rogo di Kalakuta.",
+   "blurb": "A denunciation of police repression across Africa, recorded after the Kalakuta fire",
    "startHere": false,
    "id": "fela-kuti-sorrow-tears-and-blood",
    "artworkUrl": "https://i.discogs.com/IlmZNarIh3BZTN1hDDv7N5Juw02PJHV7pG3zO-Yc5mI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDU2/MTMtMTMyMzI3OTE1/MC5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "Coffin for Head of State",
    "year": 1981,
    "country": "ng",
-   "blurb": "Elegia per la madre uccisa e la bara portata alla caserma di Lagos.",
+   "blurb": "An elegy for his murdered mother and the coffin carried to the Lagos barracks",
    "startHere": false,
    "id": "fela-kuti-coffin-for-head-of-state",
    "artworkUrl": "https://i.discogs.com/QUtSdaeTMrXyui_4Lbcrb0i_K4DzFdYV_9bz6K4yAb8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjA2/My0xNDA4ODY4NTkx/LTM3NDAuanBlZw.jpeg"
@@ -71,7 +72,7 @@
    "title": "Confusion",
    "year": 1975,
    "country": "ng",
-   "blurb": "Il caos del mercato di Lagos come metafora del disordine post-coloniale.",
+   "blurb": "The chaos of the Lagos market as a metaphor for post-colonial disorder",
    "startHere": false,
    "id": "fela-kuti-confusion",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/f2/45/42f24505-f8b2-5463-7c9b-08fa25c37284/720841207092_Cover.jpg/600x600bb.jpg",
@@ -82,7 +83,7 @@
    "title": "Roforofo Fight",
    "year": 1972,
    "country": "ng",
-   "blurb": "L'Africa 70 al culmine della forma, tra funk graffiante e fiati taglienti.",
+   "blurb": "Africa 70 at the peak of its powers, scraping funk and cutting horns",
    "startHere": false,
    "id": "fela-kuti-roforofo-fight",
    "artworkUrl": "https://i.discogs.com/Wicmy8uCxobgszyoxpxXsPPU2Wz4mV9QqDZx3trIonM/rs:fit/g:sm/q:90/h:464/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Nzk5/OS0xMTI3NzY5NjQz/LmpwZWc.jpeg"
@@ -92,7 +93,7 @@
    "title": "Shakara",
    "year": 1972,
    "country": "ng",
-   "blurb": "'Lady' come inno sull'emancipazione femminile: uno degli ingressi più immediati.",
+   "blurb": "'Lady' as an anthem of female emancipation: one of the most immediate entry points",
    "startHere": false,
    "id": "fela-kuti-shakara",
    "artworkUrl": "https://i.discogs.com/_CwgWUvXSSBqd8E2YiM3LUt5IR_rRt77LGUfQqqpFvk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTU0/Ni0xMzA0NzczMDQ3/LmpwZWc.jpeg"
@@ -102,7 +103,7 @@
    "title": "Water No Get Enemy",
    "year": 1975,
    "country": "ng",
-   "blurb": "Proverbio yoruba fatto groove: l'acqua non ha nemici, e nemmeno questo ritmo.",
+   "blurb": "A Yoruba proverb turned into groove: water has no enemy, and neither does this rhythm",
    "startHere": false,
    "id": "fela-kuti-water-no-get-enemy"
   },
@@ -111,7 +112,7 @@
    "title": "Who Is This America?",
    "year": 2004,
    "country": "xx",
-   "blurb": "I brooklyniani portano l'afrobeat nell'era di Bush con rabbia e ottoni affilati.",
+   "blurb": "Brooklynites bring afrobeat into the Bush era with anger and sharpened brass",
    "startHere": false,
    "id": "antibalas-who-is-this-america",
    "artworkUrl": "https://i.discogs.com/nXrSP559cjO20vsbRRJ6hGMMMyZDrAHd964WeqNzPbI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NDU4/Ny0xNTY0NzkyNDcy/LTI1OTguanBlZw.jpeg"
@@ -121,7 +122,7 @@
    "title": "From Africa with Fury: Rise",
    "year": 2011,
    "country": "ng",
-   "blurb": "Il figlio minore eredita l'Egypt 80 e ne rilancia la carica politica.",
+   "blurb": "The youngest son inherits Egypt 80 and relaunches its political charge",
    "startHere": false,
    "id": "seun-kuti-egypt-80-from-africa-with-fury-rise",
    "artworkUrl": "https://i.discogs.com/wiKSguQUWatMA-rPy4moxJ2PSEety_9RbARytTtNucA/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDIx/MjYtMTMwMzUxOTE2/NS5qcGVn.jpeg"
@@ -131,7 +132,7 @@
    "title": "Super Afro Soul",
    "year": 1966,
    "country": "ng",
-   "blurb": "Precursore fondamentale: fusione di highlife e soul che anticipa l'afrobeat.",
+   "blurb": "A crucial precursor: a fusion of highlife and soul that anticipates afrobeat",
    "startHere": false,
    "id": "orlando-julius-super-afro-soul",
    "artworkUrl": "https://i.discogs.com/bz4kRcwUV2dSiF3ZbvMVUuUmFT1QXxFRqTqk-uOCSiA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTc0/ODktMTU1MzEzMTQx/MS01NTQ4LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Beasts of No Nation",
    "year": 1989,
    "country": "ng",
-   "blurb": "Fela tardo che attacca apartheid e potenti del mondo con lucidità feroce.",
+   "blurb": "Late-period Fela takes aim at apartheid and world leaders with fierce clarity",
    "startHere": false,
    "id": "fela-kuti-beasts-of-no-nation",
    "artworkUrl": "https://i.discogs.com/2l-yhXZRYNUA-PBMV4R2Gq34kj4n3icgRMmioMh4yZM/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2Mjkw/MjQtMTQ2MjQ4MTU2/Mi00ODIwLmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Home Cooking",
    "year": 2002,
    "country": "ng",
-   "blurb": "Groove morbido e ospiti soul: l'afrobeat da club di Tony Allen.",
+   "blurb": "Soft groove and soul guests: Tony Allen's club-facing afrobeat",
    "startHere": false,
    "id": "tony-allen-home-cooking",
    "artworkUrl": "https://i.discogs.com/lBaYZ15pdsxXQwtK1l6qOYNH9v-bzxJyr7hFNePkrkY/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NjU0/MS0xMTgyNTc3MDgw/LmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Film of Life",
    "year": 2014,
    "country": "ng",
-   "blurb": "Maturità elegante del maestro del beat, tra jazz e elettronica parigina.",
+   "blurb": "The beat master's elegant maturity, between jazz and Parisian electronics",
    "startHere": false,
    "id": "tony-allen-film-of-life",
    "artworkUrl": "https://i.discogs.com/avEWlZ_SXJgnLbRJJQg3tt3zemWMEF6TctW6BZpNqq4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTM5/MjQtMTQxNTc3OTMz/NC00OTQyLmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Shoki Shoki",
    "year": 1998,
    "country": "ng",
-   "blurb": "Il figlio maggiore di Fela accelera l'afrobeat verso il pop-funk moderno.",
+   "blurb": "Fela's eldest son accelerates afrobeat toward modern pop-funk",
    "startHere": false,
    "id": "femi-kuti-shoki-shoki",
    "artworkUrl": "https://i.discogs.com/pLQf7QcRkRPhI0xCVmp1Sv8MkzuZDakEuSCR3iJ7JXk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDI2/MzYtMTM2NzgyNTM0/Ny02NDg4LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Love and Death",
    "year": 2010,
    "country": "xx",
-   "blurb": "Il veterano ghanese incrocia highlife e afrobeat con band tedesca al seguito.",
+   "blurb": "The Ghanaian veteran crosses highlife and afrobeat with a German band in tow",
    "startHere": false,
    "id": "ebo-taylor-love-and-death",
    "artworkUrl": "https://i.discogs.com/tetHfaco_lAt8NhxJc0bhrHTTwj7v4h54ktyifq4x_k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODM2/OTgtMTI4Nzg2NjAz/NC5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "The Budos Band",
    "year": 2005,
    "country": "xx",
-   "blurb": "Afro-soul strumentale sporco e cinematografico dalla scuderia Daptone.",
+   "blurb": "Dirty, cinematic instrumental afro-soul from the Daptone stable",
    "startHere": false,
    "id": "the-budos-band-the-budos-band",
    "artworkUrl": "https://i.discogs.com/19pE15li-TdWNd3cXqpEsjDYOZ0HRvtJtC8IGokunsc/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzAw/Mi0xMzg0NTI5MDE4/LTUwNjYuanBlZw.jpeg"
@@ -201,7 +202,7 @@
    "title": "Fela's London Scene",
    "year": 1971,
    "country": "ng",
-   "blurb": "Sessione londinese di transizione, con l'afrobeat che prende forma definitiva.",
+   "blurb": "A transitional London session, afrobeat taking its definitive shape",
    "startHere": false,
    "id": "fela-kuti-fela-s-london-scene",
    "artworkUrl": "https://i.discogs.com/rVpFeMB-QkVic9INfOjMOcehg7jBa4C6vOpKRY7jKe4/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDc5/NDYtMTM5NjIxMjk3/Mi03Mzk3LmpwZWc.jpeg"
@@ -211,7 +212,7 @@
    "title": "Upside Down",
    "year": 1976,
    "country": "ng",
-   "blurb": "Con Sandra Izsadore alla voce: il disordine dell'Africa messo a nudo.",
+   "blurb": "With Sandra Izsadore on vocals: Africa's disorder laid bare",
    "startHere": false,
    "id": "fela-kuti-upside-down",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/61/e0/a261e054-8357-57e8-d00a-4284887ab7e2/720841205999_Cover.jpg/600x600bb.jpg",
@@ -222,7 +223,7 @@
    "title": "The Source",
    "year": 2017,
    "country": "ng",
-   "blurb": "Ritorno al jazz delle origini con la Blue Note: il beat che respira ancora.",
+   "blurb": "A return to the jazz of his roots with Blue Note: the beat still breathing",
    "startHere": false,
    "id": "tony-allen-the-source",
    "artworkUrl": "https://i.discogs.com/HhT2AA1-seLtx0nmplpGmahoN7cMeMW8jH8B84tRcM8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODMz/ODQyLTE1MTYyNzc5/NTMtNjk5Ny5qcGVn.jpeg"
@@ -232,7 +233,7 @@
    "title": "Everything Scatter",
    "year": 1975,
    "country": "ng",
-   "blurb": "Africa 70 in stato di grazia, groove ipnotico e critica sociale senza tregua.",
+   "blurb": "Africa 70 in a state of grace, hypnotic groove and relentless social critique",
    "startHere": false,
    "id": "fela-kuti-everything-scatter",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/9e/5d/109e5d32-7eb6-a7ce-ea19-26f89a5901ae/720841207399_Cover.jpg/600x600bb.jpg",

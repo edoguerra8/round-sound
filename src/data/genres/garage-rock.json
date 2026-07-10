@@ -7,14 +7,14 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Garage Rock: 23 album essenziali.",
+ "intro": "Garage rock is teenage rock and roll played by bands who barely knew how, three chords, fuzz pedals, and Vox organ recorded fast and cheap in basements across mid-1960s America. Fueled by the British Invasion but stripped of its polish, thousands of regional bands cut one-off singles that Lenny Kaye later canonized on the 'Nuggets' compilation. The raw, snotty attitude it distilled became the direct ancestor of punk, from the Stooges and MC5 through the entire lineage of DIY rock.",
  "albums": [
   {
    "artist": "The Sonics",
    "title": "Here Are the Sonics",
    "year": 1965,
    "country": "us",
-   "blurb": "Urla, sassofoni e saturazione: il disco più selvaggio del 1965",
+   "blurb": "Screams, saxophones, and saturation: the wildest record of 1965",
    "startHere": true,
    "id": "the-sonics-here-are-the-sonics",
    "artworkUrl": "https://i.discogs.com/lKnzMlzajO7NRy1MXYW0LgmYNurA9hXWNWjp7Z7jFJA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjcw/Ni0xNDg2MzMyNTcw/LTQzMjcuanBlZw.jpeg"
@@ -24,7 +24,7 @@
    "title": "Nuggets: Original Artyfacts from the First Psychedelic Era",
    "year": 1972,
    "country": "us",
-   "blurb": "La compilation di Kaye che inventa il canone garage: fondamentale",
+   "blurb": "Kaye's compilation that invents the garage canon: essential",
    "id": "various-artists-nuggets-original-artyfacts-from-the-first-psychedelic-era",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/04/fc/8804fcff-ff95-21f8-137d-4b011f5e960f/823375023630_Cover.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/nuggets-original-artyfacts-from-the-first-psychedelic/1879506110"
@@ -34,7 +34,7 @@
    "title": "Fun House",
    "year": 1970,
    "country": "us",
-   "blurb": "Il disco più bestiale mai inciso: garage, free jazz e nichilismo",
+   "blurb": "The most feral record ever cut: garage, free jazz, and nihilism",
    "id": "the-stooges-fun-house",
    "artworkUrl": "https://i.discogs.com/vU5KlORJeO-8A1yPTdtV6iItc_2L24ltDAlSPm9bMgM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDYx/NTctMTQwNzE1OTI2/MS02MzE2LmpwZWc.jpeg"
   },
@@ -43,7 +43,7 @@
    "title": "The Psychedelic Sounds of the 13th Floor Elevators",
    "year": 1966,
    "country": "us",
-   "blurb": "Garage acido texano: la prima psichedelia dichiarata, jug compreso",
+   "blurb": "Texan acid garage: the first declared psychedelia, jug included",
    "id": "13th-floor-elevators-the-psychedelic-sounds-of-the-13th-floor-elevators",
    "artworkUrl": "https://i.discogs.com/HzK0DeoQp5Y7uJ7hSP-dxkJrs-G5tzeItNne67JqsG4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjEy/MDk0LTE2NDUyMTQ3/MTgtNjIzMi5qcGVn.jpeg"
   },
@@ -52,7 +52,7 @@
    "title": "The Seeds",
    "year": 1966,
    "country": "us",
-   "blurb": "Due accordi e sfrontatezza: Pushin' Too Hard come manifesto",
+   "blurb": "Two chords and nerve: Pushin' Too Hard as manifesto",
    "startHere": false,
    "id": "the-seeds-the-seeds",
    "artworkUrl": "https://i.discogs.com/c6r3grgbN97xd821Sy6QJS1cgQgcZRpQX_-IHEO_w6o/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzA5/NC0xNDM0OTI1ODY1/LTkyMjkuanBlZw.jpeg"
@@ -62,7 +62,7 @@
    "title": "Dirty Water",
    "year": 1966,
    "country": "us",
-   "blurb": "Sporcizia da Sunset Strip: l'inno di Boston scritto a Los Angeles",
+   "blurb": "Sunset Strip grime: Boston's anthem, written in Los Angeles",
    "startHere": false,
    "id": "the-standells-dirty-water",
    "artworkUrl": "https://i.discogs.com/rBzDJ3Wx-n5VcMd847DG6eWxlHD_8TQL_HiuYfzj6x8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTk1/NC0xNDU2NDM1MTA0/LTQyMjguanBlZw.jpeg"
@@ -72,7 +72,7 @@
    "title": "Black Monk Time",
    "year": 1966,
    "country": "de",
-   "blurb": "GI americani con la tonsura: banjo elettrico e minimalismo brutale",
+   "blurb": "Tonsured American GIs: electric banjo and brutal minimalism",
    "startHere": false,
    "id": "the-monks-black-monk-time",
    "artworkUrl": "https://i.discogs.com/de-8I2sU418RSDIYO_QzwR_8pMBzbuutKhzWcBpeuEI/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTA5/NTktMTUwMzI1MTM0/Mi03MjQyLmpwZWc.jpeg"
@@ -82,7 +82,7 @@
    "title": "From Nowhere",
    "year": 1966,
    "country": "gb",
-   "blurb": "Wild Thing e il primitivismo inglese: tre accordi che fanno scuola",
+   "blurb": "Wild Thing and English primitivism: three chords that set the template",
    "startHere": false,
    "id": "the-troggs-from-nowhere",
    "artworkUrl": "https://i.discogs.com/PpjUN3OuISW0k1zBsOP533_QnsAIPT4e-syE6iHM8fI/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzAx/MzctMTM5NjU0NzM2/Ni05NjY3LmpwZWc.jpeg"
@@ -92,7 +92,7 @@
    "title": "The Stooges",
    "year": 1969,
    "country": "us",
-   "blurb": "Noia adolescenziale e wah-wah: il futuro del punk in embrione",
+   "blurb": "Teenage boredom and wah-wah: punk's future in embryo",
    "startHere": false,
    "id": "the-stooges-the-stooges",
    "artworkUrl": "https://i.discogs.com/hRW-4jmVhjFQuVho57v55Vmoib-G9PBt2kAjRXM87Lo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwOTMy/MzQtMTUwMjEwOTE4/MS0yMzUzLmpwZWc.jpeg"
@@ -102,7 +102,7 @@
    "title": "Raw Power",
    "year": 1973,
    "country": "us",
-   "blurb": "Mix lancinante e chitarra di Williamson: la bibbia del punk 77",
+   "blurb": "A blistering mix and Williamson's guitar: the bible of '77 punk",
    "startHere": false,
    "id": "the-stooges-raw-power",
    "artworkUrl": "https://i.discogs.com/7Pkdar2Io4axVlYF1K-j_qxlBAEsnjp9s8X2pdTuqps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDE4/NDctMTM3NDE3MDMy/My0xNjgzLmpwZWc.jpeg"
@@ -112,7 +112,7 @@
    "title": "Kick Out the Jams",
    "year": 1969,
    "country": "us",
-   "blurb": "Live a Detroit: rock ad alta energia come programma politico",
+   "blurb": "Live in Detroit: high-energy rock as a political program",
    "startHere": false,
    "id": "mc5-kick-out-the-jams",
    "artworkUrl": "https://i.discogs.com/semyu_nZ7zH6tRTavbo09Bz8giNRywXYK1h0lHONwYE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDQy/MzEtMTYzNjU3NDgx/My02MTkxLmpwZWc.jpeg"
@@ -122,7 +122,7 @@
    "title": "Boom",
    "year": 1966,
    "country": "us",
-   "blurb": "Il secondo assalto di Tacoma: stessa ferocia, meno sorpresa",
+   "blurb": "Tacoma's second assault: same ferocity, less surprise",
    "startHere": false,
    "id": "the-sonics-boom",
    "artworkUrl": "https://i.discogs.com/E--JnnGWmP54Y6m0DCBUzAIy3PKjTALAgVUVLOZen64/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjc2/Mi0xNDg2MzIzMzc3/LTM3NjkuanBlZw.jpeg"
@@ -132,7 +132,7 @@
    "title": "96 Tears",
    "year": 1966,
    "country": "us",
-   "blurb": "L'organo Vox più famoso del garage: punk chicano ante litteram",
+   "blurb": "Garage's most famous Vox organ: proto-Chicano punk",
    "startHere": false,
    "id": "and-the-mysterians-96-tears",
    "artworkUrl": "https://i.discogs.com/kxNcYBwgfqSMlS_J1991IPGwY4zv9G5HFD_Oa3rx1nU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzYz/Mi0xMzQxMDI5Njkw/LTY5NDguanBlZw.jpeg"
@@ -142,7 +142,7 @@
    "title": "Psychotic Reaction",
    "year": 1966,
    "country": "us",
-   "blurb": "Fuzz alla Yardbirds e mantelli da vampiro: gloria di un colpo solo",
+   "blurb": "Yardbirds-style fuzz and vampire capes: one-hit glory",
    "startHere": false,
    "id": "count-five-psychotic-reaction",
    "artworkUrl": "https://i.discogs.com/_4_b3cv1xwPiTyiN05kWxQeBvyZNqC3P5MPkBH5LrGk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTgy/NjItMTMwMDUzMDA0/MC5qcGVn.jpeg"
@@ -152,7 +152,7 @@
    "title": "Gloria",
    "year": 1966,
    "country": "us",
-   "blurb": "Chicago copia Them e alza il volume: garage blues del Midwest",
+   "blurb": "Chicago copies Them and turns up the volume: Midwest garage blues",
    "startHere": false,
    "id": "the-shadows-of-knight-gloria",
    "artworkUrl": "https://i.discogs.com/XJKooJfP5PvuslH_HdEJ5p8wHeINNb2GThn0R4Ad2n0/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTQ5/ODAtMTQ1NzE2MTQ1/My05MDc2LmpwZWc.jpeg"
@@ -162,7 +162,7 @@
    "title": "The Remains",
    "year": 1966,
    "country": "us",
-   "blurb": "Aprivano per i Beatles nel 1966: il grande gruppo che non sfondò",
+   "blurb": "They opened for the Beatles in 1966: the great band that didn't break through",
    "startHere": false,
    "id": "the-remains-the-remains",
    "artworkUrl": "https://i.discogs.com/8pC60dSh2Vg-jsg6mQTPdC4aJPslNgDNT8otjbwhpFg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDky/MTktMTQ4NTE4NDg0/NS04Mjk4LmpwZWc.jpeg"
@@ -172,7 +172,7 @@
    "title": "(Turn On) The Music Machine",
    "year": 1966,
    "country": "us",
-   "blurb": "Guanto nero e fuzz cupissimo: il garage più moderno della sua era",
+   "blurb": "Black gloves and the darkest fuzz: the most modern garage of its era",
    "startHere": false,
    "id": "the-music-machine-turn-on-the-music-machine",
    "artworkUrl": "https://i.discogs.com/IUqL2kvW0Phiy5Ls9i7ngEs2Be5GMxrz0IlXaNU9Q4Y/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTcy/MTUtMTQ0OTY2MTI3/MC03MzE2LmpwZWc.jpeg"
@@ -182,7 +182,7 @@
    "title": "Love",
    "year": 1966,
    "country": "us",
-   "blurb": "Il debutto garage-folk di Arthur Lee prima della trasfigurazione",
+   "blurb": "Arthur Lee's garage-folk debut, before the transfiguration",
    "startHere": false,
    "id": "love-love",
    "artworkUrl": "https://i.discogs.com/vhndXpXrduhAQctsv3nZJl0Da06SP1BcoE76o2spLD8/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjAw/NDItMTI5NDI1MjUz/Mi5qcGVn.jpeg"
@@ -192,7 +192,7 @@
    "title": "Distortions",
    "year": 1967,
    "country": "us",
-   "blurb": "Fuzz del Minnesota: riscoperta obbligata per feticisti del genere",
+   "blurb": "Minnesota fuzz: a must for genre obsessives to rediscover",
    "startHere": false,
    "id": "the-litter-distortions",
    "artworkUrl": "https://i.discogs.com/cvDgUP47WnLnLn0ncAHIfLkEJDo1zD3UWjuwN6U6j0U/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDE0/NDUtMTQ4NTA2NzM5/Mi00NTM5LmpwZWc.jpeg"
@@ -202,7 +202,7 @@
    "title": "¡Demolición!",
    "year": 1965,
    "country": "pe",
-   "blurb": "Lima 1965: proto-punk sudamericano che anticipa tutti di dieci anni",
+   "blurb": "Lima, 1965: South American proto-punk a decade ahead of everyone",
    "startHere": false,
    "id": "los-saicos-demolicion",
    "artworkUrl": "https://i.discogs.com/eK-O2f2T0Wwa_Hrb9eZkqnDnka0EtR6085_2QqCMTbo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Nzc5/ODA3LTE2MTUzOTQ1/MjEtODY5OC5qcGVn.jpeg"
@@ -212,7 +212,7 @@
    "title": "I Had Too Much to Dream (Last Night)",
    "year": 1967,
    "country": "us",
-   "blurb": "Oscillazioni e tremolo: il garage che sogna la psichedelia",
+   "blurb": "Oscillation and tremolo: garage dreaming of psychedelia",
    "startHere": false,
    "id": "the-electric-prunes-i-had-too-much-to-dream-last-night",
    "artworkUrl": "https://i.discogs.com/BwPo0DkbPkK1IX5qm-uRcRoK-iRnvBJ13URf38Gq45s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMDI0/Ni0xMzIyOTU5MTY5/LmpwZWc.jpeg"
@@ -222,7 +222,7 @@
    "title": "No Way Out",
    "year": 1967,
    "country": "us",
-   "blurb": "Jagger in salsa californiana: garage psichedelico di San Jose",
+   "blurb": "Jagger, California-style: psychedelic garage from San Jose",
    "startHere": false,
    "id": "the-chocolate-watchband-no-way-out",
    "artworkUrl": "https://i.discogs.com/oLneThL6epohJjl4AZLOaikUSQdrmUe3fN-V7wL6hrg/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgz/NTItMTYyMDg5OTE1/Mi03MzE1LmpwZWc.jpeg"
@@ -232,10 +232,11 @@
    "title": "The Kingsmen in Person",
    "year": 1963,
    "country": "us",
-   "blurb": "Louie Louie: il singolo più sgangherato e influente del garage",
+   "blurb": "Louie Louie: garage's most ramshackle and influential single",
    "startHere": false,
    "id": "the-kingsmen-the-kingsmen-in-person",
    "artworkUrl": "https://i.discogs.com/sD6IYN2aO4ioCbEAp0T0UDCyWw6n4_7oG_DCKqQ-aYw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Nzkw/Mi0xMzY1NzA3MTk4/LTkwMjMuanBlZw.jpeg"
   }
- ]
+ ],
+ "history": "Garage rock exploded across the United States in 1964-66 as the British Invasion inspired countless teenage bands to form, buy cheap equipment, and cut singles for regional labels, producing a decentralized wave of one-hit and no-hit wonders from The Kingsmen's 'Louie Louie' to ? and the Mysterians' '96 Tears.' The Sonics in Tacoma and The Seeds in Los Angeles pushed the sound toward its rawest extremes, while acts like The Electric Prunes and 13th Floor Elevators bent garage's simplicity toward emerging psychedelia. Lenny Kaye's 1972 'Nuggets' compilation retroactively canonized this scattered scene, giving it a name and a canon that shaped rock criticism for decades.\n\nThe genre's rawest, most confrontational edge carried directly into punk's prehistory: Michigan's The Stooges and MC5 amplified garage's aggression into something closer to nihilism and revolutionary politics, and Iggy Pop's Stooges albums became a direct blueprint for 1977 punk. The tradition also proved genuinely global and durable, from Peru's Los Saicos anticipating punk by a decade to countless later revival scenes that returned to garage's cheap, immediate thrill whenever rock threatened to become too polished."
 }

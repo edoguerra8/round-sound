@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Post-Bop: 20 album essenziali.",
+ "intro": "Post-Bop carried jazz beyond hard bop's conventions without embracing free jazz's total abandonment of form, flourishing on Blue Note Records and through Miles Davis's mid-1960s second quintet. Musicians like Wayne Shorter, Andrew Hill and Herbie Hancock wrote oblique, harmonically adventurous compositions that stretched swing and structure while keeping melody and interplay intact.",
+ "history": "Post-bop crystallized in the early-to-mid 1960s as musicians sought a middle path between hard bop's established language and the total freedom of Ornette Coleman and Albert Ayler. Miles Davis's second great quintet, with Wayne Shorter, Herbie Hancock, Ron Carter and Tony Williams, became the movement's defining unit, recording E.S.P., Miles Smiles and Nefertiti between 1965-68 with a rhythmic freedom and thematic ambiguity that redefined small-group jazz. Blue Note Records simultaneously nurtured a parallel wing through Andrew Hill, Sam Rivers, Bobby Hutcherson and Grachan Moncur III, whose records balanced inside-outside playing with rigorous compositional structure.\n\nThe style's harmonic and rhythmic innovations, especially Shorter's oblique themes and the second quintet's collective, unresolved interplay, became foundational vocabulary for jazz musicians for decades, resurfacing directly in Wynton Marsalis's 1980s quintet and Woody Shaw's late-1970s trumpet innovations. Even as fusion and free jazz pulled musicians in more extreme directions through the late 1960s and 70s, post-bop's commitment to advanced harmony within recognizable form remained jazz's most durable and widely imitated achievement.",
  "albums": [
   {
    "artist": "Miles Davis",
    "title": "Miles Smiles",
    "year": 1967,
    "country": "us",
-   "blurb": "Il secondo quintetto in volo: time no changes, la libertà dentro la forma",
+   "blurb": "The second quintet in flight: time no changes, freedom within form",
    "id": "miles-davis-miles-smiles",
    "artworkUrl": "https://i.discogs.com/zAECvcZjJtoXPEjlZrHBth3gv-6rjBnMdGirrwkp4-k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODgx/NTYtMTY5MzExODU3/MS0zNTE0LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Speak No Evil",
    "year": 1966,
    "country": "us",
-   "blurb": "Il songbook perfetto del post-bop: temi obliqui che suonano inevitabili",
+   "blurb": "Post-bop's perfect songbook: oblique themes that sound inevitable",
    "id": "wayne-shorter-speak-no-evil",
    "artworkUrl": "https://i.discogs.com/ZHXvpmyPq4CRkdWjsznCUDkoADegEQsqkKDV8cO7TOU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTQx/Nzc0LTE3NTk2MjMy/OTYtNjM2OC5qcGVn.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Mingus Ah Um",
    "year": 1959,
    "country": "us",
-   "blurb": "Ellington, gospel e collera: Goodbye Pork Pie Hat e Fables of Faubus in un LP",
+   "blurb": "Ellington, gospel and fury: Goodbye Pork Pie Hat and Fables of Faubus on one LP",
    "startHere": true,
    "id": "charles-mingus-mingus-ah-um",
    "artworkUrl": "https://i.discogs.com/BWE5TP5oFcD5V2U3chPjjhtKWFpd5IU-FRoym_hoUyg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDgz/MjItMTQ2NzA1NDcz/NS01MTAwLmpwZWc.jpeg"
@@ -42,7 +43,7 @@
    "title": "Nefertiti",
    "year": 1968,
    "country": "us",
-   "blurb": "Il tema ripetuto senza assoli: la ritmica improvvisa, il quintetto capovolto",
+   "blurb": "The theme repeated with no solos: the rhythm section improvises, the quintet inverted",
    "id": "miles-davis-nefertiti",
    "artworkUrl": "https://i.discogs.com/BZsNea9eD5kZLUzPKBhBEDTz7moJvyfVzCuNlWnl3a0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODIw/MDMtMTUxMjAwNjQw/MS0xMDM1LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "E.S.P.",
    "year": 1965,
    "country": "us",
-   "blurb": "Il debutto del secondo quintetto: scrittura nuova, telepatia dichiarata nel titolo",
+   "blurb": "The second quintet's debut: new writing, telepathy declared in the title",
    "startHere": false,
    "id": "miles-davis-e-s-p",
    "artworkUrl": "https://i.discogs.com/bVQ6nc9v7OvAY4JGvP-eBFu6SSc90tJZJgEN660z4Zo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTkw/MjMtMTM1NjM3Mzg4/Ni0xNTE5LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Point of Departure",
    "year": 1964,
    "country": "us",
-   "blurb": "Con Dolphy dentro e fuori la forma: il Blue Note più cerebrale e riuscito",
+   "blurb": "With Dolphy in and out of the form: Blue Note's most cerebral triumph",
    "startHere": false,
    "id": "andrew-hill-point-of-departure",
    "artworkUrl": "https://i.discogs.com/NtRXAzTiS9NljBfdVzEwroxPZtztgGdsgoKftyqIoKU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTkx/NDI0LTE2OTYzMTc0/NDUtODk1MS5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "Now He Sings, Now He Sobs",
    "year": 1968,
    "country": "us",
-   "blurb": "Trio con Vitous e Haynes: Matrix, il pianismo post-bop fissato per sempre",
+   "blurb": "Trio with Vitous and Haynes: Matrix, post-bop pianism set in stone",
    "startHere": false,
    "id": "chick-corea-now-he-sings-now-he-sobs",
    "artworkUrl": "https://i.discogs.com/sjzZggNTwvd1HIdvoZPyxP-tQO7px91CDj9HKzRqlLc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTgy/NDIzLTE1NDk3MzM3/MDMtMTExNC5qcGVn.jpeg"
@@ -81,7 +82,7 @@
    "title": "Inner Urge",
    "year": 1966,
    "country": "us",
-   "blurb": "Title track su vamp minaccioso: Henderson al confine tra dentro e fuori",
+   "blurb": "The title track over a menacing vamp: Henderson at the edge of in and out",
    "startHere": false,
    "id": "joe-henderson-inner-urge",
    "artworkUrl": "https://i.discogs.com/tUlbO0o_AP1tLq0qKhmdL6TJlinXXiflsEtc2XWKpTg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjA0/MjAxLTE3NTk2NDAw/MTItODg0MC5qcGVn.jpeg"
@@ -91,7 +92,7 @@
    "title": "Black Codes (From the Underground)",
    "year": 1985,
    "country": "us",
-   "blurb": "La risposta anni '80: il quintetto Marsalis riprende il filo del 1965",
+   "blurb": "The 1980s answer: Marsalis's quintet picks up the 1965 thread",
    "startHere": false,
    "id": "wynton-marsalis-black-codes-from-the-underground",
    "artworkUrl": "https://i.discogs.com/_nhust4skZJrT-nkmCcQ4dIAT9d1VvyC4zhWqdZtdLs/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTc0/Ny0xMTEyODM5MzY4/LmpwZw.jpeg"
@@ -101,7 +102,7 @@
    "title": "Fuchsia Swing Song",
    "year": 1965,
    "country": "us",
-   "blurb": "Beatrice e il tenore inside-outside: esordio tardivo, lucidità assoluta",
+   "blurb": "Beatrice and inside-outside tenor: a late debut, absolute clarity",
    "startHere": false,
    "id": "sam-rivers-fuchsia-swing-song",
    "artworkUrl": "https://i.discogs.com/g1N4nNtQChQHlGxTpWrox1HIc3firWzONKBSa_AFx7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDUw/NTQwLTE2ODIyMzQx/MDEtMjIxNy5qcGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "Dialogue",
    "year": 1965,
    "country": "us",
-   "blurb": "Il vibrafono nel nuovo mainstream: con Hill e Rivers, avanguardia elegante",
+   "blurb": "Vibraphone in the new mainstream: with Hill and Rivers, elegant avant-garde",
    "startHere": false,
    "id": "bobby-hutcherson-dialogue",
    "artworkUrl": "https://i.discogs.com/OoxWkNahaqgLgODHEOfdVbRHCjtM6jWLeIWkg9BwO3A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTcy/Njc4LTE3MzA1MDg3/MjQtNjQ3Ny5qcGVn.jpeg"
@@ -121,7 +122,7 @@
    "title": "Out Front",
    "year": 1961,
    "country": "us",
-   "blurb": "Morto a 23 anni: dissonanze volute e lirismo, la tromba che poteva cambiare tutto",
+   "blurb": "Dead at 23: deliberate dissonance and lyricism, the trumpet that could have changed everything",
    "startHere": false,
    "id": "booker-little-out-front",
    "artworkUrl": "https://i.discogs.com/ZZZE2r9d-cQDY_QHl3xLUrtaLW3PgdFixARRwJziKIc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzI5/NTgtMTMxNDM1ODA5/NC5qcGVn.jpeg"
@@ -131,7 +132,7 @@
    "title": "Destination... Out!",
    "year": 1964,
    "country": "us",
-   "blurb": "L'alto acidissimo di McLean oltre il bop: Love and Hate, culto giustificato",
+   "blurb": "McLean's acidic alto beyond bop: Love and Hate, a justified cult favorite",
    "startHere": false,
    "id": "jackie-mclean-destination-out",
    "artworkUrl": "https://i.discogs.com/aAreP6Qbi39tlV8n4XwWvH7eCLRpuAHNzEy4ace82Mg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODI3/ODQyLTE2NDMxNDA3/NjAtMTg2My5qcGVn.jpeg"
@@ -141,7 +142,7 @@
    "title": "Evolution",
    "year": 1964,
    "country": "us",
-   "blurb": "Il trombone del nuovo corso Blue Note: lentezze lunari con Lee Morgan",
+   "blurb": "The trombone of Blue Note's new direction: lunar slowness with Lee Morgan",
    "startHere": false,
    "id": "grachan-moncur-iii-evolution",
    "artworkUrl": "https://i.discogs.com/zqY0v8kkDvtW_oXxyCnH3A2Wvb6eaviMK1jzqxsTBAg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjAw/MzE5LTE3NjU2ODc1/NzMtMTkwMy5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Rosewood",
    "year": 1978,
    "country": "us",
-   "blurb": "L'ultimo grande innovatore della tromba: pentatoniche e fuoco, Grammy mancato",
+   "blurb": "The last great trumpet innovator: pentatonics and fire, a missed Grammy",
    "startHere": false,
    "id": "woody-shaw-rosewood",
    "artworkUrl": "https://i.discogs.com/hU9Q0bRyRfDViG_AQoViFywzGc1HDiPfOpSYQZ6LT_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODU2/NzMtMTQ4OTc2MTEw/My00Mjg5LmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Speak Like a Child",
    "year": 1968,
    "country": "us",
-   "blurb": "Flicorni e flauti come acquerello: Hancock arrangiatore sottovalutato",
+   "blurb": "Flugelhorns and flutes like watercolor: Hancock's underrated arranging",
    "startHere": false,
    "id": "herbie-hancock-speak-like-a-child",
    "artworkUrl": "https://i.discogs.com/w-dGGzbam6zdDE8tpUYIOh2aImKcR_3BhcQkbTHsx_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA4/NC0xMzI4NzIzNDYx/LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "My Funny Valentine",
    "year": 1965,
    "country": "us",
-   "blurb": "Il live al Philharmonic: la ballad decostruita in tempo reale, nervi scoperti",
+   "blurb": "The Philharmonic live album: the ballad deconstructed in real time, raw nerve",
    "startHere": false,
    "id": "miles-davis-my-funny-valentine",
    "artworkUrl": "https://i.discogs.com/HpQUsiGimNmNnDj01pepOqkE5puPo36uqcdWjXZw2uw/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NDEw/NDItMTQ4NDA3MzUy/OS01NTI4LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "East Broadway Run Down",
    "year": 1966,
    "country": "us",
-   "blurb": "Rollins con la ritmica di Coltrane: il suo disco più vicino all'abisso free",
+   "blurb": "Rollins with Coltrane's rhythm section: his record closest to the abyss of free",
    "startHere": false,
    "id": "sonny-rollins-east-broadway-run-down",
    "artworkUrl": "https://i.discogs.com/tBRzsezx3-1NSDsF6A1lNpE6rkq1bF7RvrvGuN39K8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjE1/NDItMTY0MjMwMDMy/My0yNzI1LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Spring",
    "year": 1966,
    "country": "us",
-   "blurb": "Il batterista ventenne compone: Rivers e Shorter insieme, forma aperta",
+   "blurb": "The twenty-year-old drummer composes: Rivers and Shorter together, open form",
    "startHere": false,
    "id": "tony-williams-spring",
    "artworkUrl": "https://i.discogs.com/yksmJ6uO3N3NExyL-qfpcimhUb0ZmZ_M6bXzLmtjBe0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTg2/NDEtMTI1OTY4OTYw/Ny5qcGVn.jpeg"
@@ -201,7 +202,7 @@
    "title": "Footprints Live!",
    "year": 2002,
    "country": "us",
-   "blurb": "Il quartetto tardivo che riaprì la partita: standard propri riscritti ogni sera",
+   "blurb": "The late quartet that reopened the game: his own standards rewritten nightly",
    "startHere": false,
    "id": "wayne-shorter-footprints-live",
    "artworkUrl": "https://i.discogs.com/_wc22Ppn65PKUNY9Ca34RR-1x5_-_YAyow23A3O7BlI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTk1/NDYtMTY4MTE0OTM2/OC00OTg5LmpwZWc.jpeg"

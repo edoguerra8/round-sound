@@ -7,14 +7,14 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Grime & UK Rap: 22 album essenziali.",
+ "intro": "Grime crystallized in early-2000s East London as pirate-radio MCs rapped over frantic 140 BPM electronic beats descended from UK garage and jungle, creating a distinctly British answer to American hip-hop. Dizzee Rascal's Mercury Prize-winning 'Boy in da Corner' announced the genre's arrival in 2003, and two decades of MCs since, Skepta, Kano, Stormzy, have carried grime and its rap-adjacent cousins into the mainstream while a parallel wave of UK rap and road rap built its own distinct lyrical traditions.",
  "albums": [
   {
    "artist": "Dizzee Rascal",
    "title": "Boy in da Corner",
    "year": 2003,
    "country": "gb",
-   "blurb": "Il grime nasce adulto: Mercury Prize a un diciannovenne di Bow",
+   "blurb": "Grime is born fully formed: a Mercury Prize for a nineteen-year-old from Bow",
    "id": "dizzee-rascal-boy-in-da-corner",
    "artworkUrl": "https://i.discogs.com/ZwKw4A2XGRjhKYAHQEwpyqn-h3V9pNfFVipCOVLPwmo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODM0/MS0xNzUxMjk3NDE4/LTgzNTkuanBlZw.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Original Pirate Material",
    "year": 2002,
    "country": "gb",
-   "blurb": "Mike Skinner racconta la provincia inglese: garage-rap epocale",
+   "blurb": "Mike Skinner narrates provincial England: landmark garage-rap",
    "startHere": true,
    "id": "the-streets-original-pirate-material",
    "artworkUrl": "https://i.discogs.com/NCGNLu1edA7QtrM5D5EUJenLnfU0PaJfCtwW4uIGtvQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTU1/LTExNzU5MzQ1NzEu/anBlZw.jpeg"
@@ -33,7 +33,7 @@
    "title": "Konnichiwa",
    "year": 2016,
    "country": "gb",
-   "blurb": "La rinascita del grime: Shutdown e il Mercury che certifica",
+   "blurb": "Grime's rebirth: Shutdown and the Mercury that certifies it",
    "id": "skepta-konnichiwa",
    "artworkUrl": "https://i.discogs.com/cs_X-zgs16D23gZM_ZY8OSZTVPd935w-GfXh39LoQZE/rs:fit/g:sm/q:90/h:370/w:370/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzA1/Nzk2LTE0OTUwMjIw/NzAtNjA5NC5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Psychodrama",
    "year": 2019,
    "country": "gb",
-   "blurb": "Seduta di terapia in forma di disco: il rap UK al suo vertice",
+   "blurb": "A therapy session in album form: UK rap at its peak",
    "id": "dave-psychodrama",
    "artworkUrl": "https://i.discogs.com/dUF-QXjUAPVma80aDRld6_z_-RjWG5ycCdQUtH5jCa0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTk0/MDk0LTE3MjYyMjcy/NjMtMTQ5Ni5qcGVn.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Sometimes I Might Be Introvert",
    "year": 2021,
    "country": "gb",
-   "blurb": "Orchestrale e intimo: ambizione da grande romanzo britannico",
+   "blurb": "Orchestral and intimate: the ambition of a great British novel",
    "id": "little-simz-sometimes-i-might-be-introvert",
    "artworkUrl": "https://i.discogs.com/0SRVBvcx_63Td-IR9dHpVcEpTO_GHlFDzwZi_eTVNIQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDk1/NTkxLTE2MzI0MTMz/NzItNzA3Ni5qcGVn.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Run Come Save Me",
    "year": 2001,
    "country": "gb",
-   "blurb": "Witness e basso dub: la voce fondativa del rap britannico",
+   "blurb": "Witness and dub bass: British rap's founding voice",
    "startHere": false,
    "id": "roots-manuva-run-come-save-me",
    "artworkUrl": "https://i.discogs.com/YSlDTJAHMB0NNHmUnfsveT1h-8IgawuVycuboW_jQrg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDkx/LTE1MzA0MzM2NjMt/MjI5OC5qcGVn.jpeg"
@@ -70,7 +70,7 @@
    "title": "Treddin' on Thin Ice",
    "year": 2004,
    "country": "gb",
-   "blurb": "Il padrino del grime e il suono eskibeat: architetto del genere",
+   "blurb": "Grime's godfather and the eskibeat sound: the genre's architect",
    "startHere": false,
    "id": "wiley-treddin-on-thin-ice",
    "artworkUrl": "https://i.discogs.com/cIoFWKO9MFXYxZ2eFH3QVv6S15dfhIvSdSRjB_8bJx8/rs:fit/g:sm/q:90/h:526/w:526/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTY5/NC0xNDI3MDUzNjk0/LTIzNzEuanBlZw.jpeg"
@@ -80,7 +80,7 @@
    "title": "Grey Area",
    "year": 2019,
    "country": "gb",
-   "blurb": "Concisione e nervi scoperti: la svolta della rapper di Islington",
+   "blurb": "Concision and raw nerve: the Islington rapper's breakthrough",
    "startHere": false,
    "id": "little-simz-grey-area",
    "artworkUrl": "https://i.discogs.com/N2mPedOiujWW1lCrWhbWLhe1OBj6ASfBNCaMWzEJluY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjc1/OTQxLTE2OTE0MTI5/MzktODg0NC5qcGVn.jpeg"
@@ -90,7 +90,7 @@
    "title": "A Grand Don't Come for Free",
    "year": 2004,
    "country": "gb",
-   "blurb": "Concept su mille sterline perdute: narrativa da kitchen sink",
+   "blurb": "A concept about a thousand lost pounds: kitchen-sink storytelling",
    "startHere": false,
    "id": "the-streets-a-grand-don-t-come-for-free",
    "artworkUrl": "https://i.discogs.com/4vajxre8fq-eidijs8Bngkct6QT9faADT6EJM6CN0Yc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTYw/NS0xMTcwMzE4MDk3/LmpwZWc.jpeg"
@@ -100,7 +100,7 @@
    "title": "Made in the Manor",
    "year": 2016,
    "country": "gb",
-   "blurb": "Memoria e East London: il disco della maturità del grime",
+   "blurb": "Memory and East London: grime's album of maturity",
    "startHere": false,
    "id": "kano-made-in-the-manor",
    "artworkUrl": "https://i.discogs.com/IPBSaKHAc_46FiGome7d0EhaxKnviyPwQMzF4blNnuw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MDEw/OTUtMTQ2MTAwNTE2/Ny0zOTE2LmpwZWc.jpeg"
@@ -110,7 +110,7 @@
    "title": "Conflict of Interest",
    "year": 2021,
    "country": "gb",
-   "blurb": "Il veterano al capolavoro: tecnica e cinema in tre atti",
+   "blurb": "The veteran's masterpiece: technique and cinema in three acts",
    "startHere": false,
    "id": "ghetts-conflict-of-interest",
    "artworkUrl": "https://i.discogs.com/5N_2qheLl3A5cYmV80qjRX73gRM6zjqXrDKX8O6HlQU/rs:fit/g:sm/q:90/h:625/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTYy/Mjg4LTE2MzY4MDY3/MzUtMTEwNS5qcGVn.jpeg"
@@ -120,7 +120,7 @@
    "title": "Nothing Great About Britain",
    "year": 2019,
    "country": "gb",
-   "blurb": "Punk e Brexit: il ritratto feroce dell'Inghilterra profonda",
+   "blurb": "Punk and Brexit: a fierce portrait of deep England",
    "startHere": false,
    "id": "slowthai-nothing-great-about-britain",
    "artworkUrl": "https://i.discogs.com/U27tIFZcWO2A9gUar-m_s6juoik5ZqzlcbKluEr-9hQ/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzkz/MjQxLTE1NzM2MTc4/MDUtMTIwMi5qcGVn.jpeg"
@@ -130,7 +130,7 @@
    "title": "Home Sweet Home",
    "year": 2005,
    "country": "gb",
-   "blurb": "P's and Q's: il talento più elegante della prima ondata grime",
+   "blurb": "P's and Q's: the first grime wave's most elegant talent",
    "startHere": false,
    "id": "kano-home-sweet-home",
    "artworkUrl": "https://i.discogs.com/iSs13mi_Mtc4BWFXU0dsBzlnqrRToKijvGzC2K_KLt0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzI2/MS0xMTg0Njk3NzEz/LmpwZWc.jpeg"
@@ -140,7 +140,7 @@
    "title": "Showtime",
    "year": 2004,
    "country": "gb",
-   "blurb": "Il seguito nervoso e sottovalutato di Boy in da Corner",
+   "blurb": "The nervy, underrated follow-up to Boy in da Corner",
    "startHere": false,
    "id": "dizzee-rascal-showtime",
    "artworkUrl": "https://i.discogs.com/7W6UMtAM6MKN53_MLrvvM2B05wyyFRL3uCpWuLICxBI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTQy/MC0xNjM1MzM1OTIx/LTM3NTIuanBlZw.jpeg"
@@ -150,7 +150,7 @@
    "title": "Gang Signs & Prayer",
    "year": 2017,
    "country": "gb",
-   "blurb": "Il grime al numero uno: gospel e strada per il grande pubblico",
+   "blurb": "Grime hits number one: gospel and street for a mass audience",
    "startHere": false,
    "id": "stormzy-gang-signs-prayer",
    "artworkUrl": "https://i.discogs.com/GkiyP4wpWbz3VqqEeerZ6UwK45yPaFwO3Y20ZB3MM44/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTk2/MzEzLTE1MDgwNjAw/NjYtMjU2Ni5qcGVn.jpeg"
@@ -160,7 +160,7 @@
    "title": "Brand New Second Hand",
    "year": 1999,
    "country": "gb",
-   "blurb": "L'esordio che dà al rap inglese un accento tutto suo",
+   "blurb": "The debut that gives British rap an accent all its own",
    "startHere": false,
    "id": "roots-manuva-brand-new-second-hand",
    "artworkUrl": "https://i.discogs.com/zn2e4LphkheSdv6UDEV7ALKpM-hrYv_I817uEskeh7A/rs:fit/g:sm/q:90/h:585/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjAw/LTEzNjc3NTQxMDgt/NjU5Mi5qcGVn.jpeg"
@@ -170,7 +170,7 @@
    "title": "Integrity>",
    "year": 2015,
    "country": "gb",
-   "blurb": "Grime indipendente e senza etichetta: etica Boy Better Know",
+   "blurb": "Independent, label-free grime: Boy Better Know ethics",
    "startHere": false,
    "id": "jme-integrity",
    "artworkUrl": "https://i.discogs.com/OCNHTEZohQCzRjbIqWK_z1AlhYEoAEPGe0XtBReXHao/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5ODcy/MTEtMTQ2OTQ5NjU0/Mi0yODgyLmpwZWc.jpeg"
@@ -180,7 +180,7 @@
    "title": "Walk in da Park",
    "year": 2008,
    "country": "gb",
-   "blurb": "Il padrino del road rap: lentezza minacciosa da Peckham",
+   "blurb": "The godfather of road rap: menacing slow flow from Peckham",
    "startHere": false,
    "id": "giggs-walk-in-da-park",
    "artworkUrl": "https://i.discogs.com/qCvQLZ1yZ1BUQqYIMwjKxw5Q7GIkIxOECRiJWbG6TNA/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjA0/MjEtMTc0Mzk1ODYz/OC01NzMwLmpwZWc.jpeg"
@@ -190,7 +190,7 @@
    "title": "Council Estate of Mind",
    "year": 2004,
    "country": "gb",
-   "blurb": "Cronaca delle case popolari: culto assoluto del rap UK",
+   "blurb": "A chronicle of council estates: an absolute UK rap cult classic",
    "startHere": false,
    "id": "skinnyman-council-estate-of-mind",
    "artworkUrl": "https://i.discogs.com/5k_pZG2HuQNrgFc2-gpreeY2A1x4kaIS9JI-Gx9E3ZQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODgw/Ni0xNTU3NzQ1MDEx/LTM4NTEuanBlZw.jpeg"
@@ -200,7 +200,7 @@
    "title": "Yesterday's Gone",
    "year": 2017,
    "country": "gb",
-   "blurb": "Jazz rap gentile e domestico: il lato tenero della scena",
+   "blurb": "Gentle, domestic jazz rap: the scene's tender side",
    "startHere": false,
    "id": "loyle-carner-yesterday-s-gone",
    "artworkUrl": "https://i.discogs.com/pdEdzdHoz-GRzWkS23AUicb4B2lczOrTC006LpsK4-s/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODk5/NjUtMTQ4NDgxNjU4/NC03MDUwLnBuZw.jpeg"
@@ -210,7 +210,7 @@
    "title": "The Return of the Drifter",
    "year": 2002,
    "country": "gb",
-   "blurb": "Il miglior paroliere dell'underground hip-hop britannico",
+   "blurb": "British underground hip-hop's finest wordsmith",
    "startHere": false,
    "id": "jehst-the-return-of-the-drifter",
    "artworkUrl": "https://i.discogs.com/9KfZI6ahAKvpXxviLJQqyzhhpUyrZGxIkpiW6926lHU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjQy/Ni0xMzIyNDgyNDA1/LnBuZw.jpeg"
@@ -220,10 +220,11 @@
    "title": "Gangster Chronicle",
    "year": 1990,
    "country": "gb",
-   "blurb": "Il primo rap orgogliosamente londinese: patois e attitudine",
+   "blurb": "The first proudly London rap: patois and attitude",
    "startHere": false,
    "id": "london-posse-gangster-chronicle",
    "artworkUrl": "https://i.discogs.com/sNKTOmfSdkjMPiSOBkwBt4FluMR3-FwvWH430Vm-U4I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzc5/OC0xNDcyNTk0MDYx/LTU3MjMuanBlZw.jpeg"
   }
- ]
+ ],
+ "history": "Grime emerged around 2002-03 from East London's pirate radio stations, where MCs like Wiley and Dizzee Rascal rapped over the eskibeat sound, a stripped-down, aggressive descendant of UK garage and jungle built for 140 BPM tempos and square-wave synths. Dizzee Rascal's 'Boy in da Corner' won the Mercury Prize and announced grime as a genuinely new British art form, while Roots Manuva and Mike Skinner's The Streets developed parallel, more melodic and narrative strands of UK rap rooted in dub bass and everyday British life.\n\nThe genre nearly vanished from the mainstream in the late 2000s before a mid-2010s revival, led by Skepta's Mercury-winning 'Konnichiwa' and the Boy Better Know collective, brought grime back to prominence, followed by Stormzy's chart-topping gospel-inflected 'Gang Signs & Prayer.' Alongside grime, a broader UK rap scene developed its own distinctive voices: road rap pioneers like Giggs and Skinnyman documented estate life with unflinching detail, while a newer generation, Dave, Little Simz, Slowthai, and Loyle Carner, expanded UK hip-hop into introspective, genre-blurring territory that now stands as one of Britain's most vital contemporary music scenes."
 }

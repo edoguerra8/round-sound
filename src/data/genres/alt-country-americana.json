@@ -7,14 +7,15 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Alt-Country & Americana: 20 album essenziali.",
+ "intro": "Alt-country grafted punk's rawness onto traditional country and folk, rejecting Nashville's slick pop-country in favor of dust, twang and literary songwriting. Named after Uncle Tupelo's 1990 debut No Depression, the movement grew into the broader Americana tradition, a big tent for roots music that refuses to choose between grit and craft.",
+ "history": "Uncle Tupelo, formed in Belleville, Illinois, fused punk energy with Carter Family-style country on 1990's No Depression, giving the eventual movement both its name and its founding text — a magazine of the same name would later chronicle the scene. When the band split in 1994, its two songwriters seeded parallel dynasties: Jeff Tweedy's Wilco pushed toward expansive, experimental rock, while Jay Farrar's Son Volt kept closer to the original's aching traditionalism. Around them, a loose network of songwriters — Lucinda Williams, Whiskeytown's young Ryan Adams, the Jayhawks — built catalogs steeped in Gram Parsons' late-1960s cosmic American music and the Flying Burrito Brothers' country-rock blueprint.\n\nBy the 2000s the term \"Americana\" had absorbed alt-country into a wider format embracing anyone working roots music with literary ambition, from Johnny Cash's stripped-down American Recordings to Drive-By Truckers' Southern rock storytelling and Jason Isbell's surgical songwriting. A newer generation — Tyler Childers, Waxahatchee — has kept expanding the tent's edges, proving the genre's core promise still holds: country instrumentation can carry indie-rock and punk's emotional directness without either side losing its identity.",
  "albums": [
   {
    "artist": "Uncle Tupelo",
    "title": "No Depression",
    "year": 1990,
    "country": "xx",
-   "blurb": "Punk e Carter Family: il disco che dà il nome al movimento",
+   "blurb": "Punk and the Carter Family: the record that named the movement",
    "startHere": true,
    "id": "uncle-tupelo-no-depression",
    "artworkUrl": "https://i.discogs.com/S5-YLnxP2XmUiF3XSldv861Rmj4NflaOzzAHsLsXqmE/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTMy/MTYtMTQwMTMyMDM3/OS0zNzYyLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Car Wheels on a Gravel Road",
    "year": 1998,
    "country": "xx",
-   "blurb": "Il vertice assoluto dell'Americana: Sud, polvere e dettagli perfetti",
+   "blurb": "Americana's absolute peak: the South, dust and perfect detail",
    "id": "lucinda-williams-car-wheels-on-a-gravel-road",
    "artworkUrl": "https://i.discogs.com/g1koQRW-GkKCyjiGXS-B7yshkdm9H6quRdZZ7s_e5mU/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTAz/MTgtMTQ4NTM1Mjk1/OC05OTYxLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Time (The Revelator)",
    "year": 2001,
    "country": "xx",
-   "blurb": "Old-time spettrale e modernissimo: due voci, due chitarre, un capolavoro",
+   "blurb": "Spectral old-time yet thoroughly modern: two voices, two guitars, a masterpiece",
    "id": "gillian-welch-time-the-revelator",
    "artworkUrl": "https://i.discogs.com/tsS6wG7IYX-OZj72sIFdyTPP5m3Zre96k-Q6DKAj__M/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjQ1/MTAtMTU2Njc0NzUx/MS03ODYzLmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Trace",
    "year": 1995,
    "country": "xx",
-   "blurb": "Farrar da solo: il suono classico dell'alt-country anni '90",
+   "blurb": "Farrar goes solo: the classic sound of '90s alt-country",
    "id": "son-volt-trace",
    "artworkUrl": "https://i.discogs.com/XyNgIpIj_wwlLMXC_5w5Knc5lmR7O_e909XJ084c3i8/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MDEw/My0xNTI3MDk4NTcw/LTk1MzMuanBlZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Heartbreaker",
    "year": 2000,
    "country": "xx",
-   "blurb": "Il debutto solista che porta l'alt-country nel nuovo secolo",
+   "blurb": "The solo debut that carries alt-country into the new century",
    "id": "ryan-adams-heartbreaker",
    "artworkUrl": "https://i.discogs.com/jI3gAEIaswogA7Cm9-5vH-gVV-A1G94M1WyxqHgBRR4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDAw/NTYtMTUzODk0ODcy/MS05NTY1LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Southeastern",
    "year": 2013,
    "country": "xx",
-   "blurb": "Sobrietà e scrittura chirurgica: il songwriter Americana del decennio",
+   "blurb": "Sobriety and surgical songwriting: the decade's Americana songwriter",
    "id": "jason-isbell-southeastern",
    "artworkUrl": "https://i.discogs.com/KTmsyBOTbaqin6LP8RTJ385A2wYsycETmfU_gL7G4zg/rs:fit/g:sm/q:90/h:319/w:319/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNjQx/NTAtMTQ0MjAxNzU5/Mi0zNTk2LmpwZWc.jpeg"
   },
@@ -69,7 +70,7 @@
    "title": "Anodyne",
    "year": 1993,
    "country": "xx",
-   "blurb": "L'ultimo Uncle Tupelo: da qui nascono Wilco e Son Volt",
+   "blurb": "The last Uncle Tupelo record: the seed of both Wilco and Son Volt",
    "startHere": false,
    "id": "uncle-tupelo-anodyne",
    "artworkUrl": "https://i.discogs.com/0espyCOBNfvE4acG_cka5F68qufz-Q_4Kxleur19mdE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjYw/NDU0LTE1NzkzMjgx/NjAtMjk3MS5qcGVn.jpeg"
@@ -79,7 +80,7 @@
    "title": "Strangers Almanac",
    "year": 1997,
    "country": "xx",
-   "blurb": "Il giovane Ryan Adams tra Gram Parsons e i Replacements",
+   "blurb": "A young Ryan Adams between Gram Parsons and the Replacements",
    "startHere": false,
    "id": "whiskeytown-strangers-almanac",
    "artworkUrl": "https://i.discogs.com/U5fwGkK7qUXFgqeRlGL9Cfqlhl2-3MntKrgrrAGUP8o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTUw/NjgtMTQ5NDcyMDgx/Ny0xMjU3LmpwZWc.jpeg"
@@ -89,7 +90,7 @@
    "title": "The Gilded Palace of Sin",
    "year": 1969,
    "country": "xx",
-   "blurb": "Il progetto di Parsons dopo i Byrds: la bibbia del country-rock deviato",
+   "blurb": "Parsons' project after the Byrds: the bible of deviant country-rock",
    "startHere": false,
    "id": "the-flying-burrito-brothers-the-gilded-palace-of-sin",
    "artworkUrl": "https://i.discogs.com/777s16jc4mGjesoe2XR2CP87gJ5ACY3d4kqgp_xGgzU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTgz/MjI1LTE3NzE3OTA3/OTctNjEwNC5qcGVn.jpeg"
@@ -99,7 +100,7 @@
    "title": "Wrecking Ball",
    "year": 1995,
    "country": "xx",
-   "blurb": "Con Lanois: l'Americana atmosferica che riapre la carriera di Emmylou",
+   "blurb": "With Lanois: atmospheric Americana that reopens Emmylou's career",
    "startHere": false,
    "id": "emmylou-harris-wrecking-ball",
    "artworkUrl": "https://i.discogs.com/X-NbIqbzAYKN4LUvvB1z0E4hSh2dg8_YqgyLeKCy9TQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcy/NzUzLTE3NDI5MDM0/MzYtMjQxNS5qcGVn.jpeg"
@@ -109,7 +110,7 @@
    "title": "March 16-20 1992",
    "year": 1992,
    "country": "xx",
-   "blurb": "Il capitolo acustico: folk di protesta e Appalachi via Peter Buck",
+   "blurb": "The acoustic chapter: protest folk and Appalachia via Peter Buck",
    "startHere": false,
    "id": "uncle-tupelo-march-16-20-1992",
    "artworkUrl": "https://i.discogs.com/Gpg25pKHusQOquSickjukx4iM8Vawcq64tYfB6AJ640/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTMy/MjEtMTYzMjA2MTU0/My0zODY0LmpwZWc.jpeg"
@@ -119,7 +120,7 @@
    "title": "Being There",
    "year": 1996,
    "country": "xx",
-   "blurb": "Il doppio che allarga l'alt-country verso il rock classico",
+   "blurb": "The double album that widens alt-country toward classic rock",
    "startHere": false,
    "id": "wilco-being-there",
    "artworkUrl": "https://i.discogs.com/-QwnZ5RiJsyzjWarJKsPRvwe1ioiV1h7o8B9I8cg3ek/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjg0/NzAtMTI5Njc2MTk4/OC5qcGVn.jpeg"
@@ -129,7 +130,7 @@
    "title": "Lucinda Williams",
    "year": 1988,
    "country": "xx",
-   "blurb": "Il songbook Rough Trade poi saccheggiato da mezza Nashville",
+   "blurb": "The Rough Trade songbook later plundered by half of Nashville",
    "startHere": false,
    "id": "lucinda-williams-lucinda-williams",
    "artworkUrl": "https://i.discogs.com/eSBqV3d3uj26eqL12aeWlYjytAHfhG3j5_MDDSlQ3Ww/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODc3/NzctMTQ5MTAzNzYz/Ni00NDU4LmpwZWc.jpeg"
@@ -139,7 +140,7 @@
    "title": "American Recordings",
    "year": 1994,
    "country": "xx",
-   "blurb": "Rubin spoglia Cash: la rinascita che inaugura l'Americana matura",
+   "blurb": "Rubin strips Cash bare: the rebirth that opens mature Americana",
    "startHere": false,
    "id": "johnny-cash-american-recordings",
    "artworkUrl": "https://i.discogs.com/E8nAdmZJkeM9KNn8gLDG-SHXRptwxqvHVz1TSDSw3p4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTY4/MTItMTM5NTQxNTU5/MS04ODkyLmpwZWc.jpeg"
@@ -149,7 +150,7 @@
    "title": "Tomorrow the Green Grass",
    "year": 1995,
    "country": "xx",
-   "blurb": "Armonie Louris-Olson: il lato melodico e luminoso dell'alt-country",
+   "blurb": "Louris-Olson harmonies: the melodic, luminous side of alt-country",
    "startHere": false,
    "id": "the-jayhawks-tomorrow-the-green-grass",
    "artworkUrl": "https://i.discogs.com/cBehAPOSya8UskBW3wUtK_6j-Y82HJspv2x8QT3_eVg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxODAz/MDktMTQxMzA3MjEz/Mi01NTA4LmpwZWc.jpeg"
@@ -159,7 +160,7 @@
    "title": "Decoration Day",
    "year": 2003,
    "country": "xx",
-   "blurb": "Rock sudista letterario con il giovane Isbell in formazione",
+   "blurb": "Literary Southern rock with a young Isbell in the lineup",
    "startHere": false,
    "id": "drive-by-truckers-decoration-day",
    "artworkUrl": "https://i.discogs.com/MtgUMS4mOzA7rRIivJ9WIO2PaxlUnRKjmrTBFqGtj-Y/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjMy/NTEtMTQyOTcxNzQ1/My0yNDY5LmpwZWc.jpeg"
@@ -169,7 +170,7 @@
    "title": "Too Far to Care",
    "year": 1997,
    "country": "xx",
-   "blurb": "Il lato punk e veloce dell'alt-country texano",
+   "blurb": "The fast, punk side of Texan alt-country",
    "startHere": false,
    "id": "old-97-s-too-far-to-care",
    "artworkUrl": "https://i.discogs.com/gZbT-S1B0dgR5QwuFODA0_HWb1ZcDcKttsTs-SR6XsM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMTgy/Ny0xNTUzNTQzMjcx/LTc0MjguanBlZw.jpeg"
@@ -179,7 +180,7 @@
    "title": "Fox Confessor Brings the Flood",
    "year": 2006,
    "country": "xx",
-   "blurb": "Voce enorme e noir rurale: l'Americana come racconto gotico",
+   "blurb": "A huge voice and rural noir: Americana as gothic short story",
    "startHere": false,
    "id": "neko-case-fox-confessor-brings-the-flood",
    "artworkUrl": "https://i.discogs.com/LwFUvxB0KXgrDXcFAJ_1j72MpFpO1bhSH827z3wvF_I/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDE1/NzQ5LTE1Mjk1MDc0/NTItMTQ4NC5qcGVn.jpeg"
@@ -189,7 +190,7 @@
    "title": "Purgatory",
    "year": 2017,
    "country": "xx",
-   "blurb": "Appalachi autentici e produzione di Sturgill: nuova linfa al genere",
+   "blurb": "Authentic Appalachia and Sturgill's production: new life for the genre",
    "startHere": false,
    "id": "tyler-childers-purgatory",
    "artworkUrl": "https://i.discogs.com/XURHs58w3hUElIdz3MXnSj-jpcYKETR8Pjf6qBFZQnc/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjU5/MjU0LTE1MDE4NjM5/NDUtMTY5OS5qcGVn.jpeg"
@@ -199,7 +200,7 @@
    "title": "Saint Cloud",
    "year": 2020,
    "country": "xx",
-   "blurb": "L'indie incontra l'Americana: chiarezza e sobrietà post-dipendenza",
+   "blurb": "Indie meets Americana: clarity and sobriety after addiction",
    "startHere": false,
    "id": "waxahatchee-saint-cloud",
    "artworkUrl": "https://i.discogs.com/bbpB7lgz_rfgcZQWoXRZcxDBLyCc7xJi8aQhcG0v4ws/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDAw/MzExLTE2Mjk5ODU0/NDQtNjgzNC5qcGVn.jpeg"

@@ -7,14 +7,14 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Modal Jazz: 20 album essenziali.",
+ "intro": "Modal jazz replaced bebop's rapid chord changes with static scales, or modes, held over long stretches, freeing improvisers to explore melody and color rather than race through harmonic progressions. Miles Davis's Kind of Blue (1959) crystallized the approach into jazz's best-selling and most influential album, and John Coltrane pushed the concept toward increasingly spiritual, exploratory extremes through the early 1960s. The style's spaciousness and modal scales also opened jazz to Spanish, African and Indian musical influences previously outside its vocabulary.",
  "albums": [
   {
    "artist": "Miles Davis",
    "title": "Kind of Blue",
    "year": 1959,
    "country": "us",
-   "blurb": "Il disco jazz per antonomasia: cinque schizzi modali, quiete che rivoluziona",
+   "blurb": "The jazz record above all others: five modal sketches, a stillness that revolutionized everything",
    "startHere": true,
    "id": "miles-davis-kind-of-blue",
    "artworkUrl": "https://i.discogs.com/HocOgI_8yE8Ggm3X0gCbXOy0IjNiP_rNr2a24dizxz4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzI0/MzItMTMwMjg0NjQ4/OC5qcGVn.jpeg"
@@ -24,7 +24,7 @@
    "title": "My Favorite Things",
    "year": 1961,
    "country": "us",
-   "blurb": "Il valzer di Broadway trasformato in raga: il soprano entra nel canone jazz",
+   "blurb": "A Broadway waltz turned into a raga: the soprano sax enters the jazz canon",
    "id": "john-coltrane-my-favorite-things",
    "artworkUrl": "https://i.discogs.com/kwXBqGV056GnmSPn_mh8dGwfdSWmjFZcSWSD4EO27_s/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjkw/ODMyLTE2NTM2Njg1/MjEtNjcxOC5qcGVn.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Maiden Voyage",
    "year": 1965,
    "country": "us",
-   "blurb": "Suite marina in cinque quadri: il modale reso lirico, sospeso, definitivo",
+   "blurb": "A marine suite in five movements: modal jazz made lyrical, suspended, definitive",
    "id": "herbie-hancock-maiden-voyage",
    "artworkUrl": "https://i.discogs.com/C_gmVENJa3TxViL2Im1MvunxpPyStAQseGGQe7mjQCw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzE2/NDMwLTE2MzgyODcz/MTYtNzM2NS5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Impressions",
    "year": 1963,
    "country": "us",
-   "blurb": "La title track al Vanguard: due accordi e un'intensità che sfida il free",
+   "blurb": "The title track at the Vanguard: two chords and an intensity that challenges free jazz",
    "id": "john-coltrane-impressions",
    "artworkUrl": "https://i.discogs.com/tjrVUwX4cPDF9UrymgiYEMGOOUI2iUz5nISsIFewEy4/rs:fit/g:sm/q:90/h:600/w:574/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDAw/NjktMTM3ODkwMTY4/Ni00NzMwLmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Crescent",
    "year": 1964,
    "country": "us",
-   "blurb": "Il quartetto classico in raccoglimento: Lonnie's Lament, gravità pre-Supreme",
+   "blurb": "The classic quartet in quiet focus: Lonnie's Lament, gravity before A Love Supreme",
    "startHere": false,
    "id": "john-coltrane-crescent",
    "artworkUrl": "https://i.discogs.com/COVTd1yNIrAs8tYEbG61kaQBn7_EFTmR_pEqjFtWVyc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzM0/OTUzLTE3MDA1OTYz/NjUtMzMxNS5qcGVn.jpeg"
@@ -61,7 +61,7 @@
    "title": "Live at the Village Vanguard",
    "year": 1962,
    "country": "us",
-   "blurb": "Chasin' the Trane: sedici minuti di blues che spaccarono in due la critica",
+   "blurb": "Chasin' the Trane: sixteen minutes of blues that split the critics in two",
    "startHere": false,
    "id": "john-coltrane-live-at-the-village-vanguard",
    "artworkUrl": "https://i.discogs.com/M3LaLyHcGzwyvnXZtXOUJvD7rjf_upWZdAfRWaRBaVk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzQ2/ODktMTU1MDUxMjkz/NS0yNzYxLmpwZWc.jpeg"
@@ -71,7 +71,7 @@
    "title": "Milestones",
    "year": 1958,
    "country": "us",
-   "blurb": "La title track apre la porta modale un anno prima di Kind of Blue",
+   "blurb": "The title track opens the modal door a year before Kind of Blue",
    "startHere": false,
    "id": "miles-davis-milestones",
    "artworkUrl": "https://i.discogs.com/cEMuafypgcPrLdbG0E24kSTeFbluB7-B0i3TGwp2Klc/rs:fit/g:sm/q:90/h:590/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjI0/MDMtMTU0MDk3ODYw/Ny04MzczLmpwZWc.jpeg"
@@ -81,7 +81,7 @@
    "title": "Sketches of Spain",
    "year": 1960,
    "country": "us",
-   "blurb": "Miles e Gil Evans sul Concierto de Aranjuez: terza via tra jazz e orchestra",
+   "blurb": "Miles and Gil Evans on the Concierto de Aranjuez: a third way between jazz and orchestra",
    "startHere": false,
    "id": "miles-davis-sketches-of-spain",
    "artworkUrl": "https://i.discogs.com/EGQ6LwXNDJ7azmOWxlRo9WtH8m5s004JTbaz4DL_Wts/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjMx/MDUtMTc1NDg4ODQx/MC0zNjA3LmpwZWc.jpeg"
@@ -91,7 +91,7 @@
    "title": "The Real McCoy",
    "year": 1967,
    "country": "us",
-   "blurb": "Fuori dal quartetto di Trane: Passion Dance, quarte e volume tellurico",
+   "blurb": "Outside Trane's quartet: Passion Dance, fourths and telluric power",
    "startHere": false,
    "id": "mccoy-tyner-the-real-mccoy",
    "artworkUrl": "https://i.discogs.com/axuK5kz4Fb3B8noiR2FaGwXx27dUGF_myYiE5-AVgRo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzE2/NzY5LTE2MDcwMjI3/MzItNTY2NC5qcGVn.jpeg"
@@ -101,7 +101,7 @@
    "title": "JuJu",
    "year": 1965,
    "country": "us",
-   "blurb": "Shorter con la ritmica di Coltrane: temi obliqui, misticismo senza enfasi",
+   "blurb": "Shorter with Coltrane's rhythm section: oblique themes, understated mysticism",
    "startHere": false,
    "id": "wayne-shorter-juju",
    "artworkUrl": "https://i.discogs.com/Ib1zgivksKM6H9VZ6TE1tl2Zu44hbOESEwVXR3sBLY4/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDg4/NTM2LTE3MjY5Mjg0/MTUtODU3Mi5qcGVn.jpeg"
@@ -111,7 +111,7 @@
    "title": "Unity",
    "year": 1966,
    "country": "us",
-   "blurb": "L'organo dopo Jimmy Smith: Coltrane traslato sull'Hammond, con Elvin e Shaw",
+   "blurb": "Organ after Jimmy Smith: Coltrane translated onto the Hammond, with Elvin and Shaw",
    "startHere": false,
    "id": "larry-young-unity",
    "artworkUrl": "https://i.discogs.com/41xR35nnrKAnQ5yUjR8BwdF18SMJSszI1fRgRVUu0Sk/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjQx/MzIyLTE2NjA4NDk0/ODctNzc2OC5qcGVn.jpeg"
@@ -121,7 +121,7 @@
    "title": "Olé Coltrane",
    "year": 1961,
    "country": "us",
-   "blurb": "La Spagna secondo Trane: doppio basso e ipnosi flamenca in title track",
+   "blurb": "Spain according to Trane: double bass and flamenco hypnosis on the title track",
    "startHere": false,
    "id": "john-coltrane-ole-coltrane",
    "artworkUrl": "https://i.discogs.com/skqb0sTUgBFT2I18zCP89qlUWd_KJ9emFVdJPPB2MXs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY1/NzYtMTU3NDIzODIx/NS05NDE0LmpwZWc.jpeg"
@@ -131,7 +131,7 @@
    "title": "Africa/Brass",
    "year": 1961,
    "country": "us",
-   "blurb": "L'orchestra arrangiata con Dolphy: Africa, il modale in formato monumentale",
+   "blurb": "The orchestra arranged with Dolphy: Africa, modal jazz in monumental form",
    "startHere": false,
    "id": "john-coltrane-africa-brass",
    "artworkUrl": "https://i.discogs.com/5_HbiixWc14bNa9g9-repm41j5ZEUVOb5exy14jnV_U/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDUy/Ny0xNjQxMjcyNDA2/LTM5MzAuanBlZw.jpeg"
@@ -141,7 +141,7 @@
    "title": "Coltrane",
    "year": 1962,
    "country": "us",
-   "blurb": "Out of This World: il quartetto classico trova il suo assetto definitivo",
+   "blurb": "Out of This World: the classic quartet finds its definitive shape",
    "startHere": false,
    "id": "john-coltrane-coltrane",
    "artworkUrl": "https://i.discogs.com/jn7wlbCX_7GhrFtk9f-lkDbEXuvvriE9fwJ32kiN3ZU/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjc4/NzUtMTM5MTQxOTI0/My0yNDA4LmpwZWc.jpeg"
@@ -151,7 +151,7 @@
    "title": "Eastern Sounds",
    "year": 1961,
    "country": "us",
-   "blurb": "Oboe, flauti e scale orientali su budget Prestige: world jazz ante litteram",
+   "blurb": "Oboe, flutes and Eastern scales on a Prestige budget: world jazz before the term existed",
    "startHere": false,
    "id": "yusef-lateef-eastern-sounds",
    "artworkUrl": "https://i.discogs.com/exb2zbgzfisOYIj_y1pitvIBHS0aPbJhFpa1C3sgTKE/rs:fit/g:sm/q:90/h:432/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MTAy/OS0xMzc3NTU5NTEy/LTcwNzMuanBlZw.jpeg"
@@ -161,7 +161,7 @@
    "title": "Forest Flower",
    "year": 1967,
    "country": "us",
-   "blurb": "Il live di Monterey che vendette come un disco rock: modale per figli dei fiori",
+   "blurb": "The Monterey live album that sold like a rock record: modal jazz for flower children",
    "startHere": false,
    "id": "charles-lloyd-forest-flower",
    "artworkUrl": "https://i.discogs.com/jZtvjgWYL1VY5JVbLMQ-n08X-PJOOkSTcalD7RI3K-Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzA5/ODgtMTYyMTk0ODkz/MS02NTYzLmpwZWc.jpeg"
@@ -171,7 +171,7 @@
    "title": "Both Directions at Once: The Lost Album",
    "year": 2018,
    "country": "us",
-   "blurb": "La seduta del 1963 perduta e ritrovata: il quartetto in officina",
+   "blurb": "The lost 1963 session, rediscovered: the quartet at work",
    "startHere": false,
    "id": "john-coltrane-both-directions-at-once-the-lost-album",
    "artworkUrl": "https://i.discogs.com/aQKL4ho18zTkgpVtbOPWtYc8DAhYpnCCiGOqtQNchsw/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTkx/MTUyLTE1MzA4MzQy/NjQtOTI1NC5qcGVn.jpeg"
@@ -181,7 +181,7 @@
    "title": "Adam's Apple",
    "year": 1966,
    "country": "us",
-   "blurb": "Footprints nella versione d'autore: economia tematica da maestro zen",
+   "blurb": "Footprints in its original version: thematic economy from a zen master",
    "startHere": false,
    "id": "wayne-shorter-adam-s-apple",
    "artworkUrl": "https://i.discogs.com/23GrJta413kRv5BAh59vZqCOCu7EXGAdv8vOvd38PaI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjQx/MzcwLTE2NjY2ODQy/MjctMTkxMi5qcGVn.jpeg"
@@ -191,7 +191,7 @@
    "title": "The Awakening",
    "year": 1970,
    "country": "us",
-   "blurb": "Trio modale campionato da mezzo hip hop: riscoperta ormai canonizzata",
+   "blurb": "A modal trio sampled by half of hip hop: a rediscovery now fully canonized",
    "startHere": false,
    "id": "ahmad-jamal-the-awakening",
    "artworkUrl": "https://i.discogs.com/vgFX3_VXU_gbanboVtMDMMRczO1w1qW4M74qrIJkYis/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDYw/NDktMTUzODcxNzk4/Ny01MjY0LmpwZWc.jpeg"
@@ -201,10 +201,11 @@
    "title": "Empyrean Isles",
    "year": 1964,
    "country": "us",
-   "blurb": "Quartetto senza sax: Cantaloupe Island e One Finger Snap, funk e astrazione",
+   "blurb": "A quartet with no sax: Cantaloupe Island and One Finger Snap, funk and abstraction",
    "startHere": false,
    "id": "herbie-hancock-empyrean-isles",
    "artworkUrl": "https://i.discogs.com/laEFlfGxvgPFbyusePr42mZ_akNk73ochoaixzMBSGs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDQx/MzI3LTE3NjMwMTQ5/MTEtNTg1MC5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Miles Davis first hinted at the modal approach on Milestones (1958) before Kind of Blue (1959), largely sketched by pianist Bill Evans, distilled it into a set of loosely structured, deeply atmospheric performances that became the best-selling jazz album of all time. Davis extended the idea's reach on Sketches of Spain, fusing modal harmony with orchestral arrangements of Spanish classical music, while John Coltrane, a Kind of Blue sideman, made modal exploration his life's work through his classic quartet, from the hypnotic soprano-sax reworking of 'My Favorite Things' to the extended, incantatory improvisations of Live at the Village Vanguard and Crescent.\n\nColtrane's rhythm section alumni carried modal language into the 1960s' next generation: pianist McCoy Tyner's quartal harmony and thunderous left hand defined The Real McCoy, while Herbie Hancock and Wayne Shorter, both key Miles Davis sidemen, brought modal lyricism into more lyrical, impressionistic territory on Maiden Voyage and JuJu respectively. The approach's spaciousness proved equally suited to non-Western scales and rhythms, inspiring Yusef Lateef's Eastern-inflected Eastern Sounds and Charles Lloyd's Forest Flower, whose modal jazz found an unlikely audience among rock and counterculture listeners at the Monterey Pop Festival."
 }

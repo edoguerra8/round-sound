@@ -7,14 +7,15 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Salsa & Son Cubano: 19 album essenziali.",
+ "intro": "Son cubano, born in eastern Cuba in the late nineteenth century, wove Spanish guitar and verse together with African rhythm and call-and-response. Exported to New York in the 1960s and 70s, it collided with mambo, jazz, and Puerto Rican and Nuyorican street life to become salsa, urban, brass-driven, and unmistakably bilingual. Together they form one of the most globally danced musical languages of the twentieth century.",
+ "history": "Son cubano crystallized in Santiago de Cuba and spread to Havana in the 1920s, carried by tres guitar, bongó, and clave rhythm; Arsenio Rodríguez later expanded the format into the horn-driven conjunto, effectively inventing salsa's instrumental blueprint decades before the word existed. Beny Moré became the genre's defining voice through the 1940s and 50s, fusing son, mambo, and bolero into a single charismatic style. When Cuban musicians became harder to reach after 1959, New York's Puerto Rican and Latino musicians, gathered around the Fania label, rebranded and reenergized the sound as salsa.\n\nFania All-Stars concerts and stars like Héctor Lavoe, Willie Colón, Celia Cruz, and Rubén Blades turned salsa into a pan-Latin phenomenon through the 1970s, its lyrics addressing barrio life, politics, and diaspora identity alongside dance-floor euphoria. Cuba itself kept evolving in parallel, with Los Van Van's songo modernizing the son tradition at home. The 1990s brought a softer, radio-friendly salsa románica, while the international success of the Buena Vista Social Club in 1997 sent son cubano's original acoustic sound back around the world.",
  "albums": [
   {
    "artist": "Buena Vista Social Club",
    "title": "Buena Vista Social Club",
    "year": 1997,
    "country": "xx",
-   "blurb": "I veterani del son cubano riportati alla gloria: fenomeno mondiale prodotto da Cooder.",
+   "blurb": "Son cubano veterans brought back to glory: a global phenomenon produced by Cooder",
    "id": "buena-vista-social-club-buena-vista-social-club",
    "artworkUrl": "https://i.discogs.com/WEgG_TiRio-_tZWk09rhjhHSWOV4k8vLE26CEmYo4zc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MzE5/MzEtMTcwNjQwNDQ3/MC00NzM1LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "La Voz",
    "year": 1975,
    "country": "xx",
-   "blurb": "Debutto solista della voce più amata della salsa: 'El Cantante' fatto persona.",
+   "blurb": "Solo debut from salsa's most beloved voice: El Cantante made flesh",
    "id": "hector-lavoe-la-voz",
    "artworkUrl": "https://i.discogs.com/ugpRPHBAsvJos2kYygZr3LivTVUEtHmhTTzBMTecjCA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzE3/MjQtMTUzMDM5NDkz/NC0yODg1LmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Siembra",
    "year": 1978,
    "country": "xx",
-   "blurb": "'Pedro Navaja': il disco di salsa più venduto di sempre, poesia urbana e denuncia.",
+   "blurb": "Pedro Navaja: the best-selling salsa album ever, urban poetry and protest",
    "id": "willie-colon-ruben-blades-siembra",
    "artworkUrl": "https://i.discogs.com/4dwfF8TTXiB7cZqndJhU9lE3d7L3HH0SX9RaHBkZSvQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTIz/NTEtMTYyODI5MTc4/OS01MzUyLmpwZWc.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "Live at the Cheetah, Vol. 1",
    "year": 1972,
    "country": "us",
-   "blurb": "La notte in cui la salsa newyorkese esplose: tutte le stelle Fania in un club.",
+   "blurb": "The night New York salsa exploded: every Fania star in one club",
    "startHere": true,
    "id": "fania-all-stars-live-at-the-cheetah-vol-1",
    "artworkUrl": "https://i.discogs.com/96rD2PyDVp5xw3geYE5hNntVf94y-8VX9EPjhl7X2KM/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzA0/ODktMTUzNTE5MTA3/MS0zNDI0LmpwZWc.jpeg"
@@ -51,7 +52,7 @@
    "title": "Celia & Johnny",
    "year": 1974,
    "country": "xx",
-   "blurb": "'Quimbara': la 'Reina de la Salsa' incontra Fania in un vertice tropicale.",
+   "blurb": "Quimbara: the Queen of Salsa meets Fania in a tropical summit",
    "id": "celia-cruz-johnny-pacheco-celia-johnny",
    "artworkUrl": "https://i.discogs.com/b0nI6rHl56Od9ihLrSGhjwhNYFIDqFsNDfXxrigc7VU/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzAy/MzY5LTE1NzM3ODQ5/MjItMTA2Ny5qcGVn.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Buscando América",
    "year": 1984,
    "country": "us",
-   "blurb": "Con Seis del Solar, la salsa si fa letteratura politica continentale.",
+   "blurb": "With Seis del Solar, salsa becomes continental political literature",
    "id": "ruben-blades-buscando-america",
    "artworkUrl": "https://i.discogs.com/cNlmFcNoNI316aLpB6n2cYOoOIO0TniWP7nt0T502Sw/rs:fit/g:sm/q:90/h:599/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4NjI4/NTgtMTQ3MDMyOTEy/MC01NDE5LmpwZWc.jpeg"
   },
@@ -69,7 +70,7 @@
    "title": "Y Hoy Como Ayer",
    "year": 1996,
    "country": "xx",
-   "blurb": "'El Bárbaro del Ritmo': raccolta del più grande sonero cubano di sempre.",
+   "blurb": "El Bárbaro del Ritmo: a collection from the greatest sonero Cuba ever produced",
    "startHere": false,
    "id": "beny-more-y-hoy-como-ayer"
   },
@@ -78,7 +79,7 @@
    "title": "Cosa Nuestra",
    "year": 1969,
    "country": "xx",
-   "blurb": "'Che Che Colé': l'incontro tra il trombonista e la voce che definì il barrio sound.",
+   "blurb": "Che Che Colé: the trombonist and the voice that defined the barrio sound",
    "startHere": false,
    "id": "willie-colon-hector-lavoe-cosa-nuestra",
    "artworkUrl": "https://i.discogs.com/Rkuchnygwj68VWPgMAam58eDMLR5DylL2rFcTHwXu10/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTY3/MDg1LTE2MDEwNTk4/MTgtMjIzMS5qcGVn.jpeg"
@@ -88,7 +89,7 @@
    "title": "Esto Fue Lo Que Trajo el Barco",
    "year": 1972,
    "country": "xx",
-   "blurb": "'El Sonero Mayor', maestro dell'improvvisazione e della bomba portoricana.",
+   "blurb": "El Sonero Mayor, master of improvisation and Puerto Rican bomba",
    "startHere": false,
    "id": "ismael-rivera-esto-fue-lo-que-trajo-el-barco",
    "artworkUrl": "https://i.discogs.com/qwKHlSXOxaSkVJ4ikSdXALXm917h7WCCg4qTx2vqoCg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODY5/MDItMTUxNzQyMjAx/NC04NDg5LmpwZWc.jpeg"
@@ -98,7 +99,7 @@
    "title": "Dundunbanza!",
    "year": 1994,
    "country": "xx",
-   "blurb": "Il cieco geniale che modernizzò il son con il conjunto: le fondamenta della salsa.",
+   "blurb": "The blind genius who modernized son with the conjunto: salsa's foundation",
    "startHere": false,
    "id": "arsenio-rodriguez-dundunbanza"
   },
@@ -107,7 +108,7 @@
    "title": "Cheo",
    "year": 1971,
    "country": "xx",
-   "blurb": "'Anacaona': ritorno trionfale del sonero, voce vellutata della Fania.",
+   "blurb": "Anacaona: a sonero's triumphant return, Fania's velvet voice",
    "startHere": false,
    "id": "cheo-feliciano-cheo",
    "artworkUrl": "https://i.discogs.com/rnPVPI4mvz3AgKc6gdCW0dmn-sAmFLDPfDjhvQYP1kA/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDky/ODQtMTQ3Nzk0NDIz/Ny00MTY4LmpwZWc.jpeg"
@@ -117,7 +118,7 @@
    "title": "Songo",
    "year": 1988,
    "country": "xx",
-   "blurb": "Juan Formell inventa il songo: l'evoluzione moderna del son dall'Avana.",
+   "blurb": "Juan Formell invents songo: the modern evolution of son from Havana",
    "startHere": false,
    "id": "los-van-van-songo",
    "artworkUrl": "https://i.discogs.com/3eF5Mv9ucCcjdkJ-H5c2ZGyIrzbWQHH1z5gwSpW-MHY/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDU0/NDEtMTMzNDY5MzM0/OC5qcGVn.jpeg"
@@ -127,7 +128,7 @@
    "title": "En Las Vegas",
    "year": 1979,
    "country": "xx",
-   "blurb": "'La Universidad de la Salsa': la longeva orchestra portoricana in forma travolgente.",
+   "blurb": "La Universidad de la Salsa: the long-running Puerto Rican orchestra in overwhelming form",
    "startHere": false,
    "id": "el-gran-combo-de-puerto-rico-en-las-vegas",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/ae/5f/d5/dj.vamhftuh.jpg/600x600bb.jpg",
@@ -138,7 +139,7 @@
    "title": "Wanted Dead or Alive",
    "year": 1966,
    "country": "us",
-   "blurb": "'Bang Bang': l'inno del boogaloo nuyorican, festa di strada del Spanish Harlem.",
+   "blurb": "Bang Bang: the anthem of Nuyorican boogaloo, a Spanish Harlem street party",
    "startHere": false,
    "id": "joe-cuba-sextet-wanted-dead-or-alive",
    "artworkUrl": "https://i.discogs.com/p_5rQzMUHFMUtL_udocgAWmYF335zVFukCoEC6j98Cc/rs:fit/g:sm/q:90/h:501/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTc4/MjktMTM5Mzg2NDM1/NS0yMzY5LmpwZWc.jpeg"
@@ -148,7 +149,7 @@
    "title": "Salsa",
    "year": 1974,
    "country": "us",
-   "blurb": "'El Judío Maravilloso' della Fania, custode del sound clásico newyorkese.",
+   "blurb": "Fania's El Judío Maravilloso, keeper of the classic New York sound",
    "startHere": false,
    "id": "larry-harlow-salsa",
    "artworkUrl": "https://i.discogs.com/WgyPXqdOhf8ZDfBMmx32G33qEoWtsRekaVzsDUngLMA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1OTUw/MS0xNTExODg3OTE3/LTIwNjIuanBlZw.jpeg"
@@ -158,7 +159,7 @@
    "title": "Así Se Compone un Son",
    "year": 1973,
    "country": "xx",
-   "blurb": "Il 'Niño Bonito' della Fania, voce giovane e sonero brillante degli anni d'oro.",
+   "blurb": "Fania's Niño Bonito, a young voice and brilliant sonero of the golden years",
    "startHere": false,
    "id": "ismael-miranda-asi-se-compone-un-son",
    "artworkUrl": "https://i.discogs.com/KLhtnMy1FfqCFx_zUbjdQ9Rn7dKy6A5JCMZ_UMsG47E/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTMw/My0xNDk5Njk3NDYz/LTE4MDAuanBlZw.jpeg"
@@ -168,7 +169,7 @@
    "title": "El Oscar de la Salsa",
    "year": 1983,
    "country": "us",
-   "blurb": "Il 'Sonero del Mundo' venezuelano, contrabbasso danzante e voce inarrestabile.",
+   "blurb": "The Venezuelan Sonero del Mundo, dancing upright bass and unstoppable voice",
    "startHere": false,
    "id": "oscar-d-leon-el-oscar-de-la-salsa",
    "artworkUrl": "https://i.discogs.com/4n6FY4KmP534G4o7LYR6moK36L8rcL_d_DnK_zDSW3Y/rs:fit/g:sm/q:90/h:621/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5OTcw/NTAtMTY1NjAwNjUy/OS0zMjAzLmpwZWc.jpeg"
@@ -178,7 +179,7 @@
    "title": "Contra la Corriente",
    "year": 1997,
    "country": "us",
-   "blurb": "La salsa romántica newyorkese anni '90 al suo apice commerciale e vocale.",
+   "blurb": "90s New York salsa romántica at its commercial and vocal peak",
    "startHere": false,
    "id": "marc-anthony-contra-la-corriente",
    "artworkUrl": "https://i.discogs.com/gWOm-QIP2eKakba4VHAFtfhto5hjR7kBJKFu-bO4fu4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTEw/OTQtMTU4Mjk2NTEz/OS04NDg5LmpwZWc.jpeg"
@@ -188,7 +189,7 @@
    "title": "Lo Mejor de la Vida",
    "year": 1998,
    "country": "xx",
-   "blurb": "Il patriarca di Buena Vista con il suo armónico, trova e son di Santiago.",
+   "blurb": "Buena Vista's patriarch with his armónico, Santiago trova and son",
    "startHere": false,
    "id": "compay-segundo-lo-mejor-de-la-vida",
    "artworkUrl": "https://i.discogs.com/suCLyAGXrXPJqRHFlQIsLRPQQlu_9F-ClUOsFCodYco/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTEw/My0xNDA4MjIwNjAz/LTg1MDEuanBlZw.jpeg"

@@ -7,14 +7,14 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Chanson française: 23 album essenziali.",
+ "intro": "French chanson prizes the lyric above all, a tradition of literary, often theatrical song rooted in cabaret and poetry that made Paris its capital across the 20th century. Édith Piaf and Charles Trenet established its emotional and melodic templates in the 1940s-50s, and the postwar generation of singer-songwriters, or chanteurs, Georges Brassens, Jacques Brel, Barbara, and Léo Ferré, turned it into a vehicle for social critique, poetry, and confession. Serge Gainsbourg later dragged the form through pop, funk, and reggae without ever losing its essential wordiness.",
  "albums": [
   {
    "artist": "Jacques Brel",
    "title": "Ne me quitte pas",
    "year": 1972,
    "country": "fr",
-   "blurb": "Reincisione dei classici, inclusa la canzone d'amore disperato più celebre di Brel.",
+   "blurb": "Re-recordings of the classics, including Brel's most famous song of desperate love",
    "id": "jacques-brel-ne-me-quitte-pas",
    "artworkUrl": "https://i.discogs.com/xHUyCuoG_2PMby2G6BbfOageDJgumofOgk8WDEQNInE/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTkw/MzItMTI1ODE2MzU1/OS5qcGVn.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Les Marquises",
    "year": 1977,
    "country": "be",
-   "blurb": "Il testamento artistico di Brel, inciso poco prima della morte.",
+   "blurb": "Brel's artistic testament, recorded shortly before his death",
    "id": "jacques-brel-les-marquises",
    "artworkUrl": "https://i.discogs.com/h2D1vUG48SLdp4IZZe9K7YGPDrSVHUn-w1jtzpI0pE8/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Njcy/MTYtMTI0OTQyOTMz/OC5qcGVn.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Le Gorille",
    "year": 1952,
    "country": "fr",
-   "blurb": "Il primo album del poeta anarchico con chitarra e contrabbasso.",
+   "blurb": "The anarchist poet's first album, with guitar and double bass",
    "startHere": true,
    "id": "georges-brassens-le-gorille"
   },
@@ -41,7 +41,7 @@
    "title": "Le Mal de vivre",
    "year": 1965,
    "country": "fr",
-   "blurb": "La 'dame en noir' al pianoforte: intensità e nudità emotiva assolute.",
+   "blurb": "The 'lady in black' at the piano: absolute intensity and emotional nakedness",
    "id": "barbara-le-mal-de-vivre",
    "artworkUrl": "https://i.discogs.com/wX1AL1fQ2yH97oCaayeJbKPoRtBeE60HXvvFsVurO0c/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NzQx/ODYtMTQ3NjM3ODYy/Mi00MTc2LmpwZWc.jpeg"
   },
@@ -50,7 +50,7 @@
    "title": "Histoire de Melody Nelson",
    "year": 1971,
    "country": "fr",
-   "blurb": "Concept album funk-orchestrale: il capolavoro cult più influente di Gainsbourg.",
+   "blurb": "A funk-orchestral concept album: Gainsbourg's most influential cult masterpiece",
    "id": "serge-gainsbourg-histoire-de-melody-nelson",
    "artworkUrl": "https://i.discogs.com/hYgjyq1OKfYqK4u_Ys6CL4iC87TSe8q0V34CDeOhniw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODcz/ODktMTQxNzc3NzMy/OC00ODI1LmpwZWc.jpeg"
   },
@@ -59,7 +59,7 @@
    "title": "Olympia 1961",
    "year": 1961,
    "country": "fr",
-   "blurb": "Il leggendario recital con 'Non, je ne regrette rien': l'apoteosi della môme.",
+   "blurb": "The legendary recital with 'Non, je ne regrette rien': the sparrow's apotheosis",
    "id": "edith-piaf-olympia-1961",
    "artworkUrl": "https://i.discogs.com/SmsZ4UrsOsCtfB5aTsxE-LA8N4pjdTXfSx82JYeN8co/rs:fit/g:sm/q:90/h:387/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTk3/MzItMTMyNzI3MTY3/MC5qcGVn.jpeg"
   },
@@ -68,7 +68,7 @@
    "title": "Les Copains d'abord",
    "year": 1964,
    "country": "fr",
-   "blurb": "La title track è l'inno all'amicizia più cantato di Francia.",
+   "blurb": "The title track is France's most-sung anthem to friendship",
    "startHere": false,
    "id": "georges-brassens-les-copains-d-abord",
    "artworkUrl": "https://i.discogs.com/LnxYvy7BM_heWogfabOdwjTbirQRcuAmWKo0YqHCf_E/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTU5/ODQtMTU5MDA4MzEy/Ni03ODk2LmpwZWc.jpeg"
@@ -78,7 +78,7 @@
    "title": "L'Aigle noir",
    "year": 1970,
    "country": "fr",
-   "blurb": "La title track, enigmatica e struggente, è tra le sue vette assolute.",
+   "blurb": "The title track, enigmatic and harrowing, is among her absolute peaks",
    "startHere": false,
    "id": "barbara-l-aigle-noir",
    "artworkUrl": "https://i.discogs.com/MrlfkEd0zWE_XnWIjaaaxV_P7sXKUC6vZQ3Sg8D9mlk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMzg2/NS0xNTU3ODIyOTY5/LTY5MDQuanBlZw.jpeg"
@@ -88,7 +88,7 @@
    "title": "L'Homme à tête de chou",
    "year": 1976,
    "country": "fr",
-   "blurb": "Concept narrativo dark: uno dei dischi più coesi della sua carriera.",
+   "blurb": "A dark narrative concept: one of his most cohesive records",
    "startHere": false,
    "id": "serge-gainsbourg-l-homme-a-tete-de-chou",
    "artworkUrl": "https://i.discogs.com/koqG17QaXokf5q_Rhyhj543jSGQDxxeelXaXiLE8MEs/rs:fit/g:sm/q:90/h:392/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mjc4/Ny0xMTQxNzgxMTM5/LmpwZWc.jpeg"
@@ -98,7 +98,7 @@
    "title": "Aux armes et cætera",
    "year": 1979,
    "country": "fr",
-   "blurb": "La Marsigliese in reggae registrata in Giamaica: scandalo e genialità.",
+   "blurb": "The Marseillaise in reggae, recorded in Jamaica: scandal and genius",
    "startHere": false,
    "id": "serge-gainsbourg-aux-armes-et-caetera",
    "artworkUrl": "https://i.discogs.com/lOVRPY0VG6icONBflBXRP_YBSswqHNyNX_yqY5_R3II/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzE0/NDktMTUzODE1NDE5/Mi0zOTYxLmpwZWc.jpeg"
@@ -108,7 +108,7 @@
    "title": "Aznavour 65",
    "year": 1965,
    "country": "fr",
-   "blurb": "Contiene 'La Bohème': l'inno alla Parigi artistica scomparsa.",
+   "blurb": "Featuring 'La Bohème': an anthem to a vanished artistic Paris",
    "startHere": false,
    "id": "charles-aznavour-aznavour-65",
    "artworkUrl": "https://i.discogs.com/Z3IPvJe0yYOJ1CZE0K-VJuJxci6fIkgKS3L4ocXcsjE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDg3/NzQtMTQ1OTM1Nzc3/MC01ODE3LmpwZWc.jpeg"
@@ -118,7 +118,7 @@
    "title": "Amour Anarchie",
    "year": 1970,
    "country": "fr",
-   "blurb": "'Avec le temps', capolavoro sul disincanto amoroso, e la vena libertaria.",
+   "blurb": "'Avec le temps,' a masterpiece on love's disenchantment, plus his libertarian streak",
    "startHere": false,
    "id": "leo-ferre-amour-anarchie",
    "artworkUrl": "https://i.discogs.com/pyvzO4svHj6v15vx9li-WdajaofovQnGr6LK6xF1yyU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNzQ2/MS0xMjM5MjEyMzMx/LmpwZWc.jpeg"
@@ -128,7 +128,7 @@
    "title": "Ces gens-là",
    "year": 1966,
    "country": "be",
-   "blurb": "La title track è un monologo teatrale feroce sulla borghesia.",
+   "blurb": "The title track is a fierce theatrical monologue on the bourgeoisie",
    "startHere": false,
    "id": "jacques-brel-ces-gens-la",
    "artworkUrl": "https://i.discogs.com/nBUx8NZI9aE42vst_7Y_jCxjt5nT3fUNhF78lzKsUow/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjM4/MDEtMTI1NzM4Mzcx/MS5qcGVn.jpeg"
@@ -138,7 +138,7 @@
    "title": "Barbara chante Barbara",
    "year": 1964,
    "country": "fr",
-   "blurb": "Primo album di sue composizioni: contiene 'Nantes' e 'Dis, quand reviendras-tu?'.",
+   "blurb": "Her first album of original songs, featuring 'Nantes' and 'Dis, quand reviendras-tu?'",
    "startHere": false,
    "id": "barbara-barbara-chante-barbara",
    "artworkUrl": "https://i.discogs.com/nvKhGdBJomUumwE4MQoOae5W54P4p-naUowNqhVcndU/rs:fit/g:sm/q:90/h:581/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzYx/NDktMTM1NjEwMDgx/My02NzA1LmpwZWc.jpeg"
@@ -148,7 +148,7 @@
    "title": "Jacques Brel 67",
    "year": 1967,
    "country": "be",
-   "blurb": "Contiene 'Mon enfance' e 'La chanson des vieux amants': maturità totale.",
+   "blurb": "Featuring 'Mon enfance' and 'La chanson des vieux amants': total maturity",
    "startHere": false,
    "id": "jacques-brel-jacques-brel-67",
    "artworkUrl": "https://i.discogs.com/M4W2wOaWd2sgZLKmZyNW8fIKTJ9bi_JGv3vUViouaE0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjMy/ODQtMTI1NzI5ODg0/Ny5qcGVn.jpeg"
@@ -158,7 +158,7 @@
    "title": "La Mer",
    "year": 1946,
    "country": "fr",
-   "blurb": "'La Mer', standard immortale del 'fou chantant', antenato di tutta la chanson.",
+   "blurb": "'La Mer,' an immortal standard from the 'singing madman,' ancestor of all chanson",
    "startHere": false,
    "id": "charles-trenet-la-mer",
    "artworkUrl": "https://i.discogs.com/NxZpu2T9PIpZM9BYGWQArm6ZbaeqYukQbW9mt2njKMY/rs:fit/g:sm/q:90/h:484/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTI1/OTgtMTM2MDkyMDc2/Ny02ODA1LmpwZWc.jpeg"
@@ -168,7 +168,7 @@
    "title": "Olympia 64",
    "year": 1964,
    "country": "be",
-   "blurb": "Il concerto dal vivo che consacra Brel come animale da palcoscenico.",
+   "blurb": "The live concert that crowns Brel as a stage animal",
    "startHere": false,
    "id": "jacques-brel-olympia-64",
    "artworkUrl": "https://i.discogs.com/rqJj4ZVYA9SN3SHQFekzqZcIOedLjwvmogOfet9ZbZk/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MDIy/Ni0xMjgwNDAxNDIy/LmpwZWc.jpeg"
@@ -178,7 +178,7 @@
    "title": "Juliette Gréco chante Jacques Brel",
    "year": 1968,
    "country": "fr",
-   "blurb": "La musa di Saint-Germain-des-Prés interpreta il repertorio di Brel.",
+   "blurb": "Saint-Germain-des-Prés's muse interprets Brel's songbook",
    "startHere": false,
    "id": "juliette-greco-juliette-greco-chante-jacques-brel",
    "artworkUrl": "https://i.discogs.com/R6uY8SZqw6KkjwmlkOHAi0kaXsY5ZzRGEI8ezpOg0K8/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTE2/NjMtMTQ4NTc5ODA2/MC0xMTA3LmpwZWc.jpeg"
@@ -188,7 +188,7 @@
    "title": "Le Métèque",
    "year": 1969,
    "country": "fr",
-   "blurb": "La title track, ritratto del meticcio errante, divenne un manifesto.",
+   "blurb": "The title track, a portrait of the wandering outsider, became a manifesto",
    "startHere": false,
    "id": "georges-moustaki-le-meteque",
    "artworkUrl": "https://i.discogs.com/dfmgobYOUW914VyeiTPg5e3cLWVUKqgC08qvmeHG0ro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTY2/NTEtMTc0MTA5MzI4/OC02NzQ4LmpwZWc.jpeg"
@@ -198,7 +198,7 @@
    "title": "Gainsbourg Percussions",
    "year": 1964,
    "country": "fr",
-   "blurb": "Ritmi afro e 'New York USA': la fase esotica e ritmica del giovane Serge.",
+   "blurb": "Afro rhythms and 'New York USA': young Serge's exotic, rhythmic phase",
    "startHere": false,
    "id": "serge-gainsbourg-gainsbourg-percussions",
    "artworkUrl": "https://i.discogs.com/p2n2LxyWb0H4z3avwXEzc_o3FNfaJprbxSgRkE7E4rM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MTc0/MzUtMTQ2NzI0MjAy/MC03NzM0LmpwZWc.jpeg"
@@ -208,7 +208,7 @@
    "title": "Léo Ferré chante Aragon",
    "year": 1961,
    "country": "fr",
-   "blurb": "Musica sui versi del poeta Aragon: la chanson incontra l'alta poesia.",
+   "blurb": "Music set to the poet Aragon's verse: chanson meets high poetry",
    "startHere": false,
    "id": "leo-ferre-leo-ferre-chante-aragon",
    "artworkUrl": "https://i.discogs.com/EB2NoFfTflxABFHBFwpjbXx1_V0boY_H939L_pnNxE0/rs:fit/g:sm/q:90/h:367/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODQ5/ODgtMTMyMzExNDk4/OS5qcGVn.jpeg"
@@ -218,7 +218,7 @@
    "title": "Nino and Radiah",
    "year": 1974,
    "country": "fr",
-   "blurb": "Contiene 'Le Sud': soul e nostalgia in uno dei suoi dischi migliori.",
+   "blurb": "Featuring 'Le Sud': soul and nostalgia on one of his best records",
    "startHere": false,
    "id": "nino-ferrer-nino-and-radiah",
    "artworkUrl": "https://i.discogs.com/Ut3OGHTGodJtHwJmBPJ-CVyHCS_FhGW2MoSoxrEOytE/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODY3/MTgtMTQ0OTg3ODE1/OC0zOTIyLmpwZWc.jpeg"
@@ -228,10 +228,11 @@
    "title": "Chansons possibles et impossibles",
    "year": 1956,
    "country": "fr",
-   "blurb": "Lo scrittore-trombettista e 'Le Déserteur': ironia e antimilitarismo.",
+   "blurb": "The writer-trumpeter and 'Le Déserteur': irony and antimilitarism",
    "startHere": false,
    "id": "boris-vian-chansons-possibles-et-impossibles",
    "artworkUrl": "https://i.discogs.com/S4rVLwv9lLeNHf-PLREppb_THtpQWAxCTO_awBf9dZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTQw/NzEtMTQ0MjU3MjYz/NC04MDU2LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Chanson's modern form crystallized around Paris's Left Bank cabarets and the Saint-Germain-des-Pres scene, where Edith Piaf's raw vocal drama and Charles Trenet's playful melodicism ('La Mer') set the template of song as intimate confession and poetic craft. The 1950s and 60s produced the genre's defining auteurs: Georges Brassens set anarchist, mischievous poetry to simple guitar and double bass; Jacques Brel brought theatrical, often ferocious performance energy to songs about love, mortality, and bourgeois hypocrisy; and Barbara and Leo Ferre pushed the form toward starker emotional and political intensity, the latter setting poetry by Aragon to music.\n\nSerge Gainsbourg became chanson's great subversive, restlessly moving through jazz, orchestral pop, funk, and reggae (recording 'Aux armes et caetera' in Jamaica) while retaining the genre's obsession with wordplay and provocation. Charles Aznavour carried chanson's melodic sophistication to global stardom, while figures like Juliette Greco, Georges Moustaki, and Boris Vian embodied its bohemian, socially engaged spirit. The tradition's legacy persists in every French singer-songwriter who treats the song lyric as literature, and in the enduring international fascination with Gainsbourg's genre-crossing catalog."
 }

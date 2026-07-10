@@ -7,14 +7,14 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "New Romantic & Sophisti-pop: 21 album essenziali.",
+ "intro": "New Romantic grew out of London club culture around 1980, trading punk's aggression for synthesizers, theatrical androgyny and continental European glamour inspired by Roxy Music and Bowie. Sophisti-pop emerged slightly later as its more musically ambitious cousin, favoring jazz chords, understated production and adult songwriting over club posturing. Together they defined a strand of early-1980s British pop obsessed with elegance, restraint and sounding effortlessly sophisticated.",
  "albums": [
   {
    "artist": "Roxy Music",
    "title": "Avalon",
    "year": 1982,
    "country": "gb",
-   "blurb": "La superficie perfetta: lusso, riverberi e addio in bellezza di Ferry.",
+   "blurb": "The perfect surface: luxury, reverb and Ferry's beautiful farewell",
    "startHere": true,
    "id": "roxy-music-avalon",
    "artworkUrl": "https://i.discogs.com/iB55zrbI58NUtP9lPEytlFBCVHvmK82jpsLN2309ycM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTU5/OTUtMTM2OTc4Mjcy/NC0zMTYzLmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "Hats",
    "year": 1989,
    "country": "gb",
-   "blurb": "Sintetizzatori come pioggia notturna: il disco più struggente del genere.",
+   "blurb": "Synthesizers like night rain: the genre's most poignant record",
    "id": "the-blue-nile-hats",
    "artworkUrl": "https://i.discogs.com/gdfG2_pPt-ayrekMNxo2ZDvMLLkPXx4zp0tTUm0KyLI/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY0/MTgwLTE1NzUwNTk4/NzEtMjAyOC5qcGVn.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Steve McQueen",
    "year": 1985,
    "country": "gb",
-   "blurb": "Paddy McAloon e Thomas Dolby: songwriting sofisticato senza rivali.",
+   "blurb": "Paddy McAloon and Thomas Dolby: sophisticated songwriting with no rivals",
    "id": "prefab-sprout-steve-mcqueen",
    "artworkUrl": "https://i.discogs.com/daiMuQUwME4z9MMajo6glH2m0eEKVqgKw1U0_8Vh3hM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTgx/Ny0xMzg0NjI1Njgy/LTkwMjIuanBlZw.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "The Lexicon of Love",
    "year": 1982,
    "country": "gb",
-   "blurb": "Trevor Horn orchestra il pop teatrale: archi, ironia e cuori infranti.",
+   "blurb": "Trevor Horn orchestrates theatrical pop: strings, irony and broken hearts",
    "id": "abc-the-lexicon-of-love",
    "artworkUrl": "https://i.discogs.com/r_g_rG2FSjPgxCPvEwQyHcu60r-GUxnhq8oTtpb4dBQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDc5/NS0xMjcwNDgxOTI5/LmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Quiet Life",
    "year": 1979,
    "country": "gb",
-   "blurb": "Dal glam all'estetismo sintetico: il modello di ogni new romantic.",
+   "blurb": "From glam to synthetic aestheticism: the model for every New Romantic",
    "startHere": false,
    "id": "japan-quiet-life",
    "artworkUrl": "https://i.discogs.com/MXv3UTsynCVYYfHQSqi2lYX5IX8L4vtnbbWBmrw1b3M/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjY0/OC0xNDA5MzM0NjMz/LTY5NzYuanBlZw.jpeg"
@@ -61,7 +61,7 @@
    "title": "Vienna",
    "year": 1980,
    "country": "gb",
-   "blurb": "Sintetizzatori mitteleuropei e pathos: l'inno del new romantic.",
+   "blurb": "Mitteleuropean synthesizers and pathos: the New Romantic anthem",
    "startHere": false,
    "id": "ultravox-vienna",
    "artworkUrl": "https://i.discogs.com/Fiq18zjfqhEDKknf94UCCvblFsXEVl0fKv-HER5MEE8/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTM3/LTE1NjAzNjY1MjUt/NzYxNC5qcGVn.jpeg"
@@ -71,7 +71,7 @@
    "title": "A Walk Across the Rooftops",
    "year": 1984,
    "country": "gb",
-   "blurb": "Debutto scarno e maestoso: Glasgow come stato d'animo.",
+   "blurb": "A spare, majestic debut: Glasgow as a state of mind",
    "startHere": false,
    "id": "the-blue-nile-a-walk-across-the-rooftops",
    "artworkUrl": "https://i.discogs.com/pZ304FURrXTCVljNR1oK3mmkD0oBaCcLO7qlE_WVv-8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2ODcz/LTEzNTU3ODY3OTgt/ODY5OC5qcGVn.jpeg"
@@ -81,7 +81,7 @@
    "title": "Cupid & Psyche 85",
    "year": 1985,
    "country": "gb",
-   "blurb": "Decostruzione e zucchero: il pop più teorico mai entrato in classifica.",
+   "blurb": "Deconstruction and sugar: the most theoretical pop ever to chart",
    "startHere": false,
    "id": "scritti-politti-cupid-psyche-85",
    "artworkUrl": "https://i.discogs.com/106m6IE8S0N2OqAhnVn18GbQe_rfL5fslK-XAneP-lE/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTk3/Ni0xNDc1OTMyMjE4/LTcwMjIuanBlZw.jpeg"
@@ -91,7 +91,7 @@
    "title": "Jordan: The Comeback",
    "year": 1990,
    "country": "gb",
-   "blurb": "Elvis, Dio e 19 canzoni: l'opera massima di McAloon.",
+   "blurb": "Elvis, God and 19 songs: McAloon's magnum opus",
    "startHere": false,
    "id": "prefab-sprout-jordan-the-comeback",
    "artworkUrl": "https://i.discogs.com/s3AUa99wCjRPgh4Q27dbmv7x6BrdV5_tuTTfk6HzB4o/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzcx/Mi0xMTk0MDE0Njg5/LmpwZWc.jpeg"
@@ -101,7 +101,7 @@
    "title": "Gentlemen Take Polaroids",
    "year": 1980,
    "country": "gb",
-   "blurb": "Raffinatezza orientale e basso fretless: Sylvian verso l'arte.",
+   "blurb": "Eastern refinement and fretless bass: Sylvian heads toward art",
    "startHere": false,
    "id": "japan-gentlemen-take-polaroids",
    "artworkUrl": "https://i.discogs.com/o8al645J3Eqap0V5B_P7-oNH7GinTiOt2Jm64tjFCuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzE2/LTE0MDkzNDU5Mjkt/OTUyOS5qcGVn.jpeg"
@@ -111,7 +111,7 @@
    "title": "True",
    "year": 1983,
    "country": "gb",
-   "blurb": "Dal club Blitz alla ballad totale: il lato levigato del movimento.",
+   "blurb": "From the Blitz club to the total ballad: the movement's polished side",
    "startHere": false,
    "id": "spandau-ballet-true",
    "artworkUrl": "https://i.discogs.com/eN93H81vdlIE_PGEN9xvIyT2hD46MNWp25oTtePTOfA/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NDI3/OS0xMzk1MTY5MzM4/LTkzNzguanBlZw.jpeg"
@@ -121,7 +121,7 @@
    "title": "Visage",
    "year": 1980,
    "country": "gb",
-   "blurb": "Steve Strange e il Blitz: Fade to Grey inventa l'estetica del movimento.",
+   "blurb": "Steve Strange and the Blitz: Fade to Grey invents the movement's aesthetic",
    "startHere": false,
    "id": "visage-visage",
    "artworkUrl": "https://i.discogs.com/3YApAEqsmBsImidI4E5Sm50G6FSHhZ-AQJqdRe5OC_s/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjMw/Ni0xNjI3NjQwODY4/LTg5OTAuanBlZw.jpeg"
@@ -131,7 +131,7 @@
    "title": "Colour by Numbers",
    "year": 1983,
    "country": "gb",
-   "blurb": "Boy George al picco: blue-eyed soul travestito da pop scandaloso.",
+   "blurb": "Boy George at his peak: blue-eyed soul disguised as scandalous pop",
    "startHere": false,
    "id": "culture-club-colour-by-numbers",
    "artworkUrl": "https://i.discogs.com/sEbvYYyYawxj3Pd1-rP7pq7A7Jolksd4_oyulmEjjrs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk4/NC0xMjc1NjI5NjQy/LmpwZWc.jpeg"
@@ -141,7 +141,7 @@
    "title": "Café Bleu",
    "year": 1984,
    "country": "gb",
-   "blurb": "Weller ripudia il punk per jazz e caffè: manifesto sophisti.",
+   "blurb": "Weller renounces punk for jazz and coffee: a sophisti manifesto",
    "startHere": false,
    "id": "the-style-council-cafe-bleu",
    "artworkUrl": "https://i.discogs.com/tPyERWXYunbFIdhPWEkoJZIChjim2T-F3T9obN1bRJ8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTA5/NzEtMTQ4MjI1ODI4/Mi03MjY3LmpwZWc.jpeg"
@@ -151,7 +151,7 @@
    "title": "Eden",
    "year": 1984,
    "country": "gb",
-   "blurb": "Bossa e understatement: la coppia Thorn-Watt al debutto.",
+   "blurb": "Bossa and understatement: the Thorn-Watt duo's debut",
    "startHere": false,
    "id": "everything-but-the-girl-eden",
    "artworkUrl": "https://i.discogs.com/3eviqpAda9ZeOMve0d1Z4QvAjLtPaxvIJDRsfCM-Oq8/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjA1/OS0xNDg2ODk4NDE2/LTIwMzYuanBlZw.jpeg"
@@ -161,7 +161,7 @@
    "title": "The Colour of Spring",
    "year": 1986,
    "country": "gb",
-   "blurb": "Il passaggio dal synth-pop all'arte: organico, ricco, cruciale.",
+   "blurb": "The move from synth-pop to art: organic, rich, crucial",
    "startHere": false,
    "id": "talk-talk-the-colour-of-spring",
    "artworkUrl": "https://i.discogs.com/wnxLkXDazszPorLhm8kTKVGRLtBFROekjkNRh4kIUfM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyODU0/OTctMTY3MTY1MzEw/Mi02MTk5LmpwZWc.jpeg"
@@ -171,7 +171,7 @@
    "title": "The Dream Academy",
    "year": 1985,
    "country": "gb",
-   "blurb": "Life in a Northern Town: orchestrazioni malinconiche da provincia inglese.",
+   "blurb": "Life in a Northern Town: melancholic orchestration from provincial England",
    "startHere": false,
    "id": "the-dream-academy-the-dream-academy",
    "artworkUrl": "https://i.discogs.com/DgMkNF9JgpWv3oiRFhOfs49Y6OSi-UV3JR_yMINqMN0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMjc3/Ny0xNDc5Mzk4ODQx/LTI3MDYuanBlZw.jpeg"
@@ -181,7 +181,7 @@
    "title": "Meet Danny Wilson",
    "year": 1987,
    "country": "gb",
-   "blurb": "Mary's Prayer e un mestiere da Steely Dan scozzesi.",
+   "blurb": "Mary's Prayer and a craft worthy of Scottish Steely Dan",
    "startHere": false,
    "id": "danny-wilson-meet-danny-wilson",
    "artworkUrl": "https://i.discogs.com/eabUhB0D0zroecgtCi2jb4CR0DjgA1jUT_MLyPWdcPQ/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTM1/NDgtMTYwNTk4MzA0/NS0xMzEyLmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "It's Better to Travel",
    "year": 1987,
    "country": "gb",
-   "blurb": "Breakout: il sophisti-pop nella sua versione più solare.",
+   "blurb": "Breakout: sophisti-pop in its sunniest version",
    "startHere": false,
    "id": "swing-out-sister-it-s-better-to-travel",
    "artworkUrl": "https://i.discogs.com/qfs9oXEvVFZYucklX-MUy2KwZOpbQqdVtFBqw6F98co/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Mjkx/Ny0xMTYxMzc2OTc5/LmpwZWc.jpeg"
@@ -201,7 +201,7 @@
    "title": "Wonderful Life",
    "year": 1987,
    "country": "gb",
-   "blurb": "Ironia amara sotto la superficie elegante: one hit ma che hit.",
+   "blurb": "Bitter irony beneath an elegant surface: one hit, but what a hit",
    "startHere": false,
    "id": "black-wonderful-life",
    "artworkUrl": "https://i.discogs.com/zZmlZmI2mGeX_8L3vVwXyAHJcFA4cz4yFXn4JV0ipmo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDk3/NS0xNjAwODkzNTM5/LTE1MjguanBlZw.jpeg"
@@ -211,10 +211,11 @@
    "title": "Kaputt",
    "year": 2011,
    "country": "ca",
-   "blurb": "Il sophisti-pop riletto trent'anni dopo: sax, nebbia e disincanto.",
+   "blurb": "Sophisti-pop revisited thirty years later: sax, fog and disenchantment",
    "startHere": false,
    "id": "destroyer-kaputt",
    "artworkUrl": "https://i.discogs.com/4j3nzdx9W427TdmD_Vt4lmvZqMtApuYOZc6b5hcdrNQ/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzM2/NzEtMTQ5MDA3MDM4/MS00NzU4LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "The Blitz club in London gave New Romanticism its name and its aesthetic, with Steve Strange's Visage and Ultravox's synthesizer-driven Vienna establishing a continental, emotionally grand template that Japan, evolving from glam rock into synthetic art-pop on Quiet Life and Gentlemen Take Polaroids, refined into something more austere and Eastern-inflected. Spandau Ballet and Culture Club carried that club scene's fashion and drama into mainstream pop chart success through the early 1980s, while Roxy Music's Avalon offered an elder statesman's version of the same polished, reverberant sound as a farewell statement.\n\nSophisti-pop developed in parallel from the mid-1980s, prizing jazz-inflected songwriting and understated arrangement over synthesizer spectacle: ABC and producer Trevor Horn brought theatrical orchestration to pop, Prefab Sprout and The Blue Nile built meticulous, emotionally rich records around unhurried craft, and Scritti Politti fused post-structuralist theory with sugar-sweet production. Style Council, Everything but the Girl and Talk Talk carried that same restrained sophistication into the later 1980s, a lineage Destroyer's Kaputt revived decades later, proving the sound's saxophone-laced elegance could still feel vital long after its original moment."
 }

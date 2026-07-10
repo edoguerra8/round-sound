@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Bossa Nova: 20 album essenziali.",
+ "intro": "Bossa nova softened samba's percussion into a whispered vocal delivery and a syncopated, harmonically rich guitar pattern, creating one of the 20th century's most influential popular music styles. It emerged among middle-class musicians and poets in late-1950s Rio de Janeiro, and within a few years had reshaped both Brazilian song and American jazz.",
+ "history": "Bossa nova took form around 1958 in Rio de Janeiro's Zona Sul apartments, where João Gilberto refined a hushed, off-the-beat guitar strum, the batida, and an intimate near-whispered vocal style on Chega de Saudade, working from songs written by Antônio Carlos Jobim and poet Vinicius de Moraes. The trio's partnership defined the genre's sound and repertoire almost single-handedly, while singers like Sylvia Telles and Nara Leão carried its restrained delicacy into their own interpretations, and guitarists Baden Powell, Luiz Bonfá, and Roberto Menescal built out its instrumental and compositional vocabulary through the early 1960s.\n\nThe genre crossed into global jazz culture with 1963's Getz/Gilberto, featuring Astrud Gilberto's accidental vocal on 'The Girl from Ipanema,' turning bossa nova into an international sensation and reshaping American jazz's harmonic palette in the process. Sérgio Mendes brought a poppier, horn-driven bossa to American charts later in the decade, while João Donato and Marcos Valle pushed the sound toward funk and the sunnier, more electric strand that fed directly into 1970s MPB. Bossa nova's harmonic sophistication and understated vocal style remain foundational to Brazilian popular music and continue to echo through jazz, lounge, and pop worldwide.",
  "albums": [
   {
    "artist": "João Gilberto",
    "title": "Chega de Saudade",
    "year": 1959,
    "country": "br",
-   "blurb": "L'atto di nascita della bossa nova: la batida di chitarra che cambiò la musica brasiliana.",
+   "blurb": "The birth certificate of bossa nova: the guitar batida that changed Brazilian music",
    "startHere": true,
    "id": "joao-gilberto-chega-de-saudade",
    "artworkUrl": "https://i.discogs.com/y1aGG0hM7bXaM799zk4J1gJ6hGQLBssw38t4jDHcpl8/rs:fit/g:sm/q:90/h:450/w:447/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTc1/NzQtMTQ5MzIzMjc1/NS01MDQ1LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "O Amor, o Sorriso e a Flor",
    "year": 1960,
    "country": "br",
-   "blurb": "Secondo disco che perfeziona il sussurro e la sintassi ritmica del genere.",
+   "blurb": "A second album perfecting the whisper and the genre's rhythmic syntax",
    "id": "joao-gilberto-o-amor-o-sorriso-e-a-flor",
    "artworkUrl": "https://i.discogs.com/AN4Bv-LoK7R-hLSbtLYWgA1REDsGbmdaf9183H-4WJI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNTgx/NTItMTQzOTczMDEx/OC01NzMzLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Wave",
    "year": 1967,
    "country": "br",
-   "blurb": "Bossa e jazz-orchestra si fondono in un disco strumentale di rara bellezza.",
+   "blurb": "Bossa and jazz orchestra merge on an instrumental album of rare beauty",
    "id": "antonio-carlos-jobim-wave",
    "artworkUrl": "https://i.discogs.com/n5PjY2sAcbDyHD5OUc2cF3a3prpT00mxAP-0-op_ioQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDQy/NDAtMTMyNzEzNTI3/Mi5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Elis & Tom",
    "year": 1974,
    "country": "br",
-   "blurb": "L'incontro perfetto tra la più grande voce e il più grande compositore brasiliano.",
+   "blurb": "The perfect meeting of Brazil's greatest voice and greatest composer",
    "id": "elis-regina-antonio-carlos-jobim-elis-tom",
    "artworkUrl": "https://i.discogs.com/AoZIzd7RFaFvaqv7ECRd1ZYs2je9oYefh4N-o4bCWD0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NjM1/NDktMTQyNDEyNjQx/My0yNzg3LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "João Gilberto",
    "year": 1973,
    "country": "br",
-   "blurb": "Il 'disco bianco': voce e chitarra scarnificate, purezza assoluta del genere.",
+   "blurb": "The 'white album': voice and guitar stripped bare, the genre's absolute purity",
    "startHere": false,
    "id": "joao-gilberto-joao-gilberto",
    "artworkUrl": "https://i.discogs.com/VwBcJWa2s_NYhldSobm2cE68ZM0GXqsod0dX0R8PY2U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDQ2/ODctMTQ2NTA2Mjkw/MC02MjI3LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Os Afro-Sambas",
    "year": 1966,
    "country": "br",
-   "blurb": "Con Vinicius, fonde bossa e candomblé in un capolavoro spirituale e ritmico.",
+   "blurb": "With Vinicius, fuses bossa and candomblé into a spiritual, rhythmic masterpiece",
    "startHere": false,
    "id": "baden-powell-os-afro-sambas",
    "artworkUrl": "https://i.discogs.com/GL0wjK3mIdp-Wq8n2J54MlEHzSH6MXV9O3IvKVhh6A0/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDYx/NDgtMTM4MDIyNDk2/Mi0zNDMyLmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "The Composer of Desafinado, Plays",
    "year": 1963,
    "country": "br",
-   "blurb": "Il maestro dirige i propri classici in arrangiamenti orchestrali cristallini.",
+   "blurb": "The maestro conducts his own classics in crystalline orchestral arrangements",
    "startHere": false,
    "id": "antonio-carlos-jobim-the-composer-of-desafinado-plays",
    "artworkUrl": "https://i.discogs.com/_RuCJLeacubjCI-uaDSBVY0cDOpFExJmucYmV9mhYjY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjQ5/NDEtMTcwOTUyNjIy/MS00MjMzLmpwZWc.jpeg"
@@ -81,7 +82,7 @@
    "title": "Amor de Gente Moça",
    "year": 1959,
    "country": "br",
-   "blurb": "Prima interprete femminile di Jobim, voce eterea che definì la delicatezza bossa.",
+   "blurb": "Jobim's first female interpreter, an ethereal voice that defined bossa's delicacy",
    "startHere": false,
    "id": "sylvia-telles-amor-de-gente-moca",
    "artworkUrl": "https://i.discogs.com/rrFwFZU228XBaMOFauzzicOhM4xVbdTc9-GKg6vxUqE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjIy/NzAtMTM2Mzc5ODI5/My04NDcyLnBuZw.jpeg"
@@ -91,7 +92,7 @@
    "title": "Nara",
    "year": 1964,
    "country": "br",
-   "blurb": "La 'musa della bossa nova' vira verso l'impegno sociale senza perdere grazia.",
+   "blurb": "The 'muse of bossa nova' turns toward social commitment without losing her grace",
    "startHere": false,
    "id": "nara-leao-nara",
    "artworkUrl": "https://i.discogs.com/X1slDUx2-ltBqv2peyT7KxMfH6zdkLN8tP4MKZMXmPM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDUx/ODctMTYwOTYwMjg3/MS04NjkwLmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Herb Alpert Presents Sergio Mendes & Brasil '66",
    "year": 1966,
    "country": "br",
-   "blurb": "'Mas Que Nada': la bossa pop che sfondò nelle classifiche americane.",
+   "blurb": "'Mas Que Nada': the pop bossa that broke through on American charts",
    "startHere": false,
    "id": "sergio-mendes-herb-alpert-presents-sergio-mendes-brasil-66",
    "artworkUrl": "https://i.discogs.com/c85w1lKVJ5-qnbTtsFPUxU6664tZsgYoz2wH3gTZAaY/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTg0/OTctMTQ5OTM1NzQw/NC0xMTM4LmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "The Astrud Gilberto Album",
    "year": 1965,
    "country": "br",
-   "blurb": "La voce ingenua di Ipanema debutta da solista con arrangiamenti di Jobim.",
+   "blurb": "Ipanema's ingenue voice makes her solo debut with Jobim's arrangements",
    "startHere": false,
    "id": "astrud-gilberto-the-astrud-gilberto-album",
    "artworkUrl": "https://i.discogs.com/0qoIfnxgKvQCInwuGLZssqMIeHWLxjF-z7VScCD1PaI/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzY1/NzAtMTYwMzM1MDE5/OS04MzI5LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Stone Flower",
    "year": 1970,
    "country": "br",
-   "blurb": "Arrangiato da Deodato, un Jobim più elettrico e sensuale, gemma del suo catalogo.",
+   "blurb": "Arranged by Deodato, a more electric, sensual Jobim, a gem of his catalogue",
    "startHere": false,
    "id": "antonio-carlos-jobim-stone-flower",
    "artworkUrl": "https://i.discogs.com/QrK9Jo5581uHn0g5-Lbwj5zL83cdmQiaAe-XFNxmvy0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjIy/MS0xMzI3MTM0ODE5/LmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Vinicius",
    "year": 1993,
    "country": "br",
-   "blurb": "Raccolta del poeta-paroliere che con Jobim scrisse i testi fondanti della bossa.",
+   "blurb": "A collection from the poet-lyricist who wrote bossa's founding words with Jobim",
    "startHere": false,
    "id": "vinicius-de-moraes-vinicius",
    "artworkUrl": "https://i.discogs.com/A2b3-e50aWMHU4Bv0jm9rHtZr1bIxEy9ynGltkDcx0Y/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTc0/NjM4LTE2OTMyMTQz/OTYtMTE5Mi5qcGVn.jpeg"
@@ -141,7 +142,7 @@
    "title": "Solo in Rio 1959",
    "year": 1959,
    "country": "br",
-   "blurb": "Il chitarrista di 'Manhã de Carnaval' in registrazioni solitarie di virtuosismo.",
+   "blurb": "The guitarist behind 'Manhã de Carnaval' in solo recordings of pure virtuosity",
    "startHere": false,
    "id": "luiz-bonfa-solo-in-rio-1959",
    "artworkUrl": "https://i.discogs.com/ZHBOBkBCD5IeL8-fbd15KqdHVWl-YYhvx-zoqkG3LQU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzE5/NjUtMTM1NzkzODI4/Ni0yODUyLmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "A Bad Donato",
    "year": 1970,
    "country": "br",
-   "blurb": "Il pianista visionario spinge la bossa verso funk e sperimentazione.",
+   "blurb": "The visionary pianist pushes bossa toward funk and experimentation",
    "startHere": false,
    "id": "joao-donato-a-bad-donato",
    "artworkUrl": "https://i.discogs.com/OII7Ccpn08rUobpppK1sVu-fmGIqRCnYxGxdzRM9FuY/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjYy/ODM3LTE1MTI5NjQz/ODUtNDg1Mi5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "Bossa Nova",
    "year": 1963,
    "country": "br",
-   "blurb": "Uno dei fondatori del movimento, chitarra e mare nella purezza delle origini.",
+   "blurb": "One of the movement's founders, guitar and sea in original, pure form",
    "startHere": false,
    "id": "roberto-menescal-bossa-nova",
    "artworkUrl": "https://i.discogs.com/vFm2Y8ZpFmcuOcFu3O5iTsZRu8mBm0yX3z-59WJi6oI/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Njc3/ODctMTM1MTM1MTU2/OC0xODY1LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Depois do Carnaval",
    "year": 1963,
    "country": "br",
-   "blurb": "Compositore della prima ora, ponte tra bossa e canzone di protesta.",
+   "blurb": "An early-hour composer, a bridge between bossa and protest song",
    "startHere": false,
    "id": "carlos-lyra-depois-do-carnaval",
    "artworkUrl": "https://i.discogs.com/QSQw-zkNLV01RMIfwC2CHWjwPhDH6CMYl1LGUsxmfDA/rs:fit/g:sm/q:90/h:641/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDk0/MjQ0LTE1MjI1OTIy/NjMtNjc0Mi5qcGVn.jpeg"
@@ -181,7 +182,7 @@
    "title": "Samba '68",
    "year": 1968,
    "country": "br",
-   "blurb": "Bossa soleggiata e groove leggero, l'anello verso la MPB pop degli anni '70.",
+   "blurb": "Sunny bossa and light groove, the link toward 1970s pop MPB",
    "startHere": false,
    "id": "marcos-valle-samba-68",
    "artworkUrl": "https://i.discogs.com/K_Wim6UEpOdpVui9vTRJeB-Gn0OwHu7jL5ndo6RIlyY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTUx/Ni0xMzc3MjA3MDgy/LTU2NTQuanBlZw.jpeg"
@@ -191,7 +192,7 @@
    "title": "A Bossa dos Cariocas",
    "year": 1963,
    "country": "br",
-   "blurb": "Armonie vocali sofisticate che tradussero la bossa in linguaggio corale.",
+   "blurb": "Sophisticated vocal harmonies that translated bossa into choral language",
    "startHere": false,
    "id": "os-cariocas-a-bossa-dos-cariocas",
    "artworkUrl": "https://i.discogs.com/KeC2ogusWqg5hnUFJv_W2ryTP0sOqZQSbFji938ykQ4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mzk2/MjUtMTY0MzkyODkz/Ni0zMzYwLmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "Getz/Gilberto '76",
    "year": 2016,
    "country": "br",
-   "blurb": "Live inedito che documenta la magia dal vivo del duo simbolo del genere.",
+   "blurb": "An unreleased live set documenting the genre's symbolic duo in concert",
    "startHere": false,
    "id": "antonio-carlos-jobim-getz-gilberto-76"
   }

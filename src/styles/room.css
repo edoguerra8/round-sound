@@ -56,6 +56,31 @@
   font-size: var(--text-sm);
 }
 
+.room__read-more {
+  margin-top: var(--space-1);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--room-accent, var(--accent));
+}
+
+.room__read-more:hover {
+  text-decoration: underline;
+}
+
+.room__history {
+  margin-top: var(--space-2);
+  max-width: 68ch;
+  font-size: var(--text-sm);
+  border-left: 2px solid var(--room-accent, var(--accent));
+  padding-left: var(--space-3);
+}
+
+.room__history p + p {
+  margin-top: var(--space-2);
+}
+
 /* ——— filters ——— */
 .room-filters {
   display: flex;

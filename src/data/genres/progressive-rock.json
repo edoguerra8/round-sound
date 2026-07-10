@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Progressive Rock: 23 album essenziali.",
+ "intro": "Progressive Rock expanded rock's forms with classical structure, jazz improvisation and elaborate concept albums, born in Britain around 1969 with King Crimson's In the Court of the Crimson King and quickly spreading to Italy, France and beyond. Yes, Genesis and Pink Floyd pursued suite-length compositions and virtuosic musicianship, while national scenes from Italy's PFM to France's zeuhl movement gave the genre distinct regional voices.",
+ "history": "Progressive rock crystallized in 1969 as bands sought to escape pop's three-minute format, drawing on classical composition, jazz improvisation and psychedelia's studio experimentation. King Crimson's In the Court of the Crimson King set the template with its mellotron-driven grandeur, while Yes and Genesis developed multi-part suites built around virtuosic interplay and elaborate live theatrics; Pink Floyd took a more atmospheric, conceptual route culminating in The Dark Side of the Moon. Jethro Tull, Van der Graaf Generator and Emerson, Lake & Palmer each carved distinct sub-styles, from folk-inflected wit to keyboard-driven maximalism.\n\nThe genre quickly became genuinely international: Italy produced its own vigorous scene with Premiata Forneria Marconi, Banco del Mutuo Soccorso and Le Orme blending Mediterranean melody with British technical ambition, while France's Magma invented zeuhl, an entirely invented language and martial, operatic intensity unlike anything else in rock. By the late 1970s punk's backlash and prog's own excesses led to commercial decline, but King Crimson's more angular mid-70s work (Red, Larks' Tongues in Aspic) and Rush's leaner 1980s records showed the genre's ideas could be distilled rather than abandoned, a legacy carried forward directly into progressive metal.",
  "albums": [
   {
    "artist": "King Crimson",
    "title": "In the Court of the Crimson King",
    "year": 1969,
    "country": "gb",
-   "blurb": "Mellotron e apocalisse: l'atto di nascita ufficiale del prog",
+   "blurb": "Mellotron and apocalypse: prog's official birth certificate",
    "startHere": true,
    "id": "king-crimson-in-the-court-of-the-crimson-king",
    "artworkUrl": "https://i.discogs.com/QfxeBejAVmPV0FnND_gRRFw5Wao_4JBZ-tS5y2ZK06E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTY4/MTktMTc1ODQ2NDgz/My03OTIyLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "The Dark Side of the Moon",
    "year": 1973,
    "country": "gb",
-   "blurb": "Il concept sulla condizione umana: perfezione sonora senza pari",
+   "blurb": "The concept album on the human condition: unmatched sonic perfection",
    "id": "pink-floyd-the-dark-side-of-the-moon",
    "artworkUrl": "https://i.discogs.com/1fwskTLM6cfxbdNmBDJ8expl6wab0tEgxvuloLIqKh8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyODc4/MDktMTQ3OTc1MzIz/Ni05NjE3LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Close to the Edge",
    "year": 1972,
    "country": "gb",
-   "blurb": "La forma-suite portata alla perfezione: il vertice tecnico del prog",
+   "blurb": "The suite form perfected: prog's technical summit",
    "id": "yes-close-to-the-edge",
    "artworkUrl": "https://i.discogs.com/4dBYKyzUQ6aA0VfPHNK06SfjhcAv6RqEYez-WAPGkOg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTAw/NS0xMzY2NjYzNDk4/LTQyMDkuanBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Selling England by the Pound",
    "year": 1973,
    "country": "gb",
-   "blurb": "Il prog inglese più lirico: Gabriel e Hackett in stato di grazia",
+   "blurb": "The most lyrical English prog: Gabriel and Hackett in a state of grace",
    "id": "genesis-selling-england-by-the-pound",
    "artworkUrl": "https://i.discogs.com/aszUquRcOlnwzhH81Lgu7RrVOTVDmo-luEucY2DpY1c/rs:fit/g:sm/q:90/h:628/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDIy/MzAtMTQ3NzY3MTg0/MS02MTk0LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Per un amico",
    "year": 1972,
    "country": "it",
-   "blurb": "Il prog italiano al vertice: lirismo mediterraneo e tecnica inglese",
+   "blurb": "Italian prog at its peak: Mediterranean lyricism and English technique",
    "id": "premiata-forneria-marconi-per-un-amico",
    "artworkUrl": "https://i.discogs.com/xQaAAsoPd8YBKP8DadpXmnDpz07E3BZwv42-vT9FNlU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTAx/OTUtMTUzMzEzMDUz/OS0zMzk0LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Red",
    "year": 1974,
    "country": "gb",
-   "blurb": "Densità metallica e improvvisazione: il Crimson più influente oggi",
+   "blurb": "Metallic density and improvisation: the most influential Crimson today",
    "startHere": false,
    "id": "king-crimson-red",
    "artworkUrl": "https://i.discogs.com/KfyPV_vUXtl3T8Q5cwigrUKAGZ7iOFELGQYoI0cSdjI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDM0/MDktMTM3Mjg2NzQ5/Ni02NTQwLmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "Wish You Were Here",
    "year": 1975,
    "country": "gb",
-   "blurb": "L'elegia per Barrett: il Floyd più caldo e compiuto",
+   "blurb": "An elegy for Barrett: the warmest, most complete Floyd",
    "startHere": false,
    "id": "pink-floyd-wish-you-were-here",
    "artworkUrl": "https://i.discogs.com/Bzlyu1WYmraz1JnzzjVIbOry90RtVu-S2FoTGl41cmE/rs:fit/g:sm/q:90/h:584/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MzU5/Ny0xNTU1NzAyNzY1/LTQ5NTAuanBlZw.jpeg"
@@ -80,7 +81,7 @@
    "title": "Fragile",
    "year": 1971,
    "country": "gb",
-   "blurb": "Roundabout e i cammei solisti: l'equilibrio migliore degli Yes",
+   "blurb": "Roundabout and solo cameos: Yes's best balance",
    "startHere": false,
    "id": "yes-fragile",
    "artworkUrl": "https://i.discogs.com/tiWlHeQgDh4OJOnjpyTQFT6ho7CqtgjSPvCsHhXfB08/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Mjk4/Mi0xNTczNTg3ODg3/LTE5MzAuanBlZw.jpeg"
@@ -90,7 +91,7 @@
    "title": "Aqualung",
    "year": 1971,
    "country": "gb",
-   "blurb": "Flauto, riff e sarcasmo religioso: il Tull che tutti conoscono",
+   "blurb": "Flute, riffs and religious sarcasm: the Tull everyone knows",
    "startHere": false,
    "id": "jethro-tull-aqualung",
    "artworkUrl": "https://i.discogs.com/As3b3NfJRIMQ-1jVn95Q3K7A08qfLAQyWnu06HkbY5Q/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwODMx/OC0xNTg2NjI0OTU1/LTU0NzcuanBlZw.jpeg"
@@ -100,7 +101,7 @@
    "title": "Pawn Hearts",
    "year": 1971,
    "country": "gb",
-   "blurb": "Hammill e l'angoscia esistenziale: il prog più estremo e amato in Italia",
+   "blurb": "Hammill and existential anguish: the most extreme prog, beloved in Italy",
    "startHere": false,
    "id": "van-der-graaf-generator-pawn-hearts",
    "artworkUrl": "https://i.discogs.com/OTyyoq9wnXjlASX6AxcIfYQF7N2PzxUO8CF2Lc5en88/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDIx/MS0xNzU1MDExMDM3/LTgzODIuanBlZw.jpeg"
@@ -110,7 +111,7 @@
    "title": "Moving Pictures",
    "year": 1981,
    "country": "ca",
-   "blurb": "Il prog si fa asciutto e radiofonico: Tom Sawyer e YYZ",
+   "blurb": "Prog turns lean and radio-ready: Tom Sawyer and YYZ",
    "startHere": false,
    "id": "rush-moving-pictures",
    "artworkUrl": "https://i.discogs.com/2vKFMe-mV1khfJW9vKEovPgvTVBN-9URU4ffaY6CKm4/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTU4/OS0xMzk2ODA3OTY3/LTUwMDEuanBlZw.jpeg"
@@ -120,7 +121,7 @@
    "title": "Darwin!",
    "year": 1972,
    "country": "it",
-   "blurb": "Concept sull'evoluzione: le due tastiere e la voce di Di Giacomo",
+   "blurb": "A concept album on evolution: two keyboards and Di Giacomo's voice",
    "startHere": false,
    "id": "banco-del-mutuo-soccorso-darwin",
    "artworkUrl": "https://i.discogs.com/44idWPa8eRFXsnbT35Gsyj_YQKSpCFgNLWCJ3wpo11o/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODc2/MzctMTUyODU2MDEy/My02NTgyLmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Larks' Tongues in Aspic",
    "year": 1973,
    "country": "gb",
-   "blurb": "Percussioni, violino e violenza dinamica: il trio-quintetto radicale",
+   "blurb": "Percussion, violin and dynamic violence: the radical trio-quintet",
    "startHere": false,
    "id": "king-crimson-larks-tongues-in-aspic",
    "artworkUrl": "https://i.discogs.com/_Sj4fOpEAut3XFNn_II8Na6RBztTxGXRoAhPeQ5zzm0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1OTY4/NDQtMTYwMzcxNzg0/OS0zNzM1LmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Animals",
    "year": 1977,
    "country": "gb",
-   "blurb": "Orwell in tre suite: il Floyd più cupo e chitarristico",
+   "blurb": "Orwell in three suites: the darkest, most guitar-driven Floyd",
    "startHere": false,
    "id": "pink-floyd-animals",
    "artworkUrl": "https://i.discogs.com/_hYJ-UiHBq0KtuIlz26o-4Ar82o9589HIFIE5XOXuVU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTMy/Mi0xNjkxNTYzMjc4/LTYwODAuanBlZw.jpeg"
@@ -150,7 +151,7 @@
    "title": "Foxtrot",
    "year": 1972,
    "country": "gb",
-   "blurb": "Supper's Ready: ventitré minuti di teatro musicale visionario",
+   "blurb": "Supper's Ready: twenty-three minutes of visionary musical theater",
    "startHere": false,
    "id": "genesis-foxtrot",
    "artworkUrl": "https://i.discogs.com/XL7bHz8BuHqpXibLi2kCbG4TMhk7RJRfeWuXsOVUna0/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNTA1/Ny0xNzY1MDMwNzc5/LTUxNTMuanBlZw.jpeg"
@@ -160,7 +161,7 @@
    "title": "Thick as a Brick",
    "year": 1972,
    "country": "gb",
-   "blurb": "Un'unica canzone-parodia che supera i parodiati: geniale",
+   "blurb": "A single parody-song that outdoes the parodied: brilliant",
    "startHere": false,
    "id": "jethro-tull-thick-as-a-brick",
    "artworkUrl": "https://i.discogs.com/Wua_ZDiq392ExPMWrKeQG6tzuqyNDZ8fA3a8hPJZJBI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NjE3/Ny0xNDAyMjM2ODgx/LTc1MzIuanBlZw.jpeg"
@@ -170,7 +171,7 @@
    "title": "In the Land of Grey and Pink",
    "year": 1971,
    "country": "gb",
-   "blurb": "Il lato gentile di Canterbury: humour, organo e melodia",
+   "blurb": "Canterbury's gentle side: humor, organ and melody",
    "startHere": false,
    "id": "caravan-in-the-land-of-grey-and-pink",
    "artworkUrl": "https://i.discogs.com/B1RMkcz76ZNYp45QlFsaSREo0ciWj20D9lbxsruzWT8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzYy/MjItMTQ1ODI0NjY1/OS0xOTkxLmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Tubular Bells",
    "year": 1973,
    "country": "gb",
-   "blurb": "Un diciannovenne suona tutto da solo: il prog strumentale pop",
+   "blurb": "A nineteen-year-old plays everything himself: instrumental prog pop",
    "startHere": false,
    "id": "mike-oldfield-tubular-bells",
    "artworkUrl": "https://i.discogs.com/Gc_QJU9FhF2d1MmPRGra5ySIbk6_o_nxVTWwuw54kGU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDA5/MzktMTM3NDEzOTU4/MC01MzM1LmpwZWc.jpeg"
@@ -190,7 +191,7 @@
    "title": "Brain Salad Surgery",
    "year": 1973,
    "country": "gb",
-   "blurb": "Virtuosismo massimalista: l'eccesso prog nella sua forma più pura",
+   "blurb": "Maximalist virtuosity: prog excess in its purest form",
    "startHere": false,
    "id": "emerson-lake-palmer-brain-salad-surgery",
    "artworkUrl": "https://i.discogs.com/g_jOcAguJPJWNQiFVNCfuuKRJsqH7mzfOwXmPo0WBjw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjIy/Nzg4LTE1MTk3NTQw/MjgtNTM3MC5qcGVn.jpeg"
@@ -200,7 +201,7 @@
    "title": "Mekanïk Destruktïw Kommandöh",
    "year": 1973,
    "country": "fr",
-   "blurb": "Zeuhl: lingua inventata e ritualità marziale, unici al mondo",
+   "blurb": "Zeuhl: an invented language and martial ritual, utterly unique",
    "startHere": false,
    "id": "magma-mekanik-destruktiw-kommandoh",
    "artworkUrl": "https://i.discogs.com/c6zUiRdyMsP2b46U29IqYstndjIek5cm4z92j12cbQo/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NzQw/My0xNDI4NDQ2NTIx/LTcxMTkuanBlZw.jpeg"
@@ -210,7 +211,7 @@
    "title": "Felona e Sorona",
    "year": 1973,
    "country": "it",
-   "blurb": "Favola cosmica in trio: il prog veneto essenziale e malinconico",
+   "blurb": "A cosmic fable performed as a trio: essential, melancholy Venetian prog",
    "startHere": false,
    "id": "le-orme-felona-e-sorona",
    "artworkUrl": "https://i.discogs.com/m3SnGMwR5QFEReztL7N9-Q7qKb8W5O5e8-8wngN_RdE/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTQ4/MjItMTUzMTY3NDEy/OS0xMTQ3LmpwZWc.jpeg"
@@ -220,7 +221,7 @@
    "title": "Arbeit macht frei",
    "year": 1973,
    "country": "it",
-   "blurb": "Demetrio Stratos e il prog mediterraneo militante: radicale, unico",
+   "blurb": "Demetrio Stratos and militant Mediterranean prog: radical, singular",
    "startHere": false,
    "id": "area-arbeit-macht-frei",
    "artworkUrl": "https://i.discogs.com/JDCTBqp54ZF8SSsRK3OekIvM7Gx3ZGDkBcqUZrm9Wkw/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDQ2/OTUtMTMwMDgwOTc1/OS5qcGVn.jpeg"
@@ -230,7 +231,7 @@
    "title": "Zarathustra",
    "year": 1973,
    "country": "it",
-   "blurb": "Heavy prog nietzschiano: culto assoluto del prog italiano",
+   "blurb": "Nietzschean heavy prog: an absolute cult of Italian prog",
    "startHere": false,
    "id": "museo-rosenbach-zarathustra",
    "artworkUrl": "https://i.discogs.com/5rn5f6mMso1rgxkyRxhlcGQ6SaikMicbGz6nNHBSAmc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTkw/NzUtMTU3MjgyNDAw/NC01OTM5LmpwZWc.jpeg"

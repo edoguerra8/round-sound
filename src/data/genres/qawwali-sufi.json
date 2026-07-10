@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Qawwali & Sufi: 22 album essenziali.",
+ "intro": "Qawwali is the devotional music of South Asian Sufism, sung at shrine gatherings to induce spiritual ecstasy through repetition, call-and-response and building vocal intensity. Rooted in Punjab and Sindh over seven centuries, it reached global audiences through Nusrat Fateh Ali Khan's collaborations with Western artists in the 1990s, while the wider Sufi tradition spans singers across Pakistan, India and beyond.",
+ "history": "Qawwali traces its origins to 13th-century Sufi mystic Amir Khusrau, who fused Persian, Arabic, Turkic and Indian musical elements into devotional songs performed at Sufi shrines to induce spiritual ecstasy in listeners. Traditionally performed by hereditary qawwal families accompanied by harmonium and tabla, the form builds through slow invocation into increasingly intense, hypnotic repetition, with legendary rival houses like the Sabri Brothers carrying the classical, more orthodox lineage through the 20th century.\n\nNusrat Fateh Ali Khan, from a centuries-old qawwal family, became the genre's defining modern voice, first through devotional recordings and live albums, then through Peter Gabriel's Real World label, which brought him to Western audiences and paired him with producer Michael Brook for hybrid ambient-qawwali records like Mustt Mustt and Night Song. His nephew Rahat Fateh Ali Khan and singers like Abida Parveen, the great female voice of Sufi kafi and ghazal, carried the tradition forward after his 1997 death, while the wider Sufi vocal tradition, spanning Pakistan's Reshma, India's various maqam traditions and Morocco and Turkey's own mystic song, remains one of the richest devotional musics still actively performed today.",
  "albums": [
   {
    "artist": "Nusrat Fateh Ali Khan",
    "title": "Shahen-Shah",
    "year": 1989,
    "country": "pk",
-   "blurb": "L'esordio su Real World che presentò al mondo il 're dei re' del qawwali: estasi vocale pura.",
+   "blurb": "The Real World debut that introduced the 'king of kings' of qawwali to the world: pure vocal ecstasy",
    "startHere": true,
    "id": "nusrat-fateh-ali-khan-shahen-shah",
    "artworkUrl": "https://i.discogs.com/JaLwMu_orrDMidQnOsRAvzko8pvge6Zo_3hT7Qpthfw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTk2/MDMtMTQxNTkwODYy/MC01MDI3LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Mustt Mustt",
    "year": 1990,
    "country": "pk",
-   "blurb": "Nusrat incontra Michael Brook: 'Mustt Mustt' remixata dai Massive Attack, qawwali che diventa dance.",
+   "blurb": "Nusrat meets Michael Brook: 'Mustt Mustt' remixed by Massive Attack, qawwali turned dance",
    "id": "nusrat-fateh-ali-khan-mustt-mustt",
    "artworkUrl": "https://i.discogs.com/A7a3qDKAEQjKlf8DtmIbjiTzovvANwAbvcKMjDVNkvo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzIz/NjItMTY1MDA5OTMy/NS00ODAxLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Raqs-e-Bismil",
    "year": 2001,
    "country": "pk",
-   "blurb": "La grande voce femminile sufi: kafi e ghazal che sciolgono i confini tra devozione e carne.",
+   "blurb": "The great female Sufi voice: kafi and ghazal dissolving the line between devotion and desire",
    "id": "abida-parveen-raqs-e-bismil",
    "artworkUrl": "https://i.discogs.com/V2LFy--0Ztledx3Q9eyBuq3yb1zqwqHz-83xUM-z8ag/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDI2/MjQyLTE3Njg2Mzg4/MTktODc0MS5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "En Concert à Paris",
    "year": 1989,
    "country": "pk",
-   "blurb": "Cinque volumi dal vivo a Parigi: il qawwali senza rete, tra improvvisazione e trance collettiva.",
+   "blurb": "Five live volumes from Paris: qawwali with no net, improvisation and collective trance",
    "startHere": false,
    "id": "nusrat-fateh-ali-khan-party-en-concert-a-paris",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/85/9a/6e/859a6ea1-1026-32b7-2120-0de0c6cc4a08/cover.jpg/600x600bb.jpg",
@@ -53,7 +54,7 @@
    "title": "The Last Prophet",
    "year": 1994,
    "country": "pk",
-   "blurb": "Qawwali devozionale tradizionale registrato al culmine della sua potenza vocale.",
+   "blurb": "Traditional devotional qawwali recorded at the peak of his vocal power",
    "startHere": false,
    "id": "nusrat-fateh-ali-khan-the-last-prophet",
    "artworkUrl": "https://i.discogs.com/8z6g6NaPtK2SH4qIQVKSLBv-WreOdrhmR2TsNjBE_Jo/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDgz/Mi0xMzc1MTE2OTA5/LTQ4ODYuanBlZw.jpeg"
@@ -63,7 +64,7 @@
    "title": "Kabir by Abida",
    "year": 2003,
    "country": "pk",
-   "blurb": "I versi mistici di Kabir cantati con abbandono totale: sufismo che abbraccia l'India intera.",
+   "blurb": "The mystic verses of Kabir sung with total abandon: Sufism embracing all of India",
    "startHere": false,
    "id": "abida-parveen-kabir-by-abida",
    "artworkUrl": "https://i.discogs.com/htO0Q1Fz1LZftuP3SohKfehSSz5dLQCiJb0H6ynu3WI/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzI5/ODUzLTE1NTk5MTU2/NDYtOTgzMi5qcGVn.jpeg"
@@ -73,7 +74,7 @@
    "title": "Ya Habib",
    "year": 1978,
    "country": "pk",
-   "blurb": "I fratelli Sabri, rivali storici di Nusrat: qawwali potente e ortodosso della vecchia scuola.",
+   "blurb": "The Sabri Brothers, Nusrat's historic rivals: powerful, orthodox old-school qawwali",
    "startHere": false,
    "id": "sabri-brothers-ya-habib",
    "artworkUrl": "https://i.discogs.com/P2rNKfUVghZidfZEeAYXJtwkNzHdPN-ixgXJgiKU9fM/rs:fit/g:sm/q:90/h:300/w:292/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDgy/MjItMTM0Mjc3NjQy/OC0xNDIxLmpwZWc.jpeg"
@@ -83,7 +84,7 @@
    "title": "Devotional Songs",
    "year": 1992,
    "country": "pk",
-   "blurb": "Real World: canti devozionali essenziali, la voce di Nusrat quasi senza filtri.",
+   "blurb": "Real World: essential devotional songs, Nusrat's voice nearly unfiltered",
    "startHere": false,
    "id": "nusrat-fateh-ali-khan-devotional-songs",
    "artworkUrl": "https://i.discogs.com/Smkknr4yKHf87mDIVe1ZHVLfsyXsveWRE5rsIn93xZ8/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzMz/NTMtMTM0ODk0MDMy/Ny03MDUwLmpwZWc.jpeg"
@@ -93,7 +94,7 @@
    "title": "Night Song",
    "year": 1996,
    "country": "pk",
-   "blurb": "Secondo incontro con Brook: ambient e qawwali si fondono in un tessuto notturno e sospeso.",
+   "blurb": "A second encounter with Brook: ambient and qawwali merge into a suspended, nocturnal fabric",
    "startHere": false,
    "id": "nusrat-fateh-ali-khan-michael-brook-night-song",
    "artworkUrl": "https://i.discogs.com/EO0L4QAcMDS0wVzNlw0zTSAoad61FMG2FYtCn52Qc2k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDMx/OS0xMzc3ODA5ODY1/LTU3MDUuanBlZw.jpeg"
@@ -103,7 +104,7 @@
    "title": "Main Sharabi",
    "year": 1980,
    "country": "pk",
-   "blurb": "Il qawwal 'ribelle' e filosofico: brani-fiume sull'ebbrezza mistica, teatrale e provocatorio.",
+   "blurb": "The 'rebel' philosopher qawwal: sprawling songs on mystic intoxication, theatrical and provocative",
    "startHere": false,
    "id": "aziz-mian-main-sharabi",
    "artworkUrl": "https://i.discogs.com/XeroIgJhBAyIQYLhdgTMwtLv9dBmyuR44GRxJ6K3kcU/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzM5/Mjc4LTE3NDQ5ODUw/NzQtNTEwMy5qcGVn.jpeg"
@@ -113,7 +114,7 @@
    "title": "Qawwali: Sufi Music from Pakistan",
    "year": 1990,
    "country": "pk",
-   "blurb": "Registrazione Nonesuch che portò i Sabri nelle collezioni world music occidentali.",
+   "blurb": "The Nonesuch recording that put the Sabris into Western world-music collections",
    "startHere": false,
    "id": "sabri-brothers-qawwali-sufi-music-from-pakistan",
    "artworkUrl": "https://i.discogs.com/BPPt0Q2TkfH0zmRiZjHE4Ec4YAM8LtSoZdIX-L_1YIU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzIz/NjAtMTQ1NjgzNDUy/NC00MjA4LmpwZWc.jpeg"
@@ -123,7 +124,7 @@
    "title": "Charkha",
    "year": 2003,
    "country": "pk",
-   "blurb": "Il nipote ed erede di Nusrat porta il qawwali nel nuovo millennio con voce limpida e agile.",
+   "blurb": "Nusrat's nephew and heir brings qawwali into the new millennium with a clear, agile voice",
    "startHere": false,
    "id": "rahat-fateh-ali-khan-charkha",
    "artworkUrl": "https://i.discogs.com/SknI6ao0SvSPitH5ihm7clMcgQuhGv5cz6zROZQfynY/rs:fit/g:sm/q:90/h:315/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDYz/NjM3LTE3MDUwNTI4/NzAtNzYxMy5wbmc.jpeg"
@@ -133,7 +134,7 @@
    "title": "Star Rise (Remixes)",
    "year": 1997,
    "country": "pk",
-   "blurb": "Remixe di 'Mustt Mustt' e 'Night Song' da parte di produttori asian underground: qawwali da club.",
+   "blurb": "Remixes of 'Mustt Mustt' and 'Night Song' by Asian underground producers: qawwali for the club",
    "startHere": false,
    "id": "nusrat-fateh-ali-khan-star-rise-remixes"
   },
@@ -142,7 +143,7 @@
    "title": "Kliphuis Sessions",
    "year": 2010,
    "country": "pk",
-   "blurb": "Eredi della scuola di Delhi: qawwali colto e virtuoso della tradizione più antica.",
+   "blurb": "Heirs to the Delhi school: learned, virtuosic qawwali of the oldest tradition",
    "startHere": false,
    "id": "fareed-ayaz-abu-muhammad-kliphuis-sessions"
   },
@@ -151,7 +152,7 @@
    "title": "Live at Womad 1985",
    "year": 1985,
    "country": "pk",
-   "blurb": "Il concerto che folgorò Peter Gabriel e aprì la strada Real World: energia grezza e incontenibile.",
+   "blurb": "The concert that stunned Peter Gabriel and opened the door to Real World: raw, unstoppable energy",
    "startHere": false,
    "id": "nusrat-fateh-ali-khan-party-live-at-womad-1985",
    "artworkUrl": "https://i.discogs.com/zjK4lJefXLjZiMMcFqwhCZkyikKQhuWKMQl5HOovFqI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTIx/OTg5LTE1NjQxMzUy/NDQtNTM2Ni5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "Hazrat Ameer Khusro",
    "year": 2005,
    "country": "pk",
-   "blurb": "Il repertorio del padre del qawwali reinterpretato dalla voce femminile più venerata.",
+   "blurb": "The repertoire of qawwali's founding father reinterpreted by the most venerated female voice",
    "startHere": false,
    "id": "abida-parveen-hazrat-ameer-khusro"
   },
@@ -170,7 +171,7 @@
    "title": "The Rough Guide to Nusrat Fateh Ali Khan",
    "year": 2010,
    "country": "pk",
-   "blurb": "Compilation ideale per iniziare: i brani chiave del maestro in un unico disco.",
+   "blurb": "The ideal starting compilation: the master's key tracks in one record",
    "startHere": false,
    "id": "nusrat-fateh-ali-khan-the-rough-guide-to-nusrat-fateh-ali-khan"
   },
@@ -179,7 +180,7 @@
    "title": "Qawwali",
    "year": 1998,
    "country": "pk",
-   "blurb": "Maestro erudito della tradizione di corte: purezza modale e testi in persiano arcaico.",
+   "blurb": "An erudite master of the courtly tradition: modal purity and archaic Persian texts",
    "startHere": false,
    "id": "munshi-raziuddin-qawwali"
   },
@@ -188,7 +189,7 @@
    "title": "The Spiritual Voice of Pakistan",
    "year": 1998,
    "country": "pk",
-   "blurb": "La 'usignolo del deserto': voce folk-sufi ruvida e commovente dal Rajasthan pakistano.",
+   "blurb": "The 'nightingale of the desert': a raw, moving folk-Sufi voice from Rajasthan",
    "startHere": false,
    "id": "reshma-the-spiritual-voice-of-pakistan"
   },
@@ -197,7 +198,7 @@
    "title": "Faiz Ali Faiz",
    "year": 2003,
    "country": "pk",
-   "blurb": "Uno dei migliori qawwal della generazione post-Nusrat, scoperto dal circuito world francese.",
+   "blurb": "One of the finest post-Nusrat generation qawwals, discovered by the French world circuit",
    "startHere": false,
    "id": "faiz-ali-faiz-faiz-ali-faiz",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/f8/69/ddf86999-395f-c305-cc74-fa078e961e3a/24UM1IM17691.rgb.jpg/600x600bb.jpg",
@@ -208,7 +209,7 @@
    "title": "The Rough Guide to Sufi Music",
    "year": 2010,
    "country": "pk",
-   "blurb": "Panoramica del sufismo cantato da Pakistan, India, Marocco e Turchia: mappa del misticismo sonoro.",
+   "blurb": "A survey of sung Sufism from Pakistan, India, Morocco and Turkey: a map of mystic sound",
    "startHere": false,
    "id": "aa-vv-the-rough-guide-to-sufi-music"
   },
@@ -217,7 +218,7 @@
    "title": "Love Songs (Rangeele)",
    "year": 1993,
    "country": "pk",
-   "blurb": "Il lato più leggero e melodico di Nusrat, tra qawwali e canzone romantica popolare.",
+   "blurb": "Nusrat's lighter, more melodic side, between qawwali and popular romantic song",
    "startHere": false,
    "id": "nusrat-fateh-ali-khan-love-songs-rangeele"
   }

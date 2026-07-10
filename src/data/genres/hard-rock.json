@@ -7,14 +7,14 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Hard Rock: 23 album essenziali.",
+ "intro": "Hard rock amplified late-1960s blues rock into riff-driven, high-volume spectacle, with Led Zeppelin, Deep Purple, and Black Sabbath establishing its core vocabulary in Britain around 1969-70. The style split into heavier, darker offshoots that became heavy metal proper and glossier, more commercial strands that dominated arenas and radio through the 1970s and 80s. AC/DC's 'Back in Black' and Guns N' Roses' 'Appetite for Destruction' bookended the genre's mainstream peak, proving riffs and swagger never fully went out of fashion.",
  "albums": [
   {
    "artist": "Led Zeppelin",
    "title": "Led Zeppelin IV",
    "year": 1971,
    "country": "gb",
-   "blurb": "Stairway e Levee: il vertice commerciale e artistico dell'hard rock",
+   "blurb": "Stairway and Levee: hard rock's commercial and artistic peak",
    "id": "led-zeppelin-led-zeppelin-iv",
    "artworkUrl": "https://i.discogs.com/yFq3X0xZMxIVHIFgmbrsPvJHXLJCfVLWs60AL4XS4bs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTU0/NjUtMTM2NjMxMTg2/Ny0yNzg1LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Paranoid",
    "year": 1970,
    "country": "gb",
-   "blurb": "War Pigs, Iron Man: il progetto dell'heavy metal in otto tracce",
+   "blurb": "War Pigs, Iron Man: the blueprint for heavy metal in eight tracks",
    "startHere": true,
    "id": "black-sabbath-paranoid",
    "artworkUrl": "https://i.discogs.com/GYWp6S9JxNIwDuI_ISUi3C-uY4H1NiIFk3e1AcMlX3c/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NjQw/MjktMTQ4OTMyNzk3/Ny05MTA3LmpwZWc.jpeg"
@@ -33,7 +33,7 @@
    "title": "Back in Black",
    "year": 1980,
    "country": "au",
-   "blurb": "Il risorgere dopo il lutto: l'album hard rock più venduto di sempre",
+   "blurb": "Rising from grief: the best-selling hard rock album ever",
    "id": "ac-dc-back-in-black",
    "artworkUrl": "https://i.discogs.com/LUDXoTT0k0bB3MaODEh9QZ2nrX_Y602vqCqP4lseybE/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDk4/NTctMTQwOTczMDg4/Mi05NDIyLmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Van Halen",
    "year": 1978,
    "country": "us",
-   "blurb": "Eruption: la tecnica chitarristica riscritta, il sorriso incluso",
+   "blurb": "Eruption: guitar technique rewritten, smile included",
    "id": "van-halen-van-halen",
    "artworkUrl": "https://i.discogs.com/DlmU3WD0segVxg8NZUexEh3_QRXaz_NuXJCQGAVWsIY/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTYy/NTMtMTQzNzU0OTE0/MS03OTIwLmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Appetite for Destruction",
    "year": 1987,
    "country": "us",
-   "blurb": "L'ultimo grande debutto hard rock: pericolo vero su MTV",
+   "blurb": "The last great hard rock debut: real danger on MTV",
    "id": "guns-n-roses-appetite-for-destruction",
    "artworkUrl": "https://i.discogs.com/Lj0CHYaSCmIOrol0NWFwSGEPDASynGJeaS1B1hQ9uQ0/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0OTIy/MjktMTQ4OTQ3ODcy/NS0yMjI0LmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Led Zeppelin",
    "year": 1969,
    "country": "gb",
-   "blurb": "Blues elettrificato oltre ogni misura: il debutto che cambia il peso",
+   "blurb": "Blues electrified beyond measure: the debut that changes the weight",
    "startHere": false,
    "id": "led-zeppelin-led-zeppelin",
    "artworkUrl": "https://i.discogs.com/Of8HCWVr61BW_PZHMQK6A95VpQ-gqM3skESX5GlTYWQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MzQ0/MTktMTQwOTIxMjIy/MS0yODM0LmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Led Zeppelin II",
    "year": 1969,
    "country": "gb",
-   "blurb": "Whole Lotta Love: il riff come architettura, scritto in tour",
+   "blurb": "Whole Lotta Love: the riff as architecture, written on tour",
    "startHere": false,
    "id": "led-zeppelin-led-zeppelin-ii",
    "artworkUrl": "https://i.discogs.com/bEuunXSf4FTwyb55du4Q-gjfAXIRHamq-7LNi_1w0Fg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDYy/MjMtMTUxODkwMDEx/NC05MTE2LmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "Physical Graffiti",
    "year": 1975,
    "country": "gb",
-   "blurb": "Doppio monumentale: Kashmir e tutta l'ampiezza degli Zeppelin",
+   "blurb": "A monumental double album: Kashmir and the full breadth of Zeppelin",
    "startHere": false,
    "id": "led-zeppelin-physical-graffiti",
    "artworkUrl": "https://i.discogs.com/x3ZpnVYVFbxLgfbyGkI5YJd8ySOeh9uUaHxOHr9uaZ4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODkz/OS0xNTg4ODgxMTUx/LTE5OTUuanBlZw.jpeg"
@@ -90,7 +90,7 @@
    "title": "Master of Reality",
    "year": 1971,
    "country": "gb",
-   "blurb": "Accordature ribassate e fango sonoro: il seme di stoner e doom",
+   "blurb": "Downtuned guitars and sonic mud: the seed of stoner and doom",
    "startHere": false,
    "id": "black-sabbath-master-of-reality",
    "artworkUrl": "https://i.discogs.com/rR0i5yvI5ticjbJtydcL_xlGku8dFLcZHETE31XPyAw/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDc3/My0xMzMwNTY4MTU2/LmpwZWc.jpeg"
@@ -100,7 +100,7 @@
    "title": "Machine Head",
    "year": 1972,
    "country": "gb",
-   "blurb": "Smoke on the Water e Highway Star: il manuale del riff",
+   "blurb": "Smoke on the Water and Highway Star: the riff-writing manual",
    "startHere": false,
    "id": "deep-purple-machine-head",
    "artworkUrl": "https://i.discogs.com/CTYYJJGd23_zPT4AVwxXinTmllqYm7eTREF4X3CnPec/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDM4/Ni0xNDEyNzk0Nzcx/LTcyOTUuanBlZw.jpeg"
@@ -110,7 +110,7 @@
    "title": "Rocks",
    "year": 1976,
    "country": "us",
-   "blurb": "Il preferito di Slash e Kurt: gli Aerosmith più sporchi e veri",
+   "blurb": "A favorite of Slash and Kurt: Aerosmith at their dirtiest and truest",
    "startHere": false,
    "id": "aerosmith-rocks",
    "artworkUrl": "https://i.discogs.com/5CwSh2-WOdzPr5Hrfw4HOGD_8C1JlgXX-eoWelw4m_A/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDQ4/NC0xNTU3NjAzMzE3/LTU4MDMuanBlZw.jpeg"
@@ -120,7 +120,7 @@
    "title": "Live at Leeds",
    "year": 1970,
    "country": "gb",
-   "blurb": "Il live più potente della sua epoca: gli Who come forza della natura",
+   "blurb": "The most powerful live album of its era: The Who as a force of nature",
    "startHere": false,
    "id": "the-who-live-at-leeds",
    "artworkUrl": "https://i.discogs.com/uXkAGzJlmrAwEnA6LfadtRomEDnyAfdrrDMDE82ujMs/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NjAx/MS0xNjk0Mjc5ODk3/LTYwMzIuanBlZw.jpeg"
@@ -130,7 +130,7 @@
    "title": "Jailbreak",
    "year": 1976,
    "country": "ie",
-   "blurb": "Chitarre gemelle e lirismo di strada: Lynott poeta dell'hard rock",
+   "blurb": "Twin guitars and street poetry: Lynott as hard rock's poet",
    "startHere": false,
    "id": "thin-lizzy-jailbreak",
    "artworkUrl": "https://i.discogs.com/zZgP4L1b7r4mbFXGY0ixS0JboRpNrN2wJodOc96ozno/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODc3/Ni0xNTAxOTc2NjI0/LTgzODcuanBlZw.jpeg"
@@ -140,7 +140,7 @@
    "title": "In Rock",
    "year": 1970,
    "country": "gb",
-   "blurb": "Velocità e Hammond distorto: i Purple trovano la loro identità",
+   "blurb": "Speed and distorted Hammond: Purple find their identity",
    "startHere": false,
    "id": "deep-purple-in-rock",
    "artworkUrl": "https://i.discogs.com/RNPeeMboy3HAKWTlEytiYGGBaz8LzFu3kgIAKQcW-Zk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDky/OTEtMTM0MDg4NzY3/MC02ODQ4LmpwZWc.jpeg"
@@ -150,7 +150,7 @@
    "title": "Highway to Hell",
    "year": 1979,
    "country": "au",
-   "blurb": "L'ultimo con Bon Scott: rock and roll essenziale e senza grasso",
+   "blurb": "The last with Bon Scott: essential, fat-free rock and roll",
    "startHere": false,
    "id": "ac-dc-highway-to-hell",
    "artworkUrl": "https://i.discogs.com/_QmUgeMNOZ6HPKn242RWSoor2bOgoe5Wz4LyRQT-KKo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDk4/MC0xNDM4NDYxMzcy/LTQxNDIuanBlZw.jpeg"
@@ -160,7 +160,7 @@
    "title": "Toys in the Attic",
    "year": 1975,
    "country": "us",
-   "blurb": "Walk This Way e Sweet Emotion: sleaze bostoniano al punto giusto",
+   "blurb": "Walk This Way and Sweet Emotion: Boston sleaze at its sweet spot",
    "startHere": false,
    "id": "aerosmith-toys-in-the-attic",
    "artworkUrl": "https://i.discogs.com/nBeJ69M0Lb9G9Ipw8x51lRzN07IuH9d8i1oFDSBynJQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDYx/OC0xNDU5NDk5MDE2/LTEyNDcuanBlZw.jpeg"
@@ -170,7 +170,7 @@
    "title": "Love It to Death",
    "year": 1971,
    "country": "us",
-   "blurb": "Shock rock con canzoni vere: I'm Eighteen e la regia di Ezrin",
+   "blurb": "Shock rock with real songs: I'm Eighteen and Ezrin's direction",
    "startHere": false,
    "id": "alice-cooper-love-it-to-death",
    "artworkUrl": "https://i.discogs.com/qYFK4o4aZOO_Sb0zFJdnmUC0bxGo-zIIJNK6kwkm7Pw/rs:fit/g:sm/q:90/h:595/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNzY3/NS0xMzQ2NDcyNTg5/LTgzNzMuanBlZw.jpeg"
@@ -180,7 +180,7 @@
    "title": "Secret Treaties",
    "year": 1974,
    "country": "us",
-   "blurb": "Hard rock colto e sinistro: il culto degli intellettuali del riff",
+   "blurb": "Erudite, sinister hard rock: the riff intellectuals' cult record",
    "startHere": false,
    "id": "blue-oyster-cult-secret-treaties",
    "artworkUrl": "https://i.discogs.com/vtdMNyKciB___x-xtVwj67cI4RDtHDLmaCYXtEVVx5s/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODg0/MzctMTUzNjE2MjE1/NC05NTkwLmpwZWc.jpeg"
@@ -190,7 +190,7 @@
    "title": "Alive!",
    "year": 1975,
    "country": "us",
-   "blurb": "Il live che inventa il mito Kiss: spettacolo prima di tutto",
+   "blurb": "The live album that invents the Kiss myth: spectacle above all",
    "startHere": false,
    "id": "kiss-alive",
    "artworkUrl": "https://i.discogs.com/0d2Fd98clmWgt92SBRblWsCu_juJojr0171b5PRMRIc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MzAw/MjMtMTUwMDg1MDIx/OC01NTczLmpwZWc.jpeg"
@@ -200,7 +200,7 @@
    "title": "Montrose",
    "year": 1973,
    "country": "us",
-   "blurb": "Il primo hard rock americano moderno: produzione Ted Templeman",
+   "blurb": "The first modern American hard rock record: Ted Templeman production",
    "startHere": false,
    "id": "montrose-montrose",
    "artworkUrl": "https://i.discogs.com/zqTeGFzUhUj4WFwJkwGDr9AxaHc72I0WIlME84VTanM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjUz/NjEtMTU4Njk3MzY0/MC04NTYyLmpwZWc.jpeg"
@@ -210,7 +210,7 @@
    "title": "Never Turn Your Back on a Friend",
    "year": 1973,
    "country": "gb",
-   "blurb": "Riff gallesi amati dai Metallica: anello mancante verso il metal",
+   "blurb": "Welsh riffs loved by Metallica: the missing link to metal",
    "startHere": false,
    "id": "budgie-never-turn-your-back-on-a-friend",
    "artworkUrl": "https://i.discogs.com/wrCTwgtgQ-IBcpzIkQ5mjpCViO3Cimf8R-iEbAzBILs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDIw/MC0xNzU1MjUyODgx/LTIxMzAuanBlZw.jpeg"
@@ -220,7 +220,7 @@
    "title": "Rising",
    "year": 1976,
    "country": "gb",
-   "blurb": "Dio e Blackmore: hard rock epico che prepara il power metal",
+   "blurb": "Dio and Blackmore: epic hard rock preparing power metal's arrival",
    "startHere": false,
    "id": "rainbow-rising",
    "artworkUrl": "https://i.discogs.com/w4z5gnrCupcbz-y6W5_9QzICAXeoM0BKLikURicIlZ8/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjg2/OTc1LTE1NDAwNTQz/MzctNzE0Ni5qcGVn.jpeg"
@@ -230,10 +230,11 @@
    "title": "Dreamboat Annie",
    "year": 1976,
    "country": "us",
-   "blurb": "Le sorelle Wilson tra Zeppelin e folk: debutto sicuro di sé",
+   "blurb": "The Wilson sisters between Zeppelin and folk: a self-assured debut",
    "startHere": false,
    "id": "heart-dreamboat-annie",
    "artworkUrl": "https://i.discogs.com/VEt0o4ULw-GoIAU7igCUub5GbhImQU3K17xDvRDq-N0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTE0/NTMtMTU0NDUxNTI0/MC02ODg0LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Led Zeppelin's self-titled 1969 debut pushed blues rock into unprecedented heaviness and volume, building toward the genre-defining 'Led Zeppelin IV' and the sprawling 'Physical Graffiti,' while Black Sabbath's doom-laden riffs and detuned guitars on 'Paranoid' and 'Master of Reality' effectively invented heavy metal as hard rock's darker twin. Deep Purple's organ-driven aggression on 'In Rock' and 'Machine Head' and The Who's explosive live power on 'Live at Leeds' rounded out the British scene's founding triangle of riff, volume, and spectacle.\n\nAmerican hard rock developed its own identity through Aerosmith's Boston sleaze, Alice Cooper and Kiss's theatrical shock-rock showmanship, and Blue Öyster Cult's cerebral menace, while Thin Lizzy's twin-guitar lyricism and Rainbow's Dio-fronted epic grandeur pointed toward power metal. AC/DC's blue-collar riff minimalism reached its commercial apex with the best-selling hard rock album of all time, 'Back in Black,' and by the late 1980s Guns N' Roses' 'Appetite for Destruction' proved the genre's danger and swagger could still feel genuinely threatening on MTV, closing out hard rock's classic era even as its DNA persisted through metal, grunge, and stadium rock for decades after."
 }

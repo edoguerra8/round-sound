@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Musica celtica: 22 album essenziali.",
+ "intro": "Celtic music draws on the folk traditions of Ireland, Scotland, and Brittany: fiddle reels, uilleann pipes, harp, and Gaelic song passed down through generations of dance and pub culture. A wave of revivalists in the 1970s took these tunes off the porch and onto concert stages worldwide, while punk and rock crossovers later pulled the tradition into new territory. It remains one of Europe's most globally recognizable folk idioms.",
+ "history": "The modern Celtic music movement crystallized in the early 1970s as Irish, Scottish, and Breton musicians reclaimed instrumental traditions that had been fading from rural life. Planxty and the Bothy Band, drawing on sean-nós singing, uilleann pipes, and bouzouki borrowed from Greek music, transformed Irish traditional tunes into virtuosic ensemble performances, while Alan Stivell revived the Breton harp and helped ignite a pan-Celtic identity linking Brittany to Ireland and Scotland. The Chieftains, formed earlier but reaching wider audiences in this era, became the tradition's most visible ambassadors internationally.\n\nBy the 1980s the tradition had splintered productively: the Pogues fused Irish folk with punk energy and Shane MacGowan's songwriting, Moving Hearts added rock and jazz muscle, and Scottish groups like Silly Wizard, Battlefield Band, and Capercaillie modernized their own strands with synthesizers and contemporary arrangements. Clannad and Runrig later pushed Gaelic song toward arena rock and new age crossover. Since the 1990s, bands like Altan, Solas, and Dervish have kept the instrumental core alive, while Celtic music's diaspora reach — through Irish-American scenes and global touring circuits — has made it one of folk music's most durable exports.",
  "albums": [
   {
    "artist": "The Chieftains",
    "title": "The Chieftains 4",
    "year": 1973,
    "country": "ie",
-   "blurb": "L'ensemble che portò la tradizione irlandese nel mondo: strumentale purissimo.",
+   "blurb": "The ensemble that took Irish tradition worldwide: purest instrumental form",
    "id": "the-chieftains-the-chieftains-4",
    "artworkUrl": "https://i.discogs.com/vlKsQgNNR6I0oGWQh0ZOohBDTFSfmsmdaMxXiU_IF6g/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Mzk2/MzgtMTQ0MzU3MTY4/My0zOTM2LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Planxty",
    "year": 1973,
    "country": "ie",
-   "blurb": "L'esordio con Christy Moore e Andy Irvine: rivoluzione del folk revival irlandese.",
+   "blurb": "The debut with Christy Moore and Andy Irvine: a revolution in the Irish folk revival",
    "id": "planxty-planxty",
    "artworkUrl": "https://i.discogs.com/ynQup1rfPt4YKPRAynw6heA_mgN5ze1CrL21-UrfuQM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjgw/NTctMTI2MjExNzcz/MS5qcGVn.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Renaissance of the Celtic Harp",
    "year": 1972,
    "country": "fr",
-   "blurb": "L'arpa celtica bretone rinasce: il disco fondativo del revival celtico moderno.",
+   "blurb": "The Breton Celtic harp reborn: the founding record of the modern Celtic revival",
    "startHere": true,
    "id": "alan-stivell-renaissance-of-the-celtic-harp",
    "artworkUrl": "https://i.discogs.com/0K_r3JvAKKTxV081u0uUPAAF7UQv-vmPDGTfnKQwzKI/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTg3/NDItMTY2NzczMjQ0/NS00MTE4LmpwZWc.jpeg"
@@ -42,7 +43,7 @@
    "title": "1975",
    "year": 1975,
    "country": "ie",
-   "blurb": "L'esordio esplosivo: la band più potente e influente del trad irlandese.",
+   "blurb": "An explosive debut: the most powerful and influential trad Irish band",
    "id": "the-bothy-band-1975",
    "artworkUrl": "https://i.discogs.com/TqTW0_2Fql2BiKAQA5e_wD4oZGZc9Edf3v687ccVSxA/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjEy/NDgtMTI4MzE0OTk1/NS5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Rum, Sodomy & the Lash",
    "year": 1985,
    "country": "ie",
-   "blurb": "Prodotto da Elvis Costello: folk irlandese e furia punk, capolavoro di Shane MacGowan.",
+   "blurb": "Produced by Elvis Costello: Irish folk and punk fury, MacGowan's masterpiece",
    "id": "the-pogues-rum-sodomy-the-lash",
    "artworkUrl": "https://i.discogs.com/zS_GTOoNUn4m1gYQIOVz2maF4PMCP9WLlE1PghfYMRY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Njc0/MzktMTMzOTU5Mzg4/My02NjE3LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "The Well Below the Valley",
    "year": 1973,
    "country": "ie",
-   "blurb": "Bouzouki e uilleann pipes: il suono che ridefinì il folk d'Irlanda.",
+   "blurb": "Bouzouki and uilleann pipes: the sound that redefined Irish folk",
    "startHere": false,
    "id": "planxty-the-well-below-the-valley",
    "artworkUrl": "https://i.discogs.com/82TgyPGHuzPkxyEtBGfX83olK6Bzg9T8219kz1ptUM4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDgy/MzgtMTU5MDQ1OTc1/OC02MzM0LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "À l'Olympia",
    "year": 1972,
    "country": "fr",
-   "blurb": "Il concerto parigino che lanciò la musica bretone su scala internazionale.",
+   "blurb": "The Paris concert that launched Breton music onto the world stage",
    "startHere": false,
    "id": "alan-stivell-a-l-olympia",
    "artworkUrl": "https://i.discogs.com/1r1J71EWETzH3oGYorKqnsOSFwKmaRkmUYp3TdyrKoY/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzE5/ODktMTU3MDAxNTM2/OS0zNTcxLmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Old Hag You Have Killed Me",
    "year": 1976,
    "country": "ie",
-   "blurb": "Reel e air a velocità mozzafiato: apice del folk irlandese elettrizzato.",
+   "blurb": "Reels and airs at breakneck speed: the peak of electrified Irish folk",
    "startHere": false,
    "id": "the-bothy-band-old-hag-you-have-killed-me",
    "artworkUrl": "https://i.discogs.com/6LOULgQBgpt2MOMcyLr1u5eEBC6WNP0cUO5vieOnUEA/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3Njcw/ODQtMTU3ODI2MDcw/OC02MjIyLmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "Clannad 2",
    "year": 1974,
    "country": "ie",
-   "blurb": "Armonie vocali del Donegal: la famiglia Brennan prima del successo pop.",
+   "blurb": "Vocal harmonies from Donegal: the Brennan family before their pop success",
    "startHere": false,
    "id": "clannad-clannad-2",
    "artworkUrl": "https://i.discogs.com/SEdhLQdMvhNi6-ZpNEzfqkVrJBjuSB7SD0gBe0GGHuY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODU3/MjItMTU5MDA2Njc1/Ny05OTc5LmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "A Drop of the Hard Stuff",
    "year": 1967,
    "country": "ie",
-   "blurb": "'Seven Drunken Nights': ballate da pub e voce roca di Ronnie Drew.",
+   "blurb": "Seven Drunken Nights: pub ballads and Ronnie Drew's rough voice",
    "startHere": false,
    "id": "the-dubliners-a-drop-of-the-hard-stuff",
    "artworkUrl": "https://i.discogs.com/d7kqJiK_Lf3WfUmrN-Mvygf6-A_24DaysD7FKLtGROQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzIy/MDEtMTQwMjU4NjQ1/Ni04MDg2LmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "If I Should Fall from Grace with God",
    "year": 1988,
    "country": "ie",
-   "blurb": "Contiene 'Fairytale of New York': il vertice pop-folk della band.",
+   "blurb": "Contains Fairytale of New York: the band's pop-folk peak",
    "startHere": false,
    "id": "the-pogues-if-i-should-fall-from-grace-with-god",
    "artworkUrl": "https://i.discogs.com/qYvtI0-aNuYCvCzioZV1n7HMxyngaAhz_AS-L0hu_B0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTEy/MS0xNDYwNDk5ODUx/LTg1MDIuanBlZw.jpeg"
@@ -120,7 +121,7 @@
    "title": "Wild and Beautiful",
    "year": 1981,
    "country": "xx",
-   "blurb": "Con Andy M. Stewart e i fratelli Cunningham: il meglio del trad scozzese.",
+   "blurb": "With Andy M. Stewart and the Cunningham brothers: Scottish trad at its best",
    "startHere": false,
    "id": "silly-wizard-wild-and-beautiful",
    "artworkUrl": "https://i.discogs.com/8j5J90KyKgeOfnaF9P4F6u5R5XYHd1pSSVp3atznZ3Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjQ5/MzAtMTQ4ODgxODc2/Mi02NzUwLmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Moving Hearts",
    "year": 1981,
    "country": "ie",
-   "blurb": "Trad, rock e jazz fusi: la band più audace del folk irlandese anni '80.",
+   "blurb": "Trad, rock, and jazz fused: the boldest band of 80s Irish folk",
    "startHere": false,
    "id": "moving-hearts-moving-hearts",
    "artworkUrl": "https://i.discogs.com/dnY04RdhJwI5Zz1L-pgyuhMB4o3Y8-x_SmR70GnKblw/rs:fit/g:sm/q:90/h:301/w:302/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjA2/NjEtMTM0NTgyMTg5/OC04MDUzLmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Island Angel",
    "year": 1993,
    "country": "ie",
-   "blurb": "Mairéad Ní Mhaonaigh e la tradizione del Donegal: fiddle e voce gaelica.",
+   "blurb": "Mairéad Ní Mhaonaigh and the Donegal tradition: fiddle and Gaelic voice",
    "startHere": false,
    "id": "altan-island-angel",
    "artworkUrl": "https://i.discogs.com/ZGLuRV4Kiwb6vMm7ZREtaCHpz9CmNf1z33YAhc20tpE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjI2/MDMtMTI4MjExNTcz/NS5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "Home Is Where the Van Is",
    "year": 1980,
    "country": "xx",
-   "blurb": "Cornamuse e synth: la Scozia che modernizza la propria tradizione.",
+   "blurb": "Bagpipes and synths: Scotland modernizing its own tradition",
    "startHere": false,
    "id": "battlefield-band-home-is-where-the-van-is",
    "artworkUrl": "https://i.discogs.com/GkLV5tyAZC7YIGK-4umWmE4uXLl84ol4t1VT6UxIJdU/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTk1/ODItMTM4NDIyNzM3/Mi01Mzk0LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Sidewaulk",
    "year": 1989,
    "country": "xx",
-   "blurb": "Karen Matheson e il canto gaelico scozzese in chiave contemporanea.",
+   "blurb": "Karen Matheson and Scottish Gaelic song in a contemporary key",
    "startHere": false,
    "id": "capercaillie-sidewaulk",
    "artworkUrl": "https://i.discogs.com/TnZHM7lE4zdJ51ZYHcfje65Oz7zdz7DxOgT5_enPa2g/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTEz/OTEtMTc2NzUzMjY3/Mi03MzQ3LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Solas",
    "year": 1996,
    "country": "ie",
-   "blurb": "La super-band irlandese-americana degli anni '90: virtuosismo e freschezza.",
+   "blurb": "The Irish-American supergroup of the 90s: virtuosity and freshness",
    "startHere": false,
    "id": "solas-solas",
    "artworkUrl": "https://i.discogs.com/SPtk_aNOYL7ky7i76QJoqz2VflYGb7Os3oNkvGAjT0Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0OTkx/ODUtMTM5NDk2MjYz/My0zMjE2LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Santiago",
    "year": 1996,
    "country": "ie",
-   "blurb": "L'incontro tra Celtia e Galizia: il filo atlantico della musica celtica.",
+   "blurb": "Where Celtic meets Galicia: the Atlantic thread of Celtic music",
    "startHere": false,
    "id": "the-chieftains-santiago",
    "artworkUrl": "https://i.discogs.com/J4BbuJn35vHpGSi7vqPevYnBfFL7-mEF-qifuyDNgsg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5Mzk1/NDYtMTQ2NzM4NDA2/MC0yMDMyLmpwZWc.jpeg"
@@ -190,7 +191,7 @@
    "title": "If the Cap Fits",
    "year": 1978,
    "country": "ie",
-   "blurb": "Uno dei più grandi fiddler irlandesi in un classico strumentale.",
+   "blurb": "One of the greatest Irish fiddlers, on an instrumental classic",
    "startHere": false,
    "id": "kevin-burke-if-the-cap-fits",
    "artworkUrl": "https://i.discogs.com/ojSUcTstClat81yiC94VUAs3_eqlqPgbWZkl8pQZ3O4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjUy/NTQtMTQwNjg0MDM1/Mi0xMTI5LmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Recovery",
    "year": 1981,
    "country": "xx",
-   "blurb": "Rock in gaelico dalle Ebridi: la Scozia celtica che diventa stadi.",
+   "blurb": "Gaelic-language rock from the Hebrides: Celtic Scotland goes to the stadium",
    "startHere": false,
    "id": "runrig-recovery",
    "artworkUrl": "https://i.discogs.com/IpHkTv4uCwUyCHn7kDtEmvZBc8rkFnsdYE3Y7xHO3ZY/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMDA5/OS0xNDQyMzcwNDAz/LTI4MzcuanBlZw.jpeg"
@@ -210,7 +211,7 @@
    "title": "After the Break",
    "year": 1979,
    "country": "ie",
-   "blurb": "La reunion con Bill Whelan: trad e influenze balcaniche.",
+   "blurb": "The reunion with Bill Whelan: trad meets Balkan influences",
    "startHere": false,
    "id": "planxty-after-the-break",
    "artworkUrl": "https://i.discogs.com/PhpBNrJdo8cpO5mixJSzMoPfs2ybnp30Fp3dQk1y3To/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTYx/MjQtMTU5MDQ1OTgw/MC01NjgyLmpwZWc.jpeg"
@@ -220,7 +221,7 @@
    "title": "At the End of the Day",
    "year": 1996,
    "country": "ie",
-   "blurb": "La band di Sligo con Cathy Jordan: trad vivo e coinvolgente.",
+   "blurb": "The Sligo band with Cathy Jordan: trad music alive and engaging",
    "startHere": false,
    "id": "dervish-at-the-end-of-the-day",
    "artworkUrl": "https://i.discogs.com/osQYdpHunfV0kmGlGDxqRIZP9pcLYozXHY2yJwwp5p0/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODc1/MTUtMTU4Mzc3NDgy/MS0xMDg0LmpwZWc.jpeg"

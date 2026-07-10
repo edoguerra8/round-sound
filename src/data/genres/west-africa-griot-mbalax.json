@@ -7,14 +7,15 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Africa occidentale: griot & mbalax: 22 album essenziali.",
+ "intro": "West Africa's griot tradition carries centuries of Mande hereditary musicianship, praise-singing, and oral history through instruments like the kora and ngoni. In Senegal, that lineage collided with modern dance rhythm to produce mbalax, its tama and sabar drums driving one of Africa's most infectious popular styles from the 1970s onward.",
+ "history": "Griots, or jeliw, have served as oral historians, praise singers and musicians for Mande society since at least the Mali Empire, passing their craft hereditarily and preserving genealogies and epics through song, kora and ngoni. In the twentieth century this tradition fed directly into West African popular music, with Guinea's state-sponsored orchestras like Bembeya Jazz National electrifying griot repertoire under Sékou Touré, and Malian singers such as Salif Keita bringing mandingo vocal power onto modern productions.\n\nIn Senegal, Youssou N'Dour and his band Étoile de Dakar forged mbalax in the 1970s and 80s by layering searing vocals and horn-driven arrangements over the polyrhythmic tama and sabar drums of Wolof sabar tradition, turning it into the country's dominant popular sound and a global ambassador genre. Kora virtuosi like Toumani Diabaté modernized the instrument as a solo and collaborative voice, partnering with musicians from Ali Farka Touré to the Kronos Quartet, while women griottes such as Oumou Sangaré and Kandia Kouyaté expanded the tradition's reach and social voice. The lineage continues today across generations of the same griot families.",
  "albums": [
   {
    "artist": "Salif Keita",
    "title": "Soro",
    "year": 1987,
    "country": "xx",
-   "blurb": "La 'voce d'oro' del Mali: canto mandingo e produzione moderna, un manifesto.",
+   "blurb": "Mali's 'golden voice': Mandingo song and modern production, a manifesto",
    "id": "salif-keita-soro",
    "artworkUrl": "https://i.discogs.com/yiYEb5ZGspMPLJJzZmhR6IKBYjVG4UjX_B7RY-DBKGk/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjU3/MDEtMTY4MTA0OTg0/OS00NDkyLmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Set",
    "year": 1990,
    "country": "xx",
-   "blurb": "Il mbalax al suo apice: tama, sabar e la voce più celebre del Senegal.",
+   "blurb": "Mbalax at its peak: tama, sabar drums and Senegal's most famous voice",
    "id": "youssou-n-dour-set",
    "artworkUrl": "https://i.discogs.com/Qhk5jgE7m83EzoBTpphUjNDYKw2ezeYag2SnMjzaZuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzQ1/OTYtMTMwNTc1MDQz/Ny5qcGVn.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Kaira",
    "year": 1988,
    "country": "xx",
-   "blurb": "Il primo album di kora solista della storia: il griot reinventa il suo strumento.",
+   "blurb": "The first-ever solo kora album: a griot reinvents his own instrument",
    "id": "toumani-diabate-kaira",
    "artworkUrl": "https://i.discogs.com/iGCp_jISss3RH-PQVIBMwTvdvVi_c1CI5JlC6XkGaRY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjgz/NzItMTU4NzIyMjM5/Ny01MTAwLmpwZWc.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "Pirates Choice",
    "year": 1989,
    "country": "xx",
-   "blurb": "L'incontro di Cuba e Senegal: rumba afro-latina prima del mbalax elettrico.",
+   "blurb": "Cuba meets Senegal: Afro-Latin rumba before electric mbalax",
    "id": "orchestra-baobab-pirates-choice",
    "artworkUrl": "https://i.discogs.com/NOpn5gAezdMXoM7xtDoK8aq1GaQkx5qvrOxnJ2Ct8gA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODU1/NzgtMTUwNTY3MjIw/MS00ODQ4LmpwZWc.jpeg"
   },
@@ -50,7 +51,7 @@
    "title": "Immigrés",
    "year": 1984,
    "country": "xx",
-   "blurb": "L'album che portò il mbalax in Europa: l'emigrazione senegalese cantata.",
+   "blurb": "The album that brought mbalax to Europe: Senegalese emigration set to song",
    "startHere": true,
    "id": "youssou-n-dour-immigres",
    "artworkUrl": "https://i.discogs.com/MiO8iUORK6O4KaPAeqkbEnF0HxwhMgCKBuG6KGYxYec/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzc0/NDAtMTY4NzA4MTI2/MC00NzcyLmpwZWc.jpeg"
@@ -60,7 +61,7 @@
    "title": "Ali and Toumani",
    "year": 2010,
    "country": "xx",
-   "blurb": "Secondo e ultimo duetto: kora e chitarra in dialogo postumo e sublime.",
+   "blurb": "Their second and final duet: kora and guitar in a sublime posthumous dialogue",
    "startHere": false,
    "id": "ali-farka-toure-toumani-diabate-ali-and-toumani",
    "artworkUrl": "https://i.discogs.com/auw65XtFDmawqdDJzO9f89aZw3RBSoR2Q1C1j0Lu4JE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTQx/MzYtMTQwNTc2ODgz/Mi0xNzU2LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "Moffou",
    "year": 2002,
    "country": "xx",
-   "blurb": "Ritorno all'acustico dopo anni di elettronica: il canto mandingo si spoglia.",
+   "blurb": "A return to acoustic after years of electronics: Mandingo song stripped bare",
    "startHere": false,
    "id": "salif-keita-moffou",
    "artworkUrl": "https://i.discogs.com/En2RmgaI-Bat-na0ndLM393lrPp2dEVrnz8p_C8GXqA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjA0/MzQ5LTE3MzMyMzg5/NTgtNTE2NS5qcGVn.jpeg"
@@ -80,7 +81,7 @@
    "title": "New Ancient Strings",
    "year": 1999,
    "country": "xx",
-   "blurb": "Due kora dialoganti: figli di maestri rifanno il classico dei loro padri.",
+   "blurb": "Two koras in dialogue: masters' sons remake their fathers' classic",
    "startHere": false,
    "id": "toumani-diabate-ballake-sissoko-new-ancient-strings",
    "artworkUrl": "https://i.discogs.com/4LiLqlSvyDUman2nLHhVRIHsyKwHeUmzdytSemnMljg/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTA1/NjU2LTE3MTA1MjAz/MTUtMzM1Ni5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "Lam Toro",
    "year": 1992,
    "country": "xx",
-   "blurb": "La voce alta del popolo fulani: griot pulaar tra tradizione e modernità.",
+   "blurb": "The soaring voice of the Fulani people: Pulaar griot between tradition and modernity",
    "startHere": false,
    "id": "baaba-maal-lam-toro",
    "artworkUrl": "https://i.discogs.com/7q_g3OiJirU31XEYT7ss2ONevMWKzVoDbBuVTb0pXzM/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTU2/NzEtMTQzNjMxOTk4/MS0yNzgxLmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Djam Leelii",
    "year": 1989,
    "country": "xx",
-   "blurb": "Acustico e intimo: due amici e la tradizione haalpulaar del nord Senegal.",
+   "blurb": "Acoustic and intimate: two friends and northern Senegal's Haalpulaar tradition",
    "startHere": false,
    "id": "baaba-maal-mansour-seck-djam-leelii",
    "artworkUrl": "https://i.discogs.com/zxD3cKwNkO6CSxScGpOG0EYoRWPxhxrKm7E6FzNBspY/rs:fit/g:sm/q:90/h:280/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjc4/MzUtMTMzOTY5NDc4/OC02MDEzLmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "Moussolou",
    "year": 1990,
    "country": "xx",
-   "blurb": "La voce del Wassoulou: canto femminile e diritti delle donne maliane.",
+   "blurb": "The voice of Wassoulou: women's song and the rights of Malian women",
    "startHere": false,
    "id": "oumou-sangare-moussolou",
    "artworkUrl": "https://i.discogs.com/oFqFxHpan37emRB4-Zk_5BxYP-srtl-d61gRZkxJMSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzOTU4/ODUtMTQ2MjUzNzYz/OC00MTYzLmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "The Syliphone Years",
    "year": 2004,
    "country": "xx",
-   "blurb": "L'orchestra nazionale guineana: griot elettrificato dell'era di Sékou Touré.",
+   "blurb": "Guinea's national orchestra: electrified griot music of the Sékou Touré era",
    "startHere": false,
    "id": "bembeya-jazz-national-the-syliphone-years",
    "artworkUrl": "https://i.discogs.com/68f1OZSwto5ddNLQGkirObwNN-HJwUEAXldlw-i9qUY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTEy/NDgtMTYwMjQ0NDE3/Ny01MTcwLmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Once Upon a Time in Senegal",
    "year": 2010,
    "country": "xx",
-   "blurb": "Il giovane Youssou N'Dour agli esordi: nascita del mbalax moderno.",
+   "blurb": "A young Youssou N'Dour at the start: the birth of modern mbalax",
    "startHere": false,
    "id": "etoile-de-dakar-once-upon-a-time-in-senegal",
    "artworkUrl": "https://i.discogs.com/KiAygeDq_QKlfqMeyIL2qxNK2ea0eC-e4l4F5DTjB68/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzE1/NzMtMTQ1MDM5NTAx/MC01MjUzLmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Niafunké",
    "year": 1999,
    "country": "xx",
-   "blurb": "Registrato nel villaggio natale: blues songhai radicato nella terra.",
+   "blurb": "Recorded in his home village: Songhai blues rooted in the land",
    "startHere": false,
    "id": "ali-farka-toure-niafunke",
    "artworkUrl": "https://i.discogs.com/NnMmN3P4g635YJ8y1ixhUsOn5mllhH2WFY0Ox-bbKc8/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzk2/Mi0xNTg3MDE5NTAy/LTUxNzcuanBlZw.jpeg"
@@ -150,7 +151,7 @@
    "title": "Bowmboï",
    "year": 2003,
    "country": "xx",
-   "blurb": "Voce raffinata e chitarra: il Mali che dialoga col Kronos Quartet.",
+   "blurb": "Refined voice and guitar: Mali in dialogue with the Kronos Quartet",
    "startHere": false,
    "id": "rokia-traore-bowmboi",
    "artworkUrl": "https://i.discogs.com/MaTGYn36mGUC8A7_rUt7T4nBo_NbOOkXazH8bsvDE0U/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjUy/MDktMTY5MDA0Mzk2/MS02MDE0LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Toumani & Sidiki",
    "year": 2014,
    "country": "xx",
-   "blurb": "Padre e figlio, due kora: 71 generazioni di griot in un duetto.",
+   "blurb": "Father and son, two koras: 71 generations of griot lineage in one duet",
    "startHere": false,
    "id": "toumani-diabate-sidiki-diabate-toumani-sidiki",
    "artworkUrl": "https://i.discogs.com/TR9ktk9bH9YRyM66IgcTknVZDqQlsXsFg_Hw7vshshI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NTMx/NTgtMTQwNTc2ODkx/MS0xMTM4LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Egypt",
    "year": 2004,
    "country": "xx",
-   "blurb": "Omaggio ai santi sufi con orchestra egiziana: Grammy per il world music.",
+   "blurb": "A tribute to Sufi saints with an Egyptian orchestra: a world music Grammy",
    "startHere": false,
    "id": "youssou-n-dour-egypt",
    "artworkUrl": "https://i.discogs.com/B_bk-TVBYT3v47HzvjeKcL7vdlEqA2Q0i20-j45EdKc/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mzc4/NTAtMTY5MDIyNjM2/OC01NDkyLmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Amen",
    "year": 1991,
    "country": "xx",
-   "blurb": "Con Joe Zawinul e Wayne Shorter: il mandingo incontra il jazz fusion.",
+   "blurb": "With Joe Zawinul and Wayne Shorter: Mandingo music meets jazz fusion",
    "startHere": false,
    "id": "salif-keita-amen",
    "artworkUrl": "https://i.discogs.com/6AcBiarE2OY9Xw9MdFHrlVL9NuHE1qqhlRpPdPhEyj8/rs:fit/g:sm/q:90/h:261/w:264/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzY0/MzgtMTMzMDA4ODgw/NC5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Né La Thiass",
    "year": 1996,
    "country": "xx",
-   "blurb": "Mbalax bayefall dolce e sincopato, prodotto da Youssou N'Dour.",
+   "blurb": "Sweet, syncopated Bay Fall mbalax, produced by Youssou N'Dour",
    "startHere": false,
    "id": "cheikh-lo-ne-la-thiass",
    "artworkUrl": "https://i.discogs.com/-WRRA7P6YpIBr1AqnRl1nHBMiJDHctX8uaP0jBxbs7U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODU0/MjQ5LTE3MDk1ODYx/NjctNDA1Ni5qcGVn.jpeg"
@@ -200,7 +201,7 @@
    "title": "Segu Blue",
    "year": 2007,
    "country": "xx",
-   "blurb": "Il ngoni, antenato del banjo, elevato a strumento solista bamana.",
+   "blurb": "The ngoni, ancestor of the banjo, elevated to a Bamana solo instrument",
    "startHere": false,
    "id": "bassekou-kouyate-ngoni-ba-segu-blue",
    "artworkUrl": "https://i.discogs.com/6kW71XMhhAlA3znpzstkKGhXAH6-vV8wPuFUq15moyg/rs:fit/g:sm/q:90/h:497/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjc0/NDctMTI1MjE5MTI4/Mi5qcGVn.jpeg"
@@ -210,7 +211,7 @@
    "title": "Chamber Music",
    "year": 2009,
    "country": "xx",
-   "blurb": "Kora e violoncello in conversazione da camera: intimità transculturale.",
+   "blurb": "Kora and cello in chamber conversation: cross-cultural intimacy",
    "startHere": false,
    "id": "ballake-sissoko-vincent-segal-chamber-music",
    "artworkUrl": "https://i.discogs.com/LleA5eXRuxl9EeD2OZUroKbfD7rpciZWe28Njvyczh0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTUx/MTMtMTUwMDIxNjM5/OS04MzA1LmpwZWc.jpeg"
@@ -220,7 +221,7 @@
    "title": "Kita Kan",
    "year": 1999,
    "country": "xx",
-   "blurb": "La grande griotte 'ngara': voce potente della tradizione mandinga femminile.",
+   "blurb": "The great 'ngara' griotte: a powerful voice in the female Mandinka tradition",
    "startHere": false,
    "id": "kandia-kouyate-kita-kan",
    "artworkUrl": "https://i.discogs.com/Ou8AVYmxEf98BDGkA4Q2blFu9wi38cJct6UaS8Jsn2w/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NDYz/OTEtMTY2NjIwODkx/OC05MDY1LmpwZWc.jpeg"

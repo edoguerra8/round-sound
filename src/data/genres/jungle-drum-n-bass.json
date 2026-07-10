@@ -7,14 +7,14 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Jungle & Drum'n'Bass: 20 album essenziali.",
+ "intro": "Jungle emerged from London and Bristol's early-1990s rave scene, speeding breakbeats up to frantic tempos and pairing them with sub-bass weight borrowed from reggae sound system culture. As the sound matured through the mid-1990s it split and refined into drum'n'bass, trading rave's chaos for tighter production, jazz inflections and increasingly technical, often darker sound design. Together they built one of dance music's most distinctly British lineages, forever chasing the tension between breakneck rhythm and bass-heavy weight.",
  "albums": [
   {
    "artist": "Goldie",
    "title": "Timeless",
    "year": 1995,
    "country": "gb",
-   "blurb": "La giungla diventa sinfonia: Inner City Life e l'ambizione del genere intero",
+   "blurb": "Jungle becomes symphony: Inner City Life and the ambition of an entire genre",
    "startHere": true,
    "id": "goldie-timeless",
    "artworkUrl": "https://i.discogs.com/8gSiaXzsyr1kYYAN6HONBuKNFSN-v2w7CW3EDweBgAo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/LTE2MDAwMDkwMTct/NjM2OC5qcGVn.jpeg"
@@ -24,7 +24,7 @@
    "title": "New Forms",
    "year": 1997,
    "country": "gb",
-   "blurb": "Mercury Prize al drum'n'bass: jazz, contrabbasso e futurismo di Bristol",
+   "blurb": "A Mercury Prize for drum'n'bass: jazz, double bass and Bristol futurism",
    "id": "roni-size-reprazent-new-forms",
    "artworkUrl": "https://i.discogs.com/w-YPWVfO54JfMcY3BmEY9WVCpymchpCd3V_iZxRJw4Q/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTI2/MjgtMTM3MzI5MDIx/Mi03Nzk1LmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Black Secret Technology",
    "year": 1995,
    "country": "gb",
-   "blurb": "La giungla più visionaria mai incisa: spiriti nel breakbeat",
+   "blurb": "The most visionary jungle record ever cut: spirits in the breakbeat",
    "id": "a-guy-called-gerald-black-secret-technology",
    "artworkUrl": "https://i.discogs.com/weYuo0Pz4TxUPNVb6pQxewEPhhPojqzFxZdgJ_NYRd8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTY4/LTE0OTQzODQ2NDkt/NjIzOC5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Hold Your Colour",
    "year": 2005,
    "country": "au",
-   "blurb": "Il drum'n'bass da arena: porta d'ingresso per un'intera generazione",
+   "blurb": "Arena drum'n'bass: the gateway for an entire generation",
    "id": "pendulum-hold-your-colour",
    "artworkUrl": "https://i.discogs.com/u-bF53dXJIybZJ0vKJJa67uLwUtfAgdtvj39X8Sz1RA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5ODE2/OC0xNTExMTgxOTgy/LTgwMTMuanBlZw.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Parallel Universe",
    "year": 1994,
    "country": "gb",
-   "blurb": "Dalla rave alla fantascienza jazz: il salto evolutivo dell'hardcore",
+   "blurb": "From rave to sci-fi jazz: hardcore's evolutionary leap",
    "startHere": false,
    "id": "4hero-parallel-universe",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/f6/4d/48/mzi.rkziufbe.jpg/600x600bb.jpg",
@@ -62,7 +62,7 @@
    "title": "Logical Progression",
    "year": 1996,
    "country": "gb",
-   "blurb": "Atmospheric drum'n'bass: la cattedrale Good Looking in compilation",
+   "blurb": "Atmospheric drum'n'bass: the Good Looking cathedral, compiled",
    "startHere": false,
    "id": "ltj-bukem-logical-progression",
    "artworkUrl": "https://i.discogs.com/nZ_9BTkuPJOFoLYI-EfhMfU7ac-wYi71MbBlkty9JC8/rs:fit/g:sm/q:90/h:526/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Njk2/Ni0xMjQ0MzI5ODEx/LmpwZWc.jpeg"
@@ -72,7 +72,7 @@
    "title": "Modus Operandi",
    "year": 1997,
    "country": "gb",
-   "blurb": "Batterie da orologiaio e arti marziali: il lato più cerebrale del genere",
+   "blurb": "Clockwork drums and martial arts: the genre's most cerebral side",
    "startHere": false,
    "id": "photek-modus-operandi",
    "artworkUrl": "https://i.discogs.com/seRihGMKR50WuOeVcJc4YZVCDWqE7hwpj0t-f9fnu8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA0/LTE1MjcxOTY1MjYt/MTM4My5qcGVn.jpeg"
@@ -82,7 +82,7 @@
    "title": "Wormhole",
    "year": 1998,
    "country": "gb",
-   "blurb": "Techstep definitivo: bassi neurotossici, paranoia di fine millennio",
+   "blurb": "Definitive techstep: neurotoxic bass, end-of-millennium paranoia",
    "startHere": false,
    "id": "ed-rush-optical-wormhole",
    "artworkUrl": "https://i.discogs.com/FMSF1ieQUDIMQGNwVRfZO1gIBbe0vs3HaGbwgC01tQw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzgt/MTMxMTM4MTEzOS5q/cGVn.jpeg"
@@ -92,7 +92,7 @@
    "title": "Musique Concrète",
    "year": 2001,
    "country": "gb",
-   "blurb": "Liquid funk d'autore: soul e discrezione, il più elegante della scena",
+   "blurb": "Liquid funk with an author's touch: soul and restraint, the scene's most elegant",
    "startHere": false,
    "id": "calibre-musique-concrete",
    "artworkUrl": "https://i.discogs.com/lXpAx8oehC__O558YSXY4uZR4xGKnz__f3B560ImRTQ/rs:fit/g:sm/q:90/h:451/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTI1/LTExMzAwMjYyOTYu/anBlZw.jpeg"
@@ -102,7 +102,7 @@
    "title": "The Deepest Cut",
    "year": 1995,
    "country": "gb",
-   "blurb": "Renegade Snares: piano rave ed emotività nella giungla intelligente",
+   "blurb": "Renegade Snares: rave piano and emotion in intelligent jungle",
    "startHere": false,
    "id": "omni-trio-the-deepest-cut",
    "artworkUrl": "https://i.discogs.com/_zzKfSk5bCz9YpSrsKGc_21XbcmF45JdjszglI0RIkM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NTkt/MTY1ODM2MjU3Ni01/NDE5LmpwZWc.jpeg"
@@ -112,7 +112,7 @@
    "title": "Colours",
    "year": 1997,
    "country": "gb",
-   "blurb": "Circles e il jazz-step: la faccia levigata della scena Metalheadz",
+   "blurb": "Circles and jazz-step: the polished face of the Metalheadz scene",
    "startHere": false,
    "id": "adam-f-colours",
    "artworkUrl": "https://i.discogs.com/AH92_RmLdVzQ2Qmw0e0tjIMzTAVDyrh2J-IgrtoScG8/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNDIz/LTE0MzAwOTY1NTEt/NDQ0OS5qcGVn.jpeg"
@@ -122,7 +122,7 @@
    "title": "Inside the Machine",
    "year": 2000,
    "country": "gb",
-   "blurb": "Neurofunk industriale: The Nine come spartiacque del nuovo secolo",
+   "blurb": "Industrial neurofunk: The Nine as the new century's watershed",
    "startHere": false,
    "id": "bad-company-inside-the-machine",
    "artworkUrl": "https://i.discogs.com/3H3hdLayM5BViZyXPuds1hGemIzaPRsm06z1M6U6YEg/rs:fit/g:sm/q:90/h:337/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mjcx/MDItMTU4MDYwMzM0/My00NDY5LmpwZWc.jpeg"
@@ -132,7 +132,7 @@
    "title": "Exorcise the Demons",
    "year": 1999,
    "country": "gb",
-   "blurb": "Darkstep paranoide e cinematografico: precisione da incubo",
+   "blurb": "Paranoid, cinematic darkstep: nightmare precision",
    "startHere": false,
    "id": "source-direct-exorcise-the-demons",
    "artworkUrl": "https://i.discogs.com/jhFJZA8kvcBzosYbXm2NlDdE6Eg1NqQ_VHpIkGGSrXc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDkt/MTYzMTYwNDE1MS03/MzcxLmpwZWc.jpeg"
@@ -142,7 +142,7 @@
    "title": "Form & Function",
    "year": 1998,
    "country": "gb",
-   "blurb": "Raccolta di 12 pollici chirurgici: il metodo Photek in vetrina",
+   "blurb": "A collection of surgical 12-inches: the Photek method on display",
    "startHere": false,
    "id": "photek-form-function",
    "artworkUrl": "https://i.discogs.com/wB3paz0BsX8ngQZde4zcrdEmAgqIkS6nV7gsZMp1gcs/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA1/LTEzMzQzMzAwNDku/anBlZw.jpeg"
@@ -152,7 +152,7 @@
    "title": "True Colours",
    "year": 2002,
    "country": "gb",
-   "blurb": "Liquid funk cinematografico: il romanticismo gallese di Hospital",
+   "blurb": "Cinematic liquid funk: Hospital's Welsh romanticism",
    "startHere": false,
    "id": "high-contrast-true-colours",
    "artworkUrl": "https://i.discogs.com/Wb62A1yWtmmsP1oJgF8m5eRXXTyercJojQuA_wxfZJg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMTk1/LTE1OTk3MjkyOTIt/MjIyMy5qcGVn.jpeg"
@@ -162,7 +162,7 @@
    "title": "Split the Atom",
    "year": 2010,
    "country": "xx",
-   "blurb": "Neurofunk olandese: sound design da laboratorio balistico",
+   "blurb": "Dutch neurofunk: sound design from a ballistics lab",
    "startHere": false,
    "id": "noisia-split-the-atom",
    "artworkUrl": "https://i.discogs.com/eXAfhzHCDICnSWcsacwh9S15U6G5bgsFmZWhbpQLIS8/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjI2/NDAtMTY1OTQ3NDk4/My05NzUwLmpwZWc.jpeg"
@@ -172,7 +172,7 @@
    "title": "The Gemini Principle",
    "year": 2008,
    "country": "gb",
-   "blurb": "L'autumnal drum'n'bass: mezzitoni e malinconia post-club",
+   "blurb": "Autumnal drum'n'bass: half-tones and post-club melancholy",
    "startHere": false,
    "id": "dbridge-the-gemini-principle",
    "artworkUrl": "https://i.discogs.com/AFg4AfrHD0JyiB31ezAQ56_3spEdsUoAcVO6Q1t3DIY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzYy/NjctMTYwMjc4MTMy/OC0yNjEyLmpwZWc.jpeg"
@@ -182,7 +182,7 @@
    "title": "Coded Language",
    "year": 1999,
    "country": "gb",
-   "blurb": "Bristol teorica e ossessiva: drum'n'bass come trattato di paranoia",
+   "blurb": "Theoretical, obsessive Bristol: drum'n'bass as a treatise on paranoia",
    "startHere": false,
    "id": "krust-coded-language",
    "artworkUrl": "https://i.discogs.com/Ypv2dfc-GobLKGyKzg4y_rxwHyvrbn1RASMq892iY6w/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzM3/LTE2MDMwNTIwNjct/NTE0Mi5qcGVn.jpeg"
@@ -192,7 +192,7 @@
    "title": "The Dark Side: Hardcore Drum & Bass Style",
    "year": 1993,
    "country": "gb",
-   "blurb": "La compilation che documenta la mutazione darkcore",
+   "blurb": "The compilation that documents the darkcore mutation",
    "startHere": false,
    "id": "aavv-the-dark-side-hardcore-drum-bass-style"
   },
@@ -201,10 +201,11 @@
    "title": "Big Bad Bass",
    "year": 2002,
    "country": "gb",
-   "blurb": "I costruttori di bassi per eccellenza: Valve Sound System su disco",
+   "blurb": "The ultimate bass builders: the Valve Sound System, on record",
    "startHere": false,
    "id": "dillinja-lemon-d-big-bad-bass",
    "artworkUrl": "https://i.discogs.com/zMrd9RRaNlEuFCqbs6RfzozDfogNSvBT6rhTqnuFZ88/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTUz/LTE1MjUxOTAwNzUt/ODIxMS5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Jungle coalesced in the early 1990s out of hardcore rave, sped-up breakbeats and Jamaican sound system bass pressure, its pirate-radio energy crystallizing into a distinct London sound before A Guy Called Gerald and Goldie pushed it toward more ambitious, orchestral territory; Goldie's Timeless (1995) and its epic title track proved jungle could carry symphonic weight without losing its rave urgency. Bristol built a parallel, jazzier strain around Roni Size and Reprazent, whose Mercury Prize-winning New Forms fused double bass and future-jazz sensibility with breakbeat science, while LTJ Bukem's Good Looking label defined a smoother, atmospheric drum'n'bass sound.\n\nBy the late 1990s the genre had hardened into darker, more technical subgenres: Photek's forensic precision, Ed Rush & Optical's techstep paranoia and Bad Company's industrial neurofunk pushed the music toward cinematic dread and surgical sound design, a direction Dutch producers Noisia later carried into the 2010s. Meanwhile labels like Hospital Records, through artists such as High Contrast, kept a melodic, liquid funk strand alive, and Pendulum's rock-inflected sound brought drum'n'bass to festival mainstages, proving a genre born in London warehouses could still fill arenas decades on."
 }

@@ -7,14 +7,14 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Free Improvisation: 21 album essenziali.",
+ "intro": "Free improvisation abandons composed structure entirely, treating spontaneous, unplanned interaction between musicians as the music itself, without reference to jazz changes, tonal center, or fixed pulse. It coalesced in mid-1960s London and continental Europe around AMM and guitarist Derek Bailey, who theorized it as \"non-idiomatic\" playing free of any stylistic inheritance, jazz included. From there it spread across Britain, the Netherlands, and Germany, each scene developing its own instrumental language and philosophy of collective listening.",
  "albums": [
   {
    "artist": "AMM",
    "title": "AMMMusic",
    "year": 1966,
    "country": "xx",
-   "blurb": "Debutto seminale dell'improvvisazione libera radicale britannica.",
+   "blurb": "A seminal debut of radical British free improvisation",
    "startHere": true,
    "id": "amm-ammmusic",
    "artworkUrl": "https://i.discogs.com/B7i7F0L_TyvO8GugJB1RiJRMP7ZA8edqcKCKW089eb4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Nzk5/NTYtMTc0ODg4NTEy/Ny05MzE0LmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "Monoceros",
    "year": 1978,
    "country": "xx",
-   "blurb": "Sax soprano in solo e respirazione circolare: un flusso ininterrotto di suono.",
+   "blurb": "Solo soprano sax and circular breathing: an unbroken stream of sound",
    "id": "evan-parker-monoceros",
    "artworkUrl": "https://i.discogs.com/JSAo2Tf3gqPMLXw15Izwla9nSQLEtus61f0gma01Y68/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MzU5/Ny0xMzM0ODE0MDU1/LmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Machine Gun",
    "year": 1968,
    "country": "de",
-   "blurb": "Free jazz europeo brutale: il sax come mitragliatrice, da qui il titolo.",
+   "blurb": "Brutal European free jazz: the sax as machine gun, hence the title",
    "id": "peter-brotzmann-octet-machine-gun",
    "artworkUrl": "https://i.discogs.com/sN_alObe3olHPfEXA2VfZmtv7U8fKG3Ekn-AipfCs0w/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjE2/NjMtMTc2NTMxMjAy/My0zNTk5LmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Ballads",
    "year": 2002,
    "country": "xx",
-   "blurb": "Il grande innovatore della chitarra atonale rilegge, a modo suo, gli standard.",
+   "blurb": "The great atonal-guitar innovator reinterprets standards his own way",
    "startHere": false,
    "id": "derek-bailey-ballads",
    "artworkUrl": "https://i.discogs.com/ndVFt2z3arjtPmwn0M9hNHJhcSYd_Pre6-w0czZm670/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDIw/NC0xMzc1NDA5MDI1/LTMwNzIuanBlZw.jpeg"
@@ -52,7 +52,7 @@
    "title": "The Topography of the Lungs",
    "year": 1970,
    "country": "xx",
-   "blurb": "Primo disco della Incus con Evan Parker: il manifesto dell'improv inglese.",
+   "blurb": "Incus's first record, with Evan Parker: the manifesto of British improv",
    "startHere": false,
    "id": "derek-bailey-han-bennink-the-topography-of-the-lungs",
    "artworkUrl": "https://i.discogs.com/Jsahi3Zz3cn9TMJuilCxjVNZWb9k21Lb3ScPpjpyXvs/rs:fit/g:sm/q:90/h:404/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDEy/OC0xMjI3NDg3NzUx/LmpwZWc.jpeg"
@@ -62,7 +62,7 @@
    "title": "Sex",
    "year": 1989,
    "country": "au",
-   "blurb": "Un'unica improvvisazione di un'ora che cresce per accumulo ipnotico.",
+   "blurb": "A single hour-long improvisation that builds through hypnotic accumulation",
    "startHere": false,
    "id": "the-necks-sex",
    "artworkUrl": "https://i.discogs.com/ecAyC0bYYbU3QRn-XKHplf34M6fMi10UqP7-qB-uGfM/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwODgy/MC0xNjE2MzI1MTE3/LTkwOTMuanBlZw.jpeg"
@@ -72,7 +72,7 @@
    "title": "Guitar Solos",
    "year": 1974,
    "country": "xx",
-   "blurb": "La chitarra preparata come orchestra di rumori: pietra migliare dell'improv.",
+   "blurb": "Prepared guitar as an orchestra of noise: a cornerstone of improv",
    "startHere": false,
    "id": "fred-frith-guitar-solos",
    "artworkUrl": "https://i.discogs.com/yi9mMcDpPpu0WgM_bZKQQTZyk2OWl0NeYp3qRvzX2ow/rs:fit/g:sm/q:90/h:557/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDk0/MC0xMjQ0MzA2Nzk0/LmpwZWc.jpeg"
@@ -82,7 +82,7 @@
    "title": "The Big Gundown",
    "year": 1986,
    "country": "us",
-   "blurb": "Rilettura frammentata di Morricone: improv, jazz e cut-up in collisione.",
+   "blurb": "A fragmented reworking of Morricone: improv, jazz, and cut-up collide",
    "startHere": false,
    "id": "john-zorn-the-big-gundown",
    "artworkUrl": "https://i.discogs.com/cMkXX4ALm9E-c6xnpGGmUG4kmsoysYGoxau42S2rHUY/rs:fit/g:sm/q:90/h:575/w:572/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTg4/MzEtMTQxNzI4OTE5/OS00MDEwLmpwZWc.jpeg"
@@ -92,7 +92,7 @@
    "title": "The Forest and the Zoo",
    "year": 1967,
    "country": "us",
-   "blurb": "Improvvisazione totale registrata dal vivo a Buenos Aires, senga rete.",
+   "blurb": "Total improvisation recorded live in Buenos Aires, without a net",
    "startHere": false,
    "id": "steve-lacy-the-forest-and-the-zoo",
    "artworkUrl": "https://i.discogs.com/Tu_lO8nnQdsT64tP_WMGZyA-41mkrQ04DD2GzvcWIdA/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTEw/NTEtMTYxMzc1NTY3/NS0yOTY0LmpwZWc.jpeg"
@@ -102,7 +102,7 @@
    "title": "Aida",
    "year": 1980,
    "country": "xx",
-   "blurb": "Solo per chitarra: il documento più puro della sua idiomatica anti-idioma.",
+   "blurb": "Solo guitar: the purest document of his anti-idiomatic idiom",
    "startHere": false,
    "id": "derek-bailey-aida",
    "artworkUrl": "https://i.discogs.com/wnV6B2LYE93V76NYGU041S89_cyYiXzOwgVZXlBmLO4/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTU4/NzEtMTI5NjUxMDg5/MC5qcGVn.jpeg"
@@ -112,7 +112,7 @@
    "title": "Tracks",
    "year": 1983,
    "country": "xx",
-   "blurb": "Il trio storico di Parker: interplay serrato e telepatico tra sax, basso e batteria.",
+   "blurb": "Parker's historic trio: tight, telepathic interplay of sax, bass, and drums",
    "startHere": false,
    "id": "evan-parker-barry-guy-paul-lytton-tracks",
    "artworkUrl": "https://i.discogs.com/pIVZa8poFnsfydmI9a2X9hiImtZ3FpM6dbnoF0QMozM/rs:fit/g:sm/q:90/h:404/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDIz/NC0xMjMzNjAwNzcy/LmpwZWc.jpeg"
@@ -122,7 +122,7 @@
    "title": "Fables",
    "year": 1980,
    "country": "xx",
-   "blurb": "Dal festival Company di Bailey: incontri improvvisati fra musicisti eterogenei.",
+   "blurb": "From Bailey's Company festival: improvised encounters among disparate musicians",
    "startHere": false,
    "id": "company-fables",
    "artworkUrl": "https://i.discogs.com/EjUNRyXAIwoVAhIRo3NUeZLDlHnH-Nbc_KHpAiP-cq0/rs:fit/g:sm/q:90/h:346/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjc0/MDYtMTM0NDY2Mjk1/NS0xMjAyLmpwZWc.jpeg"
@@ -132,7 +132,7 @@
    "title": "Live in Wuppertal",
    "year": 1973,
    "country": "de",
-   "blurb": "La grande orchestra free europea di Alexander von Schlippenbach in azione.",
+   "blurb": "Alexander von Schlippenbach's great European free orchestra in action",
    "startHere": false,
    "id": "globe-unity-orchestra-live-in-wuppertal",
    "artworkUrl": "https://i.discogs.com/XDNMBOUl9CdBJJQ2NEQHMzK5jg3TM8TZazupuaiRmdA/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDY1/ODQtMTYyMzMyNzM3/OC0xMTc0LmpwZWc.jpeg"
@@ -142,7 +142,7 @@
    "title": "Groupcomposing",
    "year": 1970,
    "country": "xx",
-   "blurb": "L'anima dadaista e teatrale dell'improvvisazione olandese.",
+   "blurb": "The dadaist, theatrical soul of Dutch improvisation",
    "startHere": false,
    "id": "han-bennink-misha-mengelberg-icp-groupcomposing",
    "artworkUrl": "https://i.discogs.com/mY1ba4eRSUiTjYGXcSYfu1CQjo0f5N8RpeoZ9bZwDvs/rs:fit/g:sm/q:90/h:303/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzA3/MDktMTIxNTk4OTU0/MS5qcGVn.jpeg"
@@ -152,7 +152,7 @@
    "title": "A Dimension of Perfectly Ordinary Reality",
    "year": 2003,
    "country": "xx",
-   "blurb": "La chitarra da tavolo di AMM diventa manifesto dell'improv elettroacustico.",
+   "blurb": "AMM's tabletop guitar becomes a manifesto of electroacoustic improv",
    "startHere": false,
    "id": "keith-rowe-a-dimension-of-perfectly-ordinary-reality"
   },
@@ -161,7 +161,7 @@
    "title": "The Baptised Traveller",
    "year": 1969,
    "country": "xx",
-   "blurb": "Il batterista che riscrisse il ritmo dell'improv europeo, con Bailey al fianco.",
+   "blurb": "The drummer who rewrote European improv's rhythm, with Bailey at his side",
    "startHere": false,
    "id": "tony-oxley-the-baptised-traveller",
    "artworkUrl": "https://i.discogs.com/exd2xRLyH1c0WQTHO4YqukgM2HNlhf6rOb2PyXhTDPQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTgx/OS0xNDMyMzk1OTg5/LTg4MzYuanBlZw.jpeg"
@@ -171,7 +171,7 @@
    "title": "Toward the Margins",
    "year": 1997,
    "country": "xx",
-   "blurb": "Improv acustica processata in tempo reale dall'elettronica: un ponte sonoro.",
+   "blurb": "Acoustic improv processed live by electronics: a sonic bridge",
    "startHere": false,
    "id": "evan-parker-electro-acoustic-ensemble-toward-the-margins",
    "artworkUrl": "https://i.discogs.com/87nnXlh8oABqSm9jHoyWtQlmzjBap_psLSNL-7ntmeg/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODM4/LTEzNzY2ODA1MjEt/MTU1Ni5qcGVn.jpeg"
@@ -181,7 +181,7 @@
    "title": "Ode",
    "year": 1972,
    "country": "xx",
-   "blurb": "Grande affresco che coniuga scrittura e improvvisazione orchestrale.",
+   "blurb": "A grand fresco combining notated writing and orchestral improvisation",
    "startHere": false,
    "id": "barry-guy-london-jazz-composers-orchestra-ode",
    "artworkUrl": "https://i.discogs.com/8zDWf7L7ENACHFr2_-gjsqCNoc0-40-TRPGtjFjgp-M/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDIz/NDQtMTY5MDQ4ODA4/Ni0yNTcyLmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "Snuff Jazz",
    "year": 1990,
    "country": "us",
-   "blurb": "Free noise americano: due sax e chitarra spinti oltre ogni soglia.",
+   "blurb": "American free noise: two saxes and guitar pushed past every threshold",
    "startHere": false,
    "id": "borbetomagus-snuff-jazz",
    "artworkUrl": "https://i.discogs.com/DaspNEgIaG3PH467ieMPEiG_iN2rZPWSm7KDRCDrLDs/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTgx/OS0xMTkxODIxNTc5/LmpwZWc.jpeg"
@@ -201,7 +201,7 @@
    "title": "Was It Me?",
    "year": 1977,
    "country": "de",
-   "blurb": "Duo di percussioni e oggetti: improvvisazione come esplorazione timbrica.",
+   "blurb": "A duo of percussion and objects: improvisation as timbral exploration",
    "startHere": false,
    "id": "paul-lovens-paul-lytton-was-it-me",
    "artworkUrl": "https://i.discogs.com/-kIlQgf5K2rHaI4PL-e4qmtRxQHYvpCoVK5joEPHKDo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjUy/OC0xMzY5MDA1Njg3/LTYwNjkuanBlZw.jpeg"
@@ -211,10 +211,11 @@
    "title": "Alterations",
    "year": 1980,
    "country": "xx",
-   "blurb": "Quartetto anarchico con Beresford e Toop: improv giocosa e imprevedibile.",
+   "blurb": "An anarchic quartet with Beresford and Toop: playful, unpredictable improv",
    "startHere": false,
    "id": "alterations-alterations",
    "artworkUrl": "https://i.discogs.com/wYSA9YFqzYUxSdnjEJlpiAJI8nqXaaCZdrvChIDZ1Hk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njc1/NTctMTQzNzczNTIx/MS0yMTUyLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "AMM's 1966 debut album, blending free jazz roots with electronic and everyday sound sources, marked the movement's arrival in Britain, closely followed by Derek Bailey's radical reinvention of the guitar as an atonal, gesture-based instrument free of harmonic convention. Bailey codified the philosophy as \"non-idiomatic improvisation\" and organized the Company festivals, ad hoc gatherings that threw together improvisers from wildly different backgrounds. Saxophonist Evan Parker developed extended techniques like circular breathing into an entirely new solo vocabulary, while in Germany, Peter Brotzmann's 'Machine Gun' brought free improvisation's most violent, maximalist energy to European free jazz.\n\nThe Netherlands developed its own dadaist, playful strand through Han Bennink and Misha Mengelberg's Instant Composers Pool, contrasting with the more austere British approach, while ensembles like the Globe Unity Orchestra and Barry Guy's London Jazz Composers Orchestra scaled improvisation up to large-group and orchestral dimensions, blending notated structure with open interplay. By the 1980s and 90s the discipline had expanded into electroacoustic territory through Keith Rowe's tabletop guitar experiments and Evan Parker's electronically processed ensembles, while American practitioners like Borbetomagus pushed the aesthetic toward noise extremity, cementing free improvisation as a genuinely international, endlessly self-renewing practice."
 }

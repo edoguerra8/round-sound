@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Barocca: 20 album essenziali.",
+ "intro": "Baroque music built ornament, counterpoint, and dramatic contrast into a European court and church art form spanning roughly 1600 to 1750. Bach, Vivaldi, and Handel are its towering names, but the room also holds the historically-informed performance movement that, starting in the 1970s, stripped away centuries of Romantic reinterpretation to recover the music's original bite.",
+ "history": "The Baroque era grew out of the Italian invention of opera and the concerto around 1600, formalizing the basso continuo, ornamented melodic line, and terraced dynamics that define the style. Corelli codified the concerto grosso, Vivaldi multiplied it into hundreds of dazzling instrumental works, and in Germany Bach fused Italian concerto form with dense Lutheran counterpoint to reach the era's outer limits of complexity, from the Brandenburg Concertos to The Art of Fugue. Handel, working between Italy, Germany, and England, brought Baroque grandeur into public opera houses and royal ceremony with works like Water Music, while French composers such as Rameau and Couperin cultivated a more ornamental, dance-inflected keyboard style.\n\nThe 20th century recording era first canonized Baroque music through modern-instrument readings by pianists like Gould, Richter, and Horowitz, who treated Bach and Scarlatti as timeless keyboard literature. From the 1970s onward, the historically-informed performance movement, led by figures like Trevor Pinnock, Christopher Hogwood, and Jordi Savall, rebuilt the repertoire on period instruments and original tempos, restoring its dance rhythms and theatrical edge. Both traditions coexist today, and Baroque's legacy of structural clarity and expressive ornament still underpins classical harmony and counterpoint.",
  "albums": [
   {
    "artist": "Johann Sebastian Bach",
    "title": "Variazioni Goldberg (Glenn Gould)",
    "year": 1981,
    "country": "ca",
-   "blurb": "L'incisione del 1981: il testamento di Gould, meditativo e definitivo.",
+   "blurb": "The 1981 recording: Gould's testament, meditative and definitive",
    "id": "johann-sebastian-bach-variazioni-goldberg-glenn-gould"
   },
   {
@@ -22,7 +23,7 @@
    "title": "Suites per violoncello solo (Pablo Casals)",
    "year": 1939,
    "country": "es",
-   "blurb": "Casals le riscoprì e le incise per primo: documento fondativo del disco classico.",
+   "blurb": "Casals rediscovered and first recorded them: the founding document of classical records",
    "startHere": true,
    "id": "johann-sebastian-bach-suites-per-violoncello-solo-pablo-casals",
    "artworkUrl": "https://i.discogs.com/SUrvQV6UWYcwgfDUFwsWrUuISIrZ0ObNfSHM5Rr0DEg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4ODYz/MjgtMTQwNTQyNzYx/NC0yMDI3LmpwZWc.jpeg"
@@ -32,7 +33,7 @@
    "title": "Concerti Brandeburghesi (Trevor Pinnock, The English Concert)",
    "year": 1982,
    "country": "xx",
-   "blurb": "La rivoluzione degli strumenti originali al suo momento più fresco.",
+   "blurb": "The original-instrument revolution at its freshest",
    "id": "johann-sebastian-bach-concerti-brandeburghesi-trevor-pinnock-the-english-concert",
    "artworkUrl": "https://i.discogs.com/YPeHPwk-8DQjiKObnJgy-jEhoUZlaCld5SD5uj0wMao/rs:fit/g:sm/q:90/h:461/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDMz/MDY3LTE2MDc3MTcz/NjMtMjIxMC5qcGVn.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "Le quattro stagioni (Il Giardino Armonico)",
    "year": 1993,
    "country": "it",
-   "blurb": "L'incisione che tolse la patina: Vivaldi selvaggio, teatrale, italiano.",
+   "blurb": "The recording that stripped the varnish off: wild, theatrical, Italian Vivaldi",
    "id": "antonio-vivaldi-le-quattro-stagioni-il-giardino-armonico",
    "artworkUrl": "https://i.discogs.com/19O-YBVleVlYBkmcNncj-61-J4XTRvTSoB3RW2Z12QQ/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTM1/NzEtMTc0NTk1MTE5/Mi00OTI1LmpwZWc.jpeg"
   },
@@ -50,7 +51,7 @@
    "title": "Sonate e Partite per violino solo (Nathan Milstein)",
    "year": 1975,
    "country": "us",
-   "blurb": "La seconda integrale DG: purezza di linea senza retorica.",
+   "blurb": "The second complete DG set: purity of line without rhetoric",
    "startHere": false,
    "id": "johann-sebastian-bach-sonate-e-partite-per-violino-solo-nathan-milstein",
    "artworkUrl": "https://i.discogs.com/5c2E5SK1Mt8TeVUOs_CyIv2A_slKCwa-HaD36bzaCZ8/rs:fit/g:sm/q:90/h:558/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjY4/MzE3LTE2NDE3NDA2/MTItOTYyMC5qcGVn.jpeg"
@@ -60,7 +61,7 @@
    "title": "Il clavicembalo ben temperato (Sviatoslav Richter)",
    "year": 1973,
    "country": "ru",
-   "blurb": "Bach al pianoforte come cattedrale: lentezze abissali, concentrazione totale.",
+   "blurb": "Bach on piano as cathedral: abyssal slowness, total concentration",
    "startHere": false,
    "id": "johann-sebastian-bach-il-clavicembalo-ben-temperato-sviatoslav-richter",
    "artworkUrl": "https://i.discogs.com/SroRUYdT_HC7mmC-RVAY6YyZQfTjiPQwSJ205AxSGww/rs:fit/g:sm/q:90/h:378/w:378/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzk0/MzU5LTE2NDI4NTA5/NjEtOTAxMy5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "Water Music (Trevor Pinnock, The English Concert)",
    "year": 1983,
    "country": "xx",
-   "blurb": "Splendore cerimoniale senza pesantezza: il riferimento su strumenti d'epoca.",
+   "blurb": "Ceremonial splendor without heaviness: the period-instrument reference",
    "startHere": false,
    "id": "georg-friedrich-handel-water-music-trevor-pinnock-the-english-concert",
    "artworkUrl": "https://i.discogs.com/dTOHh9hv9v258au7uUqvh-Kna1ZEhsCEUw25QUQA_xA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODkw/MTUtMTM0NDQ2Mjk2/NC03NzcxLmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Sonate (Vladimir Horowitz)",
    "year": 1964,
    "country": "us",
-   "blurb": "Scarlatti al pianoforte come gioiello: virtuosismo e ironia perfetti.",
+   "blurb": "Scarlatti on piano as jewelry: perfect virtuosity and irony",
    "startHere": false,
    "id": "domenico-scarlatti-sonate-vladimir-horowitz"
   },
@@ -89,7 +90,7 @@
    "title": "Nouvelles Suites (Alexandre Tharaud)",
    "year": 2001,
    "country": "fr",
-   "blurb": "Il disco che ha riportato Rameau al pianoforte moderno: stile e nervosismo.",
+   "blurb": "The record that brought Rameau back to modern piano: style and nervous energy",
    "startHere": false,
    "id": "jean-philippe-rameau-nouvelles-suites-alexandre-tharaud",
    "artworkUrl": "https://i.discogs.com/KmgOd-m62sJUcUYPQhfq2N2WDSa7oziKZywVaMMaxeM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDIx/NTQ0LTE2MTExNzIz/MTgtODgxMy5qcGVn.jpeg"
@@ -99,7 +100,7 @@
    "title": "Sonate del Rosario (Andrew Manze)",
    "year": 2004,
    "country": "xx",
-   "blurb": "Il ciclo visionario in scordatura: Manze mistico e virtuosistico.",
+   "blurb": "The visionary scordatura cycle: Manze mystical and virtuosic",
    "startHere": false,
    "id": "heinrich-ignaz-franz-biber-sonate-del-rosario-andrew-manze"
   },
@@ -108,7 +109,7 @@
    "title": "L'arte della fuga (Musica Antiqua Köln)",
    "year": 1984,
    "country": "de",
-   "blurb": "Goebel rende teso e drammatico l'ultimo enigma bachiano.",
+   "blurb": "Goebel makes Bach's final riddle tense and dramatic",
    "startHere": false,
    "id": "johann-sebastian-bach-l-arte-della-fuga-musica-antiqua-koln"
   },
@@ -117,7 +118,7 @@
    "title": "Opere per organo (Helmut Walcha)",
    "year": 1956,
    "country": "de",
-   "blurb": "L'organista cieco che sapeva tutto a memoria: autorità assoluta.",
+   "blurb": "The blind organist who knew it all by heart: absolute authority",
    "startHere": false,
    "id": "johann-sebastian-bach-opere-per-organo-helmut-walcha"
   },
@@ -126,7 +127,7 @@
    "title": "Concerti per violino (Arthur Grumiaux)",
    "year": 1964,
    "country": "be",
-   "blurb": "Eleganza belga su strumenti moderni: cantabile impeccabile.",
+   "blurb": "Belgian elegance on modern instruments: impeccable cantabile",
    "startHere": false,
    "id": "johann-sebastian-bach-concerti-per-violino-arthur-grumiaux"
   },
@@ -135,7 +136,7 @@
    "title": "L'estro armonico (Academy of Ancient Music, Hogwood)",
    "year": 1981,
    "country": "xx",
-   "blurb": "La raccolta che insegnò il concerto all'Europa, in veste filologica.",
+   "blurb": "The set that taught Europe the concerto, in scholarly period dress",
    "startHere": false,
    "id": "antonio-vivaldi-l-estro-armonico-academy-of-ancient-music-hogwood",
    "artworkUrl": "https://i.discogs.com/EfKCcndTT77QVM636pxZ8qvJUSB23Kbi1bNgxia48Y4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODcz/MzU1LTE3Mjc3NzQ4/MDctNjI2MC5qcGVn.jpeg"
@@ -145,7 +146,7 @@
    "title": "Concerti grossi op.6 (Academy of St Martin, Marriner)",
    "year": 1968,
    "country": "xx",
-   "blurb": "Il vertice strumentale di Händel in lettura classica e cantabile.",
+   "blurb": "Handel's instrumental peak in a classical, singing reading",
    "startHere": false,
    "id": "georg-friedrich-handel-concerti-grossi-op-6-academy-of-st-martin-marriner",
    "artworkUrl": "https://i.discogs.com/moohVSOodsoQfIZ1gTSJLCF2zPup00HV3AhiLUItO9s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MjYx/MTItMTY4MDc2NDky/OS02NDQ3LmpwZWc.jpeg"
@@ -155,7 +156,7 @@
    "title": "Concerti grossi op.6 (Ensemble 415, Banchini)",
    "year": 1992,
    "country": "xx",
-   "blurb": "Il modello di tutto il concerto grosso, restituito con nobiltà.",
+   "blurb": "The model for the entire concerto grosso, played with nobility",
    "startHere": false,
    "id": "arcangelo-corelli-concerti-grossi-op-6-ensemble-415-banchini",
    "artworkUrl": "https://i.discogs.com/tGQ5QM9fiAQuuomycVdFIupyM3SRYMdp9IOawcdbvXM/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTEy/NDE4LTE1MTAwNzEw/MjEtNTg3MS5qcGVn.jpeg"
@@ -165,7 +166,7 @@
    "title": "Tic Toc Choc (Alexandre Tharaud)",
    "year": 2007,
    "country": "fr",
-   "blurb": "Couperin al pianoforte: grazia francese, tocco cristallino.",
+   "blurb": "Couperin on piano: French grace, crystalline touch",
    "startHere": false,
    "id": "francois-couperin-tic-toc-choc-alexandre-tharaud",
    "artworkUrl": "https://i.discogs.com/gZil_Tf5WMRpR67lxA-xD_870f6T5mdaIH-WJeEizvg/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzY2/NDQtMTQ4NjYxNjY3/Ny04MjYyLmpwZWc.jpeg"
@@ -175,7 +176,7 @@
    "title": "Pièces de viole (Jordi Savall)",
    "year": 1976,
    "country": "es",
-   "blurb": "La viola da gamba come voce umana: Savall prima della celebrità.",
+   "blurb": "The viola da gamba as human voice: Savall before fame",
    "startHere": false,
    "id": "marin-marais-pieces-de-viole-jordi-savall",
    "artworkUrl": "https://i.discogs.com/Pq7oNYudgY2UOl3IMoT5JLlymsRnxoYCCrFAJJSEDV0/rs:fit/g:sm/q:90/h:374/w:383/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODUw/MTUtMTU1NjUzODg1/NS04Mzc4LmpwZWc.jpeg"
@@ -185,7 +186,7 @@
    "title": "Tafelmusik (Musica Antiqua Köln)",
    "year": 1988,
    "country": "de",
-   "blurb": "Il Telemann migliore: invenzione inesauribile, esecuzione affilata.",
+   "blurb": "Telemann at his best: inexhaustible invention, razor-sharp performance",
    "startHere": false,
    "id": "georg-philipp-telemann-tafelmusik-musica-antiqua-koln",
    "artworkUrl": "https://i.discogs.com/A7PWBUS_SpuRn5qbDBkVgyUibXwGKCN-x5hRrK_XK_0/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTQz/NDItMTcyNTc3ODk0/MC01MTM1LmpwZWc.jpeg"
@@ -195,7 +196,7 @@
    "title": "Fantasie per viole (Fretwork)",
    "year": 1995,
    "country": "xx",
-   "blurb": "Contrappunto inglese tardivo e malinconico: musica da camera assoluta.",
+   "blurb": "Late, melancholic English counterpoint: chamber music at its purest",
    "startHere": false,
    "id": "henry-purcell-fantasie-per-viole-fretwork"
   }

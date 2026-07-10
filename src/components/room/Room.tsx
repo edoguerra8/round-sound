@@ -12,7 +12,13 @@ import "../../styles/room.css";
 export default function Room() {
   const { genreId, albumId } = useParams();
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
+  const [showHistory, setShowHistory] = useState(false);
   const { genre, missing } = useGenre(genreId);
+
+  // the panel is per-room: collapse it again when walking into another room
+  useEffect(() => {
+    setShowHistory(false);
+  }, [genreId]);
 
   useEffect(() => {
     if (!genre) return;
@@ -83,6 +89,24 @@ export default function Room() {
             {genre.tier && <span className="room__tier"> · tier {genre.tier}</span>}
           </p>
           <p className="wall-text room__intro">{genre.intro}</p>
+          {genre.history && (
+            <>
+              <button
+                className="mono-label room__read-more"
+                onClick={() => setShowHistory((v) => !v)}
+                aria-expanded={showHistory}
+              >
+                {showHistory ? "− read less" : "+ read more"}
+              </button>
+              {showHistory && (
+                <div className="wall-text room__history">
+                  {genre.history.split("\n\n").map((para, i) => (
+                    <p key={i}>{para}</p>
+                  ))}
+                </div>
+              )}
+            </>
+          )}
           {genre.albums.some((a) => a.path) && (
             <p className="mono-label room__path-hint">
               the numbered sleeves mark a listening path — walk it in order

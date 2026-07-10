@@ -7,14 +7,14 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "MPB & Tropicália: 22 album essenziali.",
+ "intro": "MPB (Música Popular Brasileira) is the broad, sophisticated singer-songwriter tradition that emerged from bossa nova in 1960s Brazil, absorbing samba, folk and international pop into a literate, socially attuned popular song. Tropicália, its most radical offshoot, erupted in 1967-68 as a cultural movement that devoured rock, psychedelia, avant-garde art and Brazilian tradition indiscriminately, embodying a philosophy of cultural cannibalism that consumed foreign influence to remake it as something new. Both flourished, and were persecuted, under Brazil's military dictatorship, turning song into a coded form of resistance.",
  "albums": [
   {
    "artist": "Caetano Veloso, Gilberto Gil, Gal Costa e altri",
    "title": "Tropicália ou Panis et Circencis",
    "year": 1968,
    "country": "br",
-   "blurb": "Il manifesto collettivo della Tropicália: rottura pop, dada e antropofagia culturale.",
+   "blurb": "The collective manifesto of Tropicália: pop rupture, dada and cultural cannibalism",
    "startHere": true,
    "id": "caetano-veloso-gilberto-gil-gal-costa-e-altri-tropicalia-ou-panis-et-circencis"
   },
@@ -23,7 +23,7 @@
    "title": "Caetano Veloso",
    "year": 1968,
    "country": "br",
-   "blurb": "Esordio con 'Alegria, Alegria' e 'Tropicália': l'inno della rivoluzione psichedelica.",
+   "blurb": "A debut with 'Alegria, Alegria' and 'Tropicália': the anthem of the psychedelic revolution",
    "id": "caetano-veloso-caetano-veloso",
    "artworkUrl": "https://i.discogs.com/px7V2OYiWbFPviQEwdf62FrK-gsmKeHzs8-5hXXv3eo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTY4/NTQtMTU5NTAzMzcw/NC00Mzg4LmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Transa",
    "year": 1972,
    "country": "br",
-   "blurb": "Registrato nell'esilio londinese: 'You Don't Know Me' e groove ansioso di nostalgia.",
+   "blurb": "Recorded in London exile: 'You Don't Know Me' and a groove anxious with nostalgia",
    "id": "caetano-veloso-transa",
    "artworkUrl": "https://i.discogs.com/ESLdkc4P4HDbDwBBIoZojeh86hZdfftge3JDdrw3jqI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY3/MjAtMTQ1NzczNjQ1/NC0zMDExLmpwZWc.jpeg"
   },
@@ -41,7 +41,7 @@
    "title": "Clube da Esquina",
    "year": 1972,
    "country": "br",
-   "blurb": "Il vertice della MPB mineira: pop, prog e Ande in un doppio album senza pari.",
+   "blurb": "The peak of Minas Gerais MPB: pop, prog and Andean sounds in a peerless double album",
    "id": "milton-nascimento-lo-borges-clube-da-esquina",
    "artworkUrl": "https://i.discogs.com/w-JQlpNWejqoGIuC_61m_MmvjQgy5VbE55-6WIfxcUM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDM4/ODMtMTQ0NzgyNzgx/MS0yOTI4LmpwZWc.jpeg"
   },
@@ -50,7 +50,7 @@
    "title": "Construção",
    "year": 1971,
    "country": "br",
-   "blurb": "La title track, capolavoro di ingegneria verbale, è la più grande denuncia della dittatura.",
+   "blurb": "The title track, a masterpiece of verbal engineering, is the greatest indictment of the dictatorship",
    "id": "chico-buarque-construcao",
    "artworkUrl": "https://i.discogs.com/FgLq3mD3grlpFDDkiRGsx331K83af-HjQKTRmvjdS3E/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTMx/MTMtMTM3NDg1ODg2/NS00MDQ3LmpwZWc.jpeg"
   },
@@ -59,7 +59,7 @@
    "title": "Acabou Chorare",
    "year": 1972,
    "country": "br",
-   "blurb": "Comune hippie di Bahia: samba, rock e João Gilberto in un disco di pura gioia.",
+   "blurb": "A Bahian hippie commune: samba, rock and João Gilberto in a record of pure joy",
    "id": "novos-baianos-acabou-chorare",
    "artworkUrl": "https://i.discogs.com/UjsDEwdsXT3lDeroYTeu8S36WMbrm9Kx3PGNyAljLsc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0OTE4/NC0xMzUwOTU3OTgw/LTcyMDkuanBlZw.jpeg"
   },
@@ -68,7 +68,7 @@
    "title": "A Tábua de Esmeralda",
    "year": 1974,
    "country": "br",
-   "blurb": "Alchimia, samba-rock e mistica in uno dei dischi più amati del catalogo brasiliano.",
+   "blurb": "Alchemy, samba-rock and mysticism in one of the most beloved Brazilian records",
    "startHere": false,
    "id": "jorge-ben-a-tabua-de-esmeralda",
    "artworkUrl": "https://i.discogs.com/hClzdLfgKzR4pIXdRQKGpptzkgkvXYt2B8JSDQ_kqpI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDU1/NzQtMTcyMzg0MDQ5/Ny0xODE5LmpwZWc.jpeg"
@@ -78,7 +78,7 @@
    "title": "Gilberto Gil (Frevo Rasgado)",
    "year": 1968,
    "country": "br",
-   "blurb": "Debutto tropicalista con arrangiamenti di Rogério Duprat, tra baião e rock.",
+   "blurb": "A Tropicália debut arranged by Rogério Duprat, between baião and rock",
    "startHere": false,
    "id": "gilberto-gil-gilberto-gil-frevo-rasgado",
    "artworkUrl": "https://i.discogs.com/hLru_Krvg3vhNso-WU_d2ig5D_uifvU4JuKgf-7luVs/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODE1/NzQtMTUzODc5NTYy/MC01OTc0LmpwZWc.jpeg"
@@ -88,7 +88,7 @@
    "title": "Gal Costa",
    "year": 1969,
    "country": "br",
-   "blurb": "La voce della Tropicália esplode tra distorsioni e sensualità in 'Sebastiana'.",
+   "blurb": "The voice of Tropicália explodes with distortion and sensuality on 'Sebastiana'",
    "startHere": false,
    "id": "gal-costa-gal-costa",
    "artworkUrl": "https://i.discogs.com/dpwHCLv9fDk2d7ZEeEvj258MNTU7V-4um2fv4EL_4Fo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzQz/MzktMTI2NDMwNDE2/Ni5qcGVn.jpeg"
@@ -98,7 +98,7 @@
    "title": "Milagre dos Peixes",
    "year": 1973,
    "country": "br",
-   "blurb": "Voce senza parole per aggirare la censura: canto puro come strumento politico.",
+   "blurb": "Wordless voice to evade censorship: pure song as political instrument",
    "startHere": false,
    "id": "milton-nascimento-milagre-dos-peixes",
    "artworkUrl": "https://i.discogs.com/8mOvJ6Z9j9msp4j0HRC75-5NS3ep01vC58P6YdJY4qs/rs:fit/g:sm/q:90/h:480/w:489/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTYy/ODctMTI5NjMyMjkz/MS5qcGVn.jpeg"
@@ -108,7 +108,7 @@
    "title": "Expresso 2222",
    "year": 1972,
    "country": "br",
-   "blurb": "Al ritorno dall'esilio, reggae, baião e futurismo in un disco luminoso.",
+   "blurb": "Back from exile, reggae, baião and futurism in a luminous record",
    "startHere": false,
    "id": "gilberto-gil-expresso-2222",
    "artworkUrl": "https://i.discogs.com/vQ6Viv5TkxLxSj2crckTD8llafnMZ-iCDu0hH71HwJo/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDY5/NjgtMTQzNDQ3Mjc1/NC00ODY5LmpwZWc.jpeg"
@@ -118,7 +118,7 @@
    "title": "Elis",
    "year": 1972,
    "country": "br",
-   "blurb": "'Águas de Março' e interpretazioni sublimi: la più grande voce femminile della MPB.",
+   "blurb": "'Águas de Março' and sublime interpretations: the greatest female voice in MPB",
    "startHere": false,
    "id": "elis-regina-elis",
    "artworkUrl": "https://i.discogs.com/SzqudBc3ristzaDO7hareYGzaxiILAuMOen6rA88Emg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODc5/MzItMTQ4NzgxNDA5/OS04MDE4LmpwZWc.jpeg"
@@ -128,7 +128,7 @@
    "title": "Estudando o Samba",
    "year": 1976,
    "country": "br",
-   "blurb": "L'outsider concettuale della Tropicália decostruisce il samba con logica dada.",
+   "blurb": "Tropicália's conceptual outsider deconstructs samba with dada logic",
    "startHere": false,
    "id": "tom-ze-estudando-o-samba",
    "artworkUrl": "https://i.discogs.com/9ZSpQEbMZkCGGacSaBiXizDLpNJ0gTDaFgApwlAKRbA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjc4/ODM4LTE1NTMxMjE1/MzctMjM4NC5qcGVn.jpeg"
@@ -138,7 +138,7 @@
    "title": "Caetano Veloso (Álbum Branco)",
    "year": 1969,
    "country": "br",
-   "blurb": "Il secondo omonimo, inciso poco prima dell'esilio: elettrico, teso, visionario.",
+   "blurb": "The second self-titled record, cut just before exile: electric, tense, visionary",
    "startHere": false,
    "id": "caetano-veloso-caetano-veloso-album-branco"
   },
@@ -147,7 +147,7 @@
    "title": "Refazenda",
    "year": 1975,
    "country": "br",
-   "blurb": "Ritorno alle radici acustiche e rurali: serenità e maturità compositiva.",
+   "blurb": "A return to acoustic, rural roots: serenity and compositional maturity",
    "startHere": false,
    "id": "gilberto-gil-refazenda",
    "artworkUrl": "https://i.discogs.com/KUDmzETTsaJE0c4YzHcAZeP9cf9SmgheV0oQ0QjC1zo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Nzk3/NDgtMTI1NjQxNDI2/MC5qcGVn.jpeg"
@@ -157,7 +157,7 @@
    "title": "Minas",
    "year": 1975,
    "country": "br",
-   "blurb": "Il canto e i cori infantili di Minas Gerais in un disco di malinconia luminosa.",
+   "blurb": "The song and children's choirs of Minas Gerais in a record of luminous melancholy",
    "startHere": false,
    "id": "milton-nascimento-minas",
    "artworkUrl": "https://i.discogs.com/ZfNeDhzD_nd5c0iFvh4MSVS3BnjReHaDxqELmipKtnM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODgy/ODctMTM3NDg1OTk0/OC0xMjkxLmpwZWc.jpeg"
@@ -167,7 +167,7 @@
    "title": "Legal",
    "year": 1970,
    "country": "br",
-   "blurb": "Rock acido e chitarre di Lanny Gordin: la Gal più selvaggia e sperimentale.",
+   "blurb": "Acid rock and Lanny Gordin's guitars: Gal at her wildest and most experimental",
    "startHere": false,
    "id": "gal-costa-legal",
    "artworkUrl": "https://i.discogs.com/03gdS7lytl0FLw97ylYZIo3cMwn_-BWMgAInvz2wf34/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDI5/MzEtMTU0NjE3ODc3/OC03NTM0LmpwZWc.jpeg"
@@ -177,7 +177,7 @@
    "title": "Álibi",
    "year": 1978,
    "country": "br",
-   "blurb": "Primo disco brasiliano a superare il milione di copie, voce drammatica per eccellenza.",
+   "blurb": "The first Brazilian album to sell a million copies, the quintessential dramatic voice",
    "startHere": false,
    "id": "maria-bethania-alibi",
    "artworkUrl": "https://i.discogs.com/J-LCYgZtsBAU7gdRaysp-PhXrfV1k4efzIbTJTxRanM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTg0/MTItMTU4MzY4NzAw/OS05MDYzLmpwZWc.jpeg"
@@ -187,7 +187,7 @@
    "title": "Chico Buarque (Meus Caros Amigos)",
    "year": 1976,
    "country": "br",
-   "blurb": "Cronache della resistenza alla dittatura tra ironia amara e samba raffinato.",
+   "blurb": "Chronicles of resistance to the dictatorship, bitter irony and refined samba",
    "startHere": false,
    "id": "chico-buarque-chico-buarque-meus-caros-amigos",
    "artworkUrl": "https://i.discogs.com/dVaVPXR1g5CE_K31j-0CEtzP-m3CW6yaVsZreq-fGKE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzk5/NjAtMTQ5MjUyNzUw/MS04Mzc5LmpwZWc.jpeg"
@@ -197,7 +197,7 @@
    "title": "-Fa-Tal- Gal a Todo Vapor",
    "year": 1971,
    "country": "br",
-   "blurb": "Live incendiario che cattura la Gal tropicalista al culmine dell'intensità scenica.",
+   "blurb": "An incendiary live album that captures Tropicalist Gal at peak stage intensity",
    "startHere": false,
    "id": "gal-costa-fa-tal-gal-a-todo-vapor",
    "artworkUrl": "https://i.discogs.com/mAGsRbdgl_ykZEpOlE7m1Al7wYV-2B0KUD41h38zP4A/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Njgz/ODYtMTUxNTU4NDYw/OS00MjM3LmpwZWc.jpeg"
@@ -207,7 +207,7 @@
    "title": "Falso Brilhante",
    "year": 1976,
    "country": "br",
-   "blurb": "Album-spettacolo teatrale, sintesi della sua arte interpretativa totale.",
+   "blurb": "A theatrical spectacle-album, a synthesis of her total interpretive art",
    "startHere": false,
    "id": "elis-regina-falso-brilhante",
    "artworkUrl": "https://i.discogs.com/lTRrglh7PfuXCt8cWhe6z4AgY0ClVLq3Uln8pSwsiP8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNTY1/Ny0xNDI2NzMyMDAx/LTExMzkuanBlZw.jpeg"
@@ -217,7 +217,7 @@
    "title": "Cores, Nomes",
    "year": 1982,
    "country": "br",
-   "blurb": "Caetano maturo tra romanticismo e riflessione, con 'Um Índio' come vertice.",
+   "blurb": "Mature Caetano between romanticism and reflection, with 'Um Índio' as its peak",
    "startHere": false,
    "id": "caetano-veloso-cores-nomes",
    "artworkUrl": "https://i.discogs.com/BXoVhgv9-WWITikFiZtPA6AB8ljhDfYjE2FapMz9RGw/rs:fit/g:sm/q:90/h:596/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjUx/MS0xMzcyMDA0MDgy/LTU4MzIuanBlZw.jpeg"
@@ -301,5 +301,6 @@
    "blurb": "Live album from Caetano Veloso's sister: a distinctive theatrical voice with a flair for the dramatic.",
    "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/e020b22909a5062ec3e982cd227d806b/1000x1000-000000-80-0-0.jpg"
   }
- ]
+ ],
+ "history": "Tropicália crystallized in 1968 with the collective manifesto album Tropicália ou Panis et Circencis, uniting Caetano Veloso, Gilberto Gil, Gal Costa, Tom Zé and psychedelic rockers Os Mutantes around a shared aesthetic of pop collage, distorted guitars and playful irreverence toward both Brazilian tradition and imported rock. The movement's confrontational stance and open embrace of foreign influence scandalized nationalist critics and provoked the military government, which arrested and exiled Veloso and Gil to London in 1969, a rupture Veloso's Transa later processed from abroad.\n\nAlongside Tropicália's provocations, a broader MPB movement carried the same songwriting sophistication into less overtly experimental territory: Chico Buarque's Construção became one of the era's most devastating anti-dictatorship statements, Milton Nascimento built a distinct, prog-inflected regional voice from Minas Gerais with Clube da Esquina, and Elis Regina's interpretive genius made her the movement's definitive vocal presence. By the mid-1970s the Tropicália generation had returned from exile to fold their radicalism into more settled, mature songwriting, from Gil's acoustic Refazenda to Gal Costa and Maria Bethânia's continued reign as MPB's most dramatic voices, cementing a body of work that remains central to Brazilian identity."
 }

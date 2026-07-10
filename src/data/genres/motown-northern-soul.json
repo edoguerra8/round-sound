@@ -7,14 +7,14 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Motown & Northern Soul: 21 album essenziali.",
+ "intro": "Motown built a musical assembly line in 1960s Detroit, pairing polished, orchestrated soul-pop with an unmatched roster of songwriters, house musicians and charismatic singers to become America's most successful Black-owned record label. Its glossy, crossover-ready sound later gave way to more personal, socially conscious statements from its own stars in the 1970s. Meanwhile, Northern Soul emerged as a devoted British subculture built on rediscovering the label's overlooked American singles and dancing to them all night in Northern England's clubs.",
  "albums": [
   {
    "artist": "Marvin Gaye",
    "title": "What's Going On",
    "year": 1971,
    "country": "us",
-   "blurb": "La suite che emancipa la Motown: coscienza sociale e arrangiamenti liquidi.",
+   "blurb": "The suite that liberates Motown: social conscience and liquid arrangements",
    "id": "marvin-gaye-what-s-going-on",
    "artworkUrl": "https://i.discogs.com/fBe31DlFBl5CiCi80gHcbEFHHVxam_qA4pT30_23PeM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTkw/NDAtMTMxMTA0Mjg2/MS5qcGVn.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Innervisions",
    "year": 1973,
    "country": "us",
-   "blurb": "Visione politica e sintetizzatori: il picco della trilogia classica.",
+   "blurb": "Political vision and synthesizers: the peak of the classic trilogy",
    "id": "stevie-wonder-innervisions",
    "artworkUrl": "https://i.discogs.com/QheRjIVbKLUXQevjMJx1qzckmLgtpjGHCtWbD1_Ty3Y/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzQx/OS0xNjY3MjU3OTcz/LTMyNzQuanBlZw.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Songs in the Key of Life",
    "year": 1976,
    "country": "us",
-   "blurb": "Doppio album enciclopedico: l'ambizione massima del soul anni '70.",
+   "blurb": "An encyclopedic double album: the maximum ambition of 70s soul",
    "id": "stevie-wonder-songs-in-the-key-of-life",
    "artworkUrl": "https://i.discogs.com/cmalBxXo_YdO90ufVWF7sBjqvA6H4dkbTagkhkMbSZk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjY1/MC0xNDkxMDEwNTM4/LTcyNzUuanBlZw.jpeg"
   },
@@ -41,7 +41,7 @@
    "title": "Going to a Go-Go",
    "year": 1965,
    "country": "us",
-   "blurb": "Il miglior LP Motown anni '60: Smokey poeta laureato del pop.",
+   "blurb": "The best Motown LP of the 60s: Smokey, pop's poet laureate",
    "startHere": true,
    "id": "smokey-robinson-the-miracles-going-to-a-go-go",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b9/e3/58/b9e35838-8084-06f7-8ae4-fb76e1160bcb/13UAAIM44691.rgb.jpg/600x600bb.jpg",
@@ -52,7 +52,7 @@
    "title": "Talking Book",
    "year": 1972,
    "country": "us",
-   "blurb": "Superstition e Sunshine: il clavinet diventa linguaggio universale.",
+   "blurb": "Superstition and Sunshine: the clavinet becomes a universal language",
    "startHere": false,
    "id": "stevie-wonder-talking-book",
    "artworkUrl": "https://i.discogs.com/IZJ_l9yMMJiEd8Cpkp47VmK4pkfBVg8elR5nXvbl-PE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDQ3/Ny0xMzE0NDgwMzA1/LmpwZWc.jpeg"
@@ -62,7 +62,7 @@
    "title": "Music of My Mind",
    "year": 1972,
    "country": "us",
-   "blurb": "Il primo album da adulto libero: quasi tutto suonato da solo.",
+   "blurb": "His first album as a free adult: played almost entirely by himself",
    "startHere": false,
    "id": "stevie-wonder-music-of-my-mind",
    "artworkUrl": "https://i.discogs.com/QQJh4ZOKVM0-NE-m2e7tTZ0aq_PttLpRdhDpSehinX4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzODg4/NS0xMjYxMjI0NDMy/LmpwZWc.jpeg"
@@ -72,7 +72,7 @@
    "title": "Fulfillingness' First Finale",
    "year": 1974,
    "country": "us",
-   "blurb": "Il capitolo più intimo e ombroso del periodo d'oro.",
+   "blurb": "The most intimate, shadowy chapter of the golden period",
    "startHere": false,
    "id": "stevie-wonder-fulfillingness-first-finale",
    "artworkUrl": "https://i.discogs.com/6DEaOTbMd74hlZ_3Tv2fslBu_KKCLv_x0myOWKcfhYE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzQy/MC0xNjU1NTA0NTE3/LTU0MjIuanBlZw.jpeg"
@@ -82,7 +82,7 @@
    "title": "Here, My Dear",
    "year": 1978,
    "country": "us",
-   "blurb": "Il divorzio messo su disco: amaro, prolisso, rivalutato come capolavoro.",
+   "blurb": "The divorce put on record: bitter, sprawling, reassessed as a masterpiece",
    "startHere": false,
    "id": "marvin-gaye-here-my-dear",
    "artworkUrl": "https://i.discogs.com/1zrW_JGFSL3bYALirzoSQMF9OF0Rx48U-pYxYZ0EHN4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjcx/MC0xNDUzMzkwOTg4/LTIxNjAuanBlZw.jpeg"
@@ -92,7 +92,7 @@
    "title": "The Temptations Sing Smokey",
    "year": 1965,
    "country": "us",
-   "blurb": "My Girl e il songbook di Robinson: la macchina Motown al suo meglio.",
+   "blurb": "My Girl and the Robinson songbook: the Motown machine at its best",
    "startHere": false,
    "id": "the-temptations-the-temptations-sing-smokey",
    "artworkUrl": "https://i.discogs.com/E2jZ05woKrlQ6HkYvP6aSibFCKNeg3EXH1OfAdONBsk/rs:fit/g:sm/q:90/h:403/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwODEw/Ny0xMTUyMTQ5MTkx/LmpwZWc.jpeg"
@@ -102,7 +102,7 @@
    "title": "Reach Out",
    "year": 1967,
    "country": "us",
-   "blurb": "Levi Stubbs e Holland-Dozier-Holland: dramma pop in tre minuti.",
+   "blurb": "Levi Stubbs and Holland-Dozier-Holland: pop drama in three minutes",
    "startHere": false,
    "id": "four-tops-reach-out",
    "artworkUrl": "https://i.discogs.com/u7_pffO1fGfIu82nLC5zZ0HAMIF3AYir1zYbHqhfeBM/rs:fit/g:sm/q:90/h:449/w:445/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjky/MC0xMjE5MjcyNzk4/LmpwZWc.jpeg"
@@ -112,7 +112,7 @@
    "title": "Where Did Our Love Go",
    "year": 1964,
    "country": "us",
-   "blurb": "La fabbrica dei numeri uno parte da qui: tre hit da manuale.",
+   "blurb": "The number-one factory starts here: three textbook hits",
    "startHere": false,
    "id": "the-supremes-where-did-our-love-go",
    "artworkUrl": "https://i.discogs.com/Oy_ZUqoRO9T4t4Cu3Hh-R1wNAqZ0VPQ7u-pfUi-8-Y8/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjQ3/MzktMTMxNDI5MTY5/MS5qcGVn.jpeg"
@@ -122,7 +122,7 @@
    "title": "Trouble Man",
    "year": 1972,
    "country": "us",
-   "blurb": "Colonna sonora quasi strumentale: il Marvin più sottovalutato.",
+   "blurb": "A near-instrumental soundtrack: the most underrated Marvin",
    "startHere": false,
    "id": "marvin-gaye-trouble-man",
    "artworkUrl": "https://i.discogs.com/VIYJh_fs-_JwBmSaPBxAA4C3ZDW_ocsB9v0N2IuyfFg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNjQ0/My0xMzg2NjAxMDE2/LTYwODAuanBlZw.jpeg"
@@ -132,7 +132,7 @@
    "title": "United",
    "year": 1967,
    "country": "us",
-   "blurb": "Il duo definitivo della Motown: Ain't No Mountain High Enough.",
+   "blurb": "Motown's definitive duo: Ain't No Mountain High Enough",
    "startHere": false,
    "id": "marvin-gaye-tammi-terrell-united",
    "artworkUrl": "https://i.discogs.com/3QGXWM836inqh8d2fPCB3r3bO1NgRb0Ps7bkDL_UQIA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODgz/MTQtMTM3NTU1NDIx/MC02MjU2LmpwZWc.jpeg"
@@ -142,7 +142,7 @@
    "title": "Greatest Hits",
    "year": 1966,
    "country": "us",
-   "blurb": "Dancing in the Street e Heat Wave: il lato più fisico di Hitsville.",
+   "blurb": "Dancing in the Street and Heat Wave: Hitsville's most physical side",
    "startHere": false,
    "id": "martha-and-the-vandellas-greatest-hits",
    "artworkUrl": "https://i.discogs.com/bExV5z_WHPPcbW5jPd74UKb5n1H_Jz6iAwHRG1B9MR8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjg0/NjAtMTUyODU4NDY5/MC01NjE1LmpwZWc.jpeg"
@@ -152,7 +152,7 @@
    "title": "Shotgun",
    "year": 1965,
    "country": "us",
-   "blurb": "Sax ruvido dentro la fabbrica pop: la Motown più sudista che c'è.",
+   "blurb": "Raw sax inside the pop factory: the most Southern Motown gets",
    "startHere": false,
    "id": "jr-walker-the-all-stars-shotgun",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/be/ba/99bebad3-1244-ccc0-4862-093e5df148dc/13UAAIM07323.rgb.jpg/600x600bb.jpg",
@@ -163,7 +163,7 @@
    "title": "Please Mr. Postman",
    "year": 1961,
    "country": "us",
-   "blurb": "Il primo numero uno Motown: girl group ancora acerbo, già storico.",
+   "blurb": "Motown's first number one: a still-raw girl group, already historic",
    "startHere": false,
    "id": "the-marvelettes-please-mr-postman",
    "artworkUrl": "https://i.discogs.com/nR63KQtH4uwk6oMSitOeeVRKw-5Z-z0tBvUIbSOrJ1I/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjMy/MTQtMTM0MzIzMjU2/Ni0xNjUwLmpwZWc.jpeg"
@@ -173,7 +173,7 @@
    "title": "ABC",
    "year": 1970,
    "country": "us",
-   "blurb": "Bubblegum soul perfetto e un bambino prodigio che cambierà tutto.",
+   "blurb": "Perfect bubblegum soul and a child prodigy who will change everything",
    "startHere": false,
    "id": "the-jackson-5-abc",
    "artworkUrl": "https://i.discogs.com/HkeiXDEwf8TmGsCvTAKE-4yiS2-0ALsHgZ88IEU3i3g/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDQ2/NzAtMTY1Mjk5MDI5/Mi02MTg5LmpwZWc.jpeg"
@@ -183,7 +183,7 @@
    "title": "Still Waters Run Deep",
    "year": 1970,
    "country": "us",
-   "blurb": "Concept sommesso che anticipa What's Going On di un anno.",
+   "blurb": "A subdued concept album that anticipates What's Going On by a year",
    "startHere": false,
    "id": "four-tops-still-waters-run-deep",
    "artworkUrl": "https://i.discogs.com/wp_wDn3yQrR6_qwd91F23tre9wFMvPBtos-9653PCAo/rs:fit/g:sm/q:90/h:503/w:503/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODM2/NS0xMjYwNjMyNzg0/LmpwZWc.jpeg"
@@ -193,7 +193,7 @@
    "title": "War & Peace",
    "year": 1970,
    "country": "us",
-   "blurb": "War: il ruggito politico della Motown, amato dalle piste northern.",
+   "blurb": "War: Motown's political roar, beloved on the Northern dancefloors",
    "startHere": false,
    "id": "edwin-starr-war-peace",
    "artworkUrl": "https://i.discogs.com/-SHAPENQs5EbbVzGgyT2T_gyXkXeFrEuofNvKUTy2To/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjA5/MjktMTU4MDY0NTY2/OS05NTY2LmpwZWc.jpeg"
@@ -203,7 +203,7 @@
    "title": "The Very Best of Major Lance",
    "year": 1994,
    "country": "us",
-   "blurb": "Chicago soul di Curtis Mayfield: divinità assoluta della scena northern.",
+   "blurb": "Chicago soul by Curtis Mayfield: an absolute deity of the Northern scene",
    "startHere": false,
    "id": "major-lance-the-very-best-of-major-lance",
    "artworkUrl": "https://i.discogs.com/Ooce_mr3bT8NZnOP0B2OsRgWtpdJfaN8CTpS48gQ32A/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDY3/MDktMTQ3MTIwNzAw/Mi01MDk5LmpwZWc.jpeg"
@@ -213,11 +213,12 @@
    "title": "The Northern Soul Story Vol. 1: Twisted Wheel",
    "year": 2007,
    "country": "gb",
-   "blurb": "Antologia del culto britannico: rarità americane elette a religione da ballo.",
+   "blurb": "An anthology of the British cult: American rarities elevated to a dance religion",
    "startHere": false,
    "id": "various-artists-the-northern-soul-story-vol-1-twisted-wheel",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/9b/97/dc/9b97dc98-6324-f394-2983-700d645d94e9/888880751997.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/the-northern-soul-story-vol-1-the-twisted-wheel/298046056"
   }
- ]
+ ],
+ "history": "Berry Gordy founded Motown in Detroit in 1959, building an in-house production system, the Funk Brothers house band and songwriting teams like Holland-Dozier-Holland to manufacture a stream of crossover pop hits for The Supremes, Four Tops and The Temptations through the mid-1960s, with Smokey Robinson emerging as both star and the label's most gifted in-house songwriter. The label groomed child prodigy Michael Jackson's Jackson 5 into bubblegum soul stardom by 1970, even as its sound remained tightly controlled by Gordy's commercial instincts.\n\nThat control loosened dramatically in the early 1970s when Marvin Gaye's What's Going On and Stevie Wonder's run of self-produced albums, from Music of My Mind through Songs in the Key of Life, asserted full artistic authorship and social conscience within the Motown machine. Independently, British club culture discovered thousands of overlooked American soul singles too obscure or too fast for US radio, from Edwin Starr to Chicago's Major Lance, building the fiercely loyal Northern Soul scene around all-night dancing to rare, uptempo 45s at venues like the Twisted Wheel, a devotion that turned commercial failures into a religion."
 }

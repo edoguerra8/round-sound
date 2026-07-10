@@ -7,14 +7,14 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Free Jazz & Avant-Garde: 22 album essenziali.",
+ "intro": "Free jazz tore up jazz's harmonic rulebook, abandoning fixed chord changes and steady meter for collective improvisation, extended technique, and raw emotional intensity. Ornette Coleman lit the fuse in 1959 with 'The Shape of Jazz to Come,' and by the mid-1960s Albert Ayler, Cecil Taylor, and John Coltrane's late work had pushed the music into territory closer to ecstatic ritual than entertainment. The movement fused with civil rights politics and Afrofuturist myth-making, and its European and Chicago offshoots gave it a genuinely global, endlessly evolving second life.",
  "albums": [
   {
    "artist": "Ornette Coleman",
    "title": "The Shape of Jazz to Come",
    "year": 1959,
    "country": "us",
-   "blurb": "Via gli accordi, resta la melodia: Lonely Woman e il futuro annunciato dal titolo",
+   "blurb": "Chords gone, melody remains: Lonely Woman and the future announced in the title",
    "startHere": true,
    "id": "ornette-coleman-the-shape-of-jazz-to-come",
    "artworkUrl": "https://i.discogs.com/oShjW1xLzJAKimjBCAk2kUCB4RoB3QAIWLbCiBvJMOg/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Nzc5/MTg5LTE2NjU1MDcx/MjktNjQzNi5qcGVn.jpeg"
@@ -24,7 +24,7 @@
    "title": "Spiritual Unity",
    "year": 1965,
    "country": "us",
-   "blurb": "Ghosts: inni da marching band bruciati vivi. Il free come glossolalia",
+   "blurb": "Ghosts: marching-band hymns burned alive. Free jazz as glossolalia",
    "id": "albert-ayler-spiritual-unity",
    "artworkUrl": "https://i.discogs.com/Py4G_xkILVT1qZ-fdmvMOmTDeUWIsup9Ram89gRi0lo/rs:fit/g:sm/q:90/h:298/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NjM0/MjQtMTQ0NDA5MTY0/NC0yODIxLmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Out to Lunch!",
    "year": 1964,
    "country": "us",
-   "blurb": "Angoli, silenzi e intervalli impossibili: il disco avant più perfetto della Blue Note",
+   "blurb": "Angles, silences, impossible intervals: Blue Note's most perfect avant-garde record",
    "id": "eric-dolphy-out-to-lunch",
    "artworkUrl": "https://i.discogs.com/IoeTiPlI7Sc7mHiUXTpgtGuHYqjAx8GenDxUtQh2RCI/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzQ4/NzA3LTE2MzI0Nzgy/MjgtNTEyMy5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Free Jazz: A Collective Improvisation",
    "year": 1961,
    "country": "us",
-   "blurb": "Doppio quartetto, 37 minuti: il disco che diede il nome al movimento",
+   "blurb": "Double quartet, 37 minutes: the record that named the movement",
    "id": "ornette-coleman-free-jazz-a-collective-improvisation",
    "artworkUrl": "https://i.discogs.com/D7KXBnxcFNJ3XHfyImoq6kbIf9bN7vVvCxqE6b9pW_s/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzY3/NzUtMTQxMTIzOTE0/Ni00MDgwLmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "The Black Saint and the Sinner Lady",
    "year": 1963,
    "country": "us",
-   "blurb": "Balletto orchestrale scritto in analisi: il capolavoro compositivo di Mingus",
+   "blurb": "An orchestral ballet written under analysis: Mingus's compositional masterpiece",
    "id": "charles-mingus-the-black-saint-and-the-sinner-lady",
    "artworkUrl": "https://i.discogs.com/aHfGEpKoNXaFFtDJ6m-G2bPcyISAiHa4GT9jLys0dOM/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mzc1/Mi0xNzU3Njk1MDI5/LTg3MTkuanBlZw.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Unit Structures",
    "year": 1966,
    "country": "us",
-   "blurb": "Il pianoforte come 88 tamburi accordati: architettura, non caos",
+   "blurb": "The piano as 88 tuned drums: architecture, not chaos",
    "startHere": false,
    "id": "cecil-taylor-unit-structures",
    "artworkUrl": "https://i.discogs.com/JUlwIkxDQQVBsATMLXEChWmrTc9bcsrHe76cr1rvHjE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDAz/NzI1LTE3MzA3OTI0/NDYtMjA5NS5qcGVn.jpeg"
@@ -70,7 +70,7 @@
    "title": "Space Is the Place",
    "year": 1973,
    "country": "us",
-   "blurb": "Afrofuturismo in formato big band: mito, sintetizzatori e coro cosmico",
+   "blurb": "Afrofuturism in big-band form: myth, synthesizers, and cosmic choir",
    "startHere": false,
    "id": "sun-ra-space-is-the-place",
    "artworkUrl": "https://i.discogs.com/s3LGSspgqvJ3-JB9oIC9125h5kNU2tl40doutYBn_eA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjk0/OTMtMTQxNjc3NTUx/Ny0yMTY0LmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "Machine Gun",
    "year": 1968,
    "country": "de",
-   "blurb": "Il free europeo dichiara l'indipendenza: ottetto come arma contundente",
+   "blurb": "European free declares independence: an octet as blunt weapon",
    "startHere": false,
    "id": "peter-brotzmann-machine-gun",
    "artworkUrl": "https://i.discogs.com/sN_alObe3olHPfEXA2VfZmtv7U8fKG3Ekn-AipfCs0w/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjE2/NjMtMTc2NTMxMjAy/My0zNTk5LmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "Les Stances a Sophie",
    "year": 1970,
    "country": "us",
-   "blurb": "Great Black Music da Parigi: Theme de Yoyo, funk e avanguardia si sposano",
+   "blurb": "Great Black Music from Paris: Theme de Yoyo weds funk and avant-garde",
    "startHere": false,
    "id": "art-ensemble-of-chicago-les-stances-a-sophie",
    "artworkUrl": "https://i.discogs.com/UkmLsdno43GPk2E7V9NCKePMEuXuL9DG9zi6sbBoeJU/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTM0/NC0xMjY5MDEyNjMz/LmpwZWc.jpeg"
@@ -100,7 +100,7 @@
    "title": "Fire Music",
    "year": 1965,
    "country": "us",
-   "blurb": "Avanguardia e protesta con arrangiamenti veri: Malcolm evocato in versi",
+   "blurb": "Avant-garde and protest with real arrangements: Malcolm evoked in verse",
    "startHere": false,
    "id": "archie-shepp-fire-music",
    "artworkUrl": "https://i.discogs.com/79HB8sni9wzb9vgMBNKU_OtwCwkGqDf1txKH5y6069A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzU0/Ni0xNDUxMzI1MTk5/LTM2MTkuanBlZw.jpeg"
@@ -110,7 +110,7 @@
    "title": "At the Golden Circle Stockholm Vol. 1",
    "year": 1966,
    "country": "us",
-   "blurb": "Il trio svedese: Ornette rilassato e melodico, live di rara accessibilità",
+   "blurb": "The Swedish trio: Ornette relaxed and melodic, live at rare accessibility",
    "startHere": false,
    "id": "ornette-coleman-at-the-golden-circle-stockholm-vol-1",
    "artworkUrl": "https://i.discogs.com/Qxgkrf6jv79Aho5Yf7-ot8yKszrvPwJ7GYTsorlItsw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTg1/MS0xMzI4NDUyODMz/LmpwZWc.jpeg"
@@ -120,7 +120,7 @@
    "title": "The Heliocentric Worlds of Sun Ra Vol. 1",
    "year": 1965,
    "country": "us",
-   "blurb": "Camera oscura elettroacustica: l'Arkestra al massimo grado sperimentale",
+   "blurb": "An electroacoustic dark room: the Arkestra at its most experimental",
    "startHere": false,
    "id": "sun-ra-the-heliocentric-worlds-of-sun-ra-vol-1",
    "artworkUrl": "https://i.discogs.com/jxP_jJtZVXbMeQwnmeqKaH8smczewPeLu7F3dbzoMFg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Njg1/Mi0xMjY2NzQ5NTY2/LmpwZWc.jpeg"
@@ -130,7 +130,7 @@
    "title": "For Alto",
    "year": 1969,
    "country": "us",
-   "blurb": "Doppio LP di sax contralto solo: gesto radicale che aprì un intero formato",
+   "blurb": "A double LP of solo alto sax: a radical gesture that opened a whole format",
    "startHere": false,
    "id": "anthony-braxton-for-alto",
    "artworkUrl": "https://i.discogs.com/UtO4HVgQVG38nK_s0gDya3wEAHDfhZ8szIk_2iNdt1A/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTk2/MDUtMTU5Mjk2NTM5/Mi0zMzQ0LmpwZWc.jpeg"
@@ -140,7 +140,7 @@
    "title": "Complete Communion",
    "year": 1966,
    "country": "us",
-   "blurb": "Suite ininterrotte in quartetto: il free come forma aperta ma cantabile",
+   "blurb": "Unbroken quartet suites: free jazz as open but singable form",
    "startHere": false,
    "id": "don-cherry-complete-communion",
    "artworkUrl": "https://i.discogs.com/j40A9Nsyl0QKCNhp1SWrd2uRd_tGsaZOvfiKrg4yZw8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTU1/MTA1LTE3NTc4NTU0/MjAtMTc1OS5qcGVn.jpeg"
@@ -150,7 +150,7 @@
    "title": "We Insist! Freedom Now Suite",
    "year": 1960,
    "country": "us",
-   "blurb": "Il jazz dei diritti civili: Abbey Lincoln urla quello che il paese tace",
+   "blurb": "Civil rights jazz: Abbey Lincoln screams what the country stays silent on",
    "startHere": false,
    "id": "max-roach-we-insist-freedom-now-suite",
    "artworkUrl": "https://i.discogs.com/h1eYYMsTS21rc5FPRPWVi2lGcVd2bS5TeruzVFGHM58/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODc4/Ny0xNTc5MDQwMzE4/LTc2NTMuanBlZw.jpeg"
@@ -160,7 +160,7 @@
    "title": "Interstellar Space",
    "year": 1974,
    "country": "us",
-   "blurb": "Duo con Rashied Ali, 1967: sax e batteria ai confini della materia",
+   "blurb": "A duo with Rashied Ali, 1967: sax and drums at the edge of matter",
    "startHere": false,
    "id": "john-coltrane-interstellar-space",
    "artworkUrl": "https://i.discogs.com/ato0t0rIHAgZTnzIqL6vZGVQBFJIABfCWrmR7_BNvfk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzg5/MC0xNTMzNDI1NzIy/LTk1MjUuanBlZw.jpeg"
@@ -170,7 +170,7 @@
    "title": "Science Fiction",
    "year": 1972,
    "country": "us",
-   "blurb": "Il ritorno del decennio: vecchi quartetti, voci e futuro compresso in un LP",
+   "blurb": "A decade's return: old quartets, voices, and the future compressed into one LP",
    "startHere": false,
    "id": "ornette-coleman-science-fiction",
    "artworkUrl": "https://i.discogs.com/ToG4XeGCtjsfrrrFdx36VbJc1nYcoHOCGxPzdnAJUgA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDU2/MzUtMTQ2MDM1MTE5/NC0xNDU5LmpwZWc.jpeg"
@@ -180,7 +180,7 @@
    "title": "Karyobin",
    "year": 1968,
    "country": "gb",
-   "blurb": "L'improvvisazione radicale inglese al debutto: ascolto microscopico",
+   "blurb": "Radical English improvisation's debut: microscopic listening",
    "startHere": false,
    "id": "spontaneous-music-ensemble-karyobin",
    "artworkUrl": "https://i.discogs.com/FV7oQL6PKhNk2KhAcqPIpbXixZXOyghntkrGCuyEJpc/rs:fit/g:sm/q:90/h:538/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzk1/ODYtMTQ1ODc0NjE5/NS0zNjQ4LmpwZWc.jpeg"
@@ -190,7 +190,7 @@
    "title": "Liberation Music Orchestra",
    "year": 1969,
    "country": "us",
-   "blurb": "Canzoni della guerra civile spagnola rilette col free: politica in partitura",
+   "blurb": "Spanish Civil War songs reworked through free jazz: politics as score",
    "startHere": false,
    "id": "charlie-haden-liberation-music-orchestra",
    "artworkUrl": "https://i.discogs.com/E2Pb9YEhNWCf4KoXIBC5ry1C8HYHWXt9Mjo3zkWcfuI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDg4/OTUtMTY5ODY2MDg5/Mi03MzI4LmpwZWc.jpeg"
@@ -200,7 +200,7 @@
    "title": "Sound",
    "year": 1966,
    "country": "us",
-   "blurb": "L'atto fondativo dell'AACM su disco: silenzio e timbro come materiali primi",
+   "blurb": "The AACM's founding act on record: silence and timbre as raw materials",
    "startHere": false,
    "id": "roscoe-mitchell-sound",
    "artworkUrl": "https://i.discogs.com/rdd6vpv3ilDLXW6yqUzHAtJs8F86k71QtQ2thKJ1h1Y/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODQz/NDQtMTY1MjE5Mzcz/OS02NTM2LmpwZWc.jpeg"
@@ -210,7 +210,7 @@
    "title": "Conquistador!",
    "year": 1966,
    "country": "us",
-   "blurb": "Taylor su Blue Note: l'uragano incanalato in due lunghe forme lucide",
+   "blurb": "Taylor on Blue Note: the hurricane channeled into two long, lucid forms",
    "startHere": false,
    "id": "cecil-taylor-conquistador",
    "artworkUrl": "https://i.discogs.com/9nIZzd9Z3keXF9G4vHRC74wvN0MvK6pS187avanN_VA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTk1/MC0xNjQ5NzE0MTky/LTI4NDAuanBlZw.jpeg"
@@ -220,10 +220,11 @@
    "title": "Irreversible Entanglements",
    "year": 2017,
    "country": "us",
-   "blurb": "Free jazz e spoken word militante: la tradizione liberation riaccesa oggi",
+   "blurb": "Free jazz and militant spoken word: the liberation tradition reignited today",
    "startHere": false,
    "id": "irreversible-entanglements-irreversible-entanglements",
    "artworkUrl": "https://i.discogs.com/iNuRf1BsmkmUxgmsZEgX869DTtIb1MHjttQUoZMmKwA/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjQy/NTkwLTE1Nzc3OTIx/NTUtNjU4My5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Ornette Coleman's quartet recordings of the late 1950s, built on melodic invention freed from chord changes, provided the movement's founding vocabulary, crystallized on the audaciously titled 'Free Jazz: A Collective Improvisation' in 1961. Cecil Taylor pursued a parallel, percussive reinvention of the piano, while Albert Ayler pushed saxophone playing toward raw, vocalic intensity that drew on gospel and marching-band tradition; John Coltrane's late-period work brought free jazz's spiritual urgency into the mainstream jazz canon before his death in 1967. The music became inseparable from the era's politics, with Max Roach's 'We Insist! Freedom Now Suite' and Archie Shepp's 'Fire Music' directly channeling the civil rights movement, while Sun Ra's Arkestra built an entire Afrofuturist cosmology out of big-band free jazz.\n\nChicago's AACM collective, founded in 1965 and embodied by Roscoe Mitchell and the Art Ensemble of Chicago, developed a more composed, theatrical, and eclectic \"Great Black Music\" that toured internationally from a Paris base. In Europe, Peter Brotzmann's 'Machine Gun' and the British Spontaneous Music Ensemble developed harsher and more microscopic improvisational languages independent of the American tradition, feeding directly into free improvisation. Anthony Braxton extended the music into rigorous compositional systems, and contemporary groups like Irreversible Entanglements carry the genre's fusion of radical politics and collective improvisation into the present."
 }

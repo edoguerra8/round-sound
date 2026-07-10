@@ -7,14 +7,14 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "New Age: 17 album essenziali.",
+ "intro": "New age music emerged in the 1970s as a soundtrack for meditation, healing and altered consciousness, built on slow-moving synthesizer textures, natural sounds and non-Western instrumentation borrowed from Indian, Japanese and Andean traditions. It grew out of the same countercultural and spiritual movements that produced yoga studios and holistic health retreats in California and beyond, prizing relaxation and transcendence over conventional song structure. Though often dismissed as background music, its synthesizer innovation and ambient patience directly influenced later electronic and ambient genres.",
  "albums": [
   {
    "artist": "Iasos",
    "title": "Inter-Dimensional Music",
    "year": 1975,
    "country": "us",
-   "blurb": "Tra i primissimi dischi new age in assoluto: paradisi sonori 'celestiali'.",
+   "blurb": "Among the very first new age records ever made: 'celestial' sonic paradises",
    "startHere": true,
    "id": "iasos-inter-dimensional-music",
    "artworkUrl": "https://i.discogs.com/XXVnlfIU8KyqmCsjRMnOyC48B1ZjVFAN0UoJmGcQB8s/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzIy/NC0xMzM3OTkyNDk0/LTExNDMuanBlZw.jpeg"
@@ -24,7 +24,7 @@
    "title": "Music for Nine Post Cards",
    "year": 1982,
    "country": "jp",
-   "blurb": "Ambient minimale giapponese riscoperto, delicatezza allo stato puro.",
+   "blurb": "Rediscovered Japanese minimal ambient, delicacy in its purest state",
    "id": "hiroshi-yoshimura-music-for-nine-post-cards",
    "artworkUrl": "https://i.discogs.com/G7RlxkmgLMWZFSupfAZyaMn4JZazlmEYw5FT1YTkpls/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTc0/NzktMTQ5NjIxNzY0/Ny01NTA5LmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Novus Magnificat: Through the Stargate",
    "year": 1986,
    "country": "us",
-   "blurb": "Sinfonia elettronica sacra e monumentale, vertice del new age spirituale.",
+   "blurb": "A sacred, monumental electronic symphony, the peak of spiritual new age",
    "startHere": false,
    "id": "constance-demby-novus-magnificat-through-the-stargate",
    "artworkUrl": "https://i.discogs.com/81LrxB96OgGEM7rwE9caFN5JLHV6HUa6opXQm8tbwZ8/rs:fit/g:sm/q:90/h:592/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NDEy/Mi0xMTc4ODAwODM2/LmpwZWc.jpeg"
@@ -43,7 +43,7 @@
    "title": "Soil Festivities",
    "year": 1984,
    "country": "gr",
-   "blurb": "Cinque movimenti sulla vita del suolo: il new age sinfonico del maestro greco.",
+   "blurb": "Five movements on the life of soil: the Greek master's symphonic new age",
    "startHere": false,
    "id": "vangelis-soil-festivities",
    "artworkUrl": "https://i.discogs.com/7nX9c9SghkdWjueoge74m-kwvKHH0S8XGtM20ZPxEdM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTI2/NDEtMTM0ODUyMzYz/OC02MjUzLmpwZWc.jpeg"
@@ -53,7 +53,7 @@
    "title": "Silk Road",
    "year": 1980,
    "country": "jp",
-   "blurb": "Colonna sonora televisiva che portò il new age giapponese nel mondo.",
+   "blurb": "The TV soundtrack that took Japanese new age to the world",
    "startHere": false,
    "id": "kitaro-silk-road",
    "artworkUrl": "https://i.discogs.com/ImyvkfZUhnh1Ro42AQnBJjgYTug4vK3ICMdrv2MvxWQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDk3/OC0xNTc3MzYxMDQ1/LTIxMDUuanBlZw.jpeg"
@@ -63,7 +63,7 @@
    "title": "Aum",
    "year": 1972,
    "country": "de",
-   "blurb": "Pioniere tedesco della meditazione sonora: flauto, sitar e natura.",
+   "blurb": "A German pioneer of sound meditation: flute, sitar and nature",
    "startHere": false,
    "id": "deuter-aum",
    "artworkUrl": "https://i.discogs.com/psqlFvzTRBE03kcRL_IPHw0ZCrVqpF0SFkQmvlvCjkM/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTk3/MTgtMTI4MzAxNzU0/NS5qcGVn.jpeg"
@@ -73,7 +73,7 @@
    "title": "Seven Waves",
    "year": 1982,
    "country": "us",
-   "blurb": "Onde di sintetizzatore e melodie oceaniche dalla pioniera del Buchla.",
+   "blurb": "Synthesizer waves and oceanic melodies from the Buchla pioneer",
    "startHere": false,
    "id": "suzanne-ciani-seven-waves",
    "artworkUrl": "https://i.discogs.com/PepQKN-navNenPFnFQ6MK9zz8GJRkScfeTFEOBuPkp4/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjMy/NDEtMTU5NzM2NjQz/OC0xNzE3LmpwZWc.jpeg"
@@ -83,7 +83,7 @@
    "title": "Planetary Unfolding",
    "year": 1981,
    "country": "us",
-   "blurb": "Cosmi sintetici e spaziali generati con il gigantesco sintetizzatore 'The Beast'.",
+   "blurb": "Synthetic, spatial cosmos generated with the giant synthesizer nicknamed 'The Beast'",
    "startHere": false,
    "id": "michael-stearns-planetary-unfolding",
    "artworkUrl": "https://i.discogs.com/dxogZhwERof2WwU_pLUjZhiZWtw6-M8DvMO4ZoFaNyU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjY5/Mi0xMzQxODAyNTM1/LTE2MTAuanBlZw.jpeg"
@@ -93,7 +93,7 @@
    "title": "Seapeace",
    "year": 1978,
    "country": "us",
-   "blurb": "Arpa solista rilassante, disco di riferimento per la terapia sonora.",
+   "blurb": "Relaxing solo harp, a reference record for sound therapy",
    "startHere": false,
    "id": "georgia-kelly-seapeace",
    "artworkUrl": "https://i.discogs.com/IMdIRbzn5rXP83YB-cyEAfzFxoZEeY-09DunDmT5368/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTA4/NzgtMTI5Njc0MjE1/MS5qcGVn.jpeg"
@@ -103,7 +103,7 @@
    "title": "Behind the Gardens - Behind the Wall",
    "year": 1981,
    "country": "xx",
-   "blurb": "Arpa elettroacustica fiabesca: il new age che scalò le classifiche pop.",
+   "blurb": "Fairy-tale electroacoustic harp: the new age that climbed the pop charts",
    "startHere": false,
    "id": "andreas-vollenweider-behind-the-gardens-behind-the-wall",
    "artworkUrl": "https://i.discogs.com/g4WiOLFILFYwzayYD4yk4ELuHy3uREXRkdUY10kTzdI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjIy/OC0xNjI3NjQ0NDk0/LTE3NDEuanBlZw.jpeg"
@@ -113,7 +113,7 @@
    "title": "Wizards",
    "year": 1982,
    "country": "us",
-   "blurb": "Organi minimalisti ipnotici alla Terry Riley: new age fatto in casa in Texas.",
+   "blurb": "Hypnotic minimalist organs in the Terry Riley vein: homemade new age from Texas",
    "startHere": false,
    "id": "j-d-emmanuel-wizards",
    "artworkUrl": "https://i.discogs.com/DUvEAZ8v_Jc-F4QMrR0dnsO1sSsOmegLFkgrtjSm2Es/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzQ0/ODktMTM2MTY4NzQ0/OS02MjYxLmpwZWc.jpeg"
@@ -123,7 +123,7 @@
    "title": "And the Stars Go with You",
    "year": 1987,
    "country": "us",
-   "blurb": "Space music per planetari: derive cosmiche lente e avvolgenti.",
+   "blurb": "Space music for planetariums: slow, enveloping cosmic drift",
    "startHere": false,
    "id": "jonn-serrie-and-the-stars-go-with-you",
    "artworkUrl": "https://i.discogs.com/jhfcDPaqvIlKVR73CiX9uKJkjeVt65MvyHRwbILXn6M/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzY5/MS0xMTk2NTQwMjkw/LmpwZWc.jpeg"
@@ -133,7 +133,7 @@
    "title": "Essence/Universe",
    "year": 1987,
    "country": "us",
-   "blurb": "Cetra e voce in meditazione estatica, uno dei suoi lavori più sereni.",
+   "blurb": "Zither and voice in ecstatic meditation, one of his most serene works",
    "startHere": false,
    "id": "laraaji-essence-universe",
    "artworkUrl": "https://i.discogs.com/N0hNLPanPP8DNM6ZA7b69P3hK9asN1AywNgYgEumlxY/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzk4/NTAtMTM4Mjg3MjIy/OS03MDEwLmpwZWc.jpeg"
@@ -143,7 +143,7 @@
    "title": "The Psychologically Ultimate Seashore",
    "year": 1969,
    "country": "us",
-   "blurb": "Solo onde del mare in loop: antenato commerciale del relax sonoro.",
+   "blurb": "Nothing but looped ocean waves: the commercial ancestor of sound relaxation",
    "startHere": false,
    "id": "environments-the-psychologically-ultimate-seashore"
   },
@@ -152,7 +152,7 @@
    "title": "O'Cean",
    "year": 1980,
    "country": "us",
-   "blurb": "Flauto e sintetizzatori marini, dolce classico da meditazione.",
+   "blurb": "Flute and marine synthesizers, a sweet meditation classic",
    "startHere": false,
    "id": "larkin-o-cean",
    "artworkUrl": "https://i.discogs.com/eZnZrZeYfqkhrUowrw3pNT3UcSLWCrh1nReyG58eb7M/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDM3/ODAtMTM0MjY3MzAw/Ni0yNDAzLmpwZWc.jpeg"
@@ -162,7 +162,7 @@
    "title": "Dragon Wings and Wizard Tales",
    "year": 1979,
    "country": "us",
-   "blurb": "Flauto Lyricon e sintetizzatori fantasy: new age fiabesco e sognante.",
+   "blurb": "Lyricon flute and fantasy synthesizers: dreamy, fairy-tale new age",
    "startHere": false,
    "id": "emerald-web-dragon-wings-and-wizard-tales",
    "artworkUrl": "https://i.discogs.com/Oq1XpD351Czpn6s8UUbUOR6BImasH2PqYGzmMjpUpa8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NDMw/Ny0xNDQzODQyNjk2/LTgxODQuanBlZw.jpeg"
@@ -172,10 +172,11 @@
    "title": "Angel Love",
    "year": 1984,
    "country": "us",
-   "blurb": "Pastel synth e guarigione: uno dei dischi new age più venduti dell'epoca.",
+   "blurb": "Pastel synths and healing: one of the era's best-selling new age records",
    "startHere": false,
    "id": "aeoliah-angel-love",
    "artworkUrl": "https://i.discogs.com/lU4iAqx5aOtTY48dT89HL_60Vk_lZgWrdwu_um-u_eE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTgz/Ny0xMzUyNTc3Njk3/LTk3MTIuanBlZw.jpeg"
   }
- ]
+ ],
+ "history": "Iasos's Inter-Dimensional Music (1975) and Deuter's earlier meditative recordings established new age's core premise: music designed explicitly as a tool for relaxation and spiritual practice rather than active listening, drawing on Hindu and Buddhist meditation culture alongside California's holistic health scene. Synthesizer pioneers like Suzanne Ciani, working with the Buchla system, and Michael Stearns, using his custom-built instrument nicknamed 'The Beast,' expanded the genre's sonic palette into vast, slow-shifting electronic soundscapes through the late 1970s and early 1980s, while acoustic instrumentalists like Georgia Kelly's solo harp and Andreas Vollenweider's electroacoustic harp brought new age surprising mainstream chart success.\n\nJapan produced its own influential strain through Hiroshi Yoshimura's delicate ambient minimalism and Kitarō's orchestral, internationally successful synthesizer scores, while American labels built entire product lines around space music and nature-sound recordings, epitomized by Environments' pure ocean-wave loops. By the mid-1980s the genre had become a defined commercial category, with figures like Constance Demby, Jonn Serrie and Aeoliah producing devotional, cosmically themed synthesizer works that sold in the millions, cementing new age as both a spiritual practice and a lasting influence on ambient and drone music."
 }

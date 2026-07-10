@@ -7,14 +7,15 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Post-Hardcore: 20 album essenziali.",
+ "intro": "Post-Hardcore pushed hardcore punk's intensity toward greater structural complexity, dissonance and emotional range, emerging from Washington D.C.'s Dischord Records scene in the mid-1980s through Fugazi and Rites of Spring. It embraced dub bass, angular riffing and dynamic shifts between quiet and explosive, spreading through decades of underground scenes from Louisville to Long Island.",
+ "history": "Post-hardcore grew directly out of Washington D.C.'s hardcore scene, where Ian MacKaye's Embrace and Rites of Spring introduced greater emotional vulnerability and musical nuance around 1985-86, a moment later dubbed 'Revolution Summer.' MacKaye's next band, Fugazi, became the genre's defining act, fusing dub-influenced bass lines, start-stop dynamics and explicitly political lyrics across a string of Dischord releases through the 1990s, while labels like Touch and Go and Jade Tree spread related bands like Jawbox, Shudder to Think and Quicksand.\n\nThe genre kept diversifying regionally: Refused's The Shape of Punk to Come (1998) fused hardcore with electronica and free jazz to enormous later influence, At the Drive-In brought post-hardcore's hysteria to alternative radio in 2000, and mclusky and Hot Snakes carried Dischord's angularity forward with sharper humor and directness. By the 2010s, bands like Touché Amoré, La Dispute and Title Fight extended post-hardcore's emotional intensity into confessional and shoegaze-adjacent territory, proving the genre's structural flexibility, quiet-loud dynamics married to real musical ambition, remained durable across generations.",
  "albums": [
   {
    "artist": "Refused",
    "title": "The Shape of Punk to Come",
    "year": 1998,
    "country": "se",
-   "blurb": "Manifesto svedese tra hardcore, elettronica e jazz: il futuro annunciato",
+   "blurb": "A Swedish manifesto blending hardcore, electronics and jazz: the future announced",
    "startHere": true,
    "id": "refused-the-shape-of-punk-to-come",
    "artworkUrl": "https://i.discogs.com/_PWXAbzNKI7mX6jcG-lBBLEOX3t2h0wDdtl9LWRehNk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDYz/MzI5LTE2NDU5ODg2/NjUtNDg0My5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Relationship of Command",
    "year": 2000,
    "country": "us",
-   "blurb": "Isteria controllata e produzione enorme: il post-hardcore al vertice pop",
+   "blurb": "Controlled hysteria and enormous production: post-hardcore at its pop peak",
    "id": "at-the-drive-in-relationship-of-command",
    "artworkUrl": "https://i.discogs.com/nuOe_OmK_hpGLYsjZbATFwMWmz9RrMRsH35LiXFs1lk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTE4/Ni0xNTczNDM4NDQ2/LTQyODIuanBlZw.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "13 Songs",
    "year": 1989,
    "country": "us",
-   "blurb": "Waiting Room e il basso di Joe Lally: il dub entra nell'hardcore",
+   "blurb": "Waiting Room and Joe Lally's bass: dub enters hardcore",
    "startHere": false,
    "id": "fugazi-13-songs",
    "artworkUrl": "https://i.discogs.com/PYrlZVMLFOyGwMlFZmHL4psZvh0rXmdOWAmAw6O58zs/rs:fit/g:sm/q:90/h:400/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjg4/MTMtMTMxNDI5NTMw/NS5qcGVn.jpeg"
@@ -43,7 +44,7 @@
    "title": "In on the Kill Taker",
    "year": 1993,
    "country": "us",
-   "blurb": "Il loro disco più abrasivo: tensione continua tra rumore e canzone",
+   "blurb": "Their most abrasive record: constant tension between noise and song",
    "startHere": false,
    "id": "fugazi-in-on-the-kill-taker",
    "artworkUrl": "https://i.discogs.com/JJLZykr7GcqcPEwciLax1jsz73jphD9PNH4h1UJOX7E/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDAx/MjMtMTQ4NzE3MzYw/MC02MzIwLmpwZWc.jpeg"
@@ -53,7 +54,7 @@
    "title": "The Argument",
    "year": 2001,
    "country": "us",
-   "blurb": "Congedo maturo e stratificato: melodia e dissonanza in equilibrio perfetto",
+   "blurb": "A mature, layered farewell: melody and dissonance in perfect balance",
    "startHere": false,
    "id": "fugazi-the-argument",
    "artworkUrl": "https://i.discogs.com/J9iMBSQkgjOpV7_VXjlVn6ohCGgYHoi0kmQ1fpW1Z98/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MTE1/OC0xMjUwNjc2OTM4/LmpwZWc.jpeg"
@@ -63,7 +64,7 @@
    "title": "Repetition",
    "year": 1996,
    "country": "us",
-   "blurb": "Cupo, angolare, ipnotico: il gruppo più sottovalutato degli anni '90.",
+   "blurb": "Dark, angular, hypnotic: the most underrated band of the 1990s",
    "startHere": false,
    "id": "unwound-repetition",
    "artworkUrl": "https://i.discogs.com/j1m4WaIBKQzLfW5a3mhE-aiGkFgecNvpXiHQ9pqmwwM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQw/MzItMTUwNDE3NTg0/Ny00Mzg1LmpwZWc.jpeg"
@@ -73,7 +74,7 @@
    "title": "Meantime",
    "year": 1992,
    "country": "us",
-   "blurb": "Riff a martello e precisione chirurgica: il groove del post-hardcore.",
+   "blurb": "Hammer riffs and surgical precision: post-hardcore's groove",
    "startHere": false,
    "id": "helmet-meantime",
    "artworkUrl": "https://i.discogs.com/3yFhLmZx2UjrHQKEafe9x9xGo7lGVFcWl8rDmrPtEpg/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTU2/My0xMjQ4MDE4MjA5/LmpwZWc.jpeg"
@@ -83,7 +84,7 @@
    "title": "Embrace",
    "year": 1987,
    "country": "us",
-   "blurb": "MacKaye tra Minor Threat e Fugazi: il Revolution Summer in forma di LP",
+   "blurb": "MacKaye between Minor Threat and Fugazi: Revolution Summer as an LP",
    "startHere": false,
    "id": "embrace-embrace",
    "artworkUrl": "https://i.discogs.com/d6Xc4YQzKA90c-G9lPuOwKRiFEJNI4TEWzCnB2DRqxc/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NDkz/NDktMTQwMDM0NzUz/My01Njk5LmpwZWc.jpeg"
@@ -93,7 +94,7 @@
    "title": "Slip",
    "year": 1993,
    "country": "us",
-   "blurb": "Groove post-NYHC: il modello di tutto l'alternative metal onesto",
+   "blurb": "Post-NYHC groove: the model for all honest alternative metal",
    "startHere": false,
    "id": "quicksand-slip",
    "artworkUrl": "https://i.discogs.com/cRDZ3uyAkG-zJm90pQHDNf5xhtBOaB6TwOYAUPVMkSo/rs:fit/g:sm/q:90/h:596/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDg4/ODMtMTIzNDU1ODE2/NC5qcGVn.jpeg"
@@ -103,7 +104,7 @@
    "title": "For Your Own Special Sweetheart",
    "year": 1994,
    "country": "us",
-   "blurb": "Angoli e melodia da manuale Dischord in versione major",
+   "blurb": "Textbook Dischord angles and melody, on a major label",
    "startHere": false,
    "id": "jawbox-for-your-own-special-sweetheart",
    "artworkUrl": "https://i.discogs.com/-UpZIYNitY5sxbGreC7uLbVCEm4A5tqGNHxNNeN3ahQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzEy/MTgtMTI1OTY0Mzg2/Ni5qcGVn.jpeg"
@@ -113,7 +114,7 @@
    "title": "13-Point Program to Destroy America",
    "year": 1991,
    "country": "us",
-   "blurb": "Agit-prop e caos jazz-punk: stile e ideologia come armi",
+   "blurb": "Agit-prop and jazz-punk chaos: style and ideology as weapons",
    "startHere": false,
    "id": "the-nation-of-ulysses-13-point-program-to-destroy-america",
    "artworkUrl": "https://i.discogs.com/WQXGaPRoH7_FCEH-LvZaOM2ZNAtYz8vOSytq-J8Qibg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjEx/NDItMTE5Mzc2NzUw/MS5qcGVn.jpeg"
@@ -123,7 +124,7 @@
    "title": "mclusky Do Dallas",
    "year": 2002,
    "country": "gb",
-   "blurb": "Sarcasmo gallese e dinamiche alla Albini: il post-hardcore più divertente",
+   "blurb": "Welsh sarcasm and Albini-style dynamics: the funniest post-hardcore around",
    "startHere": false,
    "id": "mclusky-mclusky-do-dallas",
    "artworkUrl": "https://i.discogs.com/CAX54ACkQ_AvBizsdDwkceJ9zQ4Dn_eShd5AXY6MIlc/rs:fit/g:sm/q:90/h:145/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjA5/MDMtMTIzNTIyMDM0/My5qcGVn.jpeg"
@@ -133,7 +134,7 @@
    "title": "Stage Four",
    "year": 2016,
    "country": "us",
-   "blurb": "Il lutto elaborato in pubblico: la wave emotiva anni 2010 al suo apice",
+   "blurb": "Grief processed in public: the 2010s emotional wave at its peak",
    "startHere": false,
    "id": "touche-amore-stage-four",
    "artworkUrl": "https://i.discogs.com/spQGz0k1K3k_ygvbSG3ZIsbXGNq5DSk-ACzwiN7jnvU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDky/NzAtMTY2MDUwNjIx/Ni0zNjkwLmpwZWc.jpeg"
@@ -143,7 +144,7 @@
    "title": "Pony Express Record",
    "year": 1994,
    "country": "us",
-   "blurb": "Post-hardcore glam e obliquo: melodie impossibili su Dischord-major.",
+   "blurb": "Glam, oblique post-hardcore: impossible melodies over Dischord-meets-major sound",
    "startHere": false,
    "id": "shudder-to-think-pony-express-record",
    "artworkUrl": "https://i.discogs.com/2wKlhW38vmLaiAVOVeXAaXxk3cSZgv2uizmWlGiUcAI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjc2/NzQ5LTE3NDU0OTIy/MTctODMyMy5qcGVn.jpeg"
@@ -153,7 +154,7 @@
    "title": "Worship and Tribute",
    "year": 2002,
    "country": "us",
-   "blurb": "Furia e melodia da Long Island: influenza enorme sul post-hardcore 2000s.",
+   "blurb": "Fury and melody from Long Island: an enormous influence on 2000s post-hardcore",
    "startHere": false,
    "id": "glassjaw-worship-and-tribute",
    "artworkUrl": "https://i.discogs.com/3QppOjHIQb5HMLdV7nH6QNHvNFSjVHvueqzQFuARM54/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMDY5/NDktMTc3MDA2NTAx/MS02MDE2LmpwZWc.jpeg"
@@ -163,7 +164,7 @@
    "title": "Domestica",
    "year": 2000,
    "country": "us",
-   "blurb": "Un divorzio raccontato a chitarre spezzate: concept lancinante.",
+   "blurb": "A divorce told through shattered guitars: a searing concept album",
    "startHere": false,
    "id": "cursive-domestica",
    "artworkUrl": "https://i.discogs.com/2-0OvmsmllUDkdZbPfC1Ym_RQnGScKyPH2nZwttgHHM/rs:fit/g:sm/q:90/h:694/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzky/NDktMTY0OTExOTIz/My02NTM4LmpwZWc.jpeg"
@@ -173,7 +174,7 @@
    "title": "Wildlife",
    "year": 2011,
    "country": "us",
-   "blurb": "Spoken word e catarsi: la terza ondata al suo apice narrativo.",
+   "blurb": "Spoken word and catharsis: the third wave at its narrative peak",
    "startHere": false,
    "id": "la-dispute-wildlife",
    "artworkUrl": "https://i.discogs.com/AHvot8dce07Vb-hTCdxjBFa-6IT-Jpsn18KrDkNGDiw/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDY2/NDktMTYyMjQ5MzY1/MC0zMTY5LmpwZWc.jpeg"
@@ -183,7 +184,7 @@
    "title": "Floral Green",
    "year": 2012,
    "country": "us",
-   "blurb": "Dove il post-hardcore incontra lo shoegaze: ponte generazionale.",
+   "blurb": "Where post-hardcore meets shoegaze: a generational bridge",
    "startHere": false,
    "id": "title-fight-floral-green",
    "artworkUrl": "https://i.discogs.com/KFYMdXGRxBnajOlxwLuNT8n_b2Ax3osW03UDx-tzFa8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDYy/MDQtMTc0OTQ4NzA5/OS02MDkwLmpwZWc.jpeg"
@@ -193,7 +194,7 @@
    "title": "Suicide Invoice",
    "year": 2002,
    "country": "us",
-   "blurb": "Reis e Froberg dopo i Jehu: più diretto, altrettanto tagliente.",
+   "blurb": "Reis and Froberg after Jehu: more direct, just as sharp",
    "startHere": false,
    "id": "hot-snakes-suicide-invoice",
    "artworkUrl": "https://i.discogs.com/fiTpS_C0tAw_ldXbxrykE5UXbqAXce3pXUKbxjyAsM4/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjA2/OTUtMTI1Mjc2ODQ3/Mi5qcGVn.jpeg"
@@ -203,7 +204,7 @@
    "title": "The Chemistry of Common Life",
    "year": 2008,
    "country": "ca",
-   "blurb": "Hardcore espanso e stratificato: ambizione da art rock, voce da bestia.",
+   "blurb": "Expansive, layered hardcore: art-rock ambition, a beast's voice",
    "startHere": false,
    "id": "fucked-up-the-chemistry-of-common-life",
    "artworkUrl": "https://i.discogs.com/OH7-Yre6HVDEY6DsJVlsf2f3fmdFPg9meIc62xKqIas/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTI5/ODMtMTIyNTIyMDMy/Ny5qcGVn.jpeg"

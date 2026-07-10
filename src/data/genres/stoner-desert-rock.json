@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Stoner & Desert Rock: 20 album essenziali.",
+ "intro": "Down-tuned guitars, fuzz pedals, and a slow, hypnotic groove: stoner and desert rock grew out of the California and Arizona desert scenes of the early 1990s. It fuses Black Sabbath's heaviness with psychedelic repetition and open-road imagery, built as much for headphones as for generator parties in the sand.",
+ "history": "The genre's ground zero was the Palm Desert scene around Palm Springs, California, where bands like Kyuss played illegal generator parties in the open desert during the late 1980s and early 90s. Cranking massive amplifiers off gas generators miles from any venue, they developed a bottom-heavy, hypnotic sound built on downtuned guitars and rolling, groove-driven riffs. Kyuss's Blues for the Red Sun and Welcome to Sky Valley codified the template, while labels like Man's Ruin and bands such as Fu Manchu, Monster Magnet, and Sleep expanded the sound on both American coasts.\n\nWhen Kyuss dissolved, Josh Homme channeled the same DNA into Queens of the Stone Age, pushing stoner rock toward sleeker, more art-damaged songwriting and mainstream success. Meanwhile Sleep and Electric Wizard pursued the doom end of the spectrum, birthing stoner-doom as a distinct offshoot. The style has since spread globally, from Sweden's Truckfighters to a thriving European festival circuit (Desertfest), while newer acts like All Them Witches and Elder keep pushing it toward progressive and psychedelic territory.",
  "albums": [
   {
    "artist": "Kyuss",
    "title": "Blues for the Red Sun",
    "year": 1992,
    "country": "us",
-   "blurb": "Chitarre accordate giù e generatori nel deserto: nasce il desert rock",
+   "blurb": "Down-tuned guitars and generators in the desert: desert rock is born",
    "startHere": true,
    "id": "kyuss-blues-for-the-red-sun",
    "artworkUrl": "https://i.discogs.com/gmUY1GnnPDDQHPcSwnbPHcvcFZlUJIxhZmYWYkjkOL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDgy/ODA0LTE2MTk4MjA2/NjktMjcxOC5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Songs for the Deaf",
    "year": 2002,
    "country": "us",
-   "blurb": "Con Grohl alla batteria: il robot rock al massimo splendore",
+   "blurb": "With Grohl on drums: robot rock at its absolute peak",
    "id": "queens-of-the-stone-age-songs-for-the-deaf",
    "artworkUrl": "https://i.discogs.com/WN8k8GL4EmiF0hrwfSoPEHQhdJFBI_9kYArsjgOT5UA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDIz/MjQzLTE2NDA2MjMw/NjktOTEzOC5qcGVn.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Dopesmoker",
    "year": 2003,
    "country": "us",
-   "blurb": "Un'ora su un solo riff: il monolite definitivo dello stoner-doom",
+   "blurb": "An hour on a single riff: the definitive stoner-doom monolith",
    "id": "sleep-dopesmoker",
    "artworkUrl": "https://i.discogs.com/EBSA5GljTIlP-UKxN5MtunBY70De1RwNmVkfEfj__WE/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzcy/My0xNDczOTUxODkz/LTk5NjguanBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Dopethrone",
    "year": 2000,
    "country": "gb",
-   "blurb": "Il doom più sporco e catramoso: culto assoluto del pesante",
+   "blurb": "The filthiest, tar-thick doom: an absolute cult of heaviness",
    "id": "electric-wizard-dopethrone",
    "artworkUrl": "https://i.discogs.com/FQKT7bjKp5LypStRoDp9lopFZ9rYp2ithWEzVaZgkEc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzYx/MzgtMTcyNzI1NTE4/MS03MjkyLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Welcome to Sky Valley",
    "year": 1994,
    "country": "us",
-   "blurb": "Tre suite fluide: il suono del deserto in forma compiuta",
+   "blurb": "Three flowing suites: the desert sound in its fullest form",
    "startHere": false,
    "id": "kyuss-welcome-to-sky-valley",
    "artworkUrl": "https://i.discogs.com/FJQ1aBcf0x6OjbQ7_k-J6vSGZfMly-gG-a9olwiLFg4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MTQ5/NTgtMTQ3MjUwNDgy/Mi04MjI4LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Rated R",
    "year": 2000,
    "country": "us",
-   "blurb": "Feel Good Hit e pop malato: lo stoner diventa arte sofisticata",
+   "blurb": "Feel Good Hit and sick pop hooks: stoner turns into sophisticated art",
    "startHere": false,
    "id": "queens-of-the-stone-age-rated-r",
    "artworkUrl": "https://i.discogs.com/7-L5Jk45gxCoN-SC9XIPKJcdTD2n2u_TCoNVlT2q3tw/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTAz/MDAtMTY3NjM0MDUx/NS03MDI5LmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "Sleep's Holy Mountain",
    "year": 1992,
    "country": "us",
-   "blurb": "Sabbath-worship diretto e riff granitici: il classico accessibile",
+   "blurb": "Direct Sabbath-worship and granite riffs: the accessible classic",
    "startHere": false,
    "id": "sleep-sleep-s-holy-mountain",
    "artworkUrl": "https://i.discogs.com/hqT3QEsiWuE1UzeylckIXUGJv-QUryzRCFkd1yp6o9s/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MDA5/MDEtMTQ4NTUyNDAx/Ny01MjIwLmpwZWc.jpeg"
@@ -81,7 +82,7 @@
    "title": "...Like Clockwork",
    "year": 2013,
    "country": "us",
-   "blurb": "Il capitolo maturo e notturno: ospiti illustri e ferite vere",
+   "blurb": "The mature, nocturnal chapter: illustrious guests and real wounds",
    "startHere": false,
    "id": "queens-of-the-stone-age-like-clockwork",
    "artworkUrl": "https://i.discogs.com/q6Tfcuh0vrxceLmuZMGPVDthm5R-MX_azvfYWM0h-qk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDg0/OTctMTM3MjA4Nzkz/MC00MjMzLmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "The Sciences",
    "year": 2018,
    "country": "us",
-   "blurb": "Ritorno a sorpresa dopo vent'anni: riff cosmici intatti",
+   "blurb": "Surprise return after twenty years: cosmic riffs intact",
    "startHere": false,
    "id": "sleep-the-sciences",
    "artworkUrl": "https://i.discogs.com/l13ZpIblG0ad80YRpbj6dZBjjDtrCGag2UgfjqKle54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODkz/MTMxLTE1MjY5MDUw/NjctNzQzMy5qcGVn.jpeg"
@@ -101,7 +102,7 @@
    "title": "Queens of the Stone Age",
    "year": 1998,
    "country": "us",
-   "blurb": "Homme riparte dai Kyuss: motorik e fuzz ipnotico",
+   "blurb": "Homme picks up from Kyuss: motorik groove and hypnotic fuzz",
    "startHere": false,
    "id": "queens-of-the-stone-age-queens-of-the-stone-age",
    "artworkUrl": "https://i.discogs.com/9Ty9RA--8eAAmI4S_5DWOG6dZ27hsew-OAyaBgDivN8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzEy/MjY1LTE2NzIzOTQx/MjUtOTI4MC5qcGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "The Action Is Go",
    "year": 1997,
    "country": "us",
-   "blurb": "Skate, furgoni e fuzz: lo stoner californiano più divertente",
+   "blurb": "Skateboards, vans, and fuzz: the most fun Californian stoner rock",
    "startHere": false,
    "id": "fu-manchu-the-action-is-go",
    "artworkUrl": "https://i.discogs.com/0ZcfT4v8KO_yQMJ4DnoG785dUrfseUPS2ST853QpsJY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODY2/NTItMTQ3NDAzMjYy/Ny04NTIyLmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Dopes to Infinity",
    "year": 1995,
    "country": "us",
-   "blurb": "Space-stoner del New Jersey: Negasonic Teenage Warhead",
+   "blurb": "New Jersey space-stoner: Negasonic Teenage Warhead",
    "startHere": false,
    "id": "monster-magnet-dopes-to-infinity",
    "artworkUrl": "https://i.discogs.com/sHZPX_oC8xV08xut09PT8_-3uDOLnxkqsoIa-DI3p9E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTU1/Mi0xNDg5Njc2MjAy/LTI1NzYuanBlZw.jpeg"
@@ -131,7 +132,7 @@
    "title": "Spine of God",
    "year": 1991,
    "country": "us",
-   "blurb": "Il trip più lisergico di Wyndorf: proto-stoner allucinato",
+   "blurb": "Wyndorf's most lysergic trip: hallucinated proto-stoner",
    "startHere": false,
    "id": "monster-magnet-spine-of-god",
    "artworkUrl": "https://i.discogs.com/RM2JbZMhEYw73gfVOXw1wvdax4UEQKrFJKd_gXJukEU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3Mjcy/OS0xNDM2Mjk0OTgy/LTY1NTUuanBlZw.jpeg"
@@ -141,7 +142,7 @@
    "title": "Blast Tyrant",
    "year": 2004,
    "country": "us",
-   "blurb": "Groove-rock e affabulazione: la band da palco per eccellenza",
+   "blurb": "Groove-rock and tall tales: the ultimate live band",
    "startHere": false,
    "id": "clutch-blast-tyrant",
    "artworkUrl": "https://i.discogs.com/u8WqWQX62mzKTc18usphiXfrzi81xg_97CGifJM3Yz0/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNDg4/ODktMTQ1NDE2NTQw/NS0xNzU3LmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Advaitic Songs",
    "year": 2012,
    "country": "us",
-   "blurb": "La sezione ritmica degli Sleep verso il sacro: mantra e tabla",
+   "blurb": "Sleep's rhythm section turns toward the sacred: mantras and tabla",
    "startHere": false,
    "id": "om-advaitic-songs",
    "artworkUrl": "https://i.discogs.com/QHp_NWiVhYSoqRNYRkP-IMLrCg2zTKSoR9yhr24vgAo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDMx/ODktMTM0MzQ4Mzgw/NS00MjAzLmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Rhythms From a Cosmic Sky",
    "year": 2007,
    "country": "us",
-   "blurb": "Jam strumentali chilometriche: heavy-psych da San Diego",
+   "blurb": "Miles-long instrumental jams: heavy psych from San Diego",
    "startHere": false,
    "id": "earthless-rhythms-from-a-cosmic-sky",
    "artworkUrl": "https://i.discogs.com/lLWy4eAzx7423VhlHaJtsUZVl2JRYM66kAkcRI9ebwI/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjM3/ODktMTQ4ODA0MDk2/NC04MDc1LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Blood Lust",
    "year": 2011,
    "country": "gb",
-   "blurb": "Horror anni settanta e melodie Beatles malate: revival doom",
+   "blurb": "Seventies horror and sick Beatles melodies: doom revival",
    "startHere": false,
    "id": "uncle-acid-the-deadbeats-blood-lust",
    "artworkUrl": "https://i.discogs.com/YD3gTjQ6IAMqb72D5fbOCyiYWL4cNNAIpPvcyNVSrbs/rs:fit/g:sm/q:90/h:202/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE5/ODQtMTM0MDk0NTI1/OC04MDA0LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Dying Surfer Meets His Maker",
    "year": 2015,
    "country": "us",
-   "blurb": "Blues psichedelico da Nashville: la generazione recente migliore",
+   "blurb": "Psychedelic blues from Nashville: the best of the recent generation",
    "startHere": false,
    "id": "all-them-witches-dying-surfer-meets-his-maker",
    "artworkUrl": "https://i.discogs.com/XGseAeU_kPD3-u3B0WsfAXXVK278frsGwd5Wg6510KY/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzM5/MTEtMTQ1NDg4MDI1/Ny03Njg5LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Lore",
    "year": 2015,
    "country": "us",
-   "blurb": "Stoner progressivo e stratificato: la via colta al riff",
+   "blurb": "Progressive, layered stoner rock: the cerebral path to the riff",
    "startHere": false,
    "id": "elder-lore",
    "artworkUrl": "https://i.discogs.com/I6avOk_YG4slptA-ZxjRxcw78iMv0riDyqoleP28iBM/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NzMw/MzgtMTU5MDQ3NjM4/Ny02MjAzLmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "Gravity X",
    "year": 2005,
    "country": "se",
-   "blurb": "Fuzz svedese ad alta energia: il culto europeo del genere",
+   "blurb": "High-energy Swedish fuzz: the genre's European cult favorite",
    "startHere": false,
    "id": "truckfighters-gravity-x",
    "artworkUrl": "https://i.discogs.com/shOXLy6wzIyNvYwtyi2lXALwEZIxhQ_ipTEThwaopmU/rs:fit/g:sm/q:90/h:593/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzA1/OTYtMTI4NjM5NjAz/NC5qcGVn.jpeg"

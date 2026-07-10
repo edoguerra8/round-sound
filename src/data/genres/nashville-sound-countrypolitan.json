@@ -7,14 +7,14 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Nashville Sound & Countrypolitan: 21 album essenziali.",
+ "intro": "The Nashville Sound smoothed country music's rougher honky-tonk edges in the late 1950s, replacing fiddle and steel guitar with lush strings, background vocal choruses and pop-savvy production aimed at a broader, more urban audience. Countrypolitan pushed that polish even further into the 1960s and '70s, fully embracing orchestral arrangements and crossover ambition. Together they made country music commercially dominant on mainstream pop radio while sparking decades of debate over authenticity within the genre itself.",
  "albums": [
   {
    "artist": "Patsy Cline",
    "title": "12 Greatest Hits",
    "year": 1967,
    "country": "xx",
-   "blurb": "La voce definitiva del Nashville Sound: Crazy e Walkin' After Midnight",
+   "blurb": "The definitive voice of the Nashville Sound: Crazy and Walkin' After Midnight",
    "startHere": true,
    "id": "patsy-cline-12-greatest-hits",
    "artworkUrl": "https://i.discogs.com/NL5JIGIAfWgcp56_R71luy53SgcVOXBURZHp4i9six4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTU2/MzQtMTQxMTA3MzYz/OS05OTY4LmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "Stand by Your Man",
    "year": 1969,
    "country": "xx",
-   "blurb": "Il countrypolitan femminile al vertice, tra melodramma e controversia",
+   "blurb": "Female countrypolitan at its peak, between melodrama and controversy",
    "id": "tammy-wynette-stand-by-your-man",
    "artworkUrl": "https://i.discogs.com/l1GEmr-KPuXPNC7lZONYJgt562MoOY961xw5FZo2hQg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTQ5/ODQtMTMzNTkxMjAz/My5qcGVn.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Wichita Lineman",
    "year": 1968,
    "country": "xx",
-   "blurb": "Jimmy Webb più Campbell: il pop orchestrale country al suo apice",
+   "blurb": "Jimmy Webb plus Campbell: orchestral country pop at its height",
    "id": "glen-campbell-wichita-lineman",
    "artworkUrl": "https://i.discogs.com/o0HOgIP0AhTF4N6m8z4SvQPVFuk8PK2P1Krf4ANTEEc/rs:fit/g:sm/q:90/h:563/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjc0/MzktMTM0ODM3MzY3/OC0zNTM5LmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Ode to Billie Joe",
    "year": 1967,
    "country": "xx",
-   "blurb": "Southern gothic in tre minuti: mistero e afa del Delta",
+   "blurb": "Southern gothic in three minutes: mystery and Delta heat",
    "id": "bobbie-gentry-ode-to-billie-joe",
    "artworkUrl": "https://i.discogs.com/kKEjVWabusSryBXE-6KVvIOIoBmTNmR2Zxkix-nWoqk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NTA0/NC0xMzY1OTY2ODg5/LTkyMjguanBlZw.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Coat of Many Colors",
    "year": 1971,
    "country": "xx",
-   "blurb": "La scrittura autobiografica di Dolly al massimo di grazia e verità",
+   "blurb": "Dolly's autobiographical songwriting at its most graceful and truthful",
    "id": "dolly-parton-coat-of-many-colors",
    "artworkUrl": "https://i.discogs.com/zv6VH63r9qmF1OROM4MHuDRCRl0jiQZoC3AhnaKj-Zk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODE4/NjgyLTE2Mjg3MDAw/MjYtOTQ4Mi5qcGVn.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "The Grand Tour",
    "year": 1974,
    "country": "xx",
-   "blurb": "Sherrill e la voce di Jones: il countrypolitan come tragedia domestica",
+   "blurb": "Sherrill and Jones's voice: countrypolitan as domestic tragedy",
    "startHere": false,
    "id": "george-jones-the-grand-tour",
    "artworkUrl": "https://i.discogs.com/AEV4Zr46CEFtGx5RXFdqDwO1_CdqZ7Zr8gBgrx39EMs/rs:fit/g:sm/q:90/h:500/w:497/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njkw/MjYtMTQ2NzQ2NzAz/MS01NzM3LmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Behind Closed Doors",
    "year": 1973,
    "country": "xx",
-   "blurb": "Il crooner di Memphis perfeziona la formula Sherrill",
+   "blurb": "The Memphis crooner perfects the Sherrill formula",
    "startHere": false,
    "id": "charlie-rich-behind-closed-doors",
    "artworkUrl": "https://i.discogs.com/fVJLW0GcFgwOv1biS4w7OYuUzmMn-EnpP3T17bu7VwE/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTUx/MjMtMTQwMTk1NTYy/OS02NjIyLmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "The Delta Sweete",
    "year": 1968,
    "country": "xx",
-   "blurb": "Il concept sul Sud rurale rivalutato come capolavoro visionario",
+   "blurb": "A concept album on the rural South, reassessed as a visionary masterpiece",
    "startHere": false,
    "id": "bobbie-gentry-the-delta-sweete",
    "artworkUrl": "https://i.discogs.com/DGW58W2Myo-IcoP-1o4Gn7xIwR1uzeQTlLSJi8YvOdc/rs:fit/g:sm/q:90/h:632/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjIz/Mjk1LTE1OTYxMTU5/NTktOTIwOC5qcGVn.jpeg"
@@ -90,7 +90,7 @@
    "title": "Jolene",
    "year": 1974,
    "country": "xx",
-   "blurb": "Due standard eterni in un solo LP: Jolene e I Will Always Love You",
+   "blurb": "Two eternal standards on a single LP: Jolene and I Will Always Love You",
    "startHere": false,
    "id": "dolly-parton-jolene",
    "artworkUrl": "https://i.discogs.com/uP_k2Vp0PSJNdSdzbcpO9Pd4rhxaVEOWnDmAkuxAjJg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDI5/ODYyLTE1NjY1MjMw/OTMtMzAwNS5qcGVn.jpeg"
@@ -100,7 +100,7 @@
    "title": "The Essential Jim Reeves",
    "year": 1995,
    "country": "xx",
-   "blurb": "Il baritono vellutato che definisce il crooning di Nashville",
+   "blurb": "The velvet baritone who defines Nashville crooning",
    "startHere": false,
    "id": "jim-reeves-the-essential-jim-reeves",
    "artworkUrl": "https://i.discogs.com/5kiyxws8fMzPWby97JzFov-_C2TrJReRm0e1u7Jx_ro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODEy/MzMtMTU4ODk0OTAz/NC0yNjcxLmpwZWc.jpeg"
@@ -110,7 +110,7 @@
    "title": "The Essential Eddy Arnold",
    "year": 1996,
    "country": "xx",
-   "blurb": "Dal country dell'anteguerra al pop da salotto: l'arco del Nashville Sound",
+   "blurb": "From prewar country to living-room pop: the arc of the Nashville Sound",
    "startHere": false,
    "id": "eddy-arnold-the-essential-eddy-arnold",
    "artworkUrl": "https://i.discogs.com/l2RhKL3j1xrekoQ3kHYRD4X-xvRROnhUh04kwGdMsOo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mjg0/NDM1LTE1ODkyMzA1/MDktMTcwOC5qcGVn.jpeg"
@@ -120,7 +120,7 @@
    "title": "Oh Lonesome Me",
    "year": 1958,
    "country": "xx",
-   "blurb": "Songwriter chiave agli albori del Nashville Sound di Chet Atkins",
+   "blurb": "A key songwriter at the dawn of Chet Atkins's Nashville Sound",
    "startHere": false,
    "id": "don-gibson-oh-lonesome-me",
    "artworkUrl": "https://i.discogs.com/HLOOMdUlTidciaiXKUq5_w31bfby4zF9DI3YsTWKang/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjU1/MDYtMTcwMDUzOTI0/OC0yOTQwLmpwZWc.jpeg"
@@ -130,7 +130,7 @@
    "title": "The End of the World",
    "year": 1963,
    "country": "xx",
-   "blurb": "Il crossover pop-country adolescenziale nella sua forma più pura",
+   "blurb": "Teenage pop-country crossover in its purest form",
    "startHere": false,
    "id": "skeeter-davis-the-end-of-the-world",
    "artworkUrl": "https://i.discogs.com/OGxZ8RN2dP9RbJ4cW2IvoN1IaD5Yi6rRMNeKB1vVClI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjQz/MzItMTI3MTE5NDE4/My5qcGVn.jpeg"
@@ -140,7 +140,7 @@
    "title": "Connie Smith",
    "year": 1965,
    "country": "xx",
-   "blurb": "Debutto folgorante: la voce preferita di Dolly Parton",
+   "blurb": "A dazzling debut: Dolly Parton's favorite voice",
    "startHere": false,
    "id": "connie-smith-connie-smith",
    "artworkUrl": "https://i.discogs.com/j0XYtWWERVwi885njNqViOMJ1pJDvvjRniVl-udr-7M/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTk0/NTMtMTU2MDY0MDk4/OC00ODA5LmpwZWc.jpeg"
@@ -150,7 +150,7 @@
    "title": "The Return of Roger Miller",
    "year": 1965,
    "country": "xx",
-   "blurb": "King of the Road: lo spirito più svelto e ironico di Nashville",
+   "blurb": "King of the Road: Nashville's wittiest, quickest spirit",
    "startHere": false,
    "id": "roger-miller-the-return-of-roger-miller",
    "artworkUrl": "https://i.discogs.com/D91zG1hQ-B60D0kioqZDYhvAj0ZrhltkZ6CAiGcIEOc/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODY5/NzUtMTQ5NDY0NTQx/My00NDgwLmpwZWc.jpeg"
@@ -160,7 +160,7 @@
    "title": "By the Time I Get to Phoenix",
    "year": 1967,
    "country": "xx",
-   "blurb": "L'altro vertice della coppia Campbell-Webb",
+   "blurb": "The other peak of the Campbell-Webb partnership",
    "startHere": false,
    "id": "glen-campbell-by-the-time-i-get-to-phoenix",
    "artworkUrl": "https://i.discogs.com/22TgNfNYx79hHSbCBTXN9tLgdQUt9DoumwBJJyhWWCM/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NzA5/NTItMTQwMjE5NTY2/MC01MjIxLmpwZWc.jpeg"
@@ -170,7 +170,7 @@
    "title": "Hello Darlin'",
    "year": 1970,
    "country": "xx",
-   "blurb": "Il seduttore di Nashville nel suo momento migliore",
+   "blurb": "Nashville's great seducer at his very best",
    "startHere": false,
    "id": "conway-twitty-hello-darlin",
    "artworkUrl": "https://i.discogs.com/HpHIs_a13QraW4xydgIM__Mebqa69upPuO4sugtKA0w/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDA4/MTEtMTM0MzQyMjY5/Mi03MjA0LmpwZWc.jpeg"
@@ -180,7 +180,7 @@
    "title": "Rose Garden",
    "year": 1970,
    "country": "xx",
-   "blurb": "Il countrypolitan da classifica pop internazionale",
+   "blurb": "Countrypolitan for the international pop charts",
    "startHere": false,
    "id": "lynn-anderson-rose-garden",
    "artworkUrl": "https://i.discogs.com/y_r8HOWwMhOQs9e47f9Kg-3zhTQtvYhL6HGTqRXPyI8/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzMy/OTItMTM4MjMxOTA0/Ny00NDEyLmpwZWc.jpeg"
@@ -190,7 +190,7 @@
    "title": "Help Me Make It Through the Night",
    "year": 1971,
    "country": "xx",
-   "blurb": "Kristofferson cantato con sensualità inedita per Nashville",
+   "blurb": "Kristofferson sung with a sensuality new to Nashville",
    "startHere": false,
    "id": "sammi-smith-help-me-make-it-through-the-night",
    "artworkUrl": "https://i.discogs.com/uL2Db3JVtodemJDILgA4RIuPFTrgeX7ZwtvmatspU4w/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODIy/ODctMTcxNDI3MzYz/Ny0xMDc3LmpwZWc.jpeg"
@@ -200,7 +200,7 @@
    "title": "Country Charley Pride",
    "year": 1966,
    "country": "xx",
-   "blurb": "Il debutto che infrange la barriera razziale del country mainstream",
+   "blurb": "The debut that breaks mainstream country's racial barrier",
    "startHere": false,
    "id": "country-charley-pride-country-charley-pride",
    "artworkUrl": "https://i.discogs.com/4USnZTfnK4YBmF558qFxldlPvZR6yGT0b7BMj-Glue4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NjQ2/ODAtMTQ1NzcxNDY2/OC03NDIzLmpwZWc.jpeg"
@@ -210,10 +210,11 @@
    "title": "The Gambler",
    "year": 1978,
    "country": "xx",
-   "blurb": "Il countrypolitan narrativo al massimo successo commerciale",
+   "blurb": "Narrative countrypolitan at its greatest commercial success",
    "startHere": false,
    "id": "kenny-rogers-the-gambler",
    "artworkUrl": "https://i.discogs.com/GOA9lxitECEoiTeJdT_7zKk5cAwpZzC9pZcZo0_kR1I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDkx/Ni0xMzU2NTUxMzUx/LTc4MDIuanBlZw.jpeg"
   }
- ]
+ ],
+ "history": "Producers Chet Atkins and Owen Bradley engineered the Nashville Sound in the late 1950s as a deliberate response to rock and roll's threat to country's audience, smoothing out honky-tonk twang with string sections and vocal choruses on records by Jim Reeves, Eddy Arnold and songwriter Don Gibson. Patsy Cline became the sound's defining vocal presence before her death in 1963, her hits proving the format could carry genuine emotional weight beneath its polish, while Skeeter Davis and Connie Smith extended that female vocal tradition through the decade.\n\nBy the late 1960s, producer Billy Sherrill pushed the sound toward full countrypolitan grandeur, orchestrating melodrama for Tammy Wynette and George Jones and helping make crossover pop-country hits, from Glen Campbell and Jimmy Webb's collaborations to Bobbie Gentry's Southern gothic storytelling, a mainstream phenomenon. Dolly Parton emerged from this world as both a countrypolitan hitmaker and a singular songwriting voice, while Charley Pride broke the genre's racial barrier and Kenny Rogers carried narrative countrypolitan into the disco era, proving the style's commercial reach extended across race, decade and format."
 }

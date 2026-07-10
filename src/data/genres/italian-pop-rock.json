@@ -7,14 +7,14 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Pop & rock italiano: 23 album essenziali.",
+ "intro": "Italian pop and rock built a national mainstream out of homegrown songwriting traditions, absorbing rock and roll, blues and new wave while keeping the melodic, text-driven cantautore instinct at its core. From Celentano's 1960s stardom through the singer-songwriter boom of the 1970s to the alternative and post-grunge scenes of the 1990s, it charted Italy's own path through popular music rather than simply imitating Anglo-American models. The result is a body of work as commercially dominant at home as it remains largely unknown abroad.",
  "albums": [
   {
    "artist": "Vasco Rossi",
    "title": "Bollicine",
    "year": 1983,
    "country": "it",
-   "blurb": "'Vita spericolata' e la title track: la consacrazione del rocker di Zocca.",
+   "blurb": "'Vita spericolata' and the title track: the rocker from Zocca is crowned",
    "id": "vasco-rossi-bollicine",
    "artworkUrl": "https://i.discogs.com/f-8EfpOP2OLOA3SFNFn0lpR6i71pqrBMogCzhFbmCI0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjY2/OTUtMTM5MjE0NTU3/MS0yNTg0LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "17 Re",
    "year": 1986,
    "country": "it",
-   "blurb": "Rock mediterraneo e dark: il capolavoro della new wave italiana.",
+   "blurb": "Mediterranean, dark rock: the masterpiece of Italian new wave",
    "id": "litfiba-17-re",
    "artworkUrl": "https://i.discogs.com/T9oPbWTkNV_0QwTAi4uMqmohRHiuCxvJUF4mNYVPVWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYx/ODEtMTIzMjA0NTMx/Ni5qcGVn.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Affinità-divergenze fra il compagno Togliatti e noi",
    "year": 1986,
    "country": "it",
-   "blurb": "Punk filosovietico emiliano: il disco fondativo del rock alternativo italiano.",
+   "blurb": "Pro-Soviet punk from Emilia: the founding record of Italian alternative rock",
    "id": "cccp-fedeli-alla-linea-affinita-divergenze-fra-il-compagno-togliatti-e-noi"
   },
   {
@@ -40,7 +40,7 @@
    "title": "Nero a metà",
    "year": 1980,
    "country": "it",
-   "blurb": "Blues, jazz e Napoli: 'Quando' e 'Alleria', il vertice del neapolitan sound.",
+   "blurb": "Blues, jazz and Naples: 'Quando' and 'Alleria', the peak of the Neapolitan sound",
    "id": "pino-daniele-nero-a-meta",
    "artworkUrl": "https://i.discogs.com/OfSe1RRJuKHpFUwORUJ_iEvLp0uiFhxNlJnQKzDkIiQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDQ4/NTgtMTI4NTAwMzg1/Ni5qcGVn.jpeg"
   },
@@ -49,7 +49,7 @@
    "title": "Il ragazzo della via Gluck",
    "year": 1966,
    "country": "it",
-   "blurb": "La title track anticipa l'ecologismo pop: il Molleggiato entra nella storia.",
+   "blurb": "The title track foreshadows pop environmentalism: the Molleggiato enters history",
    "startHere": true,
    "id": "adriano-celentano-il-ragazzo-della-via-gluck",
    "artworkUrl": "https://i.discogs.com/psCs0-Tnsjx5tWnBe586ENwCsndQ53QVuz_VlzcCfUs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzAy/MDAtMTQwMTI3NTgz/MS00NDMwLmpwZWc.jpeg"
@@ -59,7 +59,7 @@
    "title": "Mina",
    "year": 1971,
    "country": "it",
-   "blurb": "Contiene 'Amor mio': la Tigre di Cremona nel pieno della potenza vocale.",
+   "blurb": "Contains 'Amor mio': the Tiger of Cremona at full vocal power",
    "id": "mina-mina",
    "artworkUrl": "https://i.discogs.com/9KJ8X4PLeMHLE1KV_87Oj-w2U-sYbaZPZHxmF43XJa8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NTU5/MC0xNTM2NTIwNzYy/LTM2MjguanBlZw.jpeg"
   },
@@ -68,7 +68,7 @@
    "title": "Emozioni",
    "year": 1970,
    "country": "it",
-   "blurb": "Raccolta dei primi singoli: 'Emozioni', 'Acqua azzurra acqua chiara', 'Fiori rosa'.",
+   "blurb": "A collection of the first singles: 'Emozioni', 'Acqua azzurra acqua chiara', 'Fiori rosa'",
    "startHere": false,
    "id": "battisti-emozioni",
    "artworkUrl": "https://i.discogs.com/s-7dV1P9nXTUbcLxJQ4rx0tqfNbGPkE7vAyEnxlP01g/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NDY5/NDktMTQ2NjcxODI5/My0xNTI0LmpwZWc.jpeg"
@@ -78,7 +78,7 @@
    "title": "Colpa d'Alfredo",
    "year": 1980,
    "country": "it",
-   "blurb": "Contiene 'Albachiara': il brano-manifesto della carriera di Vasco.",
+   "blurb": "Contains 'Albachiara': the song that defines Vasco's career",
    "startHere": false,
    "id": "vasco-rossi-colpa-d-alfredo",
    "artworkUrl": "https://i.discogs.com/sgr0wEKslQ4z9pc6rvCZW5qLw-ws0CNkhTYt_IQa4dM/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTM0/NjgtMTQ4MTA1Mjcy/My02ODMyLmpwZWc.jpeg"
@@ -88,7 +88,7 @@
    "title": "Siberia",
    "year": 1984,
    "country": "it",
-   "blurb": "Dark wave fiorentina con Federico Fiumani: cult assoluto della scena.",
+   "blurb": "Florentine dark wave with Federico Fiumani: an absolute scene cult classic",
    "startHere": false,
    "id": "diaframma-siberia",
    "artworkUrl": "https://i.discogs.com/1gLA9-RX9qUO9e51TM9P8ByGAbuOxN2sNKEJrzw0mlU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDAw/OTI4LTE1ODAwNDg5/MTUtNjAyNC5qcGVn.jpeg"
@@ -98,7 +98,7 @@
    "title": "Vai mo'",
    "year": 1981,
    "country": "it",
-   "blurb": "Con Wayne Shorter e la migliore band napoletana: 'Yes I Know My Way'.",
+   "blurb": "With Wayne Shorter and the best Neapolitan band: 'Yes I Know My Way'",
    "startHere": false,
    "id": "pino-daniele-vai-mo",
    "artworkUrl": "https://i.discogs.com/t3Y5xBkqvp9vjHHZ2sOGRPVaPtwHP29TXHz7kMtSWHs/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTU5/NzYtMTM3MjM1MTQw/Ni01MTA5LmpwZWc.jpeg"
@@ -108,7 +108,7 @@
    "title": "Il vile",
    "year": 1996,
    "country": "it",
-   "blurb": "Noise rock e poesia: il capolavoro della band cuneese.",
+   "blurb": "Noise rock and poetry: the masterpiece from Cuneo",
    "startHere": false,
    "id": "marlene-kuntz-il-vile",
    "artworkUrl": "https://i.discogs.com/PjBNVV5N1LW4g27-9CvctKhzeQQi0w5THZZFnG1Cjls/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTAx/MTktMTUxNzE0NjU1/My0yMTcxLmpwZWc.jpeg"
@@ -118,7 +118,7 @@
    "title": "Hai paura del buio?",
    "year": 1997,
    "country": "it",
-   "blurb": "Manuel Agnelli porta il rock italiano nel post-grunge: album di riferimento.",
+   "blurb": "Manuel Agnelli brings Italian rock into post-grunge: a landmark record",
    "startHere": false,
    "id": "afterhours-hai-paura-del-buio",
    "artworkUrl": "https://i.discogs.com/aZwQN39NMWI9O468m6x1q4K-5MZLCk4EhaTM-WfXY1s/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDk2/MjAtMTUxNTE2MTQx/Ny04NzQ0LmpwZWc.jpeg"
@@ -128,7 +128,7 @@
    "title": "Don Giovanni",
    "year": 1986,
    "country": "it",
-   "blurb": "Svolta col paroliere Panella: pop-elettronica astratta e criptica.",
+   "blurb": "A turn with lyricist Panella: abstract, cryptic pop-electronica",
    "startHere": false,
    "id": "lucio-battisti-don-giovanni",
    "artworkUrl": "https://i.discogs.com/NTwGhKOE-tAJCvAIVJpKVjHcvhQkjUrdSGUFlnEX9DE/rs:fit/g:sm/q:90/h:302/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjg4/NzEtMTI5MTM4MTIy/Mi5qcGVn.jpeg"
@@ -138,7 +138,7 @@
    "title": "Del mio meglio",
    "year": 1971,
    "country": "it",
-   "blurb": "Prima antologia di una serie leggendaria: i grandi successi degli anni '60.",
+   "blurb": "The first of a legendary anthology series: the great hits of the 60s",
    "startHere": false,
    "id": "mina-del-mio-meglio",
    "artworkUrl": "https://i.discogs.com/LX-hwNpo-GUnWx8Srly-l_9C5grSD9x6dARhgetBiWI/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDA4/NDAtMTMxMDQ5MTMw/OC5qcGVn.jpeg"
@@ -148,7 +148,7 @@
    "title": "Patty Pravo",
    "year": 1968,
    "country": "it",
-   "blurb": "L'esordio della ragazza del Piper con 'La bambola', successo enorme.",
+   "blurb": "The Piper girl's debut with 'La bambola', a massive hit",
    "startHere": false,
    "id": "patty-pravo-patty-pravo",
    "artworkUrl": "https://i.discogs.com/4mKa-iXo8r5aM8OL0omFY97rEriqIcPf8NMiX76eqEc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODE5/MTMtMTc3NzgzNDkz/MC04MDUwLmpwZWc.jpeg"
@@ -158,7 +158,7 @@
    "title": "L'arca di Noè",
    "year": 1982,
    "country": "it",
-   "blurb": "Segue 'La voce del padrone' col pop colto di 'Voglio vederti danzare'.",
+   "blurb": "Follows 'La voce del padrone' with the erudite pop of 'Voglio vederti danzare'",
    "startHere": false,
    "id": "franco-battiato-l-arca-di-noe",
    "artworkUrl": "https://i.discogs.com/nGBOcFTC4uGai8FS6QdpEXuGSnhvuLOc-Slf7OOSJro/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTgz/NTEtMTM3Nzk0MDIz/OS04MDUwLmpwZWc.jpeg"
@@ -168,7 +168,7 @@
    "title": "Agnese dolce Agnese",
    "year": 1979,
    "country": "it",
-   "blurb": "Chitarrista raffinato e narratore: 'Agnese' e 'Pigro' i suoi classici.",
+   "blurb": "A refined guitarist and storyteller: 'Agnese' and 'Pigro' his classics",
    "startHere": false,
    "id": "ivan-graziani-agnese-dolce-agnese",
    "artworkUrl": "https://i.discogs.com/aMGjSv413Uu7B_HBF5hDgRdCR9ysV96b1oycCw4Jcck/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDA2/OTAtMTU4ODUyMjU0/Ni04NDM1LmpwZWc.jpeg"
@@ -178,7 +178,7 @@
    "title": "Viaggio senza vento",
    "year": 1993,
    "country": "it",
-   "blurb": "Rock anni '90 con Omar Pedrini: uno dei dischi chiave del decennio.",
+   "blurb": "90s rock with Omar Pedrini: one of the decade's key records",
    "startHere": false,
    "id": "timoria-viaggio-senza-vento",
    "artworkUrl": "https://i.discogs.com/OYKgZkv8dZ_8FEQxkaj7uusKetPwDph1qd44BGZY3hk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTkz/MjAtMTUxNDAyNTEx/Ny0yMTUxLmpwZWc.jpeg"
@@ -188,7 +188,7 @@
    "title": "Verdena",
    "year": 1999,
    "country": "it",
-   "blurb": "Esordio grunge dei fratelli Ferrari da Albino: nuova generazione rock.",
+   "blurb": "The grunge debut of the Ferrari brothers from Albino: a new generation of rock",
    "startHere": false,
    "id": "verdena-verdena",
    "artworkUrl": "https://i.discogs.com/XjSG6hk6JjlQrtjLMAW7yPrRol6UP-8HolcPw4X0okU/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTYw/NjY3LTE1Njg5ODI5/MjQtMzkyNS5qcGVn.jpeg"
@@ -198,7 +198,7 @@
    "title": "Made in Italy",
    "year": 1981,
    "country": "it",
-   "blurb": "Contiene 'Movie' e 'E la luna bussò': la rockettara ribelle al top.",
+   "blurb": "Contains 'Movie' and 'E la luna bussò': the rebel rocker at her peak",
    "startHere": false,
    "id": "loredana-berte-made-in-italy",
    "artworkUrl": "https://i.discogs.com/ygXLBs3L6I2b9YedduL-ahOH1UPFEPXJkxmee-oSxtI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODk1/NTAtMTQ0Mzg4MDQ2/MC05NDUzLmpwZWc.jpeg"
@@ -208,7 +208,7 @@
    "title": "Il nostro caro angelo",
    "year": 1973,
    "country": "it",
-   "blurb": "'La collina dei ciliegi': pop-rock sofisticato della coppia Mogol-Battisti.",
+   "blurb": "'La collina dei ciliegi': sophisticated pop-rock from the Mogol-Battisti duo",
    "startHere": false,
    "id": "battisti-il-nostro-caro-angelo",
    "artworkUrl": "https://i.discogs.com/aOFcjI7D7p7wRtRxqpAGc5c5c5tJmx_xnS9dTOKqnko/rs:fit/g:sm/q:90/h:569/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMjU5/Ny0xMzc1MzI5Njk0/LTY4NDAuanBlZw.jpeg"
@@ -218,7 +218,7 @@
    "title": "Hanno ucciso l'Uomo Ragno",
    "year": 1992,
    "country": "it",
-   "blurb": "Il pop di provincia di Max Pezzali diventa fenomeno generazionale.",
+   "blurb": "Max Pezzali's small-town pop becomes a generational phenomenon",
    "startHere": false,
    "id": "883-hanno-ucciso-l-uomo-ragno",
    "artworkUrl": "https://i.discogs.com/FEb9MncjqVuRtEcuyuhIktLcbC6A9kAuxvg5cpZ9Jwg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDEy/NTAtMTUxODM1NDQy/MC0zMDE2LmpwZWc.jpeg"
@@ -228,10 +228,11 @@
    "title": "Tradimento",
    "year": 2006,
    "country": "it",
-   "blurb": "Il rap italiano sfonda nel mainstream: 'Applausi per Fibra'.",
+   "blurb": "Italian rap breaks into the mainstream: 'Applausi per Fibra'",
    "startHere": false,
    "id": "fabri-fibra-tradimento",
    "artworkUrl": "https://i.discogs.com/j1nSEOL8JNjFgTBRnjAvjh1TzI2tEXWYYr6tD6fkXm0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDE2/NjctMTIwMDM0NTA3/OS5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Adriano Celentano and Mina defined 1960s Italian pop stardom before Lucio Battisti, paired with lyricist Mogol, elevated the singer-songwriter format into the country's dominant popular idiom through the 1970s. Naples produced its own hybrid in Pino Daniele, who fused blues, jazz and Neapolitan song into a distinctly southern sound, while Vasco Rossi emerged from Emilia as the voice of a generation's restlessness, and Franco Battiato brought art-pop sophistication to the mainstream charts.\n\nThe 1980s and 1990s saw rock diversify further: CCCP - Fedeli alla linea grafted punk onto pro-Soviet provocation from Emilia, Litfiba and Diaframma built a distinctly Italian new wave and dark scene in Florence, and Marlene Kuntz and Afterhours imported American noise rock and grunge sensibilities into homegrown alternative rock. By the 2000s, artists like Fabri Fibra were pulling Italian rap into that same mainstream lineage, while 883's suburban pop and decades of radio staples kept melody and storytelling at the center of the national songbook."
 }

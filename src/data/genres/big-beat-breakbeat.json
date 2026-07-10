@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Big Beat & Breakbeat: 20 album essenziali.",
+ "intro": "Big beat took breakbeat's chopped funk drums and blew them up into festival-sized, riff-driven anthems, built more for stage spectacle than club subtlety. It emerged from mid-1990s Britain, particularly Brighton's Skint Records scene, and briefly became electronic music's biggest crossover act before splintering into a leaner, DJ-focused breakbeat underground.",
+ "history": "Big beat grew out of the UK's early-1990s breakbeat and acid house scenes, where DJs like Norman Cook, working as Fatboy Slim, and duo the Chemical Brothers began layering massive breakbeats under distorted riffs, sampled vocals, and rock-scaled arrangement, indebted to earlier sample collagists like Coldcut and Bomb the Bass. Brighton's Skint Records became the genre's home base, and by 1997 the Chemical Brothers' Dig Your Own Hole and The Prodigy's The Fat of the Land had turned big beat into a global chart phenomenon, crossing over into rock and pop audiences who had never bought electronic music before.\n\nThe sound peaked commercially between 1997 and 1999, with Fatboy Slim's You've Come a Long Way, Baby and acts like Propellerheads, The Crystal Method, and Apollo 440 chasing cinematic, festival-ready production, while Leftfield and Death in Vegas pushed the style toward darker rock and dub textures. As big beat's novelty faded in the early 2000s, a stripped-down 'nu skool breaks' underground led by producers like Stanton Warriors and Plump DJs kept breakbeat alive for club DJs rather than festival crowds. Big beat's legacy is a reminder that electronic music briefly ruled arena stages, and its sampling ethos still echoes through festival dance music today.",
  "albums": [
   {
    "artist": "The Chemical Brothers",
    "title": "Dig Your Own Hole",
    "year": 1997,
    "country": "gb",
-   "blurb": "Il big beat al suo apice: psichedelia da stadio e block party chimico",
+   "blurb": "Big beat at its peak: stadium psychedelia and a chemical block party",
    "id": "the-chemical-brothers-dig-your-own-hole",
    "artworkUrl": "https://i.discogs.com/7_mkxjN0Qz5Gxf7Za_uOzGJM0SAnV2f2GdCV9rAiN3w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzEt/MTMwNjU5ODAwMS5q/cGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "The Fat of the Land",
    "year": 1997,
    "country": "gb",
-   "blurb": "Firestarter e Breathe: l'elettronica come band punk, numero uno mondiale",
+   "blurb": "Firestarter and Breathe: electronic music as punk band, world number one",
    "id": "the-prodigy-the-fat-of-the-land",
    "artworkUrl": "https://i.discogs.com/mKruZsKIJ2rM3z7S-EPDeGeGi37SAAm1vNgc98p46Ek/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTk0/LTE1OTI0MzA3Njct/NTQyOS5qcGVn.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "You've Come a Long Way, Baby",
    "year": 1998,
    "country": "gb",
-   "blurb": "Campioni giganti e ritornelli da curva: il big beat come festa totale",
+   "blurb": "Giant samples and terrace-chant hooks: big beat as total party",
    "id": "fatboy-slim-you-ve-come-a-long-way-baby",
    "artworkUrl": "https://i.discogs.com/sYElFOteUNw6te-WliUxBcZOx35NyLqMsb_TSWc_DNg/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzAz/MzExLTE1MjA5NDUx/NTQtMjE2OS5qcGVn.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "Exit Planet Dust",
    "year": 1995,
    "country": "gb",
-   "blurb": "Il debutto che fonda il genere: breakbeat acido e chitarre",
+   "blurb": "The debut that founds the genre: acid breakbeat and guitars",
    "startHere": true,
    "id": "the-chemical-brothers-exit-planet-dust",
    "artworkUrl": "https://i.discogs.com/oYPm7jUYtyyNUzhNqYgr2OAQOcbg0uQ7Cz65JDhMLA0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzAt/MTY3NDQ3OTYxNi02/NjA2LmpwZWc.jpeg"
@@ -51,7 +52,7 @@
    "title": "Surrender",
    "year": 1999,
    "country": "gb",
-   "blurb": "La maturità psichedelica: Hey Boy Hey Girl e Sunshine Underground",
+   "blurb": "Psychedelic maturity: Hey Boy Hey Girl and Sunshine Underground",
    "startHere": false,
    "id": "the-chemical-brothers-surrender",
    "artworkUrl": "https://i.discogs.com/x_86S4Y2RAb9GOcCdO7WmLiuoS0lAiq9NAzahjQADxo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjQ1/Mi0xMTQ4NTQyMDI1/LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Vegas",
    "year": 1997,
    "country": "us",
-   "blurb": "La risposta americana: big beat da deserto e neon",
+   "blurb": "The American answer: desert-and-neon big beat",
    "startHere": false,
    "id": "the-crystal-method-vegas",
    "artworkUrl": "https://i.discogs.com/C-zdHqaAJy7YC-mg1eDSjm8uKt8tKtuL98HJ9oNbXsw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIt/MTY5NjY5NTk2Ni04/MDIyLmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "Decksandrumsandrockandroll",
    "year": 1998,
    "country": "gb",
-   "blurb": "Spybreak e swing da casinò: il big beat più cinematografico",
+   "blurb": "Spybreak and casino swing: the most cinematic big beat",
    "startHere": false,
    "id": "propellerheads-decksandrumsandrockandroll",
    "artworkUrl": "https://i.discogs.com/Jo2xjtI9b2XOqKuEwhgK_eq6Xz0S6g0BkVQGL4m7WGs/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDM3/LTEyNTIxNTc4NzAu/anBlZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "Wide Angle",
    "year": 1999,
    "country": "gb",
-   "blurb": "Breaks orchestrali e malinconia: il ramo nobile del breakbeat",
+   "blurb": "Orchestral breaks and melancholy: breakbeat's noble branch",
    "startHere": false,
    "id": "hybrid-wide-angle",
    "artworkUrl": "https://i.discogs.com/21zcqFcP9BYWKKKpUUYyJJkPIR3gdU1Wf56WRZOjNqo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTMx/MC0xMzg0MDM4NjY0/LTkwMTIuanBlZw.jpeg"
@@ -91,7 +92,7 @@
    "title": "Better Living Through Chemistry",
    "year": 1996,
    "country": "gb",
-   "blurb": "La formula Skint in rodaggio: già irresistibile",
+   "blurb": "The Skint formula still in test drive: already irresistible",
    "startHere": false,
    "id": "fatboy-slim-better-living-through-chemistry",
    "artworkUrl": "https://i.discogs.com/J0SqJ9mNmu2oqyOB_ptnbylNivwHwFp7duDIZUaduhE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjc3/LTEzNzg0MTg3MDIt/MzM3Ny5qcGVn.jpeg"
@@ -101,7 +102,7 @@
    "title": "Bentley Rhythm Ace",
    "year": 1997,
    "country": "gb",
-   "blurb": "Big beat da mercatino dell'usato: demenza e groove",
+   "blurb": "Big beat from the flea market: madness and groove",
    "startHere": false,
    "id": "bentley-rhythm-ace-bentley-rhythm-ace",
    "artworkUrl": "https://i.discogs.com/p3WNBF5gDA6T5zPMNK6FbbHAtT1lOO65ooiuZ1YB3F8/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTQt/MTIwNDQ4NjE1OS5q/cGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "How to Operate with a Blown Mind",
    "year": 1998,
    "country": "gb",
-   "blurb": "Big beat lisergico e cantato: la variante da club notturno",
+   "blurb": "Lysergic, sung big beat: the late-night club variant",
    "startHere": false,
    "id": "lo-fidelity-allstars-how-to-operate-with-a-blown-mind",
    "artworkUrl": "https://i.discogs.com/BYuYmXcm_Zy2NUeVoBu3WixG_iV1Z6dbXxAGLzBfCP8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODYx/LTE1MzQzMjgzMjkt/MTAzMC5qcGVn.jpeg"
@@ -121,7 +122,7 @@
    "title": "The Contino Sessions",
    "year": 1999,
    "country": "gb",
-   "blurb": "Psichedelia narcotica con ospiti: oltre il big beat, verso il rock",
+   "blurb": "Narcotic psychedelia with guest stars: past big beat, toward rock",
    "startHere": false,
    "id": "death-in-vegas-the-contino-sessions",
    "artworkUrl": "https://i.discogs.com/xEGllI6ogqrFUIXKGEIEzd3bv6zXksAAXOWdA21mGX4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjkt/MTQ3NzE1MTYwMC03/Nzc5LmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Electro Glide in Blue",
    "year": 1997,
    "country": "gb",
-   "blurb": "Breakbeat da blockbuster: chitarre campionate e cinismo pop",
+   "blurb": "Blockbuster breakbeat: sampled guitars and pop cynicism",
    "startHere": false,
    "id": "apollo-440-electro-glide-in-blue",
    "artworkUrl": "https://i.discogs.com/gESfKFZ3NhiXPC61pG9CRfocWRZdoyJnJ7IN4XqFk8k/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzcw/NC0xNzQ1MTk0Nzgz/LTk1NTIuanBlZw.jpeg"
@@ -141,7 +142,7 @@
    "title": "We Rock Hard",
    "year": 1998,
    "country": "gb",
-   "blurb": "Electro e breakbeat da soundsystem: festa senza teoria",
+   "blurb": "Sound-system electro and breakbeat: a party with no theory",
    "startHere": false,
    "id": "freestylers-we-rock-hard",
    "artworkUrl": "https://i.discogs.com/D5YAiqygiSfo4lRscW4bWYQsppxgzwwsmcvEBBH7JHM/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTE3/MS0xNjUxNjc1NTIx/LTM5MzkuanBlZw.jpeg"
@@ -151,7 +152,7 @@
    "title": "A Plump Night Out",
    "year": 2000,
    "country": "gb",
-   "blurb": "Nu skool breaks: il breakbeat sopravvive al big beat",
+   "blurb": "Nu skool breaks: breakbeat outlives big beat",
    "startHere": false,
    "id": "plump-djs-a-plump-night-out",
    "artworkUrl": "https://i.discogs.com/ZHoX90eEmDjljh6ovcgbxU-D-E3Rt8j6Io3CDvbz4fA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjM3/LTEyNDY4MDA3NTMu/anBlZw.jpeg"
@@ -161,7 +162,7 @@
    "title": "The Stanton Session",
    "year": 2001,
    "country": "gb",
-   "blurb": "Breaks e garage in collisione: il mix che definisce la scena",
+   "blurb": "Breaks and garage in collision: the mix that defines the scene",
    "startHere": false,
    "id": "stanton-warriors-the-stanton-session",
    "artworkUrl": "https://i.discogs.com/d1cRB5Tx2g-OLN0aB3l_MO45oiPzzzp532YFwUTOVIY/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzY4/LTE1MTg5NDU3MzMt/MzYwMi5qcGVn.jpeg"
@@ -171,7 +172,7 @@
    "title": "Rhythm and Stealth",
    "year": 1999,
    "country": "gb",
-   "blurb": "Bassi da soundsystem e Afrika Bambaataa: il secondo atto del duo",
+   "blurb": "Sound-system bass and Afrika Bambaataa: the duo's second act",
    "startHere": false,
    "id": "leftfield-rhythm-and-stealth",
    "artworkUrl": "https://i.discogs.com/YR24c3AnPOxV0WZngpb4oDL_xZgEX3UDqq-nBJFemyw/rs:fit/g:sm/q:90/h:300/w:298/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjY1/LTAwMS5qcGc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Brassic Beats Volume 1",
    "year": 1997,
    "country": "gb",
-   "blurb": "Il catalogo Skint in vetrina: manifesto del big beat di Brighton",
+   "blurb": "The Skint catalogue on display: a manifesto for Brighton big beat",
    "startHere": false,
    "id": "aavv-brassic-beats-volume-1"
   },
@@ -190,7 +191,7 @@
    "title": "Into the Dragon",
    "year": 1988,
    "country": "gb",
-   "blurb": "Sampledelia pre-big beat: Beat Dis e la cultura del giradischi",
+   "blurb": "Pre-big beat sampledelia: Beat Dis and turntable culture",
    "startHere": false,
    "id": "bomb-the-bass-into-the-dragon",
    "artworkUrl": "https://i.discogs.com/mZZetu2W_2bvDaENdLfHlL65WLhdoWCpb6BWQkAeeQg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODMz/LTEyNzg0MjgzMjAu/anBlZw.jpeg"
@@ -200,7 +201,7 @@
    "title": "Let Us Play",
    "year": 1997,
    "country": "gb",
-   "blurb": "I fondatori di Ninja Tune giocano: collage, politica e humour",
+   "blurb": "Ninja Tune's founders at play: collage, politics, and humor",
    "startHere": false,
    "id": "coldcut-let-us-play",
    "artworkUrl": "https://i.discogs.com/xjJTGcoaNQIswRO2DaaVXAyXAj7_EzR4iWNCO7m6KlU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTg0/LTE1NjM5OTUyMTYt/NjY3NC5qcGVn.jpeg"

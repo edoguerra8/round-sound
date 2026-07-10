@@ -7,14 +7,15 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Sludge & Post-Metal: 19 album essenziali.",
+ "intro": "Sludge grew out of New Orleans in the early 1990s, slowing hardcore and doom to a swampy crawl thick with feedback and bad vibes. Post-metal emerged alongside it as bands stretched those same weights into cinematic, slow-building crescendos. Together they redefined heaviness as atmosphere as much as volume.",
+ "history": "Sludge metal took root in New Orleans in the late 1980s and early 1990s, where bands like Eyehategod, Crowbar, and Acid Bath fused Black Sabbath's doom with hardcore punk's aggression and a distinctly Southern sense of misery, played slow, filthy, and drenched in feedback. The scene was insular and unglamorous, built on cheap recordings and shared bills, but its influence spread widely through the decade, feeding into the rise of stoner and doom revival acts like Down and High on Fire.\n\nPost-metal developed in parallel, led by Neurosis in California, whose ritualistic, tribal intensity reshaped hardcore into something meditative and vast, and later crystallized by Isis and Cult of Luna, who built extended, dynamic pieces contrasting near-silence with crushing climaxes. Instrumental bands like Pelican and Russian Circles pushed the sound further from metal's vocal conventions toward pure texture. By the 2010s the two strands had cross-pollinated freely, with bands like Baroness, Mastodon, and Amenra blending sludge's weight with post-metal's architecture and progressive rock's melody, cementing the style's lasting influence on heavy music.",
  "albums": [
   {
    "artist": "Neurosis",
    "title": "Through Silver in Blood",
    "year": 1996,
    "country": "us",
-   "blurb": "Il monolite: pesantezza spirituale che fonda il post-metal intero",
+   "blurb": "The monolith: spiritual heaviness that founds all of post-metal",
    "id": "neurosis-through-silver-in-blood",
    "artworkUrl": "https://i.discogs.com/phbi2PRTcL5Y7pNE6Sdn5xvooX2f6UW8v88oH7Ea3MQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTcx/NzctMTU5MDU5MDA2/OS0zMzU5LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Oceanic",
    "year": 2002,
    "country": "us",
-   "blurb": "Quiete e deflagrazione: il post-metal trova la sua forma classica",
+   "blurb": "Calm and detonation: post-metal finds its classic form",
    "id": "isis-oceanic",
    "artworkUrl": "https://i.discogs.com/m-5NTuHCjPFbw5mqe7EyXK5oPimzQcH-oG-F8Fqx_es/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQ3/My0xNTcxODQzNDg5/LTE1MjAuanBlZw.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Take as Needed for Pain",
    "year": 1993,
    "country": "us",
-   "blurb": "New Orleans, feedback e blues tossico: lo sludge nella sua forma pura",
+   "blurb": "New Orleans, feedback, and toxic blues: sludge in its purest form",
    "startHere": true,
    "id": "eyehategod-take-as-needed-for-pain",
    "artworkUrl": "https://i.discogs.com/UzDvDXDfR111ckiPaur0cH3N1QmQiXt6An1CoCRMKRs/rs:fit/g:sm/q:90/h:297/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjEy/NDMtMTIyMTQ1OTY4/MS5qcGVn.jpeg"
@@ -42,7 +43,7 @@
    "title": "Leviathan",
    "year": 2004,
    "country": "us",
-   "blurb": "Moby Dick in chiave sludge-prog: il metal americano anni 2000 al vertice",
+   "blurb": "Moby Dick in sludge-prog form: 2000s American metal at its peak",
    "id": "mastodon-leviathan",
    "artworkUrl": "https://i.discogs.com/D6NgfRVAja9PAGJ4-VsTCz_1Smg7ljazVHU7bcHgu58/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjQ2/ODE3LTE2NDQ4NTk1/MzktNjk5Mi5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "When the Kite String Pops",
    "year": 1994,
    "country": "us",
-   "blurb": "Sludge psichedelico e poesia malata: culto assoluto della Louisiana",
+   "blurb": "Psychedelic sludge and sick poetry: absolute Louisiana cult classic",
    "startHere": false,
    "id": "acid-bath-when-the-kite-string-pops",
    "artworkUrl": "https://i.discogs.com/aIzRcTBjg-wmhEqg1VIANLa8oBJreCoNaazY3vqNiew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDc1/NjYtMTMxMDUxMjQ5/NC5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "Souls at Zero",
    "year": 1992,
    "country": "us",
-   "blurb": "L'hardcore diventa rituale: tribalismi e apocalisse interiore",
+   "blurb": "Hardcore becomes ritual: tribalism and inner apocalypse",
    "startHere": false,
    "id": "neurosis-souls-at-zero",
    "artworkUrl": "https://i.discogs.com/PJfdsdufnX8BfYlkjwRv1wzHk1DKyWmQLk4vR8NRGC4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTU5/MzYtMTQzMTQ5ODY0/Ni0yNjU5LmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "Panopticon",
    "year": 2004,
    "country": "us",
-   "blurb": "Foucault in forma di crescendo: cerebrale e maestoso",
+   "blurb": "Foucault in crescendo form: cerebral and majestic",
    "startHere": false,
    "id": "isis-panopticon",
    "artworkUrl": "https://i.discogs.com/JCDrJjfQpXLpIqYkqk9-vhueVAKCT-t04yWaMvYQSMA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzYw/NS0xMzY1NDk3NDk5/LTM0NjYuanBlZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "Somewhere Along the Highway",
    "year": 2006,
    "country": "se",
-   "blurb": "Post-metal rurale e malinconico: gli svedesi al loro apice",
+   "blurb": "Rural, melancholy post-metal: the Swedes at their peak",
    "startHere": false,
    "id": "cult-of-luna-somewhere-along-the-highway",
    "artworkUrl": "https://i.discogs.com/i_q4XTUp6phMyUkCqd_DFuLIBBCzJKeRmnd5pTgqGcg/rs:fit/g:sm/q:90/h:313/w:316/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NDI0/Ny0xMjc5ODY3MTk0/LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Crowbar",
    "year": 1993,
    "country": "us",
-   "blurb": "Riff enormi e autocommiserazione: il lato melodico del fango",
+   "blurb": "Enormous riffs and self-pity: the melodic side of the mud",
    "startHere": false,
    "id": "crowbar-crowbar",
    "artworkUrl": "https://i.discogs.com/rWvQS1se70ggjk0-Pr_7ZHp7ZNAK1HiXiMVfMM_f3X0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTY3/NzYtMTU5ODE2ODUy/MC0xODQ0LmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "NOLA",
    "year": 1995,
    "country": "us",
-   "blurb": "Supergruppo sudista: Sabbath filtrati dall'umidità di New Orleans",
+   "blurb": "Southern supergroup: Sabbath filtered through New Orleans humidity",
    "startHere": false,
    "id": "down-nola",
    "artworkUrl": "https://i.discogs.com/8O9Xya73IPJRDK3QIAZSHo89f1z7JZZOYsV0s1gPZt8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1OTgx/MTItMTY0NzI2NzI2/MC0zNDQ3LmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "Remission",
    "year": 2002,
    "country": "us",
-   "blurb": "Debutto incendiario: sludge tecnico con batteria fuori scala",
+   "blurb": "Incendiary debut: technical sludge with drumming off the scale",
    "startHere": false,
    "id": "mastodon-remission",
    "artworkUrl": "https://i.discogs.com/0Cf093ygVn_3FBOxqgOL4xa7DKYqpVz5IsycCYLVrR0/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTcw/OC0xNjcyNDg2MzY1/LTIxNjQuanBlZw.jpeg"
@@ -121,7 +122,7 @@
    "title": "Australasia",
    "year": 2003,
    "country": "us",
-   "blurb": "Post-metal strumentale: riff come paesaggi",
+   "blurb": "Instrumental post-metal: riffs as landscapes",
    "startHere": false,
    "id": "pelican-australasia",
    "artworkUrl": "https://i.discogs.com/9niVG5Q0-OmE5VQ-yjR8SDQkHewloo4Chps2hEZpAk8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMDc5/MS0xNDM4MjIzOTcz/LTM3NzEuanBlZw.jpeg"
@@ -131,7 +132,7 @@
    "title": "Station",
    "year": 2008,
    "country": "us",
-   "blurb": "Loop e dinamica in trio: strumentale di precisione",
+   "blurb": "Loops and dynamics in trio form: precision instrumentals",
    "startHere": false,
    "id": "russian-circles-station",
    "artworkUrl": "https://i.discogs.com/2vNt9TL1jlveSkqavX7NR8jG2m_mGG43Whwcf4E_RtQ/rs:fit/g:sm/q:90/h:616/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNTk2/NTYtMTU5OTg0OTY2/Ny0zMzI0LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Precambrian",
    "year": 2007,
    "country": "de",
-   "blurb": "Geologia in doppio album: il post-metal più ambizioso d'Europa",
+   "blurb": "Geology as a double album: Europe's most ambitious post-metal",
    "startHere": false,
    "id": "the-ocean-precambrian",
    "artworkUrl": "https://i.discogs.com/kExG4u-2HAP-8xtPMkjT_mztlVUX0SXm3j6fcfrm1FQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDI2/NzE4LTE1NzgwNDY2/MTgtOTc3Ni5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Blue Record",
    "year": 2009,
    "country": "us",
-   "blurb": "Sludge melodico e chitarre intrecciate: accessibile senza svendersi",
+   "blurb": "Melodic sludge and interwoven guitars: accessible without selling out",
    "startHere": false,
    "id": "baroness-blue-record",
    "artworkUrl": "https://i.discogs.com/-yIdx2QqO6n8GFnSJWuLYh5FfldcxVUfebl9Zyz50VQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjU1/MDMtMTY2MDM2NjEy/NS03MzAyLmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Blessed Black Wings",
    "year": 2005,
    "country": "us",
-   "blurb": "Il Motörhead dello sludge: Matt Pike a testa bassa",
+   "blurb": "The Motörhead of sludge: Matt Pike head down",
    "startHere": false,
    "id": "high-on-fire-blessed-black-wings",
    "artworkUrl": "https://i.discogs.com/BUS5ehNx2-X6tD8-ckncPjSOxJpbguECKy_RbIf1Rh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODcz/NDAtMTQyMzMzMDYw/Mi0zNTEzLmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Clearing the Path to Ascend",
    "year": 2014,
    "country": "us",
-   "blurb": "Doom-sludge spirituale: Marrow tra i brani più commoventi del decennio",
+   "blurb": "Spiritual doom-sludge: Marrow among the decade's most moving tracks",
    "startHere": false,
    "id": "yob-clearing-the-path-to-ascend",
    "artworkUrl": "https://i.discogs.com/PP9jEEWgew8IHCO5p4rklJn-BPkzKqRia-lmYKHPFGQ/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTQw/MjAtMTY3NTk4MDQ1/OS00MzU1LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Heathen",
    "year": 2014,
    "country": "us",
-   "blurb": "Sludge intellettuale di Baton Rouge: pesantezza ed elegia",
+   "blurb": "Intellectual sludge from Baton Rouge: heaviness and elegy",
    "startHere": false,
    "id": "thou-heathen",
    "artworkUrl": "https://i.discogs.com/_9WCC0JOsQNVkWjAhBUvp8Z8BILxsBVKzvGn41yizm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MjYw/MTUtMTU5MzYyMjM1/Ny0xNTAxLmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Mass VI",
    "year": 2017,
    "country": "be",
-   "blurb": "Rito fiammingo di dolore e catarsi: il post-metal come liturgia",
+   "blurb": "Flemish rite of pain and catharsis: post-metal as liturgy",
    "startHere": false,
    "id": "amenra-mass-vi",
    "artworkUrl": "https://i.discogs.com/21lIoVNaTtbWqE42Nj3VTV2BWFEQku9sFDQeOKPysc8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDYz/NjI4LTE1MDkxODU0/NzMtNjAxMS5qcGVn.jpeg"

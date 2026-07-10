@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Proto-Punk: 14 album essenziali.",
+ "intro": "Proto-Punk gathers the raw, confrontational rock made before punk had a name, from Detroit's MC5 and The Stooges to New York's CBGB precursors and Australia's Radio Birdman, roughly 1969 to 1976. Stripped of hippie idealism and studio polish, these records built punk's vocabulary of speed, noise and attitude well before the Sex Pistols or Ramones made it a movement.",
+ "history": "Detroit produced proto-punk's most direct ancestors: The Stooges' primal, minimalist aggression and MC5's politically charged garage rock both grew from the city's industrial decay and countercultural unrest around 1969-70, with Iggy Pop's confrontational stage persona and Raw Power's Bowie-mixed ferocity becoming touchstones for punk's later attitude. Simultaneously, New York's pre-CBGB underground incubated the New York Dolls' glammed-up sleaze and The Velvet Underground's detached art-rock influence, both feeding directly into Patti Smith and Television's 1975 CBGB scene.\n\nParallel currents emerged worldwide: Cleveland's Rocket from the Tombs splintered into Pere Ubu and Dead Boys, Sydney's Radio Birdman fused Stooges worship with surf rock, and later rediscoveries revealed entire buried scenes, Death's unreleased 1975 Detroit recordings, Los Saicos' 1965 Peruvian singles, and Simply Saucer's damaged Canadian psychedelia, all now recognized as proto-punk despite decades of obscurity. Collectively these records proved punk's raw energy had been building independently across cities and continents well before it crystallized into a defined genre in 1976-77.",
  "albums": [
   {
    "artist": "Iggy and The Stooges",
    "title": "Raw Power",
    "year": 1973,
    "country": "us",
-   "blurb": "Mix ustionante voluto da Bowie, chitarre di Williamson come lame: il punk in nuce",
+   "blurb": "A scorching mix engineered by Bowie, Williamson's guitars like blades: punk in embryo",
    "startHere": true,
    "id": "iggy-and-the-stooges-raw-power",
    "artworkUrl": "https://i.discogs.com/qeO4FcP0NTuIPplRyZ5hwGf2uHc1O-oXx_xGSND-FbQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTI5/NDgtMTY0ODkyNTM5/NS0xNDQ2LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Horses",
    "year": 1975,
    "country": "us",
-   "blurb": "Poesia beat innestata su tre accordi: l'atto fondativo della scena CBGB",
+   "blurb": "Beat poetry grafted onto three chords: the founding act of the CBGB scene",
    "id": "patti-smith-horses",
    "artworkUrl": "https://i.discogs.com/2ME55uk0GREHQ4eDquQH8Il7Y6V6_2se71DxwTHFApk/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMjU5/MzktMTYzMjE2Mzgz/NC0xNDgyLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "The Modern Lovers",
    "year": 1976,
    "country": "us",
-   "blurb": "Inciso nel 1972 con John Cale: Roadrunner inventa la deadpan attitude punk",
+   "blurb": "Recorded in 1972 with John Cale: Roadrunner invents the deadpan punk attitude",
    "startHere": false,
    "id": "the-modern-lovers-the-modern-lovers",
    "artworkUrl": "https://i.discogs.com/zpcDfS4Qdwi6repLGpIVv9IZMPGTkcl-xNCns-a8YBU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDc3/NjMtMTQ2NzA0NjQ1/NS03MjYzLmpwZWc.jpeg"
@@ -43,7 +44,7 @@
    "title": "Back in the USA",
    "year": 1970,
    "country": "us",
-   "blurb": "Rock'n'roll asciutto e compresso: il lato pop della rivolta di Detroit",
+   "blurb": "Lean, compressed rock'n'roll: the pop side of Detroit's revolt",
    "startHere": false,
    "id": "mc5-back-in-the-usa",
    "artworkUrl": "https://i.discogs.com/M6NHG_52zLnuVc5HIej4KD1vsxjaTz6DQSl66f9yC34/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NzE0/OC0xNTMxMTE4ODg2/LTQ4OTguanBlZw.jpeg"
@@ -53,7 +54,7 @@
    "title": "...For the Whole World to See",
    "year": 2009,
    "country": "us",
-   "blurb": "Inciso nel 1975 da tre fratelli neri di Detroit: punk prima del punk, riscoperto nel 2009",
+   "blurb": "Recorded in 1975 by three Black brothers from Detroit: punk before punk, rediscovered in 2009",
    "startHere": false,
    "id": "death-for-the-whole-world-to-see",
    "artworkUrl": "https://i.discogs.com/D3XGhYFpkhFYJHo7fGECXHOI3Vp76yP8a2JeEpkegFU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mzkx/MjktMTI0MDYyMTg3/MC5qcGVn.jpeg"
@@ -63,7 +64,7 @@
    "title": "¡Demolición! The Complete Recordings",
    "year": 2010,
    "country": "pe",
-   "blurb": "Lima 1965: singoli isterici che anticipano il punk di un decennio. Riscoperta chiave",
+   "blurb": "Lima 1965: hysterical singles a decade ahead of punk. A key rediscovery",
    "startHere": false,
    "id": "los-saicos-demolicion-the-complete-recordings",
    "artworkUrl": "https://i.discogs.com/AWMTMkjNGhpH0dNnYT_3uEcqw-K_Eyp9XP2spDLbqec/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTkx/MDUtMTU4NjY5MDgz/MC04NTU3LmpwZWc.jpeg"
@@ -73,7 +74,7 @@
    "title": "The Day the Earth Met the Rocket from the Tombs",
    "year": 2002,
    "country": "us",
-   "blurb": "Cleveland 1975: le canzoni che genereranno Pere Ubu e Dead Boys",
+   "blurb": "Cleveland 1975: the songs that would spawn Pere Ubu and Dead Boys",
    "startHere": false,
    "id": "rocket-from-the-tombs-the-day-the-earth-met-the-rocket-from-the-tombs",
    "artworkUrl": "https://i.discogs.com/ubb_MLy6Z1s8tN_PySxYBJyYvr1Y5zcjiVlma9zDRnw/rs:fit/g:sm/q:90/h:500/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODgz/Mi0xNzA2MjI5MTE4/LTI3NDMuanBlZw.jpeg"
@@ -83,7 +84,7 @@
    "title": "Go Girl Crazy!",
    "year": 1975,
    "country": "us",
-   "blurb": "Umorismo da wrestling e hard rock cafone: attitudine punk prima dei Ramones",
+   "blurb": "Wrestling humor and loutish hard rock: punk attitude before the Ramones",
    "startHere": false,
    "id": "the-dictators-go-girl-crazy",
    "artworkUrl": "https://i.discogs.com/bThAVQvgHyRE4OCfQIApmeHIqEqxW1aewPpo2yxa9Ew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTc1/MjYtMTU0MjI0Mjcx/My0zNjQ3LmpwZWc.jpeg"
@@ -93,7 +94,7 @@
    "title": "Radios Appear",
    "year": 1977,
    "country": "au",
-   "blurb": "Sydney sotto il segno di Stooges e surf: l'Australia entra nel canone",
+   "blurb": "Sydney under the sign of Stooges and surf: Australia enters the canon",
    "startHere": false,
    "id": "radio-birdman-radios-appear",
    "artworkUrl": "https://i.discogs.com/i1S93iR8O_Wwo9Itu0wwsJ8NIndkb-XuxI9LjT91rLA/rs:fit/g:sm/q:90/h:454/w:454/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODMw/MzYtMTE5NjU5OTQ5/My5qcGVn.jpeg"
@@ -103,7 +104,7 @@
    "title": "Teenage Head",
    "year": 1971,
    "country": "us",
-   "blurb": "Rock'n'roll sporco a San Francisco: il fratello degenere di Sticky Fingers",
+   "blurb": "Dirty San Francisco rock'n'roll: the degenerate cousin of Sticky Fingers",
    "startHere": false,
    "id": "flamin-groovies-teenage-head",
    "artworkUrl": "https://i.discogs.com/tGqgonj84D9VVekLrGYxHV_al5rgzUK2KtaIgVfbRMI/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTI2/NjQtMTU2ODY0NjAw/NC01NDg0LmpwZWc.jpeg"
@@ -113,7 +114,7 @@
    "title": "God Says Fuck You",
    "year": 1991,
    "country": "us",
-   "blurb": "Art-terrorismo di Cleveland 1975: la registrazione più ostile del proto-punk",
+   "blurb": "Cleveland art-terrorism, 1975: the most hostile proto-punk recording",
    "startHere": false,
    "id": "electric-eels-god-says-fuck-you",
    "artworkUrl": "https://i.discogs.com/MeR6fqj8nS5yOue8cKVPpyAlDXv951Zj6fntvIHY1v0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NTQw/OC0xMTcwNzIxOTAy/LmpwZWc.jpeg"
@@ -123,7 +124,7 @@
    "title": "Cyborgs Revisited",
    "year": 1989,
    "country": "ca",
-   "blurb": "Hamilton 1974: psichedelia guasta tra Velvet e Stooges, culto assoluto",
+   "blurb": "Hamilton 1974: damaged psychedelia between Velvet and Stooges, an absolute cult",
    "startHere": false,
    "id": "simply-saucer-cyborgs-revisited",
    "artworkUrl": "https://i.discogs.com/WJh9DDRSVWGvx0ZaznHEbjCs1WF-wUDq0N_uolq1QdA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTI4/MDAtMTQxMTU1OTE5/NS0xNjkyLmpwZWc.jpeg"
@@ -133,7 +134,7 @@
    "title": "Ptooff!",
    "year": 1967,
    "country": "gb",
-   "blurb": "L'underground di Ladbroke Grove: psichedelia teppista pre-punk.",
+   "blurb": "The Ladbroke Grove underground: hooligan psychedelia before punk",
    "startHere": false,
    "id": "the-deviants-ptooff",
    "artworkUrl": "https://i.discogs.com/Ggj8HfvBswmhb5NVqZZr0XN54p8txvzL53Rid4I4oew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTYw/NTQtMTU2NDgzMzM5/OS03MTM3LmpwZWc.jpeg"
@@ -143,7 +144,7 @@
    "title": "Hollywood Brats",
    "year": 1975,
    "country": "gb",
-   "blurb": "I Dolls inglesi che nessuno ascoltò: riscoperta doverosa.",
+   "blurb": "The English Dolls nobody listened to: a rediscovery worth making",
    "startHere": false,
    "id": "hollywood-brats-hollywood-brats",
    "artworkUrl": "https://i.discogs.com/_ywB-e5Td6gbwRRgcCS8PZfa5FJ5iO1bI_lfNpL58Sk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTIz/NTEtMTUxOTk3MDY1/MS0xMTQ5LmpwZWc.jpeg"

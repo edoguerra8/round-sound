@@ -7,14 +7,14 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Gospel: 21 album essenziali.",
+ "intro": "Gospel channels Black American Christian worship into vocal music of extraordinary intensity, its quartets, choirs, and soloists shaping virtually every American vernacular style that followed. Rooted in spirituals and Pentecostal church services of the early 20th century, it matured through the golden age of jubilee and hard gospel quartets and the towering solo voices of Mahalia Jackson and Sam Cooke. Gospel's vocal techniques and emotional grammar became the direct foundation of soul, R&B, and much of American popular singing.",
  "albums": [
   {
    "artist": "Aretha Franklin",
    "title": "Amazing Grace",
    "year": 1972,
    "country": "us",
-   "blurb": "Il live gospel più venduto di sempre: Aretha torna in chiesa e sposta l'asse del soul.",
+   "blurb": "The best-selling live gospel album ever: Aretha returns to church and shifts soul's axis",
    "id": "aretha-franklin-amazing-grace",
    "artworkUrl": "https://i.discogs.com/QwIedbXiquj5UbeEMLtObwqGtIimjeymjfZQYuzM2go/rs:fit/g:sm/q:90/h:340/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzY4/Mzc5LTE2NTM2MjY2/NDItNTk3MS5qcGVn.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Sam Cooke with the Soul Stirrers",
    "year": 1991,
    "country": "us",
-   "blurb": "Antologia Specialty: il quartet gospel da cui nasce la voce del soul moderno.",
+   "blurb": "A Specialty anthology: the gospel quartet that births modern soul's voice",
    "id": "sam-cooke-with-the-soul-stirrers-sam-cooke-with-the-soul-stirrers",
    "artworkUrl": "https://i.discogs.com/xajxvuvS_vyV4IRlatgm-n2aHGgzjDH7ZzP21-834E4/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzA2/MDktMTY3OTIzOTAy/MC00NzEwLmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Newport 1958",
    "year": 1958,
    "country": "us",
-   "blurb": "La regina del gospel dal vivo a Newport: potenza vocale senza equivalenti.",
+   "blurb": "The queen of gospel live at Newport: vocal power without equal",
    "startHere": true,
    "id": "mahalia-jackson-newport-1958",
    "artworkUrl": "https://i.discogs.com/47snrgTpYkRzzraL4186S-QXbYzEG7hiKa-VbAjuWRI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjIz/MTctMTM2ODYzOTkx/Ny00NDI5LmpwZWc.jpeg"
@@ -42,7 +42,7 @@
    "title": "Peace Be Still",
    "year": 1963,
    "country": "us",
-   "blurb": "Il modello del gospel corale moderno: mezzo secolo di chiese ne discende.",
+   "blurb": "The template for modern choral gospel: half a century of churches descend from it",
    "id": "james-cleveland-with-the-angelic-choir-peace-be-still",
    "artworkUrl": "https://i.discogs.com/0zy0pJA5dCd4V9YVH2SxQn1cYxa8htnnDBY2E2CFqcA/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzgy/MjUtMTU0MTkzNzgy/Mi04NjI1LmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Uncloudy Day",
    "year": 1959,
    "country": "us",
-   "blurb": "Tremolo di chitarra e voci di famiglia: gospel cupo e ipnotico, unico nel suo genere.",
+   "blurb": "Guitar tremolo and family voices: dark, hypnotic gospel, unique in its genre",
    "id": "the-staple-singers-uncloudy-day",
    "artworkUrl": "https://i.discogs.com/o-TL7eZc8zgWj1zzpSTjdTNs7Yu6EQsvRGaEEaVR86U/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTQ2/NjMtMTQwMjg1ODk1/Ny0yNzU5LmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Gospel Train",
    "year": 1956,
    "country": "us",
-   "blurb": "La madrina della chitarra elettrica applica lo swing al sacro.",
+   "blurb": "The godmother of electric guitar applies swing to the sacred",
    "startHere": false,
    "id": "sister-rosetta-tharpe-gospel-train",
    "artworkUrl": "https://i.discogs.com/zcREgoOVDXxlzGa50rnIXIjq1sdIXbyK0Yl7f_D6QdY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzQ0/NDQ3LTE1Njg3NzU4/NDktOTEyOS5qcGVn.jpeg"
@@ -70,7 +70,7 @@
    "title": "Let Us Go Into the House of the Lord",
    "year": 1968,
    "country": "us",
-   "blurb": "Contiene Oh Happy Day: il gospel entra in classifica pop e non ne esce più.",
+   "blurb": "Featuring Oh Happy Day: gospel enters the pop chart and never leaves",
    "startHere": false,
    "id": "edwin-hawkins-singers-let-us-go-into-the-house-of-the-lord",
    "artworkUrl": "https://i.discogs.com/V4EG3OE7GnjogMTm77yEhZom4lY9wX-G9S2o6rSTO6g/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MDQ3/NTgtMTQ0MDc5MjQz/NC05NDI2LmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "My Rock/Love Lifted Me",
    "year": 1991,
    "country": "us",
-   "blurb": "Antologia del quartetto di Claude Jeter: il falsetto che ispirò Bridge Over Troubled Water.",
+   "blurb": "An anthology of Claude Jeter's quartet: the falsetto that inspired Bridge Over Troubled Water",
    "startHere": false,
    "id": "the-swan-silvertones-my-rock-love-lifted-me",
    "artworkUrl": "https://i.discogs.com/oLqSYTPRrENdwamdCr5nsXsj9bg4TLeqI9FFpwrHqG0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTEx/MzctMTQyMzg5MjY4/Ny0yNDgzLmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "The Best of the Dixie Hummingbirds",
    "year": 1991,
    "country": "us",
-   "blurb": "Hard gospel dei quartetti: Ira Tucker insegna la grinta a tutto il soul sudista.",
+   "blurb": "Hard quartet gospel: Ira Tucker teaches grit to all of Southern soul",
    "startHere": false,
    "id": "the-dixie-hummingbirds-the-best-of-the-dixie-hummingbirds",
    "artworkUrl": "https://i.discogs.com/RaqVcQWNKFtuIfGK8vOpnXakc8ldivfD7odh4XSu2hg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMzc5/NDgtMTU4MTUwMzAz/Ni0xOTE5LmpwZWc.jpeg"
@@ -100,7 +100,7 @@
    "title": "Live at Carnegie Hall",
    "year": 1973,
    "country": "us",
-   "blurb": "Il gospel contemporaneo nasce qui: arrangiamenti pop e fervore intatto.",
+   "blurb": "Contemporary gospel is born here: pop arrangements, fervor intact",
    "startHere": false,
    "id": "andrae-crouch-the-disciples-live-at-carnegie-hall",
    "artworkUrl": "https://i.discogs.com/0THry5AAETBMn2vWHNYt4bGf7uy-8uAQFh591ZoBNy4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODA1/NzAtMTIzNjQ5NzU4/Mi5qcGVn.jpeg"
@@ -110,7 +110,7 @@
    "title": "Meetin' Tonight",
    "year": 1994,
    "country": "us",
-   "blurb": "Antologia della dinastia Ward: l'istrionismo che formò la giovane Aretha.",
+   "blurb": "An anthology of the Ward dynasty: the showmanship that shaped a young Aretha",
    "startHere": false,
    "id": "clara-ward-the-ward-singers-meetin-tonight",
    "artworkUrl": "https://i.discogs.com/n8B51iGhpOHh2embBpT81QEzdMGqkGNdZWK0BY6GOjs/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjU5/NjUyLTE1NTA5MDg3/OTItMTUxMy5qcGVn.jpeg"
@@ -120,7 +120,7 @@
    "title": "The Best of Dorothy Love Coates & the Original Gospel Harmonettes",
    "year": 1991,
    "country": "us",
-   "blurb": "Hard gospel femminile al calor bianco, scrittura militante.",
+   "blurb": "White-hot female hard gospel with militant songwriting",
    "startHere": false,
    "id": "dorothy-love-coates-the-best-of-dorothy-love-coates-the-original-gospel-harmonettes",
    "artworkUrl": "https://i.discogs.com/QgCZI5uv3tP7HbvwYAOPUzBLGFu4DYbwRBXzGUvDOVI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMTgx/OTEtMTQxMTY0MzA0/NC0yMTU4LmpwZWc.jpeg"
@@ -130,7 +130,7 @@
    "title": "Travelin' Shoes",
    "year": 1992,
    "country": "us",
-   "blurb": "Jubilee style anni '30-40: armonie swing che anticipano doo-wop e R&B.",
+   "blurb": "1930s-40s jubilee style: swing harmonies anticipating doo-wop and R&B",
    "startHere": false,
    "id": "golden-gate-quartet-travelin-shoes",
    "artworkUrl": "https://i.discogs.com/R4x1FhnmE69mYv6fQmWevCSBattv1n7KycX6aBxrLbk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzEy/NTEtMTM2ODcxODAz/NC03Nzc5LmpwZWc.jpeg"
@@ -140,7 +140,7 @@
    "title": "My Soul Looks Back",
    "year": 1994,
    "country": "us",
-   "blurb": "La voce che Little Richard copiò: acuti leggendari, antologia definitiva.",
+   "blurb": "The voice Little Richard copied: legendary high notes, the definitive anthology",
    "startHere": false,
    "id": "marion-williams-my-soul-looks-back",
    "artworkUrl": "https://i.discogs.com/qzAH1H9GvFUVrhPqhYDIjrscBRfZd3yLSV8ID_1FHZ8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODM1/NDAtMTI5MTY1NTUw/My5qcGVn.jpeg"
@@ -150,7 +150,7 @@
    "title": "The Best of the Caravans",
    "year": 1977,
    "country": "us",
-   "blurb": "Vivaio di soliste immense: Caesar, Andrews, Walker nello stesso gruppo.",
+   "blurb": "A nursery of towering soloists: Caesar, Andrews, Walker in one group",
    "startHere": false,
    "id": "the-caravans-the-best-of-the-caravans",
    "artworkUrl": "https://i.discogs.com/3UxuRh9KFhYOBWshwxtWdwhQeqmtKliTFIgzybwLKm0/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTYw/MTAtMTM1MDYwNDg0/Mi0xNzU2LmpwZWc.jpeg"
@@ -160,7 +160,7 @@
    "title": "First Lady",
    "year": 1977,
    "country": "us",
-   "blurb": "La first lady del gospel tra predicazione e groove anni '70.",
+   "blurb": "Gospel's first lady, between preaching and 70s groove",
    "startHere": false,
    "id": "shirley-caesar-first-lady",
    "artworkUrl": "https://i.discogs.com/e1R59Rd2Aq7BVPi9xUw6OER9E4Mtq-8xQj1x5KoOXW0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzg4/MDYtMTQ2NTA3MzUw/MC01MjAzLmpwZWc.jpeg"
@@ -170,7 +170,7 @@
    "title": "Shine on Me",
    "year": 1992,
    "country": "us",
-   "blurb": "Il quartetto prima di Cooke: Harris inventa il fraseggio del soul.",
+   "blurb": "The quartet before Cooke: Harris invents soul's phrasing",
    "startHere": false,
    "id": "the-soul-stirrers-featuring-r-h-harris-shine-on-me",
    "artworkUrl": "https://i.discogs.com/FziwJM_9AJqpWcZN0jnbIAeLvasvWSUz8fICEFdzy2Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDQz/MTItMTYzNjYzOTkw/My04MzQ2LmpwZWc.jpeg"
@@ -180,7 +180,7 @@
    "title": "Spirit of the Century",
    "year": 2001,
    "country": "us",
-   "blurb": "Rinascita tarda e felice: gospel di quartetto incontra blues e Tom Waits.",
+   "blurb": "A late, joyful rebirth: quartet gospel meets blues and Tom Waits",
    "startHere": false,
    "id": "blind-boys-of-alabama-spirit-of-the-century",
    "artworkUrl": "https://i.discogs.com/JyXSaN1s5yZYqWsyDxD0X94ryscOh_vdxDg0QAbjP6U/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzYw/MjMtMTQ3ODc2OTIx/OS0zOTEwLmpwZWc.jpeg"
@@ -190,7 +190,7 @@
    "title": "The Nu Nation Project",
    "year": 1998,
    "country": "us",
-   "blurb": "Gospel e hip hop finalmente nella stessa stanza: svolta commerciale epocale.",
+   "blurb": "Gospel and hip-hop finally in the same room: an epochal commercial turn",
    "startHere": false,
    "id": "kirk-franklin-the-nu-nation-project",
    "artworkUrl": "https://i.discogs.com/LSBwxR6HtmGEq6zXgnBiKu3g38Zpqsli8dbYDffjq-g/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDQz/Ni0xNjcyNjA1Mzk5/LTQxMjcuanBlZw.jpeg"
@@ -200,7 +200,7 @@
    "title": "Like a Ship... (Without a Sail)",
    "year": 1971,
    "country": "us",
-   "blurb": "Riscoperta chiave: gospel-soul di Chicago saccheggiato dai campionatori.",
+   "blurb": "A key rediscovery: Chicago gospel-soul plundered by samplers",
    "startHere": false,
    "id": "pastor-t-l-barrett-the-youth-for-christ-choir-like-a-ship-without-a-sail",
    "artworkUrl": "https://i.discogs.com/pkDlKoC-PMRdP8qMby-LdPHsLJF8MIaatoX6yzslbKk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDIy/OTAyLTE1MzYzNTYx/MzItOTIzMi5qcGVn.jpeg"
@@ -210,10 +210,11 @@
    "title": "Washington Phillips and His Manzarene Dreams",
    "year": 2016,
    "country": "us",
-   "blurb": "Incisioni 1927-29 su strumento misterioso: sacro fragile e ultraterreno.",
+   "blurb": "1927-29 recordings on a mysterious instrument: fragile, otherworldly sacred music",
    "startHere": false,
    "id": "washington-phillips-washington-phillips-and-his-manzarene-dreams",
    "artworkUrl": "https://i.discogs.com/EIYOLe0yDahXjmWTYgJSr-kfOJgLNsS6EijL5EP7lrM/rs:fit/g:sm/q:90/h:478/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTM1/OTMtMTY3MjYwOTg3/NS0xODExLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Gospel emerged from Black church traditions and jubilee quartet singing in the early 20th century, with groups like the Golden Gate Quartet developing tight vocal harmonies in the 1930s-40s that anticipated doo-wop and R&B. Sister Rosetta Tharpe brought electric guitar and swing rhythm into sacred music, while quartets like the Soul Stirrers, Swan Silvertones, and Dixie Hummingbirds developed the hard gospel style: call-and-response, soaring falsetto, and intense vocal competition between lead singers. Mahalia Jackson and the Ward Singers' Clara Ward brought gospel's most powerful solo voices to national prominence, directly shaping a young Aretha Franklin's style.\n\nSam Cooke's time with the Soul Stirrers demonstrated gospel's direct lineage into secular soul music, a transition Aretha Franklin completed decades later when 'Amazing Grace' became the best-selling live gospel album ever and reaffirmed gospel's roots beneath her soul career. James Cleveland modernized the massed-choir sound that still defines contemporary church music, while Andraé Crouch and the Edwin Hawkins Singers' crossover hit 'Oh Happy Day' brought gospel arrangements into pop chart territory. Kirk Franklin fused gospel with hip-hop production in the 1990s, continuing a tradition of stylistic reinvention that, alongside rediscovered gems like Pastor T.L. Barrett's soul-gospel and Washington Phillips's haunting 1920s recordings, keeps gospel's influence alive across genres far beyond the church."
 }

@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Contemporary Folk: 21 album essenziali.",
+ "intro": "From the mid-1980s onward, a new generation of singer-songwriters revived acoustic folk's storytelling directness for a post-punk, post-MTV world. Tracy Chapman and Suzanne Vega brought literary, urban folk back onto the pop charts, while Billy Bragg and Ani DiFranco kept its political and independent instincts alive outside the mainstream. This room follows folk's steady, unglamorous survival through four subsequent decades.",
+ "history": "Contemporary folk's commercial rebirth is usually dated to the mid-1980s, when Suzanne Vega's literary, understated songwriting and Tracy Chapman's 1988 breakthrough proved acoustic singer-songwriter music could still top the charts in an MTV-dominated decade. Billy Bragg carried an explicitly political, working-class folk-punk hybrid out of Britain, while a wave of American women, including Shawn Colvin, Indigo Girls, Michelle Shocked, and Ani DiFranco, built an increasingly independent, self-released infrastructure for folk outside major labels through the late 1980s and 1990s. Gillian Welch and Iris DeMent turned to older American vernacular music, old-time and gospel-inflected songwriting, for a starker, more traditional register.\n\nBy the late 1990s and 2000s, songwriters like Josh Ritter and Damien Rice carried folk's narrative and confessional strengths into new commercial spaces, while projects like Billy Bragg and Wilco's Mermaid Avenue, setting unpublished Woody Guthrie lyrics to new music, made explicit the genre's connection to its protest-song ancestors. Anaïs Mitchell's Hadestown extended the folk-storytelling tradition into full musical theater, eventually reaching Broadway, while Rhiannon Giddens's work recovering Black string-band and banjo history pushed contemporary folk to reckon more directly with the genre's often-erased African American roots.",
  "albums": [
   {
    "artist": "Tracy Chapman",
    "title": "Tracy Chapman",
    "year": 1988,
    "country": "xx",
-   "blurb": "Fast Car: il folk di protesta torna in cima alle classifiche mondiali",
+   "blurb": "Fast Car: protest folk returns to the top of the world charts",
    "id": "tracy-chapman-tracy-chapman",
    "artworkUrl": "https://i.discogs.com/yfAiCJnStLMlbQTN1mYWdV4fIwNX4Mmx9nHFz9uWE74/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk1/MS0xNDUzNjAxMzg4/LTIxODcuanBlZw.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Suzanne Vega",
    "year": 1985,
    "country": "xx",
-   "blurb": "Il folk letterario e urbano che riapre la strada alle cantautrici",
+   "blurb": "Literary, urban folk that reopens the door for singer-songwriters",
    "startHere": true,
    "id": "suzanne-vega-suzanne-vega",
    "artworkUrl": "https://i.discogs.com/smxHlle2LWXNwhhGPiei3b4fOdDo9Yxb8kGru8nvGVA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODA2/MDAtMTMwNDE0OTYz/OC5qcGVn.jpeg"
@@ -33,7 +34,7 @@
    "title": "Revival",
    "year": 1996,
    "country": "xx",
-   "blurb": "Il debutto prodotto da Burnett: old-time riscritto da zero",
+   "blurb": "The debut produced by Burnett: old-time rewritten from scratch",
    "id": "gillian-welch-revival",
    "artworkUrl": "https://i.discogs.com/v8j_nTyF5qhJ6jjzzLhUGP-TK7NDkuNHjZXMQU5IgDs/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDA5/OTktMTYwNTU1NzEy/MS05MzU4LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Mermaid Avenue",
    "year": 1998,
    "country": "gb",
-   "blurb": "Testi inediti di Guthrie messi in musica: ponte tra epoche del folk",
+   "blurb": "Unpublished Guthrie lyrics set to music: a bridge across folk eras",
    "id": "billy-bragg-wilco-mermaid-avenue",
    "artworkUrl": "https://i.discogs.com/IkZQRMLmmiWOSz8P7COv19VV9_phSD409njqpKWYulE/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDY0/ODQtMTY5MjA0MzQ0/MC0zMzgwLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Solitude Standing",
    "year": 1987,
    "country": "xx",
-   "blurb": "Luka e Tom's Diner: il picco commerciale del nuovo folk",
+   "blurb": "Luka and Tom's Diner: the new folk's commercial peak",
    "startHere": false,
    "id": "suzanne-vega-solitude-standing",
    "artworkUrl": "https://i.discogs.com/SBQKEzyzGzNukoq96zDEVM0VOIU4G68dPCW9kihr8vA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzQ4/MC0xNjg4Mjg2MDQ0/LTU0NTAuanBlZw.jpeg"
@@ -61,7 +62,7 @@
    "title": "Infamous Angel",
    "year": 1992,
    "country": "xx",
-   "blurb": "Voce d'altri tempi e scrittura semplicissima: Our Town e Let the Mystery Be",
+   "blurb": "A voice from another time and the simplest writing: Our Town and Let the Mystery Be",
    "startHere": false,
    "id": "iris-dement-infamous-angel",
    "artworkUrl": "https://i.discogs.com/cocugAKdzX59nRs4hhWO6s9fE607b-5t027LgOvmWxI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzEw/NDczLTE2NDIxNzU2/NzgtNjk5NC5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "Talking with the Taxman About Poetry",
    "year": 1986,
    "country": "gb",
-   "blurb": "Il folk punk politico inglese nella sua forma più compiuta",
+   "blurb": "English political folk punk at its most fully realized",
    "startHere": false,
    "id": "billy-bragg-talking-with-the-taxman-about-poetry",
    "artworkUrl": "https://i.discogs.com/LMMUMrSvqYWNyb5vKlMhHpI83wOEvp7sDIC-7LfQj0k/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzgx/MjAtMTM4OTk3NjUz/Mi0yMTUxLmpwZWc.jpeg"
@@ -81,7 +82,7 @@
    "title": "Dilate",
    "year": 1996,
    "country": "xx",
-   "blurb": "Il folk indipendente e femminista degli anni '90 al suo apice",
+   "blurb": "90s independent, feminist folk at its peak",
    "startHere": false,
    "id": "ani-difranco-dilate",
    "artworkUrl": "https://i.discogs.com/pARpsSMVd0DDvyerW67dTIfrH6_nVOUwviP4OtWfTaA/rs:fit/g:sm/q:90/h:575/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDEw/MzctMTQxNDc4ODM2/Mi0zNTYzLmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Other Voices Other Rooms",
    "year": 1993,
    "country": "xx",
-   "blurb": "Atlante cantato del folk americano: repertorio scelto da maestra",
+   "blurb": "A sung atlas of American folk: a master's chosen repertoire",
    "startHere": false,
    "id": "nanci-griffith-other-voices-other-rooms",
    "artworkUrl": "https://i.discogs.com/NAcqIV6it4Ygr2sQjfbUfIV4CBdIlk5lkYlV_kXJmbo/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTQz/NjEtMTMwNjA3OTk1/Ni5qcGVn.jpeg"
@@ -101,7 +102,7 @@
    "title": "Hadestown",
    "year": 2010,
    "country": "xx",
-   "blurb": "La folk opera su Orfeo poi diventata fenomeno a Broadway",
+   "blurb": "The folk opera on Orpheus that later became a Broadway phenomenon",
    "startHere": false,
    "id": "anais-mitchell-hadestown",
    "artworkUrl": "https://i.discogs.com/pXywCSSESm3Qq7KkZLyImww2lhu_s_NvDbk_RXsNK4g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTA3/NjI2LTE1NDgxODQ0/MDYtNzU2My5qcGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "The Missing Years",
    "year": 1991,
    "country": "xx",
-   "blurb": "La seconda giovinezza di Prine, Grammy compreso",
+   "blurb": "Prine's second youth, a Grammy included",
    "startHere": false,
    "id": "john-prine-the-missing-years",
    "artworkUrl": "https://i.discogs.com/QhvNtSBDW6JElG5b7lA-gnXDoLltdIt71SQPXmyecVk/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDIx/OTUtMTM3MjcyOTAz/NC04MzE4LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Indigo Girls",
    "year": 1989,
    "country": "xx",
-   "blurb": "Armonie e chitarre acustiche: il folk da college anni '80",
+   "blurb": "Harmonies and acoustic guitars: 80s college folk",
    "startHere": false,
    "id": "indigo-girls-indigo-girls",
    "artworkUrl": "https://i.discogs.com/YuuBr3xiXoCDixZbszuyzdEIdin4kPmCnbGRKuYr-oo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjU1/NzgtMTM3MDEwNTE0/NC02NTg2LmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Steady On",
    "year": 1989,
    "country": "xx",
-   "blurb": "Songwriting rifinito della scena folk newyorkese post-Vega",
+   "blurb": "Polished songwriting from the post-Vega New York folk scene",
    "startHere": false,
    "id": "shawn-colvin-steady-on",
    "artworkUrl": "https://i.discogs.com/iBMmpx0koi1Fo1LyOVfCS9vKvVmB_5Sxled_Yawj7B4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDgy/NzktMTQ0ODg3OTg4/OS0zNjYyLmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Short Sharp Shocked",
    "year": 1988,
    "country": "xx",
-   "blurb": "Folk texano ruvido tra punk e tradizione",
+   "blurb": "Rough Texan folk between punk and tradition",
    "startHere": false,
    "id": "michelle-shocked-short-sharp-shocked",
    "artworkUrl": "https://i.discogs.com/7Sz8lEolvJ0wUAJtLsvQUEglgLygW17HXAlK3tx73I4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODA1/MC0xNDU4MTUzNDY5/LTg3NjguanBlZw.jpeg"
@@ -151,7 +152,7 @@
    "title": "Living with Ghosts",
    "year": 1996,
    "country": "xx",
-   "blurb": "Demo voce e chitarra pubblicati così: intensità che basta a se stessa",
+   "blurb": "Voice-and-guitar demos released as-is: intensity that's enough on its own",
    "startHere": false,
    "id": "patty-griffin-living-with-ghosts",
    "artworkUrl": "https://i.discogs.com/AO8VX3R9Jl0EJh3SUCiHdwjybeEYO2vkUZ8TX54zNWk/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzkx/OS0xNDQ0NTY3MDcz/LTE5MDUuanBlZw.jpeg"
@@ -161,7 +162,7 @@
    "title": "Ride On",
    "year": 1984,
    "country": "ie",
-   "blurb": "Il cantore irlandese per eccellenza nel suo disco più amato",
+   "blurb": "The Irish balladeer par excellence in his most beloved record",
    "startHere": false,
    "id": "christy-moore-ride-on",
    "artworkUrl": "https://i.discogs.com/I8lg9SvmtBtHKrPY9rJ57lXB-0XDSIRjjQDyASfjOZY/rs:fit/g:sm/q:90/h:325/w:330/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODE4/OTMtMTIzNjU1OTE2/Mi5qcGVn.jpeg"
@@ -171,7 +172,7 @@
    "title": "The Roches",
    "year": 1979,
    "country": "xx",
-   "blurb": "Tre sorelle, armonie oblique e Robert Fripp: unicum newyorkese",
+   "blurb": "Three sisters, oblique harmonies, and Robert Fripp: a New York one-off",
    "startHere": false,
    "id": "the-roches-the-roches",
    "artworkUrl": "https://i.discogs.com/YW6K6edz5WudM0gsAcZ227zhAMQ31SmGIHLrdgmOHOM/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NDY4/NTQtMTU4ODExMDUx/Ny00ODg1LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "The Animal Years",
    "year": 2006,
    "country": "xx",
-   "blurb": "Folk narrativo e biblico del miglior allievo di Dylan anni 2000",
+   "blurb": "Narrative, biblical folk from the best Dylan student of the 2000s",
    "startHere": false,
    "id": "josh-ritter-the-animal-years",
    "artworkUrl": "https://i.discogs.com/TbCn4zyhhGH_Rz1_6d45-wu7H45lLDqQ6rFfOVEUbMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njkw/NjItMTUyOTQ0ODg4/MS03NjE0LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "O",
    "year": 2002,
    "country": "ie",
-   "blurb": "Il folk da camera irlandese che segna gli anni 2000",
+   "blurb": "The Irish chamber folk record that defines the 2000s",
    "startHere": false,
    "id": "damien-rice-o",
    "artworkUrl": "https://i.discogs.com/TnI9zGRxxm4s8OFmF_COjL9a-iEfk2dkBtTZAHX54sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjkz/OTgyLTE1MjUxOTI3/NDktNTA3My5qcGVn.jpeg"
@@ -201,7 +202,7 @@
    "title": "Freedom Highway",
    "year": 2017,
    "country": "xx",
-   "blurb": "La storia afroamericana riportata al centro del folk",
+   "blurb": "African American history brought back to the center of folk",
    "startHere": false,
    "id": "rhiannon-giddens-freedom-highway",
    "artworkUrl": "https://i.discogs.com/5m9PQPfnA7ZiPYvWAn_jNKFfaf_CBB8d6mw3sCbWHtc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4ODc1/NDgtMTQ4Nzk3OTI2/My0zODk3LmpwZWc.jpeg"
@@ -211,7 +212,7 @@
    "title": "Sleepless",
    "year": 1999,
    "country": "gb",
-   "blurb": "Il revival inglese di fine millennio nella sua voce più limpida",
+   "blurb": "The turn-of-the-millennium English revival in its clearest voice",
    "startHere": false,
    "id": "kate-rusby-sleepless",
    "artworkUrl": "https://i.discogs.com/YIFfe0Wl9B68cMjTKOFlhP0XI15tTFHkmI9PXZl5X3c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzk2/MzEtMTQ4NDMxNTgw/Ni0xMjU3LmpwZWc.jpeg"

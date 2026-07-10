@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Jazz contemporaneo & UK Jazz: 23 album essenziali.",
+ "intro": "Around 2016, a young, mostly Black London scene took jazz off the conservatory stage and back into clubs, fusing it with grime, dub, Afrobeat, and broken beat. Sons of Kemet, Yussef Kamaal, and Ezra Collective built danceable, community-rooted jazz that culminated in a Mercury Prize win. In parallel, American composers and improvisers kept pushing the music's harmonic and structural ambitions in their own directions.",
+ "history": "The London jazz resurgence crystallized around 2016, when Yussef Kamaal's Black Focus fused 1970s Herbie Hancock-style fusion with South London broken beat, quickly followed by Shabaka Hutchings's Sons of Kemet, whose tuba-and-double-drums lineup channeled Caribbean carnival energy into pointed political statement. Venues, DIY collectives, and label incubators like Total Refreshment Centre and Steam Down turned the scene into a genuine community rather than a marketing label, producing musicians like Nubya Garcia, Moses Boyd, Kokoroko, and Ezra Collective, whose 2022 Mercury Prize win for Where I'm Meant to Be marked the first time the prize went to a jazz record. The scene deliberately blurred lines with grime, Afrobeat, and dub, reflecting London's multicultural club culture more than the American jazz canon.\n\nIn the United States, jazz's contemporary wing pursued its own restless synthesis: Brad Mehldau and Vijay Iyer brought indie rock and hip-hop repertoire into the piano trio format, while the Bad Plus applied irreverence and serious technique to rock covers. Ambrose Akinmusire, Immanuel Wilkins, and Mary Halvorson extended jazz's harmonic and compositional ambitions into long-form, chamber-adjacent writing, and Henry Threadgill's 2016 Pulitzer Prize confirmed avant-garde composition's continued critical standing. Together, the London and American strands show a genre actively renegotiating its relationship to dance music, protest, and the concert hall all at once.",
  "albums": [
   {
    "artist": "Sons of Kemet",
    "title": "Your Queen Is a Reptile",
    "year": 2018,
    "country": "gb",
-   "blurb": "Tuba, doppie batterie e rabbia caraibica: il suono nuovo di Londra",
+   "blurb": "Tuba, double drums, and Caribbean rage: London's new sound",
    "id": "sons-of-kemet-your-queen-is-a-reptile",
    "artworkUrl": "https://i.discogs.com/TEMicZvLzJfYoS9_Joia7p8MtGnzv6H2Y87emhtJXsc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzcw/ODAzLTE1MjM4ODYz/OTgtMjQ3NC5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Black Focus",
    "year": 2016,
    "country": "gb",
-   "blurb": "Broken beat e Herbie anni '70 da South London: il detonatore della scena UK",
+   "blurb": "70s Herbie broken beat from South London: the scene's detonator",
    "id": "yussef-kamaal-black-focus",
    "artworkUrl": "https://i.discogs.com/fl4RMUepaxFI89QPlsdvx55ENpOklFyih_HWlV1DSjc/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNzI4/OTgtMTUxMTY1NDQz/OS05ODI0LmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Where I'm Meant to Be",
    "year": 2022,
    "country": "gb",
-   "blurb": "Afrobeat, grime e gioia: primo jazz a vincere il Mercury Prize",
+   "blurb": "Afrobeat, grime, and joy: the first jazz record to win the Mercury Prize",
    "id": "ezra-collective-where-i-m-meant-to-be",
    "artworkUrl": "https://i.discogs.com/zzqKLTz0Gmktrk5aek3l_U98aYithT-nU4shbXjgfLE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTE3/NTU1LTE3MjQzNDA4/NDgtOTgxMS5qcGVn.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "Historicity",
    "year": 2009,
    "country": "us",
-   "blurb": "Trio che decostruisce Bernstein e M.I.A.: il post-bop nell'era del remix",
+   "blurb": "A trio deconstructs Bernstein and M.I.A.: post-bop in the remix era",
    "startHere": true,
    "id": "vijay-iyer-historicity",
    "artworkUrl": "https://i.discogs.com/eu2nt3WaLU_8DhDfT9Ukt3d72X7_mKwaB_VN63ozaTI/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzk2/MTAtMTYxMzUyMjE5/NC04MzcyLmpwZWc.jpeg"
@@ -51,7 +52,7 @@
    "title": "The Art of the Trio Volume 3: Songs",
    "year": 1998,
    "country": "us",
-   "blurb": "Radiohead e Gershwin sullo stesso piano: il trio moderno ridefinito",
+   "blurb": "Radiohead and Gershwin on the same plane: the modern trio redefined",
    "startHere": false,
    "id": "brad-mehldau-the-art-of-the-trio-volume-3-songs",
    "artworkUrl": "https://i.discogs.com/eilC6yaurSejSLcHn_zeYsRIA5-JX2cv_FHb68aPKiM/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDI5/MjktMTI1MTMwMjY3/NC5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "When the Heart Emerges Glistening",
    "year": 2011,
    "country": "us",
-   "blurb": "La tromba più espressiva della sua generazione: cronaca e lirismo",
+   "blurb": "The most expressive trumpet of his generation: reportage and lyricism",
    "startHere": false,
    "id": "ambrose-akinmusire-when-the-heart-emerges-glistening",
    "artworkUrl": "https://i.discogs.com/ZdgVDON-1j_srxYIyweINuTR4GWCp5a9xVqwQ-VwA_M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMjAy/NzUtMTQzNjQ2MTcx/Mi02Njk5LmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "Data Lords",
    "year": 2020,
    "country": "us",
-   "blurb": "Big band contro i giganti del web: scrittura orchestrale premiata ovunque",
+   "blurb": "A big band against the tech giants: orchestral writing awarded everywhere",
    "startHere": false,
    "id": "maria-schneider-orchestra-data-lords",
    "artworkUrl": "https://i.discogs.com/nqi9ErTVnddlYAOXAsBQaMJ0VZZ-FMsR9QNYBGFFoTA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzA2/MTg5LTE1OTYzOTk0/NTQtMTYzOC5qcGVn.jpeg"
@@ -81,7 +82,7 @@
    "title": "Dark Matter",
    "year": 2020,
    "country": "gb",
-   "blurb": "Il batterista produttore: grime, afrobeat e jazz nella stessa Londra",
+   "blurb": "The drummer-producer: grime, Afrobeat, and jazz in the same London",
    "startHere": false,
    "id": "moses-boyd-dark-matter",
    "artworkUrl": "https://i.discogs.com/Zu5SRTp_b8dc42iUUppCGZ6yGJ3xOUPDk1PyMOd1K0E/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODI2/MDkwLTE1ODIzNDQw/NjEtNjg0My5qcGVn.jpeg"
@@ -91,7 +92,7 @@
    "title": "Trust in the Lifeforce of the Deep Mystery",
    "year": 2019,
    "country": "gb",
-   "blurb": "Shabaka in versione cosmica: synth apocalittici e sax da rave",
+   "blurb": "Shabaka goes cosmic: apocalyptic synths and rave-ready sax",
    "startHere": false,
    "id": "the-comet-is-coming-trust-in-the-lifeforce-of-the-deep-mystery",
    "artworkUrl": "https://i.discogs.com/t2xz3_mA4qSDK3p6Pvkyo3eQKHvqKWGxzPvBdv6xPSw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzUw/MzA5LTE1NTI1NzUw/MjgtODM1OC5qcGVn.jpeg"
@@ -101,7 +102,7 @@
    "title": "Source",
    "year": 2020,
    "country": "gb",
-   "blurb": "Tenore, dub e cumbia: la voce femminile centrale della scena londinese",
+   "blurb": "Tenor sax, dub, and cumbia: the central female voice of the London scene",
    "startHere": false,
    "id": "nubya-garcia-source",
    "artworkUrl": "https://i.discogs.com/ag9EY1BSTcY2TCwvDHJO6V-ynkQ7v2acCe1KGR5vNEA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzk1/NTYwLTE1OTc5Mzcy/ODgtMTgyNi5qcGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "Antiphon",
    "year": 2017,
    "country": "gb",
-   "blurb": "Hip hop introspettivo e armonie jazz: il lo-fi di Londra diventato culto",
+   "blurb": "Introspective hip hop and jazz harmony: London lo-fi turned cult favorite",
    "startHere": false,
    "id": "alfa-mist-antiphon",
    "artworkUrl": "https://i.discogs.com/JVw1y-hEdnP3QUVggu6vyx36dDP2PkGuWucZWMciC3s/rs:fit/g:sm/q:90/h:549/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTE4/NzI2LTE0OTkwOTY1/NDItOTYxOC5qcGVn.jpeg"
@@ -121,7 +122,7 @@
    "title": "Dem Ones",
    "year": 2015,
    "country": "gb",
-   "blurb": "Sax e batteria senza rete: il duo che annunciò la nuova ondata inglese",
+   "blurb": "Sax and drums with no net: the duo that announced the new English wave",
    "startHere": false,
    "id": "binker-and-moses-dem-ones",
    "artworkUrl": "https://i.discogs.com/6GGxjQqhZM3_0WgfYPaaSIyVZKOJdkPQEz-RDzwZeUw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNDcy/MjktMTQzODA3ODkx/Ni03OTMyLmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Emily's D+Evolution",
    "year": 2016,
    "country": "us",
-   "blurb": "Basso, voce e teatro prog-soul: l'artista che rifiuta ogni casella",
+   "blurb": "Bass, voice, and prog-soul theater: an artist who refuses every box",
    "startHere": false,
    "id": "esperanza-spalding-emily-s-d-evolution",
    "artworkUrl": "https://i.discogs.com/dyqwu15KqOC6BTafY0Xw6csCieHG7ya5_FJIW9ssBt4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxOTkz/MjgtMTQ4NzM5Mjc2/NS03NTU2LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "These Are the Vistas",
    "year": 2003,
    "country": "us",
-   "blurb": "Nirvana e Aphex Twin in trio acustico: irriverenza con tecnica seria",
+   "blurb": "Nirvana and Aphex Twin in an acoustic trio: irreverence with serious technique",
    "startHere": false,
    "id": "the-bad-plus-these-are-the-vistas",
    "artworkUrl": "https://i.discogs.com/3_WOQLODxHX-oatqy4n0l5bO1QAFsCaye9kzXMCMcY0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNjUy/MS0xNTQ3NDEwNjEy/LTM0NzguanBlZw.jpeg"
@@ -151,7 +152,7 @@
    "title": "Amaryllis",
    "year": 2022,
    "country": "us",
-   "blurb": "La chitarra più originale del decennio: scrittura da camera e slittamenti",
+   "blurb": "The decade's most original guitarist: chamber writing and slippages",
    "startHere": false,
    "id": "mary-halvorson-amaryllis",
    "artworkUrl": "https://i.discogs.com/rg1E-CYVAYrWdwTS6-Fl82T6MDMQhcOK7aeP_BtA_Ks/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzY0/NTY2LTE2NTM1OTMx/NTYtOTQyNS5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "Omega",
    "year": 2020,
    "country": "us",
-   "blurb": "Esordio Blue Note a 22 anni: alto sax tra chiesa e protesta, forma lunga",
+   "blurb": "A Blue Note debut at 22: alto sax between church and protest, long form",
    "startHere": false,
    "id": "immanuel-wilkins-omega",
    "artworkUrl": "https://i.discogs.com/Zk3xfDUvqGcdxjTd1Xzvd7BRtyY9FeBDoPgINSgbbJ0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzYw/MzUxLTE2MjEyMTQ0/ODQtMTk0NC5qcGVn.jpeg"
@@ -171,7 +172,7 @@
    "title": "Fly or Die",
    "year": 2017,
    "country": "us",
-   "blurb": "Tromba punk dall'underground di Chicago: energia diretta, voce vera",
+   "blurb": "Punk trumpet from the Chicago underground: direct energy, real voice",
    "startHere": false,
    "id": "jaimie-branch-fly-or-die",
    "artworkUrl": "https://i.discogs.com/qmsFz2lAJ29NYVhFGxnQEl3ShJh-IJCslLkpvzTBQ0A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjEy/NTI5LTE0OTM0ODU4/MDgtMzQ3MS5qcGVn.jpeg"
@@ -181,7 +182,7 @@
    "title": "In for a Penny, In for a Pound",
    "year": 2015,
    "country": "us",
-   "blurb": "Il Pulitzer all'avanguardia: sistema intervallico proprio, suono unico",
+   "blurb": "The Pulitzer for the avant-garde: a personal interval system, a unique sound",
    "startHere": false,
    "id": "henry-threadgill-zooid-in-for-a-penny-in-for-a-pound",
    "artworkUrl": "https://i.discogs.com/THO340U5xB3jUKQpEcrheoHj5ysZ6oQ0sgezKZZMJL0/rs:fit/g:sm/q:90/h:460/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNjY3/MDktMTQzNTIxNzcx/Ny03OTM2LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Held on the Tips of Fingers",
    "year": 2005,
    "country": "gb",
-   "blurb": "La Londra pre-boom: Seb Rochford e l'elettronica infiltrata nel quintetto",
+   "blurb": "Pre-boom London: Seb Rochford and electronics infiltrating the quintet",
    "startHere": false,
    "id": "polar-bear-held-on-the-tips-of-fingers",
    "artworkUrl": "https://i.discogs.com/0xdbbNMhwzNCItHKQ6xxN5a_Wi_oAXmCUl79nFGE-p8/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjg2/MC0xNjg3MDA2ODQw/LTkzMTQuanBlZw.jpeg"
@@ -201,7 +202,7 @@
    "title": "Could We Be More",
    "year": 2022,
    "country": "gb",
-   "blurb": "Afrobeat e highlife al femminile plurale: la Londra che guarda a Lagos",
+   "blurb": "Afrobeat and highlife in the plural feminine: London looking to Lagos",
    "startHere": false,
    "id": "kokoroko-could-we-be-more",
    "artworkUrl": "https://i.discogs.com/Icrsht5mVn_rWWjvbUMJRmZXJdMqUcZirHP39rOBAn0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDk5/ODI0LTE2NTk2Nzc1/MjAtNjIzNC5qcGVn.jpeg"
@@ -211,7 +212,7 @@
    "title": "Space 1.8",
    "year": 2021,
    "country": "gb",
-   "blurb": "Arpa, synth modulari e quiete: ambient jazz della nuova scuola londinese",
+   "blurb": "Harp, modular synths, and stillness: ambient jazz of the new London school",
    "startHere": false,
    "id": "nala-sinephro-space-1-8",
    "artworkUrl": "https://i.discogs.com/d2ACoNRHOyY7kqtwlquBqJ7z9NLEPpJNNnH5XhW1gDo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDY3/NzE1LTE2MzIzODIw/NDQtNjUxMS5qcGVn.jpeg"
@@ -221,7 +222,7 @@
    "title": "IV",
    "year": 2016,
    "country": "ca",
-   "blurb": "Dalla cover di Odd Future al jazz vero: la band ponte per i ventenni",
+   "blurb": "From covering Odd Future to real jazz: the bridge band for twenty-somethings",
    "startHere": false,
    "id": "badbadnotgood-iv",
    "artworkUrl": "https://i.discogs.com/L-Lv2kzbwmN2VksI68QIf77bpw8XEozugkfIJs_u4sg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MTY5/MzUtMTYxOTQ3MjQw/Ni0zOTk5LmpwZWc.jpeg"
@@ -231,7 +232,7 @@
    "title": "The Next Step",
    "year": 2001,
    "country": "us",
-   "blurb": "La chitarra che ha formato una generazione: Zhivago, armonia liquida",
+   "blurb": "The guitar that shaped a generation: Zhivago, liquid harmony",
    "startHere": false,
    "id": "kurt-rosenwinkel-the-next-step",
    "artworkUrl": "https://i.discogs.com/5oAJavrX69XGXY0DKKvz68oDQE1Xa6bLYvcnO5kdigY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTY0/NjYtMTU0Njk0MTIz/Mi03MTY3LmpwZWc.jpeg"

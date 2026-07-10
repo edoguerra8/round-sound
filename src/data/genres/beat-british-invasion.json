@@ -7,14 +7,15 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Beat & British Invasion: 17 album essenziali.",
+ "intro": "Beat music built rock's basic vocabulary in the early 1960s: tight vocal harmonies, jangling guitars, and R&B energy compressed into two-minute singles by young bands from Liverpool, London, and Manchester. When groups like the Beatles and the Rolling Stones crossed the Atlantic in 1964, they triggered the British Invasion, remaking American pop in Britain's image and setting rock on its path toward album-length ambition.",
+ "history": "Beat music grew out of Liverpool's Merseybeat scene and London's R&B clubs, where bands weaned on American rock and roll, soul, and blues distilled that influence into short, harmony-driven singles. The Beatles, hardened by residencies in Hamburg, led the charge with Please Please Me and With the Beatles, while The Searchers and The Zombies refined a more chiming, melodic strand of the sound. The Rolling Stones, Yardbirds, and Pretty Things took the rougher, blues-based route, and The Who channeled mod culture's aggression into feedback and power chords.\n\nThe 1964 arrival of the Beatles in America ignited the British Invasion, as UK acts dominated the charts and reshaped what a pop group could sound like. By the mid-1960s, songwriting ambition overtook cover-band craft: Rubber Soul pushed the Beatles toward album-as-art-form, Ray Davies turned The Kinks into chroniclers of English social life, and bands like The Hollies and Manfred Mann brought vocal sophistication and jazz harmony into the mix. The era's legacy is enormous, laying the groundwork for both mainstream pop songcraft and the psychedelic and hard-rock experiments that followed within just a few years.",
  "albums": [
   {
    "artist": "The Beatles",
    "title": "A Hard Day's Night",
    "year": 1964,
    "country": "gb",
-   "blurb": "Il primo album di soli originali: il beat al suo vertice melodico",
+   "blurb": "The first all-originals album: beat music at its melodic peak",
    "startHere": true,
    "id": "the-beatles-a-hard-day-s-night",
    "artworkUrl": "https://i.discogs.com/E0d3Hqblw-xCaFr60c2Z-yetYRxx2fcQ4dD9AHfOd9o/rs:fit/g:sm/q:90/h:595/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NTM2/NDQtMTM5MTY5NTg1/Ni0xNTE0LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Rubber Soul",
    "year": 1965,
    "country": "gb",
-   "blurb": "La svolta adulta: il pop diventa forma d'arte in dodici mosse",
+   "blurb": "The grown-up turn: pop becomes an art form in twelve moves",
    "id": "the-beatles-rubber-soul",
    "artworkUrl": "https://i.discogs.com/6gH7eSpYOinRqs2dXLAQv2s_RAx_DTHu0hOFr_todbo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQx/OTU4LTE3NzM5NDU4/MTQtMjkzNy5qcGVn.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "The Kinks Are the Village Green Preservation Society",
    "year": 1968,
    "country": "gb",
-   "blurb": "Elegia dell'Inghilterra che scompare: flop all'epoca, canone oggi",
+   "blurb": "An elegy for a vanishing England: a flop then, canon now",
    "id": "the-kinks-the-kinks-are-the-village-green-preservation-society",
    "artworkUrl": "https://i.discogs.com/GlRP93vePFPk073Z3-Kb2A35B4D5ynHJckns5uuF83M/rs:fit/g:sm/q:90/h:577/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzY0/NDI1LTE1NDE1MDQ2/MDMtNjI3My5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Aftermath",
    "year": 1966,
    "country": "gb",
-   "blurb": "Primo album di soli originali Jagger-Richards: cinismo e dulcimer",
+   "blurb": "The first all-Jagger-Richards album: cynicism and dulcimer",
    "id": "the-rolling-stones-aftermath",
    "artworkUrl": "https://i.discogs.com/FkOwWBb8DY75Iq9XM26AmZRrygECdDSc2kDnexJXMxs/rs:fit/g:sm/q:90/h:596/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTA3/Mi0xMzM3NjkxNzY3/LTU0MTEuanBlZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "My Generation",
    "year": 1965,
    "country": "gb",
-   "blurb": "Balbuzie, feedback e rabbia mod: il rock scopre la violenza sonica",
+   "blurb": "Stuttering vocals, feedback, and mod rage: rock discovers sonic violence",
    "id": "the-who-my-generation",
    "artworkUrl": "https://i.discogs.com/WFaDTJUufQLJbz29QUCgLWEfWbImrj8PwGT-1O-r56A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODUx/NzAtMTQ4MTQ5NjMz/Mi04MjM0LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Please Please Me",
    "year": 1963,
    "country": "gb",
-   "blurb": "Il debutto che accende la beatlemania: urgenza da club di Amburgo",
+   "blurb": "The debut that lit Beatlemania: Hamburg club urgency on tape",
    "startHere": false,
    "id": "the-beatles-please-please-me",
    "artworkUrl": "https://i.discogs.com/9QBuptdutaxatRT6EVt4ou1_im4JevC59Cvs2UXvDXA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTg0/MjgxLTE3MjkzOTI0/MzQtNDc3Ny5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "With the Beatles",
    "year": 1963,
    "country": "gb",
-   "blurb": "Il mestiere si fa arte: cover R&B e originali già impeccabili",
+   "blurb": "Craft becomes art: R&B covers and originals already impeccable",
    "startHere": false,
    "id": "the-beatles-with-the-beatles",
    "artworkUrl": "https://i.discogs.com/HBwQZ-TccsGgiUbbe7k0lU1lsJKnzMOqT0-uKiOoY_A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDg4/MjE0LTE0OTg0Nzkw/NDUtMzAxMS5qcGVn.jpeg"
@@ -80,7 +81,7 @@
    "title": "Something Else by the Kinks",
    "year": 1967,
    "country": "gb",
-   "blurb": "Waterloo Sunset e il pop come cronaca sentimentale della città",
+   "blurb": "Waterloo Sunset and pop as a sentimental chronicle of the city",
    "startHere": false,
    "id": "the-kinks-something-else-by-the-kinks",
    "artworkUrl": "https://i.discogs.com/Xj2eAzELYkD_lG7DhCCAo7MG0pNKmeDJs0l3cP8ktqM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzAw/MzYtMTMzNTQxNzQz/OS5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "Roger the Engineer",
    "year": 1966,
    "country": "gb",
-   "blurb": "Con Beck il beat sperimenta: fuzz, raga e psichedelia in arrivo",
+   "blurb": "With Beck, beat music experiments: fuzz, raga, and psychedelia on the way",
    "startHere": false,
    "id": "the-yardbirds-roger-the-engineer",
    "artworkUrl": "https://i.discogs.com/7fT1RVPnMEpPyQOSPEUnROZLTDCfHR_Q_jEnh0xh6jI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDY2/NDYtMTQzMDkzMzUx/OS04Mzg3LmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Small Faces",
    "year": 1966,
    "country": "gb",
-   "blurb": "Il mod sound più autentico: soul bianco dell'East End",
+   "blurb": "The most authentic mod sound: white soul from the East End",
    "startHere": false,
    "id": "small-faces-small-faces",
    "artworkUrl": "https://i.discogs.com/dRDZ4Rmvk3FfsPE_dCPUJ5a8uFDvNkMNCbLahcz_D-g/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Nzk2/MzMtMTQxMDQyNDQ5/My04MDM2LmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "Help!",
    "year": 1965,
    "country": "gb",
-   "blurb": "Transizione luminosa: dentro c'è Yesterday e il folk rock alle porte",
+   "blurb": "A bright transition: Yesterday's here, and folk rock's at the door",
    "startHere": false,
    "id": "the-beatles-help",
    "artworkUrl": "https://i.discogs.com/6Fm8a2B68MHw6QLSGNtohNnUqsvFw7OuW84q9GXIoMk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDcy/MzU4LTE0OTExMjg4/ODctNjU2Ny5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Face to Face",
    "year": 1966,
    "country": "gb",
-   "blurb": "Ray Davies inizia a osservare l'Inghilterra: satira in tre minuti",
+   "blurb": "Ray Davies starts observing England: satire in three minutes",
    "startHere": false,
    "id": "the-kinks-face-to-face",
    "artworkUrl": "https://i.discogs.com/f2eiRHxGn7wh8kc6GJZ6-342_QC3t9SCCwVvDd9oH2M/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NTYy/MS0xNTg1NjU3MTg4/LTY5ODguanBlZw.jpeg"
@@ -130,7 +131,7 @@
    "title": "Begin Here",
    "year": 1965,
    "country": "gb",
-   "blurb": "Eleganza jazz e la voce vellutata di Blunstone: beat sofisticato",
+   "blurb": "Jazz elegance and Blunstone's velvet voice: sophisticated beat music",
    "startHere": false,
    "id": "the-zombies-begin-here",
    "artworkUrl": "https://i.discogs.com/EHO_AqCPvceoIBgR8kvjL1rH9qMlFgSbPyn2oD1P2Lc/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODM3/ODktMTc1NTQ3NDEz/MS04NjYyLmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Meet the Searchers",
    "year": 1963,
    "country": "gb",
-   "blurb": "Chitarre jingle-jangle prima dei Byrds: Merseybeat cristallino",
+   "blurb": "Jingle-jangle guitars before the Byrds: crystalline Merseybeat",
    "startHere": false,
    "id": "the-searchers-meet-the-searchers",
    "artworkUrl": "https://i.discogs.com/Zjbxd8760mlyVTUjM3k28_lfsEiG_ZzVq7xpzwS0vac/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTU1/NTctMTQyMjYzNzI5/Ny0zMjU3LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "The Pretty Things",
    "year": 1965,
    "country": "gb",
-   "blurb": "Più sporchi degli Stones: R&B teppista da riscoprire",
+   "blurb": "Dirtier than the Stones: hoodlum R&B waiting to be rediscovered",
    "startHere": false,
    "id": "the-pretty-things-the-pretty-things",
    "artworkUrl": "https://i.discogs.com/Q-3Z7I9KJqRxBJ5nUJo-AUYlgDLdZywzJf1XFbDuNkE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzI3/MzktMTUxMTcxNDcz/Ny00NTEyLmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "The Five Faces of Manfred Mann",
    "year": 1964,
    "country": "gb",
-   "blurb": "Beat colto e swinging: il lato jazz della British Invasion",
+   "blurb": "Cultured, swinging beat: the jazz side of the British Invasion",
    "startHere": false,
    "id": "manfred-mann-the-five-faces-of-manfred-mann",
    "artworkUrl": "https://i.discogs.com/OIQ2OIg0CzCT1PGf89gvgGHBUzj9M2K8tkooTs8yVJw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzM3/MjctMTU4NzkyNDc3/Ny05MDI2LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "For Certain Because...",
    "year": 1966,
    "country": "gb",
-   "blurb": "Armonie perfette e scrittura in proprio: mestiere di Manchester",
+   "blurb": "Perfect harmonies and self-penned songs: Manchester craftsmanship",
    "startHere": false,
    "id": "the-hollies-for-certain-because",
    "artworkUrl": "https://i.discogs.com/kbMot8te1PKoRoJ87dzUDPMybXpgxfl6wdirMxIifRU/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTAy/MzktMTI4NDczNDIw/Mi5qcGVn.jpeg"

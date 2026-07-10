@@ -7,14 +7,15 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Reggaeton & Urbano: 22 album essenziali.",
+ "intro": "Reggaeton fuses Jamaican dancehall riddims, Panamanian reggae en español and Puerto Rican hip-hop into a distinct Caribbean beat built on the dembow rhythm, developing in San Juan's underground cassette scene of the early 1990s before Daddy Yankee's 'Gasolina' carried it worldwide in 2004. From there, urbano expanded into trap, pop and experimental fusions across the Spanish-speaking world.",
+ "history": "Reggaeton's dembow riddim traces back to Jamaican dancehall by way of Panama, where Spanish-language reggae artists first adapted the beat in the 1980s, before Puerto Rican producers and DJs in San Juan's underground scene, documented on cassette compilations like The Noise, fused it with hip-hop and local Spanish slang through the early-to-mid 1990s. Tego Calderón and Ivy Queen gave the emerging genre lyrical depth and a strong female voice respectively, while Daddy Yankee's 2004 Barrio Fino and its single 'Gasolina' broke reggaeton into the global mainstream for the first time.\n\nWisin & Yandel and Don Omar carried reggaeton through its mid-2000s golden commercial era, while Calle 13 pushed the genre toward political and folkloric ambition across Latin America. A second global explosion arrived in the late 2010s and 2020s: Bad Bunny became the genre's defining superstar, blending reggaeton with trap, pop-punk and Puerto Rican identity across a run of era-defining albums, while J Balvin, Karol G and Rosalía extended urbano's reach into Colombian pop and Spanish avant-garde territory. Artists like Arca and Tokischa now push the form toward deconstructed, queer and experimental extremes, proving reggaeton's basic rhythm remains endlessly adaptable.",
  "albums": [
   {
    "artist": "Daddy Yankee",
    "title": "Barrio Fino",
    "year": 2004,
    "country": "xx",
-   "blurb": "'Gasolina': il disco che portò il reggaeton nel mondo intero e definì il genere.",
+   "blurb": "'Gasolina': the album that brought reggaeton to the whole world and defined the genre",
    "id": "daddy-yankee-barrio-fino",
    "artworkUrl": "https://i.discogs.com/H26QtYgWTHXlTlOLb3XfM0Pr3-u8-7hPu-6BKfXtZvI/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTE0/NTY4LTE3MzAxNDAw/MzctMjc5OC5wbmc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "El Abayarde",
    "year": 2002,
    "country": "xx",
-   "blurb": "Il debutto che diede profondità e coscienza nera al reggaeton delle origini.",
+   "blurb": "The debut that gave early reggaeton depth and Black consciousness",
    "startHere": true,
    "id": "tego-calderon-el-abayarde",
    "artworkUrl": "https://i.discogs.com/AyINyUMaVR3YJoGg2N05q9j8b9CXLRABtjmPGS6c-3Y/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjQx/NTUtMTM0NjAyMDMy/My02NjI1LmpwZWc.jpeg"
@@ -33,7 +34,7 @@
    "title": "YHLQMDLG",
    "year": 2020,
    "country": "xx",
-   "blurb": "'Yo hago lo que me da la gana': il trap latino diventa fenomeno globale e trap-perreo.",
+   "blurb": "'Yo hago lo que me da la gana': Latin trap becomes a global phenomenon and trap-perreo",
    "id": "bad-bunny-yhlqmdlg",
    "artworkUrl": "https://i.discogs.com/aU6bi8O3Zm2R3CHan2FdwOmTn1JEzteYdG2CdQf1UGU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTU5/ODU3LTE2ODcyOTUy/NDctNzc3NS5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Un Verano Sin Ti",
    "year": 2022,
    "country": "xx",
-   "blurb": "L'album più ascoltato dell'anno su Spotify: reggaeton, dembow e mambo caraibico.",
+   "blurb": "The most streamed album of the year on Spotify: reggaeton, dembow and Caribbean mambo",
    "id": "bad-bunny-un-verano-sin-ti",
    "artworkUrl": "https://i.discogs.com/m7npxBImqAZulmmjlpw6q2Lz-pel6u3hMC5Sexvgn6U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDMz/NjgyLTE2NjMyNDYw/NjktNTk0Ni5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Los de Atrás Vienen Conmigo",
    "year": 2008,
    "country": "xx",
-   "blurb": "Residente e Visitante spingono l'urbano verso poesia, satira e panlatinismo.",
+   "blurb": "Residente and Visitante push urbano toward poetry, satire and pan-Latin identity",
    "startHere": false,
    "id": "calle-13-los-de-atras-vienen-conmigo",
    "artworkUrl": "https://i.discogs.com/SNVZmC2ikfMPEeSllOi3wJMuKpWfpogmg83vUFOfbZo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjkx/NTMyLTE1NTE1MDc2/MTYtNzUxOS5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "DeBÍ TiRAR MáS FOToS",
    "year": 2025,
    "country": "xx",
-   "blurb": "Reggaeton e ritmi tradizionali portoricani in un'ode identitaria all'isola.",
+   "blurb": "Reggaeton and traditional Puerto Rican rhythms in an identity-driven ode to the island",
    "startHere": false,
    "id": "bad-bunny-debi-tirar-mas-fotos",
    "artworkUrl": "https://i.discogs.com/PuLLXikDRYykqBmnVnKjAOYnZRHcrPi-eZK49Z9PeWw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODYx/NTQzLTE3NjAzOTMy/MDktODEzOC5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "The Noise 5",
    "year": 1993,
    "country": "xx",
-   "blurb": "Serie underground di San Juan che documenta la nascita del dembow reggaeton.",
+   "blurb": "The underground San Juan series documenting the birth of dembow reggaeton",
    "startHere": false,
    "id": "various-artists-the-noise-5",
    "artworkUrl": "https://i.discogs.com/uxbh1Xae2peOn10svaoWqaUhjWo_SwPd6NrauUeb4IA/rs:fit/g:sm/q:90/h:485/w:487/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDAz/ODUtMTQzMzYwNDQ3/OS0xMTY3LmpwZWc.jpeg"
@@ -81,7 +82,7 @@
    "title": "Diva",
    "year": 2003,
    "country": "xx",
-   "blurb": "La 'Reina del Reggaetón' impone una voce femminile in un genere maschile.",
+   "blurb": "The 'Queen of Reggaeton' imposes a female voice on a male-dominated genre",
    "startHere": false,
    "id": "ivy-queen-diva",
    "artworkUrl": "https://i.discogs.com/e5U5GmcZt3ChaGKQd9NZM0399qL-ttUItYx26F3xNF0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzgz/MzQzLTE0OTYzODYz/NDMtNDc1Ni5qcGVn.jpeg"
@@ -91,7 +92,7 @@
    "title": "Pa'l Mundo",
    "year": 2005,
    "country": "xx",
-   "blurb": "Il duo dinamico consolida il reggaeton mainstream nell'epoca d'oro del genere.",
+   "blurb": "The dynamic duo consolidates mainstream reggaeton in the genre's golden era",
    "startHere": false,
    "id": "wisin-yandel-pa-l-mundo",
    "artworkUrl": "https://i.discogs.com/AFUnnWhgCOdtzf19kO1dV0Kw5fc01KacLaQrv4CElgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMjcw/NTMtMTQzODk3NDAz/Ni00MTU2LmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "The Last Don",
    "year": 2003,
    "country": "xx",
-   "blurb": "'Dile': voce potente e melodica, uno dei pilastri del reggaeton classico.",
+   "blurb": "'Dile': a powerful, melodic voice, one of the pillars of classic reggaeton",
    "startHere": false,
    "id": "don-omar-the-last-don",
    "artworkUrl": "https://i.discogs.com/NUyDZcLND662Gw6XJWl_izl33QDYzbmBi0Ov9MZaHIM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjk0/MzYzLTE1MDI1NTAw/MjctMTY3OC5qcGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "Entren Los Que Quieran",
    "year": 2010,
    "country": "xx",
-   "blurb": "'Latinoamérica': l'urbano più ambizioso, folklore continentale e denuncia politica.",
+   "blurb": "'Latinoamérica': urbano's most ambitious record, continental folklore and political denunciation",
    "startHere": false,
    "id": "calle-13-entren-los-que-quieran",
    "artworkUrl": "https://i.discogs.com/9l5BnIvx_ga2ILbjVjVdOid8PVWy1zVluH9u1J-TA0U/rs:fit/g:sm/q:90/h:392/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzI5/NTktMTQyODQ0MjE3/Mi0zNDk5LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Vibras",
    "year": 2018,
    "country": "co",
-   "blurb": "Il reggaeton colombiano luminoso e pop che conquistò le classifiche globali.",
+   "blurb": "The bright, pop Colombian reggaeton that conquered global charts",
    "startHere": false,
    "id": "j-balvin-vibras",
    "artworkUrl": "https://i.discogs.com/m3IIj3rV-ZTwcOHikmKgasXEDUCxPm0fzYoBJqwoJUc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE1/NTQyLTE3Mjg3NDA1/NzEtODE0MS5qcGVn.jpeg"
@@ -131,7 +132,7 @@
    "title": "X 100PRE",
    "year": 2018,
    "country": "xx",
-   "blurb": "Il debutto che ridefinì l'estetica dell'urbano tra trap, pop-punk e vulnerabilità.",
+   "blurb": "The debut that redefined urbano's aesthetic between trap, pop-punk and vulnerability",
    "startHere": false,
    "id": "bad-bunny-x-100pre",
    "artworkUrl": "https://i.discogs.com/Z_TnVtTR5ZhTBWrEeTUjHAfyVI1PNaTNxhLOROTydug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjcx/NTc2LTE1ODk2NTQ2/MDItMzY0OC5qcGVn.jpeg"
@@ -141,7 +142,7 @@
    "title": "KiCk i",
    "year": 2020,
    "country": "xx",
-   "blurb": "Reggaeton deconstruito e neoperreo d'avanguardia, con 'Nonbinary' come manifesto.",
+   "blurb": "Deconstructed reggaeton and avant-garde neoperreo, with 'Nonbinary' as manifesto",
    "startHere": false,
    "id": "arca-kick-i",
    "artworkUrl": "https://i.discogs.com/IyPeEYceeY0aZg1AYfTz8Wb1jmVdquxyOdH70r6-Io0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjI1/NjY0LTE1OTQ3Nzc3/MzgtNjY0MS5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Mañana Será Bonito",
    "year": 2023,
    "country": "co",
-   "blurb": "Primo album interamente in spagnolo n.1 in USA: la regina dell'urbano femminile.",
+   "blurb": "The first all-Spanish album to top the US charts: the queen of female urbano",
    "startHere": false,
    "id": "karol-g-manana-sera-bonito",
    "artworkUrl": "https://i.discogs.com/MNDn-MumyVSyZBsVzkPu1FwmSLIn1ahxtjXaLT6R_Rc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTc3/MjQ1LTE2ODkyMDUw/MDEtNDI4OC5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "Motomami",
    "year": 2022,
    "country": "es",
-   "blurb": "Reggaeton sperimentale e flamenco d'avanguardia: l'urbano latino diventa arte.",
+   "blurb": "Experimental reggaeton and avant-garde flamenco: Latin urbano becomes art",
    "startHere": false,
    "id": "rosalia-motomami",
    "artworkUrl": "https://i.discogs.com/-dLh-hA2ssXYeeDcixkvUFXFb6aDTg4yg5dhOKTIcts/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTQ1/NDgyLTE3NzM2ODc3/MjItNjQwMS5qcGVn.jpeg"
@@ -171,7 +172,7 @@
    "title": "Odisea",
    "year": 2017,
    "country": "xx",
-   "blurb": "Trap e reggaeton melodico, uno dei debutti latini più streammati di sempre.",
+   "blurb": "Trap and melodic reggaeton, one of the most streamed Latin debuts ever",
    "startHere": false,
    "id": "ozuna-odisea",
    "artworkUrl": "https://i.discogs.com/WThsnAki2qxGlhvWu7nBInm3qz1UEn8SkvH5lNOSEAg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjI1/MzM0LTE1MTIyMzg2/OTEtOTk5Ny5qcGVn.jpeg"
@@ -181,7 +182,7 @@
    "title": "Popola",
    "year": 2021,
    "country": "xx",
-   "blurb": "Dembow e neoperreo provocatorio, voce queer e trasgressiva della scena urbana.",
+   "blurb": "Provocative dembow and neoperreo, the queer, transgressive voice of the urban scene",
    "startHere": false,
    "id": "tokischa-popola"
   },
@@ -190,7 +191,7 @@
    "title": "Saturno",
    "year": 2022,
    "country": "xx",
-   "blurb": "Reggaeton retrofuturista con synth anni '90 e nostalgia dell'epoca d'oro del perreo.",
+   "blurb": "Retrofuturist reggaeton with 1990s synths and nostalgia for perreo's golden age",
    "startHere": false,
    "id": "rauw-alejandro-saturno",
    "artworkUrl": "https://i.discogs.com/ll581pmXt5-3lBETNBJ22QSodNHz4q-z5oL7duSmKYM/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDAy/NTIyLTE2NzA0ODg5/NzctNzIxOS5qcGVn.jpeg"
@@ -200,7 +201,7 @@
    "title": "Feliz Cumpleaños Ferxxo",
    "year": 2022,
    "country": "co",
-   "blurb": "Reggaeton atmosferico di Medellín, il 'Ferxxo' porta un'estetica verde e intima.",
+   "blurb": "Atmospheric reggaeton from Medellín: 'Ferxxo' brings a green, intimate aesthetic",
    "startHere": false,
    "id": "feid-feliz-cumpleanos-ferxxo",
    "artworkUrl": "https://i.discogs.com/NPnZUPyOeSYm6DokeZCN8W0UMutWyYuiP4Dyq9t_GfQ/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzA4/Nzg0LTE3Mjk4MDYx/NDItNzI1OC5qcGVn.jpeg"
@@ -210,7 +211,7 @@
    "title": "Real Hasta la Muerte",
    "year": 2018,
    "country": "xx",
-   "blurb": "Trap latino crudo e melodico, uno degli album più influenti della nuova ondata.",
+   "blurb": "Raw, melodic Latin trap, one of the most influential albums of the new wave",
    "startHere": false,
    "id": "anuel-aa-real-hasta-la-muerte",
    "artworkUrl": "https://i.discogs.com/IzI91Jq0DazVF8fADuEUI4Ha5lJQLvRl2TtVtZbVruQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzU2/NjkyLTE1MzM1OTQ3/NTQtMTg4NS5qcGVn.jpeg"
@@ -220,7 +221,7 @@
    "title": "La Sustancia X",
    "year": 2022,
    "country": "xx",
-   "blurb": "Rap e perreo queer, voce trans dell'avanguardia urbana portoricana.",
+   "blurb": "Queer rap and perreo, a trans voice at the forefront of Puerto Rican urbano",
    "startHere": false,
    "id": "villano-antillano-la-sustancia-x",
    "artworkUrl": "https://i.discogs.com/-WZCSaVDGvI8BfdjDia_p1sfzDF9G7DqK11WBU8J7CQ/rs:fit/g:sm/q:90/h:402/w:402/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTI0/Njc0LTE2NzY1Nzcz/OTUtMzUzMy5qcGVn.jpeg"

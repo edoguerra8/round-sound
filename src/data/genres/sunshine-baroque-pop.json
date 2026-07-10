@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Sunshine & Baroque Pop: 19 album essenziali.",
+ "intro": "Sunshine and baroque pop bloomed in mid-1960s California and New York, wrapping pop songcraft in lush orchestration, harpsichords, and string arrangements borrowed from classical music. It is the sound of studio ambition meeting adolescent optimism, and its melancholic undertow gave the genre a depth that outlasted its brief chart moment.",
+ "history": "Baroque pop emerged from the collision of Brill Building songwriting craft with the expanded studio possibilities of the mid-1960s. Brian Wilson's arrangements for the Beach Boys, culminating in Pet Sounds and the unfinished Smile, set the template: layered vocal harmonies, unconventional instrumentation, and orchestral ambition applied to teenage subject matter. The Left Banke coined the term with their harpsichord-laced hits, while producers like Curt Boettcher (the Millennium) and Gary Usher (Sagittarius) built entire studio-only projects around the aesthetic. Its sunnier cousin, sunshine pop, flourished via vocal groups like the Association, the 5th Dimension, and the Mamas and the Papas, softening folk-rock into radio-friendly, harmony-driven pop.\n\nBy the early 1970s the style faded from the charts but left a durable influence, echoed in the work of Van Dyke Parks, Harry Nilsson, and later cult rediscoveries like Margo Guryan and Nick Garrie. Its lush, string-laden sensibility resurfaced repeatedly in indie pop and chamber-pop revivals from the 1990s onward, cementing baroque pop's reputation as one of rock's most meticulously crafted studio genres.",
  "albums": [
   {
    "artist": "The Left Banke",
    "title": "Walk Away Renée/Pretty Ballerina",
    "year": 1967,
    "country": "us",
-   "blurb": "Clavicembali e cuori spezzati: il baroque pop americano in forma pura.",
+   "blurb": "Harpsichords and broken hearts: American baroque pop in pure form",
    "startHere": true,
    "id": "the-left-banke-walk-away-renee-pretty-ballerina",
    "artworkUrl": "https://i.discogs.com/N_1S4tidhusyRhIChEqGLq-o5IAd-YJBmkj5OnFBjMo/rs:fit/g:sm/q:90/h:575/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzY3/NjQtMTQ3NDM0MDIw/Mi0xMzQzLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "The Smile Sessions",
    "year": 2011,
    "country": "us",
-   "blurb": "Il grande incompiuto ricostruito: la sinfonia adolescenziale a Dio.",
+   "blurb": "The great unfinished work rebuilt: a teenage symphony to God",
    "startHere": false,
    "id": "the-beach-boys-the-smile-sessions",
    "artworkUrl": "https://i.discogs.com/QY1IFJROS210VwjICsg6VYAreyoGTYRAZj6ydFfZr1E/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTUz/MDMtMTQ5MTY1NTE3/NC0zNzU4LmpwZWc.jpeg"
@@ -34,7 +35,7 @@
    "title": "Song Cycle",
    "year": 1967,
    "country": "us",
-   "blurb": "Americana orchestrale e sperimentale: il barocco pop più ambizioso.",
+   "blurb": "Orchestral, experimental Americana: the most ambitious baroque pop",
    "startHere": false,
    "id": "van-dyke-parks-song-cycle",
    "artworkUrl": "https://i.discogs.com/Suf3ctAgPY9mbL0O2IQBT6bylPYltIcDbeSVHYEpafw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzU5/Mjg0LTE1NDM0MTI1/MTEtMjM5MC5qcGVn.jpeg"
@@ -44,7 +45,7 @@
    "title": "Begin",
    "year": 1968,
    "country": "us",
-   "blurb": "Curt Boettcher e la produzione più costosa Columbia: sunshine totale.",
+   "blurb": "Curt Boettcher and Columbia's priciest production: sunshine in full",
    "startHere": false,
    "id": "the-millennium-begin",
    "artworkUrl": "https://i.discogs.com/NLzPTjDNJ9kunc0Qzmxws8a_wrVrSfMvfmU7FPJ-Tl8/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDg0/NDktMTI5NTg3ODA5/MS5qcGVn.jpeg"
@@ -54,7 +55,7 @@
    "title": "Take a Picture",
    "year": 1968,
    "country": "us",
-   "blurb": "Soft pop d'autrice riscoperto tardi: sofisticazione jazz sottopelle.",
+   "blurb": "Singer-songwriter soft pop rediscovered late: jazz sophistication underneath",
    "startHere": false,
    "id": "margo-guryan-take-a-picture",
    "artworkUrl": "https://i.discogs.com/R7OFUvMDw_y6dwj6OLBPCGAFbPiRTOBPp7IQYQIX7to/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTg5/NjMtMTUyOTIwNjkw/OS04NDQ3LmpwZWc.jpeg"
@@ -64,7 +65,7 @@
    "title": "If You Can Believe Your Eyes and Ears",
    "year": 1966,
    "country": "us",
-   "blurb": "Armonie California Dreamin': il folk diventa sunshine pop di massa.",
+   "blurb": "California Dreamin' harmonies: folk becomes mass-market sunshine pop",
    "startHere": false,
    "id": "the-mamas-the-papas-if-you-can-believe-your-eyes-and-ears",
    "artworkUrl": "https://i.discogs.com/UfduocnOseiG4MECELm2RMqW6N6BFnMCPM2PWORB_H0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMjI5/NzgtMTQ1NTU3MDk2/Mi0xNTkyLmpwZWc.jpeg"
@@ -74,7 +75,7 @@
    "title": "One Year",
    "year": 1971,
    "country": "gb",
-   "blurb": "La voce degli Zombies su archi da camera: baroque pop crepuscolare.",
+   "blurb": "The Zombies' voice over chamber strings: twilight baroque pop",
    "startHere": false,
    "id": "colin-blunstone-one-year",
    "artworkUrl": "https://i.discogs.com/PGL6STWHZgdj46R9p7gYUhNWmestAwHMBt7dunZMbfs/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODQ3/NTQtMTU4MDM4ODk3/MS02NDM3LmpwZWc.jpeg"
@@ -84,7 +85,7 @@
    "title": "Kites Are Fun",
    "year": 1967,
    "country": "us",
-   "blurb": "Armonie familiari e candore jazz: culto del soft pop.",
+   "blurb": "Family harmonies and jazz candor: soft pop cult favorite",
    "startHere": false,
    "id": "the-free-design-kites-are-fun",
    "artworkUrl": "https://i.discogs.com/9CEguyMAqHWBPQYAn8XEqBBuJJMeYXP29pGuk1RZ8-Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTE1/NC0xMzIyODUzNjAz/LmpwZWc.jpeg"
@@ -94,7 +95,7 @@
    "title": "Present Tense",
    "year": 1968,
    "country": "us",
-   "blurb": "Progetto in studio di Gary Usher: psych-sunshine da manuale.",
+   "blurb": "Gary Usher's studio project: textbook psych-sunshine",
    "startHere": false,
    "id": "sagittarius-present-tense",
    "artworkUrl": "https://i.discogs.com/Gg-Ca8IJyF5_ZCxCfxyzArjTqvBXR42KZUBGU87kj-o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTk3/NzctMTcyNzg5NDYx/MS05MTU0LmpwZWc.jpeg"
@@ -104,7 +105,7 @@
    "title": "Feelin' Groovy",
    "year": 1967,
    "country": "us",
-   "blurb": "Van Dyke Parks dietro le quinte: leggerezza orchestrata con cura.",
+   "blurb": "Van Dyke Parks behind the scenes: lightness orchestrated with care",
    "startHere": false,
    "id": "harpers-bizarre-feelin-groovy",
    "artworkUrl": "https://i.discogs.com/w22xd2ya3CvD8lZHQW27UH35oTOhKjhSqdmTmJrdQjo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjk3/MDktMTI5MjIzNzk0/OC5qcGVn.jpeg"
@@ -114,7 +115,7 @@
    "title": "And Then... Along Comes the Association",
    "year": 1966,
    "country": "us",
-   "blurb": "Cherish e le armonie levigate del sunshine pop da classifica.",
+   "blurb": "Cherish and the polished harmonies of chart-topping sunshine pop",
    "startHere": false,
    "id": "the-association-and-then-along-comes-the-association",
    "artworkUrl": "https://i.discogs.com/F1YCOFBt3yPH5tWw5YVo_YvDL-NZsir6OzbjUkLokpI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODA2/NS0xNjQ3OTgwODY1/LTU5NTkuanBlZw.jpeg"
@@ -124,7 +125,7 @@
    "title": "Happy Together",
    "year": 1967,
    "country": "us",
-   "blurb": "Il singolo perfetto e un album più furbo di quanto sembri.",
+   "blurb": "The perfect single and an album smarter than it lets on",
    "startHere": false,
    "id": "the-turtles-happy-together",
    "artworkUrl": "https://i.discogs.com/F4j88YhcOMKAqxyqoJJYqgEjQFETO7Vdyr-htMVhGtQ/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDUy/MzAtMTQ4Mzg5OTYw/Mi01OTc3LmpwZWc.jpeg"
@@ -134,7 +135,7 @@
    "title": "The Magic Garden",
    "year": 1967,
    "country": "us",
-   "blurb": "Quasi tutto Jimmy Webb: song cycle orchestrale sottovalutato.",
+   "blurb": "Almost all Jimmy Webb: an underrated orchestral song cycle",
    "startHere": false,
    "id": "the-5th-dimension-the-magic-garden",
    "artworkUrl": "https://i.discogs.com/osYpEgqmm65ss8lPLRalaCqcOukRQWwwIpfGhUZkJFY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjQ5/OTItMTI5ODU5MDQ4/OS5qcGVn.jpeg"
@@ -144,7 +145,7 @@
    "title": "Aerial Ballet",
    "year": 1968,
    "country": "us",
-   "blurb": "Melodia sopraffina e ironia: il songwriter preferito dei Beatles.",
+   "blurb": "Superb melody and irony: the Beatles' favorite songwriter",
    "startHere": false,
    "id": "harry-nilsson-aerial-ballet",
    "artworkUrl": "https://i.discogs.com/qaAhwdCFXk-Edvzs9qOFNMn-ao0_aQZxWVw2-vUrDdg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjk4/OTUtMTU1MjIzNjk0/Ny0zNzM0LmpwZWc.jpeg"
@@ -154,7 +155,7 @@
    "title": "Sunflower",
    "year": 1970,
    "country": "us",
-   "blurb": "Il gruppo al completo dopo Smile: gemma corale ignorata all'uscita.",
+   "blurb": "The full band after Smile: a choral gem ignored on release",
    "startHere": false,
    "id": "the-beach-boys-sunflower",
    "artworkUrl": "https://i.discogs.com/KKEsv9m-IeTnOx8XUJcBVo1aGdylnnkR4lfEiXCEW4Q/rs:fit/g:sm/q:90/h:563/w:563/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDU4/NjktMTMyNDU5Mjgx/Ni5qcGVn.jpeg"
@@ -164,7 +165,7 @@
    "title": "The Beach Boys Today!",
    "year": 1965,
    "country": "us",
-   "blurb": "Il lato B in ballad annuncia Pet Sounds un anno prima.",
+   "blurb": "The ballad-heavy side B announces Pet Sounds a year early",
    "startHere": false,
    "id": "the-beach-boys-the-beach-boys-today",
    "artworkUrl": "https://i.discogs.com/e3p_qHriK9979oon4mgMJa8PTYi83B8knKFFwF39wyg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2OTAz/Ny0xMzExMTkxMTEw/LmpwZWc.jpeg"
@@ -174,7 +175,7 @@
    "title": "Odessa",
    "year": 1969,
    "country": "gb",
-   "blurb": "Doppio barocco e megalomane: i Gibb prima della disco.",
+   "blurb": "A megalomaniac baroque double album: the Gibbs before disco",
    "startHere": false,
    "id": "bee-gees-odessa",
    "artworkUrl": "https://i.discogs.com/XnplIliVjNGK2GEz3INq4H6Zv8dbn6zdYupFWe5N1Vw/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzA3/NDItMTM4MjgxNDMz/Ni01NDI2LmpwZWc.jpeg"
@@ -184,7 +185,7 @@
    "title": "The Nightmare of J.B. Stanislas",
    "year": 1969,
    "country": "gb",
-   "blurb": "Culto assoluto del baroque pop: uscito nel nulla, riscoperto decenni dopo.",
+   "blurb": "An absolute baroque pop cult item: released into a void, rediscovered decades later",
    "startHere": false,
    "id": "nick-garrie-the-nightmare-of-j-b-stanislas",
    "artworkUrl": "https://i.discogs.com/xrwueoQSbphn6F9Kjd-7p_VeksCf9up1biPlPbkP-sM/rs:fit/g:sm/q:90/h:320/w:318/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTYy/MjItMTI4OTUwNzc1/MC5qcGVn.jpeg"
@@ -194,7 +195,7 @@
    "title": "Scott 3",
    "year": 1969,
    "country": "us",
-   "blurb": "Brel, archi sospesi e prime prove d'autore: il gemello di Scott 4.",
+   "blurb": "Brel covers, suspended strings, and early songwriting: Scott 4's twin",
    "startHere": false,
    "id": "scott-walker-scott-3",
    "artworkUrl": "https://i.discogs.com/wQ1d86Kn2G0sxAJCQvC5V_qUNP7G3y0tvyQu4uAJ6X0/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTA2/MTItMTc3MzQ1NTU3/Mi05NTk1LmpwZWc.jpeg"

@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Doom Metal: 18 album essenziali.",
+ "intro": "Doom metal takes Black Sabbath's slowest, heaviest impulse and makes it the entire point: crushing tempos, despairing lyrics, and riffs stretched until they become almost geological. Candlemass named the genre outright in 1986, while Saint Vitus and Pentagram carried its earliest American strain from the underground. Over the following decades it split into gothic, funeral, and melodic branches, each pushing the tempo lower or the emotion further.",
+ "history": "Doom metal's blueprint was set by Black Sabbath, but the genre proper crystallized in the mid-1980s through Candlemass's Epicus Doomicus Metallicus, whose title literally supplied the genre's name, and through American acts like Saint Vitus and Pentagram, who had been playing slow, Sabbath-worshipping riffs since the 1970s without commercial recognition until the doom scene retroactively claimed them. Chicago's Trouble added an evangelical, apocalyptic lyrical bent to the same musical template, establishing doom as a genuinely transatlantic underground movement by the decade's end.\n\nThe early 1990s produced doom's most consequential mutation: British bands Cathedral, My Dying Bride, Paradise Lost, and Anathema, initially rooted in death metal, slowed their tempos and added melody, keyboards, and even female vocals, birthing both death-doom and, through Paradise Lost's Gothic, gothic metal outright. Finland pushed the tempo further still, with Thergothon effectively inventing funeral doom, a nearly static, dirge-like extreme later carried by Reverend Bizarre and Germany's Ahab, whose concept album on Moby-Dick made the genre's oceanic, crushing scale literal. Since the 2010s, American bands like Pallbearer and the bass-and-drums duo Bell Witch have led a doom revival that reasserts melody and grandeur without losing the genre's core commitment to volume, slowness, and grief.",
  "albums": [
   {
    "artist": "Candlemass",
    "title": "Epicus Doomicus Metallicus",
    "year": 1986,
    "country": "se",
-   "blurb": "Il doom epico battezzato dal titolo: Solitude come pietra tombale perfetta",
+   "blurb": "Epic doom baptized by its own title: Solitude as the perfect tombstone",
    "startHere": true,
    "id": "candlemass-epicus-doomicus-metallicus",
    "artworkUrl": "https://i.discogs.com/epxBWpHu9ZefXIBLis4oGpNzxJYSJ_TqaNVYsdlFg9k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDE0/NTktMTc1NzI1MDYx/MC05MTI5LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Born Too Late",
    "year": 1986,
    "country": "us",
-   "blurb": "L'inno degli emarginati: lentezza punk e disperazione autentica",
+   "blurb": "The anthem of the outcasts: punk slowness and authentic despair",
    "id": "saint-vitus-born-too-late",
    "artworkUrl": "https://i.discogs.com/6Y8fKjBKooesz26IAl1A33QNk6StM0pB0hxGjv6kThs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjAy/MjctMTQ3MDcyODc2/Mi01MDkyLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Nightfall",
    "year": 1987,
    "country": "se",
-   "blurb": "Con Messiah Marcolin il doom epico trova la sua voce operistica",
+   "blurb": "With Messiah Marcolin, epic doom finds its operatic voice",
    "startHere": false,
    "id": "candlemass-nightfall",
    "artworkUrl": "https://i.discogs.com/vJNTlbaq7JDRjP1pdxX4llBSG_KS5fm1plr61ngPrtw/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Mjc0/MS0xNTgyMTk0NDg3/LTgzMDAuanBlZw.jpeg"
@@ -43,7 +44,7 @@
    "title": "Forest of Equilibrium",
    "year": 1991,
    "country": "gb",
-   "blurb": "Lentezza estrema post-death: il doom inglese anni 90 comincia qui",
+   "blurb": "Extreme post-death slowness: 90s British doom begins here",
    "startHere": false,
    "id": "cathedral-forest-of-equilibrium",
    "artworkUrl": "https://i.discogs.com/1uKwikSoldpNKk8fDqCf7AyjpRnxpj7ef8-nRcff_wg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDA4/Ni0xNDY4OTM5NDAz/LTUyNjkuanBlZw.jpeg"
@@ -53,7 +54,7 @@
    "title": "Turn Loose the Swans",
    "year": 1993,
    "country": "gb",
-   "blurb": "Violini e voce tragica: il death-doom romantico al suo vertice",
+   "blurb": "Violins and tragic voice: romantic death-doom at its peak",
    "startHere": false,
    "id": "my-dying-bride-turn-loose-the-swans",
    "artworkUrl": "https://i.discogs.com/FpjFa0HXaTBWJi9u7e5LglVz3tvWPxE7utwk_PZAIZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTA1/NS0xMzAxMDA1OTYw/LmpwZWc.jpeg"
@@ -63,7 +64,7 @@
    "title": "Gothic",
    "year": 1991,
    "country": "gb",
-   "blurb": "Il disco che dà nome al gothic metal: death-doom con orchestra e soprano",
+   "blurb": "The record that names gothic metal: death-doom with orchestra and soprano",
    "startHere": false,
    "id": "paradise-lost-gothic",
    "artworkUrl": "https://i.discogs.com/v5r1KZ5VuSYvtT3qn4KlNT75vAVibCaZP6xCwjlx6OU/rs:fit/g:sm/q:90/h:581/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MTc4/OTYtMTU5MDk0Njky/Ny03NDMwLmpwZWc.jpeg"
@@ -73,7 +74,7 @@
    "title": "Brave Murder Day",
    "year": 1996,
    "country": "se",
-   "blurb": "Monotonia come estetica: riff malinconici con la voce di Åkerfeldt",
+   "blurb": "Monotony as aesthetic: melancholic riffs with Åkerfeldt's voice",
    "startHere": false,
    "id": "katatonia-brave-murder-day",
    "artworkUrl": "https://i.discogs.com/cUniG7_BOEVMkpcqfF_x_ikBC550iQyYVneKD5Fc4po/rs:fit/g:sm/q:90/h:300/w:296/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDU4/MzQtMTM1NTQxOTA0/NS0zODYwLmpwZWc.jpeg"
@@ -83,7 +84,7 @@
    "title": "Watching from a Distance",
    "year": 2006,
    "country": "gb",
-   "blurb": "Doom emotivo e nudo: il disco più straziante del genere",
+   "blurb": "Bare, emotional doom: the most heart-wrenching record in the genre",
    "startHere": false,
    "id": "warning-watching-from-a-distance",
    "artworkUrl": "https://i.discogs.com/dBNTF39tR78Hl_10YPXx_jBcxu-vxQt31J9wTCpaGGs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTE1/NTctMTQ0MDc4NDg4/MS0yODc2LmpwZWc.jpeg"
@@ -93,7 +94,7 @@
    "title": "Relentless",
    "year": 1985,
    "country": "us",
-   "blurb": "Riff anni 70 riesumati: il culto proto-doom di Bobby Liebling",
+   "blurb": "70s riffs exhumed: Bobby Liebling's proto-doom cult",
    "startHere": false,
    "id": "pentagram-relentless",
    "artworkUrl": "https://i.discogs.com/XMO4VlBbK8cGoM0LYHRsw86bLZUhwXKkweJKENTuNwM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTIw/OTYtMTQyODQzMDk1/My0zOTY4LmpwZWc.jpeg"
@@ -103,7 +104,7 @@
    "title": "Psalm 9",
    "year": 1984,
    "country": "us",
-   "blurb": "Doom di Chicago: escatologia e riff di scuola Sabbath",
+   "blurb": "Chicago doom: eschatology and Sabbath-schooled riffs",
    "startHere": false,
    "id": "trouble-psalm-9",
    "artworkUrl": "https://i.discogs.com/c26ePlEiRElT89UCaJXEMqa8QUC6d3ZUsgZuiTScYaQ/rs:fit/g:sm/q:90/h:573/w:573/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDIx/ODQ4LTE2MDI0Mjcw/NDYtOTQ1Mi5wbmc.jpeg"
@@ -113,7 +114,7 @@
    "title": "Into Darkness",
    "year": 1990,
    "country": "us",
-   "blurb": "Death-doom glaciale e primitivo: Celtic Frost congelati",
+   "blurb": "Glacial, primitive death-doom: a frozen Celtic Frost",
    "startHere": false,
    "id": "winter-into-darkness",
    "artworkUrl": "https://i.discogs.com/3L5H2JOsGmFXWlotY8AUS3WpSjGpizlPKL03h69k278/rs:fit/g:sm/q:90/h:540/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzUx/MDY4LTE1OTA4MzQx/MjMtNTY2My5qcGVn.jpeg"
@@ -123,7 +124,7 @@
    "title": "Transcendence into the Peripheral",
    "year": 1993,
    "country": "au",
-   "blurb": "Tra grind e funeral doom: un unicum australiano",
+   "blurb": "Between grind and funeral doom: an Australian one-of-a-kind",
    "startHere": false,
    "id": "disembowelment-transcendence-into-the-peripheral",
    "artworkUrl": "https://i.discogs.com/BOOkVIkAgBy8cB5DoFW9E2uDhRosF8jtGbF5Wdx9VBA/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODk2/MTgtMTcwOTg1NDc0/OC00ODc2LmpwZWc.jpeg"
@@ -133,7 +134,7 @@
    "title": "Stream from the Heavens",
    "year": 1994,
    "country": "fi",
-   "blurb": "Il funeral doom inventato in cantina: lentezza cosmica",
+   "blurb": "Funeral doom invented in a basement: cosmic slowness",
    "startHere": false,
    "id": "thergothon-stream-from-the-heavens",
    "artworkUrl": "https://i.discogs.com/kuUbj2wdwsfSNeELTufx8GTftZDFYkd_hCQ1SmSzhXI/rs:fit/g:sm/q:90/h:384/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzIx/NjUtMTQxMjk0OTQz/OS01NjExLmpwZWc.jpeg"
@@ -143,7 +144,7 @@
    "title": "The Silent Enigma",
    "year": 1995,
    "country": "gb",
-   "blurb": "Il terzo nome Peaceville: death-doom che già guarda altrove",
+   "blurb": "The third Peaceville name: death-doom already looking elsewhere",
    "startHere": false,
    "id": "anathema-the-silent-enigma",
    "artworkUrl": "https://i.discogs.com/05ul7abOBRO-C7j1vn_68hQ8qh73mPmK_qFdQXlPokE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODAx/My0xMTU1MzM4MzUx/LmpwZWc.jpeg"
@@ -153,7 +154,7 @@
    "title": "In the Rectory of the Bizarre Reverend",
    "year": 2002,
    "country": "fi",
-   "blurb": "Ortodossia doom finlandese: lentezza liturgica e ironia nera",
+   "blurb": "Finnish doom orthodoxy: liturgical slowness and dark irony",
    "startHere": false,
    "id": "reverend-bizarre-in-the-rectory-of-the-bizarre-reverend",
    "artworkUrl": "https://i.discogs.com/eb0tIoJBYqrX6cFfK1PFyINuCl8aw0o7BBp_mNasdG8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzk3/MDgtMTI4MzM1MDE4/Ny5qcGVn.jpeg"
@@ -163,7 +164,7 @@
    "title": "The Call of the Wretched Sea",
    "year": 2006,
    "country": "de",
-   "blurb": "Funeral doom su Moby Dick: profondità oceaniche letterali",
+   "blurb": "Funeral doom on Moby-Dick: literal oceanic depths",
    "startHere": false,
    "id": "ahab-the-call-of-the-wretched-sea",
    "artworkUrl": "https://i.discogs.com/1ivP9yxOBbHIxMIvedD5gcLodURQ_taYuLpB4tywuaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MTgz/Ny0xNDc4NzgzMTg2/LTMzNzAuanBlZw.jpeg"
@@ -173,7 +174,7 @@
    "title": "Foundations of Burden",
    "year": 2014,
    "country": "us",
-   "blurb": "Il revival doom americano: melodia e magniloquenza",
+   "blurb": "The American doom revival: melody and grandeur",
    "startHere": false,
    "id": "pallbearer-foundations-of-burden",
    "artworkUrl": "https://i.discogs.com/lJaCVBJrI3Bmu6iEmyMAOMranTKk8Vo0uWoKTlqwqSY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTcy/NTQtMTQwODM5ODQw/MS03NTg0LmpwZWc.jpeg"
@@ -183,7 +184,7 @@
    "title": "Mirror Reaper",
    "year": 2017,
    "country": "us",
-   "blurb": "83 minuti per basso e batteria: elegia funebre monumentale",
+   "blurb": "83 minutes for bass and drums: a monumental funeral elegy",
    "startHere": false,
    "id": "bell-witch-mirror-reaper",
    "artworkUrl": "https://i.discogs.com/HNpTeUM1LRAw-_pPpDhqLtvMsgeuDnu5ICVGzKhaTb8/rs:fit/g:sm/q:90/h:548/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTg1/MzkwLTE1MTA4Mzkz/NTYtNjY4Ny5qcGVn.jpeg"

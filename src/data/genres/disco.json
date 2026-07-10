@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Disco: 20 album essenziali.",
+ "intro": "Disco grew out of underground Black, Latino, and gay clubs in New York and Philadelphia in the early 1970s, where DJs stretched soul and funk into extended, beat-driven dance experiences. Producers like Giorgio Moroder pushed the sound toward electronic synthesis, while Chic's studio precision and Saturday Night Fever's blockbuster success carried disco to global, mainstream ubiquity by 1977-78. Its infrastructure of DJ mixing and 12-inch singles laid the direct groundwork for house and modern dance music.",
+ "history": "Disco emerged from early-1970s New York clubs serving Black, Latino, and gay communities, where DJs pioneered continuous, beat-matched mixing of soul, funk, and Philadelphia International's lush orchestral productions, exemplified by Gloria Gaynor's Never Can Say Goodbye, often cited as the first album side mixed for uninterrupted club play. Donna Summer and producer Giorgio Moroder pushed the genre toward synthesized, proto-electronic territory with I Feel Love, effectively inventing a template for electronic dance music years ahead of its time, while Chic's Nile Rodgers and Bernard Edwards built a studio sound of such rhythmic precision and harmonic sophistication that its basslines directly seeded early hip-hop.\n\nBy 1977, Saturday Night Fever's soundtrack turned disco into a global mainstream phenomenon, selling tens of millions of copies and spawning imitators from Village People's camp spectacle to European acts like Cerrone and Boney M., who built their own eurodisco variant abroad. The genre's commercial saturation provoked a backlash culminating in 1979's Disco Demolition Night, but disco's actual musical legacy proved durable: its 12-inch single format, extended remixes, and four-on-the-floor rhythm became the direct foundation for house, garage, and Hi-NRG music in the 1980s, while contemporary artists like Jessie Ware have shown disco's songwriting and groove instincts remain fully alive rather than merely nostalgic.",
  "albums": [
   {
    "artist": "Various Artists",
    "title": "Saturday Night Fever",
    "year": 1977,
    "country": "us",
-   "blurb": "La colonna sonora che porta la disco al mondo intero: 40 milioni di copie.",
+   "blurb": "The soundtrack that took disco to the entire world: 40 million copies sold",
    "startHere": true,
    "id": "various-artists-saturday-night-fever",
    "artworkUrl": "https://i.discogs.com/SOIf9vblXx6zME_tPuqazYHMBHyOf6HRYjmqiOHK2Dk/rs:fit/g:sm/q:90/h:936/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjU3/OTU4LTE2MjA1ODA2/NDUtMzU4OC5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Risqué",
    "year": 1979,
    "country": "us",
-   "blurb": "Good Times: Rodgers ed Edwards al vertice, il basso che genera il rap.",
+   "blurb": "Good Times: Rodgers and Edwards at their peak, the bassline that spawns rap",
    "id": "chic-risque",
    "artworkUrl": "https://i.discogs.com/RHFv-cYlezGxQEeq6g9EE0ipbsoqIVxPy_I093Xy3R8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTk5/LTE1MDkxNzk5MTMt/NDUwOC5qcGVn.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Off the Wall",
    "year": 1979,
    "country": "us",
-   "blurb": "Quincy Jones e MJ adulti: la disco perfezionata in forma di pop.",
+   "blurb": "Quincy Jones and an adult MJ: disco perfected into pop form",
    "id": "michael-jackson-off-the-wall",
    "artworkUrl": "https://i.discogs.com/OAghKg3BfX-v-b0RjU28RbznG3oBnezYVrgXI-IET8E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDA5/Ni0xMzc0NzIxNDI4/LTQ4NjQuanBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Bad Girls",
    "year": 1979,
    "country": "us",
-   "blurb": "Doppio in stato di grazia: Moroder tra disco, rock e proto-elettronica.",
+   "blurb": "A double album in a state of grace: Moroder between disco, rock, and proto-electronica",
    "id": "donna-summer-bad-girls",
    "artworkUrl": "https://i.discogs.com/_gjPPKMyG4e9FRQ6xJ6wm3znHIkWRRH-6APOA_gk8OA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzI5/NDItMTQ5Njk0ODIw/Ny0zOTQ3LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "C'est Chic",
    "year": 1978,
    "country": "us",
-   "blurb": "Le Freak: eleganza da studio come concetto filosofico.",
+   "blurb": "Le Freak: studio elegance as a philosophical concept",
    "startHere": false,
    "id": "chic-c-est-chic",
    "artworkUrl": "https://i.discogs.com/bZSxazfDeSHpShugHP-opqIXq3mkAUXfvsAGhh4m5IU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1MjAw/OS0xNzY0NTM4NTA5/LTIxNjEuanBlZw.jpeg"
@@ -61,7 +62,7 @@
    "title": "I Remember Yesterday",
    "year": 1977,
    "country": "us",
-   "blurb": "I Feel Love: quattro minuti che inventano la dance elettronica.",
+   "blurb": "I Feel Love: four minutes that invent electronic dance music",
    "startHere": false,
    "id": "donna-summer-i-remember-yesterday",
    "artworkUrl": "https://i.discogs.com/4tIHUHT-2s_a76aMaYiPRcxrM1LY-1wOZbRRLFZ17ow/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzM0/NS0xMzEzNzkxODA1/LmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "Once Upon a Time",
    "year": 1977,
    "country": "us",
-   "blurb": "Concept-fiaba su quattro facciate: la disco come opera.",
+   "blurb": "A fairy-tale concept album across four sides: disco as opera",
    "startHere": false,
    "id": "donna-summer-once-upon-a-time",
    "artworkUrl": "https://i.discogs.com/HdWqSPIwg6zCmAskyPT-U3W8q1qeifmHmOB-bWAkeJI/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzUy/MS0xNTg3MzE5MTA3/LTM4OTUuanBlZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "Step II",
    "year": 1978,
    "country": "us",
-   "blurb": "You Make Me Feel (Mighty Real): falsetto gospel e Hi-NRG nascente.",
+   "blurb": "You Make Me Feel (Mighty Real): gospel falsetto and nascent Hi-NRG",
    "startHere": false,
    "id": "sylvester-step-ii",
    "artworkUrl": "https://i.discogs.com/ZXkf_9jaImsRlHoumathZ7wNtMWBU5BtL-VDkOt5-xE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzgy/OS0xNzQzNTMyNDg5/LTcxOTQuanBlZw.jpeg"
@@ -91,7 +92,7 @@
    "title": "We Are Family",
    "year": 1979,
    "country": "us",
-   "blurb": "Chic al servizio delle sorelle: inno di famiglia e di comunità.",
+   "blurb": "Chic at the service of the sisters: an anthem of family and community",
    "startHere": false,
    "id": "sister-sledge-we-are-family",
    "artworkUrl": "https://i.discogs.com/e8WJVSbtMGd9WMPlmmjbf8byWhcaM7_rhhjGTIs-bMY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzYz/Ni0xNDQ5NDM4NTE2/LTQ4NjEuanBlZw.jpeg"
@@ -101,7 +102,7 @@
    "title": "Supernature",
    "year": 1977,
    "country": "fr",
-   "blurb": "L'eurodisco cosmica: batteria in primo piano e synth minacciosi.",
+   "blurb": "Cosmic eurodisco: drums up front and menacing synths",
    "startHere": false,
    "id": "cerrone-supernature",
    "artworkUrl": "https://i.discogs.com/AQVF2t8i3sfeXDI2VhlxqUkD-X3W-iEnML66fowNuaM/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2OTkz/LTE0MDc4NjExMjAt/ODEyMS5qcGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "Chic",
    "year": 1977,
    "country": "us",
-   "blurb": "Dance Dance Dance: l'esordio già perfettamente a fuoco.",
+   "blurb": "Dance Dance Dance: a debut already perfectly in focus",
    "startHere": false,
    "id": "chic-chic",
    "artworkUrl": "https://i.discogs.com/5p9Y4erFb7AoVBxyiEZrBWGgdyjPDP_KSjCgiwsnQ-k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjQ1/Mi0xNjY2NTc4OTM5/LTY0NTQuanBlZw.jpeg"
@@ -121,7 +122,7 @@
    "title": "Never Can Say Goodbye",
    "year": 1975,
    "country": "us",
-   "blurb": "Il primo lato A mixato senza pause: nasce il DJ set su vinile.",
+   "blurb": "The first side mixed without breaks: the vinyl DJ set is born",
    "startHere": false,
    "id": "gloria-gaynor-never-can-say-goodbye",
    "artworkUrl": "https://i.discogs.com/rzkQUnOESu8H3B-k3aP-8QrnVb8XOuI7FHyl94uW0LQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjQ4/OC0xNDgxOTkwOTg0/LTE0MDguanBlZw.jpeg"
@@ -131,7 +132,7 @@
    "title": "KC and the Sunshine Band",
    "year": 1975,
    "country": "us",
-   "blurb": "Il funk di Miami diventa formula da classifica mondiale.",
+   "blurb": "Miami funk becomes a worldwide chart formula",
    "startHere": false,
    "id": "kc-and-the-sunshine-band-kc-and-the-sunshine-band",
    "artworkUrl": "https://i.discogs.com/ajDsL1Ovvt4TuWHlgz0Fq96qv2J-x6U2V-lbgCw7wPk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDI1/MjItMTQ2MjkwMzg0/NC0yNDM1LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Disco Inferno",
    "year": 1976,
    "country": "us",
-   "blurb": "La title track: Filadelfia brucia sulla pista da ballo.",
+   "blurb": "The title track: Philadelphia burns on the dance floor",
    "startHere": false,
    "id": "the-trammps-disco-inferno",
    "artworkUrl": "https://i.discogs.com/AVwoigDWY8hRcKhRKzQWVvp6XWiJx83Evdm2EwPJdTQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjEx/LTEzNjQ3NTI5NzIt/MTMyMS5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Village People",
    "year": 1977,
    "country": "us",
-   "blurb": "Il camp come progetto industriale: piaccia o no, è storia del genere.",
+   "blurb": "Camp as an industrial project: love it or not, this is genre history",
    "startHere": false,
    "id": "village-people-village-people",
    "artworkUrl": "https://i.discogs.com/bvgZ5jZ-Z0FQfUyK9_TKtJhcdgTeo-0OE57y12I_57A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTQ0/OTctMTY0NDA5OTQw/Ni0xNDQ3LmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Young Hearts Run Free",
    "year": 1976,
    "country": "us",
-   "blurb": "Dalla Fame alla pista: la title track è un inno di liberazione.",
+   "blurb": "From Fame to the dance floor: the title track is a liberation anthem",
    "startHere": false,
    "id": "candi-staton-young-hearts-run-free",
    "artworkUrl": "https://i.discogs.com/-V72-zYNFqoU8wyqWXPCF2fiEKI2PoRu0q2nr7HAV1Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTA4/NC0xMzA5MDE1OTIy/LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Smooth Talk",
    "year": 1977,
    "country": "us",
-   "blurb": "Shame: la voce adolescente che unisce disco e futuro boogie.",
+   "blurb": "Shame: the teenage voice bridging disco and future boogie",
    "startHere": false,
    "id": "evelyn-champagne-king-smooth-talk",
    "artworkUrl": "https://i.discogs.com/ArSpNVbnfhEhm3z-pQdI4h-WFzDkK2GXmiW4prrYyxA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjI1/MS0xMjMzNTQ2MDQ0/LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Nightflight to Venus",
    "year": 1978,
    "country": "de",
-   "blurb": "L'eurodisco di Farian: kitsch planetario e ritornelli indistruttibili.",
+   "blurb": "Farian's eurodisco: planetary kitsch and indestructible choruses",
    "startHere": false,
    "id": "boney-m-nightflight-to-venus",
    "artworkUrl": "https://i.discogs.com/bkQvtOC6fkPTRSss6IASzFEAtGwbL8-eY6mvajZt1-o/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjY5/LTE3NjcxOTU5NjAt/OTUyNC5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "McFadden & Whitehead",
    "year": 1979,
    "country": "us",
-   "blurb": "Ain't No Stoppin' Us Now: il testamento danzante di Filadelfia.",
+   "blurb": "Ain't No Stoppin' Us Now: Philadelphia's dancing testament",
    "startHere": false,
    "id": "mcfadden-whitehead-mcfadden-whitehead",
    "artworkUrl": "https://i.discogs.com/edxfGVuCeU-CD3EjVd5ovCnXEju6IhmfQ0yNNUNPTkU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzEw/NDItMTc1MjE2MzE3/Mi04NzI5LmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "What's Your Pleasure?",
    "year": 2020,
    "country": "gb",
-   "blurb": "Il revival disco più elegante del nuovo secolo: scrittura vera, non nostalgia.",
+   "blurb": "The most elegant disco revival of the new century: real songwriting, not nostalgia",
    "startHere": false,
    "id": "jessie-ware-what-s-your-pleasure",
    "artworkUrl": "https://i.discogs.com/HfGM1_TAl1PJa0W3OY1o57nvMHWoTJoxXixAb2sRZuk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTE1/OTcwLTE1OTMzNzE5/NTYtNDc2Mi5qcGVn.jpeg"

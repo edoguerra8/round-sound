@@ -7,14 +7,15 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "British Folk & Folk Rock UK: 20 album essenziali.",
+ "intro": "In the 1960s a wave of British musicians dug into centuries-old ballads and dance tunes, then plugged some of them into electric bands while others kept the acoustic tradition austere and unaccompanied. It produced two parallel canons: the folk-rock of Fairport Convention and Steeleye Span, and the solo guitar and voice tradition of Bert Jansch, Anne Briggs, and Martin Carthy. Both reshaped how old songs could sound modern.",
+ "history": "The British folk revival began in clubs and coffeehouses of the late 1950s and early 1960s, where singers like Anne Briggs, Martin Carthy, and the Watersons revived traditional ballads while guitarists Davy Graham and Bert Jansch built a new acoustic vocabulary, mixing modal tunings, jazz, and Eastern scales into what became known as the DADGAD and folk-baroque style. By the late 1960s, Fairport Convention fused these traditional songs with electric rock instrumentation, especially after Sandy Denny joined and Liege & Lief set the folk-rock template; Steeleye Span and the Albion Band carried the approach further into full electric folk.\n\nRichard and Linda Thompson extended the songwriting side of the movement into devastating personal material, while Nick Drake associate John Martyn pushed folk toward jazz and effects-laden improvisation. Progressive and psychedelic outliers like Comus and Trees, and politically driven singers like Dick Gaughan, showed the tradition's range. The whole movement fed directly into the singer-songwriter era and later into freak folk revivalists who rediscovered Vashti Bunyan and Nic Jones decades on.",
  "albums": [
   {
    "artist": "John Martyn",
    "title": "Solid Air",
    "year": 1973,
    "country": "gb",
-   "blurb": "Folk, jazz ed Echoplex: voce come nebbia, dedicato a Nick Drake",
+   "blurb": "Folk, jazz, and Echoplex: voice as fog, dedicated to Nick Drake",
    "startHere": true,
    "id": "john-martyn-solid-air",
    "artworkUrl": "https://i.discogs.com/z1I1AArlfEnsMxt_sDBqwjDo5mlt7f_wrVWkGcrI7e4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTQ3/NzgtMTQwMzQ1Nzkw/NS02NjE1LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "I Want to See the Bright Lights Tonight",
    "year": 1974,
    "country": "gb",
-   "blurb": "Il folk rock inglese più cupo e perfetto: scrittura senza pietà",
+   "blurb": "The darkest, most perfect English folk rock: merciless songwriting",
    "id": "richard-linda-thompson-i-want-to-see-the-bright-lights-tonight",
    "artworkUrl": "https://i.discogs.com/pdW1pdpd37iywQGMHWH5n6P4D2__aZRrWT8lJuRhmuU/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDE2/NTYtMTU5OTE2OTA3/Ni05MTQyLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Bert Jansch",
    "year": 1965,
    "country": "gb",
-   "blurb": "Il debutto che rivoluziona la chitarra acustica britannica",
+   "blurb": "The debut that revolutionizes British acoustic guitar",
    "startHere": false,
    "id": "bert-jansch-bert-jansch",
    "artworkUrl": "https://i.discogs.com/BtoA8TuqKynB-0IJdlipoAlufieI4wfkSazGTTmjDJo/rs:fit/g:sm/q:90/h:393/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjYw/OTMtMTI3MTMyOTAz/NS5qcGVn.jpeg"
@@ -43,7 +44,7 @@
    "title": "Anne Briggs",
    "year": 1971,
    "country": "gb",
-   "blurb": "La voce sorgente del revival inglese: tradizione a cappella e chitarra",
+   "blurb": "The wellspring voice of the English revival: a cappella tradition and guitar",
    "startHere": false,
    "id": "anne-briggs-anne-briggs",
    "artworkUrl": "https://i.discogs.com/a9lv8yvIdM07IlCiiBJphvzqDxFbsnmmHW6tNor2vDg/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTQz/NzItMTQ1ODc1NTA4/OS05MDgyLmpwZWc.jpeg"
@@ -53,7 +54,7 @@
    "title": "Penguin Eggs",
    "year": 1980,
    "country": "gb",
-   "blurb": "Chitarra e canto tradizionale al massimo grado di rifinitura",
+   "blurb": "Guitar and traditional singing polished to the highest degree",
    "startHere": false,
    "id": "nic-jones-penguin-eggs",
    "artworkUrl": "https://i.discogs.com/VhzhaSqBhmXjBrcv1gz4uNxjNqxPZMHeyqQhlHo-60U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDQ5/NDktMTMwMzIwOTU5/Ni5qcGVn.jpeg"
@@ -63,7 +64,7 @@
    "title": "Stormcock",
    "year": 1971,
    "country": "gb",
-   "blurb": "Quattro lunghe suite acustiche: il folk come forma epica",
+   "blurb": "Four long acoustic suites: folk as epic form",
    "startHere": false,
    "id": "roy-harper-stormcock",
    "artworkUrl": "https://i.discogs.com/3m90nT_zC35JJFOuqUYH3JylPJOjSJSu343GW5HHXmg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMjg1/My0xNTg2NDMzMzA0/LTM3NDIuanBlZw.jpeg"
@@ -73,7 +74,7 @@
    "title": "Folk Roots New Routes",
    "year": 1964,
    "country": "gb",
-   "blurb": "Tradizione e raga-blues: l'incontro che apre tutte le strade",
+   "blurb": "Tradition and raga-blues: the meeting that opens every path",
    "startHere": false,
    "id": "shirley-collins-davy-graham-folk-roots-new-routes",
    "artworkUrl": "https://i.discogs.com/inlZEBsZLubHUggh_NWEbgU8r_-fpXELHZKheRSmwys/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTcw/MDgtMTU3NTk4Mjg4/OC01MTQzLmpwZWc.jpeg"
@@ -83,7 +84,7 @@
    "title": "Just Another Diamond Day",
    "year": 1970,
    "country": "gb",
-   "blurb": "Pastorale sussurrata ignorata all'epoca, poi madrina del freak folk",
+   "blurb": "Whispered pastoral ignored at the time, later godmother of freak folk",
    "startHere": false,
    "id": "vashti-bunyan-just-another-diamond-day",
    "artworkUrl": "https://i.discogs.com/zx3zysMJsEsWncpqgczDHfGhAeRBKaaIIK9meIif-0Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDM5/NC0xNTA0OTczOTE2/LTM2NDIuanBlZw.jpeg"
@@ -93,7 +94,7 @@
    "title": "What We Did on Our Holidays",
    "year": 1969,
    "country": "gb",
-   "blurb": "Il primo Fairport con Denny: tra Dylan e tradizione",
+   "blurb": "The first Fairport with Denny: between Dylan and tradition",
    "startHere": false,
    "id": "fairport-convention-what-we-did-on-our-holidays",
    "artworkUrl": "https://i.discogs.com/kZbKLhZeiOuv6poDO0mgidWdQML_UJGwFk9noEUvYvw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzQ0/NDQtMTcxNTI1Mjgz/Ni0zNzU5LmpwZWc.jpeg"
@@ -103,7 +104,7 @@
    "title": "Bless the Weather",
    "year": 1971,
    "country": "gb",
-   "blurb": "Il primo Martyn maturo, tra folk e improvvisazione",
+   "blurb": "The first mature Martyn, between folk and improvisation",
    "startHere": false,
    "id": "john-martyn-bless-the-weather",
    "artworkUrl": "https://i.discogs.com/bHypIH7A0lrH9NifAYY2dKqcjm1CqxVklbvKR_qBF9k/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDQ3/MTItMTQ0MDM1OTkw/NS04MjM1LmpwZWc.jpeg"
@@ -113,7 +114,7 @@
    "title": "Shoot Out the Lights",
    "year": 1982,
    "country": "gb",
-   "blurb": "Il divorzio in presa diretta: chiusura bruciante del sodalizio",
+   "blurb": "The divorce caught live: a scorching close to the partnership",
    "startHere": false,
    "id": "richard-linda-thompson-shoot-out-the-lights",
    "artworkUrl": "https://i.discogs.com/CsFR4DQ8oDIPYJo5DGfqCGeLlmuZtC4C4vT9jNutaY8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzEw/NTUtMTM5MzI3NzE2/Ni02NTY5LmpwZWc.jpeg"
@@ -123,7 +124,7 @@
    "title": "Sandy",
    "year": 1972,
    "country": "gb",
-   "blurb": "La più grande voce del folk inglese in proprio",
+   "blurb": "English folk's greatest voice, on her own",
    "startHere": false,
    "id": "sandy-denny-sandy",
    "artworkUrl": "https://i.discogs.com/hLuWZOQgekB_RMglokKpCSjfFZwBiR2Clc4rF5O2iS8/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTUw/NzQtMTI2MjY5MzM2/NC5qcGVn.jpeg"
@@ -133,7 +134,7 @@
    "title": "Please to See the King",
    "year": 1971,
    "country": "gb",
-   "blurb": "Ballate elettriche senza batteria: rigore e stranezza",
+   "blurb": "Electric ballads without a drummer: rigor and strangeness",
    "startHere": false,
    "id": "steeleye-span-please-to-see-the-king",
    "artworkUrl": "https://i.discogs.com/drkjnLamG_cyCMmipPnF1Q6noBUazQfKJ7uDalBBYh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTI5/MjktMTM4MDczMzMw/MS0xNDE1LmpwZWc.jpeg"
@@ -143,7 +144,7 @@
    "title": "No Roses",
    "year": 1971,
    "country": "gb",
-   "blurb": "La tradizione con la band elettrica: austera e maestosa",
+   "blurb": "Tradition with an electric band: austere and majestic",
    "startHere": false,
    "id": "shirley-collins-the-albion-country-band-no-roses",
    "artworkUrl": "https://i.discogs.com/zLP4yVuRjd7d9Ft6iKgtbvpRKJkGjyNaFF14YLCIWNI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDA0/NzktMTU4MDAxNDA2/My04NTc0LmpwZWc.jpeg"
@@ -153,7 +154,7 @@
    "title": "Folk Blues and Beyond",
    "year": 1965,
    "country": "gb",
-   "blurb": "Il chitarrista che inventa la world music acustica e il DADGAD",
+   "blurb": "The guitarist who invents acoustic world music and DADGAD tuning",
    "startHere": false,
    "id": "davy-graham-folk-blues-and-beyond",
    "artworkUrl": "https://i.discogs.com/vbdtXcotaz6Q4mj2xNoxVslExIu5NRaUGsjBbUiYdXA/rs:fit/g:sm/q:90/h:493/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTg3/NzItMTI2MjAxMzk0/Ni5qcGVn.jpeg"
@@ -163,7 +164,7 @@
    "title": "Martin Carthy",
    "year": 1965,
    "country": "gb",
-   "blurb": "Il custode della ballata inglese: da qui copiano Dylan e Simon",
+   "blurb": "The custodian of the English ballad: Dylan and Simon borrowed from here",
    "startHere": false,
    "id": "martin-carthy-martin-carthy",
    "artworkUrl": "https://i.discogs.com/Ht9NeM8-mApMz0mvs7uAawWEKpuqZRH2hIwCoJKV1a8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjQ5/ODYtMTI2NTM4NjEx/MS5qcGVn.jpeg"
@@ -173,7 +174,7 @@
    "title": "Frost and Fire",
    "year": 1965,
    "country": "gb",
-   "blurb": "Canti rituali a cappella dello Yorkshire: il folk come rito stagionale",
+   "blurb": "A cappella ritual songs from Yorkshire: folk as seasonal rite",
    "startHere": false,
    "id": "the-watersons-frost-and-fire",
    "artworkUrl": "https://i.discogs.com/PWtiJ-z-GiSY6nUk0lxWCDboQX0kyH2GEty_q2dHNH4/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDE0/MjMtMTY3NzEwNjI5/MS01MzI5LmpwZWc.jpeg"
@@ -183,7 +184,7 @@
    "title": "On the Shore",
    "year": 1970,
    "country": "gb",
-   "blurb": "Folk rock acido di culto sulla scia di Fairport",
+   "blurb": "Cult acid folk rock in Fairport's wake",
    "startHere": false,
    "id": "trees-on-the-shore",
    "artworkUrl": "https://i.discogs.com/IAQkvW5mgih6nnXU_LkG5LXlkzJmbsQYamu3n-Q4za0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzIy/OTctMTYxNjc5MzEy/OC05NzM0LmpwZWc.jpeg"
@@ -193,7 +194,7 @@
    "title": "First Utterance",
    "year": 1971,
    "country": "gb",
-   "blurb": "Folk progressivo ferale e inquietante: culto RYM meritatissimo",
+   "blurb": "Feral, unsettling progressive folk: a well-earned RYM cult favorite",
    "startHere": false,
    "id": "comus-first-utterance",
    "artworkUrl": "https://i.discogs.com/tIPAr2Gp0FWihrgUVtkq4M-4MuZ2InMgeMLNqRsTdJk/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTUz/Ny0xNTgzNTk2Njgz/LTIzMDYuanBlZw.jpeg"
@@ -203,7 +204,7 @@
    "title": "Handful of Earth",
    "year": 1981,
    "country": "gb",
-   "blurb": "Il folk scozzese politico: intensità vocale e chitarra magistrale",
+   "blurb": "Political Scottish folk: vocal intensity and masterful guitar",
    "startHere": false,
    "id": "dick-gaughan-handful-of-earth",
    "artworkUrl": "https://i.discogs.com/V9Mfzse46fYC0GglMUuBZhWU4RrEAcfwQvgtscYJ1_M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTI1/ODktMTY3MTIwNzA2/NS0zMDQ1LmpwZWc.jpeg"

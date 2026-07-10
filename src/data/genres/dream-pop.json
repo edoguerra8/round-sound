@@ -7,14 +7,15 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Dream Pop: 20 album essenziali.",
+ "intro": "Dream pop drenches guitar pop in reverb and haze, favoring atmosphere and texture over lyrical clarity. Cocteau Twins turned Elizabeth Fraser's voice into pure glossolalic sound, setting a template that A.R. Kane and Galaxie 500 pushed toward slower, more intimate registers. Decades later Beach House rebuilt the genre for a new generation, proving its washed-out melancholy never really went out of style.",
+ "history": "Dream pop coalesced in the early-to-mid 1980s, anchored by 4AD's roster: Cocteau Twins turned Elizabeth Fraser's voice into an instrument of pure texture, singing largely invented language over Robin Guthrie's chorus-and-reverb guitar, while the label's This Mortal Coil project gathered collaborators for hazy, atmospheric reinterpretations of existing songs. A.R. Kane, often credited alongside Cocteau Twins as genre originators, fused dub and noise into the same dreamlike space, a lineage that soon crossed to America through Galaxie 500's slowed-down, intimate guitar pop and Mazzy Star's desert-blues languor built around Hope Sandoval's voice.\n\nJulee Cruise and Angelo Badalamenti's work for David Lynch's Twin Peaks brought dream pop's uncanny, subconscious atmosphere to television, while the Sundays carried its ethereal jangle into more directly melodic territory. The genre largely receded commercially through the 1990s and 2000s before Beach House's Teen Dream and Bloom reestablished it for indie audiences in the 2010s, building cathedral-scale synth-and-guitar arrangements around Victoria Legrand's voice. Wild Nothing, Alvvays, and Cigarettes After Sex each carried a distinct strand of the sound into blog-era and streaming-era popularity, proving dream pop's washed-out melancholy could still travel widely decades after its 4AD origins.",
  "albums": [
   {
    "artist": "Cocteau Twins",
    "title": "Treasure",
    "year": 1984,
    "country": "gb",
-   "blurb": "La voce di Fraser come glossolalia: il modello di tutto il dream pop",
+   "blurb": "Fraser's voice as glossolalia: the template for all of dream pop",
    "startHere": true,
    "id": "cocteau-twins-treasure",
    "artworkUrl": "https://i.discogs.com/0Y8pAVx9xitnO_0NHxj9sGWOYaSdi80fjIYNhJoI36E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTkz/LTE0Mzg4ODExNDEt/OTYxNy5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Heaven or Las Vegas",
    "year": 1990,
    "country": "gb",
-   "blurb": "Il loro disco più caldo e melodico: perfezione eterea con radici pop",
+   "blurb": "Their warmest, most melodic record: ethereal perfection with pop roots",
    "id": "cocteau-twins-heaven-or-las-vegas",
    "artworkUrl": "https://i.discogs.com/4aoOARpeUF-cbEjniCDG7t2BafKYFCNcEaVW5d05OO8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NzY0/NjUtMTQwNTk0NzIz/Mi0zMTY4LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "On Fire",
    "year": 1989,
    "country": "us",
-   "blurb": "Tre accordi al rallentatore: intimità e riverbero come poetica",
+   "blurb": "Three chords in slow motion: intimacy and reverb as poetics",
    "id": "galaxie-500-on-fire",
    "artworkUrl": "https://i.discogs.com/u0ISk7XHrlUNCMc7ynEwJEEeMbU1kVw0nGpfwjuxd2c/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTQ0/ODctMTU4MjU4NTU5/OC03MTk1LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "So Tonight That I Might See",
    "year": 1993,
    "country": "us",
-   "blurb": "Fade Into You e deserto notturno: languore folk-psichedelico",
+   "blurb": "Fade Into You and nocturnal desert: folk-psychedelic languor",
    "id": "mazzy-star-so-tonight-that-i-might-see",
    "artworkUrl": "https://i.discogs.com/FwLtXiLnBvb_RA2LWYPkY19VsYcth_3xALppQJmMxCk/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzE5/ODAtMTQwNTg5MTA5/OS0zNDg3LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Teen Dream",
    "year": 2010,
    "country": "us",
-   "blurb": "Il duo di Baltimora rifonda il genere per il nuovo secolo",
+   "blurb": "The Baltimore duo refounds the genre for the new century",
    "id": "beach-house-teen-dream",
    "artworkUrl": "https://i.discogs.com/TD0NVHEXlCqrasK0DF7ci5B2pmYAe58QKEAt5TuVpBk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTE4/NDMtMTQzMDM5NjE3/NS00MzU5LnBuZw.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "It'll End in Tears",
    "year": 1984,
    "country": "gb",
-   "blurb": "Il collettivo 4AD e la Song to the Siren definitiva",
+   "blurb": "The 4AD collective and the definitive Song to the Siren",
    "startHere": false,
    "id": "this-mortal-coil-it-ll-end-in-tears",
    "artworkUrl": "https://i.discogs.com/pCllJSL_WyMyfDtOHAlZy-UCvZTzpCH3C5Sb19DYtJQ/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDEw/Ny0xNDQzNjU0NDAy/LTg1NTYuanBlZw.jpeg"
@@ -70,7 +71,7 @@
    "title": "Bloom",
    "year": 2012,
    "country": "us",
-   "blurb": "La formula portata alla massima ampiezza: cattedrali di organo e voce",
+   "blurb": "The formula pushed to its widest scale: organ and voice cathedrals",
    "startHere": false,
    "id": "beach-house-bloom",
    "artworkUrl": "https://i.discogs.com/ZwG8Jnwi9KctxtFWcOxP5hNmvSf3n-TD2OWlNPfVmCQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTkw/MzktMTQ5MzM0OTg0/Mi03NDg3LmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Floating into the Night",
    "year": 1989,
    "country": "us",
-   "blurb": "Badalamenti e Lynch: il dream pop come colonna sonora dell'inconscio",
+   "blurb": "Badalamenti and Lynch: dream pop as the soundtrack to the unconscious",
    "startHere": false,
    "id": "julee-cruise-floating-into-the-night",
    "artworkUrl": "https://i.discogs.com/gJTCqDhYeNRckiEV1u9KHbJlxO1wOgX4zfLc6NnORXg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODc1/Ny0xNDk4NzUxOTQz/LTgzODEuanBlZw.jpeg"
@@ -90,7 +91,7 @@
    "title": "69",
    "year": 1988,
    "country": "gb",
-   "blurb": "Gli inventori dimenticati del termine: dub, noise e sogno",
+   "blurb": "The forgotten inventors of the term: dub, noise, and dream",
    "startHere": false,
    "id": "a-r-kane-69",
    "artworkUrl": "https://i.discogs.com/8Hv07OREup-Cchh-Y83Sze5mFxaBZWzTDjq402EIoEw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NzQ5/LTEzNjU5NDMzNTEt/MTI4Ni5qcGVn.jpeg"
@@ -100,7 +101,7 @@
    "title": "Blue Bell Knoll",
    "year": 1988,
    "country": "gb",
-   "blurb": "Arpeggi come carillon: la transizione verso la luce",
+   "blurb": "Arpeggios like a music box: the transition toward light",
    "startHere": false,
    "id": "cocteau-twins-blue-bell-knoll",
    "artworkUrl": "https://i.discogs.com/KIho7jUjdcDw6OjDuDUft32lEUMqXBxOUPPk4WOw7xg/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODI3/Ni0xNzc3MDcwMjgy/LTk5MzcuanBlZw.jpeg"
@@ -110,7 +111,7 @@
    "title": "Victorialand",
    "year": 1986,
    "country": "gb",
-   "blurb": "Quasi senza batteria: il loro disco più rarefatto",
+   "blurb": "Nearly without drums: their most rarefied record",
    "startHere": false,
    "id": "cocteau-twins-victorialand",
    "artworkUrl": "https://i.discogs.com/OsqwoqbAfbTWIiSJA5t7DZyTPZQjBZcsR9s_oMfKh38/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMDA5/LTE0MDAwOTgzOTct/OTg5My5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Reading, Writing and Arithmetic",
    "year": 1990,
    "country": "gb",
-   "blurb": "Jangle etereo tra Smiths e Cocteau: debutto di grazia assoluta",
+   "blurb": "Ethereal jangle between the Smiths and Cocteau: a debut of absolute grace",
    "startHere": false,
    "id": "the-sundays-reading-writing-and-arithmetic",
    "artworkUrl": "https://i.discogs.com/lTrOhMw-cn3nloRJADRx1XeP7E6lWlJODeq2hjfImsU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NzEz/OC0xNTU3Njc4NjUw/LTQ2NjEuanBlZw.jpeg"
@@ -130,7 +131,7 @@
    "title": "She Hangs Brightly",
    "year": 1990,
    "country": "us",
-   "blurb": "Blues allucinato e voce di Hope Sandoval: il primo incantesimo",
+   "blurb": "Hallucinated blues and Hope Sandoval's voice: the first spell",
    "startHere": false,
    "id": "mazzy-star-she-hangs-brightly",
    "artworkUrl": "https://i.discogs.com/EOKVnjYwSwYhSmjP1d34HyaHU7ffW9n5cHxU6oYG8VU/rs:fit/g:sm/q:90/h:261/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NDQy/Ni0xMTI5NjU1NzM4/LmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Today",
    "year": 1988,
    "country": "us",
-   "blurb": "Il debutto naif: la lentezza come rivelazione",
+   "blurb": "The naive debut: slowness as revelation",
    "startHere": false,
    "id": "galaxie-500-today",
    "artworkUrl": "https://i.discogs.com/TyS19pukcSNPLz8tM25XQpqE_iCOfhq9MiF-rQ7O7pc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTI4/NTAtMTcxMzA3MTk1/MC03MDYxLmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Depression Cherry",
    "year": 2015,
    "country": "us",
-   "blurb": "Ritorno all'essenziale dopo il picco: drum machine e vertigine",
+   "blurb": "A return to essentials after the peak: drum machine and vertigo",
    "startHere": false,
    "id": "beach-house-depression-cherry",
    "artworkUrl": "https://i.discogs.com/dme_u6eexgyWfo9LrBH6y1MHk8RRsDCBYuJrY5puT5Y/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTY5/MjgtMTYzMTA2MzIy/OC04NDgzLmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "7",
    "year": 2018,
    "country": "us",
-   "blurb": "La svolta più scura e sperimentale del duo",
+   "blurb": "The duo's darkest, most experimental turn",
    "startHere": false,
    "id": "beach-house-7",
    "artworkUrl": "https://i.discogs.com/Qeeu6lQ5pBaKL7qUclyYATS2zDYVSb1-spbXoM3u83g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTc1/MDkxLTE1MjU4NzI1/MTktNzA4Ny5qcGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "Nocturne",
    "year": 2012,
    "country": "us",
-   "blurb": "Revival anni ottanta con mestiere: il dream pop dei blog",
+   "blurb": "Skillful 80s revival: dream pop for the blog era",
    "startHere": false,
    "id": "wild-nothing-nocturne",
    "artworkUrl": "https://i.discogs.com/cP5TrIEdRTrdA_VlhRncXW0pr0yoVX_ODsfXE0M5ito/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjU5/NDQtMTQyNDYyNjQ4/Ny01NDU0LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Cigarettes After Sex",
    "year": 2017,
    "country": "us",
-   "blurb": "Ballate al neon tutte uguali e tutte efficaci: fenomeno globale",
+   "blurb": "Neon ballads all alike and all effective: a global phenomenon",
    "startHere": false,
    "id": "cigarettes-after-sex-cigarettes-after-sex",
    "artworkUrl": "https://i.discogs.com/UZtXI53f5MNhy8Hy9rzYCd3N7Tu1MOrARwSiHLUqA2o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzU2/NTA4LTE0OTU5MDc1/NzItNzk2MS5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Antisocialites",
    "year": 2017,
    "country": "ca",
-   "blurb": "Jangle e sogno con songwriting affilato: il meglio del revival",
+   "blurb": "Jangle and dream with sharp songwriting: the best of the revival",
    "startHere": false,
    "id": "alvvays-antisocialites",
    "artworkUrl": "https://i.discogs.com/BXxz0rzDgsxofigaFFekVxMzHUkVg6nbHyvbK5mEQbM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODE0/NjI4LTE1MDQ5MTU3/NjYtOTkzNS5qcGVn.jpeg"
@@ -200,7 +201,7 @@
    "title": "Once Twice Melody",
    "year": 2022,
    "country": "us",
-   "blurb": "Doppio sontuoso: la maturità del progetto in cinemascope",
+   "blurb": "A sumptuous double album: the project's maturity in cinemascope",
    "startHere": false,
    "id": "beach-house-once-twice-melody",
    "artworkUrl": "https://i.discogs.com/EES6m523oRoOZ8sLbx4FX5dWkyDnz_iS6mPHSLRiOfU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTYx/MjgzLTE3NDI2MTEx/NTEtMzM1My5qcGVn.jpeg"

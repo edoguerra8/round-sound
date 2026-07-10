@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Regional Mexicano & Corridos: 22 album essenziali.",
+ "intro": "Regional Mexicano encompasses the accordion-driven norteño ballads, brass-heavy banda sinaloense and mariachi ranchera that form Mexico's core popular music, with the corrido narrative ballad tradition running through all of them. From Los Tigres del Norte's border chronicles to today's trap-infused corridos tumbados, the genre has continually absorbed new sounds while keeping its storytelling core intact.",
+ "history": "The corrido, a narrative ballad tradition dating to the 19th century, found its modern commercial voice through Los Tigres del Norte, whose 1974 'Contrabando y Traición' effectively founded the narcocorrido subgenre, singing frankly about drug trafficking and border life. Alongside this, banda sinaloense's brass-and-percussion sound, popularized by Banda El Recodo, and Vicente Fernández and Antonio Aguilar's mariachi ranchera represented the genre's more romantic, nationalist wing, while accordion virtuosos like Ramón Ayala kept the norteño conjunto tradition central to the sound.\n\nChalino Sánchez brought a rawer, more dangerous street authenticity to the corrido in the early 1990s Los Angeles Mexican immigrant scene, becoming a martyr-figure after his 1992 murder and inspiring a generation of Sinaloa-style singers. From the late 2010s, artists like Natanael Cano and Ariel Camacho fused traditional corrido instrumentation, requinto guitar and tuba, with trap rhythm and slang, creating corridos tumbados; Peso Pluma's global 2023 breakthrough proved the hybrid could top international charts, while newer acts like Fuerza Regida and Grupo Frontera carry regional Mexicano's core storytelling tradition into viral, TikTok-driven global pop.",
  "albums": [
   {
    "artist": "Los Tigres del Norte",
    "title": "Corridos Prohibidos",
    "year": 1989,
    "country": "mx",
-   "blurb": "I re del narcocorrido norteño: cronache di frontiera, migrazione e contrabbando.",
+   "blurb": "The kings of narcocorrido norteño: chronicles of the border, migration and smuggling",
    "id": "los-tigres-del-norte-corridos-prohibidos",
    "artworkUrl": "https://i.discogs.com/ViSJTlqp3fkbvnTDXml9aU9YPyu4eiDpi4_Vy99Aad4/rs:fit/g:sm/q:90/h:499/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODY1/OTEzLTE1MDU2MDA2/ODgtNzAxNC5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Nieves de Enero",
    "year": 1992,
    "country": "mx",
-   "blurb": "Il martire del corrido sinaloense, voce ruvida che divenne mito dopo l'omicidio.",
+   "blurb": "The martyr of Sinaloan corrido, a raw voice who became a legend after his murder",
    "id": "chalino-sanchez-nieves-de-enero",
    "artworkUrl": "https://i.discogs.com/b0isa9HmyKERKcyjcU-KYcfE5ZvPTcCKN-1g97mK-Bg/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTE4/MTc0LTE2NjMyMTc0/NTgtNDY5My5qcGVn.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "El Rey",
    "year": 1973,
    "country": "mx",
-   "blurb": "'Chente' e la ranchera con mariachi: la voce che incarna l'orgoglio messicano.",
+   "blurb": "'Chente' and ranchera with mariachi: the voice that embodies Mexican pride",
    "startHere": true,
    "id": "vicente-fernandez-el-rey",
    "artworkUrl": "https://i.discogs.com/Yt_h7WVLA0jYCI7chtg_-k5urUYzgISJnX6QjeBionQ/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTQ0/ODEtMTQ3MTM2ODA1/Mi0yODg1LmpwZWc.jpeg"
@@ -42,7 +43,7 @@
    "title": "Contrabando y Traición",
    "year": 1974,
    "country": "mx",
-   "blurb": "La title track 'Camelia la Tejana' fondò il genere del narcocorrido moderno.",
+   "blurb": "The title track 'Camelia la Tejana' founded modern narcocorrido",
    "id": "los-tigres-del-norte-contrabando-y-traicion",
    "artworkUrl": "https://i.discogs.com/x61Z6mOWD_F4jyFRMVafk-UFvc6Tbo3301TyqJeIXxA/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MTE0/MTMtMTQ4NTE2MTE1/NC02MjU1LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "El Karma",
    "year": 2014,
    "country": "mx",
-   "blurb": "Il pioniere dei corridos tumbados con requinto e tuba, morto giovanissimo e mitizzato.",
+   "blurb": "The pioneer of corridos tumbados with requinto and tuba, dead young and already mythologized",
    "id": "ariel-camacho-y-los-plebes-del-rancho-el-karma",
    "artworkUrl": "https://i.discogs.com/AeQDLe6ya95FTYFTXNyzprz37l0VDnqp_nvhZ00XLM0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTM3/MzAtMTQ3ODEwMTg5/NC0zNDg0LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Génesis",
    "year": 2023,
    "country": "mx",
-   "blurb": "Il fenomeno globale dei corridos tumbados: trap e narcocorrido si fondono in classifica.",
+   "blurb": "The global phenomenon of corridos tumbados: trap and narcocorrido merge on the charts",
    "id": "peso-pluma-genesis",
    "artworkUrl": "https://i.discogs.com/srKaL_vn1O_8fBWi3vXu223ZemaIcQBC3Rfbmf8efc8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTQ0/MDgwLTE3NzE3MDg4/NTktMjQyOS5qcGVn.jpeg"
   },
@@ -69,7 +70,7 @@
    "title": "Jefe de Jefes",
    "year": 1997,
    "country": "mx",
-   "blurb": "Doppio album epico, apice del corrido narrativo e sociale della band leggendaria.",
+   "blurb": "An epic double album, the peak of the legendary band's narrative, social corrido",
    "startHere": false,
    "id": "los-tigres-del-norte-jefe-de-jefes",
    "artworkUrl": "https://i.discogs.com/YjGtC9QVFA4RtoBdKgbFP_QXko6RKBeILHnH2IaF3nI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA5/MzY1LTE1Nzg3NzY0/MjAtNjY2Ni5qcGVn.jpeg"
@@ -79,7 +80,7 @@
    "title": "Un Rinconcito en el Cielo",
    "year": 1990,
    "country": "mx",
-   "blurb": "Il 'Rey del Acordeón', maestro assoluto della fisarmonica norteña e del corrido.",
+   "blurb": "The 'King of the Accordion', absolute master of norteño accordion and corrido",
    "startHere": false,
    "id": "ramon-ayala-un-rinconcito-en-el-cielo",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/14/dc/9614dcf9-4585-e3a4-c972-ddff41916372/artwork.jpg/600x600bb.jpg",
@@ -90,7 +91,7 @@
    "title": "Con Banda",
    "year": 1985,
    "country": "mx",
-   "blurb": "'El Charro de México', pioniere della ranchera con banda sinaloense e corrido rurale.",
+   "blurb": "'El Charro de México', a pioneer of ranchera with sinaloense banda and rural corrido",
    "startHere": false,
    "id": "antonio-aguilar-con-banda",
    "artworkUrl": "https://i.discogs.com/9jMa1IVx2ALkWs-h5jktMhA8sNnV8HcPQQD049hA7_Q/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTA2/Nzg2LTE2MzUxMTQy/MjgtNDY3MC5qcGVn.jpeg"
@@ -100,7 +101,7 @@
    "title": "Lo Mejor de Mi Vida",
    "year": 1998,
    "country": "mx",
-   "blurb": "'La Madre de Todas las Bandas': fiati e tamburi che definirono la banda sinaloense.",
+   "blurb": "'The Mother of All Bandas': the brass and drums that defined banda sinaloense",
    "startHere": false,
    "id": "banda-el-recodo-lo-mejor-de-mi-vida",
    "artworkUrl": "https://i.discogs.com/45pTK-SiEnhpT9e8-s3T81hpdvdPvjE30tCv1ZTywkw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODkz/OTE1LTE2MzYzNDY1/NTgtMTc3NC5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "14 Tucanazos Bien Pesados",
    "year": 1995,
    "country": "mx",
-   "blurb": "Narcocorridi e cumbie di frontiera, rivali dei Tigres nella scena norteña.",
+   "blurb": "Narcocorridos and border cumbias, the Tigres' rivals in the norteño scene",
    "startHere": false,
    "id": "los-tucanes-de-tijuana-14-tucanazos-bien-pesados",
    "artworkUrl": "https://i.discogs.com/Qo--U6oYCT4L4H4R7Y4m1wllPNUN3TqxTu_ungAPQic/rs:fit/g:sm/q:90/h:511/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTQ5/MDExLTE2OTE4MTEw/MzgtNDY2MC5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Corridos Tumbados",
    "year": 2019,
    "country": "mx",
-   "blurb": "L'album che battezzò il genere: il ragazzo di Hermosillo unisce corrido e trap.",
+   "blurb": "The album that named the genre: the kid from Hermosillo unites corrido and trap",
    "startHere": false,
    "id": "natanael-cano-corridos-tumbados",
    "artworkUrl": "https://i.discogs.com/lCs42hiaJNO7rCV5b1bQeBxSMaVTqxWoIAkZn0jXEcI/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjMw/ODExLTE3MzQ4MTU5/NDktMzIxMC5qcGVn.jpeg"
@@ -130,7 +131,7 @@
    "title": "Me Volví a Acordar de Ti",
    "year": 1987,
    "country": "mx",
-   "blurb": "Marco Antonio Solís e il grupero romantico che conquistò i cuori del Messico.",
+   "blurb": "Marco Antonio Solís and romantic grupero that won over Mexican hearts",
    "startHere": false,
    "id": "los-bukis-me-volvi-a-acordar-de-ti",
    "artworkUrl": "https://i.discogs.com/t9oqRsxuUJHuo5U_hQg_6adNWc5ImrU5CcIv-fKSlt0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTg5/NTktMTQ3NjMwMzk1/MS0zNjE3LmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Con Los Amables del Norte",
    "year": 1993,
    "country": "mx",
-   "blurb": "Corridi valientes e amore rurale, la leggenda sinaloense in versione norteña.",
+   "blurb": "Brave corridos and rural love, the Sinaloan legend in norteño form",
    "startHere": false,
    "id": "chalino-sanchez-con-los-amables-del-norte",
    "artworkUrl": "https://i.discogs.com/eQJdOF6kgLjUkGRaSUBHynPPfVikF5kuMxXBcI65qrk/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDg1/NzExLTE2NjI5MzAx/OTktMTQxNC5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "Éxodo",
    "year": 2024,
    "country": "mx",
-   "blurb": "Doppio album che espande i corridos tumbados verso reggaeton e collaborazioni globali.",
+   "blurb": "A double album expanding corridos tumbados into reggaeton and global collaborations",
    "startHere": false,
    "id": "peso-pluma-exodo",
    "artworkUrl": "https://i.discogs.com/cZa4CEJE7C5lodRRyzNxkSmbzh7_LtbK4xyuz3iXXeA/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTcw/MTY1LTE3NTI3OTg3/ODUtMTkwMC5qcGVn.jpeg"
@@ -160,7 +161,7 @@
    "title": "Por Mujeres Como Tú",
    "year": 1998,
    "country": "mx",
-   "blurb": "Figlio di Antonio, rinnova la ranchera con mariachi e voce moderna.",
+   "blurb": "Antonio's son renews ranchera with mariachi and a modern voice",
    "startHere": false,
    "id": "pepe-aguilar-por-mujeres-como-tu",
    "artworkUrl": "https://i.discogs.com/ZgLr2ZoHfWQVm1wwyLqgNr3IvzY5BlO5_r_pVJ00azA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQz/NDktMTY5NDk5MzA4/MS02ODQyLmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "El Aferrado",
    "year": 2015,
    "country": "mx",
-   "blurb": "Banda romantica di grande successo, voce popolarissima del regional mexicano.",
+   "blurb": "Highly successful romantic banda, a hugely popular voice of regional Mexicano",
    "startHere": false,
    "id": "julion-alvarez-el-aferrado",
    "artworkUrl": "https://i.discogs.com/xzu7DU8N3QeyYHCxBUdgMZanfJX-UQ8KFzciSST5HdU/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjkx/NjgtMTQzMjA0MTQ2/MC00NzA4LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "$ad Boyz 4 Life",
    "year": 2021,
    "country": "mx",
-   "blurb": "'Sad corridos' malinconici, nuova generazione emotiva dei corridos tumbados.",
+   "blurb": "'Sad corridos', melancholic and emotional, the new generation of corridos tumbados",
    "startHere": false,
    "id": "junior-h-ad-boyz-4-life",
    "artworkUrl": "https://i.discogs.com/LfLeRbjcAu6mzw5nEgcm-a61EAcHcId9gfyWuoeXFZ0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTQ4/OTY0LTE3MTgyNzc5/ODQtNTc3OS5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Del Barrio Hasta Aquí",
    "year": 2020,
    "country": "us",
-   "blurb": "Corridos tumbados di San Bernardino, la scena mexica-americana in ascesa.",
+   "blurb": "Corridos tumbados from San Bernardino, the Mexican-American scene on the rise",
    "startHere": false,
    "id": "fuerza-regida-del-barrio-hasta-aqui",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/13/1e/6d/131e6d26-1798-9d6d-c988-2142a5832faa/050742365615_cover.jpg/600x600bb.jpg",
@@ -201,7 +202,7 @@
    "title": "El Comienzo",
    "year": 2023,
    "country": "us",
-   "blurb": "Cumbia norteña texana virale, il regional mexicano moderno che conquista TikTok.",
+   "blurb": "Viral Texan norteño cumbia, modern regional Mexicano conquering TikTok",
    "startHere": false,
    "id": "grupo-frontera-el-comienzo",
    "artworkUrl": "https://i.discogs.com/Vjx02iLyJH8Tbwsg3P0NG_71Ykrdc0l0_FBkxnHet2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTYz/OTkxLTE3MDIyMjI5/NTUtMjMxOS5qcGVn.jpeg"
@@ -211,7 +212,7 @@
    "title": "Los Alegres de Terán",
    "year": 1995,
    "country": "mx",
-   "blurb": "Pionieri storici del conjunto norteño, fondamenta del corrido con fisarmonica.",
+   "blurb": "Historic pioneers of the norteño conjunto, foundations of the accordion corrido",
    "startHere": false,
    "id": "los-alegres-de-teran-los-alegres-de-teran",
    "artworkUrl": "https://i.discogs.com/XzkEpbdJf8jh-Z3junEpLysON6_KCQK3weIz97x6xaA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTI4/ODkwLTE1ODQyNTI3/MDUtODI3OS5qcGVn.jpeg"
@@ -221,7 +222,7 @@
    "title": "Contigo",
    "year": 2003,
    "country": "us",
-   "blurb": "Norteño-pop del Texas, fusione di romanticismo e conjunto per il pubblico Tex-Mex.",
+   "blurb": "Texan norteño-pop, a fusion of romance and conjunto for the Tex-Mex audience",
    "startHere": false,
    "id": "intocable-contigo",
    "artworkUrl": "https://i.discogs.com/ruap-2ugMtQavZqJZwpntsvoiCoeiOvzP5BkCBmzOik/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTgy/MzYyLTE3NDAwMTc1/NzgtNTI5Ni5qcGVn.jpeg"

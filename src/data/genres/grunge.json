@@ -7,14 +7,14 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Grunge: 20 album essenziali.",
+ "intro": "Grunge fused punk aggression with classic-rock riffs and 1970s hard rock heaviness, emerging from Seattle's Sub Pop label scene in the late 1980s into global dominance by 1991. Nirvana's 'Nevermind' toppled Michael Jackson from the Billboard top spot and pulled the entire underground into the mainstream, while Pearl Jam, Soundgarden, and Alice in Chains each carved distinct variations on the sound's mix of distortion, melody, and disaffected lyricism. Grunge briefly became the dominant sound of American rock before Kurt Cobain's 1994 death effectively closed its defining chapter.",
  "albums": [
   {
    "artist": "Nirvana",
    "title": "Nevermind",
    "year": 1991,
    "country": "us",
-   "blurb": "Il disco che sposta l'underground al centro del mondo: melodie e rabbia",
+   "blurb": "The record that moved the underground to the center of the world: melody and rage",
    "startHere": true,
    "id": "nirvana-nevermind",
    "artworkUrl": "https://i.discogs.com/uCeQtLv9OSNjC5_AjarCojZNepI9vqcnYeqsImnzXyg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTcw/NTEtMTU1NjQ0NDE4/MC03NTA1LmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "In Utero",
    "year": 1993,
    "country": "us",
-   "blurb": "La reazione al successo: Albini, ferite aperte e canzoni enormi",
+   "blurb": "The reaction to success: Albini, open wounds, and enormous songs",
    "id": "nirvana-in-utero",
    "artworkUrl": "https://i.discogs.com/Yfw2q-x33fMF0FcNJMqGGk038yweqbt8c0733k11Vq0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDUx/MzItMTc2NzIwMTkx/Mi01Mjc2LmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Ten",
    "year": 1991,
    "country": "us",
-   "blurb": "Classic rock reincarnato a Seattle: epica e gola di Vedder",
+   "blurb": "Classic rock reincarnated in Seattle: Vedder's epic voice",
    "id": "pearl-jam-ten",
    "artworkUrl": "https://i.discogs.com/QC8HQ8n--58VZuE6Ikz0MRb0E1HtOFfLyG0KTSQkH3Y/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTE2/NDUxLTE1MTE1Mzk0/MTYtMzkyMi5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Superunknown",
    "year": 1994,
    "country": "us",
-   "blurb": "Il grunge più sofisticato: accordature zeppeliniane e psichedelia nera",
+   "blurb": "Grunge at its most sophisticated: Zeppelin-esque tunings and dark psychedelia",
    "id": "soundgarden-superunknown",
    "artworkUrl": "https://i.discogs.com/nhbsZKpTsED0H77yEqtyoTnGnELCPoVXMJxrWh5Mabw/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTc4/NDAtMTQwMTkwNjMy/OS0yMTUyLmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Dirt",
    "year": 1992,
    "country": "us",
-   "blurb": "Armonie tossiche e discesa nella dipendenza: il lato più cupo di Seattle",
+   "blurb": "Toxic harmonies and the descent into addiction: Seattle's darkest side",
    "id": "alice-in-chains-dirt",
    "artworkUrl": "https://i.discogs.com/St9gxGy8wSbg5-iMbU9sQ_CalG-CJeZbQc4ZmBeGJxw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTU2/NTQtMTY0NjA0Njgz/OC01NzQ1LmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "MTV Unplugged in New York",
    "year": 1994,
    "country": "us",
-   "blurb": "Testamento acustico: Cobain rilegge sé stesso e i maestri",
+   "blurb": "An acoustic testament: Cobain reinterprets himself and his heroes",
    "startHere": false,
    "id": "nirvana-mtv-unplugged-in-new-york",
    "artworkUrl": "https://i.discogs.com/GCNPRSAsHiTRxtsZj1uTFk48NDTNSh3DRt7YrpHUmMc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDAw/MjkwLTE1NTE1ODQ1/MzEtODczNi5qcGVn.jpeg"
@@ -70,7 +70,7 @@
    "title": "Superfuzz Bigmuff",
    "year": 1988,
    "country": "us",
-   "blurb": "Il fuzz che battezza Sub Pop: l'atto di nascita del suono di Seattle",
+   "blurb": "The fuzz that christens Sub Pop: the birth certificate of the Seattle sound",
    "startHere": false,
    "id": "mudhoney-superfuzz-bigmuff",
    "artworkUrl": "https://i.discogs.com/qpMEk0-l9_9ZUoeu1ixg_w1VBlj4m7diarxGnR27v5M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTE0/OS0xNDk0MDg1MDY4/LTE0NjIuanBlZw.jpeg"
@@ -80,7 +80,7 @@
    "title": "Vs.",
    "year": 1993,
    "country": "us",
-   "blurb": "Più ruvido e arrabbiato di Ten: la band rifiuta la macchina del pop",
+   "blurb": "Rougher and angrier than Ten: the band rejects the pop machine",
    "startHere": false,
    "id": "pearl-jam-vs",
    "artworkUrl": "https://i.discogs.com/RLFTbmMLEOTFG3ylUea3ygQeuPFQPiG5ywC7wuCSpZA/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzg0/NjktMTMzODI5NzQ4/Ny03MTkwLmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "Badmotorfinger",
    "year": 1991,
    "country": "us",
-   "blurb": "Riff in tempi dispari e Cornell al limite: il loro disco più duro",
+   "blurb": "Odd-meter riffs and Cornell at his limit: their heaviest record",
    "startHere": false,
    "id": "soundgarden-badmotorfinger",
    "artworkUrl": "https://i.discogs.com/0HmI4-llozqxzhEugUUKZrnSAwpoPN4kf5CNWuFiyV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDkx/OTItMTYzOTU3NTA5/NC01Mjg5LmpwZWc.jpeg"
@@ -100,7 +100,7 @@
    "title": "Live Through This",
    "year": 1994,
    "country": "us",
-   "blurb": "Rabbia e vulnerabilità di Courtney Love: uscito una settimana dopo Kurt",
+   "blurb": "Courtney Love's rage and vulnerability, released a week after Kurt's death",
    "startHere": false,
    "id": "hole-live-through-this",
    "artworkUrl": "https://i.discogs.com/BGQHSXfDkd4ed4UzI56Cw9UEG6hPhuuLYbfnZ8oL3U4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4Mjky/MTEtMTY1NjQ5OTAx/MC01Mzg0LmpwZWc.jpeg"
@@ -110,7 +110,7 @@
    "title": "Sweet Oblivion",
    "year": 1992,
    "country": "us",
-   "blurb": "Psichedelia rurale e voce di Lanegan: il classico sottovalutato",
+   "blurb": "Rural psychedelia and Lanegan's voice: the underrated classic",
    "startHere": false,
    "id": "screaming-trees-sweet-oblivion",
    "artworkUrl": "https://i.discogs.com/g1WGIfcHuUYO2G1JK-pTSZWBsXJLPyMSZvQwqLFxTLY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mjkx/MjQ0LTE1ODkyNzQx/ODktMTkzMi5qcGVn.jpeg"
@@ -120,7 +120,7 @@
    "title": "Jar of Flies",
    "year": 1994,
    "country": "us",
-   "blurb": "EP acustico e spettrale: la malinconia senza distorsione",
+   "blurb": "A spectral acoustic EP: melancholy without distortion",
    "startHere": false,
    "id": "alice-in-chains-jar-of-flies",
    "artworkUrl": "https://i.discogs.com/PM-FrzNdHiGzQ6NDo3d7qKZhmBz4zXQfE7nJ7VA7WxU/rs:fit/g:sm/q:90/h:620/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTA2/ODk4LTE3MTM0Njkz/NTktMjEwNy5qcGVn.jpeg"
@@ -130,7 +130,7 @@
    "title": "Purple",
    "year": 1994,
    "country": "us",
-   "blurb": "Da imitatori a mestieranti eccellenti: singoli impeccabili",
+   "blurb": "From imitators to excellent craftsmen: flawless singles",
    "startHere": false,
    "id": "stone-temple-pilots-purple",
    "artworkUrl": "https://i.discogs.com/kh4z89uoBWEvMAurf8XpkOPigpxOBR489lYzaBoTjvM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTMx/MzEwLTE2NjM0MDQy/ODEtMzI4NS5qcGVn.jpeg"
@@ -140,7 +140,7 @@
    "title": "Temple of the Dog",
    "year": 1991,
    "country": "us",
-   "blurb": "Tributo ad Andrew Wood con Cornell e Vedder: il grunge in lutto",
+   "blurb": "A tribute to Andrew Wood with Cornell and Vedder: grunge in mourning",
    "startHere": false,
    "id": "temple-of-the-dog-temple-of-the-dog",
    "artworkUrl": "https://i.discogs.com/-4KjkkWbWJmBwmVXEOpIvzZqKqPwnBgYHeZ_0uQdpgA/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNDg1/MDItMTY1MzkwNjUw/NS01NjIzLmpwZWc.jpeg"
@@ -150,7 +150,7 @@
    "title": "Bleach",
    "year": 1989,
    "country": "us",
-   "blurb": "Il debutto da 600 dollari: fango Sub Pop e About a Girl in embrione",
+   "blurb": "The $600 debut: Sub Pop grime and About a Girl in embryo",
    "startHere": false,
    "id": "nirvana-bleach",
    "artworkUrl": "https://i.discogs.com/s5_WPiDaoWLZGBptMrJroWShH-JMq6p77eeV2lKCzvk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDIy/ODMtMTY0MzM4NjQy/My0yODI2LmpwZWc.jpeg"
@@ -160,7 +160,7 @@
    "title": "Houdini",
    "year": 1993,
    "country": "us",
-   "blurb": "I padrini della lentezza in major: riff monolitici, zero compromessi",
+   "blurb": "The godfathers of slowness on a major label: monolithic riffs, zero compromise",
    "startHere": false,
    "id": "melvins-houdini",
    "artworkUrl": "https://i.discogs.com/gUW-BQbbVEn0TmZ6Xv-f9d4hPH_jixMO4_QVXU3fW-g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzkz/MDQtMTQ2NjQ1ODg4/NC0xOTIzLmpwZWc.jpeg"
@@ -170,7 +170,7 @@
    "title": "Mudhoney",
    "year": 1989,
    "country": "us",
-   "blurb": "Garage-punk fangoso e sarcastico: Seattle prima dei riflettori",
+   "blurb": "Muddy, sarcastic garage-punk: Seattle before the spotlight",
    "startHere": false,
    "id": "mudhoney-mudhoney",
    "artworkUrl": "https://i.discogs.com/HIM0owECRs3oV_hiA5d5gE2PSXlezlqFeaWs8YJQN9M/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNDIz/MC0xMzk3MzE4MzY5/LTUxOTguanBlZw.jpeg"
@@ -180,7 +180,7 @@
    "title": "Bricks Are Heavy",
    "year": 1992,
    "country": "us",
-   "blurb": "Grunge-punk al femminile prodotto da Vig: Pretend We're Dead",
+   "blurb": "Female grunge-punk produced by Vig: Pretend We're Dead",
    "startHere": false,
    "id": "l7-bricks-are-heavy",
    "artworkUrl": "https://i.discogs.com/s93X6-JtMXpISY_KPG2yc5SwK_eQ4jvWvpQtjykUYMo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTUz/OC0xNjI5NTM3MjY5/LTg0ODEuanBlZw.jpeg"
@@ -190,7 +190,7 @@
    "title": "Vitalogy",
    "year": 1994,
    "country": "us",
-   "blurb": "Il disco del rifiuto: spigoli, vinile e Better Man",
+   "blurb": "The record of refusal: sharp edges, vinyl, and Better Man",
    "startHere": false,
    "id": "pearl-jam-vitalogy",
    "artworkUrl": "https://i.discogs.com/KcJfw0SIHxTyRhtDP0KnNHe2A9egINPIn0bKoMxQA5U/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzg0/NzctMTMzODMyNTk4/NS05OTI4LmpwZWc.jpeg"
@@ -200,10 +200,11 @@
    "title": "Above",
    "year": 1995,
    "country": "us",
-   "blurb": "Supergruppo di reduci: blues depresso con Staley e McCready",
+   "blurb": "A supergroup of survivors: depressed blues with Staley and McCready",
    "startHere": false,
    "id": "mad-season-above",
    "artworkUrl": "https://i.discogs.com/Mrwes84GGaceE_Od8uq9Tnu-SIICwCQuDQpBrk2qaJc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NDM2/OTUtMTY0ODEzNDQ4/NC0zNDgwLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Seattle's Sub Pop label incubated grunge through the late 1980s, with Mudhoney's fuzzed-out 'Superfuzz Bigmuff' and early Nirvana defining the scene's mix of punk speed, sludgy Melvins-style heaviness, and unpolished production. Nirvana's 1991 'Nevermind' unexpectedly propelled the underground sound into the mainstream, its combination of pop melody and punk fury reshaping the entire music industry's relationship to alternative rock almost overnight, while Pearl Jam's classic-rock-inflected 'Ten' and Soundgarden's Zeppelin-indebted, psychedelic heaviness on 'Badmotorfinger' and 'Superunknown' proved the Seattle scene contained genuine stylistic range.\n\nAlice in Chains brought a darker, more overtly troubled sensibility to grunge's harmonies on 'Dirt,' documenting addiction with unflinching honesty, while the broader scene extended outward through Hole's confrontational 'Live Through This,' Screaming Trees's psychedelic take, and cross-scene tributes like Temple of the Dog, formed in memory of Mother Love Bone's Andrew Wood. Kurt Cobain's death in April 1994 and Nirvana's posthumous 'MTV Unplugged in New York' marked an effective close to grunge's defining era, though its DNA, melodic songwriting wrapped in heavy, unpolished guitar tone, persisted through alternative rock for the rest of the decade."
 }

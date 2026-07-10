@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Cina & Asia orientale: 23 album essenziali.",
+ "intro": "From 1940s Shanghai jazz-pop to Taiwanese balladry and Beijing rock forged in the shadow of Tiananmen, Chinese-language pop tells a story of interrupted modernities. Mandopop and Cantopop carried sentimental melody across a divided Chinese-speaking world, while rock became a vehicle for dissent and disillusionment on the mainland. This room follows both threads from prewar Shanghai to contemporary indie folk.",
+ "history": "Chinese-language popular music begins with 1930s and 40s Shanghai shidaiqu, a jazz-inflected pop sung by stars like Zhou Xuan that mixed Tin Pan Alley arrangement with Chinese melody, before the genre was pushed out by the Communist Revolution and relocated to Hong Kong and Taiwan. There, Cantopop and Mandopop flourished through the 1970s-90s, led by singers like Teresa Teng, whose voice became so beloved across the Chinese-speaking world that it was said to soften even mainland attitudes during the reform era, and later stars like Leslie Cheung, Anita Mui, and Faye Wong, who brought cinematic glamour and eventually alternative sensibilities to Hong Kong pop.\n\nOn the mainland, rock arrived late and politically charged: Cui Jian's Nothing to My Name became an unofficial anthem of the 1989 Tiananmen protests, opening a scene that included Tang Dynasty's operatic heavy metal, He Yong's punk fury, and Beyond's socially conscious Cantonese rock from Hong Kong. Jay Chou's 2000s fusion of R&B and Chinese instrumentation modernized Mandopop for a pan-Asian audience, while more recent indie folk artists like Deserts Chang have carried a quieter, more personal songwriting tradition into the new century, alongside eccentric hybrids like Second Hand Rose's fusion of rock and northeastern folk opera.",
  "albums": [
   {
    "artist": "Teresa Teng",
    "title": "Dandan Youqing",
    "year": 1983,
    "country": "xx",
-   "blurb": "Poesie della dinastia Song musicate: il culmine artistico della diva più amata dell'Asia.",
+   "blurb": "Song Dynasty poems set to music: the artistic peak of Asia's most beloved diva",
    "startHere": true,
    "id": "teresa-teng-dandan-youqing"
   },
@@ -23,7 +24,7 @@
    "title": "Rock 'n' Roll on the New Long March",
    "year": 1989,
    "country": "cn",
-   "blurb": "'Nothing to My Name': l'inno del rock cinese e di Tiananmen, il padre del rock made in China.",
+   "blurb": "Nothing to My Name: the anthem of Chinese rock and Tiananmen, the father of China's rock scene",
    "id": "cui-jian-rock-n-roll-on-the-new-long-march"
   },
   {
@@ -31,7 +32,7 @@
    "title": "Fuzao",
    "year": 1996,
    "country": "cn",
-   "blurb": "La regina alternativa del C-pop: dream-pop e cover dei Cocteau Twins, la voce di 'Chungking Express'.",
+   "blurb": "C-pop's alternative queen: dream pop and Cocteau Twins covers, the voice of Chungking Express",
    "id": "faye-wong-fuzao"
   },
   {
@@ -39,7 +40,7 @@
    "title": "Fantasy / Fan Te Xi",
    "year": 2001,
    "country": "xx",
-   "blurb": "L'album che rifondò il mandopop del XXI secolo: R&B, hip-hop e 'Chinese style', fenomeno pan-asiatico.",
+   "blurb": "The album that refounded 21st-century mandopop: R&B, hip-hop, and Chinese style, a pan-Asian phenomenon",
    "id": "jay-chou-fantasy-fan-te-xi"
   },
   {
@@ -47,7 +48,7 @@
    "title": "The Island of Love / Dao Guo Zhi Qing",
    "year": 1968,
    "country": "xx",
-   "blurb": "La voce che unì tutto il mondo cinese: dolcezza mandopop che ammorbidì persino la Cina di Deng.",
+   "blurb": "The voice that united the whole Chinese-speaking world: mandopop sweetness that softened even Deng's China",
    "startHere": false,
    "id": "teresa-teng-the-island-of-love-dao-guo-zhi-qing"
   },
@@ -56,7 +57,7 @@
    "title": "Solution / Jiejue",
    "year": 1991,
    "country": "cn",
-   "blurb": "Il secondo album del padre del rock cinese: funk, rap e suona incendiaria sotto la censura post-'89.",
+   "blurb": "The second album from the father of Chinese rock: funk, rap, and incendiary sound under post-89 censorship",
    "startHere": false,
    "id": "cui-jian-solution-jiejue"
   },
@@ -65,7 +66,7 @@
    "title": "Di-Dar",
    "year": 1995,
    "country": "cn",
-   "blurb": "Sperimentazione dream-pop nel cuore del cantopop di Hong Kong: eterea e avanguardista.",
+   "blurb": "Dream-pop experimentation at the heart of Hong Kong cantopop: ethereal and avant-garde",
    "startHere": false,
    "id": "faye-wong-di-dar",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b5/03/3c/b5033c4e-b34a-7616-623a-3b8c62eab8dc/00044003842427.rgb.jpg/600x600bb.jpg",
@@ -76,7 +77,7 @@
    "title": "Summer Romance '87",
    "year": 1987,
    "country": "cn",
-   "blurb": "L'icona cantopop e attore di Wong Kar-wai: eleganza, ambiguità e la voce d'oro di Hong Kong.",
+   "blurb": "The cantopop icon and Wong Kar-wai actor: elegance, ambiguity, and Hong Kong's golden voice",
    "startHere": false,
    "id": "leslie-cheung-summer-romance-87",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1b/ec/cb/1beccb6e-65c3-60a0-0ccb-bc4ec3d9c1b2/00602488883511.rgb.jpg/600x600bb.jpg",
@@ -87,7 +88,7 @@
    "title": "Bad Girl / Huai Nühai",
    "year": 1985,
    "country": "cn",
-   "blurb": "La 'Madonna di Hong Kong': cantopop teatrale e provocatorio, regina del palcoscenico anni '80.",
+   "blurb": "The Madonna of Hong Kong: theatrical, provocative cantopop, queen of the 80s stage",
    "startHere": false,
    "id": "anita-mui-bad-girl-huai-nuhai"
   },
@@ -96,7 +97,7 @@
    "title": "Garbage Dump / Laji Chang",
    "year": 1994,
    "country": "cn",
-   "blurb": "Punk rabbioso di Pechino: uno dei tre grandi del rock cinese anni '90, folk e furia insieme.",
+   "blurb": "Furious Beijing punk: one of the big three of 90s Chinese rock, folk and fury combined",
    "startHere": false,
    "id": "he-yong-garbage-dump-laji-chang"
   },
@@ -105,7 +106,7 @@
    "title": "A Dream Return to Tang Dynasty",
    "year": 1992,
    "country": "cn",
-   "blurb": "Il primo grande album heavy metal cinese: epica rock e ambizione operistica dalla Pechino post-Tiananmen.",
+   "blurb": "The first great Chinese heavy metal album: epic rock and operatic ambition from post-Tiananmen Beijing",
    "startHere": false,
    "id": "tang-dynasty-a-dream-return-to-tang-dynasty"
   },
@@ -114,7 +115,7 @@
    "title": "Truth / Zhen De Ai Ni",
    "year": 1989,
    "country": "cn",
-   "blurb": "La più grande rock band di Hong Kong: 'Glorious Years', rock cantonese sincero e impegnato.",
+   "blurb": "Hong Kong's greatest rock band: Glorious Years, sincere and committed Cantonese rock",
    "startHere": false,
    "id": "beyond-truth-zhen-de-ai-ni"
   },
@@ -123,7 +124,7 @@
    "title": "Zhi Hu Zhe Ye",
    "year": 1982,
    "country": "xx",
-   "blurb": "Il 'Bob Dylan cinese': folk-rock intelligente e critico che maturò la canzone d'autore mandopop.",
+   "blurb": "The Chinese Bob Dylan: smart, critical folk-rock that matured mandopop songwriting",
    "startHere": false,
    "id": "lo-ta-yu-zhi-hu-zhe-ye"
   },
@@ -132,7 +133,7 @@
    "title": "Shanghai Nights / Ye Shanghai",
    "year": 1946,
    "country": "cn",
-   "blurb": "La 'voce d'oro' della Shanghai anni '40: shidaiqu, il jazz-pop cinese prima della Rivoluzione.",
+   "blurb": "The golden voice of 1940s Shanghai: shidaiqu, Chinese jazz-pop before the Revolution",
    "startHere": false,
    "id": "zhou-xuan-shanghai-nights-ye-shanghai"
   },
@@ -141,7 +142,7 @@
    "title": "Sky / Tian Kong",
    "year": 1994,
    "country": "cn",
-   "blurb": "'I'm Willing': la ballata definitiva della diva, ponte tra mandopop e sensibilità alternative.",
+   "blurb": "I'm Willing: the diva's definitive ballad, bridging mandopop and alternative sensibility",
    "startHere": false,
    "id": "wang-fei-faye-wong-sky-tian-kong"
   },
@@ -150,7 +151,7 @@
    "title": "Black Dream / Hei Meng",
    "year": 1994,
    "country": "cn",
-   "blurb": "L'ex Black Panther vira sull'art-rock e il post-punk: uno dei dischi rock cinesi più raffinati.",
+   "blurb": "The ex-Black Panther turns to art rock and post-punk: one of the most refined Chinese rock records",
    "startHere": false,
    "id": "wong-fei-dou-wei-black-dream-hei-meng"
   },
@@ -159,7 +160,7 @@
    "title": "Blessing / Zhu Fu",
    "year": 1988,
    "country": "cn",
-   "blurb": "Grande voce del cantopop tardo anni '80: la protagonista femminile del cinema di John Woo.",
+   "blurb": "A great voice of late-80s cantopop: the female lead of John Woo's cinema",
    "startHere": false,
    "id": "sally-yeh-blessing-zhu-fu"
   },
@@ -168,7 +169,7 @@
    "title": "Dao Bie De Cheng Shi",
    "year": 1971,
    "country": "xx",
-   "blurb": "Il pop taiwanese anni '70 nel suo zenith melodico: la voce che divenne sinonimo di dolcezza.",
+   "blurb": "70s Taiwanese pop at its melodic zenith: the voice that became synonymous with sweetness",
    "startHere": false,
    "id": "teresa-teng-dao-bie-de-cheng-shi"
   },
@@ -177,7 +178,7 @@
    "title": "Shanghai Lounge Divas",
    "year": 2005,
    "country": "cn",
-   "blurb": "Antologia dello shidaiqu: il jazz-pop decadente della vecchia Shanghai, tra Oriente e swing.",
+   "blurb": "An anthology of shidaiqu: the decadent jazz-pop of old Shanghai, between East and swing",
    "startHere": false,
    "id": "aa-vv-shanghai-lounge-divas"
   },
@@ -186,7 +187,7 @@
    "title": "Love, Sandy",
    "year": 1995,
    "country": "cn",
-   "blurb": "'At Least I Had You': una delle voci R&B più sofisticate del cantopop-mandopop degli anni '90.",
+   "blurb": "At Least I Had You: one of the most sophisticated R&B voices of 90s cantopop-mandopop",
    "startHere": false,
    "id": "sandy-lam-love-sandy",
    "artworkUrl": "https://i.discogs.com/sYyY3iULsmUDTUaitdmSRvN9eoZ4pd7hvNOgWfLuIb4/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NDYx/NTAtMTQ2Nzg2OTQ1/Ny04Mjc4LmpwZWc.jpeg"
@@ -196,7 +197,7 @@
    "title": "Balls Under the Red Flag",
    "year": 1994,
    "country": "cn",
-   "blurb": "Il rock cinese incontra hip-hop e sperimentazione: il disco più radicale e disilluso di Cui Jian.",
+   "blurb": "Chinese rock meets hip-hop and experimentation: Cui Jian's most radical, disillusioned record",
    "startHere": false,
    "id": "cui-jian-balls-under-the-red-flag"
   },
@@ -205,7 +206,7 @@
    "title": "Second Hand Rose",
    "year": 2003,
    "country": "cn",
-   "blurb": "Rock cinese fuso con l'opera errenzhuan del Nordest: teatralità camp e identità local unica.",
+   "blurb": "Chinese rock fused with northeastern errenzhuan opera: camp theatrics and a unique local identity",
    "startHere": false,
    "id": "second-hand-rose-second-hand-rose",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/10/44/5b10444c-ebc1-7851-005b-7960986ce374/mzi.fjioidkb.jpg/600x600bb.jpg",
@@ -216,7 +217,7 @@
    "title": "My Life Will...",
    "year": 2009,
    "country": "xx",
-   "blurb": "Folk indie taiwanese intimo e diretto: una delle voci più amate della nuova canzone d'autore.",
+   "blurb": "Intimate, direct Taiwanese indie folk: one of the most beloved new singer-songwriter voices",
    "startHere": false,
    "id": "deserts-chang-zhang-xuan-my-life-will"
   }

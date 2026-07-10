@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Trap: 20 album essenziali.",
+ "intro": "Trap emerged from Atlanta's early-2000s streets, naming itself after the houses where crack was cooked and sold. Built on triplet hi-hats, booming 808s and menacing minor-key melodies, it evolved from a regional hustler's dialect into hip-hop's dominant global grammar, reshaping pop, rap and dance music alike.",
+ "history": "The word \"trap\" entered rap's vocabulary through Atlanta artists like T.I. and Gucci Mane in the early 2000s, describing the drug houses their lyrics chronicled. Producers such as Shawty Redd, Zaytoven and later Lex Luger forged the sound's sonic signature: rapid hi-hat rolls, sub-bass 808 kicks, and dark, minimal melodies drawn from the Roland TR-808 tradition. Young Jeezy and T.I. gave the style its first mainstream faces, while Gucci Mane's prolific mixtape run built an entire Atlanta ecosystem.\n\nBy the 2010s, Future, Young Thug and Migos pushed trap toward melodic, auto-tuned abstraction, and producers like Metro Boomin turned the beat itself into an authorial signature. Travis Scott and Playboi Carti carried the sound into psychedelic and minimalist extremes, while it became the default rhythmic backbone of mainstream pop and EDM. Trap's legacy is total: it redefined what a hip-hop beat sounds like everywhere.",
  "albums": [
   {
    "artist": "Young Jeezy",
    "title": "Let's Get It: Thug Motivation 101",
    "year": 2005,
    "country": "us",
-   "blurb": "Adlib, neve e motivazione: la trap diventa musica da stadio",
+   "blurb": "Ad-libs, snow and motivation: trap becomes stadium-sized music",
    "id": "young-jeezy-let-s-get-it-thug-motivation-101",
    "artworkUrl": "https://i.discogs.com/EK9hbsSyvYmwbGzkQy1vFFBSguW5n5WzyAiGF3Uwb-g/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwOTY5/My0xNTI5MTY4ODU1/LTg2MTYuanBlZw.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "DS2",
    "year": 2015,
    "country": "us",
-   "blurb": "Codeina e autotune come confessione: il picco oscuro di Atlanta",
+   "blurb": "Codeine and auto-tune as confession: Atlanta's darkest peak",
    "id": "future-ds2",
    "artworkUrl": "https://i.discogs.com/lM_HEqjoIG2IS1zmUfy3ur_tMAYuLEaniLHcDW_JxGU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTc4/MTk5LTE2NTA3MTc1/NzYtNzgxNS5qcGVn.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Trap Muzik",
    "year": 2003,
    "country": "us",
-   "blurb": "Il termine trap entra nel canone: Atlanta ha il suo re",
+   "blurb": "The word trap enters the canon: Atlanta gets its king",
    "startHere": true,
    "id": "t-i-trap-muzik",
    "artworkUrl": "https://i.discogs.com/9JLNS8vcOQGtDIRFBvfMRIu5qaX3MQkvsk4mFeBsFQo/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTk4/NzQtMTY0NTczMzAw/MS05MjQxLmpwZWc.jpeg"
@@ -42,7 +43,7 @@
    "title": "Culture",
    "year": 2017,
    "country": "us",
-   "blurb": "Il flow in terzine conquista il pianeta: Bad and Boujee",
+   "blurb": "The triplet flow conquers the planet: Bad and Boujee",
    "id": "migos-culture",
    "artworkUrl": "https://i.discogs.com/Wnul2qmcHotw2rhd_-xpN6agvHEVgLDIebaDFrjDcIw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjcx/MzI2LTE1MjY0NjU2/NjgtNjk2Ny5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Flockaveli",
    "year": 2010,
    "country": "us",
-   "blurb": "Lex Luger detta il modello sonoro del decennio: pura energia",
+   "blurb": "Lex Luger dictates the decade's sonic template: pure energy",
    "startHere": false,
    "id": "waka-flocka-flame-flockaveli",
    "artworkUrl": "https://i.discogs.com/acwNNXNd2cSpG6UfSllzGzQiuCGOEZfIRORfKfZeDc0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzQx/ODUtMTUxOTQ3ODM3/MS0yMjI2LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Trap House",
    "year": 2005,
    "country": "us",
-   "blurb": "L'altra colonna fondativa: est di Atlanta, etica del mattone",
+   "blurb": "The other founding pillar: East Atlanta, the brick-slinger's ethic",
    "startHere": false,
    "id": "gucci-mane-trap-house",
    "artworkUrl": "https://i.discogs.com/no6Z5xpEOrTGdJc4lzfJIvsNMbHcHpAuhd3ZeDLy4C4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODAy/MDQ2LTE3MzY4Njc1/NTgtMzI1Ni5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "Barter 6",
    "year": 2015,
    "country": "us",
-   "blurb": "La voce come strumento astratto: Thug riscrive le regole",
+   "blurb": "The voice as an abstract instrument: Thug rewrites the rules",
    "startHere": false,
    "id": "young-thug-barter-6",
    "artworkUrl": "https://i.discogs.com/NYqXXeR-DvbaIX03EmQs9MYI_Su393RaYQoM7BvROwM/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjY3/MjctMTc2MzkxOTA1/NS01MDg5LmpwZWc.jpeg"
@@ -81,7 +82,7 @@
    "title": "Rodeo",
    "year": 2015,
    "country": "us",
-   "blurb": "Psichedelia da luna park: la trap diventa esperienza immersiva",
+   "blurb": "Funhouse psychedelia: trap becomes an immersive experience",
    "startHere": false,
    "id": "travis-scott-rodeo",
    "artworkUrl": "https://i.discogs.com/a55EFNRbcA0LaFDUc89F9V2McECCHYSFu_ELjsiq2yU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzUz/MjctMTY0OTczMjE5/Mi02NTQ4LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Die Lit",
    "year": 2018,
    "country": "us",
-   "blurb": "Minimalismo di Pi'erre Bourne: adlib come architettura",
+   "blurb": "Pi'erre Bourne's minimalism: ad-libs as architecture",
    "startHere": false,
    "id": "playboi-carti-die-lit",
    "artworkUrl": "https://i.discogs.com/_xN4MNf4fg2DeBvblUzBNGQKAN5aacUA2-6aeyr0r34/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg1/ODgwLTE3MjY1ODgz/MzAtNDY2MC5qcGVn.jpeg"
@@ -101,7 +102,7 @@
    "title": "Pluto",
    "year": 2012,
    "country": "us",
-   "blurb": "L'astronauta di Atlanta fonde melodia e strada: origine del Future-ismo",
+   "blurb": "Atlanta's astronaut fuses melody and street life: the origin of Future-ism",
    "startHere": false,
    "id": "future-pluto",
    "artworkUrl": "https://i.discogs.com/ukRCAntJnQEEKwjZHhrTYNCaF5Vk5iZebITBojXRFuU/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NzQ0/MzUtMTQ4Nzc2NzQz/OS0yMDY1LmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "Monster",
    "year": 2014,
    "country": "us",
-   "blurb": "Il mixtape della svolta oscura: inizia la corsa imbattibile",
+   "blurb": "The mixtape of the dark turn: the unbeatable run begins",
    "startHere": false,
    "id": "future-monster",
    "artworkUrl": "https://i.discogs.com/l8YO7h0R8OmxXis-34iukcU5dzxYfrVuaM4st4LuPgo/rs:fit/g:sm/q:90/h:642/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzIw/MzE4LTE2OTg0MzQz/NjYtNDg1Ni5qcGVn.jpeg"
@@ -121,7 +122,7 @@
    "title": "Jeffery",
    "year": 2016,
    "country": "us",
-   "blurb": "Abito e falsetto: l'eccentricità di Thug in copertina e nei brani",
+   "blurb": "Dress and falsetto: Thug's eccentricity on the cover and in the songs",
    "startHere": false,
    "id": "young-thug-jeffery",
    "artworkUrl": "https://i.discogs.com/5vNUFR47DezNSjvdEuXPkGLFJOaMNyNt661_F-ouFZ8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDI4/MDMzLTE3MTc2ODAy/MzItNDc5Ny5qcGVn.jpeg"
@@ -131,7 +132,7 @@
    "title": "Savage Mode",
    "year": 2016,
    "country": "us",
-   "blurb": "Minaccia sussurrata su beat spettrali: coppia perfetta",
+   "blurb": "Whispered menace over spectral beats: a perfect pairing",
    "startHere": false,
    "id": "21-savage-metro-boomin-savage-mode",
    "artworkUrl": "https://i.discogs.com/AU-EKsMynLf8c7Mbpd7412-5ul8LSE8y__k8NdqIWfU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTk3/ODg2LTE1MDMzNTU5/MTctMzcyNi5wbmc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Teflon Don",
    "year": 2010,
    "country": "us",
-   "blurb": "Lusso maximalista di Miami: il boss al massimo splendore",
+   "blurb": "Maximalist Miami luxury: the boss at full splendor",
    "startHere": false,
    "id": "rick-ross-teflon-don",
    "artworkUrl": "https://i.discogs.com/pT1qZ__56CoQ_q-XFBFSgfjFdPxXja6o1bFfsSmUHGw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODc5/ODUtMTc0NDY3NDM3/Ny02MDMxLmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Pretty Girls Like Trap Music",
    "year": 2017,
    "country": "us",
-   "blurb": "Il veterano al suo disco più completo: trap adulta e rifinita",
+   "blurb": "The veteran's most complete record: mature, polished trap",
    "startHere": false,
    "id": "2-chainz-pretty-girls-like-trap-music",
    "artworkUrl": "https://i.discogs.com/n6yLwtIyMwrGb84DVfI1YVH0iGNnPJerZ9gm1JH9nJU/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjU3/NjQ2LTE3MTk3ODQx/MzMtOTI4NC5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "Whole Lotta Red",
    "year": 2020,
    "country": "us",
-   "blurb": "Rage e vampiri: divisivo all'uscita, canonizzato dai più giovani",
+   "blurb": "Rage and vampires: divisive on release, canonized by the next generation",
    "startHere": false,
    "id": "playboi-carti-whole-lotta-red",
    "artworkUrl": "https://i.discogs.com/w57O3RB_4jXlGLhjj0nGshgH-cFKC_GGyCD1O1fO4D8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTA4/Nzg1LTE2MjMwOTc5/OTQtOTA5MC5qcGVn.jpeg"
@@ -171,7 +172,7 @@
    "title": "Not All Heroes Wear Capes",
    "year": 2018,
    "country": "us",
-   "blurb": "Il produttore come autore: trap sinfonica e cinematica",
+   "blurb": "The producer as auteur: symphonic, cinematic trap",
    "startHere": false,
    "id": "metro-boomin-not-all-heroes-wear-capes",
    "artworkUrl": "https://i.discogs.com/76_PKDjZK5hIgfSDFcPtez2gDuZqppdDyA1Oaovum88/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDUz/MzE1LTE2ODc4ODA2/OTQtMTM4Ny5qcGVn.jpeg"
@@ -181,7 +182,7 @@
    "title": "The State vs. Radric Davis",
    "year": 2009,
    "country": "us",
-   "blurb": "Il Gucci più a fuoco in studio: prolificità che diventa forma",
+   "blurb": "Gucci at his sharpest in the studio: prolificacy turned into form",
    "startHere": false,
    "id": "gucci-mane-the-state-vs-radric-davis",
    "artworkUrl": "https://i.discogs.com/vnpqqwZJGnkdiJhfTMeAstt36_sPTcsBM4h4peeUm7M/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTQz/NDM4LTE3MzgzMzE2/ODgtNTE4My5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "Astroworld",
    "year": 2018,
    "country": "us",
-   "blurb": "Il parco giochi definitivo: Sicko Mode e produzione impeccabile",
+   "blurb": "The ultimate amusement park: Sicko Mode and flawless production",
    "startHere": false,
    "id": "travis-scott-astroworld",
    "artworkUrl": "https://i.discogs.com/ouqg8RdkN5zLr3MMJeU09KBGuDrTJikMRynAaeWZFZo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzcz/MjkxLTE1NDE2ODEw/NDEtMTIxNC5qcGVn.jpeg"
@@ -201,7 +202,7 @@
    "title": "Tha Tour Part 1",
    "year": 2014,
    "country": "us",
-   "blurb": "Thug e Quan con London on da Track: mixtape di culto assoluto",
+   "blurb": "Thug and Quan with London On Da Track: an absolute cult mixtape",
    "startHere": false,
    "id": "rich-gang-tha-tour-part-1",
    "artworkUrl": "https://i.discogs.com/tU36XkbrA9Be9C5lkcTMRRrDsOEk_RLItOUlxzPWSpQ/rs:fit/g:sm/q:90/h:194/w:259/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODU4/NTAtMTc0MzQyNTY2/MC03NDI5LmpwZWc.jpeg"

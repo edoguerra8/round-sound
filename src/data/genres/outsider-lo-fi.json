@@ -7,14 +7,15 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Outsider & Lo-fi sperimentale: 17 album essenziali.",
+ "intro": "Outsider and lo-fi experimental music comes from artists working entirely outside conventional training, professionalism or even self-awareness, recorded on cheap equipment with an unfiltered directness that trained musicians rarely reach. From The Shaggs' accidental avant-garde to Daniel Johnston's boombox confessionals, this is music valued precisely for what it lacks in polish.",
+ "history": "Outsider music's key early document is The Shaggs' Philosophy of the World (1969), three sisters forced by their father to form a band despite no musical training, producing a record so structurally strange it became a cult object decades later. Through the 1970s and 80s, figures like Jandek, Daniel Johnston and Wesley Willis recorded prolifically and idiosyncratically, driven by compulsion rather than ambition, often documenting mental illness or isolation directly in their music. Frank Zappa's patronage of Wild Man Fischer and connections between punk's DIY ethos and lo-fi's four-track aesthetic gave some outsider artists unlikely mainstream exposure.\n\nThe genre gained a critical framework largely through Irwin Chusid's writing and his Songs in the Key of Z anthology, which named and canonized outsider music as a category worth serious listening. Meanwhile lo-fi indie acts like Sebadoh and Robert Pollard's Guided by Voices embraced the same four-track hiss and unpolished performance as an aesthetic choice rather than a limitation, blurring the line between accidental outsider art and deliberate lo-fi minimalism. Both strands continue to shape how listeners value rawness, vulnerability and the human error over studio perfection.",
  "albums": [
   {
    "artist": "The Shaggs",
    "title": "Philosophy of the World",
    "year": 1969,
    "country": "us",
-   "blurb": "Tre sorelle costrette a suonare dal padre: l'outsider rock allo stato puro.",
+   "blurb": "Three sisters forced to play by their father: outsider rock in its purest form",
    "startHere": true,
    "id": "the-shaggs-philosophy-of-the-world",
    "artworkUrl": "https://i.discogs.com/Ot5xqR1z3TEROmm5WmuKqOZpF9CfVA43H_Wp6qjRuAw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjUz/MDQtMTQ3OTczNDk2/NS0yNTA0LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Ready for the House",
    "year": 1978,
    "country": "us",
-   "blurb": "Chitarra scordata e voce spettrale del più misterioso outsider americano.",
+   "blurb": "Detuned guitar and a ghostly voice from America's most mysterious outsider",
    "id": "jandek-ready-for-the-house",
    "artworkUrl": "https://i.discogs.com/94E0bACttbW5RDgw_4hssxw0pZj5Z3Ssk9flZV2lyDI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDYz/NTUtMTM0MjQ5Njgw/OC02MzM2LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Yip/Jump Music",
    "year": 1983,
    "country": "us",
-   "blurb": "Solo accordi d'organo giocattolo e melodie indimenticabili: 'Speeding Motorcycle'.",
+   "blurb": "Just toy-organ chords and unforgettable melodies: 'Speeding Motorcycle'",
    "startHere": false,
    "id": "daniel-johnston-yip-jump-music",
    "artworkUrl": "https://i.discogs.com/PcSygQYsmixiBK33F7TUTZwcw-qYHxJ7aeF3wMTqFck/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDkz/MTUtMTU1NjY2MTg0/MS04MjM2LmpwZWc.jpeg"
@@ -43,7 +44,7 @@
    "title": "The Madcap Laughs",
    "year": 1970,
    "country": "xx",
-   "blurb": "L'ex Pink Floyd fragile e nudo: il crollo mentale come canzone.",
+   "blurb": "The former Pink Floyd member fragile and bare: mental collapse as song",
    "startHere": false,
    "id": "syd-barrett-the-madcap-laughs",
    "artworkUrl": "https://i.discogs.com/43y0BEQ9KBWcB8VgbnYOGpz8FSUNwbNgfWu282h2DUI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDg0/NTctMTQxNjg2MTgw/NS00MjAwLmpwZWc.jpeg"
@@ -53,7 +54,7 @@
    "title": "III",
    "year": 1991,
    "country": "us",
-   "blurb": "Lo-fi confessionale e frammentato di Lou Barlow: nervi scoperti su nastro.",
+   "blurb": "Fragmented confessional lo-fi from Lou Barlow: raw nerves on tape",
    "startHere": false,
    "id": "sebadoh-iii",
    "artworkUrl": "https://i.discogs.com/9y-qVZTdJQCcSnXUBbxRgQWwlL-E2MDW5TbK3kix2pk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjMx/NC0xNTE3NDgwMjg5/LTM4NzkuanBlZw.jpeg"
@@ -63,7 +64,7 @@
    "title": "1/2 Gentlemen/Not Beasts",
    "year": 1980,
    "country": "us",
-   "blurb": "I fratelli Fair suonano senza saperlo: entusiasmo primitivo e geniale.",
+   "blurb": "The Fair brothers play without knowing how: primitive, brilliant enthusiasm",
    "startHere": false,
    "id": "half-japanese-1-2-gentlemen-not-beasts",
    "artworkUrl": "https://i.discogs.com/ySGTvdUM-xqw75AIFjamAdAVQT8RuIgiwbOXfzQYsRo/rs:fit/g:sm/q:90/h:336/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTA3/MjQtMTM2NDQ3MTgw/MS0yODMzLmpwZWc.jpeg"
@@ -73,7 +74,7 @@
    "title": "Cold Fact",
    "year": 1970,
    "country": "us",
-   "blurb": "Cantautore ignorato in patria e leggenda in Sudafrica: la storia di 'Searching for Sugar Man'.",
+   "blurb": "A songwriter ignored at home and a legend in South Africa: the 'Searching for Sugar Man' story",
    "startHere": false,
    "id": "sixto-rodriguez-cold-fact",
    "artworkUrl": "https://i.discogs.com/I8FkFlbVHJDJ5oMTRaJkOA493DD0YmLXqrobJVHhqE4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NzQz/NTEtMTc1MDI0ODgy/OC03MzczLmpwZWc.jpeg"
@@ -83,7 +84,7 @@
    "title": "Greatest Hits",
    "year": 1995,
    "country": "us",
-   "blurb": "Canzoni-tastiera ripetitive di un artista di strada schizofrenico di Chicago.",
+   "blurb": "Repetitive keyboard songs from a schizophrenic Chicago street artist",
    "startHere": false,
    "id": "wesley-willis-greatest-hits",
    "artworkUrl": "https://i.discogs.com/vRFG4k9q-CIlaRpYKmHZAmoqTKxZKzCRgg6Swl58zTA/rs:fit/g:sm/q:90/h:300/w:298/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MTk3/NzYtMTQwMzU3MDcw/MS02NDE4LmpwZWc.jpeg"
@@ -93,7 +94,7 @@
    "title": "An Evening with Wild Man Fischer",
    "year": 1969,
    "country": "us",
-   "blurb": "Prodotto da Frank Zappa: canzoni improvvisate da un uomo per strada.",
+   "blurb": "Produced by Frank Zappa: improvised songs from a man off the street",
    "startHere": false,
    "id": "wild-man-fischer-an-evening-with-wild-man-fischer",
    "artworkUrl": "https://i.discogs.com/eIgCiE7_skQCXuwT0VB2KGdz-o1WMAPjVgzoDkTRf7A/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDA2/Ni0xNjczOTU1ODMw/LTcyOTYuanBlZw.jpeg"
@@ -103,7 +104,7 @@
    "title": "It's Spooky",
    "year": 1989,
    "country": "us",
-   "blurb": "Incontro tra due outsider: canzoni fatte in casa su fantasmi e amore.",
+   "blurb": "Two outsiders meet: homemade songs about ghosts and love",
    "startHere": false,
    "id": "jad-fair-daniel-johnston-it-s-spooky",
    "artworkUrl": "https://i.discogs.com/kHsC0Fs9Cq-kdJEMvgFJrwuLx0eQzOwEpARpw0XX894/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTAz/MjktMTIxMTg5MjYx/MS5qcGVn.jpeg"
@@ -113,7 +114,7 @@
    "title": "The Space Lady's Greatest Hits",
    "year": 2013,
    "country": "us",
-   "blurb": "Cover cosmiche di una busker con casco alato e Casio: outsider da marciapiede.",
+   "blurb": "Cosmic covers from a busker with a winged helmet and a Casio: sidewalk outsider art",
    "startHere": false,
    "id": "the-space-lady-the-space-lady-s-greatest-hits",
    "artworkUrl": "https://i.discogs.com/vrEGoWbHfVcVUU9YztMwXtErJ6T5WXfkDb0YwjJu3zY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MjU0/MjktMTQ4NjkyMDMy/MC00NjAzLmpwZWc.jpeg"
@@ -123,7 +124,7 @@
    "title": "Songs in the Key of Z compilation",
    "year": 2000,
    "country": "us",
-   "blurb": "Antologia curata da Irwin Chusid: la bibbia dell'outsider music.",
+   "blurb": "Anthology curated by Irwin Chusid: the bible of outsider music",
    "startHere": false,
    "id": "larry-wild-man-fischer-vari-the-songs-of-frankie-jackson-songs-in-the-key-of-z-compilation"
   },
@@ -132,7 +133,7 @@
    "title": "God Bless Tiny Tim",
    "year": 1968,
    "country": "us",
-   "blurb": "Falsetto e ukulele: il vaudeville riesumato come stranezza pop assoluta.",
+   "blurb": "Falsetto and ukulele: vaudeville exhumed as absolute pop strangeness",
    "startHere": false,
    "id": "tiny-tim-god-bless-tiny-tim",
    "artworkUrl": "https://i.discogs.com/DWPSJTsejGM0r5zCQ27SbNddvfuazghMhpj_VwQVZ6Q/rs:fit/g:sm/q:90/h:367/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MzUx/Ni0xMTMxOTU0ODIz/LmpwZWc.jpeg"
@@ -142,7 +143,7 @@
    "title": "Not in My Airforce",
    "year": 1996,
    "country": "us",
-   "blurb": "Il primo solo del capo dei GBV: frammenti lo-fi a raffica, senza filtri.",
+   "blurb": "The GBV leader's first solo record: rapid-fire lo-fi fragments, no filter",
    "startHere": false,
    "id": "robert-pollard-not-in-my-airforce",
    "artworkUrl": "https://i.discogs.com/v-ZtdXKrQBl_MVc6RS61KappHKsGPq49ZPzxYN0t0aU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDIx/NTMtMTUwMjM4NzEy/MC0zMDYzLmpwZWc.jpeg"
@@ -152,7 +153,7 @@
    "title": "Rock-It to Stardom",
    "year": 1997,
    "country": "us",
-   "blurb": "'Paralyzed': il psychobilly incontrollabile che diede il nome a Ziggy Stardust.",
+   "blurb": "'Paralyzed': the uncontrollable psychobilly who gave Ziggy Stardust his name",
    "startHere": false,
    "id": "the-legendary-stardust-cowboy-rock-it-to-stardom"
   },
@@ -161,7 +162,7 @@
    "title": "The Human Horn",
    "year": 1995,
    "country": "us",
-   "blurb": "Scat vocale surreale e stonatissimo su basi altrui: outsider assoluto.",
+   "blurb": "Surreal, wildly off-key vocal scatting over other people's backing tracks: pure outsider art",
    "startHere": false,
    "id": "shooby-taylor-the-human-horn",
    "artworkUrl": "https://i.discogs.com/vPww_6zRG5PnZVxi5zhu7UGf5rtclOjcW1c0gTYdHfo/rs:fit/g:sm/q:90/h:224/w:224/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDYw/ODItMTQwNzA1NjU3/OS0yMjY0LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Y Pants",
    "year": 1980,
    "country": "us",
-   "blurb": "Strumenti giocattolo e no-wave newyorkese al femminile, primitivo e arguto.",
+   "blurb": "Toy instruments and New York no-wave, all-female, primitive and sharp",
    "startHere": false,
    "id": "y-pants-y-pants",
    "artworkUrl": "https://i.discogs.com/hQsGWo3RgjaT4M-YmEX7zOo0hUze9dU0IxJll5RTcDs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NDI5/NDQtMTUzNDc2MDA0/Ni0yOTQ0LmpwZWc.jpeg"

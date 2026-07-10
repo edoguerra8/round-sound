@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Power & Speed Metal: 20 album essenziali.",
+ "intro": "Power and Speed Metal fuse heavy metal's aggression with soaring, major-key melody, operatic vocals and often fantasy or historical storytelling, crystallizing in Germany through Helloween's late-1980s records. Speed metal's stripped-down velocity, heard in Judas Priest's Painkiller and Exciter, feeds directly into power metal's more symphonic, melodic ambitions across European and Japanese scenes alike.",
+ "history": "Speed metal grew from the NWOBHM and early thrash's tempo escalation, with Exciter and Judas Priest pushing tempo and aggression to new extremes by the mid-1980s. In Germany, Helloween's Keeper of the Seven Keys albums (1987-88) fused that speed with soaring, melodic vocal hooks courtesy of singer Michael Kiske, effectively founding European power metal as a distinct genre defined by triumphant choruses and often fantastical lyrical themes.\n\nBlind Guardian pushed the style toward denser, more symphonic arrangements and literary subject matter, particularly Tolkien's legendarium, while Scandinavian and Finnish bands like Stratovarius and Sonata Arctica added neoclassical keyboard virtuosity. Italy's Rhapsody embraced full cinematic bombast, and HammerFall's 1997 revival reasserted power metal's populist appeal just as nu metal dominated the mainstream. The genre's insistence on melody, technical skill and unabashed grandiosity has kept it a durable, internationally beloved subculture within heavy metal, particularly across continental Europe, Japan and Latin America.",
  "albums": [
   {
    "artist": "Helloween",
    "title": "Keeper of the Seven Keys Part II",
    "year": 1988,
    "country": "de",
-   "blurb": "Il canone del power europeo: inni immortali e coda epica",
+   "blurb": "The canon of European power metal: immortal anthems and an epic coda",
    "startHere": true,
    "id": "helloween-keeper-of-the-seven-keys-part-ii",
    "artworkUrl": "https://i.discogs.com/fDMN6hcEMNhwsMRexFhL_aBOozWr1JxFwjnrCzfm2nc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMzE0/Ni0xMTYzNDE0NDM3/LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Imaginations from the Other Side",
    "year": 1995,
    "country": "de",
-   "blurb": "Il power più potente e oscuro mai scritto: nessun riempitivo",
+   "blurb": "The most powerful, darkest power metal ever written: no filler",
    "id": "blind-guardian-imaginations-from-the-other-side",
    "artworkUrl": "https://i.discogs.com/FokWH_GIB4eKrkxWh3cgexzUGiC8N0gLXuLH8wRg-xs/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjA4/NC0xNzY4NTc4MTEz/LTU0NDQuanBlZw.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Painkiller",
    "year": 1990,
    "country": "gb",
-   "blurb": "La rinascita in velocità pura: lo speed metal perfetto e definitivo",
+   "blurb": "A rebirth in pure velocity: speed metal perfected and definitive",
    "id": "judas-priest-painkiller",
    "artworkUrl": "https://i.discogs.com/8e1hbmfqmuQbdB-VWVjePznPweYw7VV3VFO-NwpeV4Y/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjAz/MDk2LTE1MTQ3MDcy/OTgtNzM3My5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Nightfall in Middle-Earth",
    "year": 1998,
    "country": "de",
-   "blurb": "Il Silmarillion in musica: il concept tolkieniano definitivo",
+   "blurb": "The Silmarillion set to music: the definitive Tolkien concept album",
    "id": "blind-guardian-nightfall-in-middle-earth",
    "artworkUrl": "https://i.discogs.com/hgD1LOviAZiEtyJn5HalCfOZ011fM57e2fqqJznR7xc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjc0/OC0xMzA5NzAxODM5/LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Keeper of the Seven Keys Part I",
    "year": 1987,
    "country": "de",
-   "blurb": "Melodia, velocità e Kiske: il power metal trova la formula",
+   "blurb": "Melody, speed and Kiske: power metal finds its formula",
    "startHere": false,
    "id": "helloween-keeper-of-the-seven-keys-part-i",
    "artworkUrl": "https://i.discogs.com/F_q5K7tx2aQ1pOkWvMJEEnD570dWSbIdxrXzbp0tVdM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwOTA4/Mi0xNzU3ODQ3NDI5/LTU2NDAuanBlZw.jpeg"
@@ -61,7 +62,7 @@
    "title": "Somewhere Far Beyond",
    "year": 1992,
    "country": "de",
-   "blurb": "Speed epico e cori stratificati: i bardi trovano la via",
+   "blurb": "Epic speed and layered choirs: the bards find their way",
    "startHere": false,
    "id": "blind-guardian-somewhere-far-beyond",
    "artworkUrl": "https://i.discogs.com/OWpNRYEO8LThi3Of2_6J9JFpCPg01YCUzvQXiLGLTSs/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mzgx/MTYtMTYyOTMxNjEx/Ni0yNTMxLmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "The Black Halo",
    "year": 2005,
    "country": "us",
-   "blurb": "Faust in chiave power-prog: eleganza e voce di Khan al vertice",
+   "blurb": "Faust reimagined as power-prog: elegance and Khan's voice at their peak",
    "startHere": false,
    "id": "kamelot-the-black-halo",
    "artworkUrl": "https://i.discogs.com/QUFsZA1PO6f5voosR5LnXEiXaZxsjgLPSe8WcEw1cx8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjAx/My0xNTU0NzUxMzQ4/LTQxMDUuanBlZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "Heavy Metal Maniac",
    "year": 1983,
    "country": "ca",
-   "blurb": "Lo speed metal canadese delle origini: rozzo e fulmineo",
+   "blurb": "The origins of Canadian speed metal: raw and lightning-fast",
    "startHere": false,
    "id": "exciter-heavy-metal-maniac",
    "artworkUrl": "https://i.discogs.com/9tFQog1s5j19xxtgEo7vpd0jn4DEesu4ARBHeNuRPQg/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDI1/MTctMTUyNDQ4NDM4/Mi00MDAzLmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Walls of Jericho",
    "year": 1985,
    "country": "de",
-   "blurb": "Speed teutonico pre-Kiske: la rampa di lancio del power europeo",
+   "blurb": "Pre-Kiske Teutonic speed: the launchpad for European power metal",
    "startHere": false,
    "id": "helloween-walls-of-jericho",
    "artworkUrl": "https://i.discogs.com/RU2CGKJ1odx3yBiC41xVgkathA5Lw62DMgDcJmM6mJ4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MTkz/My0xNjI5NTYxNzkx/LTkzMDIuanBlZw.jpeg"
@@ -101,7 +102,7 @@
    "title": "Land of the Free",
    "year": 1995,
    "country": "de",
-   "blurb": "Hansen riparte da zero: power solare e diretto",
+   "blurb": "Hansen starts over: sunny, direct power metal",
    "startHere": false,
    "id": "gamma-ray-land-of-the-free",
    "artworkUrl": "https://i.discogs.com/DxavMnXcJAjB19FNy4pSbAYzLEn0twmrEpMIEaV6OFI/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTY2/Ny0xNDM0MjI0NDM0/LTgyNDEuanBlZw.jpeg"
@@ -111,7 +112,7 @@
    "title": "Death or Glory",
    "year": 1989,
    "country": "de",
-   "blurb": "Pirati e speed metal quadrato: onestà teutonica assoluta",
+   "blurb": "Pirates and square-cut speed metal: absolute Teutonic sincerity",
    "startHere": false,
    "id": "running-wild-death-or-glory",
    "artworkUrl": "https://i.discogs.com/tODmcNGUTy4JxbQbgazzb3fWhO-WpN6cVhDGo-AOlEk/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTAx/NS0xNzM1NTEyNzg0/LTU5MzMuanBlZw.jpeg"
@@ -121,7 +122,7 @@
    "title": "Thundersteel",
    "year": 1988,
    "country": "us",
-   "blurb": "Power americano ad alta quota: velocità e acuti senza barocchismi",
+   "blurb": "American power at high altitude: velocity and high notes without baroque excess",
    "startHere": false,
    "id": "riot-thundersteel",
    "artworkUrl": "https://i.discogs.com/R9EnYoWRJHdMNeT4ci4aC8MrxolIhXbNl_c5Y50jsM4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODc2/MDctMTM5ODc5NDUy/OC0yNjE0LmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Hall of the Mountain King",
    "year": 1987,
    "country": "us",
-   "blurb": "Heavy-power teatrale: i fratelli Oliva al massimo della grinta",
+   "blurb": "Theatrical heavy-power: the Oliva brothers at their fiercest",
    "startHere": false,
    "id": "savatage-hall-of-the-mountain-king",
    "artworkUrl": "https://i.discogs.com/704JTmBUeorRjQqJOvYprqMButXzWXZctGO0URM7EPo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mjk0/MC0xNzU3Nzc2MjE5/LTMwNjcuanBlZw.jpeg"
@@ -141,7 +142,7 @@
    "title": "Hail to England",
    "year": 1984,
    "country": "us",
-   "blurb": "Epica muscolare senza ironia: prendere o lasciare",
+   "blurb": "Muscular epic without irony: take it or leave it",
    "startHere": false,
    "id": "manowar-hail-to-england",
    "artworkUrl": "https://i.discogs.com/AL8sV17NRkFoEbVpVl1zeTza-kT8PYdxpMGvAFfNXTo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MjEx/MzMtMTM5MjkzMDE1/My04OTAyLmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Holy Land",
    "year": 1996,
    "country": "br",
-   "blurb": "Power progressivo con ritmi brasiliani: esotismo riuscito",
+   "blurb": "Progressive power metal with Brazilian rhythms: a successful exoticism",
    "startHere": false,
    "id": "angra-holy-land",
    "artworkUrl": "https://i.discogs.com/VEnwr43nhvaCs8SOg9AAN71DZ16VsBtF-RgM85uOsGo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTUy/NDYtMTM0NzM1OTkx/MS01NzczLmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Visions",
    "year": 1997,
    "country": "fi",
-   "blurb": "Neoclassicismo finlandese: tastiere e chitarra al servizio della melodia",
+   "blurb": "Finnish neoclassicism: keyboards and guitar in service of melody",
    "startHere": false,
    "id": "stratovarius-visions",
    "artworkUrl": "https://i.discogs.com/E4sygqWzyKc_8hqzQHe-hN9CH5jQ1FOCRfLrg_5OmXw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Nzg0/Ny0xNTI5MjY4ODg5/LTY4NzcuanBlZw.jpeg"
@@ -171,7 +172,7 @@
    "title": "Symphony of Enchanted Lands",
    "year": 1998,
    "country": "it",
-   "blurb": "Colonna sonora fantasy all'italiana: l'eccesso sinfonico come stile",
+   "blurb": "An Italian fantasy film score: symphonic excess as style",
    "startHere": false,
    "id": "rhapsody-symphony-of-enchanted-lands",
    "artworkUrl": "https://i.discogs.com/vD41z5ZjFbGkd6OqZFxTAzif7qIzFupjNECpjOau0IQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMTgy/Ny0xNjAwNzcyMTIx/LTg0OTIuanBlZw.jpeg"
@@ -181,7 +182,7 @@
    "title": "Glory to the Brave",
    "year": 1997,
    "country": "se",
-   "blurb": "Il revival che risveglia il power negli anni del nu metal",
+   "blurb": "The revival that reawakens power metal during the nu metal years",
    "startHere": false,
    "id": "hammerfall-glory-to-the-brave",
    "artworkUrl": "https://i.discogs.com/HQMWI-B8Alz-4Dp9hz93d4UUirA_i4Zd88A6kFP_syc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDMy/OC0xNDI0Mzg1Nzgx/LTc1MDAuanBlZw.jpeg"
@@ -191,7 +192,7 @@
    "title": "Ecliptica",
    "year": 1999,
    "country": "fi",
-   "blurb": "Power veloce e giovanile: melodie che restano",
+   "blurb": "Fast, youthful power metal: melodies that stick",
    "startHere": false,
    "id": "sonata-arctica-ecliptica",
    "artworkUrl": "https://i.discogs.com/3Wt8X576KopKNORwec-8ljzhNbv0-LzqxP-W35wCcDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NzAy/Ni0xNzc0Nzc4ODk5/LTQyODgucG5n.jpeg"
@@ -201,7 +202,7 @@
    "title": "Night of the Stormrider",
    "year": 1991,
    "country": "us",
-   "blurb": "Tra thrash e power: riff triplicati e ambizione narrativa",
+   "blurb": "Between thrash and power: tripled riffs and narrative ambition",
    "startHere": false,
    "id": "iced-earth-night-of-the-stormrider",
    "artworkUrl": "https://i.discogs.com/wI783l_w8APigxwlKDMnE6amJLHpzv1o44aibhnl3TQ/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMDU3/My0xNzU3MjUyMjA1/LTUyOTUuanBlZw.jpeg"

@@ -7,14 +7,15 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Opera: 24 album essenziali.",
+ "intro": "Opera fuses drama, poetry and orchestral music into a single stage art, born in Florence around 1600 and refined across four centuries by Monteverdi, Mozart, Verdi, Wagner and Puccini. This room gathers landmark studio and live recordings, spanning Italian bel canto, German music drama and 20th-century modernism, chosen for performances that define how each work should sound.",
+ "history": "Opera began around 1600 in Florence, when composers like Jacopo Peri attempted to revive Greek tragedy through sung drama; Monteverdi's L'Orfeo (1607) is the earliest surviving masterpiece of the form. Italian opera developed through the 18th century into the elaborate vocal display of Handel and the dramatic clarity of Mozart, while the 19th century saw Rossini's comic brilliance, Verdi's dramatic compression and Wagner's total music-drama, the Gesamtkunstwerk, redefine what opera could contain, culminating in the sprawling mythology of the Ring cycle.\n\nRecording technology transformed how audiences experienced opera, and the mid-20th century became a golden age of documentation: Maria Callas redefined bel canto interpretation on studio and live recordings, Herbert von Karajan and Georg Solti built landmark studio productions with the Vienna and Berlin Philharmonics, and Decca's Solti Ring, produced by John Culshaw, remains the most ambitious recording project in classical music history. Alongside the Italian and German mainstream, the century's most radical composers -- Berg, Britten, Debussy -- proved opera could still evolve, while the historically informed performance movement, led by conductors like Gardiner and Jacobs, later restored Baroque opera to the modern stage.",
  "albums": [
   {
    "artist": "Wolfgang Amadeus Mozart",
    "title": "Don Giovanni (Giulini, Philharmonia)",
    "year": 1959,
    "country": "it",
-   "blurb": "Cast irripetibile e tensione morale: il Don Giovanni del secolo.",
+   "blurb": "An unrepeatable cast and moral tension: the Don Giovanni of the century",
    "id": "wolfgang-amadeus-mozart-don-giovanni-giulini-philharmonia"
   },
   {
@@ -22,7 +23,7 @@
    "title": "Tosca (Callas, Di Stefano, Gobbi, De Sabata)",
    "year": 1953,
    "country": "it",
-   "blurb": "Il disco d'opera più celebre mai inciso. Punto.",
+   "blurb": "The most celebrated opera recording ever made. Full stop.",
    "startHere": true,
    "id": "giacomo-puccini-tosca-callas-di-stefano-gobbi-de-sabata",
    "artworkUrl": "https://i.discogs.com/KApuNyarvh-ri94ILv-IuxJQw0d_UxDoZPrKA8mdq34/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTU4/OTMtMTQzMTYzMTQy/Ni0xNTgyLmpwZWc.jpeg"
@@ -32,7 +33,7 @@
    "title": "Der Ring des Nibelungen (Georg Solti, Wiener Phil)",
    "year": 1965,
    "country": "xx",
-   "blurb": "Il progetto discografico più ambizioso di sempre: Decca e Culshaw.",
+   "blurb": "The most ambitious recording project ever attempted: Decca and Culshaw",
    "id": "richard-wagner-der-ring-des-nibelungen-georg-solti-wiener-phil"
   },
   {
@@ -40,7 +41,7 @@
    "title": "Le nozze di Figaro (Erich Kleiber, Wiener Phil)",
    "year": 1955,
    "country": "xx",
-   "blurb": "La prima grande Nozze in studio: grazia viennese, teatro vero.",
+   "blurb": "The first great studio Figaro: Viennese grace, real theater",
    "id": "wolfgang-amadeus-mozart-le-nozze-di-figaro-erich-kleiber-wiener-phil"
   },
   {
@@ -48,7 +49,7 @@
    "title": "La traviata (Callas, Giulini, Scala live)",
    "year": 1955,
    "country": "it",
-   "blurb": "La Traviata di Visconti alla Scala: Callas fa piangere l'orchestra.",
+   "blurb": "Visconti's Traviata at La Scala: Callas makes the orchestra weep",
    "id": "giuseppe-verdi-la-traviata-callas-giulini-scala-live",
    "artworkUrl": "https://i.discogs.com/kFhGqF3VFUXI5F_N4Nf-7ey13VuTySvBcofgrTIZ8bc/rs:fit/g:sm/q:90/h:472/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NDg3/NTktMTQ0NTg5Njcw/NS05NTU5LmpwZWc.jpeg"
   },
@@ -57,7 +58,7 @@
    "title": "La bohème (Beecham, Björling, De los Ángeles)",
    "year": 1956,
    "country": "xx",
-   "blurb": "Registrata in fretta a New York: miracolo di poesia involontaria.",
+   "blurb": "Recorded in a rush in New York: an accidental miracle of poetry",
    "id": "giacomo-puccini-la-boheme-beecham-bjorling-de-los-angeles",
    "artworkUrl": "https://i.discogs.com/rrNkGPxkvBTQ9UYQjxfiNKBegd84ETxb3_zLHkczDes/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MTgz/NTUtMTUzODA2NjE0/OS0yNTI1LmpwZWc.jpeg"
   },
@@ -66,7 +67,7 @@
    "title": "Il flauto magico (Otto Klemperer, Philharmonia)",
    "year": 1964,
    "country": "de",
-   "blurb": "Solennità massonica e cast stellare: la scelta di riferimento.",
+   "blurb": "Masonic solemnity and a stellar cast: the reference recording",
    "startHere": false,
    "id": "wolfgang-amadeus-mozart-il-flauto-magico-otto-klemperer-philharmonia"
   },
@@ -75,7 +76,7 @@
    "title": "Otello (Karajan, Del Monaco, Tebaldi)",
    "year": 1961,
    "country": "xx",
-   "blurb": "Del Monaco è Otello: tuono vocale che non si replica.",
+   "blurb": "Del Monaco is Otello: a vocal thunder never matched since",
    "startHere": false,
    "id": "giuseppe-verdi-otello-karajan-del-monaco-tebaldi",
    "artworkUrl": "https://i.discogs.com/h4c2x-qCPuCgPZ64oqTrCFXAxSK1JqpJMxZBosk6pLA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTEw/MjEtMTU3NTAxMjY1/MC03ODMxLmpwZWc.jpeg"
@@ -85,7 +86,7 @@
    "title": "Rigoletto (Gobbi, Callas, Serafin)",
    "year": 1955,
    "country": "it",
-   "blurb": "Gobbi, il baritono attore: il Rigoletto della vita.",
+   "blurb": "Gobbi, the baritone-actor: the Rigoletto of a lifetime",
    "startHere": false,
    "id": "giuseppe-verdi-rigoletto-gobbi-callas-serafin",
    "artworkUrl": "https://i.discogs.com/zgE9zDub9I4NLJ8jLTsnJmKMczC_Z2eWlOUZj3nCVZ8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDky/NTkyLTE2MDMyOTY2/MDYtNzQyMC5qcGVn.jpeg"
@@ -95,7 +96,7 @@
    "title": "Tristan und Isolde (Furtwängler, Flagstad)",
    "year": 1952,
    "country": "de",
-   "blurb": "Il Tristano metafisico: Furtwängler e Flagstad al congedo.",
+   "blurb": "The metaphysical Tristan: Furtwängler and Flagstad's farewell",
    "startHere": false,
    "id": "richard-wagner-tristan-und-isolde-furtwangler-flagstad",
    "artworkUrl": "https://i.discogs.com/hquXzu4tJvLjBKVBQv7FRnFvv23BYBNs3pzFSlgz2bs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1MDIx/MTEtMTQ4MTY4MjUw/My04Njk2LmpwZWc.jpeg"
@@ -105,7 +106,7 @@
    "title": "Parsifal (Knappertsbusch, Bayreuth)",
    "year": 1962,
    "country": "de",
-   "blurb": "Il rito di Bayreuth catturato in presa diretta Philips.",
+   "blurb": "The Bayreuth ritual captured live for Philips",
    "startHere": false,
    "id": "richard-wagner-parsifal-knappertsbusch-bayreuth",
    "artworkUrl": "https://i.discogs.com/wcBHyH2vTuanFbDjrgvF4vQwnvWQ1jXPYVRdWnMhBog/rs:fit/g:sm/q:90/h:468/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MDM5/NzMtMTM3ODk5MjQx/Ni00MTU0LmpwZWc.jpeg"
@@ -115,7 +116,7 @@
    "title": "Carmen (Beecham, Victoria de los Ángeles)",
    "year": 1959,
    "country": "xx",
-   "blurb": "Una Carmen sensuale senza volgarità: eleganza francese via Beecham.",
+   "blurb": "A sensual Carmen without vulgarity: French elegance via Beecham",
    "startHere": false,
    "id": "georges-bizet-carmen-beecham-victoria-de-los-angeles"
   },
@@ -124,7 +125,7 @@
    "title": "Lucia di Lammermoor (Callas, Karajan, Berlino live)",
    "year": 1955,
    "country": "it",
-   "blurb": "Il live berlinese: la follia di Callas al calor bianco.",
+   "blurb": "The Berlin live recording: Callas's madness at white heat",
    "startHere": false,
    "id": "gaetano-donizetti-lucia-di-lammermoor-callas-karajan-berlino-live"
   },
@@ -133,7 +134,7 @@
    "title": "Norma (Callas, Serafin)",
    "year": 1954,
    "country": "it",
-   "blurb": "Il ruolo con cui Callas ha ridefinito il belcanto.",
+   "blurb": "The role with which Callas redefined bel canto",
    "startHere": false,
    "id": "vincenzo-bellini-norma-callas-serafin",
    "artworkUrl": "https://i.discogs.com/pvYIUzepyz-Ex0Juivc5m9NEn9WBw2go-gvlvjMqtH4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MzE0/OTgtMTQ4MDE3NzU5/OS03NTQwLmpwZWc.jpeg"
@@ -143,7 +144,7 @@
    "title": "Der Rosenkavalier (Karajan, Schwarzkopf)",
    "year": 1956,
    "country": "xx",
-   "blurb": "La Marescialla di Schwarzkopf: tempo che passa fatto voce.",
+   "blurb": "Schwarzkopf's Marschallin: time passing made voice",
    "startHere": false,
    "id": "richard-strauss-der-rosenkavalier-karajan-schwarzkopf",
    "artworkUrl": "https://i.discogs.com/oxjIW0BYXv-uYFl7B4skVjY7aydceLrp2laMXmnQMQs/rs:fit/g:sm/q:90/h:505/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2OTcw/MjgtMTQ1OTk3NTU5/OC0yNTk2LmpwZWc.jpeg"
@@ -153,7 +154,7 @@
    "title": "Peter Grimes (dir. Benjamin Britten)",
    "year": 1958,
    "country": "xx",
-   "blurb": "L'autore dirige, Pears è Grimes: l'opera inglese moderna.",
+   "blurb": "The composer conducts, Pears is Grimes: modern English opera",
    "startHere": false,
    "id": "benjamin-britten-peter-grimes-dir-benjamin-britten"
   },
@@ -162,7 +163,7 @@
    "title": "Così fan tutte (Karl Böhm, Schwarzkopf)",
    "year": 1962,
    "country": "xx",
-   "blurb": "Cinismo e grazia in equilibrio: Böhm nel suo Mozart.",
+   "blurb": "Cynicism and grace in balance: Böhm in his own Mozart",
    "startHere": false,
    "id": "wolfgang-amadeus-mozart-cosi-fan-tutte-karl-bohm-schwarzkopf"
   },
@@ -171,7 +172,7 @@
    "title": "Falstaff (Karajan, Gobbi, Schwarzkopf)",
    "year": 1956,
    "country": "xx",
-   "blurb": "La commedia finale di Verdi con precisione da orologiaio.",
+   "blurb": "Verdi's final comedy with a watchmaker's precision",
    "startHere": false,
    "id": "giuseppe-verdi-falstaff-karajan-gobbi-schwarzkopf"
   },
@@ -180,7 +181,7 @@
    "title": "Il barbiere di Siviglia (Abbado, Berganza)",
    "year": 1971,
    "country": "it",
-   "blurb": "Rossini ripulito dalle incrostazioni: brio e stile.",
+   "blurb": "Rossini stripped of its encrustations: wit and style",
    "startHere": false,
    "id": "gioachino-rossini-il-barbiere-di-siviglia-abbado-berganza"
   },
@@ -189,7 +190,7 @@
    "title": "Wozzeck (Karl Böhm, Fischer-Dieskau)",
    "year": 1965,
    "country": "de",
-   "blurb": "L'opera espressionista chiave, con un protagonista lancinante.",
+   "blurb": "The key expressionist opera, with a searing lead performance",
    "startHere": false,
    "id": "alban-berg-wozzeck-karl-bohm-fischer-dieskau",
    "artworkUrl": "https://i.discogs.com/SWxwogD-AxMf_P_a5OQ6Z2NtRN6JQvkLdAslXrXMuJg/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzUx/NzYtMTI3MTM1Nzk3/MS5qcGVn.jpeg"
@@ -199,7 +200,7 @@
    "title": "Pelléas et Mélisande (Roger Désormière)",
    "year": 1941,
    "country": "fr",
-   "blurb": "Inciso nella Parigi occupata: lo stile francese alla fonte.",
+   "blurb": "Recorded in occupied Paris: French style at its source",
    "startHere": false,
    "id": "claude-debussy-pelleas-et-melisande-roger-desormiere",
    "artworkUrl": "https://i.discogs.com/ow0ZYaJyzh6lg8oRTTgFWZDpn5tgb9TYg4f9C9jBU-g/rs:fit/g:sm/q:90/h:519/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyODIy/OTgtMTQ3NzkwNDAx/My05NjMxLmpwZWc.jpeg"
@@ -209,7 +210,7 @@
    "title": "L'Orfeo (John Eliot Gardiner)",
    "year": 1987,
    "country": "xx",
-   "blurb": "La prima grande opera della storia, in lettura filologica viva.",
+   "blurb": "The first great opera in history, in a vivid period-instrument reading",
    "startHere": false,
    "id": "claudio-monteverdi-l-orfeo-john-eliot-gardiner",
    "artworkUrl": "https://i.discogs.com/o7gecYvD2SqvNsMVObJoGodAyax03vZk3gC9ozInwwo/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDYx/NjQtMTM2NDc3NDY5/OS0zNjI4LmpwZWc.jpeg"
@@ -219,7 +220,7 @@
    "title": "Dido and Aeneas (Janet Baker, Anthony Lewis)",
    "year": 1961,
    "country": "xx",
-   "blurb": "Il lamento di Didone: Baker lo rese immortale.",
+   "blurb": "Dido's Lament: Baker made it immortal",
    "startHere": false,
    "id": "henry-purcell-dido-and-aeneas-janet-baker-anthony-lewis",
    "artworkUrl": "https://i.discogs.com/WBuIV8jXras-G4DHP7XlyBSds78Kt2pHR5as3OsiXk0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzM0/NTYtMTQzNjQ0OTU2/OS00Mzg0LmpwZWc.jpeg"
@@ -229,7 +230,7 @@
    "title": "Giulio Cesare (René Jacobs)",
    "year": 1991,
    "country": "be",
-   "blurb": "La riscoperta barocca compiuta: teatro degli affetti integrale.",
+   "blurb": "The Baroque rediscovery completed: theater of the affections in full",
    "startHere": false,
    "id": "georg-friedrich-handel-giulio-cesare-rene-jacobs"
   }

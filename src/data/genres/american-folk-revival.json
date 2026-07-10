@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Folk Revival americano: 22 album essenziali.",
+ "intro": "The folk revival turned traditional ballads, work songs and protest music into the sound of postwar American conscience, carried from Depression-era field recordings into Greenwich Village coffeehouses and the civil rights movement. Woody Guthrie and Pete Seeger supplied its founding ethics; Bob Dylan, arriving in New York in 1961, would push it toward literary ambition and eventually beyond folk altogether.",
+ "history": "The revival's roots trace to Woody Guthrie's Dust Bowl Ballads and Lead Belly's songbook of Black American tradition, both preserved and popularized by folklorists and later reactivated by the Weavers, whose 1957 Carnegie Hall concert reignited interest in folk music after McCarthy-era blacklisting had silenced Pete Seeger and his peers. By the late 1950s the Kingston Trio had turned folk into commercial pop, while Greenwich Village's coffeehouse circuit — anchored by Dave Van Ronk, the self-styled 'mayor of MacDougal Street' — incubated a more purist, tradition-steeped scene that a young Bob Dylan entered in 1961, absorbing Guthrie's persona and Odetta's vocal power.\n\nDylan's rapid evolution from topical protest singer to allusive, electric songwriter defined the revival's arc and eventual fracture: Phil Ochs and Tom Paxton carried the explicitly political 'topical song' tradition forward even as Dylan moved toward interiority on Another Side of Bob Dylan. Joan Baez, Judy Collins and Peter, Paul and Mary brought the movement's ballads to the pop charts and tied it explicitly to civil rights activism, while singers like Buffy Sainte-Marie and Richie Havens expanded its emotional and cultural range. The folk revival's legacy is foundational to everything that followed: singer-songwriter confessionalism, protest music's political vocabulary, and the very idea that popular song could carry serious literary weight.",
  "albums": [
   {
    "artist": "Bob Dylan",
    "title": "The Freewheelin' Bob Dylan",
    "year": 1963,
    "country": "xx",
-   "blurb": "Il songwriting moderno nasce qui: protesta, amore e visione",
+   "blurb": "Modern songwriting is born here: protest, love and vision",
    "id": "bob-dylan-the-freewheelin-bob-dylan",
    "artworkUrl": "https://i.discogs.com/4ZoFrE5Qdh9YeHnvxMVZLeGXTHktcZGM6Yo2ZwfvwyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODE1/ODM2LTE1MzM2OTE5/NTAtODcyMi5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Dust Bowl Ballads",
    "year": 1940,
    "country": "xx",
-   "blurb": "Il primo concept folk americano: la Depressione raccontata da dentro",
+   "blurb": "The first American folk concept album: the Depression told from inside",
    "startHere": true,
    "id": "woody-guthrie-dust-bowl-ballads",
    "artworkUrl": "https://i.discogs.com/2M7Fy6DtIgDEmrXjmo-WqdGgHJrtZqJ_YxNQ0A-7MBs/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzkw/NzA1LTE1MDQzNzE4/MDYtNDEyNC5qcGVn.jpeg"
@@ -33,7 +34,7 @@
    "title": "The Times They Are A-Changin'",
    "year": 1964,
    "country": "xx",
-   "blurb": "Il Dylan di protesta più severo e concentrato",
+   "blurb": "Dylan's most stern and focused protest record",
    "id": "bob-dylan-the-times-they-are-a-changin",
    "artworkUrl": "https://i.discogs.com/gDtdg5lLqZvbjjb9gJYVBelWiywrUS6HmJr_joogFcA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTA0/MC0xMjY0MjQ1NjQ5/LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Joan Baez",
    "year": 1960,
    "country": "xx",
-   "blurb": "Il soprano che porta le ballate tradizionali nelle classifiche",
+   "blurb": "The soprano who brought traditional ballads onto the charts",
    "id": "joan-baez-joan-baez",
    "artworkUrl": "https://i.discogs.com/Ml-2w_crC8A90D0gbbXa27KYUo4ontp0gL6TqShPA48/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MzY0/Ni0xNjEyNTE1NTkw/LTQ2NjIuanBlZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "I Ain't Marching Anymore",
    "year": 1965,
    "country": "xx",
-   "blurb": "Il topical song al massimo di lucidità e ironia politica",
+   "blurb": "Topical song at its most lucid and politically ironic",
    "id": "phil-ochs-i-ain-t-marching-anymore",
    "artworkUrl": "https://i.discogs.com/1ib2DgiWTq_7fntRmFSrm9PpIYdxDwF7Sgw-ks4hFPQ/rs:fit/g:sm/q:90/h:620/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTkz/NjQtMTYyNDMxMjMw/OC02ODQ3LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Another Side of Bob Dylan",
    "year": 1964,
    "country": "xx",
-   "blurb": "L'addio alla protesta: verso l'interiorità, ancora in acustico",
+   "blurb": "The farewell to protest: toward interiority, still acoustic",
    "startHere": false,
    "id": "bob-dylan-another-side-of-bob-dylan",
    "artworkUrl": "https://i.discogs.com/siD0HaZzapflZGLUkHDeZUsb2JX4nznchafa3yinnN0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODM3/OTEtMTQzOTE0MTY4/MS0yMjc1LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "Where Did You Sleep Last Night",
    "year": 1996,
    "country": "xx",
-   "blurb": "Il repertorio-fonte del revival: dodici corde e tradizione nera",
+   "blurb": "The revival's source repertoire: twelve strings and Black tradition",
    "startHere": false,
    "id": "lead-belly-where-did-you-sleep-last-night",
    "artworkUrl": "https://i.discogs.com/euxIP35BHGO7sVpwJ284ayAMewNRSUMUQHtN06UV3ZM/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDgx/NzMtMTI4MjM3ODE4/Ni5qcGVn.jpeg"
@@ -80,7 +81,7 @@
    "title": "We Shall Overcome",
    "year": 1963,
    "country": "xx",
-   "blurb": "La Carnegie Hall del 1963: il folk come movimento civile",
+   "blurb": "The 1963 Carnegie Hall concert: folk as civil rights movement",
    "startHere": false,
    "id": "pete-seeger-we-shall-overcome",
    "artworkUrl": "https://i.discogs.com/EGE9W_ll6ECf_kCVsf_GEhbKZxjH7YirPrWirp8njUk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTgy/OTYtMTI5OTA5NjE5/My5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "The Weavers at Carnegie Hall",
    "year": 1957,
    "country": "xx",
-   "blurb": "Il concerto che riaccende il folk americano dopo il maccartismo",
+   "blurb": "The concert that reignites American folk after McCarthyism",
    "startHere": false,
    "id": "the-weavers-the-weavers-at-carnegie-hall",
    "artworkUrl": "https://i.discogs.com/rvK5uttc_m67Tw14xoFtZCpPIBTlDxe88xvkU085InI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjUz/NDEtMTcxNTA1OTkz/NC01MzQyLmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "It's My Way!",
    "year": 1964,
    "country": "ca",
-   "blurb": "Debutto ferocemente originale: Universal Soldier e Cod'ine",
+   "blurb": "A fiercely original debut: Universal Soldier and Cod'ine",
    "startHere": false,
    "id": "buffy-sainte-marie-it-s-my-way",
    "artworkUrl": "https://i.discogs.com/08JuyCMJFhMImHqUcWN0krbWJfpgwUpw7HNutLVwWh8/rs:fit/g:sm/q:90/h:312/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDg3/NTktMTI2NDQ2OTk3/NS5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "Tim Hardin 1",
    "year": 1966,
    "country": "xx",
-   "blurb": "Folk-blues intimo: Reason to Believe e la scrittura confessionale",
+   "blurb": "Intimate folk-blues: Reason to Believe and confessional songwriting",
    "startHere": false,
    "id": "tim-hardin-tim-hardin-1",
    "artworkUrl": "https://i.discogs.com/SvO--nbnKIajRwIm3XZ0xyg8gk1CYjkEA1NMymvewaM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mjcw/ODMtMTI3MTE4OTAw/MS5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Bob Dylan",
    "year": 1962,
    "country": "xx",
-   "blurb": "Il debutto di cover folk-blues con due originali profetici",
+   "blurb": "The folk-blues cover debut with two prophetic originals",
    "startHere": false,
    "id": "bob-dylan-bob-dylan",
    "artworkUrl": "https://i.discogs.com/YKsgzkOzHi-TKIKu9DPXKQ5Oe5n1AsA73CDxVgXqc44/rs:fit/g:sm/q:90/h:503/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODk1/MDQtMTIwMDI1NzQ3/MC5qcGVn.jpeg"
@@ -130,7 +131,7 @@
    "title": "Odetta Sings Ballads and Blues",
    "year": 1956,
    "country": "xx",
-   "blurb": "La voce che ha convertito Dylan al folk",
+   "blurb": "The voice that converted Dylan to folk",
    "startHere": false,
    "id": "odetta-odetta-sings-ballads-and-blues",
    "artworkUrl": "https://i.discogs.com/5VXx7pY6tcckyTbi1bBUTsuPsEsLWG-bF81ndiAJBOM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODA1/NDItMTQ4MzY1MTI0/Ny02MzA5LmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Ramblin' Boy",
    "year": 1964,
    "country": "xx",
-   "blurb": "L'artigiano del Village: standard folk scritti come tradizionali",
+   "blurb": "The Village's craftsman: folk standards written as if traditional",
    "startHere": false,
    "id": "tom-paxton-ramblin-boy",
    "artworkUrl": "https://i.discogs.com/YfikN9FGkAfH5euM9cE9jVWMPEjxPMC-hrAQvFn-wlc/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzE5/MjEtMTQ5OTQ2Njky/NC0zODE0LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Peter Paul and Mary",
    "year": 1962,
    "country": "xx",
-   "blurb": "Il folk d'armonia che porta il Village in cima alle classifiche",
+   "blurb": "Harmony folk that brought the Village to the top of the charts",
    "startHere": false,
    "id": "peter-paul-and-mary-peter-paul-and-mary",
    "artworkUrl": "https://i.discogs.com/MM6LtdFdttwhpfMHLiRj8XcfUPNTV-B8LWV0GNW7Esw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODY4/MjctMTQwNjI1MjQ3/OC05MTcyLmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "The Kingston Trio at Large",
    "year": 1959,
    "country": "xx",
-   "blurb": "Il boom commerciale del folk: da qui parte tutto il revival",
+   "blurb": "Folk's commercial boom: the whole revival starts from here",
    "startHere": false,
    "id": "the-kingston-trio-the-kingston-trio-at-large",
    "artworkUrl": "https://i.discogs.com/jCmHowBDgLH4zDRPWg27pJbkORBzev5loOuBA600xkY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NjU4/NjgtMTM4NDE5MTgx/My0zNDg1LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Inside Dave Van Ronk",
    "year": 1964,
    "country": "xx",
-   "blurb": "Il sindaco di MacDougal Street: blues e ballate da mentore del Village",
+   "blurb": "The mayor of MacDougal Street: blues and ballads from the Village's mentor",
    "startHere": false,
    "id": "dave-van-ronk-inside-dave-van-ronk",
    "artworkUrl": "https://i.discogs.com/bHjrekTBC7pyD3f_hHNMvAfMae1Cs00RcbBZmE7I46o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjEx/OTQtMTI4MzEzODYx/MC5qcGVn.jpeg"
@@ -180,7 +181,7 @@
    "title": "Mixed Bag",
    "year": 1966,
    "country": "xx",
-   "blurb": "Ritmica di chitarra inconfondibile e riletture magistrali",
+   "blurb": "Unmistakable guitar rhythm and masterful reinterpretations",
    "startHere": false,
    "id": "richie-havens-mixed-bag",
    "artworkUrl": "https://i.discogs.com/ciA7SUiqWuIBDsDPifAS2CFheO_4OXpTDajOHHgZll0/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTY0/OTYtMTI4MjAwMjE5/Mi5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "In My Life",
    "year": 1966,
    "country": "xx",
-   "blurb": "Il folk da camera che scopre Cohen prima di tutti",
+   "blurb": "Chamber folk that discovered Cohen before anyone else",
    "startHere": false,
    "id": "judy-collins-in-my-life",
    "artworkUrl": "https://i.discogs.com/zLnEtInQTAunATaBU5azCK7Ba4lLL7La1_pOxJ6I9gM/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc2/ODctMTM2NzkzNzU4/My0zNzAyLmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Fred Neil",
    "year": 1967,
    "country": "xx",
-   "blurb": "Baritono abissale tra folk e blues: Dolphins ed Everybody's Talkin'",
+   "blurb": "An abyssal baritone between folk and blues: Dolphins and Everybody's Talkin'",
    "startHere": false,
    "id": "fred-neil-fred-neil",
    "artworkUrl": "https://i.discogs.com/RnO9T13g_giLPO43O-N6eYKXukJ5eMsBAVNSC4CCK-s/rs:fit/g:sm/q:90/h:472/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTIz/MTEtMTMxNjM1MzI1/MC5qcGVn.jpeg"
@@ -210,7 +211,7 @@
    "title": "Jack Takes the Floor",
    "year": 1958,
    "country": "xx",
-   "blurb": "L'anello tra Guthrie e Dylan, registrato a Londra",
+   "blurb": "The missing link between Guthrie and Dylan, recorded in London",
    "startHere": false,
    "id": "ramblin-jack-elliott-jack-takes-the-floor",
    "artworkUrl": "https://i.discogs.com/tRtbxUpJyrGxKCuAVz17LRJunoplvo2rXceuEEygf8I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NDU5/MzEtMTQ4MzA2MDk1/OC0yNzg2LmpwZWc.jpeg"
@@ -220,7 +221,7 @@
    "title": "Four Strong Winds",
    "year": 1964,
    "country": "ca",
-   "blurb": "Il duo canadese e una title track diventata standard",
+   "blurb": "The Canadian duo and a title track that became a standard",
    "startHere": false,
    "id": "ian-sylvia-four-strong-winds",
    "artworkUrl": "https://i.discogs.com/6vsT1EaZJFHdFOl0VU_0VP27iXMDALkZWSOLI7NCLq4/rs:fit/g:sm/q:90/h:488/w:492/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MjU3/OTYtMTQ4NjkyMzky/Ny03Njg0LmpwZWc.jpeg"

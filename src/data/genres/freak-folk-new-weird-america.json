@@ -7,14 +7,14 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Freak Folk & New Weird America: 22 album essenziali.",
+ "intro": "Freak folk, dubbed \"New Weird America\" by critic David Keenan, revived acoustic songcraft in the early 2000s through a haze of psychedelia, home-recorded intimacy, and rural mysticism. Rooted in John Fahey's American Primitive guitar tradition and 1960s-70s outsider folk rediscovered on reissues, it flourished around Devendra Banhart, Joanna Newsom, and Animal Collective in scenes stretching from Brooklyn to San Francisco and Philadelphia. Its warble-voiced, unpolished aesthetic treated the folk song as raw material for eccentric, communal reinvention.",
  "albums": [
   {
    "artist": "Animal Collective",
    "title": "Sung Tongs",
    "year": 2004,
    "country": "xx",
-   "blurb": "Chitarre acustiche e voci tribali: la New Weird America al suo picco",
+   "blurb": "Acoustic guitars and tribal voices: New Weird America at its peak",
    "startHere": true,
    "id": "animal-collective-sung-tongs",
    "artworkUrl": "https://i.discogs.com/9jRuNkXedmr4tlan54EwNl4C962XCX0S3uHj8thkE5I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODIz/NjE1LTE1MDQ5MzU4/MTUtOTM1OC5qcGVn.jpeg"
@@ -24,7 +24,7 @@
    "title": "Rejoicing in the Hands",
    "year": 2004,
    "country": "xx",
-   "blurb": "Il folletto del freak folk: voce tremula e blues antico",
+   "blurb": "Freak folk's elfin figure: a quavering voice and ancient blues",
    "id": "devendra-banhart-rejoicing-in-the-hands",
    "artworkUrl": "https://i.discogs.com/E7F-fsjDN2CEYeBfD90bjD21TnKZKESwW6U2jLiTdbA/rs:fit/g:sm/q:90/h:492/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MjI4/Ny0xMTk1Mjk1NjEw/LmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "The Milk-Eyed Mender",
    "year": 2004,
    "country": "xx",
-   "blurb": "Il debutto con arpa e voce infantile che spiazza e conquista",
+   "blurb": "A harp-and-childlike-voice debut that disorients and wins you over",
    "id": "joanna-newsom-the-milk-eyed-mender",
    "artworkUrl": "https://i.discogs.com/8UodfPRUPxvNFp7flAQGmcrccyNkIomSjQhAVUWE6-0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODYx/MS0xMjY5NDkyNzM0/LmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Have One on Me",
    "year": 2010,
    "country": "xx",
-   "blurb": "Tripla e monumentale: la Newsom più matura e generosa",
+   "blurb": "Triple and monumental: Newsom at her most mature and generous",
    "startHere": false,
    "id": "joanna-newsom-have-one-on-me",
    "artworkUrl": "https://i.discogs.com/4StBQSn6leBU3ZRULE59vzwOzZa40JGDtY0CYwAKGb4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDgy/ODgtMTI2NzE5MjQ0/NC5qcGVn.jpeg"
@@ -52,7 +52,7 @@
    "title": "La maison de mon rêve",
    "year": 2004,
    "country": "xx",
-   "blurb": "Folk casalingo tra giocattoli e opera: lo strano al femminile",
+   "blurb": "Homemade folk between toys and opera: the feminine side of the strange",
    "startHere": false,
    "id": "cocorosie-la-maison-de-mon-reve",
    "artworkUrl": "https://i.discogs.com/sE6ahXjr60AYJj2a-SPWjnT7lbsXkk9m4IZ0Sj3jVyE/rs:fit/g:sm/q:90/h:550/w:555/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTI3/OC0xMjQ2Nzc1MTcx/LmpwZWc.jpeg"
@@ -62,7 +62,7 @@
    "title": "The Transfiguration of Blind Joe Death",
    "year": 1965,
    "country": "xx",
-   "blurb": "L'American Primitive di Fahey: il nume tutelare di tutta la scena",
+   "blurb": "Fahey's American Primitive: the guiding spirit of the whole scene",
    "startHere": false,
    "id": "john-fahey-the-transfiguration-of-blind-joe-death",
    "artworkUrl": "https://i.discogs.com/gDHBKsWjWk3H_8JWFbrO3nUslCJl1CyT8FlbMSsib80/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTQz/NDAtMTUyNTA0OTA0/Ny00OTM5LmpwZWc.jpeg"
@@ -72,7 +72,7 @@
    "title": "Parallelograms",
    "year": 1970,
    "country": "xx",
-   "blurb": "Psych folk del 1970 riscoperto e canonizzato dai freak folkers",
+   "blurb": "1970 psych folk rediscovered and canonized by the freak folkers",
    "startHere": false,
    "id": "linda-perhacs-parallelograms",
    "artworkUrl": "https://i.discogs.com/iGFH-izZzkbiwYxM-9FXDVakkGO_Izs4p85rk-l-Bd4/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzMx/MzEtMTQ4MzcyOTY0/NS05MTExLmpwZWc.jpeg"
@@ -82,7 +82,7 @@
    "title": "Colour Green",
    "year": 2006,
    "country": "de",
-   "blurb": "Registrazioni casalinghe anni '70 riemerse: intimità assoluta",
+   "blurb": "1970s home recordings resurfaced: absolute intimacy",
    "startHere": false,
    "id": "sibylle-baier-colour-green",
    "artworkUrl": "https://i.discogs.com/5mYQ_GkBT4MZryrJCNLse-Bm-4zCld97iynFryOuUvo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MzY3/ODUtMTQ4Mzk5Njcy/OS0yMDM1LmpwZWc.jpeg"
@@ -92,7 +92,7 @@
    "title": "Kensington Blues",
    "year": 2005,
    "country": "xx",
-   "blurb": "La chitarra American Primitive rinata nel nuovo millennio",
+   "blurb": "American Primitive guitar reborn in the new millennium",
    "startHere": false,
    "id": "jack-rose-kensington-blues",
    "artworkUrl": "https://i.discogs.com/XLMhjBENqL5l5pWorfBuQQh5sioOL24QU8rYExGridg/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTg3/NjEtMTI1ODk1MzAw/NC5qcGVn.jpeg"
@@ -102,7 +102,7 @@
    "title": "II",
    "year": 2006,
    "country": "xx",
-   "blurb": "Acid folk di Philadelphia: il lato elettrico e gotico della scena",
+   "blurb": "Philadelphia acid folk: the scene's electric, gothic side",
    "startHere": false,
    "id": "espers-ii",
    "artworkUrl": "https://i.discogs.com/VCoazKV8uQVgjwlYno_aPbswDc0OogiWfAfmmTHzPxo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MjIx/My0xMjkyMzIwMzUx/LmpwZWc.jpeg"
@@ -112,7 +112,7 @@
    "title": "Cripple Crow",
    "year": 2005,
    "country": "xx",
-   "blurb": "Il Banhart più espanso, tra tropicalia e comune hippie",
+   "blurb": "Banhart at his most expansive, between tropicalia and hippie commune",
    "startHere": false,
    "id": "devendra-banhart-cripple-crow",
    "artworkUrl": "https://i.discogs.com/hIXjJPubA9vk1ybiMvh65u5428Oeg0aGDXECoy854-A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODk5/OTktMTQ4MzQ4NTY0/NC00MjUzLmpwZWc.jpeg"
@@ -122,7 +122,7 @@
    "title": "Campfire Songs",
    "year": 2003,
    "country": "xx",
-   "blurb": "Chitarre attorno al fuoco registrate su minidisc: il rito primario",
+   "blurb": "Guitars around the fire recorded on minidisc: the primal rite",
    "startHere": false,
    "id": "animal-collective-campfire-songs",
    "artworkUrl": "https://i.discogs.com/Iy3Jga-ECEWyXZKh98vW6_rKZITjXba6IVOoHeBcamQ/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTk0/ODYtMTQ1NzIyMTk2/Ny0zOTc1LmpwZWc.jpeg"
@@ -132,7 +132,7 @@
    "title": "Vetiver",
    "year": 2004,
    "country": "xx",
-   "blurb": "Il folk gentile di Cabic, snodo della scena di San Francisco",
+   "blurb": "Cabic's gentle folk, a hub of the San Francisco scene",
    "startHere": false,
    "id": "vetiver-vetiver",
    "artworkUrl": "https://i.discogs.com/8emn_w0hW15doaBJBHTX8ASVoiQJAZZ69Y1VxXK2aW4/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Mjcy/OS0xNTkyOTQ0NDI1/LTQwODYuanBlZw.jpeg"
@@ -142,7 +142,7 @@
    "title": "School of the Flower",
    "year": 2005,
    "country": "xx",
-   "blurb": "Chasny tra raga, droni e fingerpicking: l'ala sperimentale",
+   "blurb": "Chasny between raga, drone, and fingerpicking: the experimental wing",
    "startHere": false,
    "id": "six-organs-of-admittance-school-of-the-flower",
    "artworkUrl": "https://i.discogs.com/HJX80kgyzoyielo59alkTLQpDOldmUkmKhfbOi6s9nU/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDky/OS0xNDk5NTc0NjA5/LTkxNjguanBlZw.jpeg"
@@ -152,7 +152,7 @@
    "title": "Akron/Family",
    "year": 2005,
    "country": "xx",
-   "blurb": "Folk comunitario e libero tra silenzi e esplosioni",
+   "blurb": "Communal, free-flowing folk between silences and explosions",
    "startHere": false,
    "id": "akron-family-akron-family",
    "artworkUrl": "https://i.discogs.com/BN4xTgrw99wcWzFle6dpGIBCoAE6EDNZavVSQpTyuRI/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjQy/NjctMTI2OTgyMDYz/NC5qcGVn.jpeg"
@@ -162,7 +162,7 @@
    "title": "Brightblack Morning Light",
    "year": 2006,
    "country": "xx",
-   "blurb": "Folk paludoso e rallentato: Rhodes e incenso",
+   "blurb": "Swampy, slowed-down folk: Rhodes piano and incense",
    "startHere": false,
    "id": "brightblack-morning-light-brightblack-morning-light",
    "artworkUrl": "https://i.discogs.com/-B3hGsxJ7NY8QYWbKSZLTTkRLsWBX95xne6SWbza-oE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNjM0/NS0xNjU5MTA2MjI1/LTgyNDQuanBlZw.jpeg"
@@ -172,7 +172,7 @@
    "title": "The Pirate's Gospel",
    "year": 2006,
    "country": "xx",
-   "blurb": "Voce ferma e radici rurali nella scena di Nevada City",
+   "blurb": "A steady voice and rural roots from the Nevada City scene",
    "startHere": false,
    "id": "alela-diane-the-pirate-s-gospel",
    "artworkUrl": "https://i.discogs.com/8SjmHx-q1ouqgcmnNrRT4gXfQlS7gt6gimXMCsOTDbo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEy/OTAtMTY0NDI0NjIx/Ni02OTI1LmpwZWc.jpeg"
@@ -182,7 +182,7 @@
    "title": "Hazel Eyes I Will Lead You",
    "year": 2005,
    "country": "xx",
-   "blurb": "Voce da soprano d'anteguerra: il freak folk più spettrale",
+   "blurb": "A prewar-soprano voice: the most spectral freak folk",
    "startHere": false,
    "id": "josephine-foster-hazel-eyes-i-will-lead-you",
    "artworkUrl": "https://i.discogs.com/zlORxVdZabOkTEpntwSYFhDlYezNutXLUvxhsFF3orU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDg4/OTktMTI5MjMyMDUx/Ny5qcGVn.jpeg"
@@ -192,7 +192,7 @@
    "title": "Songs III: Bird on the Water",
    "year": 2007,
    "country": "xx",
-   "blurb": "Dream folk gotico e riverberato di rara eleganza",
+   "blurb": "Gothic, reverb-drenched dream folk of rare elegance",
    "startHere": false,
    "id": "marissa-nadler-songs-iii-bird-on-the-water",
    "artworkUrl": "https://i.discogs.com/1lpQWuEuel9Ioy0pu-epttZL3bq4C3eDaC2Frs0SFzw/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTM5/MjUtMTIxNTIwMzU4/Ny5qcGVn.jpeg"
@@ -202,7 +202,7 @@
    "title": "Dragging a Dead Deer Up a Hill",
    "year": 2008,
    "country": "xx",
-   "blurb": "Folk sommerso nell'ambient: nebbia e voce di Liz Harris",
+   "blurb": "Folk submerged in ambient: fog and the voice of Liz Harris",
    "startHere": false,
    "id": "grouper-dragging-a-dead-deer-up-a-hill",
    "artworkUrl": "https://i.discogs.com/O55sQf6DhkkE_CPCX4SxdD1BE0gf5jzbL7eS0Jqxnak/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDM0/MjgtMTQ1ODU3OTI2/Mi01OTg3LmpwZWc.jpeg"
@@ -212,7 +212,7 @@
    "title": "The Golden Apples of the Sun",
    "year": 2004,
    "country": "xx",
-   "blurb": "La compilation curata da Banhart che fotografa e battezza la scena",
+   "blurb": "The Banhart-curated compilation that photographs and names the scene",
    "startHere": false,
    "id": "various-artists-the-golden-apples-of-the-sun"
   },
@@ -221,10 +221,11 @@
    "title": "Pride",
    "year": 2007,
    "country": "xx",
-   "blurb": "Houck tra gospel notturno e folk allucinato",
+   "blurb": "Houck between nocturnal gospel and hallucinated folk",
    "startHere": false,
    "id": "phosphorescent-pride",
    "artworkUrl": "https://i.discogs.com/O2NVCiJzLz_C_HiYH-cRg1ejIRGGc_qd2AyWFpQltIA/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjE2/NzAtMTU3MzM5OTA4/NS00NDAxLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "The movement drew its deep roots from John Fahey's 1960s American Primitive fingerstyle guitar tradition and a cluster of overlooked 1970s outsider folk recordings, by artists like Linda Perhacs and Sibylle Baier, that were rediscovered and canonized by 2000s collectors and musicians. Devendra Banhart became the scene's central connector, both as a wavering-voiced singer-songwriter and as curator of the 'Golden Apples of the Sun' compilation that named and mapped the community, while Joanna Newsom's harp-driven, ornately literary songwriting and Animal Collective's tribal, layered psychedelia pushed the aesthetic toward its most ambitious extremes.\n\nRegional scenes crystallized around this shared vocabulary: San Francisco and Philadelphia nurtured acts like Vetiver, Espers, and Six Organs of Admittance, who leaned into acid folk and raga-inflected drone, while a looser community including Akron/Family, Brightblack Morning Light, and CocoRosie explored communal living, home recording, and gender-bending vocal styles. By the late 2000s the term had faded as its key artists moved in disparate directions, but its legacy persists in the continued interest in lo-fi intimacy, American Primitive guitar, and gothic-tinged singer-songwriters like Marissa Nadler and Grouper who emerged from its margins."
 }

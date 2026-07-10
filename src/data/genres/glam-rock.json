@@ -7,14 +7,14 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Glam Rock: 20 album essenziali.",
+ "intro": "Glam rock dressed rock and roll in glitter, platform boots, and ambiguous sexuality, turning the early 1970s into an era of theatrical, androgynous pop stardom. Marc Bolan's T. Rex ignited it with 1971's 'Electric Warrior,' and David Bowie's shape-shifting Ziggy Stardust persona took it to its most artistically ambitious extreme. From New York's Lou Reed and New York Dolls to Britain's working-class stompers like Slade and Sweet, glam fused simple rock and roll with spectacle, camp, and gender-bending image.",
  "albums": [
   {
    "artist": "David Bowie",
    "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
    "year": 1972,
    "country": "gb",
-   "blurb": "L'alieno rockstar: il concept che definisce il glam e gli anni 70",
+   "blurb": "The alien rock star: the concept album that defines glam and the 70s",
    "id": "david-bowie-the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars",
    "artworkUrl": "https://i.discogs.com/9JCin7Zj5m1DG4de-SnowglKx_nDZm1jUEU78Jqrh7s/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNjIx/ODgtMTQ1NjY3NjQy/MC0xNjU4LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Electric Warrior",
    "year": 1971,
    "country": "gb",
-   "blurb": "Bolan trasforma il boogie in incantesimo: il glam nasce qui",
+   "blurb": "Bolan turns boogie into spellcraft: glam is born here",
    "startHere": true,
    "id": "t-rex-electric-warrior",
    "artworkUrl": "https://i.discogs.com/8iA4jqqndyYusehFvdBg3OeXECFd4gkYBbFTFcY98R4/rs:fit/g:sm/q:90/h:636/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzk0/OC0xNjgyMTkyNjk0/LTQ0NjAucG5n.jpeg"
@@ -33,7 +33,7 @@
    "title": "New York Dolls",
    "year": 1973,
    "country": "us",
-   "blurb": "Rossetto e sciatteria sublime: il ponte diretto verso il punk",
+   "blurb": "Lipstick and sublime sloppiness: the direct bridge to punk",
    "id": "new-york-dolls-new-york-dolls",
    "artworkUrl": "https://i.discogs.com/4qKuQ7hV_PYCkZHB_Xj5CkjDK3dOzT20i1DraVcx5m8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDQw/Ny0xMzMwNzQwOTU2/LmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Transformer",
    "year": 1972,
    "country": "us",
-   "blurb": "Bowie produce Lou: Walk on the Wild Side e il glam newyorkese",
+   "blurb": "Bowie produces Lou: Walk on the Wild Side and New York glam",
    "id": "lou-reed-transformer",
    "artworkUrl": "https://i.discogs.com/cMESLEmHVssCcIDORCGbJ1rG_7NaZLSxXyFaZBodNCU/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzM2/My0xNDY1MzIzMjYy/LTYzMzAuanBlZw.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Aladdin Sane",
    "year": 1973,
    "country": "gb",
-   "blurb": "Ziggy in America: il piano impazzito di Garson e più nervosismo",
+   "blurb": "Ziggy in America: Garson's manic piano and more nervous energy",
    "startHere": false,
    "id": "david-bowie-aladdin-sane",
    "artworkUrl": "https://i.discogs.com/GRCkybUp0qFCQaBOAl_rRomCEzweg2xSJKnJv-CW4Cg/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDkw/Ni0xNDEyNzc1NzU1/LTQwMTIuanBlZw.jpeg"
@@ -61,7 +61,7 @@
    "title": "The Slider",
    "year": 1972,
    "country": "gb",
-   "blurb": "La formula al suo apice: riff pigri e liriche nonsense perfette",
+   "blurb": "The formula at its peak: lazy riffs and perfect nonsense lyrics",
    "startHere": false,
    "id": "t-rex-the-slider",
    "artworkUrl": "https://i.discogs.com/7q5sDUlvhlJCmr8TE4Tfy3JOS6IdMtfpMrsB4b2KdlE/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzEx/My0xMzkxODk4MzQ1/LTQ5ODguanBlZw.jpeg"
@@ -71,7 +71,7 @@
    "title": "All the Young Dudes",
    "year": 1972,
    "country": "gb",
-   "blurb": "Salvati da Bowie con un inno generazionale: il glam dei perdenti",
+   "blurb": "Saved by Bowie with a generational anthem: glam for the losers",
    "startHere": false,
    "id": "mott-the-hoople-all-the-young-dudes",
    "artworkUrl": "https://i.discogs.com/zFyN25m31wPmvHgwibyQD-4uyPe5yJfIi7LHvCRn390/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTgx/MzAtMTM2MTMwMTQx/OS03NjY2LmpwZWc.jpeg"
@@ -81,7 +81,7 @@
    "title": "Mott",
    "year": 1973,
    "country": "gb",
-   "blurb": "L'autocoscienza del rock and roll: Hunter racconta la disillusione",
+   "blurb": "Rock and roll's self-awareness: Hunter narrates disillusionment",
    "startHere": false,
    "id": "mott-the-hoople-mott",
    "artworkUrl": "https://i.discogs.com/g-bSt8mr8tz3or1uhEAGWeO8BN69zDw8bTzvgV4JIOE/rs:fit/g:sm/q:90/h:497/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDM1/OTQtMTI1NTc5NzIy/NS5qcGVn.jpeg"
@@ -91,7 +91,7 @@
    "title": "Billion Dollar Babies",
    "year": 1973,
    "country": "us",
-   "blurb": "Lo shock rock al vertice commerciale: grand guignol da arena",
+   "blurb": "Shock rock at commercial peak: arena-scale grand guignol",
    "startHere": false,
    "id": "alice-cooper-billion-dollar-babies",
    "artworkUrl": "https://i.discogs.com/kaKputR3FfpHrNTPMuTM2XO7NRwR_9HGuF5MtPLFSPw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjI4/ODAtMTUxNDQ5MTMz/OS04MDQxLmpwZWc.jpeg"
@@ -101,7 +101,7 @@
    "title": "Kimono My House",
    "year": 1974,
    "country": "us",
-   "blurb": "Falsetto isterico e intelligenza pop: il glam più eccentrico",
+   "blurb": "Hysterical falsetto and pop intelligence: glam at its most eccentric",
    "startHere": false,
    "id": "sparks-kimono-my-house",
    "artworkUrl": "https://i.discogs.com/_IVX4uOYT-1VkcAS2LTtE1QtdoSzWSsidRwFw3AXV0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjU4/NjYtMTYxMDI3MjAw/My0zMDUxLmpwZWc.jpeg"
@@ -111,7 +111,7 @@
    "title": "Diamond Dogs",
    "year": 1974,
    "country": "gb",
-   "blurb": "Orwell glam e decadenza: l'ultimo atto della fase paillettes",
+   "blurb": "Orwellian glam and decadence: the last act of the sequined phase",
    "startHere": false,
    "id": "david-bowie-diamond-dogs",
    "artworkUrl": "https://i.discogs.com/tJOWnMz03O6csWUhzNPbmCmJb_q4QXZ0RifyCntFL8s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MDU2/ODctMTQwODY0NzMw/Mi05NTAxLmpwZWc.jpeg"
@@ -121,7 +121,7 @@
    "title": "The Man Who Sold the World",
    "year": 1970,
    "country": "gb",
-   "blurb": "Hard rock gotico e proto-glam: il Bowie più cupo e chitarristico",
+   "blurb": "Gothic hard rock and proto-glam: Bowie at his darkest and most guitar-driven",
    "startHere": false,
    "id": "david-bowie-the-man-who-sold-the-world",
    "artworkUrl": "https://i.discogs.com/Xj8L7IJK5fbHZ351jWQowP8olsp_a2muGxqx6k81bAU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNjIx/MzItMTU5NTAzMjQ2/OS0yNTQ1LmpwZWc.jpeg"
@@ -131,7 +131,7 @@
    "title": "Slayed?",
    "year": 1972,
    "country": "gb",
-   "blurb": "Stivali, urla e inni da stadio: il glam proletario delle Midlands",
+   "blurb": "Boots, screams, and stadium anthems: the Midlands' proletarian glam",
    "startHere": false,
    "id": "slade-slayed",
    "artworkUrl": "https://i.discogs.com/QHl8PkTZvh0zchru6S-lgqdbdQydZr2c9jHWLjZPJoo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTM0/MDgtMTM4NzU3MDM1/NS0xNTU0LmpwZWc.jpeg"
@@ -141,7 +141,7 @@
    "title": "Desolation Boulevard",
    "year": 1974,
    "country": "gb",
-   "blurb": "Bubblegum e hard rock: il glam da classifica con muscoli veri",
+   "blurb": "Bubblegum and hard rock: chart glam with real muscle",
    "startHere": false,
    "id": "sweet-desolation-boulevard",
    "artworkUrl": "https://i.discogs.com/aWpH-OrgIAD5a7fwYk7rX8SDQClbg28MLWQLH6ec_mg/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTMz/NjUtMTM1NjI1NjYz/MC05ODY5LmpwZWc.jpeg"
@@ -151,7 +151,7 @@
    "title": "Too Much Too Soon",
    "year": 1974,
    "country": "us",
-   "blurb": "Il secondo round: meno leggenda, stessa strafottenza",
+   "blurb": "Round two: less legend, same swagger",
    "startHere": false,
    "id": "new-york-dolls-too-much-too-soon",
    "artworkUrl": "https://i.discogs.com/qhMc7st-OgDix9rzRs2saJVI7J30Sc0Zs3lMtzVldAA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY0/OTg0LTE0OTQzNDY1/ODUtODkxNS5qcGVn.jpeg"
@@ -161,7 +161,7 @@
    "title": "Suzi Quatro",
    "year": 1973,
    "country": "us",
-   "blurb": "Bassista in tuta di pelle: modello per ogni rocker donna a venire",
+   "blurb": "A bassist in a leather jumpsuit: the template for every female rocker to come",
    "startHere": false,
    "id": "suzi-quatro-suzi-quatro",
    "artworkUrl": "https://i.discogs.com/LYiKsme06jRsE0h-qLrJGXFo_4Z0mnfg4KZ0RRf8wuI/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3OTM1/OS0xNDU4OTg4OTk4/LTM4NjYuanBlZw.jpeg"
@@ -171,7 +171,7 @@
    "title": "Queen II",
    "year": 1974,
    "country": "gb",
-   "blurb": "Barocco chitarristico bianco e nero: il lato glam dei Queen",
+   "blurb": "Black-and-white guitar baroque: Queen's glam side",
    "startHere": false,
    "id": "queen-queen-ii",
    "artworkUrl": "https://i.discogs.com/Gkdc0zbAQPvBLc69keJ1e4sn-HqpuCUKqtJBIuD5f-o/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTA5/NTEtMTMyNDI0NjYy/Mi5wbmc.jpeg"
@@ -181,7 +181,7 @@
    "title": "Wizzard Brew",
    "year": 1973,
    "country": "gb",
-   "blurb": "Roy Wood tra Spector e follia: glam orchestrale da riscoprire",
+   "blurb": "Roy Wood between Spector and madness: orchestral glam to rediscover",
    "startHere": false,
    "id": "wizzard-wizzard-brew",
    "artworkUrl": "https://i.discogs.com/V_EKA9OlxC4u1PT3oyegxFcw6NGLz40EOCkp96-mJfQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTM0/NzUtMTQ1ODI0OTAy/Ni0xNzAzLmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "The Psychomodo",
    "year": 1974,
    "country": "gb",
-   "blurb": "Harley dandy teatrale: glam letterario senza chitarre soliste",
+   "blurb": "Harley the theatrical dandy: literary glam without lead guitar",
    "startHere": false,
    "id": "cockney-rebel-the-psychomodo",
    "artworkUrl": "https://i.discogs.com/6igHVGDM4-bN5Ypgg-jWFjOu5HcUVJD2DlocCWq8hog/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDI5/OTAtMTY0MzAyOTY5/OC04MzE3LmpwZWc.jpeg"
@@ -201,10 +201,11 @@
    "title": "Jobriath",
    "year": 1973,
    "country": "us",
-   "blurb": "La meteora glam americana: flop epocale, riscoperta di culto",
+   "blurb": "America's glam shooting star: an epic flop, a cult rediscovery",
    "startHere": false,
    "id": "jobriath-jobriath",
    "artworkUrl": "https://i.discogs.com/JgdaRW16lpGkxhLyebDTy9iJPRwnl17ZAn1CwhP2Hdk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjQ5/ODUtMTMzMTQwMzIw/NS5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Marc Bolan transformed his acoustic hippie duo Tyrannosaurus Rex into the electrified, glittery T. Rex, whose 1971 hits established glam's musical template: simple boogie riffs dressed up with cosmic lyrics and androgynous style. David Bowie took the concept furthest, inventing the alien rock star Ziggy Stardust and using theatrical concept albums and constant reinvention to push glam into genuine art, while collaborating with and producing figures like Lou Reed and Mott the Hoople, who found their own glam-adjacent voices under his influence.\n\nIn Britain, glam split into distinct camps: working-class stompers like Slade and Sweet brought stadium-ready hooks and terrace-chant choruses, while more theatrical acts like Sparks, Cockney Rebel, and Roy Wood's Wizzard pursued eccentric, orchestral, or art-school variations on the style. In America, the New York Dolls channeled glam through trashy, proto-punk swagger that directly influenced punk's DIY aesthetic, while Alice Cooper brought shock-rock theatrics to arena scale. The genre's flamboyant androgyny and embrace of artifice as authenticity reshaped rock's visual language permanently, paving the way for punk, new wave, and every subsequent generation of rock stars willing to perform gender and identity as spectacle."
 }

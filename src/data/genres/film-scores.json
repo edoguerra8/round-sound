@@ -7,14 +7,14 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Colonne sonore: 23 album essenziali.",
+ "intro": "Film scores turned the orchestra into cinema's invisible collaborator, shaping emotion through leitmotif, tone color, and timing as precisely as any performance on screen. The Golden Age of Hollywood, seeded by Viennese émigrés like Erich Wolfgang Korngold, established the symphonic template; Bernard Herrmann and Ennio Morricone later stretched it into psychological terror and mythic western grandeur. From John Williams's blockbuster fanfares to Jóhann Jóhannsson's alien drones, the form keeps reinventing what music can do for image.",
  "albums": [
   {
    "artist": "Ennio Morricone",
    "title": "C'era una volta il West",
    "year": 1968,
    "country": "it",
-   "blurb": "L'armonica, il tema di Jill: la colonna sonora come opera epica.",
+   "blurb": "Harmonica, Jill's theme: the soundtrack as epic opera",
    "id": "ennio-morricone-c-era-una-volta-il-west",
    "artworkUrl": "https://i.discogs.com/vbBn664XHiSu6ASdnGLXfE0xgB_MgqKjl0OAHrJ4b2c/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NzE2/NS0xNTcyODc4NDk3/LTY5OTAuanBlZw.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Il buono, il brutto, il cattivo",
    "year": 1966,
    "country": "it",
-   "blurb": "Urla di coyote e trombe mariachi: rivoluzione del suono per film.",
+   "blurb": "Coyote howls and mariachi trumpets: a revolution in film sound",
    "startHere": true,
    "id": "ennio-morricone-il-buono-il-brutto-il-cattivo",
    "artworkUrl": "https://i.discogs.com/GRdk3EYwm7BUjcqIbzS2DWAkb0yaUKVFu7cHWL-useI/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODU5/MDYtMTQ5Nzk4NTM3/NC0zODAwLmpwZWc.jpeg"
@@ -33,7 +33,7 @@
    "title": "Star Wars",
    "year": 1977,
    "country": "us",
-   "blurb": "Il ritorno dell'orchestra sinfonica al cinema: leitmotiv per tutti.",
+   "blurb": "The symphony orchestra returns to cinema: leitmotif for everyone",
    "id": "john-williams-star-wars",
    "artworkUrl": "https://i.discogs.com/TUcHzsJen5BKc4O9u2jkPukzA-0mKU3R5vTyyyOhQOY/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTM3/NDItMTQ1MzY0Njg3/NC0xMjUwLmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "The Mission",
    "year": 1986,
    "country": "it",
-   "blurb": "Gabriel's Oboe: il Morricone sacro che conquistò il mondo.",
+   "blurb": "Gabriel's Oboe: the sacred Morricone that conquered the world",
    "id": "ennio-morricone-the-mission",
    "artworkUrl": "https://i.discogs.com/Gi-lNJDdngHw4pTLo8ysKTEQee7HcWhzF-kxozoNE6c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTky/MTUtMTQ3ODI2OTUx/OS0yNzIyLmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Il padrino",
    "year": 1972,
    "country": "it",
-   "blurb": "Il valzer e il tema d'amore: melodramma italiano a Hollywood.",
+   "blurb": "The waltz and the love theme: Italian melodrama in Hollywood",
    "id": "nino-rota-il-padrino",
    "artworkUrl": "https://i.discogs.com/Af-TIfuQnSmXzck1US0-ZDpHMU4hOSYP-YIgNfhDkoM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODQz/NDQtMTM3ODY2OTkz/Mi0yNzk5LmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "C'era una volta in America",
    "year": 1984,
    "country": "it",
-   "blurb": "Il tema di Deborah: nostalgia pura, l'ultimo Leone.",
+   "blurb": "Deborah's Theme: pure nostalgia, Leone's final statement",
    "startHere": false,
    "id": "ennio-morricone-c-era-una-volta-in-america",
    "artworkUrl": "https://i.discogs.com/fYAUC6mCFDJQLbYdEmIRvseXBik-8BG2oVndOvARJX8/rs:fit/g:sm/q:90/h:591/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI0/MTgtMTY3MTIyNzAz/MC02Nzk0LmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Schindler's List",
    "year": 1993,
    "country": "us",
-   "blurb": "Il violino di Perlman: il Williams più sobrio e devastante.",
+   "blurb": "Perlman's violin: Williams at his most restrained and devastating",
    "startHere": false,
    "id": "john-williams-schindler-s-list",
    "artworkUrl": "https://i.discogs.com/xkqruDKt_Wj9hHsVtkRmPQ7ST1XjIQm_mz4rWi1r8IA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODE3/NDgzLTE1NjcyMDI0/NjEtMjAxNy5qcGVn.jpeg"
@@ -80,7 +80,7 @@
    "title": "Psycho",
    "year": 1960,
    "country": "us",
-   "blurb": "Solo archi, coltellate comprese: la partitura horror per antonomasia.",
+   "blurb": "Strings alone, stabbing included: the definitive horror score",
    "startHere": false,
    "id": "bernard-herrmann-psycho",
    "artworkUrl": "https://i.discogs.com/JLFG9Eo4FQIu88J5fOUosiEKnzaGz7Atuolj8g3WREE/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTIz/MTctMTMyMzcwNDI3/Mi5qcGVn.jpeg"
@@ -90,7 +90,7 @@
    "title": "Vertigo",
    "year": 1958,
    "country": "us",
-   "blurb": "Wagner a Hollywood: ossessione in forma di spirale.",
+   "blurb": "Wagner in Hollywood: obsession shaped like a spiral",
    "startHere": false,
    "id": "bernard-herrmann-vertigo",
    "artworkUrl": "https://i.discogs.com/ne-9sOxm-9piy1NF3CchJ5SitrQnLdXmWVivTVZsRDg/rs:fit/g:sm/q:90/h:564/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDk4/NDUtMTM0NDA5MTE5/OC02Mzk1LmpwZWc.jpeg"
@@ -100,7 +100,7 @@
    "title": "Interstellar",
    "year": 2014,
    "country": "de",
-   "blurb": "L'organo come infinito: lo Zimmer più personale.",
+   "blurb": "The organ as infinity: Zimmer at his most personal",
    "startHere": false,
    "id": "hans-zimmer-interstellar"
   },
@@ -109,7 +109,7 @@
    "title": "Merry Christmas Mr. Lawrence",
    "year": 1983,
    "country": "jp",
-   "blurb": "Il tema che vale una carriera: elettronica e struggimento.",
+   "blurb": "A theme worth a whole career: electronics and heartbreak",
    "startHere": false,
    "id": "ryuichi-sakamoto-merry-christmas-mr-lawrence",
    "artworkUrl": "https://i.discogs.com/ojrZDSqMVckEcJthzv-eQVSywbHJDYXYOBOJm-NQalU/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDYx/OS0xNTY4NjIwMzE4/LTcxNjAuanBlZw.jpeg"
@@ -119,7 +119,7 @@
    "title": "Arrival",
    "year": 2016,
    "country": "is",
-   "blurb": "Voci e droni come lingua aliena: sound design che è composizione.",
+   "blurb": "Voices and drones as alien language: sound design as composition",
    "startHere": false,
    "id": "johann-johannsson-arrival",
    "artworkUrl": "https://i.discogs.com/5mfCS6WP3BYCkYg0Set5o-l5XEWzvR0KdvrO3eMa_1w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Mzk0/NTQtMTQ4MDYxMzUz/Mi00OTMzLmpwZWc.jpeg"
@@ -129,7 +129,7 @@
    "title": "Koyaanisqatsi",
    "year": 1983,
    "country": "us",
-   "blurb": "Immagine e musica alla pari: il film-partitura minimalista.",
+   "blurb": "Image and music as equals: the minimalist film-score",
    "startHere": false,
    "id": "philip-glass-koyaanisqatsi",
    "artworkUrl": "https://i.discogs.com/1LtSXvqm8-Ku1WNT0MtDnuHlMPyXVt-lkT-AHDpxgjw/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTY1/MDktMTI1ODczNjIw/MC5qcGVn.jpeg"
@@ -139,7 +139,7 @@
    "title": "Otto e mezzo",
    "year": 1963,
    "country": "it",
-   "blurb": "Circo e malinconia felliniana: Rota è metà del film.",
+   "blurb": "Circus and Fellini-esque melancholy: Rota is half the film",
    "startHere": false,
    "id": "nino-rota-otto-e-mezzo",
    "artworkUrl": "https://i.discogs.com/BLTElYVgnLc8DK6V610E5rrmk0r1FSOgx8uGSAiJUM0/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzEx/NDgtMTMyMzI4NzU0/MS5qcGVn.jpeg"
@@ -149,7 +149,7 @@
    "title": "Taxi Driver",
    "year": 1976,
    "country": "us",
-   "blurb": "Il sax notturno di Travis: l'ultimo lavoro di Herrmann.",
+   "blurb": "Travis's nocturnal sax: Herrmann's final work",
    "startHere": false,
    "id": "bernard-herrmann-taxi-driver",
    "artworkUrl": "https://i.discogs.com/snIsDr0jjxZ_B5b8AhXvuvztcKWihFp5b8Dk26JgxVU/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg4/NjItMTY4MjcyMjk0/NC05MjMxLmpwZWc.jpeg"
@@ -159,7 +159,7 @@
    "title": "Chinatown",
    "year": 1974,
    "country": "us",
-   "blurb": "Tromba solitaria e pianoforte: noir scritto in dieci giorni.",
+   "blurb": "Lonely trumpet and piano: noir written in ten days",
    "startHere": false,
    "id": "jerry-goldsmith-chinatown"
   },
@@ -168,7 +168,7 @@
    "title": "Planet of the Apes",
    "year": 1968,
    "country": "us",
-   "blurb": "Avanguardia in sala grande: percussioni e serialismo pop.",
+   "blurb": "Avant-garde in the multiplex: percussion and pop serialism",
    "startHere": false,
    "id": "jerry-goldsmith-planet-of-the-apes",
    "artworkUrl": "https://i.discogs.com/UvontodwDVnspHWrBcMl0MoXg3iHgrf3ZEJez4K538E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODI3/NTItMTQ3MjczNDY3/OC04ODQzLmpwZWc.jpeg"
@@ -178,7 +178,7 @@
    "title": "The Last Emperor",
    "year": 1987,
    "country": "jp",
-   "blurb": "Oscar meritato: Oriente e orchestra senza esotismo di maniera.",
+   "blurb": "A deserved Oscar: East and orchestra without shallow exoticism",
    "startHere": false,
    "id": "ryuichi-sakamoto-the-last-emperor",
    "artworkUrl": "https://i.discogs.com/-88t8M1qQvft7I4w_QtRvwWiEqCZwiYQtrV1uYj3uMA/rs:fit/g:sm/q:90/h:429/w:419/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjA5/NDMtMTQ4NTU5NjM2/OS0zOTIyLmpwZWc.jpeg"
@@ -188,7 +188,7 @@
    "title": "The Adventures of Robin Hood",
    "year": 1938,
    "country": "xx",
-   "blurb": "Il padre viennese del sinfonismo hollywoodiano.",
+   "blurb": "The Viennese father of Hollywood symphonic scoring",
    "startHere": false,
    "id": "erich-wolfgang-korngold-the-adventures-of-robin-hood",
    "artworkUrl": "https://i.discogs.com/Wt_yO1yLyoJ1QXCRKyLdODH5TVB6I6DqVyWciUvK-8M/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDEx/MTUtMTQ2NjkwMDkw/MS05ODEyLmpwZWc.jpeg"
@@ -198,7 +198,7 @@
    "title": "Alexander Nevsky",
    "year": 1938,
    "country": "ru",
-   "blurb": "Il modello di ogni colonna sonora epica: Ejzenštejn più Prokof'ev.",
+   "blurb": "The template for every epic score: Eisenstein plus Prokofiev",
    "startHere": false,
    "id": "sergej-prokof-ev-alexander-nevsky"
   },
@@ -207,7 +207,7 @@
    "title": "Trois couleurs: Bleu",
    "year": 1993,
    "country": "pl",
-   "blurb": "Il lutto e il concerto per l'Europa: Kieślowski in musica.",
+   "blurb": "Grief and a concerto for Europe: Kieślowski set to music",
    "startHere": false,
    "id": "zbigniew-preisner-trois-couleurs-bleu",
    "artworkUrl": "https://i.discogs.com/A_xXzgC4N9xj-zTiAL5QsjnKhHVjxhyKu5H2VZXsZVs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMDY3/OC0xMjA0OTE1ODY0/LmpwZWc.jpeg"
@@ -217,7 +217,7 @@
    "title": "Twin Peaks",
    "year": 1990,
    "country": "us",
-   "blurb": "Jazz spettrale e synth: l'inquietudine di Lynch fatta tema.",
+   "blurb": "Spectral jazz and synth: Lynch's unease turned into theme",
    "startHere": false,
    "id": "angelo-badalamenti-twin-peaks",
    "artworkUrl": "https://i.discogs.com/kSb-ELOINA2XzCQZA01RJ3E-4U-HymFjndGTSB00WCM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODg4/OTItMTYyNjc4ODEw/Ni03NTQ4LmpwZWc.jpeg"
@@ -227,10 +227,11 @@
    "title": "The Lord of the Rings: The Fellowship of the Ring",
    "year": 2001,
    "country": "ca",
-   "blurb": "Leitmotiv wagneriani per la Terra di Mezzo: artigianato enorme.",
+   "blurb": "Wagnerian leitmotifs for Middle-earth: immense craftsmanship",
    "startHere": false,
    "id": "howard-shore-the-lord-of-the-rings-the-fellowship-of-the-ring",
    "artworkUrl": "https://i.discogs.com/Igpo9Y_wCDsa3k8lhuD1Dwnohf0cbTIbVa4Woofzju8/rs:fit/g:sm/q:90/h:627/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjIy/MzExLTE3NDEyNDk1/NjgtOTkwNC5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Film scoring's symphonic language was built by European émigré composers fleeing to Hollywood in the 1930s: Erich Wolfgang Korngold brought Viennese late-Romanticism to swashbuckling adventure films, establishing the leitmotif-driven orchestral template that would define studio scoring for decades. Bernard Herrmann pushed the form toward psychological extremity in his work with Hitchcock, using strings alone to conjure Psycho's terror and Vertigo's obsessive spirals, while in Italy Nino Rota fused operatic melodrama with Fellini's and Coppola's imagery, and Ennio Morricone reinvented the western score with wordless voices, whip cracks, and twanging guitars for Sergio Leone.\n\nJohn Williams revived full symphonic grandeur for the blockbuster era with Star Wars and brought stark restraint to Schindler's List, while Jerry Goldsmith and Howard Shore carried orchestral scoring's craft into genre and epic fantasy filmmaking. Since the 1980s the field has expanded to embrace minimalism (Philip Glass's Koyaanisqatsi), electronic textures (Ryuichi Sakamoto, Hans Zimmer), and abstract sound design as composition (Jóhann Jóhannsson's Arrival), while directors like Lynch and Kieślowski found in Angelo Badalamenti and Zbigniew Preisner composers who could make music into an equal narrative voice."
 }

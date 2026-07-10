@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Dubstep & Post-Dubstep: 21 album essenziali.",
+ "intro": "Dubstep grew out of London and Croydon garage clubs in the early 2000s, slowing 2-step's tempo and pushing sub-bass and empty space to the front, part of the same lineage critics call the hardcore continuum. Burial's ghostly, rain-soaked productions and the Tempa and Hyperdub labels defined its atmosphere, before American producers like Skrillex pushed the genre's aggressive wobble bass into arena-scale brostep. This room follows the sound from Croydon record shops to global festival stages.",
+ "history": "Dubstep emerged around 2001-2002 in South London and Croydon, evolving out of UK garage and 2-step through labels like Tempa and producers like Horsepower Productions, who slowed the tempo and darkened the tone with dub-influenced bass weight. Skream's self-titled debut and Benga's early singles established Croydon as the genre's commercial center, while Burial's self-titled debut and, especially, Untrue captured dubstep's melancholy, hauntological atmosphere in a way that made him one of the most influential producers of the 2000s outside any club context. Kode9's Hyperdub label became the genre's most consistently forward-thinking imprint, pairing dub theory with science-fiction imagery and eventually a wide range of adjacent bass music.\n\nBy the late 2000s, a post-dubstep generation, including James Blake, Mount Kimbie, and SBTRKT, folded the genre's rhythmic looseness and sub-bass into song-based, more emotionally direct pop structures, while Bristol producers like Pinch and Shackleton pursued a more soundsystem-rooted, percussive strand tied directly to dub and dancehall. Jamie xx's In Colour turned the hardcore continuum's history into widescreen pop nostalgia, while in America, Skrillex's aggressive, wobble-heavy brostep variant, distinct from and often disowned by the genre's UK originators, brought dubstep's name to festival mainstages worldwide, permanently splitting the term between its atmospheric British roots and its brasher American mutation.",
  "albums": [
   {
    "artist": "Burial",
    "title": "Untrue",
    "year": 2007,
    "country": "gb",
-   "blurb": "Voci fantasma sotto la pioggia: il disco più influente del secolo per molti",
+   "blurb": "Ghost voices in the rain: for many, the most influential record of the century",
    "id": "burial-untrue",
    "artworkUrl": "https://i.discogs.com/BAIR9yqVqiC20Yms_6nnsZothGqlYwyQC52N-qDTajs/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjUw/OTYtMTE5NTUyMDg4/OS5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Burial",
    "year": 2006,
    "country": "gb",
-   "blurb": "South London dopo il rave: il lutto dell'hardcore continuum",
+   "blurb": "South London after the rave: the hardcore continuum in mourning",
    "startHere": true,
    "id": "burial-burial",
    "artworkUrl": "https://i.discogs.com/VSCV5FWSfVx7F5yiCgozF4_NzJack5zB8OBHijMiI1w/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MzYw/NC0xNDUwNzQ2NDMz/LTQ2MzMuanBlZw.jpeg"
@@ -33,7 +34,7 @@
    "title": "Skream!",
    "year": 2006,
    "country": "gb",
-   "blurb": "Midnight Request Line e il dubstep che esce da Croydon: fondativo",
+   "blurb": "Midnight Request Line and dubstep breaking out of Croydon: foundational",
    "id": "skream-skream",
    "artworkUrl": "https://i.discogs.com/4LsoQDfIy9wWxhGfZ6TwyEVpHq3hOdEMoi_1P0_9PyQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5OTE4/OS0xMTYzOTAwMTU2/LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "James Blake",
    "year": 2011,
    "country": "gb",
-   "blurb": "Il post-dubstep diventa canzone d'autore: voce, vuoti e sub-bass",
+   "blurb": "Post-dubstep becomes singer-songwriter music: voice, silence, and sub-bass",
    "id": "james-blake-james-blake",
    "artworkUrl": "https://i.discogs.com/P5zk7mm1fJ4jmLPoT8CFiViB58Wc6ampvBCXYzTcTbU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzI0/NjMtMTQyNDI4MjY2/OC01NDcyLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "In Colour",
    "year": 2015,
    "country": "gb",
-   "blurb": "Rave memoriale in technicolor: l'hardcore continuum fatto pop d'autore",
+   "blurb": "Rave memory in technicolor: the hardcore continuum turned author pop",
    "id": "jamie-xx-in-colour",
    "artworkUrl": "https://i.discogs.com/iGFa7bsjO4IWtjrMLgpiBhK95nktKNuwNV4ONOWeGfg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNjMz/MjQtMTcxMjYyNDcx/OS03MjYwLmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Diary of an Afro Warrior",
    "year": 2008,
    "country": "gb",
-   "blurb": "Night e il dubstep muscolare ma musicale: la seconda ondata di Croydon",
+   "blurb": "Night and muscular but musical dubstep: Croydon's second wave",
    "startHere": false,
    "id": "benga-diary-of-an-afro-warrior",
    "artworkUrl": "https://i.discogs.com/bQPFbrUBQ6YSm_fIqtPZqsP9NsWW3KiNUvsfVSZHQPk/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjY3/MjktMTI0MTYyNzc2/Ni5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "Memories of the Future",
    "year": 2006,
    "country": "gb",
-   "blurb": "Hyperdub in forma teorica: dub, voce e fantascienza urbana",
+   "blurb": "Hyperdub in theoretical form: dub, voice, and urban science fiction",
    "startHere": false,
    "id": "kode9-the-spaceape-memories-of-the-future",
    "artworkUrl": "https://i.discogs.com/BaNTP58S8iqxSno4MkD3BFQ9ZdaCYE9NtUQAj9qW4W0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MDg3/NzUtMTY0MzE0MjMz/Ny0xNTYxLmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "In Fine Style",
    "year": 2002,
    "country": "gb",
-   "blurb": "Il proto-dubstep: garage oscurato in dub, la scena Tempa nasce qui",
+   "blurb": "Proto-dubstep: garage darkened into dub, the Tempa scene is born here",
    "startHere": false,
    "id": "horsepower-productions-in-fine-style",
    "artworkUrl": "https://i.discogs.com/qY9bxjS9DWa6K7roVePCLgjQea_JDFIXfDZMiKTy6MY/rs:fit/g:sm/q:90/h:380/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mzk5/My0xMjkwOTQxNjIz/LmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "London Zoo",
    "year": 2008,
    "country": "gb",
-   "blurb": "Dancehall tossica e bassi militari: Londra come giungla reale",
+   "blurb": "Toxic dancehall and military bass: London as a real jungle",
    "startHere": false,
    "id": "the-bug-london-zoo",
    "artworkUrl": "https://i.discogs.com/epHIQvbBYkM2iwSQpyBUzpGv1Mx6vcQ-mwfF-zD07Gk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTU5/MDMtMTcxMDk3NTAx/Ny02NDE2LmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Crooks & Lovers",
    "year": 2010,
    "country": "gb",
-   "blurb": "Post-dubstep pastorale: texture e pudore, influenza enorme",
+   "blurb": "Pastoral post-dubstep: texture and restraint, enormous influence",
    "startHere": false,
    "id": "mount-kimbie-crooks-lovers",
    "artworkUrl": "https://i.discogs.com/Z_uqQLO_1e6BoENguiQ4_oWMpJ6de5Dfg00rdSxdFYI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTgx/OTktMTI5NzAwNzgw/My5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "Underwater Dancehall",
    "year": 2007,
    "country": "gb",
-   "blurb": "La scuola di Bristol: dubstep come discendenza diretta del soundsystem",
+   "blurb": "The Bristol school: dubstep as a direct descendant of the soundsystem",
    "startHere": false,
    "id": "pinch-underwater-dancehall",
    "artworkUrl": "https://i.discogs.com/1sLEO8jkHuUyyuLgWx6yMH62LEIFI92ruqp7rzLtFeU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjk1/NTAtMTI4ODYxNDE0/OC5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Three EPs",
    "year": 2009,
    "country": "gb",
-   "blurb": "Percussioni carnatiche e voci spettrali: il dubstep più personale",
+   "blurb": "Carnatic percussion and spectral voices: dubstep's most personal record",
    "startHere": false,
    "id": "shackleton-three-eps",
    "artworkUrl": "https://i.discogs.com/a4ycq_y99cdwI0HC-mIKeK8n5phqC5sdgmBz7dmrNYM/rs:fit/g:sm/q:90/h:415/w:415/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTU4/MTQtMTI1NDkzNjU5/Mi5qcGVn.jpeg"
@@ -130,7 +131,7 @@
    "title": "Degenerate",
    "year": 2005,
    "country": "gb",
-   "blurb": "Il ramo industriale del dubstep: distorsione e claustrofobia",
+   "blurb": "The industrial branch of dubstep: distortion and claustrophobia",
    "startHere": false,
    "id": "vex-d-degenerate",
    "artworkUrl": "https://i.discogs.com/SaelgVhvERULkYFNMsYEYY53D5yzy1nHvJseXHPqu-k/rs:fit/g:sm/q:90/h:495/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzUz/Mi0xMTIxOTM1MzMy/LmpwZw.jpeg"
@@ -140,7 +141,7 @@
    "title": "Dedication",
    "year": 2011,
    "country": "gb",
-   "blurb": "Miniature spettrali post-rave: lutto e grazia in frammenti",
+   "blurb": "Spectral post-rave miniatures: grief and grace in fragments",
    "startHere": false,
    "id": "zomby-dedication",
    "artworkUrl": "https://i.discogs.com/P02zUpS7Ez5HT5VUVRv6jHDTmKb87AxrwatueU3nLj4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzY2/NjMtMTMxMDA2NzQ4/Ni5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "SBTRKT",
    "year": 2011,
    "country": "gb",
-   "blurb": "Post-dubstep in maschera: formato canzone e futuro garage",
+   "blurb": "Post-dubstep in a mask: song format and future garage",
    "startHere": false,
    "id": "sbtrkt-sbtrkt",
    "artworkUrl": "https://i.discogs.com/1l4mXo_GGoCmeQfIf26FVBOVu5PVCQo-Ns58x0_Aivg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTkx/NzAtMTMzMDI2MTM1/NS5qcGVn.jpeg"
@@ -160,7 +161,7 @@
    "title": "Contact, Love, Want, Have",
    "year": 2010,
    "country": "gb",
-   "blurb": "Hyperdub in technicolor: melodie da videogioco su wonky e funky",
+   "blurb": "Hyperdub in technicolor: video-game melodies over wonky and funky",
    "startHere": false,
    "id": "ikonika-contact-love-want-have",
    "artworkUrl": "https://i.discogs.com/ULGM1pg87zC-9DGozPf8Xq_OkezEDuwwkIRCFYhF9-c/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjE5/MzYtMTI3MDcwNzA5/OC5qcGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "5: Five Years of Hyperdub",
    "year": 2009,
    "country": "gb",
-   "blurb": "Il catalogo che definisce il post-dubstep: mappa obbligata",
+   "blurb": "The catalog that defines post-dubstep: an essential map",
    "startHere": false,
    "id": "aavv-5-five-years-of-hyperdub"
   },
@@ -179,7 +180,7 @@
    "title": "Severant",
    "year": 2011,
    "country": "gb",
-   "blurb": "Vangelis incontra il footwork: sintesi commovente post-dubstep",
+   "blurb": "Vangelis meets footwork: moving post-dubstep synthesis",
    "startHere": false,
    "id": "kuedo-severant",
    "artworkUrl": "https://i.discogs.com/R_KBB06ZL_8HkjLYmx-yM7aLFZ_xCCTUIgYd-ZL-rlc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzYy/MTYtMTQ1NDQxNDY2/MS01NjA1LmpwZWc.jpeg"
@@ -189,7 +190,7 @@
    "title": "Luxury Problems",
    "year": 2012,
    "country": "gb",
-   "blurb": "Bassi rallentati e voce liturgica: il lato Modern Love della UK bass",
+   "blurb": "Slowed bass and liturgical voice: the Modern Love side of UK bass",
    "startHere": false,
    "id": "andy-stott-luxury-problems",
    "artworkUrl": "https://i.discogs.com/eirQGGvEtgkZmKvTVDOFR2rsRDdyFmaoqTCWop6wD7Q/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzYw/NjctMTUwNzM0MzY3/NC04MzkzLmpwZWc.jpeg"
@@ -199,7 +200,7 @@
    "title": "Mala in Cuba",
    "year": 2012,
    "country": "gb",
-   "blurb": "Digital Mystikz a L'Avana: il dubstep meditativo incontra il son",
+   "blurb": "Digital Mystikz in Havana: meditative dubstep meets son",
    "startHere": false,
    "id": "mala-mala-in-cuba",
    "artworkUrl": "https://i.discogs.com/6-k7brMP30XFLvH0WAoirCRkq5eMlyOgAfXneDKzDC0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA5/MzAtMTM1MDI3NDQ0/My0yMDEwLmpwZWc.jpeg"
@@ -209,7 +210,7 @@
    "title": "Scary Monsters and Nice Sprites",
    "year": 2010,
    "country": "us",
-   "blurb": "Il brostep americano: mutazione divisiva ma storicamente ineludibile",
+   "blurb": "American brostep: a divisive but historically unavoidable mutation",
    "startHere": false,
    "id": "skrillex-scary-monsters-and-nice-sprites",
    "artworkUrl": "https://i.discogs.com/R1uq6f0PFSjVyf5n_abngKS2OnpziyMhOMZmpZ_EGAs/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTI5/MjUtMTY0NTc0MTg3/MC04NjU2LmpwZWc.jpeg"

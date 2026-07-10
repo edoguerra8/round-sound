@@ -7,14 +7,15 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Boogie & Post-Disco: 20 album essenziali.",
+ "intro": "Boogie is disco's synthesizer-driven aftermath, replacing string sections and four-on-the-floor sameness with drum machines, funk basslines, and electro edge. It flourished in early-1980s America, especially on Black-owned labels like Solar Records, and its sound became a foundational sample source for hip-hop and house a decade later.",
+ "history": "As disco's commercial backlash hit in 1979 and 1980, funk and R&B producers reworked its four-on-the-floor formula with synthesizers, drum machines, and tighter, bass-heavy arrangements, a transition audible in early records by Prince, Rick James, and Slave. Los Angeles's Solar Records became boogie's defining label, with The Whispers, Shalamar, and The Gap Band's Gap Band IV cutting some of the genre's most sampled tracks, while New York's parallel scene, anchored by Larry Levan's Paradise Garage residency, kept the post-disco club sound alive as a more electronic, bass-forward continuation of disco's DJ culture. Prince became the era's defining auteur, fusing boogie, new wave, and rock into 1999, Purple Rain, and Sign o' the Times, while protégé acts like The Time and DeBarge extended the Minneapolis sound.\n\nMichael Jackson's Thriller, produced with Quincy Jones, brought boogie's polish to unprecedented commercial scale, and New York producers like Kashif and Mtume built a smoother, synth-bass strain heard on records by Evelyn 'Champagne' King and D Train. By the mid-1980s Cameo and Midnight Star pushed the sound toward electro-funk minimalism just as hip-hop producers began sampling it wholesale. Boogie's basslines and drum-machine grooves became foundational source material for house music and golden-age hip-hop, and its influence resurfaced directly in Silk Sonic's 2021 studio recreation of the era's sound and spirit.",
  "albums": [
   {
    "artist": "Michael Jackson",
    "title": "Thriller",
    "year": 1982,
    "country": "us",
-   "blurb": "Il disco più venduto di sempre: post-disco, rock e R&B fusi da Quincy Jones.",
+   "blurb": "The best-selling album ever: post-disco, rock, and R&B fused by Quincy Jones",
    "startHere": true,
    "id": "michael-jackson-thriller",
    "artworkUrl": "https://i.discogs.com/X0i1NYuaGTA3LsiyysmL-w2Nmj7Lv7mUqUvRMWMN884/rs:fit/g:sm/q:90/h:630/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTEy/OTMtMTUxNjE0NDE1/NC01NDk5LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "1999",
    "year": 1982,
    "country": "us",
-   "blurb": "Il Minneapolis sound su doppio LP: synth, drum machine e apocalisse danzante.",
+   "blurb": "The Minneapolis sound on a double LP: synths, drum machines, danceable apocalypse",
    "id": "prince-1999",
    "artworkUrl": "https://i.discogs.com/mucJg8046XTDhTZA60uSjibfipL2w7OYXbpK4DQ01u8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTg4/MS0xMzYzNDY3NTQy/LTc0NTkuanBlZw.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Sign o' the Times",
    "year": 1987,
    "country": "us",
-   "blurb": "Doppio onnivoro e definitivo: il vertice creativo degli anni '80.",
+   "blurb": "An omnivorous, definitive double album: the creative peak of the eighties",
    "id": "prince-sign-o-the-times",
    "artworkUrl": "https://i.discogs.com/bsPrdbDspl9YGEVsk5Wp7ogNFCRYqZVHW4X_Of1jQVM/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzkx/NS0xMjM0MTMzMzYy/LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Purple Rain",
    "year": 1984,
    "country": "us",
-   "blurb": "La consacrazione planetaria: funk, pop e chitarre in equilibrio irripetibile.",
+   "blurb": "The planetary crowning moment: funk, pop, and guitars in unrepeatable balance",
    "id": "prince-purple-rain"
   },
   {
@@ -50,7 +51,7 @@
    "title": "Dirty Mind",
    "year": 1980,
    "country": "us",
-   "blurb": "Trentacinque minuti osceni e rivoluzionari: new wave incontra il funk.",
+   "blurb": "Thirty-five obscene, revolutionary minutes: new wave meets funk",
    "startHere": false,
    "id": "prince-dirty-mind",
    "artworkUrl": "https://i.discogs.com/HLOlJCN32LVzZQidGcBLUlzAqSGuoU4izjK9Aj4VrH0/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2OTA2/NzEtMTc1OTY3NzUx/Ni0xMDM0LmpwZWc.jpeg"
@@ -60,7 +61,7 @@
    "title": "Street Songs",
    "year": 1981,
    "country": "us",
-   "blurb": "Super Freak e Give It to Me Baby: il punk-funk al botteghino.",
+   "blurb": "Super Freak and Give It to Me Baby: punk-funk at the box office",
    "startHere": false,
    "id": "rick-james-street-songs",
    "artworkUrl": "https://i.discogs.com/OVK6iH220ltN3Ag5dQXZE8azsXyvZIyqWe3FptO3yFI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjA3/Mi0xNjUyOTEzODQ4/LTYwMjYuanBlZw.jpeg"
@@ -70,7 +71,7 @@
    "title": "Gap Band IV",
    "year": 1982,
    "country": "us",
-   "blurb": "Outstanding e Early in the Morning: bibbia del boogie, campionata ovunque.",
+   "blurb": "Outstanding and Early in the Morning: the boogie bible, sampled everywhere",
    "startHere": false,
    "id": "the-gap-band-gap-band-iv",
    "artworkUrl": "https://i.discogs.com/Zgr3hCowzwpfXJURiWdLdJK7lmktxaRRR57tHPCfYPA/rs:fit/g:sm/q:90/h:589/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTM0/OC0xMjk0NTEzODU5/LmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "What Time Is It?",
    "year": 1982,
    "country": "us",
-   "blurb": "Il braccio funk di Prince: Morris Day, comicità e groove ferreo.",
+   "blurb": "Prince's funk arm: Morris Day, comedy, and an iron-clad groove",
    "startHere": false,
    "id": "the-time-what-time-is-it",
    "artworkUrl": "https://i.discogs.com/HlYmXf-rZGwYe9aoHfeiXU5z8L05Pb72jA8u4ZqTEAM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMjMy/My0xNTYwNzI1NjQ1/LTc2NjYuanBlZw.jpeg"
@@ -90,7 +91,7 @@
    "title": "In a Special Way",
    "year": 1983,
    "country": "us",
-   "blurb": "Ballate boogie di famiglia: la scrittura di El, oro per i campionatori.",
+   "blurb": "Boogie ballads from a family act: El's songwriting, gold for samplers",
    "startHere": false,
    "id": "debarge-in-a-special-way",
    "artworkUrl": "https://i.discogs.com/wYTubUGvQ49I-5G6axkPTatOdtzr4rJnXiuhspC5Hec/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Njkz/Ny0xNTg3OTk0NTQ3/LTQyNTUuanBlZw.jpeg"
@@ -100,7 +101,7 @@
    "title": "What Cha' Gonna Do for Me",
    "year": 1981,
    "country": "us",
-   "blurb": "Voce suprema su arrangiamenti Arif Mardin: il boogie più raffinato.",
+   "blurb": "A supreme voice over Arif Mardin arrangements: the most refined boogie",
    "startHere": false,
    "id": "chaka-khan-what-cha-gonna-do-for-me",
    "artworkUrl": "https://i.discogs.com/OFlTHUdvJZOXTpcZc-lG4lt6iccRszftuUqqB1XIhXA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzUz/MS0xNzc2NTk5NDI0/LTI0MDIuanBlZw.jpeg"
@@ -110,7 +111,7 @@
    "title": "Word Up!",
    "year": 1986,
    "country": "us",
-   "blurb": "Il funk asciugato all'osso: codpiece rosso e cassa dritta.",
+   "blurb": "Funk stripped to the bone: red codpiece and a straight four-on-the-floor kick",
    "startHere": false,
    "id": "cameo-word-up",
    "artworkUrl": "https://i.discogs.com/NF_qAwC8xVNHvNsks1lY7J93zHYMlCfMe41owhBcIOE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzgx/LTE0OTMxMTE3NjQt/MTUzOC5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "The Whispers",
    "year": 1980,
    "country": "us",
-   "blurb": "And the Beat Goes On: Solar Records e il ponte disco-boogie.",
+   "blurb": "And the Beat Goes On: Solar Records and the disco-to-boogie bridge",
    "startHere": false,
    "id": "the-whispers-the-whispers",
    "artworkUrl": "https://i.discogs.com/wwfv-yU4VPHP6lCImkBrs9Fz-dIQaxtWVe1cWAfUNas/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MzM1/Ni0xMTc1NDA2Mzcx/LmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Friends",
    "year": 1982,
    "country": "us",
-   "blurb": "A Night to Remember: il trio Solar al massimo della brillantezza.",
+   "blurb": "A Night to Remember: the Solar trio at peak brilliance",
    "startHere": false,
    "id": "shalamar-friends",
    "artworkUrl": "https://i.discogs.com/VL3LRPcX1-Olk3D7drML1ElVJ-D5UeCaWk_UsfoEXnI/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjU4/NC0xNTc5OTM4NTEz/LTUyMjkuanBlZw.jpeg"
@@ -140,7 +141,7 @@
    "title": "You're the One for Me",
    "year": 1982,
    "country": "us",
-   "blurb": "Boogie elettronico newyorkese: la title track è un fondamento garage.",
+   "blurb": "New York electronic boogie: the title track is a garage-house foundation",
    "startHere": false,
    "id": "d-train-you-re-the-one-for-me",
    "artworkUrl": "https://i.discogs.com/N0MmwpOE4ueneEvC2kq_yMgYsrR7C_g-DNli5paDL40/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MjAw/LTE1NDgzNzMyNTgt/NzQyMy5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "Juicy Fruit",
    "year": 1983,
    "country": "us",
-   "blurb": "La title track: languore elettronico poi immortalato da Biggie.",
+   "blurb": "The title track: electronic languor later immortalized by Biggie",
    "startHere": false,
    "id": "mtume-juicy-fruit",
    "artworkUrl": "https://i.discogs.com/62SUcLWpX5iiSZOIrtDwW6uuT2Py9M2xvNe_zx9TmW8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Nzg5/NC0xMjY5MTA2MjY3/LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "No Parking on the Dance Floor",
    "year": 1983,
    "country": "us",
-   "blurb": "Electro-boogie dell'Ohio: Freak-A-Zoid e casse dritte al neon.",
+   "blurb": "Ohio electro-boogie: Freak-A-Zoid and a straight kick under neon lights",
    "startHere": false,
    "id": "midnight-star-no-parking-on-the-dance-floor",
    "artworkUrl": "https://i.discogs.com/5nL0pHupJO0zKlNgT6hJwAv78ntL8WDCJIAMbawd7ro/rs:fit/g:sm/q:90/h:537/w:566/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NzMw/NC0xMjQyNzE5NzU5/LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Stone Jam",
    "year": 1980,
    "country": "us",
-   "blurb": "Watching You: il basso di Mark Adams, lezione per tutto il boogie.",
+   "blurb": "Watching You: Mark Adams's bass, a lesson for all of boogie",
    "startHere": false,
    "id": "slave-stone-jam",
    "artworkUrl": "https://i.discogs.com/XgUFt-L2r2iDgpHylFXUYyJeqaZe4T7PYnXr04CMEpU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMzc1/MS0xNjA2MTc2NDg4/LTExNTkuanBlZw.jpeg"
@@ -180,7 +181,7 @@
    "title": "I'm in Love",
    "year": 1981,
    "country": "us",
-   "blurb": "La title track di Kashif: il blueprint del boogie di New York.",
+   "blurb": "Kashif's title track: the blueprint for New York boogie",
    "startHere": false,
    "id": "evelyn-champagne-king-i-m-in-love",
    "artworkUrl": "https://i.discogs.com/53SurTzBrDmzXBY-xkyODXpQK06VyBB0_GmhytTH5Mg/rs:fit/g:sm/q:90/h:480/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzUx/ODctMTMwMDQ3NTA4/NC5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Journey into Paradise: The Larry Levan Story",
    "year": 2006,
    "country": "us",
-   "blurb": "Antologia del Paradise Garage: il post-disco come liturgia notturna.",
+   "blurb": "An anthology of the Paradise Garage: post-disco as nocturnal liturgy",
    "startHere": false,
    "id": "various-artists-journey-into-paradise-the-larry-levan-story",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/47/2f/e3/472fe3d1-2b3b-727a-f38e-e75147f10694/0617465324154.jpg/600x600bb.jpg",
@@ -201,7 +202,7 @@
    "title": "An Evening with Silk Sonic",
    "year": 2021,
    "country": "us",
-   "blurb": "Mars e .Paak ricostruiscono il 1974 in studio: revival filologico e divertito.",
+   "blurb": "Mars and .Paak rebuild 1974 in the studio: playful, note-perfect revivalism",
    "startHere": false,
    "id": "silk-sonic-an-evening-with-silk-sonic",
    "artworkUrl": "https://i.discogs.com/96XfEMkEPJED5gRzWna7fCFEC55b3DioyyVmyffQkUc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjcw/MTczLTE2NjEwOTcx/MDgtOTgwNC5qcGVn.jpeg"

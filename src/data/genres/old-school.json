@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Old School: 20 album essenziali.",
+ "intro": "Old School hip-hop covers rap's first recorded decade, from block-party DJ culture in the Bronx to the drum-machine-driven records of the mid-1980s. Grandmaster Flash, Run-D.M.C. and Afrika Bambaataa established the genre's founding vocabulary, turning park-jam showmanship into a recorded art form and setting every convention -- the beat, the boast, the crew -- that hip-hop would build on for decades.",
+ "history": "Hip-hop's old school begins with 1970s Bronx block parties, where DJ Kool Herc's breakbeat looping and MC call-and-response laid the groundwork later captured on record by Sugarhill Gang's 'Rapper's Delight' and Kurtis Blow's self-titled debut, the first rap LP on a major label. Grandmaster Flash & The Furious Five's 'The Message' (1982) proved rap could carry social commentary, while Afrika Bambaataa's electro-funk fused hip-hop with Kraftwerk-inspired synthesis, opening a path toward Miami bass and techno.\n\nRun-D.M.C. stripped the sound to its essentials -- hard beats, no bassline filler -- defining a harder, rock-informed aesthetic that Def Jam's Rick Rubin extended with LL Cool J and the crossover success of Beastie Boys' Licensed to Ill. Innovations kept multiplying: Mantronix reimagined the drum machine, Whodini and Doug E. Fresh brought radio polish and beatboxing showmanship, and rivalries like UTFO and Roxanne Shanté's answer records built rap's culture of lyrical combat. By the late 1980s, MC Shan and Marley Marl's Queensbridge productions pointed directly toward the sample-dense, lyrically complex golden age to come.",
  "albums": [
   {
    "artist": "Grandmaster Flash & The Furious Five",
    "title": "The Message",
    "year": 1982,
    "country": "us",
-   "blurb": "Il rap diventa cronaca sociale: la title track cambia tutto per sempre",
+   "blurb": "Rap becomes social reportage: the title track changes everything forever",
    "startHere": true,
    "id": "grandmaster-flash-the-furious-five-the-message",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/8b/d4/57/mzi.ectqwdcm.tif/600x600bb.jpg",
@@ -25,7 +26,7 @@
    "title": "Run-D.M.C.",
    "year": 1984,
    "country": "us",
-   "blurb": "Batterie dure e zero orpelli: qui nasce l'estetica moderna del rap",
+   "blurb": "Hard beats and zero frills: the modern rap aesthetic is born here",
    "id": "run-d-m-c-run-d-m-c",
    "artworkUrl": "https://i.discogs.com/AbaVKR4-RiJWymCQeve-USV0DtZUYuW4fjWdFdaRLeA/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDEy/Mi0xMzAwMzg3ODUx/LmpwZWc.jpeg"
   },
@@ -34,7 +35,7 @@
    "title": "Raising Hell",
    "year": 1986,
    "country": "us",
-   "blurb": "Il disco che porta il rap nelle classifiche mondiali senza tradirlo",
+   "blurb": "The record that brings rap to the world's charts without selling out",
    "id": "run-d-m-c-raising-hell"
   },
   {
@@ -42,7 +43,7 @@
    "title": "Planet Rock: The Album",
    "year": 1986,
    "country": "us",
-   "blurb": "Electro-funk e Kraftwerk: il ponte tra hip-hop, techno e Miami bass",
+   "blurb": "Electro-funk and Kraftwerk: the bridge between hip-hop, techno and Miami bass",
    "id": "afrika-bambaataa-soulsonic-force-planet-rock-the-album",
    "artworkUrl": "https://i.discogs.com/Uh4EdXbcN4QffQNT_VhjBK5Hg9m8xgkdEl-JNVTVWJo/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MDIx/LTE0ODMxODA0NTgt/NjI5Mi5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Radio",
    "year": 1985,
    "country": "us",
-   "blurb": "Def Jam numero uno: minimalismo di Rubin e arroganza adolescenziale perfetta",
+   "blurb": "Def Jam's first number one: Rubin's minimalism and perfect teenage arrogance",
    "id": "ll-cool-j-radio",
    "artworkUrl": "https://i.discogs.com/P3qm8h0Rskbu14GD-jx2v2SZBtS3kxKYoS3iNlqDh6k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MjYx/NDAtMTYyMjMwNDYy/Ny00MDA0LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Kurtis Blow",
    "year": 1980,
    "country": "us",
-   "blurb": "Primo LP rap su major: The Breaks resta un fondamento del canone",
+   "blurb": "The first rap LP on a major label: The Breaks remains a cornerstone",
    "startHere": false,
    "id": "kurtis-blow-kurtis-blow",
    "artworkUrl": "https://i.discogs.com/B2mnUZEEoEoL4rP3wJQSjM9nPinICKWNnTgx-qTEYBA/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMDA4/LTExNzY1NTQzNTYu/anBlZw.jpeg"
@@ -70,7 +71,7 @@
    "title": "Escape",
    "year": 1984,
    "country": "us",
-   "blurb": "Il primo rap radiofonico fatto bene: Friends è un classico assoluto",
+   "blurb": "The first rap done right for radio: Friends is an absolute classic",
    "startHere": false,
    "id": "whodini-escape",
    "artworkUrl": "https://i.discogs.com/MWy7pCx97Nq8lGy9dZ7U8XaASteOLuyiZdeB6XREYbY/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjk0/MS0xMzgwNjAyNjY1/LTcyODQuanBlZw.jpeg"
@@ -80,7 +81,7 @@
    "title": "Licensed to Ill",
    "year": 1986,
    "country": "us",
-   "blurb": "Rap-rock cafone e irresistibile: il best seller che allarga il pubblico",
+   "blurb": "Loutish, irresistible rap-rock: the bestseller that widens the audience",
    "startHere": false,
    "id": "beastie-boys-licensed-to-ill",
    "artworkUrl": "https://i.discogs.com/D1egauX30OUM3xE6_oFg2cFryGJo1MLDXl5lVLwjt4Q/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNzM5/OTAtMTQ3Njg5MzUw/My02MDAxLmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "Schoolly D",
    "year": 1985,
    "country": "us",
-   "blurb": "Riverbero minaccioso e PSK: il seme del gangsta rap è qui",
+   "blurb": "Menacing reverb and PSK: the seed of gangsta rap is here",
    "startHere": false,
    "id": "schoolly-d-schoolly-d",
    "artworkUrl": "https://i.discogs.com/huekGpBQ68452NbNCGdbAvqhd5DsW7WnYayqkJB5w2Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODQ1/MC0xNjIyNTEzNjE2/LTMyNzMuanBlZw.jpeg"
@@ -100,7 +101,7 @@
    "title": "The Album",
    "year": 1985,
    "country": "us",
-   "blurb": "Kurtis Mantronik ridisegna la drum machine: electro-rap visionario",
+   "blurb": "Kurtis Mantronik redesigns the drum machine: visionary electro-rap",
    "startHere": false,
    "id": "mantronix-the-album",
    "artworkUrl": "https://i.discogs.com/tNNTyOQb961MTJwmtTxqP3VJwxnTZbCHWBL2HdqG858/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNjE0/LTEyOTIzNTc1ODQu/anBlZw.jpeg"
@@ -110,7 +111,7 @@
    "title": "Wild Style (Original Soundtrack)",
    "year": 1983,
    "country": "us",
-   "blurb": "La colonna sonora del film manifesto: la cultura hip-hop al completo",
+   "blurb": "The soundtrack of the manifesto film: hip-hop culture in full",
    "startHere": false,
    "id": "artisti-vari-wild-style-original-soundtrack"
   },
@@ -119,7 +120,7 @@
    "title": "King of Rock",
    "year": 1985,
    "country": "us",
-   "blurb": "La formula rap-rock consolidata prima del trionfo di Raising Hell",
+   "blurb": "The rap-rock formula consolidated before Raising Hell's triumph",
    "startHere": false,
    "id": "run-d-m-c-king-of-rock",
    "artworkUrl": "https://i.discogs.com/02wn-YfuKVea0ZURKPO39wSsW_9IJg3B08K7_aAfwUQ/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzAy/My0xNTk4OTY3NDk4/LTM4MTAuanBlZw.jpeg"
@@ -129,7 +130,7 @@
    "title": "Hot, Cool & Vicious",
    "year": 1986,
    "country": "us",
-   "blurb": "Push It e la prima grande affermazione femminile su LP",
+   "blurb": "Push It and the first great female statement on LP",
    "startHere": false,
    "id": "salt-n-pepa-hot-cool-vicious",
    "artworkUrl": "https://i.discogs.com/T483tkqvKxLuR1nwYqyJkJu0qXbGx6e3Ikee0Q-QiiU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjA2/MTQtMTM0MTc0NDYz/OS04NDU4LmpwZWc.jpeg"
@@ -139,7 +140,7 @@
    "title": "UTFO",
    "year": 1985,
    "country": "us",
-   "blurb": "Roxanne Roxanne innesca la prima guerra di risposte su disco",
+   "blurb": "Roxanne Roxanne sparks the first great answer-record war",
    "startHere": false,
    "id": "utfo-utfo",
    "artworkUrl": "https://i.discogs.com/q5p96zUIfsMxc9ZtoSG7H9_uxyrCcArQOJeImG7tm1k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODYz/OS0xNDc0ODI1MTQ2/LTk0MTkuanBlZw.jpeg"
@@ -149,7 +150,7 @@
    "title": "Oh, My God!",
    "year": 1986,
    "country": "us",
-   "blurb": "Il beatbox come strumento: The Show definisce lo showmanship old school",
+   "blurb": "Beatbox as instrument: The Show defines old-school showmanship",
    "startHere": false,
    "id": "doug-e-fresh-the-get-fresh-crew-oh-my-god",
    "artworkUrl": "https://i.discogs.com/JkZPWs7mERTrfpaVkUF-s1nc0QpCnHJQgDVcG0W1gtw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTY0/MS0xMTkyNDYzMDYx/LmpwZWc.jpeg"
@@ -159,7 +160,7 @@
    "title": "Fat Boys",
    "year": 1984,
    "country": "us",
-   "blurb": "Human beatbox e umorismo: il lato giocoso della vecchia scuola",
+   "blurb": "Human beatbox and humor: the playful side of the old school",
    "startHere": false,
    "id": "fat-boys-fat-boys",
    "artworkUrl": "https://i.discogs.com/F33bD6EYc8Au5sxdBO53CQ3guC8xQ5baCN8As05u6zI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDU4/OC0xNDQ3MDEzNzAz/LTIzMzIuanBlZw.jpeg"
@@ -169,7 +170,7 @@
    "title": "On the Nile",
    "year": 1984,
    "country": "us",
-   "blurb": "808 e vocoder da Los Angeles: l'electro che prepara la West Coast",
+   "blurb": "808s and vocoder from Los Angeles: the electro that primes the West Coast",
    "startHere": false,
    "id": "egyptian-lover-on-the-nile",
    "artworkUrl": "https://i.discogs.com/GuzOgpR2Z0la0zEIGeiY4kkuQls9knM6x9YhwCzEZL0/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTI4/NDAtMTQ2OTA5NjU2/My01Nzg3LmpwZWc.jpeg"
@@ -179,7 +180,7 @@
    "title": "Jam on Revenge",
    "year": 1984,
    "country": "us",
-   "blurb": "Electro-funk cosmico da Brooklyn: Jam on It è patrimonio dei b-boy",
+   "blurb": "Cosmic electro-funk from Brooklyn: Jam on It is b-boy heritage",
    "startHere": false,
    "id": "newcleus-jam-on-revenge",
    "artworkUrl": "https://i.discogs.com/QbBksi9QHKwzwEsWXnTOeLimugeAzUFORZF0Ni6n6PI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Njk2/LTEzOTA3ODAxMTEt/MjIyNy5qcGVn.jpeg"
@@ -189,7 +190,7 @@
    "title": "How Ya Like Me Now",
    "year": 1987,
    "country": "us",
-   "blurb": "Il veterano dei Treacherous Three rilancia la sfida a LL Cool J",
+   "blurb": "The Treacherous Three veteran relaunches his feud with LL Cool J",
    "startHere": false,
    "id": "kool-moe-dee-how-ya-like-me-now",
    "artworkUrl": "https://i.discogs.com/eLcZ0t5pPJOhgn3tE3iZhuhZ-ohyVUiDSP24MLYKAKA/rs:fit/g:sm/q:90/h:581/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Njc0/OS0xMjMwNjgyNzE2/LmpwZWc.jpeg"
@@ -199,7 +200,7 @@
    "title": "Down by Law",
    "year": 1987,
    "country": "us",
-   "blurb": "Queensbridge e Marley Marl: il ponte verso la golden age",
+   "blurb": "Queensbridge and Marley Marl: the bridge toward the golden age",
    "startHere": false,
    "id": "mc-shan-down-by-law",
    "artworkUrl": "https://i.discogs.com/4-sbAtsvn6kUXkqGys4TDl4g4w0aUvPV9IITHN5tFxg/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzEy/NjgtMTI5OTI1OTAw/NC5qcGVn.jpeg"

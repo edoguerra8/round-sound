@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Bluegrass & Old-Time: 21 album essenziali.",
+ "intro": "Old-time is the string-band folk music of Appalachia, played for dances on fiddle, banjo, and guitar since the early 1900s; bluegrass is its faster, virtuosic mid-century offshoot, built around tight vocal harmony and instrumental solos traded like jazz choruses. Both trace to the same rural Southern tradition, but bluegrass was consciously invented, by one band, in one decade.",
+ "history": "Old-time string band music grew out of Scots-Irish and African American fiddle and banjo traditions in the Appalachian South, first captured on record in the 1920s by acts like The Carter Family and reaching a wider audience decades later through Harry Smith's Anthology of American Folk Music, a compilation that became the secret map of American roots revivalism. Bill Monroe forged bluegrass directly out of that tradition in the mid-1940s, and when his Blue Grass Boys lineup added Earl Scruggs's three-finger banjo picking, the genre found its name and its signature sound almost overnight; Flatt and Scruggs then carried it to its first commercial peak. The Stanley Brothers' stark 'mountain soul' and Jimmy Martin's driving rhythm defined the music's hard-traditionalist wing through the 1950s and 60s.\n\nA 1960s folk-revival audience, exposed through Doc Watson's flatpicking and The Dillards' California crossover, brought bluegrass beyond its regional base, while The Country Gentlemen and The Seldom Scene urbanized it around Washington, D.C. clubs. The 1970s newgrass movement, led by David Grisman's jazz-inflected 'dawg music' and Old & In the Way's hippie-era bluegrass, loosened the genre's rules, and virtuosos like Tony Rice and Béla Fleck pushed its instrumental technique to new heights. Alison Krauss and the 2000 O Brother, Where Art Thou? soundtrack later carried both bluegrass and old-time back into the mainstream, and the tradition remains a living, actively performed art form today.",
  "albums": [
   {
    "artist": "Bill Monroe",
    "title": "The Essential Bill Monroe 1945-1949",
    "year": 1992,
    "country": "xx",
-   "blurb": "Il Big Bang del bluegrass: la formazione con Flatt e Scruggs inventa il genere",
+   "blurb": "Bluegrass's Big Bang: the lineup with Flatt and Scruggs invents the genre",
    "id": "bill-monroe-the-essential-bill-monroe-1945-1949",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/38/8f/7d/388f7dd9-8a83-e949-eb94-f551911cc3fd/mzi.vqbpjeab.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/the-essential-bill-monroe-1945-1949/298810127"
@@ -24,7 +25,7 @@
    "title": "Foggy Mountain Jamboree",
    "year": 1957,
    "country": "xx",
-   "blurb": "Il banjo a tre dita di Scruggs: il primo grande album bluegrass",
+   "blurb": "Scruggs's three-finger banjo: the first great bluegrass album",
    "id": "flatt-scruggs-foggy-mountain-jamboree",
    "artworkUrl": "https://i.discogs.com/4OBGXqiKNX9XpZlWo7YDf0RlLHHvtM2Zu7LXYq2SNPM/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjcz/MTgtMTQ2ODM3MDAz/OC0xMDY2LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Anthology of American Folk Music",
    "year": 1952,
    "country": "xx",
-   "blurb": "La raccolta di Harry Smith: la mappa segreta della musica americana pre-guerra",
+   "blurb": "Harry Smith's compilation: the secret map of pre-war American music",
    "startHere": true,
    "id": "various-artists-anthology-of-american-folk-music",
    "artworkUrl": "https://i.discogs.com/zpEAy7t4MaonSXik-Yd4K1OAuD-1gPR5t3x7OQakCSQ/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzQ4/NjItMTMwNTk0Mzk1/NS5qcGVn.jpeg"
@@ -43,7 +44,7 @@
    "title": "Every Time You Say Goodbye",
    "year": 1992,
    "country": "xx",
-   "blurb": "Il bluegrass contemporaneo trova la sua voce più limpida",
+   "blurb": "Contemporary bluegrass finds its clearest voice",
    "id": "alison-krauss-union-station-every-time-you-say-goodbye",
    "artworkUrl": "https://i.discogs.com/ojtQlFFEmq8YzQ-7gAzq6f072uukIt8Xa4LMdz_kCgc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMjY2/ODYtMTQ3ODYzODM0/NS05NDYwLmpwZWc.jpeg"
   },
@@ -52,7 +53,7 @@
    "title": "O Brother Where Art Thou? (soundtrack)",
    "year": 2000,
    "country": "xx",
-   "blurb": "La colonna sonora che riporta old-time e bluegrass al grande pubblico",
+   "blurb": "The soundtrack that brought old-time and bluegrass back to a mass audience",
    "id": "various-artists-o-brother-where-art-thou-soundtrack",
    "artworkUrl": "https://i.discogs.com/ygE6rC8jPXd3U8OPsPlhi-CQczX_ppZyjCtjDQur1o0/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzEz/NTQtMTUyMDU3MDQ5/MC0yMzg2LmpwZWc.jpeg"
   },
@@ -61,7 +62,7 @@
    "title": "The Carter Family 1927-1934",
    "year": 2002,
    "country": "xx",
-   "blurb": "Le fondamenta del repertorio country e old-time: chitarra di Maybelle inclusa",
+   "blurb": "The foundations of country and old-time repertoire, Maybelle's guitar included",
    "startHere": false,
    "id": "the-carter-family-the-carter-family-1927-1934",
    "artworkUrl": "https://i.discogs.com/qvCjOIaBT0a8smv4nip2rb2XnOj-YlgY3nRKCaSfmSQ/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODE3/MTMtMTYxNDgwNTY2/NS0xMjA0LmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "The Complete Columbia Recordings",
    "year": 1996,
    "country": "xx",
-   "blurb": "Il mountain soul più cupo e antico del bluegrass classico",
+   "blurb": "The darkest, oldest mountain soul in classic bluegrass",
    "startHere": false,
    "id": "the-stanley-brothers-the-complete-columbia-recordings",
    "artworkUrl": "https://i.discogs.com/i6FhrwieJnBq7GMRNBBLkd7InwW0GAaeI6UdsOZDcRc/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDQx/NTE5LTE2OTEwOTk5/NjctMTk5OC5qcGVn.jpeg"
@@ -81,7 +82,7 @@
    "title": "Doc Watson",
    "year": 1964,
    "country": "xx",
-   "blurb": "Il flatpicking definitivo applicato al repertorio appalachiano",
+   "blurb": "Definitive flatpicking applied to Appalachian repertoire",
    "startHere": false,
    "id": "doc-watson-doc-watson",
    "artworkUrl": "https://i.discogs.com/OJP2fRYPyYDyyFF40TEk6PHx7W8OV49WwgXJAEfUeDE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDAw/OTUtMTQxODkyOTk0/Ni01NzE3LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "J.D. Crowe & the New South",
    "year": 1975,
    "country": "xx",
-   "blurb": "Il celebre 0044: Rice, Skaggs e Douglas ridisegnano il bluegrass moderno",
+   "blurb": "The famed 0044: Rice, Skaggs, and Douglas redraw modern bluegrass",
    "startHere": false,
    "id": "j-d-crowe-the-new-south-j-d-crowe-the-new-south",
    "artworkUrl": "https://i.discogs.com/Cje4uJ_Z6endnisy1sYJq4aD7jnydBlwzjBWH7REQgc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTgz/ODAtMTUzNjYwOTc1/NS01ODMwLmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Manzanita",
    "year": 1979,
    "country": "xx",
-   "blurb": "La chitarra bluegrass portata al livello di arte solistica assoluta",
+   "blurb": "Bluegrass guitar taken to the level of absolute solo art",
    "startHere": false,
    "id": "tony-rice-manzanita",
    "artworkUrl": "https://i.discogs.com/iHlhPeUwzfQu7lSyUjui-UFktX9i-xNLE8nRuzuh_FE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDk2/MjUtMTY0NTExNDY2/Mi0zODExLmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "You Don't Know My Mind",
    "year": 1990,
    "country": "xx",
-   "blurb": "Il re del vero bluegrass: drive ritmico e voce tagliente anni '56-66",
+   "blurb": "The king of real bluegrass: driving rhythm and a cutting voice, '56-'66",
    "startHere": false,
    "id": "jimmy-martin-you-don-t-know-my-mind",
    "artworkUrl": "https://i.discogs.com/CgXCXi5O3g25-GqwH18K1-6rfBegS_yu75fm1ENGskg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MzI2/OTctMTQyMzUyMDg5/Ny04Mzc3LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Country Songs Old and New",
    "year": 1960,
    "country": "xx",
-   "blurb": "Il bluegrass urbano di Washington apre il genere al repertorio folk",
+   "blurb": "Washington's urban bluegrass opens the genre to folk repertoire",
    "startHere": false,
    "id": "the-country-gentlemen-country-songs-old-and-new",
    "artworkUrl": "https://i.discogs.com/_ObAlWSGR1Qjamr_wRVsU8Qhjy94BxV--yzGqWwPKJ8/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzQ0/MzQyLTE1NzkyMjg5/MTktNjIyNS5qcGVn.jpeg"
@@ -131,7 +132,7 @@
    "title": "Back Porch Bluegrass",
    "year": 1963,
    "country": "xx",
-   "blurb": "Il bluegrass incontra il pubblico del folk revival californiano",
+   "blurb": "Bluegrass meets the audience of the California folk revival",
    "startHere": false,
    "id": "the-dillards-back-porch-bluegrass",
    "artworkUrl": "https://i.discogs.com/9hK8NFj4lCcw4DRRGTcDaMaaorF6bTOLANYK6865ksg/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMDA1/NjYtMTY1OTIxMjIy/Ni0zNjMzLmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "The High Lonesome Sound",
    "year": 1965,
    "country": "xx",
-   "blurb": "Il vero suono alto e solitario del Kentucky: old-time scarno e spettrale",
+   "blurb": "The real high, lonesome sound of Kentucky: bare, spectral old-time",
    "startHere": false,
    "id": "roscoe-holcomb-the-high-lonesome-sound",
    "artworkUrl": "https://i.discogs.com/A5h1UD9DLpUqnzRoeFRGN-x4JSzpqYwKVze4dr4Sd_w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzIx/OTQtMTQ3MTEwNzkw/OC0zNjY0LmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Act 1",
    "year": 1972,
    "country": "xx",
-   "blurb": "Bluegrass progressivo da club: gusto ed eleganza senza virtuosismo fine a sé",
+   "blurb": "Progressive club bluegrass: taste and elegance without virtuosity for its own sake",
    "startHere": false,
    "id": "the-seldom-scene-act-1",
    "artworkUrl": "https://i.discogs.com/ZAV3INnjgG1ssK0mSp1_wT9uoijWQT8zZmeHn6zzx7E/rs:fit/g:sm/q:90/h:367/w:357/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODI2/NzMtMTI5NDgwNjIz/My5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "Old & In the Way",
    "year": 1975,
    "country": "xx",
-   "blurb": "Garcia e Grisman portano il bluegrass ai figli dei fiori",
+   "blurb": "Garcia and Grisman bring bluegrass to the flower children",
    "startHere": false,
    "id": "old-in-the-way-old-in-the-way",
    "artworkUrl": "https://i.discogs.com/3nec-dVpA_fGVbCuNHpAIHJM6rWiZZ1COTtMn8TPxFc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTE1/MDktMTQzNjIyNTUw/MS04MTE1LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "The David Grisman Quintet",
    "year": 1977,
    "country": "xx",
-   "blurb": "Nasce il dawg: mandolino tra bluegrass, jazz e swing gitano",
+   "blurb": "Dawg music is born: mandolin between bluegrass, jazz, and gypsy swing",
    "startHere": false,
    "id": "david-grisman-the-david-grisman-quintet",
    "artworkUrl": "https://i.discogs.com/MiGHnZMpGh0csCMaR8fUcdY0lZ3s3mR7S9mRzKQTzeU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTU4/MzMtMTYzODM5MDg1/MC01MzcwLmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Blue Side of Town",
    "year": 1988,
    "country": "xx",
-   "blurb": "Il tradizionalista più amato: tenore altissimo e band di famiglia",
+   "blurb": "The most beloved traditionalist: sky-high tenor and a family band",
    "startHere": false,
    "id": "del-mccoury-band-blue-side-of-town",
    "artworkUrl": "https://i.discogs.com/rSU0_4BZchoEQim-OXNTquc8UhtOj16RaKcaG5pdCnk/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNjI1/MDItMTM2Mjg2MTE1/OC0xNDg5LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Drive",
    "year": 1988,
    "country": "xx",
-   "blurb": "Il banjo newgrass al massimo grado di scrittura strumentale",
+   "blurb": "Newgrass banjo at the highest level of instrumental composition",
    "startHere": false,
    "id": "bela-fleck-drive",
    "artworkUrl": "https://i.discogs.com/R7Wyx-P32Z8WbFmQfIc29zXFPuvLIECHEXdZzLbxS1U/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzgz/MjctMTU2MjcxMjA1/Ni00NTAzLmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "Bluegrass Rules!",
    "year": 1997,
    "country": "xx",
-   "blurb": "Il ritorno al bluegrass di Skaggs dopo Nashville: energia da manuale",
+   "blurb": "Skaggs's return to bluegrass after Nashville: textbook energy",
    "startHere": false,
    "id": "ricky-skaggs-bluegrass-rules",
    "artworkUrl": "https://i.discogs.com/bthEccwL6Mn9dUBpjle19t8-HtapW5oGtrtJ_SrxtUM/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzE3/NTAtMTQ5NjA4Njgw/OS00NDE1LmpwZWc.jpeg"
@@ -211,7 +212,7 @@
    "title": "Nickel Creek",
    "year": 2000,
    "country": "xx",
-   "blurb": "Il bluegrass da camera dei prodigi Thile e Watkins: porta d'accesso moderna",
+   "blurb": "Chamber bluegrass from prodigies Thile and Watkins: a modern entry point",
    "startHere": false,
    "id": "nickel-creek-nickel-creek",
    "artworkUrl": "https://i.discogs.com/EQwUWZO8Vn3c4wiYjA_zzmRxvAO_WZVuNXpxhju5R9s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTc4/OTA5LTE2MDQ3ODky/MjktODMxNC5qcGVn.jpeg"

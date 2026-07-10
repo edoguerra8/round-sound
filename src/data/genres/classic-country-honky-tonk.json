@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Country classico & Honky Tonk: 22 album essenziali.",
+ "intro": "Honky tonk grew out of Texas and Oklahoma barrooms in the 1940s, where electric guitars and pedal steel had to cut through noise and rowdiness with sharp, plaintive melody. Hank Williams turned its heartbreak and hard living into the founding grammar of modern country songwriting. This room traces the line from Jimmie Rodgers's yodel to the honky tonk kings and queens of Nashville and Bakersfield.",
+ "history": "Country music's roots trace to Jimmie Rodgers's blend of blues, yodeling, and railroad balladry in the late 1920s, but honky tonk proper emerged in Texas dance halls of the 1940s, where Ernest Tubb and Al Dexter needed electric guitar to be heard over drinking crowds. Hank Williams distilled the form's emotional extremes — heartbreak, faith, and self-destruction — into some of the most covered songs in American music before his death at 29, while Kitty Wells answered the genre's male perspective with the first major female honky tonk voice. Through the 1950s, George Jones, Webb Pierce, and Ray Price refined the sound's vocal drama and shuffle rhythms into Nashville's dominant commercial style.\n\nA rival strain, the Bakersfield sound, arose in California in the 1960s as Buck Owens and Merle Haggard rejected Nashville's string-laden production for sharper Telecaster twang and rawer honesty; Haggard's prison songs and outlaw narratives, along with Johnny Cash's landmark Folsom and San Quentin concerts, pushed country toward grittier realism just as the genre's mainstream drifted toward countrypolitan strings. Loretta Lynn brought blunt, working-class female perspective to the same era, and by the 1970s figures like Gary Stewart carried honky tonk's raw vibrato into its last great classic-era statements before outlaw country and the Nashville sound reshaped the genre's commercial center.",
  "albums": [
   {
    "artist": "Hank Williams",
    "title": "40 Greatest Hits",
    "year": 1978,
    "country": "xx",
-   "blurb": "Il canone assoluto del country: ogni songwriter successivo parte da qui",
+   "blurb": "The absolute canon of country: every later songwriter starts here",
    "id": "hank-williams-40-greatest-hits",
    "artworkUrl": "https://i.discogs.com/iKMMSXqy8A4hcHbwlHPo-WmXkCte8gDQtSaPKBTvy_Q/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTgw/MTAtMTUzMDkwMDg3/MC0zNDQ0LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "At Folsom Prison",
    "year": 1968,
    "country": "xx",
-   "blurb": "Il live in carcere che ridefinisce Cash e l'idea stessa di autenticità country",
+   "blurb": "The prison live album that redefines Cash and the very idea of country authenticity",
    "id": "johnny-cash-at-folsom-prison",
    "artworkUrl": "https://i.discogs.com/cFdIDv5zF1USh8tZ76nBFpyPl2p3PQlsuMlXJlQt1lE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODcz/NTQtMTM0NTAwMDk4/Ny02NjYwLmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Gunfighter Ballads and Trail Songs",
    "year": 1959,
    "country": "xx",
-   "blurb": "Ballate western narrative perfette: El Paso vale da sola il canone",
+   "blurb": "Perfect narrative western ballads: El Paso alone justifies the canon",
    "startHere": true,
    "id": "marty-robbins-gunfighter-ballads-and-trail-songs",
    "artworkUrl": "https://i.discogs.com/dtj3lpdQ0AyStZCv72Z6kuk_fU4-iPH-v4xO27gROS0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDU3/OTQtMTM2Mzc5MTQw/Ni0zOTU0LmpwZWc.jpeg"
@@ -42,7 +43,7 @@
    "title": "I've Got a Tiger by the Tail",
    "year": 1965,
    "country": "xx",
-   "blurb": "Il Bakersfield sound in purezza: Telecaster pungenti contro Nashville",
+   "blurb": "The Bakersfield sound in its purest form: sharp Telecasters against Nashville",
    "id": "buck-owens-i-ve-got-a-tiger-by-the-tail",
    "artworkUrl": "https://i.discogs.com/gPM7PrU-UQ0q5ka_U3mf7iIwiRgYt41Tov9EkkDtq44/rs:fit/g:sm/q:90/h:397/w:394/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjM1/MjMtMTMwNzQ4OTM5/NS5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Mama Tried",
    "year": 1968,
    "country": "xx",
-   "blurb": "Haggard al vertice della scrittura: colpa, madre e prigione in tre minuti",
+   "blurb": "Haggard at the peak of his writing: guilt, mother, and prison in three minutes",
    "id": "merle-haggard-mama-tried",
    "artworkUrl": "https://i.discogs.com/PH9GvJH4225EkE4ARcUNpUr8D38CiWcb_aYij9bWXeY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTE4/MzgtMTIyNTIwNzM0/NS5qcGVn.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "The Essential Jimmie Rodgers",
    "year": 1997,
    "country": "xx",
-   "blurb": "Il padre del country: yodel, blues e ferrovie negli anni '20-'30",
+   "blurb": "The father of country: yodel, blues, and railroads in the 1920s-30s",
    "startHere": false,
    "id": "jimmie-rodgers-the-essential-jimmie-rodgers",
    "artworkUrl": "https://i.discogs.com/Lhe14qGgAslx4yhXVfaJfAY00TE1ny4iTez5SR_OLmI/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjMx/OTctMTQxMjYzNjM1/Ni04MjkxLmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "The Essential Bob Wills 1935-1947",
    "year": 1992,
    "country": "xx",
-   "blurb": "Il western swing al vertice: jazz e fiddle da ballo texano",
+   "blurb": "Western swing at its peak: jazz and fiddle for Texas dance halls",
    "startHere": false,
    "id": "bob-wills-and-his-texas-playboys-the-essential-bob-wills-1935-1947",
    "artworkUrl": "https://i.discogs.com/Fy60XH_Co9lXXJtwmF0e7_rraA15IudrLGU1teiKqxY/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTYy/MjEtMTI2OTI2MTc5/MS5qcGVn.jpeg"
@@ -80,7 +81,7 @@
    "title": "Look What Thoughts Will Do",
    "year": 1997,
    "country": "xx",
-   "blurb": "Il fraseggio vocale che ha insegnato a cantare a Haggard e Willie",
+   "blurb": "The vocal phrasing that taught Haggard and Willie how to sing",
    "startHere": false,
    "id": "lefty-frizzell-look-what-thoughts-will-do",
    "artworkUrl": "https://i.discogs.com/szHBox5VixNP-iN7PkgRhxLBy9Rz5ddaKlQQK70095I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDgy/OTItMTY0OTAxNDMz/Ni02NDMxLmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "Night Life",
    "year": 1963,
    "country": "xx",
-   "blurb": "Lo shuffle 4/4 di Price al suo apice notturno, ponte verso il crooning",
+   "blurb": "Price's 4/4 shuffle at its most nocturnal peak, a bridge toward crooning",
    "startHere": false,
    "id": "ray-price-night-life",
    "artworkUrl": "https://i.discogs.com/n79z2VQfyz-i0n4u1XA9tiIaVoQjHk8T32olGMgFF8k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjg1/MjQtMTM1OTMxNjI1/Mi0zNzU1LmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "At San Quentin",
    "year": 1969,
    "country": "xx",
-   "blurb": "Il gemello di Folsom, più feroce e teatrale",
+   "blurb": "Folsom's twin, fiercer and more theatrical",
    "startHere": false,
    "id": "johnny-cash-at-san-quentin",
    "artworkUrl": "https://i.discogs.com/gHMYRm47NTP8aJ8g45AnWTz9yxsTHa5SazhBo9h_mE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU2/NDctMTQzMzgyOTk1/NC04MDMzLmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "I'm a Lonesome Fugitive",
    "year": 1967,
    "country": "xx",
-   "blurb": "Il fuorilegge prima degli outlaw: galera e rimorso in prima persona",
+   "blurb": "The outlaw before outlaw country: prison and remorse in first person",
    "startHere": false,
    "id": "merle-haggard-i-m-a-lonesome-fugitive",
    "artworkUrl": "https://i.discogs.com/6sgpYMgB-hwx2ViJtT6poJDTy9RPzsVHVEGYLlB_eUI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTA0/NTc0LTE3NjIwOTIw/MDItNjE4NC5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Don't Come Home A-Drinkin'",
    "year": 1967,
    "country": "xx",
-   "blurb": "La voce femminile più diretta del country: orgoglio operaio senza filtri",
+   "blurb": "Country's most direct female voice: unfiltered working-class pride",
    "startHere": false,
    "id": "loretta-lynn-don-t-come-home-a-drinkin",
    "artworkUrl": "https://i.discogs.com/Ovut9_fWLJx5eMC3uR2sXq3ArcuNVt4Zi8OhoX8xH6k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDA3/MjAtMTQ4MzQxNzIz/Mi00NDIxLmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Satan Is Real",
    "year": 1959,
    "country": "xx",
-   "blurb": "Armonie fraterne e gospel apocalittico: copertina e canzoni leggendarie",
+   "blurb": "Brotherly harmonies and apocalyptic gospel: a legendary cover and songs to match",
    "startHere": false,
    "id": "the-louvin-brothers-satan-is-real",
    "artworkUrl": "https://i.discogs.com/MeragllN72D0e3UPi1MSyVZYhprs68pBD-0DOtsKY3o/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzQz/NTAtMTY4MTY5MDYx/MS00NDY4LmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "The Best of George Jones 1955-1967",
    "year": 1991,
    "country": "xx",
-   "blurb": "La più grande voce del country negli anni honky tonk su Mercury e United Artists",
+   "blurb": "Country's greatest voice in his honky tonk years on Mercury and United Artists",
    "startHere": false,
    "id": "george-jones-the-best-of-george-jones-1955-1967",
    "artworkUrl": "https://i.discogs.com/it-mVUagFLpZeRsK3CTLyig3HvgTcvXG0PMLmyCXY00/rs:fit/g:sm/q:90/h:553/w:570/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDMw/MDYtMTM3MDk3NzAw/Mi05NTc1LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "The Definitive Collection",
    "year": 2006,
    "country": "xx",
-   "blurb": "Il pioniere dell'honky tonk elettrico texano da jukebox",
+   "blurb": "The pioneer of Texas electric jukebox honky tonk",
    "startHere": false,
    "id": "ernest-tubb-the-definitive-collection",
    "artworkUrl": "https://i.discogs.com/-CDDwRpafm0hUQ9P4Xf8hZ4YY94OD6cca1JbuA8OmiQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMjc1/MDgtMTM1NjIwNzk1/OC05ODY2LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "King of the Honky-Tonk",
    "year": 1994,
    "country": "xx",
-   "blurb": "Il re dei jukebox anni '50: pedal steel piangente e voce nasale iconica",
+   "blurb": "The 1950s jukebox king: weeping pedal steel and an iconic nasal voice",
    "startHere": false,
    "id": "webb-pierce-king-of-the-honky-tonk",
    "artworkUrl": "https://i.discogs.com/M32AStQf2LGozJeH1fhDVFS2XXtc_XXQjUvysa7Cax8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDUy/ODQyLTE0OTc3MzMw/NjQtMTQwOS5qcGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "Country Music Hall of Fame Series",
    "year": 1991,
    "country": "xx",
-   "blurb": "La prima regina del country, risposta femminile all'honky tonk maschile",
+   "blurb": "Country's first queen, the female answer to male honky tonk",
    "startHere": false,
    "id": "kitty-wells-country-music-hall-of-fame-series",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/9f/77/c69f7798-7fef-a175-25d5-e7888f92229a/00602567764144.rgb.jpg/600x600bb.jpg",
@@ -181,7 +182,7 @@
    "title": "Carnegie Hall Concert",
    "year": 1966,
    "country": "xx",
-   "blurb": "Bakersfield conquista New York: live scattante e impeccabile",
+   "blurb": "Bakersfield conquers New York: sharp, flawless live playing",
    "startHere": false,
    "id": "buck-owens-carnegie-hall-concert",
    "artworkUrl": "https://i.discogs.com/dqf9QWmHwNVI4qNjQaAGjqTyDsgF2AmQxqdqnfQSB7A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjg5/NDc3LTE2MzkwNzYx/MjItNjIzOC5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "Another Place Another Time",
    "year": 1968,
    "country": "xx",
-   "blurb": "Il Killer rinasce come cantante country: honky tonk dolente e credibile",
+   "blurb": "The Killer reborn as a country singer: aching, credible honky tonk",
    "startHere": false,
    "id": "jerry-lee-lewis-another-place-another-time",
    "artworkUrl": "https://i.discogs.com/Ps64C0U26oDqJjLyJxja4xQZhlvEjzmY0eb4YaWobcs/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDc2/NDMtMTM2NDY3Nzc1/MC00NzEwLmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "Out of Hand",
    "year": 1975,
    "country": "xx",
-   "blurb": "Ultimo grande honky tonker: vibrato disperato tra whiskey e rovina",
+   "blurb": "The last great honky tonker: a desperate vibrato between whiskey and ruin",
    "startHere": false,
    "id": "gary-stewart-out-of-hand",
    "artworkUrl": "https://i.discogs.com/M57slqX6ufXJR8rk6cVK3vwitiTIWbTtaV5pEwlgB1c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTE2/NTItMTcwNDI0NzE0/My00MzMzLmpwZWc.jpeg"
@@ -211,7 +212,7 @@
    "title": "The Essential Hank Snow",
    "year": 1997,
    "country": "ca",
-   "blurb": "Chitarrista rifinito e voce ferma: il canadese del Grand Ole Opry",
+   "blurb": "Polished guitar playing and a steady voice: the Canadian of the Grand Ole Opry",
    "startHere": false,
    "id": "hank-snow-the-essential-hank-snow",
    "artworkUrl": "https://i.discogs.com/LsXnx7EeVK296K7A0rgbDtTVozbezm3ManmHcJXGb0c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTQ4/NDYtMTQwMjg2MjAz/MS0yOTcwLmpwZWc.jpeg"
@@ -221,7 +222,7 @@
    "title": "Live Fast Love Hard",
    "year": 1995,
    "country": "xx",
-   "blurb": "Gli anni Capitol dello Sceriffo: honky tonk giovane e spavaldo",
+   "blurb": "The Sheriff's Capitol years: young, swaggering honky tonk",
    "startHere": false,
    "id": "faron-young-live-fast-love-hard",
    "artworkUrl": "https://i.discogs.com/iTm0AEX4RN9HIycMsWa_-xLWeRL-Kj44Y16gzrUu330/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MTg3/NDItMTQ0OTQzMjgz/MC02MTAxLmpwZWc.jpeg"

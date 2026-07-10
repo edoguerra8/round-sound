@@ -7,14 +7,14 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Heartland & Roots Rock: 21 album essenziali.",
+ "intro": "Heartland rock and its roots-rock cousins turned working-class American life into widescreen songcraft, blending Dylan's lyricism, Southern soul groove, and unadorned rock and roll instrumentation. Bruce Springsteen's mid-1970s albums established the genre's mythic vision of factories, highways, and small towns, while The Band's rustic Americana and Neil Young's ragged authenticity showed the style's range from anthemic to intimate. The tradition runs directly into Americana, alt-country, and any rock that treats plainspoken storytelling as its highest value.",
  "albums": [
   {
    "artist": "Bruce Springsteen",
    "title": "Born to Run",
    "year": 1975,
    "country": "us",
-   "blurb": "Il romanzo americano in otto tracce: fuga, strada e redenzione",
+   "blurb": "The American novel in eight tracks: escape, the road, and redemption",
    "id": "bruce-springsteen-born-to-run",
    "artworkUrl": "https://i.discogs.com/bQ8dPftmx4rRrHGMXi8i-Vx95cvOvRIzW_pOgqhxZdQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzQy/NTMtMTU4ODE3NzA1/MS0zMzkwLmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Music from Big Pink",
    "year": 1968,
    "country": "us",
-   "blurb": "Il ritorno alle radici che cambia rotta al rock: The Weight su tutte",
+   "blurb": "The return to roots that redirects rock: The Weight above all",
    "startHere": true,
    "id": "the-band-music-from-big-pink",
    "artworkUrl": "https://i.discogs.com/ERPMD-UhRDi-NylbRi4NZxMBTz6TbT8TV047lDKWH-0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDE3/MTAtMTQ3MjA0Nzc4/NC03NjIzLmpwZWc.jpeg"
@@ -33,7 +33,7 @@
    "title": "The Band",
    "year": 1969,
    "country": "us",
-   "blurb": "L'America rurale immaginata da quattro canadesi: senza tempo",
+   "blurb": "Rural America imagined by four Canadians: timeless",
    "id": "the-band-the-band",
    "artworkUrl": "https://i.discogs.com/jAViqH5xKUCamJurvtqNf-O385EEEoCt9fFwdPnFym8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDU3/OS0xNjE5NDczNTc2/LTM3MDYuanBlZw.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Darkness on the Edge of Town",
    "year": 1978,
    "country": "us",
-   "blurb": "Il prezzo dei sogni: Springsteen più asciutto, adulto, arrabbiato",
+   "blurb": "The price of dreams: a leaner, angrier, more adult Springsteen",
    "id": "bruce-springsteen-darkness-on-the-edge-of-town",
    "artworkUrl": "https://i.discogs.com/KZ_Tln68Qq3Otq7cowf94ohlg55bODrLUGtEagbZQ6c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTIz/NzEtMTMxMTY3Nzk2/MS5qcGVn.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Nebraska",
    "year": 1982,
    "country": "us",
-   "blurb": "Demo casalinghi e killer: il folk noir che spiazza tutti",
+   "blurb": "Home demos and killers: the folk noir that stunned everyone",
    "startHere": false,
    "id": "bruce-springsteen-nebraska",
    "artworkUrl": "https://i.discogs.com/EMJSfajy-y8eBd0lljLzN9ngtZhQjWAf7BQoyBbDbF8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0ODY3/Ni0xNjEwMTA0ODUz/LTU2NjkuanBlZw.jpeg"
@@ -61,7 +61,7 @@
    "title": "Born in the U.S.A.",
    "year": 1984,
    "country": "us",
-   "blurb": "Stadi e malinteso politico: hit enormi su storie amarissime",
+   "blurb": "Stadiums and political misreading: huge hits over bitter stories",
    "startHere": false,
    "id": "bruce-springsteen-born-in-the-u-s-a",
    "artworkUrl": "https://i.discogs.com/fltQHhVK5EGabzwAqAJupEJqZ6RpDhZ1wLZVJoQtrkE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDMy/MjctMTM2NTM3MzYw/OC0xMDEwLmpwZWc.jpeg"
@@ -71,7 +71,7 @@
    "title": "Damn the Torpedoes",
    "year": 1979,
    "country": "us",
-   "blurb": "Rickenbacker e ritornelli: il classicismo rock fatto mestiere",
+   "blurb": "Rickenbacker and choruses: rock classicism as craft",
    "startHere": false,
    "id": "tom-petty-and-the-heartbreakers-damn-the-torpedoes",
    "artworkUrl": "https://i.discogs.com/oBZWorG1dGxz4fxGoRTJJhtFqDvq9rG51YpPi9oTits/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQz/OTUtMTMxOTc4MDYy/Ni5qcGVn.jpeg"
@@ -81,7 +81,7 @@
    "title": "Night Moves",
    "year": 1976,
    "country": "us",
-   "blurb": "Nostalgia operaia del Midwest: il prototipo dell'heartland rock",
+   "blurb": "Midwest working-class nostalgia: the prototype of heartland rock",
    "startHere": false,
    "id": "bob-seger-and-the-silver-bullet-band-night-moves",
    "artworkUrl": "https://i.discogs.com/DfPQTz4VE4GOU-DwLek_JAPY2vxMjcXcY86DPjLJqVU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MDU3/OS0xNjk5ODIzNjI4/LTczNDAuanBlZw.jpeg"
@@ -91,7 +91,7 @@
    "title": "Tonight's the Night",
    "year": 1975,
    "country": "ca",
-   "blurb": "Veglia funebre alcolica: il disco più crudo e vero di Young",
+   "blurb": "A drunken wake: Young's rawest, truest record",
    "startHere": false,
    "id": "neil-young-tonight-s-the-night",
    "artworkUrl": "https://i.discogs.com/CY6lFqyzuhWseCZHRmCLOotnsSyprF9T6Q4OqTMypMc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzM1/MzktMTIxNTIwMDI2/OC5qcGVn.jpeg"
@@ -101,7 +101,7 @@
    "title": "Rust Never Sleeps",
    "year": 1979,
    "country": "ca",
-   "blurb": "Metà acustico, metà elettrico: Young risponde al punk e vince",
+   "blurb": "Half acoustic, half electric: Young answers punk and wins",
    "startHere": false,
    "id": "neil-young-and-crazy-horse-rust-never-sleeps",
    "artworkUrl": "https://i.discogs.com/vuwOzYhanFLjB4lv0Sm9hE_kB7rHE4dEuCHlCS0cSO0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NDE0/My0xNDk4Nzg3OTc4/LTY5NzcuanBlZw.jpeg"
@@ -111,7 +111,7 @@
    "title": "On the Beach",
    "year": 1974,
    "country": "ca",
-   "blurb": "Depressione californiana: da introvabile a capolavoro riconosciuto",
+   "blurb": "California depression: from out-of-print to acknowledged masterpiece",
    "startHere": false,
    "id": "neil-young-on-the-beach",
    "artworkUrl": "https://i.discogs.com/XR7QVYWITGtG0aFnhgSFOQzYMCu21K3Vvhd-lhX0olA/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTM5/Mi0xMTUxNzgxMjI4/LmpwZWc.jpeg"
@@ -121,7 +121,7 @@
    "title": "Full Moon Fever",
    "year": 1989,
    "country": "us",
-   "blurb": "Free Fallin' e la produzione Lynne: Petty in modalità pop perfetta",
+   "blurb": "Free Fallin' and Lynne's production: Petty in perfect pop mode",
    "startHere": false,
    "id": "tom-petty-full-moon-fever",
    "artworkUrl": "https://i.discogs.com/hkbFgkEDHnQVyjQVM_8hL157uwfluybPp9KW4Rv5v0k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjky/NjUtMTc1MTU3NDE2/OC00MTk3LmpwZWc.jpeg"
@@ -131,7 +131,7 @@
    "title": "Scarecrow",
    "year": 1985,
    "country": "us",
-   "blurb": "Le fattorie che chiudono: il rock rurale di Reagan-era",
+   "blurb": "Farms closing down: Reagan-era rural rock",
    "startHere": false,
    "id": "john-cougar-mellencamp-scarecrow",
    "artworkUrl": "https://i.discogs.com/Tnthw3GKK5G9bWAqObYDdsMMjfDepYNsIxK5zPA-fYs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODAx/NS0xNDc0MTQxMTIw/LTkwNTEuanBlZw.jpeg"
@@ -141,7 +141,7 @@
    "title": "Dixie Chicken",
    "year": 1973,
    "country": "us",
-   "blurb": "Funk di New Orleans e slide di Lowell George: groove sudista colto",
+   "blurb": "New Orleans funk and Lowell George's slide: erudite Southern groove",
    "startHere": false,
    "id": "little-feat-dixie-chicken",
    "artworkUrl": "https://i.discogs.com/G4w6r0rZEqurDu_uMuYzlyR2YPF29rN9J6OkoirJvxY/rs:fit/g:sm/q:90/h:576/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDIy/MDktMTM2OTYzNzU4/OC04OTMyLmpwZWc.jpeg"
@@ -151,7 +151,7 @@
    "title": "Paradise and Lunch",
    "year": 1974,
    "country": "us",
-   "blurb": "Il musicologo della slide: tradizione americana con gusto infallibile",
+   "blurb": "The musicologist of slide: American tradition with unerring taste",
    "startHere": false,
    "id": "ry-cooder-paradise-and-lunch",
    "artworkUrl": "https://i.discogs.com/gGu4fV4kSK2jmw8ZUAeIsjKR9aEbfL5wQ03UDQ-eHLg/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTg2/NS0xMTM2NDAyNDU1/LmpwZWc.jpeg"
@@ -161,7 +161,7 @@
    "title": "Naturally",
    "year": 1972,
    "country": "us",
-   "blurb": "Il tulsa sound sussurrato: la fonte segreta di Clapton e Knopfler",
+   "blurb": "The whispered Tulsa sound: the secret source for Clapton and Knopfler",
    "startHere": false,
    "id": "j-j-cale-naturally",
    "artworkUrl": "https://i.discogs.com/OTmR9dI_D4NKiVVZ9W4VCxu5wMdhPjw2t1bjgvvDVIM/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjE0/NTUtMTYxMjg3MTgz/My01Mjg4LmpwZWc.jpeg"
@@ -171,7 +171,7 @@
    "title": "Warren Zevon",
    "year": 1976,
    "country": "us",
-   "blurb": "Cinismo e pianoforte a Los Angeles: il cantautore più tagliente",
+   "blurb": "Cynicism and piano in Los Angeles: the sharpest songwriter",
    "startHere": false,
    "id": "warren-zevon-warren-zevon",
    "artworkUrl": "https://i.discogs.com/NtTHUTTgTTNmXuFYvJlFqaAZw1wkoGhd-L-LUYS3Des/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzc1/ODUtMTQzMDM1MzY3/Mi0xMzE2LmpwZWc.jpeg"
@@ -181,7 +181,7 @@
    "title": "Bring the Family",
    "year": 1987,
    "country": "us",
-   "blurb": "Con Cooder e Lowe: la rinascita sobria di un songwriter enorme",
+   "blurb": "With Cooder and Lowe: the sober rebirth of a huge songwriter",
    "startHere": false,
    "id": "john-hiatt-bring-the-family",
    "artworkUrl": "https://i.discogs.com/nfku_BlK5zSfCzraE3lFu3hvkJ-og4QXFhrVRspBO_4/rs:fit/g:sm/q:90/h:567/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjE0/MjEtMTM1MzE5Mjk5/Ny05NzQ3LmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "Guitar Town",
    "year": 1986,
    "country": "us",
-   "blurb": "Nashville incontra Springsteen: il new country con i muscoli",
+   "blurb": "Nashville meets Springsteen: new country with muscle",
    "startHere": false,
    "id": "steve-earle-guitar-town",
    "artworkUrl": "https://i.discogs.com/DcUfWjuAI4I_C66YQef1r-aarQaEu5ykGxjMeGTNhfE/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzk0/OTEtMTI5NjAwMjk1/NS5qcGVn.jpeg"
@@ -201,7 +201,7 @@
    "title": "How Will the Wolf Survive?",
    "year": 1984,
    "country": "us",
-   "blurb": "Roots rock chicano da East L.A.: tradizione e nervi elettrici",
+   "blurb": "Chicano roots rock from East L.A.: tradition and live-wire nerve",
    "startHere": false,
    "id": "los-lobos-how-will-the-wolf-survive",
    "artworkUrl": "https://i.discogs.com/qAl3xfAr6-YHJrBWQHBWR4wjyaFQKzDrPh135e6YBDE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzc3/NzAtMTMyMDI2MTU4/OS5qcGVn.jpeg"
@@ -211,10 +211,11 @@
    "title": "Give It Up",
    "year": 1972,
    "country": "us",
-   "blurb": "Slide e calore: la giovane Raitt tra blues e roots, da riscoprire",
+   "blurb": "Slide and warmth: young Raitt between blues and roots, worth rediscovering",
    "startHere": false,
    "id": "bonnie-raitt-give-it-up",
    "artworkUrl": "https://i.discogs.com/xnDsdKfKrBkHYNgiJdkGEuZUzWILbOYo0tWDDvmUzcY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NTY4/OTktMTM3MzEyMjYw/OS0yOTExLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "The Band's 'Music from Big Pink' and self-titled follow-up imagined a timeless rural America filtered through Southern and Appalachian tradition, despite being written mostly by Canadians, establishing roots rock's foundational aesthetic of communal, unpretentious songcraft. Bruce Springsteen built on Dylan's storytelling and Phil Spector's wall-of-sound grandeur to create heartland rock's mythic register on 'Born to Run,' then stripped it down to bleak, home-recorded starkness on 'Nebraska' and full-band catharsis on 'Born in the U.S.A.,' while Bob Seger and John Cougar Mellencamp gave the Midwest working class its own anthemic voice.\n\nA parallel roots rock current ran through musicians steeped in blues, country, and Southern soul: Little Feat's New Orleans-inflected slide guitar, Ry Cooder and J.J. Cale's understated American vernacular music, and Warren Zevon's cynical Los Angeles songwriting all expanded the genre's palette. Tom Petty carried heartland rock's classicism into the 1980s with unerring pop instinct, while a subsequent generation, Steve Earle, John Hiatt, and Los Angeles-adjacent Chicano rockers Los Lobos, fused the tradition with country, blues, and folk influences that would eventually crystallize into the Americana movement of the 1990s and beyond."
 }

@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Bebop: 20 album essenziali.",
+ "intro": "Bebop replaced swing's danceable big-band arrangements with small combos playing fast, harmonically dense improvisation built for close listening. It took shape after hours in early-1940s Harlem, at clubs like Minton's Playhouse, and turned jazz from popular entertainment into a musician's art form virtuosic enough to demand real attention.",
+ "history": "Bebop emerged from late-night jam sessions at Harlem clubs in the early 1940s, where musicians like Charlie Parker, Dizzy Gillespie, and Thelonious Monk, reacting against the commercial constraints of swing, developed faster tempos, chromatic harmony, and asymmetrical phrasing that discouraged casual dancers and demanded serious listening. Charlie Christian's amplified guitar lines at Minton's Playhouse showed how a solo instrument could carry bebop's rhythmic complexity, and by the mid-1940s Parker and Gillespie's studio sessions for Savoy and Guild had turned the new language into recorded, transmissible vocabulary. Bud Powell translated bebop's harmonic vocabulary to the piano with blistering speed, while Fats Navarro and Dexter Gordon extended it to trumpet and tenor sax.\n\nBy the early 1950s bebop had become jazz's new orthodoxy, with arrangers like Tadd Dameron writing sophisticated big-band charts around it and younger players like J.J. Johnson proving even the trombone could keep pace. Detroit's Barry Harris and workhorse labels like Prestige and Blue Note kept codifying and refining the style through the decade. Bebop's harmonic and rhythmic innovations became the foundation for nearly everything that followed in jazz, from hard bop to free jazz, and its vocabulary remains the basic language taught in jazz education today.",
  "albums": [
   {
    "artist": "Charlie Parker",
    "title": "The Complete Savoy and Dial Master Takes",
    "year": 1948,
    "country": "us",
-   "blurb": "Il codice sorgente del bebop: Ko-Ko e Parker's Mood, la rivoluzione in 78 giri",
+   "blurb": "The source code of bebop: Ko-Ko and Parker's Mood, revolution on 78s",
    "startHere": true,
    "id": "charlie-parker-the-complete-savoy-and-dial-master-takes",
    "artworkUrl": "https://i.discogs.com/k0Yetis2TBjBjFzrZ4bfLWmJufkofpZQNNdr11VKNPU/rs:fit/g:sm/q:90/h:427/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTE4/NDgtMTQxNDgyMTM0/OS02OTU5LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Jazz at Massey Hall",
    "year": 1953,
    "country": "us",
-   "blurb": "Parker, Gillespie, Powell, Mingus, Roach: l'unico summit dei cinque fondatori",
+   "blurb": "Parker, Gillespie, Powell, Mingus, Roach: the only summit of the five founders",
    "id": "the-quintet-jazz-at-massey-hall",
    "artworkUrl": "https://i.discogs.com/dUT9VL56tUcVI7bPEcxT8QcampQhB1TOm4EqTUaqQ6s/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjUz/NTUtMTU3ODU2NjQ3/Ni05NDM3LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "The Amazing Bud Powell Vol. 1",
    "year": 1952,
    "country": "us",
-   "blurb": "Il pianoforte tradotto in lingua bop: velocità, blues e squilibrio geniale",
+   "blurb": "The piano translated into bop's language: speed, blues, brilliant imbalance",
    "id": "bud-powell-the-amazing-bud-powell-vol-1",
    "artworkUrl": "https://i.discogs.com/Hq5uoRHzdYNuT-36emI5Um8f7BYgnVFtGLHrTvWXh00/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTQ5/NDQwLTE3MDg2MzUx/MjAtMTE5Mi5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Genius of Modern Music Vol. 1",
    "year": 1952,
    "country": "us",
-   "blurb": "I primi 78 giri Blue Note: Monk già completo, angoli e silenzi compresi",
+   "blurb": "The first Blue Note 78s: Monk already complete, angles and silences included",
    "id": "thelonious-monk-genius-of-modern-music-vol-1",
    "artworkUrl": "https://i.discogs.com/uw-mizj2EpTaUvBF0d-oeVtWIWT0r1hWPI_sP4O0azo/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMDYw/NS0xNDcwNTE3OTY3/LTI4MDQuanBlZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Bird and Diz",
    "year": 1952,
    "country": "us",
-   "blurb": "Ultima seduta in studio della coppia, con Monk: bop maturo ad altissima quota",
+   "blurb": "The pair's last studio session, with Monk: mature bop at its highest altitude",
    "startHere": false,
    "id": "charlie-parker-bird-and-diz",
    "artworkUrl": "https://i.discogs.com/unnUVpu4Ofu972mNLEH4_Kkjk1yNECW54Z1LBtfFMO0/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODM3/NzctMTc3ODM2NTAx/Ni05MzM5LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Charlie Parker with Strings",
    "year": 1950,
    "country": "us",
-   "blurb": "Bird con gli archi: kitsch solo in apparenza, fraseggio più lirico che mai",
+   "blurb": "Bird with strings: kitsch only in appearance, more lyrical phrasing than ever",
    "startHere": false,
    "id": "charlie-parker-charlie-parker-with-strings",
    "artworkUrl": "https://i.discogs.com/kyllAHo1hLTu2CGBRLCLtoJenXqkXQVxVZvfK9jEJAY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDI3/MTMtMTM4NTY1MTk1/MC03NjgxLmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "The Fabulous Fats Navarro",
    "year": 1948,
    "country": "us",
-   "blurb": "La tromba più rotonda del bop: morto a 26 anni, qui il suo lascito Blue Note",
+   "blurb": "Bop's roundest trumpet tone: dead at 26, his Blue Note legacy lives here",
    "startHere": false,
    "id": "fats-navarro-the-fabulous-fats-navarro",
    "artworkUrl": "https://i.discogs.com/PIXOdfV2zXV-v0MFYfkQ5dPeKtzc8826T2s7fH_d4wk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTIz/NTE2LTE2ODc3MjA0/NTktNzU4MS5qcGVn.jpeg"
@@ -81,7 +82,7 @@
    "title": "Groovin' High",
    "year": 1945,
    "country": "us",
-   "blurb": "Le sedute Savoy e Guild del 1945: il bebop diventa musica pubblica",
+   "blurb": "The 1945 Savoy and Guild sessions: bebop becomes public music",
    "startHere": false,
    "id": "dizzy-gillespie-groovin-high",
    "artworkUrl": "https://i.discogs.com/BKVp61NvqdmeR8dSqbTHEFry3LIJwTCWoVNDR7E_DT8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzk5/MTItMTQ3ODg4NTIz/OS02NjQ0LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Fontainebleau",
    "year": 1956,
    "country": "us",
-   "blurb": "L'arrangiatore poeta del bop: scrittura orchestrale senza un assolo di troppo",
+   "blurb": "Bop's poet-arranger: orchestral writing without a single wasted solo",
    "startHere": false,
    "id": "tadd-dameron-fontainebleau",
    "artworkUrl": "https://i.discogs.com/RmYpBsHzM_HrsCSjMF2G1sogCTP4nTQ5FYNovx9k6u0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODIx/NjItMTQ0NjgyNTM0/NC04OTQ3LmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Sonny Side Up",
    "year": 1958,
    "country": "us",
-   "blurb": "Blowing session al vertice: The Eternal Triangle è un duello da manuale",
+   "blurb": "A blowing session at its peak: The Eternal Triangle is a textbook duel",
    "startHere": false,
    "id": "dizzy-gillespie-sonny-stitt-sonny-rollins-sonny-side-up",
    "artworkUrl": "https://i.discogs.com/mYAtYvAOVAhhjZRAmNw0FVoGv-2TYeqYIH1WkX9hZ7E/rs:fit/g:sm/q:90/h:483/w:489/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MjQz/MjYtMTQyNzM5NDUz/MS00Mjg1LnBuZw.jpeg"
@@ -111,7 +112,7 @@
    "title": "The Eminent Jay Jay Johnson Vol. 1",
    "year": 1953,
    "country": "us",
-   "blurb": "Il trombone reso credibile alla velocità del bop: pulizia impensabile",
+   "blurb": "The trombone made credible at bop speed: unthinkable cleanliness",
    "startHere": false,
    "id": "j-j-johnson-the-eminent-jay-jay-johnson-vol-1",
    "artworkUrl": "https://i.discogs.com/fpBKLPAEHX6mDUpzaPiUTQuh1-F0mtfhNAuX6M5gTu4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTA0/NDQ0LTE3MzcwODcw/OTUtMTEwNi5qcGVn.jpeg"
@@ -121,7 +122,7 @@
    "title": "Sonny Stitt/Bud Powell/J.J. Johnson",
    "year": 1950,
    "country": "us",
-   "blurb": "Stitt al tenore per sfuggire all'ombra di Bird: sedute Prestige infallibili",
+   "blurb": "Stitt on tenor to escape Bird's shadow: flawless Prestige sessions",
    "startHere": false,
    "id": "sonny-stitt-bud-powell-j-j-johnson-sonny-stitt-bud-powell-j-j-johnson",
    "artworkUrl": "https://i.discogs.com/qjYcUIBV2EmVBjW_Lee0agjAP-SdYwhgQAk3YUKfYSY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTY2/NDUtMTcwMzkzMzg4/OS02NDc1LmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "At the Jazz Workshop",
    "year": 1960,
    "country": "us",
-   "blurb": "Il custode dell'ortodossia bop: Detroit piano, lezione ancora attuale",
+   "blurb": "The keeper of bop orthodoxy: Detroit piano, still a living lesson",
    "startHere": false,
    "id": "barry-harris-at-the-jazz-workshop",
    "artworkUrl": "https://i.discogs.com/h_VKsuJnZhZubtM_2wqoET-GSFe-EBegnFSNbbC7HYI/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjY2/MzEtMTYzNTEwNTI2/Ni00MTMwLmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Blue Serge",
    "year": 1956,
    "country": "us",
-   "blurb": "Baritono bop in punto di morte: intensità che il Penguin premiò con la corona",
+   "blurb": "Bop baritone sax on his deathbed: intensity that earned the Penguin's crown",
    "startHere": false,
    "id": "serge-chaloff-blue-serge",
    "artworkUrl": "https://i.discogs.com/PE43BnxnPXX66JwxOPOWVak0AyxoCY6L9cPtBkiK6mY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDg4/OTg2LTE3Nzg4ODM3/MzctNzA3OC5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Dexter Rides Again",
    "year": 1947,
    "country": "us",
-   "blurb": "Il tenore lungo e rilassato: i lati Savoy che portano Lester dentro il bop",
+   "blurb": "The long, relaxed tenor: the Savoy sides that carry Lester into bop",
    "startHere": false,
    "id": "dexter-gordon-dexter-rides-again",
    "artworkUrl": "https://i.discogs.com/hsRBpGPxJu2eDEQcBNUKApzSwdMio_qnLXpGjEi98yU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzE2/NzE4LTE2MzE0MjMz/NDUtNTkyNS5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "The Genius of the Electric Guitar",
    "year": 1941,
    "country": "us",
-   "blurb": "La chitarra elettrica come voce solista: da Minton's parte tutto",
+   "blurb": "The electric guitar as a lead voice: it all starts at Minton's",
    "startHere": false,
    "id": "charlie-christian-the-genius-of-the-electric-guitar",
    "artworkUrl": "https://i.discogs.com/_wQT8fG4j206TtMx8MhTZGejdnyUzY0FuLahKmq5z1I/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjk1/MjItMTQ5NDQ2NTIw/Ny03MDkyLmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Memorial Album",
    "year": 1955,
    "country": "us",
-   "blurb": "Tenore fluido tra swing e bop: riscoperta doverosa di una carriera spezzata",
+   "blurb": "A fluid tenor between swing and bop: overdue rediscovery of a cut-short career",
    "startHere": false,
    "id": "wardell-gray-memorial-album",
    "artworkUrl": "https://i.discogs.com/dniYY1ovXTl7tnt-7tTju3XiJYW8PAU46lK5oZWxYP8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDA4/NTAtMTczNjA0MDMx/MC05ODA4LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "The Scene Changes",
    "year": 1959,
    "country": "us",
-   "blurb": "Ultimo lampo Blue Note: Cleopatra's Dream, ossessione ritmica intatta",
+   "blurb": "A last Blue Note flash: Cleopatra's Dream, rhythmic obsession intact",
    "startHere": false,
    "id": "bud-powell-the-scene-changes",
    "artworkUrl": "https://i.discogs.com/6-LXap6A21KGbQqZPNs3n3NSl1qx1NTI_N21nsCizeE/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwOTM0/NC0xMTcxNzc1NDUx/LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Mating Call",
    "year": 1957,
    "country": "us",
-   "blurb": "Coltrane pre-Blue Train su strutture di Dameron: eleganza che anticipa",
+   "blurb": "Pre-Blue Train Coltrane over Dameron's structures: elegance that foreshadows",
    "startHere": false,
    "id": "tadd-dameron-john-coltrane-mating-call",
    "artworkUrl": "https://i.discogs.com/OPRp7G8e-tQZBEBCLVAO9EybfZAsmvxM-J7zUZDMM-s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjIw/MTQtMTUyNjg2MzI1/Ny03NDQ4LmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "Bird in L.A.",
    "year": 2021,
    "country": "us",
-   "blurb": "Live californiani 1945-52 riemersi dagli archivi: Bird fuori dallo studio",
+   "blurb": "1945-52 California live sets resurfaced from the archives: Bird outside the studio",
    "startHere": false,
    "id": "charlie-parker-bird-in-l-a"
   }

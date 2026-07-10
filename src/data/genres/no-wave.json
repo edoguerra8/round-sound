@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "No Wave: 18 album essenziali.",
+ "intro": "No Wave erupted in downtown New York between 1978 and 1983 as a violent rejection of punk's own conventions, let alone rock's. Bands like DNA, Mars and Teenage Jesus and The Jerks abandoned melody and chord changes for dissonance, repetition and confrontation, treating noise itself as the point. It remains one of the most uncompromising art movements to pass through popular music.",
+ "history": "Centered on Manhattan lofts and clubs like Max's Kansas City and Artists Space, No Wave grew out of disgust with punk's commercial drift. Brian Eno's 1978 compilation No New York, documenting Contortions, Teenage Jesus and The Jerks, DNA and Mars, became its defining artifact: skronking saxophone, detuned guitars and screamed vocals replacing song structure entirely. Glenn Branca's guitar orchestras and Lydia Lunch's confrontational persona extended the scene's nihilism into new forms.\n\nThough short-lived, No Wave's influence proved enormous. Sonic Youth emerged directly from its ashes, ESG and Liquid Liquid pushed its minimalist funk toward dance music that hip-hop would later sample, and its DIY confrontation shaped industrial, noise rock and post-punk for decades. Later generations, from Erase Errata to Girl Band, have repeatedly returned to its blueprint of abrasion and nerve.",
  "albums": [
   {
    "artist": "Various Artists",
    "title": "No New York",
    "year": 1978,
    "country": "us",
-   "blurb": "Brian Eno documenta quattro band: il manifesto dell'anti-musica newyorkese",
+   "blurb": "Brian Eno documents four bands: the manifesto of New York anti-music",
    "id": "various-artists-no-new-york"
   },
   {
@@ -22,7 +23,7 @@
    "title": "The Ascension",
    "year": 1981,
    "country": "us",
-   "blurb": "Sei chitarre in massa orchestrale: il no wave diventa sinfonia",
+   "blurb": "Six guitars as an orchestral mass: no wave becomes symphony",
    "id": "glenn-branca-the-ascension",
    "artworkUrl": "https://i.discogs.com/WVzEq3DEwYGtZfYvfe6g3jWuAjPmRZuEKqhZcvqsQZo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDAz/NS0xNTI2NDg1NjU1/LTc2NjMuanBlZw.jpeg"
   },
@@ -31,7 +32,7 @@
    "title": "Suicide",
    "year": 1977,
    "country": "us",
-   "blurb": "Rockabilly elettronico e Frankie Teardrop: il duo più temuto di New York",
+   "blurb": "Electronic rockabilly and Frankie Teardrop: New York's most feared duo",
    "startHere": true,
    "id": "suicide-suicide",
    "artworkUrl": "https://i.discogs.com/dmkreIS0KSIRIzbnnqKNt7bhS4DRBdRVJbZq75Fv8E4/rs:fit/g:sm/q:90/h:599/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODU2/NDE0LTE3NjQ0NDUy/MzktNzAwOS5qcGVn.jpeg"
@@ -41,7 +42,7 @@
    "title": "Buy",
    "year": 1979,
    "country": "us",
-   "blurb": "Funk isterico e sax lancinante: Chance porta James Brown all'inferno",
+   "blurb": "Hysterical funk and piercing sax: Chance drags James Brown to hell",
    "id": "james-chance-and-the-contortions-buy",
    "artworkUrl": "https://i.discogs.com/OowJl-9HIspVlc2TEI4lYALTOJ4DJK-P2kkQBodVnLM/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTY5/Mi0xMjU3NDM0MzM4/LmpwZWc.jpeg"
   },
@@ -50,7 +51,7 @@
    "title": "Teenage Jesus and The Jerks",
    "year": 1979,
    "country": "us",
-   "blurb": "Lydia Lunch adolescente: slide guitar come vetro rotto, brutalità pura",
+   "blurb": "Lydia Lunch as a teenager: slide guitar like broken glass, pure brutality",
    "startHere": false,
    "id": "teenage-jesus-and-the-jerks-teenage-jesus-and-the-jerks",
    "artworkUrl": "https://i.discogs.com/hcY01gvNLRxxpWZ7vrSuVxPx5GLAEMP0lB8jRpwWtLI/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjI5/Ny0xMTYwOTUwMjgw/LmpwZWc.jpeg"
@@ -60,7 +61,7 @@
    "title": "A Taste of DNA",
    "year": 1981,
    "country": "us",
-   "blurb": "Arto Lindsay senza accordi: sei brani che riscrivono la chitarra",
+   "blurb": "Arto Lindsay without chords: six tracks that rewrite the guitar",
    "startHere": false,
    "id": "dna-a-taste-of-dna",
    "artworkUrl": "https://i.discogs.com/y5VhREthdpgPh2_jVu-rBsBaWwN2epTsiFi-G69A19A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NzU0/NC0xNDk0OTU4NjEx/LTU2MjQuanBlZw.jpeg"
@@ -70,7 +71,7 @@
    "title": "Confusion Is Sex",
    "year": 1983,
    "country": "us",
-   "blurb": "I Sonic Youth più neri: accordature deviate direttamente dal no wave",
+   "blurb": "Sonic Youth at their darkest: tunings pulled straight from no wave",
    "startHere": false,
    "id": "sonic-youth-confusion-is-sex",
    "artworkUrl": "https://i.discogs.com/siWVs3BnyqkuWr-RzOlUIron7_OzdNQBRdetz-gs-uQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODA3/NDUtMTY3NzI1MzAy/NC01NjgxLmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Come Away with ESG",
    "year": 1983,
    "country": "us",
-   "blurb": "Le sorelle Scroggins dal Bronx: minimal funk campionato all'infinito",
+   "blurb": "The Scroggins sisters from the Bronx: minimal funk sampled endlessly",
    "startHere": false,
    "id": "esg-come-away-with-esg",
    "artworkUrl": "https://i.discogs.com/1o7ukfYsAO_EyuGZWykfrxuTQh9OBIbKAdo4MJHS91E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjE4/LTE1MTIyNzk5OTQt/NTE2Ny5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "Off White",
    "year": 1979,
    "country": "us",
-   "blurb": "Il gemello mutante di Buy: disco music decostruita e sfrontata",
+   "blurb": "Buy's mutant twin: disco music deconstructed and shameless",
    "startHere": false,
    "id": "james-white-and-the-blacks-off-white",
    "artworkUrl": "https://i.discogs.com/SD4zGEdPUGghZygEjOMP9hOEbqq2nrmsLflxczt9lkM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTQ0/LTEzNDUyMzA2NjAt/OTUzNC5qcGVn.jpeg"
@@ -100,7 +101,7 @@
    "title": "Queen of Siam",
    "year": 1980,
    "country": "us",
-   "blurb": "Dal no wave alla torch song deviata: la Lunch più ambiziosa",
+   "blurb": "From no wave to twisted torch song: Lunch at her most ambitious",
    "startHere": false,
    "id": "lydia-lunch-queen-of-siam",
    "artworkUrl": "https://i.discogs.com/DgiEuRhFitiU_bhBoDqmTvvMvlRziKBY3MbWs5kZZGc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjI3/Ni0xMTYxMzczMDE3/LmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "78",
    "year": 1986,
    "country": "us",
-   "blurb": "Undici tracce e disintegrazione totale del linguaggio rock",
+   "blurb": "Eleven tracks and the total disintegration of rock language",
    "startHere": false,
    "id": "mars-78",
    "artworkUrl": "https://i.discogs.com/ARIAOLtDKjWfkh6LvJGxFo2lOPjqceAMKicAaUVpXd0/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMTA0/NS0xNzQwNTk3MDQ0/LTk2NTYuanBlZw.jpeg"
@@ -120,7 +121,7 @@
    "title": "Bad Moon Rising",
    "year": 1985,
    "country": "us",
-   "blurb": "America gotica e feedback: il ponte tra no wave e indie rock",
+   "blurb": "Gothic America and feedback: the bridge between no wave and indie rock",
    "startHere": false,
    "id": "sonic-youth-bad-moon-rising",
    "artworkUrl": "https://i.discogs.com/91oM1uOhDglkVS9JaRf84vUMaqv6WmvoqM9xN5yrQMA/rs:fit/g:sm/q:90/h:497/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTU0/NS0xMTY3NzQ4MDg4/LmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Boom in the Night",
    "year": 1995,
    "country": "us",
-   "blurb": "Funk-punk claustrofobico inciso nel 1980-83: Too Many Creeps vale il culto",
+   "blurb": "Claustrophobic funk-punk recorded 1980-83: Too Many Creeps alone earns the cult",
    "startHere": false,
    "id": "bush-tetras-boom-in-the-night",
    "artworkUrl": "https://i.discogs.com/wE--iaaZN72eGKWbj6zCWu0Btsc18WxlzEfAmolT9AY/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTY4/My0xMjk0OTYxNjM1/LmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Optimo",
    "year": 1983,
    "country": "us",
-   "blurb": "Percussioni e basso ipnotico: Cavern genererà White Lines",
+   "blurb": "Percussion and hypnotic bass: Cavern would spawn White Lines",
    "startHere": false,
    "id": "liquid-liquid-optimo",
    "artworkUrl": "https://i.discogs.com/FIxSzNI74JIqJoJzjYGOEvqQ5US5ncgUueZ_aFArxUk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1OTg4/LTEzODkxNTA0NzIt/MTM4Mi5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "Theoretical Girls",
    "year": 2002,
    "country": "us",
-   "blurb": "Branca in formato canzone: art-punk di SoHo inciso nel 1978",
+   "blurb": "Branca in song form: SoHo art-punk recorded in 1978",
    "startHere": false,
    "id": "theoretical-girls-theoretical-girls",
    "artworkUrl": "https://i.discogs.com/XtNpAEt-SdqBl_85LSiKMeOW5Q0Pv-APUlfdY2YKGwk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODcy/MC0xNTcyNTY1Mzcw/LTQyMDEuanBlZw.jpeg"
@@ -160,7 +161,7 @@
    "title": "In Gut's House",
    "year": 1988,
    "country": "us",
-   "blurb": "Trio femminile tra free jazz e post-punk: riscoperta doverosa",
+   "blurb": "All-female trio between free jazz and post-punk: a rediscovery worth making",
    "startHere": false,
    "id": "ut-in-gut-s-house",
    "artworkUrl": "https://i.discogs.com/XpHR2D-W6pKePjlQeE64zgyBU_lO_qGEhua8OagibKg/rs:fit/g:sm/q:90/h:318/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDA4/NjItMTI5MjAyMTIz/My5qcGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "Other Animals",
    "year": 2001,
    "country": "us",
-   "blurb": "San Francisco 2001: la lezione no wave riattivata con nervi nuovi",
+   "blurb": "San Francisco 2001: the no wave lesson reactivated with new nerve",
    "startHere": false,
    "id": "erase-errata-other-animals",
    "artworkUrl": "https://i.discogs.com/SAbUbUd-4IOPEwbuLsAU6HR0NJtQXa86Jr7g4mZHEgg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMjk4/Ny0xNjEyMjgwMDMx/LTgxNzkuanBlZw.jpeg"
@@ -180,7 +181,7 @@
    "title": "Holding Hands with Jamie",
    "year": 2015,
    "country": "ie",
-   "blurb": "Dublino 2015: elettronica percossa e chitarre torturate, eredità viva",
+   "blurb": "Dublin 2015: pummeled electronics and tortured guitars, a living legacy",
    "startHere": false,
    "id": "girl-band-holding-hands-with-jamie",
    "artworkUrl": "https://i.discogs.com/7Z1gUkpYavR1Cv81qUm9BzWbKIbCTIXO34yPZfB4b_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTQ0/OTUtMTU5MzE3MzY5/MS0xOTU3LmpwZWc.jpeg"

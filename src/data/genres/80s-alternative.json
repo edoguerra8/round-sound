@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Alternative anni '80: 22 album essenziali.",
+ "intro": "American alternative rock in the 1980s built an entire underground on college radio, independent labels and a van full of gear. From R.E.M.'s jangling Athens mystery to the Pixies' quiet-loud dynamics, bands rejected corporate rock's polish for melody smuggled inside noise, laying every foundation grunge would later build on.",
+ "history": "The scene coalesced around independent labels — SST, Twin/Tone, IRS, 4AD's American signings — and a DIY touring circuit that let bands like Hüsker Dü, the Replacements and Minutemen play every college town in the country without major-label help. College radio, tracked by CMJ, became the genre's real chart, turning R.E.M.'s Murmur into an underground sensation and giving bands like the Feelies and Mission of Burma audiences their sales figures never reflected. Hardcore's velocity fed directly into the movement, with Hüsker Dü and Minutemen discovering melody and eclecticism without abandoning punk's urgency.\n\nBy the back half of the decade the sound had diversified into the gothic art-pop of 4AD (Pixies, Throwing Muses), Midwestern heartland melancholy (the Replacements), and the desert psychedelia of the Meat Puppets. Its legacy is direct and enormous: Nirvana openly credited the Pixies' loud-quiet template, and the entire alternative and grunge explosion of the early 1990s was built on infrastructure — labels, zines, radio, touring routes — this generation created from nothing.",
  "albums": [
   {
    "artist": "R.E.M.",
    "title": "Murmur",
    "year": 1983,
    "country": "us",
-   "blurb": "Il jangle del Sud che inventa il college rock: arpeggi e mistero mormorato",
+   "blurb": "Southern jangle that invented college rock: arpeggios and murmured mystery",
    "startHere": true,
    "id": "r-e-m-murmur",
    "artworkUrl": "https://i.discogs.com/WgAg2KwLkXIpgL6cU0FehG-7ySRKigKwba9PPaur7yA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0ODAx/NTAtMTU4NDQ3OTUw/Mi05MzEwLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "The Queen Is Dead",
    "year": 1986,
    "country": "gb",
-   "blurb": "Morrissey e Marr al vertice: ironia funebre e chitarre cristalline",
+   "blurb": "Morrissey and Marr at their peak: funereal wit and crystalline guitars",
    "id": "the-smiths-the-queen-is-dead",
    "artworkUrl": "https://i.discogs.com/tES_ir6ftD7GYLtTFcJerNPoVzoMLzbThUL06UbgMqA/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjQ2/NTYtMTU5ODMwNTg0/Ny0xMDQ3LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Doolittle",
    "year": 1989,
    "country": "us",
-   "blurb": "Quiet-loud, surf e urla: il progetto che i Nirvana confesseranno di aver copiato",
+   "blurb": "Quiet-loud, surf and screams: the record Nirvana admitted to copying",
    "id": "pixies-doolittle",
    "artworkUrl": "https://i.discogs.com/RSJ9fGVQs5lHWlkS1-cKEtBAAhR5inqKNZnPkWwspdo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDk1/NDYtMTQ4NTYxNDY3/OS02NTkxLmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Zen Arcade",
    "year": 1984,
    "country": "us",
-   "blurb": "Doppio concept hardcore che scopre la melodia: ponte verso l'alternative",
+   "blurb": "A hardcore double concept album that discovers melody: the bridge to alternative",
    "id": "husker-du-zen-arcade",
    "artworkUrl": "https://i.discogs.com/GEeX3ITaN_sQTaXEVGkbsIb_uDmHe7JMVp6b5J05o7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDM3/Mi0xMjU4OTczODQ0/LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "You're Living All Over Me",
    "year": 1987,
    "country": "us",
-   "blurb": "Assoli neil-younghiani a volume punk: nasce la chitarra slacker",
+   "blurb": "Neil Young solos at punk volume: the birth of slacker guitar",
    "id": "dinosaur-jr-you-re-living-all-over-me",
    "artworkUrl": "https://i.discogs.com/IIMoUWFuklIV5Oo59PsgHyIVLT91kjBKFJ03cOqPOWY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDE3/MTYtMTczODQzNDAx/NC02MTkxLmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Let It Be",
    "year": 1984,
    "country": "us",
-   "blurb": "Sbandati del Minnesota tra punk e cuore: songwriting da bar all'ultima birra",
+   "blurb": "Minnesota misfits between punk and heartache: last-call barroom songwriting",
    "startHere": false,
    "id": "the-replacements-let-it-be",
    "artworkUrl": "https://i.discogs.com/dq0ubD-ZTX4qpOuz4rZiUqlKgGpvd5O9TKoR3r243_s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTg4/OC0xMzAzNTEwNzkz/LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "Double Nickels on the Dime",
    "year": 1984,
    "country": "us",
-   "blurb": "45 schegge funk-punk: l'econo-rock come etica e vertigine",
+   "blurb": "45 funk-punk shards: econo-rock as ethic and vertigo",
    "startHere": false,
    "id": "minutemen-double-nickels-on-the-dime",
    "artworkUrl": "https://i.discogs.com/dh3gcBbPddZexgvG-bBCjpzQw9KRcUZgMwcTxy0_vrw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTA1/Ny0xMzQ2NjA1MDIz/LTQ4NTEuanBlZw.jpeg"
@@ -80,7 +81,7 @@
    "title": "Surfer Rosa",
    "year": 1988,
    "country": "us",
-   "blurb": "Albini alla presa diretta: più crudo e feroce di Doolittle",
+   "blurb": "Albini's live-wire production: rawer and fiercer than Doolittle",
    "startHere": false,
    "id": "pixies-surfer-rosa",
    "artworkUrl": "https://i.discogs.com/W61BsCKCxoo5wnEruyZmVAyqbNd80e0b1DEazpwheYY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDk0/MTgtMTMwMzMwMzI3/Ny5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "Hatful of Hollow",
    "year": 1984,
    "country": "gb",
-   "blurb": "Raccolta di singoli e session BBC: gli Smiths più immediati",
+   "blurb": "Singles and BBC sessions collected: the Smiths at their most immediate",
    "startHere": false,
    "id": "the-smiths-hatful-of-hollow",
    "artworkUrl": "https://i.discogs.com/oJ85N6HJOBPwHlzIUJpersJGDpAhO9zXYt__ulYOJSY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjEz/NS0xNjY4MTM5NDE5/LTk5NjguanBlZw.jpeg"
@@ -100,7 +101,7 @@
    "title": "New Day Rising",
    "year": 1985,
    "country": "us",
-   "blurb": "Melodie pop sepolte sotto muri di fuzz: la formula perfezionata",
+   "blurb": "Pop melodies buried under walls of fuzz: the formula perfected",
    "startHere": false,
    "id": "husker-du-new-day-rising",
    "artworkUrl": "https://i.discogs.com/lHek_bTbJWFwQxRZFt3cjLrx_BdrpwBumVTSSVvMQek/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTI5/MDQtMTI3ODk3MjI3/OS5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "Reckoning",
    "year": 1984,
    "country": "us",
-   "blurb": "Il seguito più diretto e luminoso di Murmur, ancora in stato di grazia",
+   "blurb": "Murmur's brighter, more direct sequel, still in a state of grace",
    "startHere": false,
    "id": "r-e-m-reckoning",
    "artworkUrl": "https://i.discogs.com/w7m6c1jYOb3gNlhadAZuRziQxOuWb3VsXyOv2nRZRLg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDcy/MC0xNDI1NjgwNjY4/LTgzNzcuanBlZw.jpeg"
@@ -120,7 +121,7 @@
    "title": "Meat Is Murder",
    "year": 1985,
    "country": "gb",
-   "blurb": "Il disco più politico e abrasivo: da Barbarism al manifesto vegetariano",
+   "blurb": "Their most political and abrasive record, from Barbarism to the vegetarian manifesto",
    "startHere": false,
    "id": "the-smiths-meat-is-murder",
    "artworkUrl": "https://i.discogs.com/tltMybBjF5lkEuaymF6sCLPZqMYVM7UK0yrl4u_Pmmg/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzI0/MC0xMTg5NzEyNjQ0/LmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Tim",
    "year": 1985,
    "country": "us",
-   "blurb": "Il salto in major senza perdere l'anima: inni sghembi e definitivi",
+   "blurb": "The major-label leap without losing the soul: crooked, definitive anthems",
    "startHere": false,
    "id": "the-replacements-tim",
    "artworkUrl": "https://i.discogs.com/PAooMCLg5Zmlx7HbGUT2vJWcz8wqkIbrzedl34vhHXg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NTgz/OS0xMzc4MjY2NzEw/LTcwMTkuanBlZw.jpeg"
@@ -140,7 +141,7 @@
    "title": "Meat Puppets II",
    "year": 1984,
    "country": "us",
-   "blurb": "Hardcore che diserta verso il country psichedelico del deserto",
+   "blurb": "Hardcore that deserts into desert psychedelic country",
    "startHere": false,
    "id": "meat-puppets-meat-puppets-ii",
    "artworkUrl": "https://i.discogs.com/PfZvnVviRy8G4ixMuTMLYE0D_o9XWZpn62G5ukteUaE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mzk4/NjMtMTQwMjM1NzMy/NS05MTA0LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Violent Femmes",
    "year": 1983,
    "country": "us",
-   "blurb": "Folk-punk acustico e ormonale: inno adolescenziale perenne",
+   "blurb": "Acoustic, hormonal folk-punk: the eternal teenage anthem",
    "startHere": false,
    "id": "violent-femmes-violent-femmes",
    "artworkUrl": "https://i.discogs.com/wvA3xnskaFsWXDPztz-Uzye5gfk-aO4Gi43KM4UgjZ8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NzI0/OTQtMTQwNTAzMzIx/MS05ODI1LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Nothing's Shocking",
    "year": 1988,
    "country": "us",
-   "blurb": "Hard rock, funk e arte da Los Angeles: prepara il terreno ai novanta",
+   "blurb": "Hard rock, funk and art from Los Angeles: paving the way for the nineties",
    "startHere": false,
    "id": "jane-s-addiction-nothing-s-shocking",
    "artworkUrl": "https://i.discogs.com/05UF191Q18RwJFGXmmdRIcQbepiU3buJPLF_sxF3Hzs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQ3/NzkxLTE3Mzc2OTA3/NDktOTYwMC5qcGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "Vs.",
    "year": 1982,
    "country": "us",
-   "blurb": "Intelligenza e furia da Boston: culto fondativo dell'indie americano",
+   "blurb": "Boston intelligence and fury: a founding cult record of American indie",
    "startHere": false,
    "id": "mission-of-burma-vs",
    "artworkUrl": "https://i.discogs.com/u3dti4Bv2v4zvB5VK5le3xvcQRO64T6HgMcyXM8_OrM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDM2/MS0xMzA5NzA1MTYw/LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Throwing Muses",
    "year": 1986,
    "country": "us",
-   "blurb": "Il debutto febbrile di Kristin Hersh: la 4AD scopre l'America",
+   "blurb": "Kristin Hersh's feverish debut: 4AD discovers America",
    "startHere": false,
    "id": "throwing-muses-throwing-muses",
    "artworkUrl": "https://i.discogs.com/Kecft8nYREQuki8Z5Fkbaw_YJRvUHIhComyESSwNJO4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMjc5/Mi0xMTQxMDc0OTQy/LmpwZWc.jpeg"
@@ -190,7 +191,7 @@
    "title": "Crazy Rhythms",
    "year": 1980,
    "country": "us",
-   "blurb": "Nevrosi ritmica e chitarre pulite: il jangle nervoso del New Jersey",
+   "blurb": "Rhythmic neurosis and clean guitars: New Jersey's nervous jangle",
    "startHere": false,
    "id": "the-feelies-crazy-rhythms",
    "artworkUrl": "https://i.discogs.com/pYZNHfNlvshVQhOvvABDx3a75kEyVvbWtddqe6oQdh8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTM3/NTYtMTUzODY5Njkw/NS04MTIwLmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Telephone Free Landslide Victory",
    "year": 1985,
    "country": "us",
-   "blurb": "Ska, folk balcanico e ironia west coast: eclettismo da campus",
+   "blurb": "Ska, Balkan folk and West Coast irony: campus eclecticism",
    "startHere": false,
    "id": "camper-van-beethoven-telephone-free-landslide-victory",
    "artworkUrl": "https://i.discogs.com/BAfn9t6TA4wNwyxXVLBo-LhSWrQjHNT57w2GVYoYhks/rs:fit/g:sm/q:90/h:492/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDQy/ODYtMTIwODAzMTIz/NC5qcGVn.jpeg"
@@ -210,7 +211,7 @@
    "title": "Skylarking",
    "year": 1986,
    "country": "gb",
-   "blurb": "Pop pastorale prodotto da Rundgren: artigianato melodico superiore",
+   "blurb": "Pastoral pop produced by Rundgren: superior melodic craftsmanship",
    "startHere": false,
    "id": "xtc-skylarking",
    "artworkUrl": "https://i.discogs.com/L2Uxl9JTt49eU-lY29gP-4UQkpg3MnpoIomZmlpWz2o/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjA0/Nzg3LTE1Mzg1Mjk4/NjMtOTM1Mi5qcGVn.jpeg"
@@ -220,7 +221,7 @@
    "title": "Document",
    "year": 1987,
    "country": "us",
-   "blurb": "Il suono si irrobustisce e arriva il primo hit: fine dell'era IRS",
+   "blurb": "The sound toughens up and the first hit arrives: the end of the IRS era",
    "startHere": false,
    "id": "r-e-m-document",
    "artworkUrl": "https://i.discogs.com/JEpu7kg9C0CU0ZgmFTIzeSOkLuTp00SB8hJAWBfPFh8/rs:fit/g:sm/q:90/h:595/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA4/MS0xMjIzNDc2NjU2/LmpwZWc.jpeg"

@@ -7,14 +7,15 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Alternative R&B: 21 album essenziali.",
+ "intro": "Alternative R&B abandoned the polished, radio-ready grammar of 2000s R&B for something moodier, stranger and more introspective: hazy production, unresolved song structures, and lyrics that read like diary fragments. Emerging around 2011 through The Weeknd's murky mixtapes and Frank Ocean's genre-scrambling storytelling, it redefined what a decade of R&B could sound like.",
+ "history": "The genre crystallized almost simultaneously in 2011: The Weeknd's House of Balloons introduced a nocturnal, toxic take on R&B built from ambient samples and druggy hedonism, while Frank Ocean, emerging from the Odd Future collective, brought a novelistic sensibility to Channel Orange's loosely structured songs. James Blake's self-titled debut, arriving from the UK dubstep underground, showed the aesthetic could be even more minimal and glacial. Beyoncé's surprise 2013 visual album pulled alternative R&B's sonic ideas into pop's commercial center, a move Lemonade would deepen three years later into a full statement on infidelity and Black womanhood.\n\nAround this commercial core, an entire art-R&B ecosystem flourished: FKA twigs and Kelela fused the sound with club music and avant-garde visuals, Solange and Moses Sumney pursued quieter, more meditative registers, and SZA's Ctrl became a generational document of millennial romantic anxiety. Blood Orange, Steve Lacy and the Internet carried a funkier, more DIY-adjacent strain forward, while Jai Paul's leaked, never officially finished tracks became one of the decade's most influential ghost records. Frank Ocean's 2016 album Blonde is widely considered the style's definitive artistic statement — proof that R&B could dissolve its own formal boundaries and still move people.",
  "albums": [
   {
    "artist": "Frank Ocean",
    "title": "Blonde",
    "year": 2016,
    "country": "us",
-   "blurb": "Forma libera, voci processate, memoria: il disco più influente del decennio.",
+   "blurb": "Free form, processed vocals, memory: the decade's most influential record",
    "id": "frank-ocean-blonde",
    "artworkUrl": "https://i.discogs.com/zMe1fzwVZTbfBimS0hONvRN8D0T5GgNXJ4lfxbIm8rI/rs:fit/g:sm/q:90/h:566/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTAw/ODc3LTE2NzQ3Nzgy/MzgtMjgxMi5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Channel Orange",
    "year": 2012,
    "country": "us",
-   "blurb": "Storytelling cinematico su R&B deviato: l'alt-R&B trova il suo autore.",
+   "blurb": "Cinematic storytelling over deviant R&B: alt-R&B finds its author",
    "id": "frank-ocean-channel-orange",
    "artworkUrl": "https://i.discogs.com/tG1-ZBeghzp_yW8O2yTNoUznZbLzFs5UQcXNt5olZMY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODY2/MzAtMTQ1NDEyNTgw/MC0xODM4LmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "House of Balloons",
    "year": 2011,
    "country": "ca",
-   "blurb": "Il mixtape che inventa l'R&B notturno e tossico degli anni '10.",
+   "blurb": "The mixtape that invents the toxic, nocturnal R&B of the 2010s",
    "startHere": true,
    "id": "the-weeknd-house-of-balloons",
    "artworkUrl": "https://i.discogs.com/6eleMzQPrW7lhESMhxsEkp3fhhKtUvT6PZu8wLneDOc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MzA1/NjctMTY1MTQxMzMy/OC03MzE4LmpwZWc.jpeg"
@@ -42,7 +43,7 @@
    "title": "Lemonade",
    "year": 2016,
    "country": "us",
-   "blurb": "Album visivo su tradimento e Black feminism: pop d'autore totale.",
+   "blurb": "A visual album on betrayal and Black feminism: total auteur pop",
    "id": "beyonce-lemonade",
    "artworkUrl": "https://i.discogs.com/G19GqAxwygvnQ02B8T67RTqiiP8GysQITU5TABz0LY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzgx/NTA4LTE1MDgyNzk1/MTItOTY4MS5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Ctrl",
    "year": 2017,
    "country": "us",
-   "blurb": "Confessioni di una millennial su beat sfocati: nuovo canone femminile.",
+   "blurb": "A millennial's confessions over blurred beats: a new canon of female songwriting",
    "id": "sza-ctrl",
    "artworkUrl": "https://i.discogs.com/hR5dMnSuucmoGS4S5UL-J3sKSCMeTLiRVArI-MZTWdw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTUw/ODM4LTE1MTU3Nzg1/OTMtMzQ3NS5qcGVn.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Beyoncé",
    "year": 2013,
    "country": "us",
-   "blurb": "Il visual album a sorpresa che cambia le regole dell'industria.",
+   "blurb": "The surprise visual album that changed the industry's rules",
    "startHere": false,
    "id": "beyonce-beyonce",
    "artworkUrl": "https://i.discogs.com/hgBh4QIlCWWEn70tHTSv61CasQ4EBwFTagc2SilTbFc/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTAz/ODItMTcyMzA5NzE1/NC05MDQ3LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "A Seat at the Table",
    "year": 2016,
    "country": "us",
-   "blurb": "Cranes in the Sky: neo-soul rarefatto e dignità nera, capolavoro quieto.",
+   "blurb": "Cranes in the Sky: rarefied neo-soul and Black dignity, a quiet masterpiece",
    "startHere": false,
    "id": "solange-a-seat-at-the-table",
    "artworkUrl": "https://i.discogs.com/ccxF6gnUEVAgeJ4mVM4xTHDH7RtETeXHri60uK7Moz8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NjY1/OTYtMTcyNjcwMTMw/MS01ODcxLmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "LP1",
    "year": 2014,
    "country": "gb",
-   "blurb": "R&B decostruito e corpo scenico: l'avanguardia che fa scuola.",
+   "blurb": "Deconstructed R&B and physical performance art: the avant-garde that set a template",
    "startHere": false,
    "id": "fka-twigs-lp1",
    "artworkUrl": "https://i.discogs.com/xEC0wyeXl6XKVGnxKDl_LvXN8gQ8U2vKNxLZZ0XtEtY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NjQx/NzctMTUzODkzNzAz/Ny03MDY1LmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "Kaleidoscope Dream",
    "year": 2012,
    "country": "us",
-   "blurb": "Adorn: psichedelia sensuale, il Prince degli anni '10.",
+   "blurb": "Adorn: sensual psychedelia, the Prince of the 2010s",
    "startHere": false,
    "id": "miguel-kaleidoscope-dream",
    "artworkUrl": "https://i.discogs.com/wlDrR-pgNg4DQrCR8pvbhy_u88kTBF1gEex0SgjBuBo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzE2/NTctMTYzMjU5ODkx/MS0zNDQyLmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "The ArchAndroid",
    "year": 2010,
    "country": "us",
-   "blurb": "Suite afrofuturista in forma di concept: ambizione fantascientifica riuscita.",
+   "blurb": "An afrofuturist suite as concept album: successful science-fiction ambition",
    "startHere": false,
    "id": "janelle-monae-the-archandroid",
    "artworkUrl": "https://i.discogs.com/uknUntpJZDSJPg1DMEu19jKLjBh4gh5yxJxa3O4_TTY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTg2/MzgtMTI3OTg5MDM0/MC5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "Anti",
    "year": 2016,
    "country": "us",
-   "blurb": "Il disco anti-hit che diventa classico: voce sporca e scelte libere.",
+   "blurb": "The anti-hit record that becomes a classic: dirty vocals and free choices",
    "startHere": false,
    "id": "rihanna-anti",
    "artworkUrl": "https://i.discogs.com/wOLY8To_9e5wgaDqaCT-0YAErNMrph9e_YLQwfb42AY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDU4/MTk5LTE2NzY3NTc3/MjAtNTU0MC5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Ego Death",
    "year": 2015,
    "country": "us",
-   "blurb": "Syd e Steve Lacy: il gruppo-laboratorio del nuovo funk-soul californiano.",
+   "blurb": "Syd and Steve Lacy: the lab-group of new Californian funk-soul",
    "startHere": false,
    "id": "the-internet-ego-death",
    "artworkUrl": "https://i.discogs.com/tdokNHqWSk6W7Cq6a29WDUitdf7HdUvEfET90WUOu4M/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTYz/NzMtMTY0MjYwMjUz/OS03MTQwLmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Magdalene",
    "year": 2019,
    "country": "gb",
-   "blurb": "Voce sacra e produzione fratturata: il dolore come architettura.",
+   "blurb": "A sacred voice and fractured production: pain as architecture",
    "startHere": false,
    "id": "fka-twigs-magdalene",
    "artworkUrl": "https://i.discogs.com/rpdX0LkmQSbEb4BNWJ8OPNovTFJI9OZqSnHxt8QrsrU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzUz/NjQxLTE1NzI4MDkz/NTktOTI3Ny5qcGVn.jpeg"
@@ -140,7 +141,7 @@
    "title": "Freetown Sound",
    "year": 2016,
    "country": "us",
-   "blurb": "Dev Hynes tra memoir e ipnagogia: l'R&B come saggio personale.",
+   "blurb": "Dev Hynes between memoir and hypnagogia: R&B as personal essay",
    "startHere": false,
    "id": "blood-orange-freetown-sound",
    "artworkUrl": "https://i.discogs.com/rgXwtXsArOJrrCuMkY0-83vjvcpjgU2P19adAjtUNm0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjI3/NDMtMTQ3MTUzOTc4/NC01MjQ5LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Take Me Apart",
    "year": 2017,
    "country": "us",
-   "blurb": "Club music e intimismo: l'elettronica al servizio della voce.",
+   "blurb": "Club music and intimacy: electronics in service of the voice",
    "startHere": false,
    "id": "kelela-take-me-apart",
    "artworkUrl": "https://i.discogs.com/3HHSi5iB3gmGHeB57iyoKj-p22HnE10jxe6307kiqdI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTU3/NDI0LTE1MDcxOTgw/MjctODA1MC5qcGVn.jpeg"
@@ -160,7 +161,7 @@
    "title": "Freudian",
    "year": 2017,
    "country": "ca",
-   "blurb": "Gospel e ballate analogiche: il lato devoto dell'alt-R&B.",
+   "blurb": "Gospel and analog ballads: the devotional side of alt-R&B",
    "startHere": false,
    "id": "daniel-caesar-freudian",
    "artworkUrl": "https://i.discogs.com/Vq73Q7tAEqTdwTAtzuhFHO2PovxlkQqvmckcbNbNcsc/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTc4/OTQ3LTE2MTI1NTc5/NjYtODQ4OC5qcGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "Aromanticism",
    "year": 2017,
    "country": "us",
-   "blurb": "Falsetto sospeso e arrangiamenti d'arte: contro il mito dell'amore romantico.",
+   "blurb": "Suspended falsetto and art-song arrangements: against the myth of romantic love",
    "startHere": false,
    "id": "moses-sumney-aromanticism",
    "artworkUrl": "https://i.discogs.com/nlCIT50oPgQuRIartuTkSFXi4gOjQ6w_fqqrkG44BvQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODkz/NTA5LTE1NzI4MTU4/OTMtMjY3NC5qcGVn.jpeg"
@@ -180,7 +181,7 @@
    "title": "Isolation",
    "year": 2018,
    "country": "us",
-   "blurb": "Soul, bolero e funk in un esordio camaleontico e sicuro.",
+   "blurb": "Soul, bolero and funk in a confident, chameleonic debut",
    "startHere": false,
    "id": "kali-uchis-isolation",
    "artworkUrl": "https://i.discogs.com/abnxiyeq2uQ3UN11ScoeVVwdHZHBb3dnhS55PxacF00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk3/MDAwLTE1MzEyMzg4/NTYtNjYwOC5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Leak 04-13 (Bait Ones)",
    "year": 2019,
    "country": "gb",
-   "blurb": "Il leak che influenzò un decennio prima di uscire ufficialmente.",
+   "blurb": "The leak that influenced a decade before its official release",
    "startHere": false,
    "id": "jai-paul-leak-04-13-bait-ones",
    "artworkUrl": "https://i.discogs.com/ZNLyEKrS-spWr9Jh_j8w6UCSLQ4cQMroOxqgTCWtrL4/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTE4/NDg2LTE3MDAwMTgx/OTUtNzM3Ny5qcGVn.jpeg"
@@ -200,7 +201,7 @@
    "title": "Process",
    "year": 2017,
    "country": "gb",
-   "blurb": "Piano e lutto: Mercury Prize a un songwriting di rara delicatezza.",
+   "blurb": "Piano and grief: a Mercury Prize for rare songwriting delicacy",
    "startHere": false,
    "id": "sampha-process",
    "artworkUrl": "https://i.discogs.com/LMo_GicEKZYqie0Pv72ecAHT9TPG-T5Y2t1onmTPFdc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MTQ4/ODktMTQ4Njc1MTU5/Ni04MTAyLmpwZWc.jpeg"
@@ -210,7 +211,7 @@
    "title": "Gemini Rights",
    "year": 2022,
    "country": "us",
-   "blurb": "Bad Habit: lo-fi funk generazionale, dal culto Internet al mainstream.",
+   "blurb": "Bad Habit: generational lo-fi funk, from Internet cult status to the mainstream",
    "startHere": false,
    "id": "steve-lacy-gemini-rights",
    "artworkUrl": "https://i.discogs.com/Vb9BDmUYS6tmJen0CX8cAITHiEKP7EMhU4jhbJ401FI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzA5/ODc3LTE2Njc1ODcz/NjktMjYwNC5qcGVn.jpeg"

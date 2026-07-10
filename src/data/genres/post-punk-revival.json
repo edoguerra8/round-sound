@@ -7,14 +7,15 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Post-Punk Revival: 22 album essenziali.",
+ "intro": "Post-Punk Revival, sometimes called garage rock revival, brought angular guitars, dance rhythms and stripped-down production back into indie rock around 2001, led by The Strokes' New York minimalism and Interpol's brooding elegance. Spreading quickly to Britain with Franz Ferdinand and Bloc Party, it defined much of 2000s guitar music before resurfacing again in the following decade.",
+ "history": "The revival's spark came from New York around 2001, where The Strokes' Is This It and the garage-blues duo The White Stripes revived stripped-down rock as an antidote to nu metal and post-grunge bloat, while Interpol channeled Joy Division's austere gloom into post-9/11 downtown cool. Britain answered quickly: Franz Ferdinand and Bloc Party fused angular post-punk guitar with dancefloor rhythm, The Libertines romanticized British indie chaos, and garage-adjacent bands like The Hives brought theatrical energy from Sweden.\n\nBy the mid-2000s the movement had become genuinely global, with The Killers, Kings of Leon and Arctic Monkeys each taking the template toward arena rock, Americana or literate British storytelling respectively. A second, more explicitly political and austere wave arrived in the 2010s: Savages, Protomartyr and Iceage stripped the sound back toward its Joy Division and Gang of Four roots with less pop gloss, while Fontaines D.C. and Shame carried the revival's energy into a new decade, proving the angular, urgent template first sketched by The Strokes and Interpol had never really gone away.",
  "albums": [
   {
    "artist": "The Strokes",
    "title": "Is This It",
    "year": 2001,
    "country": "us",
-   "blurb": "New York torna capitale del rock: undici canzoni senza un grammo di grasso",
+   "blurb": "New York returns as rock's capital: eleven songs with not an ounce of fat",
    "startHere": true,
    "id": "the-strokes-is-this-it",
    "artworkUrl": "https://i.discogs.com/FtGCP6Qdp1oEbqZylh8THWBCEyN-cO-Eidhj0oJLp1I/rs:fit/g:sm/q:90/h:420/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Nzg5/Mi0xMTQ1NDYwMTgx/LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Turn On the Bright Lights",
    "year": 2002,
    "country": "us",
-   "blurb": "Eleganza notturna post 11 settembre: il revival nella sua forma più seria",
+   "blurb": "Nocturnal elegance after 9/11: the revival at its most serious",
    "id": "interpol-turn-on-the-bright-lights",
    "artworkUrl": "https://i.discogs.com/M3JtuUlptCB3HnDF4gIAr7wKQnKYqpZcvksezvpyj0M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTk1/MDgtMTQyNjg3ODc3/NS0xNTY1LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Whatever People Say I Am, That's What I'm Not",
    "year": 2006,
    "country": "gb",
-   "blurb": "Cronache di Sheffield a velocità doppia: debutto UK più veloce di sempre",
+   "blurb": "Sheffield chronicles at double speed: the fastest-selling UK debut ever",
    "id": "arctic-monkeys-whatever-people-say-i-am-that-s-what-i-m-not",
    "artworkUrl": "https://i.discogs.com/uw3c5_-IkZmWLUINbENQ6eO5lpMpxaWJQ-wqDWP7WPw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjk3/Mi0xNDAxMTgyOTYz/LTczMjIuanBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Elephant",
    "year": 2003,
    "country": "us",
-   "blurb": "Seven Nation Army e blues in rosso e bianco: il garage al vertice",
+   "blurb": "Seven Nation Army and blues in red and white: garage rock at its peak",
    "id": "the-white-stripes-elephant",
    "artworkUrl": "https://i.discogs.com/2S5ztjZOfMOhWHniK31f25l9q_v04IKn83a50KOJ86g/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4ODEx/MTUtMTU2OTI1ODg2/Mi0xMzE3LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "White Blood Cells",
    "year": 2001,
    "country": "us",
-   "blurb": "Il duo di Detroit esplode: primitivismo calcolato e melodia",
+   "blurb": "The Detroit duo explodes: calculated primitivism and melody",
    "startHere": false,
    "id": "the-white-stripes-white-blood-cells",
    "artworkUrl": "https://i.discogs.com/FOBDcJnRagjt6yIPUcCaI8i0avqLUYYqZuCv0dMaa-c/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTU2/ODAtMTc3NDM2Njc0/NS0zMTQ1LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Fever to Tell",
    "year": 2003,
    "country": "us",
-   "blurb": "Karen O tra sfrontatezza art-punk e la tenerezza di Maps",
+   "blurb": "Karen O between art-punk brashness and the tenderness of Maps",
    "startHere": false,
    "id": "yeah-yeah-yeahs-fever-to-tell",
    "artworkUrl": "https://i.discogs.com/BKyULVYHmRNk3kce_fL1Lanwe_yPOhlpVAvW2qKc-c4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDI3/NDk2LTE1MTUxODI2/NzMtMzE4NC5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "Franz Ferdinand",
    "year": 2004,
    "country": "gb",
-   "blurb": "Take Me Out e chitarre da dancefloor: il revival scozzese",
+   "blurb": "Take Me Out and dancefloor guitars: the Scottish revival",
    "startHere": false,
    "id": "franz-ferdinand-franz-ferdinand",
    "artworkUrl": "https://i.discogs.com/Dsj9LzJ56ZqyDHZ0aB3gck1LiFPYs0lO8B9jLxob80Q/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjY2/MDIyLTE1NzEwNTk5/MDctNDMxNS5qcGVn.jpeg"
@@ -81,7 +82,7 @@
    "title": "Up the Bracket",
    "year": 2002,
    "country": "gb",
-   "blurb": "Caos romantico prodotto da Mick Jones: l'Albione secondo Doherty",
+   "blurb": "Romantic chaos produced by Mick Jones: Doherty's Albion",
    "startHere": false,
    "id": "the-libertines-up-the-bracket",
    "artworkUrl": "https://i.discogs.com/sOaCNYRC3wSHOcqmSX-UDdu7YJ6-fKxKG3HacZk7k6E/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDI4/Ni0xNDc4NzY5NjU5/LTU1ODguanBlZw.jpeg"
@@ -91,7 +92,7 @@
    "title": "Silent Alarm",
    "year": 2005,
    "country": "gb",
-   "blurb": "Ritmiche taglienti e ansia urbana: il debutto nervoso e definitivo",
+   "blurb": "Sharp rhythms and urban anxiety: a nervous, definitive debut",
    "startHere": false,
    "id": "bloc-party-silent-alarm",
    "artworkUrl": "https://i.discogs.com/G5LUdcyPtCq-xxOKWggQphvMHCA7BKE2NDtwgHJzJgo/rs:fit/g:sm/q:90/h:643/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE5/NDc5LTE1MzkyMDY4/MjItNDI3My5qcGVn.jpeg"
@@ -101,7 +102,7 @@
    "title": "Light Up Gold",
    "year": 2012,
    "country": "us",
-   "blurb": "Slacker-punk di Brooklyn via Texas: il revival del revival",
+   "blurb": "Brooklyn slacker-punk via Texas: the revival's own revival",
    "startHere": false,
    "id": "parquet-courts-light-up-gold",
    "artworkUrl": "https://i.discogs.com/y3n-qX4pQOXy9x782wel1r0NEztAImPAu5biR6qc_r8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODA3/MDItMTUyNzk5MTkw/Ni00Njg3LmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "Dogrel",
    "year": 2019,
    "country": "ie",
-   "blurb": "Poesia di Dublino su post-punk teso: la nuova ondata anni dieci",
+   "blurb": "Dublin poetry over taut post-punk: the new 2010s wave",
    "startHere": false,
    "id": "fontaines-d-c-dogrel",
    "artworkUrl": "https://i.discogs.com/59u_1Bl0gDUBMTtLWtIl0iabgUxRdamoJoOTyazJKho/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTY2/Njg5LTE2MDI2MzE4/MzEtODI0MS5qcGVn.jpeg"
@@ -121,7 +122,7 @@
    "title": "Bows + Arrows",
    "year": 2004,
    "country": "us",
-   "blurb": "The Rat e amplificatori vintage: il lato adulto della scena NYC",
+   "blurb": "The Rat and vintage amplifiers: the NYC scene's adult side",
    "startHere": false,
    "id": "the-walkmen-bows-arrows",
    "artworkUrl": "https://i.discogs.com/i0tU8FZpyk9QBN7FyMm-Wvapb7989XIXfvf2Ql7j6cM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjg2/NzgtMTYyNTYyNTY0/OC04Njk0LmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Echoes",
    "year": 2003,
    "country": "us",
-   "blurb": "House of Jealous Lovers: il dance-punk targato DFA",
+   "blurb": "House of Jealous Lovers: DFA-branded dance-punk",
    "startHere": false,
    "id": "the-rapture-echoes",
    "artworkUrl": "https://i.discogs.com/SKjG_h-GFD9Hg1CmF5GXCrFdC6EZKGMr-06P93i9AOc/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjk1/NC0xNjU0NzYzODE2/LTc1NDUuanBlZw.jpeg"
@@ -141,7 +142,7 @@
    "title": "Veni Vidi Vicious",
    "year": 2000,
    "country": "se",
-   "blurb": "Garage svedese in uniforme: energia teatrale e singoli fulminei",
+   "blurb": "Swedish garage in uniform: theatrical energy and lightning singles",
    "startHere": false,
    "id": "the-hives-veni-vidi-vicious",
    "artworkUrl": "https://i.discogs.com/tdbVB94pPk-FdPxDyADFHSwlmlUGh8Nf_e1_4QTUjX0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDM0/NTEtMTQ1ODU3OTAx/NC0xOTY5LmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Room on Fire",
    "year": 2003,
    "country": "us",
-   "blurb": "La stessa formula rifinita: sottovalutato al tempo, rivalutato poi",
+   "blurb": "The same formula refined: underrated then, reappraised since",
    "startHere": false,
    "id": "the-strokes-room-on-fire",
    "artworkUrl": "https://i.discogs.com/7SeZEDfWt_LC6TRJ_eMDM2RJNZZAQvyhdiW8QrChz2k/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTU3/MjctMTQ4NTI2OTEx/Ni04NzEzLmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Antics",
    "year": 2004,
    "country": "us",
-   "blurb": "Più luminoso del debutto: Slow Hands e sicurezza da headliner",
+   "blurb": "Brighter than the debut: Slow Hands and headliner confidence",
    "startHere": false,
    "id": "interpol-antics",
    "artworkUrl": "https://i.discogs.com/bI95vb7f2U0ggpj-QHqodMHbMKE4wZpw6tbwKw3sjR8/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDY5/Mi0xNjg5NzI4Mjc3/LTY1MTEuanBlZw.jpeg"
@@ -171,7 +172,7 @@
    "title": "Hot Fuss",
    "year": 2004,
    "country": "us",
-   "blurb": "Las Vegas incontra la new wave: Mr. Brightside è per sempre",
+   "blurb": "Las Vegas meets new wave: Mr. Brightside is forever",
    "startHere": false,
    "id": "the-killers-hot-fuss",
    "artworkUrl": "https://i.discogs.com/BqcZyer85rFQ2re-o0gfcEG-5UnjeuBRqOyKKCCfbxI/rs:fit/g:sm/q:90/h:520/w:520/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5MjYy/Ny0xMzgyNzI4ODcz/LTM0MDEuanBlZw.jpeg"
@@ -181,7 +182,7 @@
    "title": "Youth & Young Manhood",
    "year": 2003,
    "country": "us",
-   "blurb": "Southern garage di famiglia: prima della svolta da stadio",
+   "blurb": "Family southern garage rock, before the stadium turn",
    "startHere": false,
    "id": "kings-of-leon-youth-young-manhood",
    "artworkUrl": "https://i.discogs.com/dOlB8kOryM_QZImjjd10j34MbSo7I56RmEXsuHl3f4Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDUw/MzAtMTQ3OTk4ODEz/Mi05NDc5LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Silence Yourself",
    "year": 2013,
    "country": "gb",
-   "blurb": "Quartetto femminile londinese: intensità post-punk senza ironia",
+   "blurb": "A London all-female quartet: post-punk intensity without irony",
    "startHere": false,
    "id": "savages-silence-yourself",
    "artworkUrl": "https://i.discogs.com/o7qxTvrTcCV-4JtwsAJFR--qNbaijHEs4TgZ8FMBGhM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTU2/NjUtMTM2OTQ0NTE2/NC05NTI1LmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "The Agent Intellect",
    "year": 2015,
    "country": "us",
-   "blurb": "Detroit letteraria e cupa: la voce monologante di Joe Casey",
+   "blurb": "Literary, dark Detroit: Joe Casey's monologuing voice",
    "startHere": false,
    "id": "protomartyr-the-agent-intellect",
    "artworkUrl": "https://i.discogs.com/_VPMtz898vu0B16mgHlOhfyYZLFKGyud6NLvFioq14w/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzg4/NTgtMTUxNDA4NTA1/Mi04NTAxLmpwZWc.jpeg"
@@ -211,7 +212,7 @@
    "title": "You're Nothing",
    "year": 2013,
    "country": "dk",
-   "blurb": "Punk danese febbrile: il collasso come forma espressiva",
+   "blurb": "Feverish Danish punk: collapse as a form of expression",
    "startHere": false,
    "id": "iceage-you-re-nothing",
    "artworkUrl": "https://i.discogs.com/K_jMKg86Fx9r6BtbN0O_rMVwr8ZacUNsiSnfaNDueCw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTQ3/ODAtMTYzODExMjk3/Mi02MDAxLmpwZWc.jpeg"
@@ -221,7 +222,7 @@
    "title": "Songs of Praise",
    "year": 2018,
    "country": "gb",
-   "blurb": "Sudore da South London: la scena Windmill al debutto",
+   "blurb": "South London sweat: the Windmill scene's debut",
    "startHere": false,
    "id": "shame-songs-of-praise",
    "artworkUrl": "https://i.discogs.com/7b-LAe8Gb4v1_aBOalwGqNeN7c_G9c6wr4w6919AWHg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzE1/NjYyLTE1MTY4MDU3/MDctMTQ4Ni5qcGVn.jpeg"

@@ -7,14 +7,14 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Fusion: 22 album essenziali.",
+ "intro": "Fusion collided jazz's harmonic sophistication with rock's electric power and volume, born the moment Miles Davis plugged in his band for 1969's 'In a Silent Way' and detonated fully on 'Bitches Brew.' Miles's sidemen, John McLaughlin, Chick Corea, Herbie Hancock, and Wayne Shorter, scattered to form their own defining fusion bands through the 1970s, chasing everything from devotional virtuosity to Latin lightness to abstract funk. The style became a genuine mainstream force before splintering into smooth jazz, funk-jazz, and today's YouTube-native fusion revival.",
  "albums": [
   {
    "artist": "Miles Davis",
    "title": "Bitches Brew",
    "year": 1970,
    "country": "us",
-   "blurb": "Il big bang elettrico: doppio LP montato in studio, il rock inghiottito dal jazz",
+   "blurb": "The electric big bang: a double LP assembled in studio, rock swallowed by jazz",
    "id": "miles-davis-bitches-brew",
    "artworkUrl": "https://i.discogs.com/F87qkFeQhNMAJdCEL5iipmmEk_yU2609NShVzWN5zN8/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDA2/LTEzOTM0ODQyNDkt/MjIxNS5qcGVn.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "In a Silent Way",
    "year": 1969,
    "country": "us",
-   "blurb": "La soglia sussurrata della fusion: tre tastiere, ipnosi e montaggio di Macero",
+   "blurb": "Fusion's whispered threshold: three keyboards, hypnosis, and Macero's editing",
    "startHere": true,
    "id": "miles-davis-in-a-silent-way",
    "artworkUrl": "https://i.discogs.com/F9TCXKeys7DtwUdLuUDGNKYvKSAS-BjpkT1w8gMwYQo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDEx/OS0xMzQ1MDU1MDUz/LTg0MTEuanBlZw.jpeg"
@@ -33,7 +33,7 @@
    "title": "The Inner Mounting Flame",
    "year": 1971,
    "country": "us",
-   "blurb": "Virtuosismo elettrico a voltaggio devozionale: la fusion trova il suo standard",
+   "blurb": "Electric virtuosity at devotional voltage: fusion finds its standard",
    "id": "mahavishnu-orchestra-the-inner-mounting-flame",
    "artworkUrl": "https://i.discogs.com/v1AM-A4EM9txwdQQsOJr4HLkWu6Vdvs6If6jFBgL4eA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjM1/NzQtMTQwMDc4NDIz/NS01MTM2LmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Heavy Weather",
    "year": 1977,
    "country": "us",
-   "blurb": "Birdland e il basso di Jaco: la fusion al vertice di scrittura e popolarità",
+   "blurb": "Birdland and Jaco's bass: fusion at its peak of writing and popularity",
    "id": "weather-report-heavy-weather",
    "artworkUrl": "https://i.discogs.com/Yo5lEr63oNVvYf4F3Wkct_4tMcnlqKqTddr5EWenVCY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NzM4/NS0xNDMzNTUyMDQ1/LTY4NDguanBlZw.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "A Tribute to Jack Johnson",
    "year": 1971,
    "country": "us",
-   "blurb": "Il disco più rock di Miles: McLaughlin apre, la tromba entra come un pugile",
+   "blurb": "Miles's most rock record: McLaughlin opens, the trumpet enters like a boxer",
    "startHere": false,
    "id": "miles-davis-a-tribute-to-jack-johnson",
    "artworkUrl": "https://i.discogs.com/uM_db8uWLzKtI4R3gY-ghqpojm7l8gp6ju5oXJADG8E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDQw/NDI2LTE2OTAxNDM3/NjEtMTMxNy5qcGVn.jpeg"
@@ -61,7 +61,7 @@
    "title": "On the Corner",
    "year": 1972,
    "country": "us",
-   "blurb": "Funk astratto e loop ante litteram: massacrato allora, profetico oggi",
+   "blurb": "Abstract funk and loops ahead of their time: savaged then, prophetic now",
    "startHere": false,
    "id": "miles-davis-on-the-corner",
    "artworkUrl": "https://i.discogs.com/g6VFnYAdcRaKRcpMB60xAYUUoxdVPwmK0EJf-bwUa7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODgx/ODUtMTQwNzU4NDYx/Ni02NjczLmpwZWc.jpeg"
@@ -71,7 +71,7 @@
    "title": "Birds of Fire",
    "year": 1973,
    "country": "us",
-   "blurb": "Il seguito più compatto e feroce: odd meters in classifica Billboard",
+   "blurb": "A tighter, fiercer follow-up: odd meters on the Billboard chart",
    "startHere": false,
    "id": "mahavishnu-orchestra-birds-of-fire",
    "artworkUrl": "https://i.discogs.com/XpODNOgyjupyx9X8A9iv12DY1EhQDxxC3C1t7SUDF2E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDAy/Mi0xNzE5ODU1NzIw/LTk1MDkuanBlZw.jpeg"
@@ -81,7 +81,7 @@
    "title": "Emergency!",
    "year": 1969,
    "country": "us",
-   "blurb": "Prima ancora di Bitches Brew: organo, chitarra e batteria a volume rock",
+   "blurb": "Even before Bitches Brew: organ, guitar, and drums at rock volume",
    "startHere": false,
    "id": "the-tony-williams-lifetime-emergency",
    "artworkUrl": "https://i.discogs.com/RTJ4KQYZcMtRARJ3qvBENtTE6lIDhr-QZM4h2SXhq-g/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTYz/MDAtMTMyMTE4ODkx/Mi5qcGVn.jpeg"
@@ -91,7 +91,7 @@
    "title": "Jaco Pastorius",
    "year": 1976,
    "country": "us",
-   "blurb": "L'esordio che ridefinì il basso elettrico: Donna Lee come biglietto da visita",
+   "blurb": "The debut that redefined electric bass: Donna Lee as calling card",
    "startHere": false,
    "id": "jaco-pastorius-jaco-pastorius",
    "artworkUrl": "https://i.discogs.com/Tfblx91o18H1sq4wSC-Jl9jhpXKKZkkX5pRlhROjxTI/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODE0/MzUtMTc2NTE1Njky/OS01Mzg5LmpwZWc.jpeg"
@@ -101,7 +101,7 @@
    "title": "Spectrum",
    "year": 1973,
    "country": "us",
-   "blurb": "La batteria fusion al suo massimo: Tommy Bolin ospite, groove titanico",
+   "blurb": "Fusion drumming at its peak: Tommy Bolin guests, a titanic groove",
    "startHere": false,
    "id": "billy-cobham-spectrum",
    "artworkUrl": "https://i.discogs.com/Hl8bL_MPOCi4CcdtaC5G-_9SY56_2Fa5r8gDXpOx1BQ/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MjMy/NjMtMTY5NzM5NDc4/OC0yOTIxLmpwZWc.jpeg"
@@ -111,7 +111,7 @@
    "title": "Romantic Warrior",
    "year": 1976,
    "country": "us",
-   "blurb": "Il barocco elettrico di Corea: virtuosismo a squadre, vendite da rock band",
+   "blurb": "Corea's electric baroque: team virtuosity, rock-band sales",
    "startHere": false,
    "id": "return-to-forever-romantic-warrior",
    "artworkUrl": "https://i.discogs.com/alfWTh2MtmmDhUrAOpWptFFRStjgwcxWzRt4ikpw2-Y/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTEy/MjYtMTM5MjQ3NzI2/Mi0yMDMwLmpwZWc.jpeg"
@@ -121,7 +121,7 @@
    "title": "Sextant",
    "year": 1973,
    "country": "us",
-   "blurb": "L'ultimo atto Mwandishi: elettronica africana e astrazione prima del funk",
+   "blurb": "The last Mwandishi act: African electronics and abstraction before the funk",
    "startHere": false,
    "id": "herbie-hancock-sextant",
    "artworkUrl": "https://i.discogs.com/cIF9SUaacDUevuC0Q8-D5B9B0S5F9VWvebxeQZl4OhY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDQ0/NjMtMTUzMDc5MTc3/MC02NTI3LmpwZWc.jpeg"
@@ -131,7 +131,7 @@
    "title": "Black Market",
    "year": 1976,
    "country": "us",
-   "blurb": "Il passaggio di consegne a Jaco: world-fusion con melodie da inno",
+   "blurb": "The handoff to Jaco: world-fusion with anthemic melodies",
    "startHere": false,
    "id": "weather-report-black-market",
    "artworkUrl": "https://i.discogs.com/O1s4PWcLyMZv4oINr3x9EKPU8RzHls3Ev-rmv5WG1e0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTI0/NzgtMTM4NjYwMjM1/OC05NjQ4LmpwZWc.jpeg"
@@ -141,7 +141,7 @@
    "title": "Light as a Feather",
    "year": 1972,
    "country": "us",
-   "blurb": "Spain e Flora Purim: la fusion in versione latina, leggera e luminosa",
+   "blurb": "Spain and Flora Purim: fusion in its light, luminous Latin form",
    "startHere": false,
    "id": "return-to-forever-light-as-a-feather",
    "artworkUrl": "https://i.discogs.com/7lWCUVy905vDi5yyDV6IUC0YxXlHaJqi5zKyfykmq1k/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTU4/My0xMjUxNzAwNzQ4/LmpwZWc.jpeg"
@@ -151,7 +151,7 @@
    "title": "Future Shock",
    "year": 1983,
    "country": "us",
-   "blurb": "Rockit e lo scratch in prima serata: l'elettro-jazz sdoganato dagli MTV Awards",
+   "blurb": "Rockit and scratch in prime time: electro-jazz breaks through on MTV",
    "startHere": false,
    "id": "herbie-hancock-future-shock",
    "artworkUrl": "https://i.discogs.com/kkuinSLbIB8h0jsk0jwHqk3NH3FhPhqTHdlPN990rWo/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTI5/LTE1NDk5MjU5MTMt/NDMyMS5qcGVn.jpeg"
@@ -161,7 +161,7 @@
    "title": "Third",
    "year": 1970,
    "country": "gb",
-   "blurb": "Canterbury al bivio jazz: quattro facciate, Moon in June e fiati ipnotici",
+   "blurb": "Canterbury at jazz's crossroads: four sides, Moon in June, hypnotic horns",
    "startHere": false,
    "id": "soft-machine-third",
    "artworkUrl": "https://i.discogs.com/Lg4WY13BOPusXs00I4jsiCL3rEQwdSAn4MwWnG0kook/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDk0/MDUtMTMyOTI5NDg2/OS5qcGVn.jpeg"
@@ -171,7 +171,7 @@
    "title": "Elastic Rock",
    "year": 1970,
    "country": "gb",
-   "blurb": "La fusion inglese di Ian Carr, uscita prima di molti classici americani",
+   "blurb": "Ian Carr's English fusion, released before many American classics",
    "startHere": false,
    "id": "nucleus-elastic-rock",
    "artworkUrl": "https://i.discogs.com/s1kZkuKc9ywiJkD946r5WB_RzpqIK4EhEbFLfTKfKV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NTE0/My0xNDY0NTIwMzE3/LTc4NTUuanBlZw.jpeg"
@@ -181,7 +181,7 @@
    "title": "Agharta",
    "year": 1975,
    "country": "us",
-   "blurb": "Osaka 1975: funk malato e chitarre cosmiche prima del ritiro. Estremo e magnetico",
+   "blurb": "Osaka, 1975: sickly funk and cosmic guitars before his retreat. Extreme and magnetic",
    "startHere": false,
    "id": "miles-davis-agharta",
    "artworkUrl": "https://i.discogs.com/DR16xBNt0o4antk10enrikxchMaIvJtqoWVUQzOOgH0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTA5/OC0xNTI5NTg3NDAz/LTExOTIuanBlZw.jpeg"
@@ -191,7 +191,7 @@
    "title": "Extrapolation",
    "year": 1969,
    "country": "gb",
-   "blurb": "McLaughlin pre-Miles con John Surman: jazz-rock già completamente formato",
+   "blurb": "Pre-Miles McLaughlin with John Surman: jazz-rock already fully formed",
    "startHere": false,
    "id": "john-mclaughlin-extrapolation",
    "artworkUrl": "https://i.discogs.com/ZYlr-pKi8vY9D6c7n_3G4sBerbHR6iiMs9jdmGbcWoo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDU1/OTItMTM5MzUxMzY5/Mi0zMDI4LmpwZWc.jpeg"
@@ -201,7 +201,7 @@
    "title": "Slaves Mass",
    "year": 1977,
    "country": "br",
-   "blurb": "Il bruxo brasiliano: maiali veri in studio e scrittura geniale, fusion tropicale",
+   "blurb": "The Brazilian sorcerer: live pigs in the studio and genius writing, tropical fusion",
    "startHere": false,
    "id": "hermeto-pascoal-slaves-mass",
    "artworkUrl": "https://i.discogs.com/G28vRX-1gOqF7mgAePVsh3RJXx5UteY5XyQrFHLoxqg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDc0/Mi0xNTI5MDg1OTg0/LTkxMTcuanBlZw.jpeg"
@@ -211,7 +211,7 @@
    "title": "School Days",
    "year": 1976,
    "country": "us",
-   "blurb": "L'inno del basso elettrico: title track obbligatoria in ogni negozio di strumenti",
+   "blurb": "The electric bass anthem: the title track, required listening in every music shop",
    "startHere": false,
    "id": "stanley-clarke-school-days",
    "artworkUrl": "https://i.discogs.com/lfpCFSKC7qGAvbvmjyiKSaKnzrXnSdCgoVFAXBn4kBc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzgx/MDEtMTMyNjM5OTk2/Mi5qcGVn.jpeg"
@@ -221,10 +221,11 @@
    "title": "We Like It Here",
    "year": 2014,
    "country": "us",
-   "blurb": "La fusion nell'era YouTube: Lingus e l'assolo di tastiera visto da milioni",
+   "blurb": "Fusion in the YouTube era: Lingus and a keyboard solo watched by millions",
    "startHere": false,
    "id": "snarky-puppy-we-like-it-here",
    "artworkUrl": "https://i.discogs.com/p3wptP0XJ_SCE67TzPfQls_yB98hfrwQBEj1fZ2JoNw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Mjky/NTQtMTQ0NTk3NDM5/My0yODI4LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Miles Davis's late-1960s turn toward electric instruments and rock rhythms, shaped by producer Teo Macero's studio editing, produced 'In a Silent Way' and 'Bitches Brew,' albums that redirected jazz's entire trajectory almost overnight. Out of Davis's bands emerged fusion's defining leaders: John McLaughlin's Mahavishnu Orchestra brought devotional intensity and odd-meter virtuosity, Chick Corea's Return to Forever moved from Latin lightness to electric baroque grandeur, Herbie Hancock explored Mwandishi-era abstraction before scoring a mainstream hit with 'Future Shock,' and Weather Report, anchored by Jaco Pastorius's revolutionary electric bass playing, became fusion's most commercially and artistically complete band.\n\nParallel scenes flourished independently: Britain's Canterbury circuit (Soft Machine, Nucleus, John McLaughlin's own early work) developed jazz-rock ahead of many American landmarks, while Brazil's Hermeto Pascoal brought a wildly inventive tropical sensibility to the idiom. By the mid-1970s fusion had become genuinely popular, with Billy Cobham, Stanley Clarke, and others turning virtuosic technique into arena-scale spectacle, before the style fractured into smoother, more commercial strands in the 1980s. Its emphasis on technical mastery and cross-genre synthesis lives on in contemporary groups like Snarky Puppy, who built a new audience for instrumental virtuosity through video-era visibility."
 }

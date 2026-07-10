@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Drone: 18 album essenziali.",
+ "intro": "Drone reduces music to sustained tone: a single note or chord held, layered, and slowly transformed over minutes or hours until harmonic detail becomes the entire event. La Monte Young's and Tony Conrad's 1960s minimalist experiments set the template, later inherited by Earth and Sunn O))) as a metal-adjacent wall of amplified sustain. Composers like Éliane Radigue and Pauline Oliveros pursued a parallel, more meditative strand rooted in electronics and natural acoustics.",
+ "history": "Drone's roots lie in La Monte Young's Theatre of Eternal Music and violinist Tony Conrad's minimalist experiments of the 1960s, which held single tones and intervals for extreme durations to reveal overtone detail invisible in conventional composition; Conrad's later collaboration with krautrock band Faust extended this practice into rock instrumentation. Through the 1970s and 80s, composers Éliane Radigue and Pauline Oliveros pursued parallel, more contemplative paths, Radigue through extremely slow synthesizer cycles and Oliveros through her Deep Listening project, recorded in a cistern with 45 seconds of natural reverb, both treating drone as a discipline of sustained attention rather than mere texture.\n\nIn the 1990s, Dylan Carlson's band Earth applied drone's logic to the electric guitar, slowing riffs until they became nearly static tone, a move Sunn O))) then amplified into a stage-filling, robed ritual of pure amplified sustain that effectively founded drone metal. Japanese band Boris and Canadian project Nadja fused the same slowness with shoegaze and doom textures, while noise artists like Kevin Drumm pushed drone toward corrosive extremity. Electronic composers Tim Hecker and Lawrence English brought drone into digital processing and heavily degraded, cinematic textures in the 2000s and 2010s, and ambient-adjacent duos like Celer and Growing showed the genre's range from crushing to genuinely serene.",
  "albums": [
   {
    "artist": "Sunn O)))",
    "title": "Monoliths & Dimensions",
    "year": 2009,
    "country": "us",
-   "blurb": "Drone metal orchestrale: il loro vertice, con ottoni e cori a completare il muro.",
+   "blurb": "Orchestral drone metal: their peak, with brass and choirs completing the wall",
    "id": "sunn-o-monoliths-dimensions",
    "artworkUrl": "https://i.discogs.com/FMFGb89JjrXGI2d1UcysWzMUx3WyVNcj1zsSdln2be8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Njkz/NTgtMTMzMzE4MDE0/MC5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Outside the Dream Syndicate",
    "year": 1972,
    "country": "us",
-   "blurb": "Violino ipnotico e ritmo krautrock: il drone incontra il rock minimale.",
+   "blurb": "Hypnotic violin and krautrock rhythm: drone meets minimal rock",
    "startHere": true,
    "id": "tony-conrad-with-faust-outside-the-dream-syndicate",
    "artworkUrl": "https://i.discogs.com/e_FBtw650xBfqIredZdb1Ltn8pV98Gnkr8D5Wzw8oaE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyODAz/MDAtMTQ1ODUzOTI2/Ny0xNTkwLmpwZWc.jpeg"
@@ -33,7 +34,7 @@
    "title": "Earth 2: Special Low Frequency Version",
    "year": 1993,
    "country": "us",
-   "blurb": "Il disco fondativo del drone metal: chitarra rallentata fino al magma.",
+   "blurb": "The founding record of drone metal: guitar slowed down to magma",
    "id": "earth-earth-2-special-low-frequency-version",
    "artworkUrl": "https://i.discogs.com/zlcRxwtlxXu-xLmhgf2-wgiDDWjRsK_M21DirLEAgq8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDM3/OS0xMzM0MjkxNTIw/LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Black One",
    "year": 2005,
    "country": "us",
-   "blurb": "Drone metal più nero e claustrofobico, con la voce sepolta di Malefic.",
+   "blurb": "Their darkest, most claustrophobic drone metal, with Malefic's buried voice",
    "startHere": false,
    "id": "sunn-o-black-one",
    "artworkUrl": "https://i.discogs.com/07V1bmhsOVNOV7EZfsQ93xL4S0WmkqL34OiZyXp3iOU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NTk2/NDItMTI5NTM4MTMx/Ny5qcGVn.jpeg"
@@ -52,7 +53,7 @@
    "title": "Four Full Flutes",
    "year": 1990,
    "country": "us",
-   "blurb": "Flauti sovrapposti in microtoni che generano battimenti pulsanti.",
+   "blurb": "Layered microtonal flutes generating pulsing beat frequencies",
    "startHere": false,
    "id": "phill-niblock-four-full-flutes",
    "artworkUrl": "https://i.discogs.com/HZz_UmKvJUq9BxH39G0-zK3qU_0ekp8aPCUDmA9X3uU/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTY3/MC0xNTk4NjU4MTA5/LTIxOTcuanBlZw.jpeg"
@@ -62,7 +63,7 @@
    "title": "Ravedeath, 1972",
    "year": 2011,
    "country": "ca",
-   "blurb": "Organo da chiesa registrato a Reykjavík e poi corroso in digitale.",
+   "blurb": "A church organ recorded in Reykjavík, then corroded digitally",
    "startHere": false,
    "id": "tim-hecker-ravedeath-1972",
    "artworkUrl": "https://i.discogs.com/u_sMg6x0q_rAeeRobsHsWL-U3iB7xu9Sn3cV1ddPORU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDQ3/NzctMTMwNDE5OTUz/NC5qcGVn.jpeg"
@@ -72,7 +73,7 @@
    "title": "Flood",
    "year": 2000,
    "country": "jp",
-   "blurb": "Un'unica marea sonora in quattro parti, dal silenzio al muro di chitarre.",
+   "blurb": "A single sonic tide in four parts, from silence to a wall of guitars",
    "startHere": false,
    "id": "boris-flood",
    "artworkUrl": "https://i.discogs.com/6Tk8UAUiTlcUiMCTHA1sipgrSGhOTG1wFvn_xN6pPlI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTYx/MTE5LTE2Mjk5Mzcy/NTYtNzIxMS5qcGVn.jpeg"
@@ -82,7 +83,7 @@
    "title": "Time Machines",
    "year": 1998,
    "country": "xx",
-   "blurb": "Quattro toni prolungati pensati come strumenti per il viaggio nel tempo.",
+   "blurb": "Four extended tones conceived as instruments for time travel",
    "startHere": false,
    "id": "coil-time-machines"
   },
@@ -91,7 +92,7 @@
    "title": "Adnos I-III",
    "year": 2002,
    "country": "fr",
-   "blurb": "Cicli sintetici lentissimi che chiedono all'ascoltatore un'attenzione contemplativa.",
+   "blurb": "Extremely slow synthetic cycles that demand contemplative attention",
    "startHere": false,
    "id": "eliane-radigue-adnos-i-iii",
    "artworkUrl": "https://i.discogs.com/evhurOZlGZr2-HzjYbJ0_Yl2tdU0hlS4rktRdIYpp_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTUz/MC0xMjM0MzU4MDg1/LmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Deep Listening",
    "year": 1989,
    "country": "us",
-   "blurb": "Registrato in una cisterna con 45 secondi di riverbero naturale.",
+   "blurb": "Recorded in a cistern with 45 seconds of natural reverb",
    "startHere": false,
    "id": "pauline-oliveros-stuart-dempster-panaiotis-deep-listening",
    "artworkUrl": "https://i.discogs.com/Z2MqMNhU98HEK_9VdZEZg3vRDV01rEGVBAp4LkYNpls/rs:fit/g:sm/q:90/h:463/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDQ2/NjgwLTE2MDI0OTAy/NjktNTQ5OC5wbmc.jpeg"
@@ -111,7 +112,7 @@
    "title": "Touched",
    "year": 2003,
    "country": "ca",
-   "blurb": "Drone-doom oceanico e shoegaze schiacciato sotto tonnellate di distorsione.",
+   "blurb": "Oceanic drone-doom and shoegaze crushed under tons of distortion",
    "startHere": false,
    "id": "nadja-touched",
    "artworkUrl": "https://i.discogs.com/R-c_RuQ2aBVum6qxwS_dcmx2ju_XqspkCBqG68x2zKQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzOTMx/OC0xMjQ3ODI5MTkx/LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Wilderness of Mirrors",
    "year": 2014,
    "country": "au",
-   "blurb": "Drone monumentale e assordante ispirato alla disinformazione e alla guerra.",
+   "blurb": "Monumental, deafening drone inspired by disinformation and war",
    "startHere": false,
    "id": "lawrence-english-wilderness-of-mirrors",
    "artworkUrl": "https://i.discogs.com/1AYp1OAjWY-TQwcB1EWeVML_JzyZxqsG0G9XMI80IF4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDQ3/MzItMTQwNzg1ODQ5/MC0xMzc0LmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Sheer Hellish Miasma",
    "year": 2002,
    "country": "us",
-   "blurb": "Drone corrosivo al confine col noise, tra i più temuti del genere.",
+   "blurb": "Corrosive drone bordering on noise, among the most feared in the genre",
    "startHere": false,
    "id": "kevin-drumm-sheer-hellish-miasma",
    "artworkUrl": "https://i.discogs.com/99YwHQzkorFk1W2LkrfctB32EOu86SdPwB0vPJLeQ34/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDg3/MDYtMTY2NzAzMDYz/MS0xODM3LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "ØØ Void",
    "year": 2000,
    "country": "us",
-   "blurb": "Debutto in omaggio agli Earth: solo chitarre e amplificatori al massimo.",
+   "blurb": "A debut paying homage to Earth: just guitars and amps at full blast",
    "startHere": false,
    "id": "sunn-o-oo-void",
    "artworkUrl": "https://i.discogs.com/Nw2Iing1I4QOp7IJNKwCUel70DkVMeC5FS-1KRaGxz0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTQ4/ODAtMTQ5NTA0MDY2/MS0yODA0LmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Going Places",
    "year": 2010,
    "country": "us",
-   "blurb": "Drone noise emozionale registrato come addio del duo.",
+   "blurb": "Emotional drone noise recorded as the duo's farewell",
    "startHere": false,
    "id": "yellow-swans-going-places",
    "artworkUrl": "https://i.discogs.com/wPN5o8KU0u4gIs4q91FkOM2Z_12ZUK8cNiLLDJ3VRC0/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODMx/MjQ4LTE2MDI3OTM2/MzItNzkyNS5qcGVn.jpeg"
@@ -161,7 +162,7 @@
    "title": "The Sky's Run Into the Sea",
    "year": 2003,
    "country": "us",
-   "blurb": "Drone luminoso e ascensionale, versante 'positivo' del genere.",
+   "blurb": "Luminous, ascending drone, the genre's brighter side",
    "startHere": false,
    "id": "growing-the-sky-s-run-into-the-sea",
    "artworkUrl": "https://i.discogs.com/mwbXeXvoKVoOsljgKO32sjbyc30PHmA-8VXDfyS1v_I/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDk4/Ni0xMzExMTc3NzM1/LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Sen",
    "year": 2004,
    "country": "de",
-   "blurb": "Drone psichedelico e rituale dagli ex Maeror Tri.",
+   "blurb": "Psychedelic, ritual drone from the former Maeror Tri",
    "startHere": false,
    "id": "troum-sen",
    "artworkUrl": "https://i.discogs.com/f52E0AKbwv2CaQv4BmNlb8uvQEiKzSV7XPSeMTgUu-A/rs:fit/g:sm/q:90/h:389/w:411/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDk5/MjQtMTIwMDkzODMz/OS5qcGVn.jpeg"
@@ -181,7 +182,7 @@
    "title": "Discourses of the Withered",
    "year": 2009,
    "country": "us",
-   "blurb": "Loop d'archi eterei, memoriale intimo del duo di Los Angeles.",
+   "blurb": "Ethereal string loops, an intimate memorial from the Los Angeles duo",
    "startHere": false,
    "id": "celer-discourses-of-the-withered",
    "artworkUrl": "https://i.discogs.com/iCNe49FjXnKANBoPUsHht1Fp2y3KsXiOiEtgg-cly_s/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTIy/MDctMTI0Mjk3NzIw/Ny5qcGVn.jpeg"

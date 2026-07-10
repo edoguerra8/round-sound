@@ -7,14 +7,14 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Sudafrica: township & jazz: 22 album essenziali.",
+ "intro": "South African township jazz fused American swing and bebop with marabi, kwela, and Zulu and Xhosa vocal traditions in the segregated townships of the 1950s and 60s. Apartheid drove many of its greatest musicians into exile, where their sound carried the struggle to the world. It remains one of the richest, most politically charged jazz traditions on the continent.",
  "albums": [
   {
    "artist": "Abdullah Ibrahim",
    "title": "Mannenberg",
    "year": 1974,
    "country": "xx",
-   "blurb": "L'inno non ufficiale della lotta anti-apartheid: piano e sax del Cape jazz.",
+   "blurb": "The unofficial anthem of the anti-apartheid struggle: Cape jazz piano and sax",
    "id": "abdullah-ibrahim-mannenberg"
   },
   {
@@ -22,7 +22,7 @@
    "title": "Miriam Makeba",
    "year": 1960,
    "country": "xx",
-   "blurb": "Il debutto internazionale di 'Mama Africa': township jazz e canto xhosa.",
+   "blurb": "Mama Africa's international debut: township jazz and Xhosa song",
    "startHere": true,
    "id": "miriam-makeba-miriam-makeba",
    "artworkUrl": "https://i.discogs.com/hUwdVQxqwto3FTmmj1Gh1kf8Hy7zu841kvWO3xocxR4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzc2/NTAtMTM2NDE0MTMw/NS0xNzI3LmpwZWc.jpeg"
@@ -32,7 +32,7 @@
    "title": "Jazz Epistle: Verse 1",
    "year": 1960,
    "country": "xx",
-   "blurb": "Il primo LP jazz di neri sudafricani: Ibrahim, Masekela e Gwangwa insieme.",
+   "blurb": "The first jazz LP by Black South Africans: Ibrahim, Masekela, and Gwangwa together",
    "id": "the-jazz-epistles-jazz-epistle-verse-1",
    "artworkUrl": "https://i.discogs.com/EmgoKSLPTGpjn51s1KHGfBLzg1leXUkWu2M4g6DmJcs/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MjI2/MzItMTQ0NTczMTkw/Mi0xMTQyLmpwZWc.jpeg"
   },
@@ -41,7 +41,7 @@
    "title": "Yakhal' Inkomo",
    "year": 1968,
    "country": "xx",
-   "blurb": "'Il muggito del toro': il grido del sax più celebre del jazz sudafricano.",
+   "blurb": "The bellow of the bull: South African jazz's most celebrated sax cry",
    "id": "winston-mankunku-ngozi-yakhal-inkomo",
    "artworkUrl": "https://i.discogs.com/IO-TbN-Er7ViMfPUsBuTJ306AMMt4aMHTCDeflOiF_E/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzI4/OTAzLTE2NTAyNzEx/MjctNjkyNC5qcGVn.jpeg"
   },
@@ -50,7 +50,7 @@
    "title": "The Indestructible Beat of Soweto",
    "year": 1985,
    "country": "xx",
-   "blurb": "La compilation che rivelò il mbaqanga al mondo: township pop irresistibile.",
+   "blurb": "The compilation that revealed mbaqanga to the world: irresistible township pop",
    "id": "various-artists-the-indestructible-beat-of-soweto",
    "artworkUrl": "https://i.discogs.com/s0RgLrTvBGNX4WKJqHk26b8ZDDd1SOLe7hE1-C_XUgk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzMx/NjgtMTI5NjU2ODcz/NC5qcGVn.jpeg"
   },
@@ -59,7 +59,7 @@
    "title": "Pata Pata",
    "year": 1967,
    "country": "xx",
-   "blurb": "La title track conquistò le classifiche USA: il township jazz diventa hit.",
+   "blurb": "The title track topped US charts: township jazz turned hit",
    "id": "miriam-makeba-pata-pata",
    "artworkUrl": "https://i.discogs.com/Fh8x_RiH8XNJENMCUgoE_IGyUgsZH6cF8VYxeVaVAdI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTcw/MDMtMTMzMDEwODg3/MS5qcGVn.jpeg"
   },
@@ -68,7 +68,7 @@
    "title": "Hugh Masekela's Latest",
    "year": 1967,
    "country": "xx",
-   "blurb": "La tromba dell'esilio: township jazz che flirta con il pop americano.",
+   "blurb": "The trumpet of exile: township jazz flirting with American pop",
    "startHere": false,
    "id": "hugh-masekela-hugh-masekela-s-latest",
    "artworkUrl": "https://i.discogs.com/AyRdwH1f2HE5mQaZhtnUOhOarAL_C8SLjwtGL9qBQbA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzQy/ODEtMTI1ODQ1OTk5/Ni5qcGVn.jpeg"
@@ -78,7 +78,7 @@
    "title": "African Piano",
    "year": 1969,
    "country": "xx",
-   "blurb": "Solo piano dal vivo a Copenaghen: gospel, marabi e spirituale sudafricano.",
+   "blurb": "Solo piano live in Copenhagen: gospel, marabi, and South African spirit",
    "startHere": false,
    "id": "dollar-brand-abdullah-ibrahim-african-piano",
    "artworkUrl": "https://i.discogs.com/sd1HqFglnC2GxcqtAn8eidM0gf-g1ngk80VLFh9lPTA/rs:fit/g:sm/q:90/h:530/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTE0/NzgtMTM5MzcwMjAy/Mi0zODY1LmpwZWc.jpeg"
@@ -88,7 +88,7 @@
    "title": "In the Townships",
    "year": 1973,
    "country": "xx",
-   "blurb": "Il sassofonista dei Blue Notes: kwela e free jazz vibrante dell'esilio.",
+   "blurb": "The Blue Notes' saxophonist: vibrant kwela and free jazz from exile",
    "startHere": false,
    "id": "dudu-pukwana-in-the-townships",
    "artworkUrl": "https://i.discogs.com/qUdMKKBFGek_rQFuKs3ql3AIb7mRQ7eAWRu0PTOAryA/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzQ3/MjQtMTUwNzcxNzky/NC0yMjgxLmpwZWc.jpeg"
@@ -98,7 +98,7 @@
    "title": "Blue Notes for Mongezi",
    "year": 1976,
    "country": "xx",
-   "blurb": "Elegia free per il trombettista Mongezi Feza: dolore e libertà in esilio.",
+   "blurb": "A free elegy for trumpeter Mongezi Feza: grief and freedom in exile",
    "startHere": false,
    "id": "the-blue-notes-blue-notes-for-mongezi",
    "artworkUrl": "https://i.discogs.com/OGmmTEkQX4x1n9ni7M0l3CdekL014MiZwWTG_r6ufIM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzM3/ODUtMTQ1MDQ4MTQ5/Ny0zODg0LmpwZWc.jpeg"
@@ -108,7 +108,7 @@
    "title": "Brotherhood of Breath",
    "year": 1971,
    "country": "xx",
-   "blurb": "La big band anglo-sudafricana: township jazz che incendia il free europeo.",
+   "blurb": "The Anglo-South African big band: township jazz igniting European free jazz",
    "startHere": false,
    "id": "chris-mcgregor-s-brotherhood-of-breath-brotherhood-of-breath",
    "artworkUrl": "https://i.discogs.com/Z0VenldM9XfgAnz-goMJ9AArhltJinhNHIRpXore9Ek/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Nzg2/My0xNTI4NTM1NDk5/LTgzNDUubXBv.jpeg"
@@ -118,7 +118,7 @@
    "title": "Home Is Where the Music Is",
    "year": 1972,
    "country": "xx",
-   "blurb": "Con Dudu Pukwana: il capolavoro jazz-africano di Masekela in esilio.",
+   "blurb": "With Dudu Pukwana: Masekela's African-jazz masterpiece in exile",
    "startHere": false,
    "id": "hugh-masekela-home-is-where-the-music-is",
    "artworkUrl": "https://i.discogs.com/W9fg0uZQz5KUvext-NChIFz4Z2IGJ1ZV2UzzV5DGOR0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzIz/OTQtMTU3OTgxMTUx/MC00MzY0LmpwZWc.jpeg"
@@ -128,7 +128,7 @@
    "title": "Water from an Ancient Well",
    "year": 1986,
    "country": "xx",
-   "blurb": "Ekaya al gran completo: la sintesi più elegante del Cape jazz.",
+   "blurb": "Ekaya at full strength: Cape jazz's most elegant synthesis",
    "startHere": false,
    "id": "abdullah-ibrahim-water-from-an-ancient-well",
    "artworkUrl": "https://i.discogs.com/95w60jtdMOd5lQfotnmNGKplP-Hst3xD0XtLT13rka0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMjk0/MjMtMTQ5Mjk0NjMx/NC0yNzAxLmpwZWc.jpeg"
@@ -138,7 +138,7 @@
    "title": "Shaka Zulu",
    "year": 1987,
    "country": "xx",
-   "blurb": "Prodotto da Paul Simon dopo Graceland: isicathamiya zulu a cappella, Grammy.",
+   "blurb": "Produced by Paul Simon after Graceland: Zulu a cappella isicathamiya, Grammy-winning",
    "startHere": false,
    "id": "ladysmith-black-mambazo-shaka-zulu",
    "artworkUrl": "https://i.discogs.com/-u9ZhCsyyqz7kUjyHqkVY9_6Cn9aK3fvzLDMxGfYQDw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzU4/NTktMTMzNjQwNjIy/Mi5qcGVn.jpeg"
@@ -148,7 +148,7 @@
    "title": "Izibani Zomgqashiyo",
    "year": 1985,
    "country": "xx",
-   "blurb": "Le regine del mbaqanga: armonie vocali e groove township elettrico.",
+   "blurb": "The queens of mbaqanga: vocal harmonies and electric township groove",
    "startHere": false,
    "id": "the-mahotella-queens-izibani-zomgqashiyo",
    "artworkUrl": "https://i.discogs.com/XmMbXTjujMVQ_wRFHAUb87xUyJa1IIg4jv582S4guBQ/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzMx/ODUtMTY0MDcwNjU5/NS0zMDEzLmpwZWc.jpeg"
@@ -158,7 +158,7 @@
    "title": "Paris-Soweto",
    "year": 1988,
    "country": "xx",
-   "blurb": "La 'Lion Voice' di Mahlathini e le regine: mbaqanga da groove profondo.",
+   "blurb": "Mahlathini's Lion Voice and the queens: mbaqanga with deep groove",
    "startHere": false,
    "id": "mahlathini-the-mahotella-queens-paris-soweto",
    "artworkUrl": "https://i.discogs.com/ZAzZ4PQEnsmoUeCtC0ZPcKag1oHW_xcMPaWywT52VDI/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxODMz/OTktMTQzNTU5Nzc0/NS01MDkxLmpwZWc.jpeg"
@@ -168,7 +168,7 @@
    "title": "Celebration",
    "year": 1992,
    "country": "xx",
-   "blurb": "Pianista-sassofonista dall'esilio londinese: jazz spirituale sudafricano.",
+   "blurb": "Pianist-saxophonist from London exile: South African spiritual jazz",
    "startHere": false,
    "id": "bheki-mseleku-celebration",
    "artworkUrl": "https://i.discogs.com/pA-qb3dLc1Qb8nbO-yyl1EAJGyY8FDWl1XJoIpHosdE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTEw/NjcyLTE1MzY2OTgw/NDAtOTUzMC5qcGVn.jpeg"
@@ -178,7 +178,7 @@
    "title": "Malombo",
    "year": 1976,
    "country": "xx",
-   "blurb": "Chitarra e percussioni venda: jazz mistico ancestrale, unico e ipnotico.",
+   "blurb": "Guitar and Venda percussion: ancestral mystic jazz, unique and hypnotic",
    "startHere": false,
    "id": "philip-tabane-malombo-malombo",
    "artworkUrl": "https://i.discogs.com/VVU9umR7APPhU7BkudIfnk7ztBp4SSsTWXV8nC9TmIk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTM4/MjYtMTU0OTE5NjUy/Mi0xOTEzLmpwZWc.jpeg"
@@ -188,7 +188,7 @@
    "title": "Batsumi",
    "year": 1974,
    "country": "xx",
-   "blurb": "Jazz spirituale di Soweto: modale, percussivo e profondamente africano.",
+   "blurb": "Soweto's spiritual jazz: modal, percussive, and deeply African",
    "startHere": false,
    "id": "batsumi-batsumi",
    "artworkUrl": "https://i.discogs.com/H_vY8P2bo3SRklQ_ossn9IEtZD82eV2EqNtJnjEgPK4/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjg5/NDAtMTU1ODA0MTQx/NS0yNDgzLmpwZWc.jpeg"
@@ -198,7 +198,7 @@
    "title": "Modes of Communication",
    "year": 2020,
    "country": "xx",
-   "blurb": "L'erede contemporaneo del jazz spirituale zulu, primo sudafricano su Blue Note.",
+   "blurb": "The contemporary heir to Zulu spiritual jazz, first South African on Blue Note",
    "startHere": false,
    "id": "nduduzo-makhathini-modes-of-communication",
    "artworkUrl": "https://i.discogs.com/JffVhHW52ZLoJGgre9HYzUvbZKEO4JXXUJveGlel-gU/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDgz/MTM2LTE1OTEwNzI0/NTgtMTY0Mi5qcGVn.jpeg"
@@ -208,7 +208,7 @@
    "title": "Naturally",
    "year": 1968,
    "country": "xx",
-   "blurb": "La voce soul dell'esilio: township jazz che abbraccia il R&B americano.",
+   "blurb": "The soul voice of exile: township jazz embracing American R&B",
    "startHere": false,
    "id": "letta-mbulu-naturally",
    "artworkUrl": "https://i.discogs.com/Qffe7nCHY8OY9Dgu-VN8GOzdSS-CtPwkrtpxhVV_uVQ/rs:fit/g:sm/q:90/h:296/w:296/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU1/ODgtMTIzMTAzMjI2/Ni5qcGVn.jpeg"
@@ -218,10 +218,11 @@
    "title": "African Spaces",
    "year": 1977,
    "country": "xx",
-   "blurb": "Fusion sudafricana degli anni '70: groove elettrico e ottimismo jazz.",
+   "blurb": "South African fusion of the 1970s: electric groove and jazz optimism",
    "startHere": false,
    "id": "spirits-rejoice-african-spaces",
    "artworkUrl": "https://i.discogs.com/GpAaz6rips9pClqXNu08bWNCzCXQiIacbKKLdq75kQI/rs:fit/g:sm/q:90/h:300/w:309/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MjAx/MTItMTM2NzIwMDIz/MC0xMzMxLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Township jazz emerged in Sophiatown, Soweto, and District Six during the 1950s, as Black South African musicians blended American big-band swing and bebop with marabi, the piano-and-vocal style of the townships, and traditional Xhosa and Zulu music. The Jazz Epistles, featuring Abdullah Ibrahim (then Dollar Brand) and Hugh Masekela, cut the first jazz LP by Black South Africans in 1960, just before the Sharpeville massacre and the apartheid government's escalating crackdown forced many musicians into exile. Ibrahim, Masekela, Miriam Makeba, and members of the Blue Notes, including Dudu Pukwana and Chris McGregor, scattered across Europe and the United States, carrying township sounds into free jazz, pop, and protest music.\n\nIn exile, the music evolved along parallel paths: Makeba and Masekela achieved international pop crossover while never abandoning their political message, and the Blue Notes fed London's free jazz scene through ensembles like Brotherhood of Breath. At home, mbaqanga groups like the Mahotella Queens and Mahlathini kept township pop thriving under apartheid, later reaching global audiences through compilations like The Indestructible Beat of Soweto and Paul Simon's Graceland collaborations. Today, artists like Nduduzo Makhathini continue the tradition of spiritually charged South African jazz on the world stage."
 }

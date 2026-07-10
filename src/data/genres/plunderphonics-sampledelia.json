@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Plunderphonics & Sampledelia: 17 album essenziali.",
+ "intro": "Plunderphonics and sampledelia treat existing recordings as raw material to be cut, looped and recombined into new works, a practice named by composer John Oswald in 1985 and pursued from hip-hop's earliest breakbeats to turntablist art and mashup culture. It raises the same questions each time: where does composition end and theft begin, and can a collage of other people's music become something entirely new.",
+ "history": "The term plunderphonics comes from John Oswald's 1985 essay and his 1989 EP of the same name, which recombined recognizable recordings, including a pitch-shifted Michael Jackson track, into unauthorized new compositions; Jackson's label forced its withdrawal, cementing the genre's legal notoriety. Hip-hop had already been building its own sample-based language since the late 1970s, with The Bomb Squad's dense, noise-laced productions for Public Enemy pushing collage into maximalist extremes, while British acts like Coldcut and Negativland used cut-and-paste for satire and culture jamming.\n\nBy the 1990s and 2000s, sampledelia diversified: Christian Marclay treated vinyl itself as a sculptural instrument, DJ Food and Prefuse 73 refined instrumental collage for Ninja Tune's beat scene, and The Avalanches spent years assembling thousands of samples into Since I Left You and later Wildflower. Girl Talk's Night Ripper pushed mashup culture into a legal gray zone at internet scale, while The Caretaker used degraded 1930s ballroom recordings to explore memory and dementia. Across all these approaches, plunderphonics remains a genre defined less by sound than by a shared method: composing entirely from what already exists.",
  "albums": [
   {
    "artist": "John Oswald",
    "title": "Plunderphonic",
    "year": 1989,
    "country": "ca",
-   "blurb": "L'EP che diede nome al genere: fu ritirato dopo la denuncia di Michael Jackson.",
+   "blurb": "The EP that named the genre: withdrawn after Michael Jackson's complaint",
    "id": "john-oswald-plunderphonic",
    "artworkUrl": "https://i.discogs.com/v5EbzpNm9uCN2HRZBFru1nnaf0ORUct0RAHUrV8-Teg/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTg3/MzEyLTE2NTg2OTAx/NTUtNDM4MC5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "It Takes a Nation of Millions to Hold Us Back",
    "year": 1988,
    "country": "us",
-   "blurb": "Densità di campioni senza pari: il muro sonoro che ridefinì l'hip-hop.",
+   "blurb": "Unmatched sample density: the wall of sound that redefined hip-hop",
    "startHere": true,
    "id": "the-bomb-squad-public-enemy-it-takes-a-nation-of-millions-to-hold-us-back"
   },
@@ -32,7 +33,7 @@
    "title": "The Lemon of Pink",
    "year": 2003,
    "country": "us",
-   "blurb": "Frammenti vocali trovati e folktronica intrecciati con precisione miniaturista.",
+   "blurb": "Found vocal fragments and folktronica woven with miniaturist precision",
    "startHere": false,
    "id": "the-books-the-lemon-of-pink",
    "artworkUrl": "https://i.discogs.com/ojOk917SDx_Ms8J9WfT8C3xZCMLK2n_d9sn1HvH8Te0/rs:fit/g:sm/q:90/h:552/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzI1/MjYtMTQ3OTMwNzc5/NC05ODU2LmpwZWc.jpeg"
@@ -42,7 +43,7 @@
    "title": "Escape from Noise",
    "year": 1987,
    "country": "us",
-   "blurb": "Culture jamming e collage radiofonico, campioni come satira dei media.",
+   "blurb": "Culture jamming and radio collage, samples as media satire",
    "startHere": false,
    "id": "negativland-escape-from-noise",
    "artworkUrl": "https://i.discogs.com/QvWUT0pDJ3hYmouhLutaIjV-pWJdCkv3meHQkNwnYn8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTcz/LTEzMzM4NjE4Mzgu/anBlZw.jpeg"
@@ -52,7 +53,7 @@
    "title": "An Empty Bliss Beyond This World",
    "year": 2011,
    "country": "xx",
-   "blurb": "Dischi a 78 giri anni '30 come metafora sonora della memoria che sfuma.",
+   "blurb": "1930s 78rpm records as a sonic metaphor for fading memory",
    "startHere": false,
    "id": "the-caretaker-an-empty-bliss-beyond-this-world",
    "artworkUrl": "https://i.discogs.com/T7tt5SRP3KiVdF5gykxd7W5zE4FBP8RZCgOTstePkxw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDI5/NjQtMTMwNjc1MzU1/NS5qcGVn.jpeg"
@@ -62,7 +63,7 @@
    "title": "Jazz Brakes Vol. 1",
    "year": 1990,
    "country": "xx",
-   "blurb": "Break e collage strumentali della scuderia Ninja Tune agli esordi.",
+   "blurb": "Breaks and instrumental collage from the early Ninja Tune stable",
    "startHere": false,
    "id": "dj-food-jazz-brakes-vol-1",
    "artworkUrl": "https://i.discogs.com/dohUYLSHZXWq6VmiDNcR4W2Ib_TwvN4C3O6B8k9HGN4/rs:fit/g:sm/q:90/h:318/w:317/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTU0/OC0xMzUxOTYyODE1/LTU1NDAuanBlZw.jpeg"
@@ -72,7 +73,7 @@
    "title": "What's That Noise?",
    "year": 1989,
    "country": "xx",
-   "blurb": "Pionieri britannici del cut-and-paste, tra house, hip-hop e trovate pop.",
+   "blurb": "British cut-and-paste pioneers, between house, hip-hop and pop tricks",
    "startHere": false,
    "id": "coldcut-what-s-that-noise",
    "artworkUrl": "https://i.discogs.com/mTQEIImMJXP-2U_Pvm-0uj-RoEOLgVBazewIN1lJs64/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjY4/My0xNDgwNTM0Nzc0/LTY3NTkuanBlZw.jpeg"
@@ -82,7 +83,7 @@
    "title": "Wildflower",
    "year": 2016,
    "country": "au",
-   "blurb": "Il ritorno dopo sedici anni: sampledelia soleggiata e psichedelica.",
+   "blurb": "The return after sixteen years: sunny, psychedelic sampledelia",
    "startHere": false,
    "id": "the-avalanches-wildflower",
    "artworkUrl": "https://i.discogs.com/9NADFEDgIU-v_5xq7rgEyY9bc3sHopz5AXNIZYEyxMs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NDgx/ODUtMTcyNzM4NDcw/MS02NjU5LmpwZWc.jpeg"
@@ -92,7 +93,7 @@
    "title": "Nothing to Fear: A Rough Mix",
    "year": 2002,
    "country": "us",
-   "blurb": "Il pioniere del cut-up hip-hop raccolto: 'The Lessons' che fecero scuola.",
+   "blurb": "The hip-hop cut-up pioneer collected: 'The Lessons' that taught a generation",
    "startHere": false,
    "id": "steinski-nothing-to-fear-a-rough-mix",
    "artworkUrl": "https://i.discogs.com/zLJX0W-wHe6kTn6Li9Kl-AfTGyxOgeW3jvcKfaqjHSg/rs:fit/g:sm/q:90/h:562/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NzE1/MC0xMTc4Nzk3Mjk3/LmpwZWc.jpeg"
@@ -102,7 +103,7 @@
    "title": "Vocal Studies + Uprock Narratives",
    "year": 2001,
    "country": "us",
-   "blurb": "Voci hip-hop tagliuzzate a microscopio: il glitch entra nel sampledelia.",
+   "blurb": "Hip-hop vocals sliced under a microscope: glitch enters sampledelia",
    "startHere": false,
    "id": "prefuse-73-vocal-studies-uprock-narratives",
    "artworkUrl": "https://i.discogs.com/x-iGdQVyi5NrDNmLlowmybK4NEwZFxIKnCjAfWIqRR0/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTU2/LTE0OTM1NjMxNzIt/ODQ0Ni5qcGVn.jpeg"
@@ -112,7 +113,7 @@
    "title": "Thunder, Lightning, Strike",
    "year": 2004,
    "country": "xx",
-   "blurb": "Cheerleader, break funk e colonne sonore anni '70 in collage euforico.",
+   "blurb": "Cheerleaders, funk breaks and 1970s soundtracks in euphoric collage",
    "startHere": false,
    "id": "the-go-team-thunder-lightning-strike",
    "artworkUrl": "https://i.discogs.com/aK05m2BsgOEf6xTbX5oySfW2rTE8BBJhNvi8gOTFA70/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzM4/Ny0xMjE1OTgxNzk2/LmpwZWc.jpeg"
@@ -122,7 +123,7 @@
    "title": "Night Ripper",
    "year": 2006,
    "country": "us",
-   "blurb": "Centinaia di hit pop mashate senza sosta: il sample come festa e provocazione legale.",
+   "blurb": "Hundreds of pop hits mashed nonstop: sampling as party and legal provocation",
    "startHere": false,
    "id": "girl-talk-night-ripper",
    "artworkUrl": "https://i.discogs.com/MHOz2A2oJKRZ-An_eedoCHyrxeP_yFPXNpXEavGcshM/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTQz/MjgtMTI4NDI2NDQw/NC5wbmc.jpeg"
@@ -132,7 +133,7 @@
    "title": "More Encores",
    "year": 1988,
    "country": "us",
-   "blurb": "Il turntablist d'avanguardia manipola i dischi altrui come materia plastica.",
+   "blurb": "The avant-garde turntablist manipulates other people's records as plastic material",
    "startHere": false,
    "id": "christian-marclay-more-encores",
    "artworkUrl": "https://i.discogs.com/DOPLEmmmm2KEFoYyy-YhfeY6q1Txktuu7UDJFzoazVw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzI0/MC0xNDY2Njg0ODIz/LTg2ODkuanBlZw.jpeg"
@@ -142,7 +143,7 @@
    "title": "Recyclopaedia Britannica",
    "year": 2003,
    "country": "xx",
-   "blurb": "Vicki Bennett collages archivi trovati in plunderphonics ironica e vintage.",
+   "blurb": "Vicki Bennett collages found archives into ironic, vintage plunderphonics",
    "startHere": false,
    "id": "people-like-us-recyclopaedia-britannica",
    "artworkUrl": "https://i.discogs.com/e0naaFGJzTEEPp05GYC4VGkM7R5lgwSWSgSCwqaXGiQ/rs:fit/g:sm/q:90/h:290/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NjM4/MjctMTQ1MjUzNDU0/Ni04OTk1LmpwZWc.jpeg"
@@ -152,7 +153,7 @@
    "title": "The Death of Rave",
    "year": 2006,
    "country": "xx",
-   "blurb": "Rave e pop degradati e distorti fino al grottesco: plunderphonics malato.",
+   "blurb": "Rave and pop degraded and distorted to the grotesque: sick plunderphonics",
    "startHere": false,
    "id": "v-vm-the-death-of-rave",
    "artworkUrl": "https://i.discogs.com/CNTopuDkvAo1-OJT9A_lT7jHca1AQoU76i3fTYsMFe8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NTUy/MS0xMTc3NTk1NTU0/LmpwZWc.jpeg"
@@ -162,7 +163,7 @@
    "title": "Intro-Inspection",
    "year": 2003,
    "country": "xx",
-   "blurb": "Celebre mashup che cuce insieme decine di intro pop riconoscibili.",
+   "blurb": "The famous mashup stitching together dozens of recognizable pop intros",
    "startHere": false,
    "id": "osymyso-intro-inspection",
    "artworkUrl": "https://i.discogs.com/JPF6rjHtyjcQBF_Ad46TUXUx3m5nOlceXmlCP2FimZo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjUx/LTEyNTAzNzA5NTQu/anBlZw.jpeg"
@@ -172,7 +173,7 @@
    "title": "The Parker Tapes",
    "year": 2002,
    "country": "xx",
-   "blurb": "Satira tagliente costruita interamente ricomponendo voci campionate.",
+   "blurb": "Sharp satire built entirely from recomposed sampled voices",
    "startHere": false,
    "id": "cassetteboy-the-parker-tapes",
    "artworkUrl": "https://i.discogs.com/eQ_N7Vy4Zy6Y5MFyU_UmjOH9mxYNpKFX2X5J-C-3aEI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNDEx/LTE0OTE0MjU4MTEt/OTcyNS5qcGVn.jpeg"

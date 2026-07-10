@@ -7,14 +7,14 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Klezmer: 21 album essenziali.",
+ "intro": "Klezmer is the instrumental celebration music of Ashkenazi Jewish communities in Eastern Europe, built around clarinet and violin lines that mimic the human voice's laughter and lament in equal measure. It traveled to America with waves of Jewish immigration starting in the late 19th century, thrived in early 20th-century recordings, then nearly vanished before a dedicated revival movement rescued it starting in the 1970s. The genre carries both a wedding-band exuberance and a deep undercurrent of historical loss.",
  "albums": [
   {
    "artist": "The Klezmatics",
    "title": "Rhythm + Jews",
    "year": 1992,
    "country": "xx",
-   "blurb": "Il revival klezmer newyorkese al culmine: tradizione e sperimentazione.",
+   "blurb": "The New York klezmer revival at its peak: tradition and experimentation",
    "id": "the-klezmatics-rhythm-jews",
    "artworkUrl": "https://i.discogs.com/tc7gLs_FPd1ccrACEqUbgrbvnjsawczoyr5z92ZIQEA/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzcx/NjEtMTI2MDA0MDQ4/My5qcGVn.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Trio",
    "year": 1996,
    "country": "pl",
-   "blurb": "Il trio di Cracovia: klezmer meditativo e cameristico dall'anima balcanica.",
+   "blurb": "The Kraków trio: meditative, chamber-music klezmer with a Balkan soul",
    "id": "kroke-trio",
    "artworkUrl": "https://i.discogs.com/REJfdPrC5PLuHou5_o11l9ZUby-MaAvij-ZoDf7C3LQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NTk2/MTAtMTUwMDQ4MDgy/Ni00MDc4LmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Jewish Klezmer Music",
    "year": 1979,
    "country": "xx",
-   "blurb": "Con Zev Feldman: il disco che riaccese la fiamma del klezmer strumentale.",
+   "blurb": "With Zev Feldman: the record that reignited instrumental klezmer",
    "startHere": true,
    "id": "andy-statman-jewish-klezmer-music",
    "artworkUrl": "https://i.discogs.com/gV7JIyJGuBrfGTFiQyOTC7AlK63kZQzyKxw-DNNrrio/rs:fit/g:sm/q:90/h:410/w:417/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjg4/NjMtMTM1NzUyMjk3/Mi0zNzE0LmpwZWc.jpeg"
@@ -42,7 +42,7 @@
    "title": "Yiddish-American Klezmer Music 1925-1956",
    "year": 1992,
    "country": "xx",
-   "blurb": "Il grande clarinettista ucraino-americano: la fonte del klezmer classico.",
+   "blurb": "The great Ukrainian-American clarinetist: the source of classic klezmer",
    "id": "dave-tarras-yiddish-american-klezmer-music-1925-1956",
    "artworkUrl": "https://i.discogs.com/2t7pZMNOXW0CRYEmGns063Fq8EuQipx2tqRTB7KZB-4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTIw/MjMtMTYxNTk4MDE5/MC05NTAwLmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Yiddishe Renaissance",
    "year": 1981,
    "country": "xx",
-   "blurb": "Uno degli album fondativi del revival klezmer americano di Hankus Netsky.",
+   "blurb": "One of the founding albums of the American klezmer revival by Hankus Netsky",
    "id": "the-klezmer-conservatory-band-yiddishe-renaissance",
    "artworkUrl": "https://i.discogs.com/5GjpSqMozwTqUiSKeWrQlD1-rtmyY9j5l19X4XUEpQI/rs:fit/g:sm/q:90/h:498/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjU4/OTMtMTM0OTQ2MDkz/OS03OTAwLmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Jews with Horns",
    "year": 1994,
    "country": "xx",
-   "blurb": "Klezmer urbano e ironico: la band che rese il genere cool di nuovo.",
+   "blurb": "Urban, ironic klezmer: the band that made the genre cool again",
    "startHere": false,
    "id": "the-klezmatics-jews-with-horns",
    "artworkUrl": "https://i.discogs.com/bFDu_iw8iem6brTCHwgo_4S345L6-qCn93aQuHcfLOQ/rs:fit/g:sm/q:90/h:623/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTE1/NjEtMTQxNDgwNDE4/Ny04MzgyLmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Eden",
    "year": 1997,
    "country": "pl",
-   "blurb": "Viola, contrabbasso e fisarmonica: profondità e ipnosi klezmer polacca.",
+   "blurb": "Viola, double bass and accordion: the depth and hypnosis of Polish klezmer",
    "startHere": false,
    "id": "kroke-eden",
    "artworkUrl": "https://i.discogs.com/hzF6xj89t-RAaW_pnp3Gzd74UVAaJpQSRePITI_JppY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTQ5/NjMtMTUwMDQ4MDkw/MS03MTYyLmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "Ten Pieces to Save the World",
    "year": 2003,
    "country": "pl",
-   "blurb": "La maturità del trio: klezmer che sconfina in world e classica contemporanea.",
+   "blurb": "The trio's maturity: klezmer that crosses into world and contemporary classical",
    "startHere": false,
    "id": "kroke-ten-pieces-to-save-the-world",
    "artworkUrl": "https://i.discogs.com/zidtntsIja2uzQ_bU2NlxUdgFWZTWFPXwl4tRpC8kvc/rs:fit/g:sm/q:90/h:242/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODA2/MzctMTMwMDcyNTY1/OC5qcGVn.jpeg"
@@ -90,7 +90,7 @@
    "title": "The Debt",
    "year": 2002,
    "country": "xx",
-   "blurb": "Il trombettista dei Klezmatics tra jazz, radical Jewish culture e klezmer.",
+   "blurb": "The Klezmatics' trumpeter between jazz, radical Jewish culture and klezmer",
    "startHere": false,
    "id": "frank-london-the-debt"
   },
@@ -99,7 +99,7 @@
    "title": "King of the Klezmer Clarinet",
    "year": 1997,
    "country": "xx",
-   "blurb": "Antologia del leggendario clarinettista galiziano degli anni '20.",
+   "blurb": "An anthology of the legendary Galician clarinetist from the 1920s",
    "startHere": false,
    "id": "naftule-brandwein-king-of-the-klezmer-clarinet",
    "artworkUrl": "https://i.discogs.com/pRnfCB2MTivX3IJqKAT1whn6ObdIQZc3eJq5Lkf1KXg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNjM2/OTUtMTU0NzcyNTQ4/NS05NjAyLmpwZWc.jpeg"
@@ -109,7 +109,7 @@
    "title": "Beyond the Pale",
    "year": 1994,
    "country": "xx",
-   "blurb": "Klezmer da camera colto e sofisticato: uno dei gruppi chiave del revival.",
+   "blurb": "Erudite, sophisticated chamber klezmer: one of the key revival groups",
    "startHere": false,
    "id": "brave-old-world-beyond-the-pale",
    "artworkUrl": "https://i.discogs.com/0po9kBpq8PtDjr24-13S0LhYR_0tnfO7FyUieoBWzaE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0ODk4/MjQtMTQ5NzI3NTgz/Mi03NDUyLmpwZWc.jpeg"
@@ -119,7 +119,7 @@
    "title": "The Magic of the Klezmer",
    "year": 1990,
    "country": "il",
-   "blurb": "Il clarinettista che portò il klezmer nelle sale da concerto del mondo.",
+   "blurb": "The clarinetist who brought klezmer to the world's concert halls",
    "startHere": false,
    "id": "giora-feidman-the-magic-of-the-klezmer",
    "artworkUrl": "https://i.discogs.com/au39lUmi5covUwYB0zLlD50csiV0MGMzXG83iN7CtZM/rs:fit/g:sm/q:90/h:535/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTk4/NTUtMTQwNzc4MzU3/Ny01NTQwLmpwZWc.jpeg"
@@ -129,7 +129,7 @@
    "title": "Klezmer Madness!",
    "year": 1995,
    "country": "xx",
-   "blurb": "Clarinetto klezmer che incontra il rock e l'avanguardia downtown di NY.",
+   "blurb": "Klezmer clarinet meets rock and NY downtown avant-garde",
    "startHere": false,
    "id": "david-krakauer-klezmer-madness",
    "artworkUrl": "https://i.discogs.com/M15dv02NTdkSb8SYk7dAERtYa-QvG89oQM6qzJCyTno/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODEx/NTYtMTYwMzU1NjQ1/MC02MDY4LmpwZWc.jpeg"
@@ -139,7 +139,7 @@
    "title": "Metropolis",
    "year": 1981,
    "country": "xx",
-   "blurb": "La band californiana pioniera del revival: klezmer da cabaret e circo.",
+   "blurb": "The pioneering Californian revival band: cabaret and circus klezmer",
    "startHere": false,
    "id": "the-klezmorim-metropolis",
    "artworkUrl": "https://i.discogs.com/uR0XlLm3ktk0DyFIzDRVLLDV6RPCgiIcS-Ag2tKFUVc/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzIy/MTgtMTM2Mzc5NDAw/Ni03NTU3LmpwZWc.jpeg"
@@ -149,7 +149,7 @@
    "title": "Masada: Alef",
    "year": 1994,
    "country": "xx",
-   "blurb": "Il progetto radical Jewish culture: scale ebraiche e free jazz ornettiano.",
+   "blurb": "The radical Jewish culture project: Jewish scales and Ornette-style free jazz",
    "startHere": false,
    "id": "john-zorn-masada-alef",
    "artworkUrl": "https://i.discogs.com/G0ZmRLnZfO-rtYh4_RtdSVeUGDKdiKO0Hf10mZ0a4yU/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTI1/Mi0xNjM1MDYwNzUy/LTc0NjEuanBlZw.jpeg"
@@ -159,7 +159,7 @@
    "title": "Klezmer Pioneers 1905-1952",
    "year": 1993,
    "country": "xx",
-   "blurb": "Le registrazioni originali dei fondatori: la porta d'ingresso storica al genere.",
+   "blurb": "The founders' original recordings: the historical gateway to the genre",
    "startHere": false,
    "id": "various-artists-klezmer-pioneers-1905-1952"
   },
@@ -168,7 +168,7 @@
    "title": "Máramaros: The Lost Jewish Music of Transylvania",
    "year": 1993,
    "country": "hu",
-   "blurb": "La musica ebraica perduta della Transilvania ricostruita dai maestri ungheresi.",
+   "blurb": "The lost Jewish music of Transylvania, reconstructed by Hungarian masters",
    "startHere": false,
    "id": "muzsikas-maramaros-the-lost-jewish-music-of-transylvania",
    "artworkUrl": "https://i.discogs.com/UIRVIDAZvmnnduNdhgrdw2uz7ndKTH00Da-VvapotgY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjA1/MTktMTcyMjI5ODk5/Ni04MzcxLmpwZWc.jpeg"
@@ -178,7 +178,7 @@
    "title": "Mother Tongue",
    "year": 1997,
    "country": "xx",
-   "blurb": "Riscoperta filologica del klezmer ottocentesco con strumenti d'epoca.",
+   "blurb": "A philological rediscovery of 19th-century klezmer on period instruments",
    "startHere": false,
    "id": "budowitz-mother-tongue"
   },
@@ -187,7 +187,7 @@
    "title": "Wonder Wheel",
    "year": 2006,
    "country": "xx",
-   "blurb": "Testi inediti di Woody Guthrie in yiddish: Grammy per il miglior album world.",
+   "blurb": "Unpublished Woody Guthrie lyrics in Yiddish: a Grammy for best world album",
    "startHere": false,
    "id": "klezmatics-wonder-wheel",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ce/eb/ed/ceebed24-0f31-aed9-cd97-3e45268d302a/888002667939.jpg/600x600bb.jpg",
@@ -198,7 +198,7 @@
    "title": "Di Naye Kapelye",
    "year": 1998,
    "country": "hu",
-   "blurb": "Klezmer dell'Europa orientale ricostruito sul campo dai villaggi carpatici.",
+   "blurb": "Eastern European klezmer field-reconstructed from Carpathian villages",
    "startHere": false,
    "id": "di-naye-kapelye-di-naye-kapelye",
    "artworkUrl": "https://i.discogs.com/t_N3G99PG02Ly5h36a11U86athnyvOEDTTOoirFP5cQ/rs:fit/g:sm/q:90/h:295/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNjUw/NjgtMTUwODc4NDE2/MS01MDMzLmpwZWc.jpeg"
@@ -208,10 +208,11 @@
    "title": "Fidl",
    "year": 1997,
    "country": "xx",
-   "blurb": "La violinista dei Klezmatics riscopre il fiddle come re dello strumentale klezmer.",
+   "blurb": "The Klezmatics' violinist rediscovers the fiddle as king of klezmer instrumentals",
    "startHere": false,
    "id": "alicia-svigals-fidl",
    "artworkUrl": "https://i.discogs.com/7Kil3QGe6tMLQ-2L2dNcC_JJL6TDJJ9JaoMTWEzmItM/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODc2/NjEtMTU5NTY5NDg2/NS0xODI0LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Klezmer developed over centuries in the shtetls of Eastern Europe as functional wedding and celebration music, played by itinerant Jewish musicians whose clarinet and violin styles absorbed Ottoman, Romanian and Slavic influences. Waves of immigration brought the tradition to New York in the early 20th century, where clarinetists Naftule Brandwein and Dave Tarras became its defining recorded voices before the Holocaust and postwar assimilation pushed the music toward near-extinction by mid-century.\n\nA scholarly and musical revival beginning in the 1970s, driven by figures like Andy Statman, Zev Feldman and Hankus Netsky's Klezmer Conservatory Band, rescued the repertoire from old 78s and surviving elder musicians, restoring it to concert stages and folk festivals. The 1980s and 1990s saw the sound diversify dramatically: the Klezmatics fused it with punk energy and social politics, John Zorn's Masada project merged Jewish scales with free jazz, and Polish and Hungarian ensembles like Kroke and Muzsikás reconstructed the music's Eastern European roots, ensuring klezmer's survival as both scholarly reconstruction and living, evolving tradition."
 }

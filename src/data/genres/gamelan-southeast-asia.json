@@ -7,14 +7,14 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Gamelan & Sud-est asiatico: 22 album essenziali.",
+ "intro": "Gamelan, the interlocking bronze percussion orchestras of Java and Bali, form the ceremonial and artistic backbone of Indonesian music, alongside a wider Southeast Asian soundscape of Thai molam, Cambodian psych-pop, and Vietnamese and Lao village music. Western ethnomusicologists and labels like Nonesuch Explorer introduced gamelan's hypnotic, non-Western tuning systems to global listeners in the 1960s and 70s. Decades later, reissue labels rediscovered a parallel story: the psychedelic pop and electrified folk music that flourished across the region before war and genocide silenced entire scenes.",
  "albums": [
   {
    "artist": "AA.VV.",
    "title": "Music of Indonesia (Nonesuch Explorer)",
    "year": 1971,
    "country": "id",
-   "blurb": "L'incisione Nonesuch Explorer che rivelò il gamelan giavanese e balinese all'Occidente.",
+   "blurb": "The Nonesuch Explorer recording that revealed Javanese and Balinese gamelan to the West",
    "id": "aa-vv-music-of-indonesia-nonesuch-explorer"
   },
   {
@@ -22,7 +22,7 @@
    "title": "Golden Rain: Balinese Gamelan Music",
    "year": 1969,
    "country": "id",
-   "blurb": "Nonesuch Explorer: il kebyar balinese scintillante e il celebre monkey chant 'Ketjak'.",
+   "blurb": "Nonesuch Explorer: shimmering Balinese kebyar and the famed 'Ketjak' monkey chant",
    "id": "aa-vv-golden-rain-balinese-gamelan-music"
   },
   {
@@ -30,7 +30,7 @@
    "title": "Music from the Morning of the World",
    "year": 1966,
    "country": "id",
-   "blurb": "Il primo grande disco di David Lewiston: Bali con gamelan e Kecak, pietra miliare della world music.",
+   "blurb": "David Lewiston's first great record: Bali's gamelan and Kecak, a world music milestone",
    "startHere": true,
    "id": "aa-vv-music-from-the-morning-of-the-world"
   },
@@ -39,7 +39,7 @@
    "title": "Cambodia Rocks",
    "year": 1996,
    "country": "xx",
-   "blurb": "Il psych-pop khmer degli anni '60-'70 prima del genocidio: garage e surf di Phnom Penh, cult assoluto.",
+   "blurb": "1960s-70s Khmer psych-pop before the genocide: garage and surf from Phnom Penh, an absolute cult record",
    "id": "aa-vv-cambodia-rocks"
   },
   {
@@ -47,7 +47,7 @@
    "title": "Java: Court Gamelan",
    "year": 1971,
    "country": "id",
-   "blurb": "Il gamelan di corte di Yogyakarta inciso per Nonesuch: metallofoni ipnotici e maestosa lentezza giavanese.",
+   "blurb": "Yogyakarta's court gamelan recorded for Nonesuch: hypnotic metallophones, majestic Javanese slowness",
    "startHere": false,
    "id": "aa-vv-java-court-gamelan"
   },
@@ -56,7 +56,7 @@
    "title": "Music for the Gods (David Lewiston)",
    "year": 1994,
    "country": "id",
-   "blurb": "Le storiche registrazioni Fahnestock del 1941 in Bali e Giava: gamelan d'anteguerra riscoperto.",
+   "blurb": "The historic 1941 Fahnestock recordings from Bali and Java: prewar gamelan rediscovered",
    "startHere": false,
    "id": "aa-vv-music-for-the-gods-david-lewiston"
   },
@@ -65,7 +65,7 @@
    "title": "The Jasmine Isle: Javanese Gamelan Music",
    "year": 1969,
    "country": "id",
-   "blurb": "Nonesuch Explorer: il gamelan giavanese più raffinato e sereno, con la voce delle pesindhen.",
+   "blurb": "Nonesuch Explorer: Javanese gamelan at its most refined and serene, with pesindhen vocals",
    "startHere": false,
    "id": "aa-vv-the-jasmine-isle-javanese-gamelan-music"
   },
@@ -74,7 +74,7 @@
    "title": "The Sound of Sunshine: Molam & Luk Thung",
    "year": 2010,
    "country": "xx",
-   "blurb": "Antologia del molam e luk thung: il khaen dell'Isan e il country thai psichedelico degli anni '70.",
+   "blurb": "An anthology of molam and luk thung: Isan's khaen and 1970s psychedelic Thai country",
    "startHere": false,
    "id": "aa-vv-the-sound-of-sunshine-molam-luk-thung"
   },
@@ -83,7 +83,7 @@
    "title": "Isan Lam Plearn",
    "year": 2015,
    "country": "xx",
-   "blurb": "La regina del molam funk anni '70 ristampata da Zudrangma: canto dell'Isan su groove elettrici.",
+   "blurb": "The queen of 1970s molam funk, reissued by Zudrangma: Isan singing over electric grooves",
    "startHere": false,
    "id": "angkanang-kunchai-isan-lam-plearn",
    "artworkUrl": "https://i.discogs.com/zm0PKTEdmQ6V0OYEyiOA2MZ5JcjtvGmMWvDQAB1KIo0/rs:fit/g:sm/q:90/h:501/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDc5/NDgtMTQ0NzE0NTIz/My04ODQzLmpwZWc.jpeg"
@@ -93,7 +93,7 @@
    "title": "Best of Ros Serey Sothea",
    "year": 2005,
    "country": "xx",
-   "blurb": "La 'voce d'oro' del pop khmer, uccisa dai Khmer Rossi: fragilità e psichedelia della Phnom Penh perduta.",
+   "blurb": "The 'golden voice' of Khmer pop, killed by the Khmer Rouge: fragility and psychedelia of a lost Phnom Penh",
    "startHere": false,
    "id": "ros-serey-sothea-best-of-ros-serey-sothea",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/2c/bf/d32cbfb9-1a98-2e8b-30d4-8879739eb76b/5059950474282.jpg/600x600bb.jpg",
@@ -104,7 +104,7 @@
    "title": "The Best of Sinn Sisamouth",
    "year": 2005,
    "country": "xx",
-   "blurb": "Il re del pop cambogiano anni '60: crooning tra bolero, twist e melodie khmer, scomparso nel genocidio.",
+   "blurb": "The king of 1960s Cambodian pop: crooning between bolero, twist, and Khmer melody, lost in the genocide",
    "startHere": false,
    "id": "sinn-sisamouth-the-best-of-sinn-sisamouth",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/46/58/1d46584a-fc0c-aee5-daed-08548ced5e51/991043608820.png/600x600bb.jpg",
@@ -115,7 +115,7 @@
    "title": "The Sound of Siam: Leftfield Luk Thung, Jazz & Molam",
    "year": 2010,
    "country": "xx",
-   "blurb": "L'antologia Soundway che consacrò il molam e luk thung anni '60-'70 tra i crate diggers globali.",
+   "blurb": "The Soundway anthology that made 1960s-70s molam and luk thung a global crate-digger favorite",
    "startHere": false,
    "id": "aa-vv-the-sound-of-siam-leftfield-luk-thung-jazz-molam"
   },
@@ -124,7 +124,7 @@
    "title": "Escape from Dragon House",
    "year": 2005,
    "country": "xx",
-   "blurb": "Californiani che resuscitano il psych-pop khmer con voce cambogiana: il revival che riaprì il genere.",
+   "blurb": "Californians reviving Khmer psych-pop with a Cambodian vocalist: the revival that reopened the genre",
    "startHere": false,
    "id": "dengue-fever-escape-from-dragon-house",
    "artworkUrl": "https://i.discogs.com/mAnEKhb8W76Ea_r6BbeM0QOf-jrEjG3E5BuZmVuOk7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjk4/MTI0LTE2NTYyNDg4/NDMtNjk5My5qcGVn.jpeg"
@@ -134,7 +134,7 @@
    "title": "Thai Beat A Go-Go",
    "year": 2004,
    "country": "xx",
-   "blurb": "Garage, surf e twist thailandese degli anni '60: la Bangkok che ballava al ritmo dei Ventures.",
+   "blurb": "1960s Thai garage, surf, and twist: the Bangkok that danced to the Ventures' rhythm",
    "startHere": false,
    "id": "aa-vv-thai-beat-a-go-go"
   },
@@ -143,7 +143,7 @@
    "title": "Longing for the Past: The 78 rpm Era in Southeast Asia",
    "year": 2013,
    "country": "id",
-   "blurb": "Cofanetto Dust-to-Digital: le prime incisioni a 78 giri di tutto il Sud-est asiatico, tesoro d'archivio.",
+   "blurb": "A Dust-to-Digital box set: Southeast Asia's earliest 78 rpm recordings, an archival treasure",
    "startHere": false,
    "id": "aa-vv-longing-for-the-past-the-78-rpm-era-in-southeast-asia"
   },
@@ -152,7 +152,7 @@
    "title": "Keroncong Asli",
    "year": 1995,
    "country": "id",
-   "blurb": "La regina del keroncong: la ballata portoghese-giavanese con ukulele, dolce ibrido coloniale.",
+   "blurb": "The queen of keroncong: the Portuguese-Javanese ukulele ballad, a sweet colonial hybrid",
    "startHere": false,
    "id": "waldjinah-keroncong-asli"
   },
@@ -161,7 +161,7 @@
    "title": "Bali: Gamelan & Kecak (Nonesuch)",
    "year": 1990,
    "country": "id",
-   "blurb": "Nonesuch Explorer: il gamelan gong kebyar e il coro trance del Kecak, la 'danza delle scimmie'.",
+   "blurb": "Nonesuch Explorer: gamelan gong kebyar and the trance chorus of Kecak, the 'monkey dance'",
    "startHere": false,
    "id": "aa-vv-bali-gamelan-kecak-nonesuch"
   },
@@ -170,7 +170,7 @@
    "title": "Molam: Thai Country Groove from Isan",
    "year": 2013,
    "country": "xx",
-   "blurb": "Antologia Soundway del molam elettrico dell'Isan: khaen, phin e groove ipnotico da villaggio.",
+   "blurb": "A Soundway anthology of electric Isan molam: khaen, phin, and hypnotic village groove",
    "startHere": false,
    "id": "molam-lao-molam-thai-country-groove-from-isan"
   },
@@ -179,7 +179,7 @@
    "title": "Best of Pen Ran",
    "year": 2011,
    "country": "xx",
-   "blurb": "La ribelle del pop khmer: voce sfrontata e ritmi a-go-go, controcanto grintoso a Ros Serey Sothea.",
+   "blurb": "Khmer pop's rebel: a brazen voice and a-go-go rhythms, a gritty counterpoint to Ros Serey Sothea",
    "startHere": false,
    "id": "pen-ran-best-of-pen-ran",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/38/c5/d238c588-6f6d-2aab-5c0c-ae3f7dca3c52/055855708618.png/600x600bb.jpg",
@@ -190,7 +190,7 @@
    "title": "Music of Indonesia, Vol. 20: Indonesian Guitars",
    "year": 1999,
    "country": "id",
-   "blurb": "La serie Smithsonian Folkways di Philip Yampolsky: la chitarra popolare nell'arcipelago.",
+   "blurb": "Philip Yampolsky's Smithsonian Folkways series: popular guitar across the archipelago",
    "startHere": false,
    "id": "aa-vv-music-of-indonesia-vol-20-indonesian-guitars"
   },
@@ -199,7 +199,7 @@
    "title": "Diauw",
    "year": 2016,
    "country": "xx",
-   "blurb": "Grande voce molam ristampata da Zudrangma: canto dell'Isan tra tradizione e funk anni '70.",
+   "blurb": "A great molam voice reissued by Zudrangma: Isan singing between tradition and 70s funk",
    "startHere": false,
    "id": "onuma-singsiri-diauw"
   },
@@ -208,9 +208,10 @@
    "title": "Java: Sundanese Folk Music",
    "year": 1994,
    "country": "id",
-   "blurb": "Il degung e il kacapi-suling della Giava occidentale: la delicatezza sundanese del flauto e della cetra.",
+   "blurb": "West Java's degung and kacapi-suling: the delicacy of Sundanese flute and zither",
    "startHere": false,
    "id": "aa-vv-java-sundanese-folk-music"
   }
- ]
+ ],
+ "history": "Gamelan orchestras, built from tuned bronze gongs, metallophones, and drums, developed over centuries within the royal courts of Java and the temple and village communities of Bali, encoding tuning systems (slendro and pelog) and rhythmic philosophies entirely distinct from Western music. American ethnomusicologists and recordists, including David Lewiston, documented these traditions extensively from the 1960s onward, and Nonesuch's Explorer Series brought Javanese court gamelan, Balinese kebyar, and the trance-inducing Kecak monkey chant to international listeners, influencing composers from Debussy's era onward through Steve Reich and Philip Glass.\n\nA parallel, more recently rediscovered story runs through Southeast Asia's 1960s-70s pop scenes: Cambodia's Sinn Sisamouth and Ros Serey Sothea fused garage rock, surf, and khmer melody into a psychedelic pop explosion in Phnom Penh, tragically cut short when the Khmer Rouge murdered much of the country's musical class in the mid-1970s. Thailand's molam and luk thung traditions, rural, khaen-driven music from the Isan region, similarly went electric and psychedelic before being excavated by reissue labels like Soundway and Zudrangma decades later. Together these strands, from ancient bronze orchestras to lost garage 45s, tell a story of the region's musical richness and resilience across colonialism, war, and rediscovery."
 }

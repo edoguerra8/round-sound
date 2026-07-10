@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Bedroom Pop & Lo-fi Pop: 19 album essenziali.",
+ "intro": "Bedroom pop and lo-fi pop treat home recording's limitations as an aesthetic, favoring hiss, imperfect takes, and intimate scale over studio polish. Born with 1970s and 80s cassette-culture outsiders, it became a mainstream force once cheap software and Bandcamp let anyone release a bedroom recording straight to a global audience.",
+ "history": "The lineage starts with home-recording pioneers like R. Stevie Moore, who self-released hundreds of cassette albums from his New Jersey bedroom starting in the 1970s, and Daniel Johnston, whose fragile, tape-hiss confessionals became an outsider-art cult legend. K Records and the Pacific Northwest lo-fi scene of the 1990s, where Beck cut his rawest folk sides, kept the DIY, four-track aesthetic alive through indie rock's underground, while Ariel Pink's hauntology-tinged hypnagogic pop and John Maus's synth-and-reverb theory-pop pushed lo-fi recording into stranger, more collage-like territory in the 2000s.\n\nThe genre exploded in the 2010s as Bandcamp, YouTube, and cheap DAWs let teenagers release bedroom recordings without a label: Mac DeMarco's slacker pop, Alex G's Bandcamp-born songwriting, and Frankie Cosmos's diary-length miniatures all found audiences online first. Clairo and Billie Eilish then carried the aesthetic into the pop mainstream, the latter's Grammy-winning debut literally produced in her brother's bedroom, while Canadian acts like Homeshake and Men I Trust built a smoother, R&B-inflected strand. Bedroom pop's legacy is proof that low-fidelity intimacy can now compete directly with the studio system it once stood apart from.",
  "albums": [
   {
    "artist": "R. Stevie Moore",
    "title": "Phonography",
    "year": 1976,
    "country": "us",
-   "blurb": "Il padrino del lo-fi: pop deviato registrato in casa prima di tutti.",
+   "blurb": "The godfather of lo-fi: bent pop recorded at home before anyone else did it",
    "startHere": true,
    "id": "r-stevie-moore-phonography",
    "artworkUrl": "https://i.discogs.com/Rk8M5CWiV0wnuh54OfE66wkbdxPIe7fYpJHshh-WA48/rs:fit/g:sm/q:90/h:588/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2Mzg4/MC0xMjU3NDIyNjQ0/LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Hi, How Are You",
    "year": 1983,
    "country": "us",
-   "blurb": "Cassetta fragile e geniale: il songwriting nudo come mito fondativo.",
+   "blurb": "A fragile, brilliant cassette: bare songwriting as founding myth",
    "id": "daniel-johnston-hi-how-are-you",
    "artworkUrl": "https://i.discogs.com/yq-kuWQIX5WsG_Mc96C0qwn7mskwAajOa_-yYmRb4jI/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzQ4/MTktMTIwMTQxMTk2/NS5qcGVn.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Salad Days",
    "year": 2014,
    "country": "ca",
-   "blurb": "Slacker pop registrato in casa: il suono di un intero decennio indie.",
+   "blurb": "Slacker pop recorded at home: the sound of an entire indie decade",
    "id": "mac-demarco-salad-days",
    "artworkUrl": "https://i.discogs.com/EcAj2s7ZyIeRTfsVZRCkIAZhZKL_t45YOAsfWPEMIFE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTI5/OTAtMTM5NjQwNjY1/OC02OTA1LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "DSU",
    "year": 2014,
    "country": "us",
-   "blurb": "Bandcamp come culto: songwriting storto e commovente da cameretta.",
+   "blurb": "Bandcamp as cult status: crooked, moving bedroom songwriting",
    "id": "alex-g-dsu",
    "artworkUrl": "https://i.discogs.com/lSvkUEyNbtdl4azvi0GIwKcCxjot6l2p1EWabgcFOPs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjY0/NjQ1LTE2MzgyMTE2/ODctMTc0Mi5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Immunity",
    "year": 2019,
    "country": "us",
-   "blurb": "Da YouTube al disco maturo con Rostam: bedroom pop consacrato.",
+   "blurb": "From YouTube to a mature record with Rostam: bedroom pop consecrated",
    "id": "clairo-immunity",
    "artworkUrl": "https://i.discogs.com/4FrFdkRVDG79XHb5x8WiGH4fsZlQgjkUOgGUH7I5XII/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjI1/NzYyLTE3MDYwMTA3/NTgtODk5MS5qcGVn.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "The Doldrums",
    "year": 2000,
    "country": "us",
-   "blurb": "Radio AM da un'altra dimensione: l'hypnagogic pop nasce qui.",
+   "blurb": "AM radio from another dimension: hypnagogic pop is born here",
    "startHere": false,
    "id": "ariel-pink-s-haunted-graffiti-the-doldrums",
    "artworkUrl": "https://i.discogs.com/epKDxhWpHahLlLoUvVcWxe-3vtZVei6BWbY5dG18KsA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjIz/NjUtMTU1OTMxNTE4/Ni05NzkxLmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "Before Today",
    "year": 2010,
    "country": "us",
-   "blurb": "Il culto lo-fi rifatto in studio: Round and Round e la consacrazione.",
+   "blurb": "The lo-fi cult redone in studio: Round and Round and full consecration",
    "startHere": false,
    "id": "ariel-pink-s-haunted-graffiti-before-today",
    "artworkUrl": "https://i.discogs.com/I2BipEhPWIxGnTuZiSTZ0Kd0FZ4eiKheUWMfZTpAXEY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDUx/NzUtMTI3NTY4NDMx/MC5qcGVn.jpeg"
@@ -80,7 +81,7 @@
    "title": "We Must Become the Pitiless Censors of Ourselves",
    "year": 2011,
    "country": "us",
-   "blurb": "Synth medievali e riverbero: teoria critica in forma pop.",
+   "blurb": "Medieval synths and reverb: critical theory in pop form",
    "startHere": false,
    "id": "john-maus-we-must-become-the-pitiless-censors-of-ourselves",
    "artworkUrl": "https://i.discogs.com/lzq0WWbM61c8qR7-KTdxlsTVdL-nsFg_IVfSXsCHeXE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODAz/MTE4LTE2MDYwNTU0/NTEtMjU0MC5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "When We All Fall Asleep, Where Do We Go?",
    "year": 2019,
    "country": "us",
-   "blurb": "Prodotto in cameretta dal fratello: il bedroom pop conquista i Grammy.",
+   "blurb": "Produced in her brother's bedroom: bedroom pop conquers the Grammys",
    "startHere": false,
    "id": "billie-eilish-when-we-all-fall-asleep-where-do-we-go",
    "artworkUrl": "https://i.discogs.com/7nZ9lH-XeTzDpjZ-lRXHAy0uj5n8qixgrPI3GH34IU8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDE0/NjExLTE3MzIzNzgz/ODEtNzA3OS5qcGVn.jpeg"
@@ -100,7 +101,7 @@
    "title": "2",
    "year": 2012,
    "country": "ca",
-   "blurb": "Chitarre sghembe e ciabatte: il manuale dello slacker pop.",
+   "blurb": "Crooked guitars and house slippers: the slacker-pop handbook",
    "startHere": false,
    "id": "mac-demarco-2",
    "artworkUrl": "https://i.discogs.com/QfhcEBdQ8SomxUXVQhxEph9P4KqkvLlMWm0YtmcNpK0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjQ5/MDEtMTUwOTM4NDQy/OS02MjgxLmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "One Foot in the Grave",
    "year": 1994,
    "country": "us",
-   "blurb": "Il lato lo-fi e folk di Beck su K Records, tra folgorazioni e scarti.",
+   "blurb": "Beck's lo-fi, folk side on K Records, flashes of brilliance amid the scraps",
    "startHere": false,
    "id": "beck-one-foot-in-the-grave",
    "artworkUrl": "https://i.discogs.com/2nNB9GWkNEmN-Gs8Oqpfy2CWm7QGl1DdYaJRzGaYOdM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODEy/OTEtMTQ5MTY4MzA0/NS0yMDUyLmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "Pom Pom",
    "year": 2014,
    "country": "us",
-   "blurb": "Doppio caleidoscopico: il pop malato di Los Angeles al massimo.",
+   "blurb": "A kaleidoscopic double album: sick Los Angeles pop at its peak",
    "startHere": false,
    "id": "ariel-pink-pom-pom",
    "artworkUrl": "https://i.discogs.com/6fIfzF1Ks_6y2VpiJgCDhUBSMmcUJhs-yu1ZizgzL3M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNDk5/NTQtMTU4NjM0NDYz/OC0zNTYwLmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Oncle Jazz",
    "year": 2019,
    "country": "ca",
-   "blurb": "Groove soffice e voce sussurrata: il bedroom pop da streaming.",
+   "blurb": "Soft groove and a whispered voice: streaming-era bedroom pop",
    "startHere": false,
    "id": "men-i-trust-oncle-jazz",
    "artworkUrl": "https://i.discogs.com/gMd5TnmTcKLZcixAH-jOsNNzoK7VqcQlTzhA0T-so48/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTYy/NDkzLTE1NjkwMDg2/NDYtNDg1Ny5qcGVn.jpeg"
@@ -140,7 +141,7 @@
    "title": "In the Shower",
    "year": 2014,
    "country": "ca",
-   "blurb": "R&B svogliato e casalingo dall'ex chitarrista di Mac DeMarco.",
+   "blurb": "Laid-back, homemade R&B from Mac DeMarco's former guitarist",
    "startHere": false,
    "id": "homeshake-in-the-shower",
    "artworkUrl": "https://i.discogs.com/X9uf4z2w9l0TJ6NP417esJfDbNIW3m7mmNlv-TUMlEU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjY3/MjMtMTYxODA5MjQ3/My02NzE3LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Skiptracing",
    "year": 2016,
    "country": "us",
-   "blurb": "Soft psych jazzato in cameretta: culto da algoritmo e da intenditori.",
+   "blurb": "Jazzy soft psych made at home: cult status by algorithm and by connoisseurs",
    "startHere": false,
    "id": "mild-high-club-skiptracing",
    "artworkUrl": "https://i.discogs.com/EZHSnm5dSuc7DMDnMHbTdWo0LaTgfyPYcjZs2GDCTZY/rs:fit/g:sm/q:90/h:455/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDYx/ODYtMTQ3MTk5Njc0/Ny0zMDQ1LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Next Thing",
    "year": 2016,
    "country": "us",
-   "blurb": "Miniature da diario: la scrittura breve del bedroom indie.",
+   "blurb": "Diary-entry miniatures: the short-form writing of bedroom indie",
    "startHere": false,
    "id": "frankie-cosmos-next-thing",
    "artworkUrl": "https://i.discogs.com/KnKOcmctty5wmsOubQH8A-rIfKW2iyZ-pDEA4ZCMTIM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMjg4/MjEtMTQ1OTQ1NzQ3/MC00MjM4LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Trick",
    "year": 2012,
    "country": "us",
-   "blurb": "Il primo culto Bandcamp: melodie deformi già pienamente sue.",
+   "blurb": "The first Bandcamp cult record: warped melodies already fully his own",
    "startHere": false,
    "id": "alex-g-trick",
    "artworkUrl": "https://i.discogs.com/cpNJ9D1V0vo6Yl2ZEP1Jh46LYICjMMWTDaU7MVt4VII/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDM2/MjU3LTE2NDY3Njcz/NTYtODA1NC5qcGVn.jpeg"
@@ -180,7 +181,7 @@
    "title": "D>E>A>T>H>M>E>T>A>L",
    "year": 2000,
    "country": "gb",
-   "blurb": "Demo perduto ritrovato da un CD rovinato: leggenda di internet.",
+   "blurb": "A lost demo recovered from a ruined CD: an internet legend",
    "startHere": false,
    "id": "panchiko-d-e-a-t-h-m-e-t-a-l",
    "artworkUrl": "https://i.discogs.com/YoKS53XIuGtH9HvLARwvgXvwL1DGrjhPy77NKJH75yQ/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTU5/MjIyLTE1OTE2Mzk0/MDgtODI4OS5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Melanchole",
    "year": 2013,
    "country": "us",
-   "blurb": "Registrato a 15 anni, virale un decennio dopo: lo-fi generazionale.",
+   "blurb": "Recorded at 15, viral a decade later: generational lo-fi",
    "startHere": false,
    "id": "salvia-palth-melanchole",
    "artworkUrl": "https://i.discogs.com/BQgsYvHdwzqY2n2tLBn8LSgtHJ9_zMvnB2fs35zrkPA/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDE1/OTYzLTE1MzE2ODE0/ODQtMzk1Mi5qcGVn.jpeg"

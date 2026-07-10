@@ -7,14 +7,14 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Krautrock: 20 album essenziali.",
+ "intro": "Krautrock emerged from West Germany's late-1960s rock underground, where a generation of musicians consciously rejected Anglo-American blues-rock conventions to build something distinctly their own. It embraced hypnotic, motorik rhythms, tape-based studio experimentation, free improvisation and early synthesizers, often within collective or commune-based living arrangements. The result was one of the most influential undergrounds in rock history, its repetitive grooves and electronic textures shaping punk, ambient, techno and post-rock for decades after.",
  "albums": [
   {
    "artist": "Can",
    "title": "Tago Mago",
    "year": 1971,
    "country": "de",
-   "blurb": "Ritmo circolare e montaggio in studio: il vertice sperimentale tedesco",
+   "blurb": "Circular rhythm and studio editing: the peak of German experimentalism",
    "startHere": true,
    "id": "can-tago-mago",
    "artworkUrl": "https://i.discogs.com/GTJLK3Vw0NjHdmffNoRfce-jK-IFp9Cnf6Zgcw1alO0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjEz/Mi0xNDM4MjAxODM5/LTI4NzYuanBlZw.jpeg",
@@ -25,7 +25,7 @@
    "title": "Neu!",
    "year": 1972,
    "country": "de",
-   "blurb": "Il motorik: un ritmo che genera punk, post-punk ed elettronica",
+   "blurb": "The motorik: a rhythm that spawns punk, post-punk and electronic music",
    "id": "neu-neu",
    "artworkUrl": "https://i.discogs.com/CF-Xi1ACfwI3tspz0uMKaoLQMVg8yJWHGuqvsiNcpUw/rs:fit/g:sm/q:90/h:577/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDU3/NDUyLTE1MzQ3MDY0/MzgtMzQyMS5qcGVn.jpeg",
    "path": 2
@@ -35,7 +35,7 @@
    "title": "Ege Bamyasi",
    "year": 1972,
    "country": "de",
-   "blurb": "Il lato accessibile dei Can: groove ipnotico e Damo Suzuki in forma",
+   "blurb": "Can's accessible side: hypnotic groove and Damo Suzuki in top form",
    "id": "can-ege-bamyasi",
    "artworkUrl": "https://i.discogs.com/qXo7ZEhUbcEE4prf6fEnTkGJ3kqaVPzidnHL_sPBN-0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTA4/NjUtMTYyMTI4MjIz/MS05NzI5LmpwZWc.jpeg"
   },
@@ -44,7 +44,7 @@
    "title": "Autobahn",
    "year": 1974,
    "country": "de",
-   "blurb": "L'autostrada come sinfonia elettronica: il futuro parte da qui",
+   "blurb": "The highway as electronic symphony: the future starts here",
    "id": "kraftwerk-autobahn",
    "artworkUrl": "https://i.discogs.com/y5N0vrYWgKccXEPYMnNJLKjVzwDalY7wwPEGwIx-iCE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTU5/LTE0MzgwMzU0OTQt/MTYxMS5qcGVn.jpeg",
    "path": 3
@@ -54,7 +54,7 @@
    "title": "Future Days",
    "year": 1973,
    "country": "de",
-   "blurb": "Ambient prima dell'ambient: flusso acquatico e leggerezza assoluta",
+   "blurb": "Ambient before ambient: watery flow and absolute lightness",
    "startHere": false,
    "id": "can-future-days",
    "artworkUrl": "https://i.discogs.com/Q_FyiioXof7EYuSA1EeQeHFH13sHT48Rn9tTiQt1CrE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTA3/OTgtMTQxNjg5NTA1/MC03MjQzLmpwZWc.jpeg"
@@ -64,7 +64,7 @@
    "title": "Neu! 75",
    "year": 1975,
    "country": "de",
-   "blurb": "Metà quiete, metà proto-punk: Hero anticipa il 1977 di due anni",
+   "blurb": "Half calm, half proto-punk: Hero anticipates 1977 by two years",
    "startHere": false,
    "id": "neu-neu-75",
    "artworkUrl": "https://i.discogs.com/eK1c5akfSg6Vwkz1hL2LYil8V5WbgKC97gox-HJqomE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzY0/MjAtMTU5MzA2ODEz/MC0yNjM1LmpwZWc.jpeg"
@@ -74,7 +74,7 @@
    "title": "Faust IV",
    "year": 1973,
    "country": "de",
-   "blurb": "Collage, ironia e Krautrock autocosciente: il loro disco più diretto",
+   "blurb": "Collage, irony and self-aware Krautrock: their most direct record",
    "startHere": false,
    "id": "faust-faust-iv",
    "artworkUrl": "https://i.discogs.com/26NIpZ_74UzkOyGe-gtFTZX7sGz5oa2UiPNYWFUoIGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzgw/Mi0xNjMxMzE3MDc0/LTU3MzkuanBlZw.jpeg",
@@ -85,7 +85,7 @@
    "title": "Yeti",
    "year": 1970,
    "country": "de",
-   "blurb": "Psichedelia comunarda e improvvisazione oscura: doppio fondativo",
+   "blurb": "Communal psychedelia and dark improvisation: a founding double album",
    "startHere": false,
    "id": "amon-duul-ii-yeti",
    "artworkUrl": "https://i.discogs.com/Nel4aI78V2Ooz_xXeN35sj6mPxQu-YbhEGXmWTw6FYs/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODkw/Ny0xNjE4NzA1MDMx/LTI2NjUuanBlZw.jpeg"
@@ -95,7 +95,7 @@
    "title": "Phaedra",
    "year": 1974,
    "country": "de",
-   "blurb": "Sequencer e nebbia: la scuola di Berlino al suo apice",
+   "blurb": "Sequencers and fog: the Berlin School at its peak",
    "startHere": false,
    "id": "tangerine-dream-phaedra",
    "artworkUrl": "https://i.discogs.com/RYXOJ4HrzSEJs_fIz61si2lflyr08hVrF3xpwmhC-SQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDE3/MzAtMTU5OTE3MTAy/Ni0xNjM3LmpwZWc.jpeg"
@@ -105,7 +105,7 @@
    "title": "Musik von Harmonia",
    "year": 1974,
    "country": "de",
-   "blurb": "Neu! più Cluster: il supergruppo che Eno definì il più importante",
+   "blurb": "Neu! plus Cluster: the supergroup Eno called the most important of all",
    "startHere": false,
    "id": "harmonia-musik-von-harmonia",
    "artworkUrl": "https://i.discogs.com/ain1R188MNFopYkGbbaZHaI8zKzMvdgXqxMjSBhySXA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2OTM5/NDktMTQ0Njg4OTgy/NS00ODQ0LmpwZWc.jpeg"
@@ -115,7 +115,7 @@
    "title": "Monster Movie",
    "year": 1969,
    "country": "de",
-   "blurb": "Il debutto con Mooney: garage teutonico ossessivo e primitivo",
+   "blurb": "The debut with Mooney: obsessive, primitive Teutonic garage",
    "startHere": false,
    "id": "can-monster-movie",
    "artworkUrl": "https://i.discogs.com/5qdrPGc4TcxDs6HPDwJGIKi32ldO-cNAfGt6oqlYMsc/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMzMw/Mi0xNDYzNzI5MDg3/LTkzNjEuanBlZw.jpeg"
@@ -125,7 +125,7 @@
    "title": "Faust",
    "year": 1971,
    "country": "de",
-   "blurb": "Il vinile trasparente: dadaismo sonoro senza compromessi",
+   "blurb": "The transparent vinyl: uncompromising sonic dadaism",
    "startHere": false,
    "id": "faust-faust",
    "artworkUrl": "https://i.discogs.com/XQzWesWdQhZmwIOTB2HZ_k3DQ1vY2NJempn7TZVmDj4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2OTU0/MDAtMTQyNDk3MzI0/Ny01OTMxLmpwZWc.jpeg"
@@ -135,7 +135,7 @@
    "title": "Tanz der Lemminge",
    "year": 1971,
    "country": "de",
-   "blurb": "Il seguito più strutturato: acido, folk e spazio in quattro facciate",
+   "blurb": "The more structured follow-up: acid, folk and space across four sides",
    "startHere": false,
    "id": "amon-duul-ii-tanz-der-lemminge",
    "artworkUrl": "https://i.discogs.com/LmaLZer1K7KjqapqwnWyusIT0rk0lxEH-3WjK0Vw_pY/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3ODc4/Mi0xNDY0MjE2Mzc5/LTM0NzkuanBlZw.jpeg"
@@ -145,7 +145,7 @@
    "title": "Ash Ra Tempel",
    "year": 1971,
    "country": "de",
-   "blurb": "Göttsching e Schulze: la faccia cosmica e chitarristica del kraut",
+   "blurb": "Göttsching and Schulze: the cosmic, guitar-driven face of kraut",
    "startHere": false,
    "id": "ash-ra-tempel-ash-ra-tempel",
    "artworkUrl": "https://i.discogs.com/mrgX6F2HyXfCPUJbETfVfRncq19AanX8lrXkjfGjelo/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NTIw/NS0xNTYwODU3NjMy/LTQwOTIuanBlZw.jpeg"
@@ -155,7 +155,7 @@
    "title": "Hosianna Mantra",
    "year": 1972,
    "country": "de",
-   "blurb": "Misticismo, piano e voce: la quiete sacra della kosmische musik",
+   "blurb": "Mysticism, piano and voice: the sacred calm of kosmische musik",
    "startHere": false,
    "id": "popol-vuh-hosianna-mantra",
    "artworkUrl": "https://i.discogs.com/qD_ehQeg3m2gHmEhQVNmUxuhns5BQbjwakATZ1btDp8/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODE5/NjYtMTIzNTMzNjkz/MS5qcGVn.jpeg",
@@ -166,7 +166,7 @@
    "title": "Rubycon",
    "year": 1975,
    "country": "de",
-   "blurb": "Il perfezionamento della formula Phaedra: oceano elettronico",
+   "blurb": "The Phaedra formula perfected: an electronic ocean",
    "startHere": false,
    "id": "tangerine-dream-rubycon",
    "artworkUrl": "https://i.discogs.com/kPopMNjJ7zLze5kwEiBH6WW3vo6cCcBp6QwmS1lkhmU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzc1/NDktMTU5OTE3MTA5/My03NTM2LmpwZWc.jpeg"
@@ -176,7 +176,7 @@
    "title": "Zuckerzeit",
    "year": 1974,
    "country": "de",
-   "blurb": "Elettronica giocosa e artigianale: la via pop di Moebius e Roedelius",
+   "blurb": "Playful, handmade electronics: Moebius and Roedelius's pop route",
    "startHere": false,
    "id": "cluster-zuckerzeit",
    "artworkUrl": "https://i.discogs.com/zL-ZBJqrgpOFNcz10LKICxcbPvZDTT26ZPNLZMzoIv0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzgz/Mi0xMzE4OTcxNTkz/LmpwZWc.jpeg"
@@ -186,7 +186,7 @@
    "title": "Cluster II",
    "year": 1972,
    "country": "de",
-   "blurb": "Droni e astrazione: il Cluster più oscuro, prima della melodia",
+   "blurb": "Drones and abstraction: Cluster at their darkest, before the melody",
    "startHere": false,
    "id": "cluster-cluster-ii",
    "artworkUrl": "https://i.discogs.com/cIKgborLHnQfAUybxYBdtxxoMTqJZMviYL9h9cEv-Cw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTkx/NS0xNDM4MTc3Mjk1/LTk1MDguanBlZw.jpeg"
@@ -196,7 +196,7 @@
    "title": "La Düsseldorf",
    "year": 1976,
    "country": "de",
-   "blurb": "Il motorik glamour di Klaus Dinger: gioia meccanica contagiosa",
+   "blurb": "Klaus Dinger's glam motorik: infectious mechanical joy",
    "startHere": false,
    "id": "la-dusseldorf-la-dusseldorf",
    "artworkUrl": "https://i.discogs.com/lkHa28XUOYCHAd5FdHKQrtkn9LxzP5aVlhWJ6Julric/rs:fit/g:sm/q:90/h:600/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTA0/Ny0xMTY2MzY4ODcx/LmpwZWc.jpeg"
@@ -206,10 +206,11 @@
    "title": "UFO",
    "year": 1970,
    "country": "de",
-   "blurb": "Free rock acidissimo: il lato più selvaggio della scena tedesca",
+   "blurb": "Highly acidic free rock: the wildest side of the German scene",
    "startHere": false,
    "id": "guru-guru-ufo",
    "artworkUrl": "https://i.discogs.com/nrYVmh5UchABLo_oQuIeTQvjptZnvSfQgo_arz00t9Y/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDM4/ODktMTc1MjcyOTE4/MS03NjMyLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Bands like Can, Faust, Amon Düül II and Neu! formed in the late 1960s determined to sever ties with American and British rock's blues-based vocabulary, building instead on free improvisation, tape collage and a steady, motorik pulse pioneered by Neu!'s Klaus Dinger and Michael Rother. Can, anchored by Holger Czukay's studio editing and singers Malcolm Mooney and later Damo Suzuki, treated the recording studio itself as a compositional tool, while Amon Düül II grew out of a Munich commune's more chaotic, psychedelic improvisation.\n\nA parallel current pursued electronics and atmosphere rather than rhythm: Tangerine Dream's Berlin School built vast sequencer-driven soundscapes, Popol Vuh explored mystical, meditative textures, and Cluster and its Harmonia collaboration with Neu!'s Rother, later championed by Brian Eno, pointed toward ambient music years before the genre had a name. Krautrock's motorik pulse and studio-as-instrument philosophy went on to shape punk and post-punk, Bowie's Berlin trilogy, ambient and techno, cementing it as one of rock's most quietly foundational movements."
 }

@@ -7,14 +7,14 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "J-Pop: 21 album essenziali.",
+ "intro": "J-pop emerged as a distinct label in the early 1990s to describe Japan's homegrown mainstream pop, though its roots stretch back to the singer-songwriter boom of the 1970s and the idol culture of the 1980s. It absorbed influences from Western rock, R&B, city pop and electronic dance music while remaining tightly bound to Japan's domestic media ecosystem of television, anime and talent agencies. The genre's range spans meticulously produced idol vehicles, auteur singer-songwriters and boundary-pushing studio experimentalists.",
  "albums": [
   {
    "artist": "Sheena Ringo",
    "title": "Kalk Samen Kuri no Hana",
    "year": 2003,
    "country": "jp",
-   "blurb": "Barocco, elettronica e kabuki: il J-pop d'autore al suo vertice.",
+   "blurb": "Baroque, electronics and kabuki: auteur J-pop at its peak",
    "id": "sheena-ringo-kalk-samen-kuri-no-hana",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/82/dd/ab82dda9-9724-0562-8068-f8d20dac80fa/00602567661313.rgb.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/karuki-zahmen-kuri-no-hana-kalk-samen-chestnut-flower/1385320232"
@@ -24,7 +24,7 @@
    "title": "Fantasma",
    "year": 1997,
    "country": "jp",
-   "blurb": "Il collage Shibuya-kei definitivo: studio come parco giochi.",
+   "blurb": "The definitive Shibuya-kei collage: the studio as playground",
    "id": "cornelius-fantasma",
    "artworkUrl": "https://i.discogs.com/5PJZrWxK_mHgg8Zv5fp94VAK20d6ejDylWo4RGs_sSU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTQz/Ny0xNDkyMjI0NTc5/LTYzNzIuanBlZw.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "First Love",
    "year": 1999,
    "country": "jp",
-   "blurb": "Il debutto più venduto della storia giapponese: R&B e melodia perfetti.",
+   "blurb": "The best-selling debut in Japanese history: R&B and melody, perfected",
    "id": "hikaru-utada-first-love",
    "artworkUrl": "https://i.discogs.com/sgCmQWUr4STRiFegXiQBYf9MQaAMgVrm1nWbMymhIdQ/rs:fit/g:sm/q:90/h:566/w:553/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODYx/NjctMTI1MDEzOTAw/Mi5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Hikoki Gumo",
    "year": 1973,
    "country": "jp",
-   "blurb": "Yuming inventa il new music: cantautorato che fonda il pop giapponese.",
+   "blurb": "Yuming invents new music: songwriting that founds Japanese pop",
    "startHere": true,
    "id": "yumi-arai-hikoki-gumo"
   },
@@ -51,7 +51,7 @@
    "title": "Game",
    "year": 2008,
    "country": "jp",
-   "blurb": "Nakata trasforma l'idol pop in technopop futurista: svolta epocale.",
+   "blurb": "Nakata turns idol pop into futurist technopop: a defining shift",
    "id": "perfume-game",
    "artworkUrl": "https://i.discogs.com/UJA0BfQkGbRo3v4bwXNQUPtS4EbDyVja85g_0mLgsP8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjIw/NDYtMTI0Njk0NjA2/Ny5qcGVn.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Muzai Moratorium",
    "year": 1999,
    "country": "jp",
-   "blurb": "Debutto rabbioso e teatrale: una voce nuova per il J-pop.",
+   "blurb": "An angry, theatrical debut: a new voice for J-pop",
    "startHere": false,
    "id": "sheena-ringo-muzai-moratorium",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/da/b4/bddab4d2-176e-6438-76dc-54bd4eac3914/18UMGIM22257.rgb.jpg/600x600bb.jpg",
@@ -71,7 +71,7 @@
    "title": "Shoso Strip",
    "year": 2000,
    "country": "jp",
-   "blurb": "Il consolidamento: rock, jazz e pop deviato in equilibrio.",
+   "blurb": "The consolidation: rock, jazz and deviant pop in balance",
    "startHere": false,
    "id": "sheena-ringo-shoso-strip",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/17/d2/81/17d281fc-298d-f5c3-b69c-f557a423850d/00602567661245.rgb.jpg/600x600bb.jpg",
@@ -82,7 +82,7 @@
    "title": "Doctor Head's World Tower",
    "year": 1991,
    "country": "jp",
-   "blurb": "Sampledelia e Madchester a Tokyo: il big bang dello Shibuya-kei.",
+   "blurb": "Sampledelia and Madchester in Tokyo: the Shibuya-kei big bang",
    "startHere": false,
    "id": "flipper-s-guitar-doctor-head-s-world-tower",
    "artworkUrl": "https://i.discogs.com/WrPKJlhsjeNLh5wS7Ft01kOwu0XlYzG4YxL0Y1-Acik/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NzUy/NDItMTY5MzkyMDU4/My05MTQ2LmpwZWc.jpeg"
@@ -92,7 +92,7 @@
    "title": "Bossa Nova 2001",
    "year": 1993,
    "country": "jp",
-   "blurb": "Lounge, bossa e pop art: lo Shibuya-kei nella sua forma più chic.",
+   "blurb": "Lounge, bossa and pop art: Shibuya-kei at its chicest",
    "startHere": false,
    "id": "pizzicato-five-bossa-nova-2001",
    "artworkUrl": "https://i.discogs.com/g7e_-3a1gewgfEC7O4o73Gk1ad-J_sUUeAa-DGekk7c/rs:fit/g:sm/q:90/h:200/w:194/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTM4/MS0wMDEuanBn.jpeg"
@@ -102,7 +102,7 @@
    "title": "The 14th Moon",
    "year": 1976,
    "country": "jp",
-   "blurb": "L'ultimo da Arai: songwriting sofisticato verso la maturità pop.",
+   "blurb": "The last as Arai: sophisticated songwriting heading toward pop maturity",
    "startHere": false,
    "id": "yumi-matsutoya-the-14th-moon",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/8c/7c/8c8c7cf3-bea2-a9dc-cacc-191909755485/00602567988465.rgb.jpg/600x600bb.jpg",
@@ -113,7 +113,7 @@
    "title": "Pineapple",
    "year": 1982,
    "country": "jp",
-   "blurb": "L'idol anni ottanta per eccellenza con autori e sessionisti di lusso.",
+   "blurb": "The quintessential 80s idol, with top-shelf writers and session players",
    "startHere": false,
    "id": "seiko-matsuda-pineapple",
    "artworkUrl": "https://i.discogs.com/XhxG2u8fHuMNlQxCrU1j794h_8lGLwjC2m_fO4nip9A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mzc3/NjAtMTcyODM5NDAw/NC05MTYwLmpwZWc.jpeg"
@@ -123,7 +123,7 @@
    "title": "Fushigi",
    "year": 1986,
    "country": "jp",
-   "blurb": "L'idol che sperimenta: voci sepolte nel mix, culto postumo.",
+   "blurb": "The idol who experiments: voices buried in the mix, a posthumous cult",
    "startHere": false,
    "id": "akina-nakamori-fushigi",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/1d/f4/ba1df4d4-d478-07e4-ea6f-33ac44f4d7a4/825646249718.jpg/600x600bb.jpg",
@@ -134,7 +134,7 @@
    "title": "Sweet 19 Blues",
    "year": 1996,
    "country": "jp",
-   "blurb": "R&B e produzione Komuro: la regina del J-pop anni novanta.",
+   "blurb": "R&B and Komuro production: the queen of 90s J-pop",
    "startHere": false,
    "id": "namie-amuro-sweet-19-blues",
    "artworkUrl": "https://i.discogs.com/8tX92nOlehsMJVom0hQkqxjI2S42wtljUvguwCN8xoU/rs:fit/g:sm/q:90/h:506/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzI5/ODEtMTQxMDYyNzgx/My0xNTExLmpwZWc.jpeg"
@@ -144,7 +144,7 @@
    "title": "A Song for XX",
    "year": 1999,
    "country": "jp",
-   "blurb": "Dolore adolescenziale e ambizione: nasce l'impero Ayu.",
+   "blurb": "Teenage pain and ambition: the Ayu empire is born",
    "startHere": false,
    "id": "ayumi-hamasaki-a-song-for-xx",
    "artworkUrl": "https://i.discogs.com/hoiWdxaX_NvDvtXxheF9-hfzK7alXTsSetGVkSo9-PM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyODA2/MS0xNjkwMzIzMjc0/LTcyNTIuanBlZw.jpeg"
@@ -154,7 +154,7 @@
    "title": "Pamyu Pamyu Revolution",
    "year": 2012,
    "country": "jp",
-   "blurb": "Nakata al servizio del kawaii estremo: pop giocattolo geniale.",
+   "blurb": "Nakata in service of extreme kawaii: brilliant toy pop",
    "startHere": false,
    "id": "kyary-pamyu-pamyu-pamyu-pamyu-revolution"
   },
@@ -163,7 +163,7 @@
    "title": "Bootleg",
    "year": 2017,
    "country": "jp",
-   "blurb": "Da Vocaloid alle classifiche: il songwriter della generazione streaming.",
+   "blurb": "From Vocaloid to the charts: the songwriter of the streaming generation",
    "startHere": false,
    "id": "kenshi-yonezu-bootleg",
    "artworkUrl": "https://i.discogs.com/CE8A9IdXLgOcoVXLTPo3npG3kN-wsiXXnz6mY8sKkwc/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTMx/NDEzLTE3MzkyMDMz/NzEtNTg2MS5qcGVn.jpeg"
@@ -173,7 +173,7 @@
    "title": "Pop Virus",
    "year": 2018,
    "country": "jp",
-   "blurb": "City pop, soul e J-pop contemporaneo cuciti con understatement.",
+   "blurb": "City pop, soul and contemporary J-pop stitched together with understatement",
    "startHere": false,
    "id": "hoshino-gen-pop-virus",
    "artworkUrl": "https://i.discogs.com/qBRNDBv2nc8nD8MLH666D48NE40uL2h6Aw87FdZVx4A/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDIy/NzA4LTE1NTM5MDY1/NjUtODMzNC5qcGVn.jpeg"
@@ -183,7 +183,7 @@
    "title": "Help Ever Hurt Never",
    "year": 2020,
    "country": "jp",
-   "blurb": "Piano, groove e dialetto di Okayama: la nuova classe del J-pop.",
+   "blurb": "Piano, groove and Okayama dialect: the new class of J-pop",
    "startHere": false,
    "id": "fujii-kaze-help-ever-hurt-never",
    "artworkUrl": "https://i.discogs.com/HSJJruY3BRDLv5TIUVKpMyFC9cBFwqgMaEZkbt_Kciw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTY1/MjkyLTE3MTA1NDM5/OTYtNDA2Mi5qcGVn.jpeg"
@@ -193,7 +193,7 @@
    "title": "The Book",
    "year": 2021,
    "country": "jp",
-   "blurb": "Romanzi trasformati in canzoni: il J-pop dell'era streaming.",
+   "blurb": "Novels turned into songs: J-pop for the streaming era",
    "startHere": false,
    "id": "yoasobi-the-book",
    "artworkUrl": "https://i.discogs.com/-Bu3ff487OMVJ0wJssLm9oZ6NolfPlvU4XVqgLW-Vtw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTA4/ODYyLTE3MzMzNDkw/NjgtMTU4Ni5qcGVn.jpeg"
@@ -203,7 +203,7 @@
    "title": "Lamp Genso",
    "year": 2008,
    "country": "jp",
-   "blurb": "Bossa notturna e armonie sofisticate: culto internazionale tardivo.",
+   "blurb": "Nocturnal bossa and sophisticated harmony: a belated international cult",
    "startHere": false,
    "id": "lamp-lamp-genso"
   },
@@ -212,10 +212,11 @@
    "title": "Deep River",
    "year": 2002,
    "country": "jp",
-   "blurb": "Il terzo capitolo della tripletta iniziale: scrittura già classica.",
+   "blurb": "The third chapter of the initial trilogy: already classic songwriting",
    "startHere": false,
    "id": "hikaru-utada-deep-river",
    "artworkUrl": "https://i.discogs.com/FCFVFMV2FoerxvBi1j_9n7RTvlBd6Eop7CoDDP5HSxI/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDI5/MjE5LTE3NzA0NDM5/NjUtODg1Ny5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Yumi Arai's early-1970s singer-songwriter records established the sophisticated melodic template later called 'new music,' feeding into decades of idol pop built around stars like Seiko Matsuda and Akina Nakamori in the 1980s. Producer Tetsuya Komuro's 1990s hit machine, powering Namie Amuro among others, and Hikaru Utada's genre-defining R&B debut First Love (1999) pushed J-pop toward global sales records and tighter fusions with Western urban sound. Alongside the mainstream, the early-1990s Shibuya-kei movement, led by Flipper's Guitar, Cornelius and Pizzicato Five, filtered Japanese pop through French yé-yé, bossa nova and sample collage, prizing cosmopolitan irony over chart ambition.\n\nSheena Ringo brought theatrical, genre-hopping songwriting to the mainstream from the late 1990s, while producer Yasutaka Nakata reshaped idol pop into futurist technopop for Perfume and Kyary Pamyu Pamyu in the 2000s and 2010s. More recently, streaming-native songwriters like Kenshi Yonezu and the duo YOASOBI, alongside Hoshino Gen and Fujii Kaze, have folded Vocaloid culture, city pop revivalism and literary storytelling into a J-pop that circulates as easily on international playlists as on Japanese television."
 }

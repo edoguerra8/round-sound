@@ -7,14 +7,14 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Gothic & Symphonic Metal: 21 album essenziali.",
+ "intro": "Gothic and symphonic metal fuse extreme metal's weight with orchestral grandeur, operatic vocals, and Gothic-novel romanticism, an aesthetic pioneered in Britain's death-doom scene of the early 1990s before blossoming into Scandinavia's most globally successful metal export. Paradise Lost and Type O Negative established gothic metal's melancholic, romantic template, while Finland's Nightwish and Norway's Tristania and Theatre of Tragedy built symphonic metal around soprano vocals and full orchestration. The style became one of metal's most commercially durable strands, particularly across continental Europe.",
  "albums": [
   {
    "artist": "Type O Negative",
    "title": "Bloody Kisses",
    "year": 1993,
    "country": "us",
-   "blurb": "Ironia funebre e romanticismo doom: il gothic americano definitivo",
+   "blurb": "Funereal irony and doom romanticism: the definitive American gothic metal",
    "startHere": true,
    "id": "type-o-negative-bloody-kisses",
    "artworkUrl": "https://i.discogs.com/b9gQAIcwHc4ti0nqY87ac0niid-7nGFfn1yLVO3RW-Q/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjQ0/MTY5LTE3MTE3MzQ4/MTktNzk3Ni5qcGVn.jpeg"
@@ -24,7 +24,7 @@
    "title": "Oceanborn",
    "year": 1998,
    "country": "fi",
-   "blurb": "Il symphonic power con Tarja: virtuosismo e melodia cristallina",
+   "blurb": "Symphonic power metal with Tarja: virtuosity and crystalline melody",
    "id": "nightwish-oceanborn",
    "artworkUrl": "https://i.discogs.com/Qd1HYFy1gjiHtODefs5JO32pwGJkMjHfaqHabNhtWOU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTY3/NTctMTQ0MzM0NzIz/Ni05OTQ3Lm1wbw.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Draconian Times",
    "year": 1995,
    "country": "gb",
-   "blurb": "Il gothic metal in forma canzone: la loro vetta melodica",
+   "blurb": "Gothic metal in song form: their melodic peak",
    "id": "paradise-lost-draconian-times",
    "artworkUrl": "https://i.discogs.com/XGy4gzZaCdFLpfwLvudg3csaRmiZSZmBHLRvPUJRmSI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTIz/NC0xMTU3MTYyMzU5/LmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "October Rust",
    "year": 1996,
    "country": "us",
-   "blurb": "Lussureggiante e autunnale: il lato più seducente di Steele",
+   "blurb": "Lush and autumnal: Steele's most seductive side",
    "id": "type-o-negative-october-rust",
    "artworkUrl": "https://i.discogs.com/8noSgJz_5AifjRNLKXsEfoqEZA5cuCMmEynCdlUH9iE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzYy/OC0xNDE3NzM3Mjgy/LTcwODIuanBlZw.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Wildhoney",
    "year": 1994,
    "country": "se",
-   "blurb": "Dal death alla psichedelia gotica: un ponte inatteso e perfetto",
+   "blurb": "From death metal to gothic psychedelia: an unexpected, perfect bridge",
    "startHere": false,
    "id": "tiamat-wildhoney",
    "artworkUrl": "https://i.discogs.com/VlA6TgL91S5glUC9l3p8-HcBmTASioqcR0ZaqRi_-tE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/MC0xMTA0NjA4NzQ4/LmpwZw.jpeg"
@@ -61,7 +61,7 @@
    "title": "Mandylion",
    "year": 1995,
    "country": "xx",
-   "blurb": "La voce di Anneke ridefinisce il gothic: etereo e potente",
+   "blurb": "Anneke's voice redefines gothic metal: ethereal and powerful",
    "startHere": false,
    "id": "the-gathering-mandylion",
    "artworkUrl": "https://i.discogs.com/9XtsDtvyBc_Cbci3E1QsWZmF-Lveis4xXXznbcaoLec/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTMy/Ny0xMzk4NjExMDkx/LTYyMjQuanBlZw.jpeg"
@@ -71,7 +71,7 @@
    "title": "Dusk... and Her Embrace",
    "year": 1996,
    "country": "gb",
-   "blurb": "Vampirismo sinfonico: il black gotico che sfonda nel mainstream",
+   "blurb": "Symphonic vampirism: gothic black metal breaks into the mainstream",
    "startHere": false,
    "id": "cradle-of-filth-dusk-and-her-embrace",
    "artworkUrl": "https://i.discogs.com/Xp4elMLgTQQ1o4zQ_z32WKoxiL20t7mdOXTKxfeuPyk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzk3/NC0xNjIwMDQ4OTg0/LTgyMzcuanBlZw.jpeg"
@@ -81,7 +81,7 @@
    "title": "Theli",
    "year": 1996,
    "country": "se",
-   "blurb": "Cori e orchestra al centro: il symphonic metal come opera",
+   "blurb": "Choir and orchestra take center stage: symphonic metal as opera",
    "startHere": false,
    "id": "therion-theli",
    "artworkUrl": "https://i.discogs.com/ry8pWfP0MuGNiwlpbPocjxGWVGc3qjON8kvwXaqqL2I/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTIz/NS0xMTg2MjUwMTgy/LmpwZWc.jpeg"
@@ -91,7 +91,7 @@
    "title": "Once",
    "year": 2004,
    "country": "fi",
-   "blurb": "Orchestra vera e Nemo: il salto mainstream mondiale",
+   "blurb": "A real orchestra and Nemo: the leap to worldwide mainstream",
    "startHere": false,
    "id": "nightwish-once",
    "artworkUrl": "https://i.discogs.com/N6beO1sECo_Nz3XQtuNu3QbRVOcMrGe29L0jiRNpixU/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODc2/Ny0xMzU1NDA5NTk0/LTUwOTUuanBlZw.jpeg"
@@ -101,7 +101,7 @@
    "title": "Icon",
    "year": 1993,
    "country": "gb",
-   "blurb": "Il passaggio dal death-doom al gothic maturo: riff e malinconia",
+   "blurb": "The shift from death-doom to mature gothic: riffs and melancholy",
    "startHere": false,
    "id": "paradise-lost-icon",
    "artworkUrl": "https://i.discogs.com/VGi9k34mvPkzCMpd-U84RijQVKIcjpEQE1RoWKKMaY8/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NTkz/NC0xMzI0MDY5OTM0/LmpwZWc.jpeg"
@@ -111,7 +111,7 @@
    "title": "Wolfheart",
    "year": 1995,
    "country": "pt",
-   "blurb": "Gothic lusitano: licantropia e folklore mediterraneo",
+   "blurb": "Portuguese gothic: lycanthropy and Mediterranean folklore",
    "startHere": false,
    "id": "moonspell-wolfheart",
    "artworkUrl": "https://i.discogs.com/oFHljUrQWZPXWHBiZ7-Do1lifY7Nt_LG2FCA1pSgtr4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MzMy/NS0xMzgxNzg5MTQw/LTE1OTIuanBlZw.jpeg"
@@ -121,7 +121,7 @@
    "title": "Velvet Darkness They Fear",
    "year": 1996,
    "country": "no",
-   "blurb": "La formula bella e bestia codificata: soprano e growl a contrasto",
+   "blurb": "The beauty-and-the-beast formula codified: soprano versus growl",
    "startHere": false,
    "id": "theatre-of-tragedy-velvet-darkness-they-fear",
    "artworkUrl": "https://i.discogs.com/KvofjprvJEKbaieBh59N6ShFDFPVRjbGhjhFtYnbDeI/rs:fit/g:sm/q:90/h:414/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzUy/NTctMTE5MDgyMTk1/MC5qcGVn.jpeg"
@@ -131,7 +131,7 @@
    "title": "Aégis",
    "year": 1998,
    "country": "no",
-   "blurb": "Raffinatezza decadente: il gothic senza growl più elegante",
+   "blurb": "Decadent refinement: the most elegant growl-free gothic metal",
    "startHere": false,
    "id": "theatre-of-tragedy-aegis",
    "artworkUrl": "https://i.discogs.com/d6xnMmh3ft1Qi9fU69TVfa_LD1AOiMOMzj5sxXyu2co/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzc3/OTItMTU1ODU1MjY0/My02MTIyLmpwZWc.jpeg"
@@ -141,7 +141,7 @@
    "title": "Cruelty and the Beast",
    "year": 1998,
    "country": "gb",
-   "blurb": "Concept sulla contessa Báthory: barocco e ferocia",
+   "blurb": "A concept about Countess Bathory: baroque and ferocious",
    "startHere": false,
    "id": "cradle-of-filth-cruelty-and-the-beast",
    "artworkUrl": "https://i.discogs.com/C-UZUs5bddkfo0iLiec6YIZZDAs2xpn9wmtMpL_urUY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzM4/MS0xNTU1Njc2NTk3/LTQ2OTMuanBlZw.jpeg"
@@ -151,7 +151,7 @@
    "title": "Enthrone Darkness Triumphant",
    "year": 1997,
    "country": "no",
-   "blurb": "Il black sinfonico in alta definizione: porta d'accesso per molti",
+   "blurb": "Symphonic black metal in high definition: an entry point for many",
    "startHere": false,
    "id": "dimmu-borgir-enthrone-darkness-triumphant",
    "artworkUrl": "https://i.discogs.com/lMv8p4ZznJTmNRdOP9f5-rJxgcZYACWlA2rWsSVpCiU/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTkx/Mi0xMjkwODQwMjkw/LmpwZWc.jpeg"
@@ -161,7 +161,7 @@
    "title": "Beyond the Veil",
    "year": 1999,
    "country": "no",
-   "blurb": "Gothic sinfonico a tre voci: densità e dramma",
+   "blurb": "Symphonic gothic in three voices: density and drama",
    "startHere": false,
    "id": "tristania-beyond-the-veil",
    "artworkUrl": "https://i.discogs.com/UIcCzw80r0f2I-Q4MET1Ht1bHRxPgESWFTOTG96LDLc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDMy/NS0xNTIwMDYxNjAy/LTE5OTUuanBlZw.jpeg"
@@ -171,7 +171,7 @@
    "title": "Wishmaster",
    "year": 2000,
    "country": "fi",
-   "blurb": "La formula perfezionata: inni sinfonici da arena",
+   "blurb": "The formula perfected: arena-scale symphonic anthems",
    "startHere": false,
    "id": "nightwish-wishmaster",
    "artworkUrl": "https://i.discogs.com/8uM2S9c8BP1P_9HND4mSQ3xNU-nHsOnAwBAmeaAatdk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NjQ2/NDItMTQ0MjAwNjE2/NC0xNTE2LmpwZWc.jpeg"
@@ -181,7 +181,7 @@
    "title": "Mother Earth",
    "year": 2000,
    "country": "xx",
-   "blurb": "Il gothic sinfonico olandese: epica accessibile",
+   "blurb": "Dutch symphonic gothic: accessible epic scale",
    "startHere": false,
    "id": "within-temptation-mother-earth",
    "artworkUrl": "https://i.discogs.com/KEffIKz0MBpF31KB9P8gKhbbwX7NlBomIRYSYNGzhkw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTk1/Ny0xNDU3NDA4MTA5/LTg3NDMuanBlZw.jpeg"
@@ -191,7 +191,7 @@
    "title": "Comalies",
    "year": 2002,
    "country": "it",
-   "blurb": "Il gothic italiano che conquista l'America: doppia voce e groove",
+   "blurb": "Italian gothic metal conquers America: dual vocals and groove",
    "startHere": false,
    "id": "lacuna-coil-comalies",
    "artworkUrl": "https://i.discogs.com/kBCk_iq-bH1Edv79LtmBmgJPJ04zevVTuwwuNgLb3R8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDQ5/NS0xMjAyNDA0NzU3/LmpwZWc.jpeg"
@@ -201,7 +201,7 @@
    "title": "At Sixes and Sevens",
    "year": 2002,
    "country": "no",
-   "blurb": "La costola dei Tristania: gotico sinfonico di scuola norvegese",
+   "blurb": "Tristania's offshoot: symphonic gothic of the Norwegian school",
    "startHere": false,
    "id": "sirenia-at-sixes-and-sevens",
    "artworkUrl": "https://i.discogs.com/Z2ysEhtDjjXrHqcR54s02uJ1kPBRn0CJuJkpSXZykxQ/rs:fit/g:sm/q:90/h:461/w:528/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjMx/NDUtMTI3MDc2ODA4/MC5qcGVn.jpeg"
@@ -211,10 +211,11 @@
    "title": "Design Your Universe",
    "year": 2009,
    "country": "xx",
-   "blurb": "Symphonic death-prog: la summa della band di Simone Simons",
+   "blurb": "Symphonic death-prog: the summa of Simone Simons's band",
    "startHere": false,
    "id": "epica-design-your-universe",
    "artworkUrl": "https://i.discogs.com/3gxEw2wq34pg1-iX0--oTjElCBqN4-t-V75Vpk2VKdc/rs:fit/g:sm/q:90/h:652/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Njgy/NjctMTUzNDA1NjIz/OS0xNDM0LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Gothic metal grew out of Britain's early-1990s death-doom scene, with Paradise Lost shifting from extreme metal toward slower, melodic, and increasingly gothic songwriting on albums like 'Icon' and 'Draconian Times,' while America's Type O Negative fused doom weight with dark humor and romantic bombast on 'Bloody Kisses.' Norway's Theatre of Tragedy codified the influential \"beauty and the beast\" vocal contrast between soprano and death growl, a template quickly adopted across the emerging scene.\n\nSymphonic metal crystallized through Nightwish, whose classically trained vocalist Tarja Turunen paired operatic singing with full orchestration and power metal energy, achieving massive mainstream success across Europe with 'Oceanborn' and 'Once.' Sweden's Therion built entire albums around choir and orchestra as compositional equals to guitar, while a wave of bands, Within Temptation, Epica, Sirenia, Tristania, Lacuna Coil, and the more extreme Cradle of Filth and Dimmu Borgir, spread the sound across the Netherlands, Italy, and beyond, cementing gothic and symphonic metal as one of European metal's most durable, internationally successful subgenres."
 }

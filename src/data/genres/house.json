@@ -7,14 +7,14 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "House: 21 album essenziali.",
+ "intro": "House music grew out of Chicago's early-1980s post-disco DJ culture, where Frankie Knuckles and other Warehouse club DJs looped disco breaks and drum machines into a stripped-down, hypnotic four-on-the-floor sound. Larry Heard's deep house and Marshall Jefferson's tracks defined its founding vocabulary, and by the late 1980s the sound had crossed the Atlantic to reshape British and European club culture entirely. Decades later house remains dance music's most durable and endlessly reinvented foundation.",
  "albums": [
   {
    "artist": "Fingers Inc.",
    "title": "Another Side",
    "year": 1988,
    "country": "us",
-   "blurb": "Larry Heard e Robert Owens: il primo grande album house, deep per sempre",
+   "blurb": "Larry Heard and Robert Owens: the first great house album, deep forever",
    "id": "fingers-inc-another-side",
    "artworkUrl": "https://i.discogs.com/cck7wwPjRVa5P7TKYLvgg0gSZTKffiK9ULTMahhxSDw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTct/MTQ1ODI3MjcwMC03/NjMyLmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Silentintroduction",
    "year": 1997,
    "country": "us",
-   "blurb": "Detroit house come blues: campioni sporchi, groove e orgoglio nero",
+   "blurb": "Detroit house as blues: dirty samples, groove, and Black pride",
    "id": "moodymann-silentintroduction",
    "artworkUrl": "https://i.discogs.com/06tNSoQfieSC49S0FP0jYihqWTud2_kJKwaIviNsNWw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjUt/MTQwNDExOTA5NC03/OTg4LmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "The House Sound of Chicago",
    "year": 1986,
    "country": "us",
-   "blurb": "La compilation che battezza il genere e lo esporta in Europa",
+   "blurb": "The compilation that names the genre and exports it to Europe",
    "startHere": true,
    "id": "aavv-the-house-sound-of-chicago"
   },
@@ -41,7 +41,7 @@
    "title": "Settle",
    "year": 2013,
    "country": "gb",
-   "blurb": "La UK house torna in classifica: porta d'ingresso moderna al genere",
+   "blurb": "UK house returns to the charts: a modern gateway into the genre",
    "id": "disclosure-settle",
    "artworkUrl": "https://i.discogs.com/exjkBUGwU0w9bKDlKMQh506T1eCs7ovJigYJ2wGt260/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTg2/NzUtMTY5OTQxNDkz/OS05ODA2LmpwZWc.jpeg"
   },
@@ -50,7 +50,7 @@
    "title": "Ammnesia",
    "year": 1989,
    "country": "us",
-   "blurb": "Can You Feel It e dintorni: il suono che definisce la deep house",
+   "blurb": "Can You Feel It and beyond: the sound that defines deep house",
    "startHere": false,
    "id": "mr-fingers-ammnesia",
    "artworkUrl": "https://i.discogs.com/a5_jpGg_4-iFacbU7Cag-i1HSlXgM2kRiFnt-re7taY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTgt/MTU0MzUzMjAwMC0x/Mjc0LmpwZWc.jpeg"
@@ -60,7 +60,7 @@
    "title": "First Floor",
    "year": 1998,
    "country": "us",
-   "blurb": "House ruvida e lentissima: il tempo dilatato secondo Sound Signature",
+   "blurb": "Raw, super slow house: time dilated according to Sound Signature",
    "startHere": false,
    "id": "theo-parrish-first-floor",
    "artworkUrl": "https://i.discogs.com/iJ9E7oHUWfyuxY4cFizZpTIxFVpALuxldwmMkCuUHC4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTEt/MTY3MTI3NjY0MC00/OTI0LmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Midtown 120 Blues",
    "year": 2008,
    "country": "us",
-   "blurb": "La deep house come memoria e critica: il capolavoro di Terre Thaemlitz",
+   "blurb": "Deep house as memory and critique: Terre Thaemlitz's masterpiece",
    "startHere": false,
    "id": "dj-sprinkles-midtown-120-blues",
    "artworkUrl": "https://i.discogs.com/dSSb0A6OmwIFwXOvE7QJrHMORgBEL7ZvOqixsl2LuWA/rs:fit/g:sm/q:90/h:504/w:504/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzUy/MzgtMTIzNTg1OTY4/My5qcGVn.jpeg"
@@ -80,7 +80,7 @@
    "title": "Nuyorican Soul",
    "year": 1997,
    "country": "us",
-   "blurb": "La house incontra salsa e jazz: progetto massimalista riuscito",
+   "blurb": "House meets salsa and jazz: a maximalist project that works",
    "startHere": false,
    "id": "masters-at-work-nuyorican-soul",
    "artworkUrl": "https://i.discogs.com/Nz28lh3GQhJmD1NKGFt3ZrfYWeM_Sln4pX2EkWlUib8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzc0/LTE1ODU4MTUxNTYt/NTU0My5qcGVn.jpeg"
@@ -90,7 +90,7 @@
    "title": "Around the House",
    "year": 1998,
    "country": "gb",
-   "blurb": "Microcampioni domestici e voce di Dani Siciliano: house d'autore",
+   "blurb": "Domestic micro-samples and Dani Siciliano's voice: auteur house",
    "startHere": false,
    "id": "herbert-around-the-house",
    "artworkUrl": "https://i.discogs.com/XyY5hvuSJKwDK-gM-DB2R9ON0DAIBVxJAgUPO73Q2d8/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2ODgx/LTEyODMwODI0ODQu/anBlZw.jpeg"
@@ -100,7 +100,7 @@
    "title": "Remedy",
    "year": 1999,
    "country": "gb",
-   "blurb": "House massimalista e carnevalesca: il singolo perfetto ripetuto per un album",
+   "blurb": "Carnivalesque, maximalist house: the perfect single, repeated across an album",
    "startHere": false,
    "id": "basement-jaxx-remedy",
    "artworkUrl": "https://i.discogs.com/931E6u4QvLjNKBgqFQfqWed46Jg6DFcxK_VpyRnI6hQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzct/MTIwNDYwMzA0Ni5q/cGVn.jpeg"
@@ -110,7 +110,7 @@
    "title": "Sceneries Not Songs, Volume One",
    "year": 1994,
    "country": "us",
-   "blurb": "Heard in modalità paesaggista: deep house come musica da camera",
+   "blurb": "Heard in landscape mode: deep house as chamber music",
    "startHere": false,
    "id": "larry-heard-sceneries-not-songs-volume-one",
    "artworkUrl": "https://i.discogs.com/Z1qc50lREwqLmshgZvr7RMXP5cS5i1iRWkEjilwRLFo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYz/MzI0LTE2MDA5OTM4/ODUtNjk1OS5qcGVn.jpeg"
@@ -120,7 +120,7 @@
    "title": "Cerebral Hemispheres",
    "year": 2018,
    "country": "us",
-   "blurb": "Il ritorno del maestro: eleganza intatta trent'anni dopo",
+   "blurb": "The master's return: elegance intact thirty years later",
    "startHere": false,
    "id": "mr-fingers-cerebral-hemispheres",
    "artworkUrl": "https://i.discogs.com/jnGvGbsXzNej2MqEnvsO9_QK25pqdsjAxoKIG7LZSWU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODcz/MjEzLTE1MjQxNTE2/ODctMTM1OC5qcGVn.jpeg"
@@ -130,7 +130,7 @@
    "title": "Forevernevermore",
    "year": 2000,
    "country": "us",
-   "blurb": "KDJ approfondisce la formula: gospel, jazz e polvere di vinile",
+   "blurb": "KDJ deepens the formula: gospel, jazz, and vinyl dust",
    "startHere": false,
    "id": "moodymann-forevernevermore",
    "artworkUrl": "https://i.discogs.com/cj1gmb5-vdegg4H1ME-c9vURocm_oD9yG4KuIebXFag/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTUt/MDAyLmpwZw.jpeg"
@@ -140,7 +140,7 @@
    "title": "Paradise",
    "year": 1989,
    "country": "us",
-   "blurb": "Kevin Saunderson in versione pop: Good Life e Big Fun, techno-house radiosa",
+   "blurb": "Kevin Saunderson in pop mode: Good Life and Big Fun, radiant techno-house",
    "startHere": false,
    "id": "inner-city-paradise",
    "artworkUrl": "https://i.discogs.com/BLf9Sl_AO1rL43MTghOFF2T7WjRzAncnSllGvNu10_A/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM2/LTE0NjEwMDc2MDMt/Mzk5Ny5qcGVn.jpeg"
@@ -150,7 +150,7 @@
    "title": "Foundation",
    "year": 1989,
    "country": "us",
-   "blurb": "La house canta col falsetto Philly: il primo album house su major",
+   "blurb": "House sings with a Philly falsetto: the first house album on a major label",
    "startHere": false,
    "id": "ten-city-foundation",
    "artworkUrl": "https://i.discogs.com/xayF5NScoC0hieZfMTA7WdLGPeIIL2onoBW9QtZpFqg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTM2/NS0xNjA1NTE1MDc3/LTI0MDAuanBlZw.jpeg"
@@ -160,7 +160,7 @@
    "title": "World Clique",
    "year": 1990,
    "country": "us",
-   "blurb": "Groove Is in the Heart: la house diventa pop psichedelico newyorkese",
+   "blurb": "Groove Is in the Heart: house becomes New York psychedelic pop",
    "startHere": false,
    "id": "deee-lite-world-clique",
    "artworkUrl": "https://i.discogs.com/8TMRvMY5svRvl0_Lh9UekrLGMIdIIe1j_9sSve_z2vU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTY1/NjEtMTI4NDQ1Mzcw/MC5qcGVn.jpeg"
@@ -170,7 +170,7 @@
    "title": "Virgo",
    "year": 1989,
    "country": "us",
-   "blurb": "Chicago deep house rarefatta: culto assoluto dei collezionisti",
+   "blurb": "Rarefied Chicago deep house: an absolute collector's cult record",
    "startHere": false,
    "id": "virgo-virgo",
    "artworkUrl": "https://i.discogs.com/TNdtUp6BiIPq_VGpe6CvzGYgbciya3_CKPa64e49nr8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNDIw/LTE0NTg2MDQ4NDQt/NTg0Mi5qcGVn.jpeg"
@@ -180,7 +180,7 @@
    "title": "Beyond the Mix",
    "year": 1991,
    "country": "us",
-   "blurb": "Il Padrino in studio: The Whistle Song e l'eleganza del Warehouse",
+   "blurb": "The Godfather in the studio: The Whistle Song and the Warehouse's elegance",
    "startHere": false,
    "id": "frankie-knuckles-beyond-the-mix",
    "artworkUrl": "https://i.discogs.com/YjjAJaVjMj-ZY2d43QV5k__Ljv8Qte8buJCymEx3xrE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDQ3/NS0xNDc1MTY1MDYz/LTE0NDEuanBlZw.jpeg"
@@ -190,7 +190,7 @@
    "title": "Just Ask the Lonely",
    "year": 2005,
    "country": "us",
-   "blurb": "Detroit senza compromessi: grezzo, diretto, autoprodotto",
+   "blurb": "Detroit without compromise: raw, direct, self-produced",
    "startHere": false,
    "id": "omar-s-just-ask-the-lonely",
    "artworkUrl": "https://i.discogs.com/kY2vvGzHE73HAEfBya8xOp_HerzD9fMvbyiC_M--d2U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzEw/NC0xMjA3NzE0MTY2/LmpwZWc.jpeg"
@@ -200,7 +200,7 @@
    "title": "Spaces and Places",
    "year": 2022,
    "country": "us",
-   "blurb": "Il re del deep garage registra nei club che ama: mestiere purissimo",
+   "blurb": "The king of deep garage records in the clubs he loves: pure craft",
    "startHere": false,
    "id": "kerri-chandler-spaces-and-places",
    "artworkUrl": "https://i.discogs.com/WaNs6b207koEZxbIijBRThsunaKq1OW7SV-g7YrP-Ak/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTA3/NzEyLTE2NjgwMDQx/MzEtOTc3MS5qcGVn.jpeg"
@@ -210,10 +210,11 @@
    "title": "Swim",
    "year": 2010,
    "country": "ca",
-   "blurb": "House liquida in formato canzone: il crossover indie meglio riuscito",
+   "blurb": "Liquid house in song form: the best-executed indie crossover",
    "startHere": false,
    "id": "caribou-swim",
    "artworkUrl": "https://i.discogs.com/MwGnRE1mCQHKR7GRYRo-AC3PkFtVCx9GrNkHoRWdbYs/rs:fit/g:sm/q:90/h:560/w:570/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzUy/NDUtMTM2OTIzNjc4/MS04MTgxLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "House emerged from Chicago's Warehouse club scene in the early 1980s, where DJ Frankie Knuckles extended disco's rhythmic backbone with drum machines and edits, giving the genre its name and its foundational four-on-the-floor template. Larry Heard, recording as Mr. Fingers and with vocalist Robert Owens in Fingers Inc., pioneered deep house's warmer, jazzier variant on tracks like 'Can You Feel It,' while the 1986 compilation 'The House Sound of Chicago' exported the sound to Britain and Europe, sparking an entirely new club culture almost overnight.\n\nDetroit and New York developed parallel strands: Kevin Saunderson's Inner City brought techno-house pop crossover success, Ten City fused house with Philadelphia soul vocals, and later, Moodymann and Theo Parrish's raw, sample-heavy Detroit house treated the genre as a vehicle for Black musical memory and identity. New York's garage-adjacent deep house, epitomized by Frankie Knuckles and later DJ Sprinkles's politically charged 'Midtown 120 Blues,' emphasized soulful vocals and gospel-tinged chords. The 2000s and 2010s brought further crossbreeding, from Herbert's sample-based art-house and Basement Jaxx's carnival maximalism to Disclosure's chart-topping UK revival, proving house's simple, repetitive formula endlessly adaptable across generations and continents."
 }

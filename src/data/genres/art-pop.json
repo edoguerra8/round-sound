@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Art Pop: 16 album essenziali.",
+ "intro": "Art pop treats the pop song as a canvas for formal experiment, pulling in classical arrangement, avant-garde production, and confessional theatricality without abandoning melody. It runs from the studio-bound ambition of the late 1970s British art-rock generation to the laptop-era auteurs of today, prizing singular voice over trend.",
+ "history": "Art pop's modern lineage begins with Kate Bush, whose teenage debut fused literary imagination with operatic vocal control, and who pushed further into Fairlight synthesis and multi-tracked voice on her boldest 1980s records. Peter Gabriel and Scott Walker carried similar ambitions from prog and orchestral pop into stranger territory, proving art-song could still chart. Björk became the genre's defining figure through the 1990s, moving from house and jazz on her debut to volcanic strings and glitch-laced intimacy, always treating the studio itself as an instrument.\n\nThe 2000s and 2010s saw a second wave: Julia Holter's chamber-pop dreamscapes, St. Vincent's alien funk guitar, and Perfume Genius's devotional fragility all extended the tradition into indie and queer pop spaces, while Fiona Apple and Tori Amos anchored a confessional, piano-driven American strand. Caroline Polachek later folded avant-garde vocal technique into glossy hyperpop-adjacent production. Across five decades, art pop's legacy is its insistence that pop can be both emotionally direct and formally radical at once.",
  "albums": [
   {
    "artist": "Björk",
    "title": "Homogenic",
    "year": 1997,
    "country": "is",
-   "blurb": "Archi e beat vulcanici: l'art pop elettronico al suo vertice emotivo.",
+   "blurb": "Strings and volcanic beats: electronic art pop at its emotional peak",
    "id": "bjork-homogenic",
    "artworkUrl": "https://i.discogs.com/RRWB8wK6UGBNcOEIY-jAoW2MCAtItp3DNvA635FPFJQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MjYz/LTE0OTcyMTQ5MTgt/OTM1Mi5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Post",
    "year": 1995,
    "country": "is",
-   "blurb": "Eclettismo totale da big band a techno: la porta d'ingresso ideale.",
+   "blurb": "Total eclecticism from big band to techno: the ideal entry point",
    "startHere": true,
    "id": "bjork-post",
    "artworkUrl": "https://i.discogs.com/7ScGSs8q1KauOvaEHJN-Jj4F0EWpNImN3EtWNcnUqkM/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNTE0/NzUtMTUzMjUyNjg2/Ny01Nzk0LmpwZWc.jpeg"
@@ -33,7 +34,7 @@
    "title": "Fetch the Bolt Cutters",
    "year": 2020,
    "country": "us",
-   "blurb": "Percussioni domestiche e furia lucida: l'art pop del nuovo decennio.",
+   "blurb": "Domestic percussion and lucid fury: art pop for a new decade",
    "id": "fiona-apple-fetch-the-bolt-cutters",
    "artworkUrl": "https://i.discogs.com/p0ybFuInc2GWw8ra0HXk6Wv94Vw-h5d5uWaNrUlfijs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjM0/MDMxLTE1OTYyODQ3/NzUtODA4MS5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "The Dreaming",
    "year": 1982,
    "country": "gb",
-   "blurb": "Il suo disco più folle: Fairlight, voci multiple e zero compromessi.",
+   "blurb": "Her wildest record: Fairlight synthesis, layered voices, zero compromise",
    "startHere": false,
    "id": "kate-bush-the-dreaming",
    "artworkUrl": "https://i.discogs.com/zBsOgAalJYzSCG61NjUtV5Pqvd_qeJ8IxejvteJPjEE/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTM4/NC0xNjYxNjc2MjIw/LTE4OTguanBlZw.jpeg"
@@ -52,7 +53,7 @@
    "title": "Vespertine",
    "year": 2001,
    "country": "is",
-   "blurb": "Microsuoni e intimità invernale: il suo album più coeso.",
+   "blurb": "Micro-sound and winter intimacy: her most cohesive album",
    "startHere": false,
    "id": "bjork-vespertine",
    "artworkUrl": "https://i.discogs.com/ybShQMk-NUhzeRLhM7hX_7hvPxuyrVOdU8CyXItwlMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NDM0/MjktMTQ1OTk0MDQ3/Ny0xMDQ1LmpwZWc.jpeg"
@@ -62,7 +63,7 @@
    "title": "Have You in My Wilderness",
    "year": 2015,
    "country": "us",
-   "blurb": "Camera, jazz e sogno: il suo disco più accessibile e amato dalla critica.",
+   "blurb": "Chamber tones, jazz, and dream logic: her most accessible, critic-loved record",
    "startHere": false,
    "id": "julia-holter-have-you-in-my-wilderness",
    "artworkUrl": "https://i.discogs.com/fqKosM6O2_Fdgvcqc-Kz76xt5g6KdWOovhLVOmDAy6A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTQ1/OTgtMTcxNDA4MTQ4/NS0zNzA0LmpwZWc.jpeg"
@@ -72,7 +73,7 @@
    "title": "The Kick Inside",
    "year": 1978,
    "country": "gb",
-   "blurb": "Debutto a 19 anni con Wuthering Heights: talento già interamente formato.",
+   "blurb": "Debut at 19 with Wuthering Heights: talent already fully formed",
    "startHere": false,
    "id": "kate-bush-the-kick-inside",
    "artworkUrl": "https://i.discogs.com/XZvjzv1I0S-rfdcoeKE6LIXxOI8-wEzff0fRGweFrr0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDM3/NC0xNDExNDA3MjA5/LTc1ODcuanBlZw.jpeg"
@@ -82,7 +83,7 @@
    "title": "Debut",
    "year": 1993,
    "country": "is",
-   "blurb": "House, jazz e meraviglia: l'inizio della carriera solista.",
+   "blurb": "House, jazz, and wonder: the start of her solo career",
    "startHere": false,
    "id": "bjork-debut",
    "artworkUrl": "https://i.discogs.com/bCJQ-Z6z_XNcsNQHpgmFYUWQGFinSgjgrFGZnBpTPkM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMDI4/LTE3MDM5ODA5OTQt/ODg0Mi5wbmc.jpeg"
@@ -92,7 +93,7 @@
    "title": "So",
    "year": 1986,
    "country": "gb",
-   "blurb": "L'arte incontra il mainstream senza tradirsi: Sledgehammer e In Your Eyes.",
+   "blurb": "Art meets mainstream without selling out: Sledgehammer and In Your Eyes",
    "startHere": false,
    "id": "peter-gabriel-so",
    "artworkUrl": "https://i.discogs.com/Op1iGkeUJqRVJFBBl9VdrtQl5SehXFKipHT_GXJMfkA/rs:fit/g:sm/q:90/h:584/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NjAz/Mi0xNDY1OTA5MTIw/LTU5MDYuanBlZw.jpeg"
@@ -102,7 +103,7 @@
    "title": "No Shape",
    "year": 2017,
    "country": "us",
-   "blurb": "Fragilità trasfigurata in esplosioni di suono: art pop devozionale.",
+   "blurb": "Fragility transfigured into bursts of sound: devotional art pop",
    "startHere": false,
    "id": "perfume-genius-no-shape",
    "artworkUrl": "https://i.discogs.com/l_IsmaqxN_THrXDfPDhauOa1nzKrFCN4UGUpNUPYYes/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjI0/NzIzLTE1MDAxMzk2/ODgtOTA0OS5qcGVn.jpeg"
@@ -112,7 +113,7 @@
    "title": "Pang",
    "year": 2019,
    "country": "us",
-   "blurb": "Voce come strumento d'avanguardia su songwriting cristallino.",
+   "blurb": "Voice as avant-garde instrument over crystalline songwriting",
    "startHere": false,
    "id": "caroline-polachek-pang",
    "artworkUrl": "https://i.discogs.com/EGDmDyOHD-MW3v6hNM9BwIGbU1NfMB95Dfsy1LQ-_pY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzA3/NTk4LTE3NTU0Njcx/NjctODU0My5qcGVn.jpeg"
@@ -122,7 +123,7 @@
    "title": "Tilt",
    "year": 1995,
    "country": "us",
-   "blurb": "Il crooner diventato avanguardia pura: blocchi di suono e testi criptici.",
+   "blurb": "The crooner turned pure avant-garde: blocks of sound and cryptic lyrics",
    "startHere": false,
    "id": "scott-walker-tilt",
    "artworkUrl": "https://i.discogs.com/Ynssvmmom48gp1AorvMX0MrmB9zWA5byAAi3XQOpiPQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODk5/Mi0xMjU2MzQ5MTc2/LmpwZWc.jpeg"
@@ -132,7 +133,7 @@
    "title": "Aerial",
    "year": 2005,
    "country": "gb",
-   "blurb": "Doppio ritorno dopo 12 anni: luce domestica e suite del cielo.",
+   "blurb": "Double comeback after 12 years: domestic light and a suite about the sky",
    "startHere": false,
    "id": "kate-bush-aerial",
    "artworkUrl": "https://i.discogs.com/7NRXyFF5gDfG3xadVpP-YMkG57ptAnPn7nwAqkTu6b8/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1OTEw/MS0xMzk1NDMyMTMw/LTg5MjMuanBlZw.jpeg"
@@ -142,7 +143,7 @@
    "title": "Little Earthquakes",
    "year": 1992,
    "country": "us",
-   "blurb": "Piano e confessione radicale: la discendenza di Kate Bush in America.",
+   "blurb": "Piano and radical confession: Kate Bush's American descendant",
    "startHere": false,
    "id": "tori-amos-little-earthquakes",
    "artworkUrl": "https://i.discogs.com/WqW0lbNIM9HNB11It-0XBc8044PiWblTvawLoREmOmU/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4ODYw/MzQtMTQ1MDUzNDQ2/OC02NzY0LmpwZWc.jpeg"
@@ -152,7 +153,7 @@
    "title": "When the Pawn...",
    "year": 1999,
    "country": "us",
-   "blurb": "Jon Brion e arrangiamenti obliqui: la maturità precoce di Apple.",
+   "blurb": "Jon Brion and oblique arrangements: Apple's precocious maturity",
    "startHere": false,
    "id": "fiona-apple-when-the-pawn",
    "artworkUrl": "https://i.discogs.com/fpiqL_UAuv3NMZiniPf0wx6jYF5GODF1rRK6TpDR2sQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njg4/NjkyLTE1OTcxMTI5/NTktMjE1Ni5qcGVn.jpeg"
@@ -162,7 +163,7 @@
    "title": "St. Vincent",
    "year": 2014,
    "country": "us",
-   "blurb": "Funk alieno e chitarre trattate: la consacrazione.",
+   "blurb": "Alien funk and treated guitars: the breakthrough that sealed it",
    "startHere": false,
    "id": "st-vincent-st-vincent",
    "artworkUrl": "https://i.discogs.com/-XQc1K3W4zMiCFzOWcKV2wmS9-s0QN72NmQ17J5IP_g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MzM4/MjktMTM5MzI1NDA0/Ni0yMDk4LmpwZWc.jpeg"

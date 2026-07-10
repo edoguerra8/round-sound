@@ -7,14 +7,15 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Pionieri & Library Music: 22 album essenziali.",
+ "intro": "Electronic music's pioneers worked in university studios, film labs and library-music production houses through the 1950s-70s, treating oscillators, tape manipulation and the earliest synthesizers as radical new instruments. From Stockhausen's academic electroacoustics to library-music composers scoring stock footage no one would ever credit, this room traces electronic sound's improbable path from the avant-garde into everyday media.",
+ "history": "Electronic music's earliest currents split between academic studios and popular experimentation. Pierre Schaeffer and Pierre Henry's musique concrète in Paris treated recorded sound itself as raw material, while Karlheinz Stockhausen's Cologne studio work fused synthesized tones with manipulated voice. In America, the Barrons scored Forbidden Planet with entirely electronic circuitry, and Wendy Carlos's Switched-On Bach proved the Moog synthesizer could be commercially viable, selling beyond anyone's expectations.\n\nParallel to these academic and pop breakthroughs, library music -- pre-recorded stock music licensed anonymously for film, television and advertising -- became an unlikely refuge for experimentation. Composers like Piero Umiliani in Italy and the collective at the BBC Radiophonic Workshop produced adventurous electronic and funk-inflected scores under studio contracts, rarely crediting themselves. Figures like Bruce Haack, Raymond Scott and Mort Garson blurred novelty pop, children's records and serious synthesis, work later rediscovered by crate diggers and reissue labels as a hidden lineage connecting the avant-garde directly to ambient, synth-pop and hip-hop's sampled future.",
  "albums": [
   {
    "artist": "Karlheinz Stockhausen",
    "title": "Kontakte",
    "year": 1960,
    "country": "de",
-   "blurb": "Elettronica e percussioni fuse in un continuum: il big bang della musica su nastro",
+   "blurb": "Electronics and percussion fused in one continuum: the big bang of tape music",
    "startHere": true,
    "id": "karlheinz-stockhausen-kontakte",
    "artworkUrl": "https://i.discogs.com/ClbYU3eArDzFQ3bU8JkNvjButMlXndoxV_pC1lA7WS0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzIw/MjItMTMyMzM0OTE5/OC5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Silver Apples of the Moon",
    "year": 1967,
    "country": "us",
-   "blurb": "Il Buchla in forma d'album: la prima elettronica commissionata per il vinile",
+   "blurb": "The Buchla as an album: the first electronic work commissioned for vinyl",
    "id": "morton-subotnick-silver-apples-of-the-moon",
    "artworkUrl": "https://i.discogs.com/_KIjpYAhbdgqnb6QUiRq3J4gXvI63EgK1gn9N7Z_cSw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwOTc3/LTEzMzAwNjE0Nzku/anBlZw.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Switched-On Bach",
    "year": 1968,
    "country": "us",
-   "blurb": "Bach come cavallo di Troia: il Moog conquista le classifiche e gli studi",
+   "blurb": "Bach as a Trojan horse: the Moog conquers the charts and the studios",
    "id": "wendy-carlos-switched-on-bach",
    "artworkUrl": "https://i.discogs.com/XP1Qg1enyed0p7k_H3Lj3vRAUnN2q8dsJTqqRqiGQrQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NjI0/NC0xNjI0MzA4MjA2/LTk0NDYuanBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "BBC Radiophonic Music",
    "year": 1968,
    "country": "gb",
-   "blurb": "Derbyshire e soci: l'avanguardia entra nei salotti via sigle radiofoniche",
+   "blurb": "Derbyshire and company: the avant-garde enters living rooms via radio idents",
    "id": "bbc-radiophonic-workshop-bbc-radiophonic-music",
    "artworkUrl": "https://i.discogs.com/vuqMS-g7XRAYlwWU_57m-q2FiUii_cjJ4Q8fgm5Rf0Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDc2/NzAtMTU1NzU3NTM0/My01ODEwLnBuZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "An Electric Storm",
    "year": 1969,
    "country": "gb",
-   "blurb": "Derbyshire in versione pop lisergica: psichedelia su nastro senza chitarre",
+   "blurb": "Derbyshire in lysergic pop mode: psychedelia on tape with no guitars",
    "id": "white-noise-an-electric-storm",
    "artworkUrl": "https://i.discogs.com/bL4fzwNAxJLxAUD50RAnqTVAssJgkX1E839EvXopDD8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njcy/Ny0xMjg2MjM0ODk2/LnBuZw.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Gesang der Jünglinge",
    "year": 1956,
    "country": "de",
-   "blurb": "Voce di fanciullo e sinusoidi: la prima grande opera elettroacustica",
+   "blurb": "A boy's voice and sine tones: the first great electroacoustic work",
    "startHere": false,
    "id": "karlheinz-stockhausen-gesang-der-junglinge",
    "artworkUrl": "https://i.discogs.com/kXz-W0hNX04EV_3YEkZ7NsBA2GzVadn03R2YKMwioC0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTQy/MzctMTMzMzQ2NTEy/NS5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "Symphonie pour un homme seul",
    "year": 1950,
    "country": "fr",
-   "blurb": "Il manifesto della musique concrète: il rumore diventa materiale musicale",
+   "blurb": "The manifesto of musique concrète: noise becomes musical material",
    "startHere": false,
    "id": "pierre-schaeffer-pierre-henry-symphonie-pour-un-homme-seul",
    "artworkUrl": "https://i.discogs.com/tzzqqafxfemZQ_WF1km5KANCdaDINviQTDaO3Z1FECI/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzU2/My0xNTI3OTU2MzYw/LTcxMTcuanBlZw.jpeg"
@@ -80,7 +81,7 @@
    "title": "Forbidden Planet OST",
    "year": 1956,
    "country": "us",
-   "blurb": "Prima colonna sonora interamente elettronica: circuiti che cantano e muoiono",
+   "blurb": "The first entirely electronic film score: circuits that sing and die",
    "startHere": false,
    "id": "louis-bebe-barron-forbidden-planet-ost",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d20/h02/s05.ulrcpeic.jpg/600x600bb.jpg",
@@ -91,7 +92,7 @@
    "title": "A Rainbow in Curved Air",
    "year": 1969,
    "country": "us",
-   "blurb": "Organi e nastri in loop: il minimalismo che genera ambient e kosmische",
+   "blurb": "Organs and tape loops: the minimalism that spawns ambient and kosmische",
    "startHere": false,
    "id": "terry-riley-a-rainbow-in-curved-air",
    "artworkUrl": "https://i.discogs.com/uUPT1YKX-Zk3kFS8eUc-DzxrEMzOKhtUji9hXzi3aq0/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzg3/NzYtMTQ5MTUzMzc5/My0yMzcyLmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "De Natura Sonorum",
    "year": 1975,
    "country": "fr",
-   "blurb": "Vertice dell'acusmatica GRM: microsuoni scolpiti con precisione chirurgica",
+   "blurb": "The peak of GRM acousmatics: micro-sounds carved with surgical precision",
    "startHere": false,
    "id": "bernard-parmegiani-de-natura-sonorum",
    "artworkUrl": "https://i.discogs.com/r_wswJyhTaYVx5-HVHFj0SzGxzWrTGqp-AV8GZim0t8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODI5/NzQtMTQ1ODU1Njg3/MC0xNjc4LmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "To-Day's Sound",
    "year": 1973,
    "country": "it",
-   "blurb": "Library italiana al vertice: funk, Moog e scrittura da maestro dello studio",
+   "blurb": "Italian library music at its peak: funk, Moog and masterly studio writing",
    "startHere": false,
    "id": "piero-umiliani-to-day-s-sound",
    "artworkUrl": "https://i.discogs.com/kFyHMWhfopOSPPdVMio0i2M_uJZlSr20oY9T8cygQp0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzI4/MzUtMTQzMjEzMDA0/MC0yMzUxLmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Messe pour le temps présent",
    "year": 1967,
    "country": "fr",
-   "blurb": "La concrète incontra il beat: Psyché Rock verrà saccheggiata per decenni",
+   "blurb": "Concrète meets the beat: Psyché Rock will be plundered for decades",
    "startHere": false,
    "id": "pierre-henry-michel-colombier-messe-pour-le-temps-present",
    "artworkUrl": "https://i.discogs.com/KgqzN14E0ujMWxgZW4Aq23NO_Os30rp0absWxsOQoh8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODQ4/My0xMTA5MzMzMTE1/LmpwZw.jpeg"
@@ -131,7 +132,7 @@
    "title": "Soothing Sounds for Baby Vol. 1",
    "year": 1962,
    "country": "us",
-   "blurb": "Ambient e minimalismo con decenni d'anticipo, travestiti da ninnenanne",
+   "blurb": "Ambient and minimalism decades ahead of their time, disguised as lullabies",
    "startHere": false,
    "id": "raymond-scott-soothing-sounds-for-baby-vol-1",
    "artworkUrl": "https://i.discogs.com/wI6uRkJPEByQWghIYQPm94oewg8zFZOSftlSLxf3TQM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNDYy/LTE2MTU3NjUxNTYt/OTgzMy5qcGVn.jpeg"
@@ -141,7 +142,7 @@
    "title": "Song of the Second Moon",
    "year": 1968,
    "country": "xx",
-   "blurb": "Space age olandese: pop elettronico quando i computer erano fantascienza",
+   "blurb": "Dutch space age: electronic pop when computers were science fiction",
    "startHere": false,
    "id": "tom-dissevelt-kid-baltan-song-of-the-second-moon",
    "artworkUrl": "https://i.discogs.com/Hfh5lv0oVKWRRu63cLSQMqv9OsTtKhf720ByZxD0rCo/rs:fit/g:sm/q:90/h:432/w:444/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MzE3/Ny0xMzgzMzQyNjYy/LTUyNDQuanBlZw.jpeg"
@@ -151,7 +152,7 @@
    "title": "The In Sound from Way Out!",
    "year": 1966,
    "country": "us",
-   "blurb": "Moog e nastri al servizio del novelty pop: allegria sperimentale contagiosa",
+   "blurb": "Moog and tape in the service of novelty pop: infectious experimental joy",
    "startHere": false,
    "id": "perrey-kingsley-the-in-sound-from-way-out",
    "artworkUrl": "https://i.discogs.com/6hZYg6U7l_3zw_oGbxwOhNxOnIMCg1OeDVcBxEcgz_4/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMzI2/MjUtMTM1Mjk5MzEw/MS03OTk5LmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "The Electric Lucifer",
    "year": 1970,
    "country": "us",
-   "blurb": "Psichedelia elettronica artigianale tra pop, vocoder e teologia fai-da-te",
+   "blurb": "Handmade electronic psychedelia between pop, vocoder and DIY theology",
    "startHere": false,
    "id": "bruce-haack-the-electric-lucifer",
    "artworkUrl": "https://i.discogs.com/tr9ffJeMLqrFm8UDZ0STMhr1VrnCIuwXSS9ew4V1RSY/rs:fit/g:sm/q:90/h:597/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjc1/NjQtMTQxODM1NjIw/OS02NzU5LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Zero Time",
    "year": 1971,
    "country": "us",
-   "blurb": "Il mega-synth TONTO in azione: il suono che Stevie Wonder farà suo",
+   "blurb": "The mega-synth TONTO in action: the sound Stevie Wonder would make his own",
    "startHere": false,
    "id": "tonto-s-expanding-head-band-zero-time",
    "artworkUrl": "https://i.discogs.com/o6KDdFzSR2g-IR3ICJcYDp3lpuFrk7kOT_urOlF5VyM/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTUw/ODktMTE5MzU5MDQw/Ni5qcGVn.jpeg"
@@ -181,7 +182,7 @@
    "title": "Persepolis",
    "year": 1972,
    "country": "gr",
-   "blurb": "Muro elettroacustico monumentale: l'estremismo sonoro prima dell'industrial",
+   "blurb": "A monumental electroacoustic wall: extremity before industrial music existed",
    "startHere": false,
    "id": "iannis-xenakis-persepolis",
    "artworkUrl": "https://i.discogs.com/ZzmYMBHcYbNfA3JdDp6hcDudnh20HZL8CNYk_UW6EWs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTEy/ODE3LTE1MDY0MTk3/NTMtOTAzMC5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "Synthi Time",
    "year": 1971,
    "country": "it",
-   "blurb": "Solo sintetizzatore EMS: bozzetti library che anticipano synth-pop e ambient",
+   "blurb": "Solo EMS synthesizer: library sketches anticipating synth-pop and ambient",
    "startHere": false,
    "id": "piero-umiliani-synthi-time",
    "artworkUrl": "https://i.discogs.com/I_6LPMnNEbzp5L29wrARcKZRxGq6j6-SSVYl0hgwc6o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMjYw/NDktMTM4MjQ4MjAy/Mi01MzQ5LmpwZWc.jpeg"
@@ -201,7 +202,7 @@
    "title": "Prisma Sonoro",
    "year": 1974,
    "country": "it",
-   "blurb": "Il fischiatore di Morricone tra synth e chitarre: library ipnotica e rara",
+   "blurb": "Morricone's whistler between synths and guitars: hypnotic, rare library music",
    "startHere": false,
    "id": "alessandro-alessandroni-prisma-sonoro",
    "artworkUrl": "https://i.discogs.com/wh9NNJj-x4aHsTZm8Dc_CZotU0zpRB2cyyKfHAUqeQQ/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTMw/NDEtMTUxMzI4ODQ1/OS03NDU1LmpwZWc.jpeg"
@@ -211,7 +212,7 @@
    "title": "Mother Earth's Plantasia",
    "year": 1976,
    "country": "us",
-   "blurb": "Moog per le piante: dolcezza sintetica riscoperta come classico di culto",
+   "blurb": "Moog for plants: synthetic sweetness rediscovered as a cult classic",
    "startHere": false,
    "id": "mort-garson-mother-earth-s-plantasia",
    "artworkUrl": "https://i.discogs.com/tJAKP1NYBXEXLmSGRNg67yBBroloy3YUAVo_b706HJg/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg2/MTY3LTE2MjY1NjU1/MjQtMzY3My5qcGVn.jpeg"
@@ -221,7 +222,7 @@
    "title": "Oramics",
    "year": 2007,
    "country": "gb",
-   "blurb": "Antologia della pioniera del suono disegnato: registrazioni 1957-77",
+   "blurb": "Anthology of the pioneer of drawn sound: recordings from 1957-77",
    "startHere": false,
    "id": "daphne-oram-oramics",
    "artworkUrl": "https://i.discogs.com/4MKNVw1GjbJOyrJcK83XcpXyS0RHsM8PG2rnYDKf9sE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzgz/ODQtMTI4MzgxOTQ2/MC5qcGVn.jpeg"

@@ -7,14 +7,15 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Classicismo: 20 album essenziali.",
+ "intro": "In the second half of the 18th century, composers in Vienna and across Europe replaced the ornate counterpoint of the Baroque with balance, clarity, and formal proportion: the symphony, string quartet, and sonata took the shapes we still recognize today. Haydn codified the forms, Mozart perfected them, and Beethoven stretched them until they broke into Romanticism. This room gathers landmark recordings of that pivotal century, not just the scores themselves.",
+ "history": "The Classical era emerged from roughly 1750 to 1820 as composers reacted against Baroque complexity, favoring clear melodic lines, balanced phrase structures, and the newly standardized symphony and sonata forms. Joseph Haydn, working for decades at the Esterházy court, effectively invented the mature string quartet and symphony as we know them, mentoring the young Mozart, who fused Haydn's formal clarity with an unmatched melodic and dramatic instinct across symphonies, piano concertos, and chamber works before his early death in 1791. Vienna became the era's undisputed center, drawing composers and patrons from across the German-speaking world.\n\nBeethoven inherited this classical framework from Haydn, his teacher, and pushed it toward personal expression and formal expansion that eventually broke the era's own rules, his late piano sonatas and string quartets pointing directly toward Romanticism. Beyond the Vienna triumvirate, figures like Carl Philipp Emanuel Bach anticipated Classical style with his volatile Sturm und Drang, while Luigi Boccherini brought a distinctly Italian and Spanish-inflected voice to the same forms. The interpretive tradition captured in this room, from Furtwängler's wartime intensity to period-instrument ensembles like Quatuor Mosaïques, shows how differently each generation of performers has read the same handful of scores.",
  "albums": [
   {
    "artist": "Ludwig van Beethoven",
    "title": "Sinfonie n.5 e 7 (Carlos Kleiber, Wiener Philharmoniker)",
    "year": 1974,
    "country": "xx",
-   "blurb": "Forse il disco d'orchestra più celebrato di sempre: elettricità pura.",
+   "blurb": "Perhaps the most celebrated orchestral record ever made: pure electricity",
    "id": "ludwig-van-beethoven-sinfonie-n-5-e-7-carlos-kleiber-wiener-philharmoniker"
   },
   {
@@ -22,7 +23,7 @@
    "title": "Sinfonia n.9 (Furtwängler, Bayreuth 1951)",
    "year": 1951,
    "country": "de",
-   "blurb": "La Nona come rito: imperfetta, immensa, mai eguagliata.",
+   "blurb": "The Ninth as ritual: imperfect, immense, never equaled",
    "startHere": true,
    "id": "ludwig-van-beethoven-sinfonia-n-9-furtwangler-bayreuth-1951"
   },
@@ -31,7 +32,7 @@
    "title": "Sinfonie n.40 e 41 (Karl Böhm, Berliner Philharmoniker)",
    "year": 1962,
    "country": "xx",
-   "blurb": "Il Mozart sinfonico classico per eccellenza: proporzione e gravità.",
+   "blurb": "Classic symphonic Mozart par excellence: proportion and gravity",
    "id": "wolfgang-amadeus-mozart-sinfonie-n-40-e-41-karl-bohm-berliner-philharmoniker"
   },
   {
@@ -39,7 +40,7 @@
    "title": "Sonate Patetica, Chiaro di luna, Appassionata (Wilhelm Kempff)",
    "year": 1965,
    "country": "de",
-   "blurb": "Il punto d'ingresso ideale: Kempff umano, cantabile, saggio.",
+   "blurb": "The ideal entry point: Kempff humane, songful, wise",
    "id": "ludwig-van-beethoven-sonate-patetica-chiaro-di-luna-appassionata-wilhelm-kempff"
   },
   {
@@ -47,7 +48,7 @@
    "title": "Le ultime Sonate op.101-111 (Maurizio Pollini)",
    "year": 1977,
    "country": "it",
-   "blurb": "Rigore assoluto sul Beethoven estremo: incisione epocale DG.",
+   "blurb": "Absolute rigor applied to late Beethoven: a landmark DG recording",
    "startHere": false,
    "id": "ludwig-van-beethoven-le-ultime-sonate-op-101-111-maurizio-pollini"
   },
@@ -56,7 +57,7 @@
    "title": "Concerti per pianoforte n.20 e 27 (Clifford Curzon, Britten)",
    "year": 1970,
    "country": "xx",
-   "blurb": "Curzon e Britten: il Mozart pianistico più poetico su disco.",
+   "blurb": "Curzon and Britten: the most poetic Mozart piano recording on record",
    "startHere": false,
    "id": "wolfgang-amadeus-mozart-concerti-per-pianoforte-n-20-e-27-clifford-curzon-britten"
   },
@@ -65,7 +66,7 @@
    "title": "Sinfonie Londinesi (Colin Davis, Concertgebouw)",
    "year": 1981,
    "country": "xx",
-   "blurb": "Arguzia e grandezza in equilibrio: il ciclo londinese di riferimento.",
+   "blurb": "Wit and grandeur in balance: the reference London cycle",
    "startHere": false,
    "id": "franz-joseph-haydn-sinfonie-londinesi-colin-davis-concertgebouw"
   },
@@ -74,7 +75,7 @@
    "title": "Quartetti op.76 (Quatuor Mosaïques)",
    "year": 1999,
    "country": "xx",
-   "blurb": "Su strumenti d'epoca: il quartetto haydniano come pura civiltà.",
+   "blurb": "On period instruments: the Haydn quartet as pure civilization",
    "startHere": false,
    "id": "franz-joseph-haydn-quartetti-op-76-quatuor-mosaiques"
   },
@@ -83,7 +84,7 @@
    "title": "Sinfonia n.3 Eroica (Otto Klemperer, Philharmonia)",
    "year": 1959,
    "country": "de",
-   "blurb": "Granito e architettura: l'Eroica come monumento morale.",
+   "blurb": "Granite and architecture: the Eroica as moral monument",
    "startHere": false,
    "id": "ludwig-van-beethoven-sinfonia-n-3-eroica-otto-klemperer-philharmonia",
    "artworkUrl": "https://i.discogs.com/AG5dtbOtg9Ss0OQFWPLF542j1H_qG9KqkoCjwWpr7lI/rs:fit/g:sm/q:90/h:462/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMDIy/NDMtMTY2NjM4NjQy/Mi01MTY1LnBuZw.jpeg"
@@ -93,7 +94,7 @@
    "title": "Concerto per pianoforte n.5 Imperatore (Fleisher, Szell)",
    "year": 1961,
    "country": "us",
-   "blurb": "Fleisher e Szell: precisione americana e fuoco autentico.",
+   "blurb": "Fleisher and Szell: American precision and authentic fire",
    "startHere": false,
    "id": "ludwig-van-beethoven-concerto-per-pianoforte-n-5-imperatore-fleisher-szell"
   },
@@ -102,7 +103,7 @@
    "title": "Quartetti tardi (Quartetto Italiano)",
    "year": 1969,
    "country": "it",
-   "blurb": "Gli ultimi quartetti con bellezza di suono ineguagliata.",
+   "blurb": "The last quartets with unmatched beauty of tone",
    "startHere": false,
    "id": "ludwig-van-beethoven-quartetti-tardi-quartetto-italiano"
   },
@@ -111,7 +112,7 @@
    "title": "Sonate per pianoforte (Mitsuko Uchida)",
    "year": 1987,
    "country": "jp",
-   "blurb": "Integrale di riferimento moderna: tocco perlaceo, intelligenza teatrale.",
+   "blurb": "The modern reference complete set: pearly touch, theatrical intelligence",
    "startHere": false,
    "id": "wolfgang-amadeus-mozart-sonate-per-pianoforte-mitsuko-uchida"
   },
@@ -120,7 +121,7 @@
    "title": "Concerto per clarinetto (Martin Fröst)",
    "year": 2003,
    "country": "se",
-   "blurb": "Il canto autunnale K622 in una lettura moderna di rara morbidezza.",
+   "blurb": "The autumnal K622 song in a modern reading of rare softness",
    "startHere": false,
    "id": "wolfgang-amadeus-mozart-concerto-per-clarinetto-martin-frost"
   },
@@ -129,7 +130,7 @@
    "title": "Serenata Gran Partita (Orpheus Chamber Orchestra)",
    "year": 1986,
    "country": "us",
-   "blurb": "I fiati mozartiani senza direttore: conversazione perfetta.",
+   "blurb": "Mozart's winds without a conductor: perfect conversation",
    "startHere": false,
    "id": "wolfgang-amadeus-mozart-serenata-gran-partita-orpheus-chamber-orchestra",
    "artworkUrl": "https://i.discogs.com/2gpdzF9gmF96WGvKX5jESUEYld2ZhJoxTE4BEro5b20/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDQw/Mzg2LTE2MjI5OTg3/OTYtOTg3Mi5qcGVn.jpeg"
@@ -139,7 +140,7 @@
    "title": "Quartetti dedicati a Haydn (Quartetto Italiano)",
    "year": 1970,
    "country": "it",
-   "blurb": "Il dialogo tra i due padri del quartetto, in suono levigato.",
+   "blurb": "The dialogue between the two fathers of the quartet, in polished tone",
    "startHere": false,
    "id": "wolfgang-amadeus-mozart-quartetti-dedicati-a-haydn-quartetto-italiano"
   },
@@ -148,7 +149,7 @@
    "title": "Concerti per violoncello (Rostropovich, ASMF)",
    "year": 1975,
    "country": "ru",
-   "blurb": "Slancio e canto: i due concerti in versione irresistibile.",
+   "blurb": "Drive and song: the two concertos in an irresistible version",
    "startHere": false,
    "id": "franz-joseph-haydn-concerti-per-violoncello-rostropovich-asmf"
   },
@@ -157,7 +158,7 @@
    "title": "Concerto per violino (Jascha Heifetz, Munch)",
    "year": 1955,
    "country": "us",
-   "blurb": "Tecnica sovrumana al servizio della classicità.",
+   "blurb": "Superhuman technique at the service of classicism",
    "startHere": false,
    "id": "ludwig-van-beethoven-concerto-per-violino-jascha-heifetz-munch"
   },
@@ -166,7 +167,7 @@
    "title": "Trio Arciduca (Beaux Arts Trio)",
    "year": 1965,
    "country": "us",
-   "blurb": "Equilibrio cameristico esemplare sul trio più nobile.",
+   "blurb": "Exemplary chamber balance on the noblest of trios",
    "startHere": false,
    "id": "ludwig-van-beethoven-trio-arciduca-beaux-arts-trio"
   },
@@ -175,7 +176,7 @@
    "title": "Musica notturna delle strade di Madrid (Savall)",
    "year": 2005,
    "country": "es",
-   "blurb": "Il Boccherini pittorico e notturno: Savall lo rende cinema.",
+   "blurb": "Boccherini's picturesque, nocturnal side: Savall turns it into cinema",
    "startHere": false,
    "id": "luigi-boccherini-musica-notturna-delle-strade-di-madrid-savall"
   },
@@ -184,7 +185,7 @@
    "title": "Sinfonie (Akademie für Alte Musik Berlin)",
    "year": 1995,
    "country": "de",
-   "blurb": "Lo Sturm und Drang del figlio ribelle: scarti armonici sorprendenti.",
+   "blurb": "The Sturm und Drang of the rebellious son: startling harmonic leaps",
    "startHere": false,
    "id": "carl-philipp-emanuel-bach-sinfonie-akademie-fur-alte-musik-berlin"
   }

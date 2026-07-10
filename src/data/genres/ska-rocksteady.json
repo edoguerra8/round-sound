@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Ska & Rocksteady: 22 album essenziali.",
+ "intro": "Ska erupted in Kingston around the time of Jamaican independence in 1962, its jittery offbeat guitar and horn-driven jump-blues energy soundtracking a young nation's optimism. By the mid-1960s it slowed into rocksteady, a smoother, bass-forward style built for close dancing and heartbreak, before both fed directly into reggae. Together they laid the entire rhythmic and vocal foundation of modern Jamaican music.",
+ "history": "Ska took shape at Studio One and Treasure Isle, where producers Coxsone Dodd and Duke Reid worked with session musicians, many of them, like Tommy McCook and Roland Alphonso, veterans of Kingston's jazz clubs, to fuse American R&B and jump blues with mento's calypso lilt. The Skatalites became the style's defining instrumental unit, while singers like Derrick Morgan and Prince Buster carried ska's optimistic, dance-floor energy through Jamaica's 1962 independence celebrations and into Britain via its Windrush-generation immigrant audience.\n\nAround 1966, as a punishing heatwave and shifting street culture slowed Kingston's dancers down, rocksteady emerged, foregrounding the bassline and stretching out romantic, harmony-group singing from acts like Alton Ellis, the Paragons, and the Techniques. The style lasted barely two years before tempos slowed further into reggae, but it left behind some of Jamaican music's most enduring vocal performances. British label Trojan Records later became the genre's chief archivist and exporter, while the 2 Tone ska revival of 1979 and countless reissue compilations carried both styles to new generations worldwide.",
  "albums": [
   {
    "artist": "The Skatalites",
    "title": "Ska Authentic",
    "year": 1967,
    "country": "xx",
-   "blurb": "Il primo LP della band di Tommy McCook e Don Drummond: lo ska strumentale al suo apice tra jazz e mento.",
+   "blurb": "The first LP from Tommy McCook and Don Drummond's band: instrumental ska at its peak, between jazz and mento",
    "startHere": true,
    "id": "the-skatalites-ska-authentic",
    "artworkUrl": "https://i.discogs.com/oAFjQTLrcTfCyGDyfUDFCP21W2Gi9Imc9QehDrXpVGY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTgy/MzI5LTE1MjY4Njcz/NjEtNjcyMS5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Mr. Soul of Jamaica",
    "year": 1967,
    "country": "xx",
-   "blurb": "Il 'Godfather of Rocksteady' fissa il nuovo ritmo lento e sensuale su Treasure Isle di Duke Reid.",
+   "blurb": "The Godfather of Rocksteady sets the new slow, sensual rhythm at Duke Reid's Treasure Isle",
    "id": "alton-ellis-mr-soul-of-jamaica",
    "artworkUrl": "https://i.discogs.com/duzplS_OKMTApOybDldB9Z2ABwKsDmJRolXpHtavugw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNzE0/NC0xMTczMTcyNjA3/LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Tougher Than Tough: The Story of Jamaican Music",
    "year": 1993,
    "country": "xx",
-   "blurb": "Box set Mango in quattro CD: la mappa definitiva dal mento allo ska al rocksteady e oltre.",
+   "blurb": "A four-CD Mango box set: the definitive map from mento through ska, rocksteady, and beyond",
    "id": "various-artists-tougher-than-tough-the-story-of-jamaican-music"
   },
   {
@@ -41,7 +42,7 @@
    "title": "Ska Bonanza: The Studio One Ska Years",
    "year": 1991,
    "country": "xx",
-   "blurb": "Antologia Heartbeat che raccoglie il meglio dello ska firmato Coxsone Dodd a Studio One.",
+   "blurb": "A Heartbeat anthology gathering the best of Coxsone Dodd's Studio One ska",
    "startHere": false,
    "id": "various-artists-ska-bonanza-the-studio-one-ska-years",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/cd/b9/ab/cdb9ab5b-8cc8-be5f-3fc4-cbec59259c64/634457450677.jpg/600x600bb.jpg",
@@ -52,7 +53,7 @@
    "title": "The Wailing Wailers",
    "year": 1965,
    "country": "xx",
-   "blurb": "Marley, Tosh e Livingston giovanissimi a Studio One: contiene 'Simmer Down' e 'One Love'.",
+   "blurb": "A very young Marley, Tosh, and Livingston at Studio One: features Simmer Down and One Love",
    "startHere": false,
    "id": "the-wailers-the-wailing-wailers",
    "artworkUrl": "https://i.discogs.com/3XcEGWs0KbGyuWj_2VEnjiaA61iC_ocbXwG3fsBitVw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njcx/MTgtMTMxOTY1Mzkw/OS5qcGVn.jpeg"
@@ -62,7 +63,7 @@
    "title": "007 (Shanty Town)",
    "year": 1967,
    "country": "xx",
-   "blurb": "La title track sui 'rude boy' di Kingston fu il primo grande successo giamaicano nelle classifiche UK.",
+   "blurb": "The title track about Kingston's rude boys was Jamaica's first major UK chart hit",
    "startHere": false,
    "id": "desmond-dekker-the-aces-007-shanty-town",
    "artworkUrl": "https://i.discogs.com/P5HtjyvVDdYt_bzJmSmTUbe46_jUACuoR5B6_qIzXAg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDc1/MTYtMTUxMzY3ODY3/OS02MTQwLmpwZWc.jpeg"
@@ -72,7 +73,7 @@
    "title": "Sweet and Dandy",
    "year": 1969,
    "country": "xx",
-   "blurb": "La voce gospel di Toots Hibbert: la title track vinse il Jamaican Festival Song Contest.",
+   "blurb": "Toots Hibbert's gospel voice: the title track won the Jamaican Festival Song Contest",
    "startHere": false,
    "id": "the-maytals-sweet-and-dandy",
    "artworkUrl": "https://i.discogs.com/xb-lFOGLrO8IXnD3_IFBAYMUoh7bMyhmeybCkMs8i7g/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Mjc2/MDEtMTM5MzA5Nzc1/MC0yNDY4LmpwZWc.jpeg"
@@ -82,7 +83,7 @@
    "title": "On the Beach with The Paragons",
    "year": 1967,
    "country": "xx",
-   "blurb": "Harmony trio di John Holt: 'The Tide Is High' nasce qui, molto prima di Blondie.",
+   "blurb": "John Holt's harmony trio: The Tide Is High was born here, long before Blondie",
    "startHere": false,
    "id": "the-paragons-on-the-beach-with-the-paragons",
    "artworkUrl": "https://i.discogs.com/tV-O4-Tjs7-pIoUqLQ9g_TKf3A3qIqubI9w4_nf9H5M/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODEx/ODItMTYyMjM3NDIx/OS02Mjk4LmpwZWc.jpeg"
@@ -92,7 +93,7 @@
    "title": "Fabulous Greatest Hits",
    "year": 1968,
    "country": "xx",
-   "blurb": "Da 'Al Capone' a 'Madness': il boss dello ska che ispirò l'intera scena 2 Tone britannica.",
+   "blurb": "From Al Capone to Madness: the ska boss who inspired all of the British 2 Tone scene",
    "startHere": false,
    "id": "prince-buster-fabulous-greatest-hits",
    "artworkUrl": "https://i.discogs.com/CEjZcoDHra7d9mdRG5VY0I1tcyFoHFw2zXjjJCyJ4Io/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzY2/MjAtMTQ1NzQ0NTE3/NC00NDU2LmpwZWc.jpeg"
@@ -102,7 +103,7 @@
    "title": "The Trojan Story",
    "year": 1971,
    "country": "xx",
-   "blurb": "Doppio LP-manifesto dell'etichetta Trojan: la porta d'ingresso storica al suono giamaicano in UK.",
+   "blurb": "A double-LP manifesto for the Trojan label: the historic gateway to Jamaican sound in the UK",
    "startHere": false,
    "id": "various-artists-the-trojan-story",
    "artworkUrl": "https://i.discogs.com/iZoI5UQ461bobYhbXBgJRrnqeQ9Ub7nfvJsCJ5QOOS0/rs:fit/g:sm/q:90/h:566/w:562/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTY1/Ni0xMTM2MjI2NjYz/LmpwZWc.jpeg"
@@ -112,7 +113,7 @@
    "title": "Rivers of Babylon",
    "year": 1972,
    "country": "xx",
-   "blurb": "Raccolta con l'inno rasta poi reso famoso da Boney M.: rocksteady in stato di grazia.",
+   "blurb": "A collection with the Rasta anthem later made famous by Boney M.: rocksteady in a state of grace",
    "startHere": false,
    "id": "the-melodians-rivers-of-babylon",
    "artworkUrl": "https://i.discogs.com/sVTX0M70qR4e3JjvKAPplAJJ43dbHXL6pFL16SCxu7Y/rs:fit/g:sm/q:90/h:591/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjAz/ODAtMTM5MDc2NDQw/OS02NjAyLmpwZWc.jpeg"
@@ -122,7 +123,7 @@
    "title": "Studio One Rocksteady",
    "year": 2002,
    "country": "xx",
-   "blurb": "Compilation Soul Jazz che rilanciò il culto per il catalogo rocksteady di Coxsone Dodd.",
+   "blurb": "A Soul Jazz compilation that relaunched the cult around Coxsone Dodd's rocksteady catalog",
    "startHere": false,
    "id": "various-artists-studio-one-rocksteady"
   },
@@ -131,7 +132,7 @@
    "title": "Engine 54",
    "year": 1968,
    "country": "xx",
-   "blurb": "Rocksteady dal groove ferroviario di Leonard Dillon, ponte verso il primo reggae.",
+   "blurb": "Rocksteady with Leonard Dillon's railroad groove, a bridge toward early reggae",
    "startHere": false,
    "id": "the-ethiopians-engine-54",
    "artworkUrl": "https://i.discogs.com/6u9tXZToxCIImq7Ieet0e18w1LE-mVUhWyosV60nR-w/rs:fit/g:sm/q:90/h:230/w:219/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzg2/MTUtMTM1MTQ1NjAw/OC0xMTA1LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Intensified! Original Ska 1962-1966",
    "year": 1979,
    "country": "xx",
-   "blurb": "Compilation Mango che ha introdotto lo ska classico alle generazioni post-punk.",
+   "blurb": "A Mango compilation that introduced classic ska to the post-punk generations",
    "startHere": false,
    "id": "various-artists-intensified-original-ska-1962-1966"
   },
@@ -150,7 +151,7 @@
    "title": "Early Recordings",
    "year": 1985,
    "country": "xx",
-   "blurb": "Raccolta Treasure Isle: 'Carry Go Bring Come' è tra i vertici assoluti del rocksteady in armonia.",
+   "blurb": "A Treasure Isle collection: Carry Go Bring Come ranks among rocksteady harmony's absolute peaks",
    "startHere": false,
    "id": "justin-hinds-the-dominoes-early-recordings",
    "artworkUrl": "https://i.discogs.com/d--S7rmUBOa6YbXBokooVePh3zA93OvqnBC0dHoNCGw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTE3/NTYtMTU3OTQ1NTE1/MC0xMjM2LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Best of Roland Alphonso",
    "year": 1974,
    "country": "xx",
-   "blurb": "Il sassofonista tenore degli Skatalites in veste solista su strumentali Studio One.",
+   "blurb": "The Skatalites' tenor saxophonist as a solo artist on Studio One instrumentals",
    "startHere": false,
    "id": "roland-alphonso-best-of-roland-alphonso",
    "artworkUrl": "https://i.discogs.com/s8iOscNNYFDXqlwBRTprCnFJOQYeiu8BNhd52eH7Hlg/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTQz/MDkyLTE3MDU3NDEy/NzEtNjUxNi5qcGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "This Is Reggae Music: The Golden Era 1960-1975",
    "year": 2004,
    "country": "xx",
-   "blurb": "Box Trojan che copre lo snodo cruciale tra ska, rocksteady e primo reggae.",
+   "blurb": "A Trojan box set covering the crucial hinge between ska, rocksteady, and early reggae",
    "startHere": false,
    "id": "various-artists-this-is-reggae-music-the-golden-era-1960-1975"
   },
@@ -179,7 +180,7 @@
    "title": "Original Twelve",
    "year": 1978,
    "country": "xx",
-   "blurb": "Bambino prodigio di Studio One, poi voce d'oro del rocksteady con 'Dancing Mood'.",
+   "blurb": "Studio One's child prodigy, later rocksteady's golden voice with Dancing Mood",
    "startHere": false,
    "id": "delroy-wilson-original-twelve",
    "artworkUrl": "https://i.discogs.com/1R3nsZ5VRUlu4_ohx-mc6Oc6uMqVXFLSaFlWg_7c7L4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODc0/OTQtMTU5Njk3MjE3/MC0xNzQwLmpwZWc.jpeg"
@@ -189,7 +190,7 @@
    "title": "Run Come Celebrate",
    "year": 1993,
    "country": "xx",
-   "blurb": "Antologia Treasure Isle del trio di Slim Smith: 'You Don't Care' è puro rocksteady.",
+   "blurb": "A Treasure Isle anthology from Slim Smith's trio: You Don't Care is pure rocksteady",
    "startHere": false,
    "id": "the-techniques-run-come-celebrate",
    "artworkUrl": "https://i.discogs.com/vrExKoBk003ElYaA6kj2z9Zoz_PmjaFFJzLlSoMXarU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDgx/NDMtMTM4MzA3OTA4/My05NTEyLmpwZWc.jpeg"
@@ -199,7 +200,7 @@
    "title": "Mr. Rock Steady",
    "year": 1968,
    "country": "xx",
-   "blurb": "La voce soul di Kingston su Studio One, poi celebre per 'Everything I Own'.",
+   "blurb": "Kingston's soul voice on Studio One, later famous for Everything I Own",
    "startHere": false,
    "id": "ken-boothe-mr-rock-steady",
    "artworkUrl": "https://i.discogs.com/VDrxnwajwwdDJDbds0iUeyIB7wFrpOZRSR9Bhnuui5M/rs:fit/g:sm/q:90/h:394/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTc2/NjUtMTI3MDQ1ODYy/MC5qcGVn.jpeg"
@@ -209,7 +210,7 @@
    "title": "Forward March",
    "year": 1963,
    "country": "xx",
-   "blurb": "La title track celebra l'indipendenza giamaicana: uno dei padri fondatori dello ska.",
+   "blurb": "The title track celebrates Jamaican independence: one of ska's founding fathers",
    "startHere": false,
    "id": "derrick-morgan-forward-march",
    "artworkUrl": "https://i.discogs.com/9ElyXJpzhHI6_bzweep2Je9FBazPaOdloXZsJxmlr1o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDg1/NzktMTY1MjQ0Nzk0/OC03OTAwLmpwZWc.jpeg"
@@ -219,7 +220,7 @@
    "title": "Trojan Rocksteady Box Set",
    "year": 2002,
    "country": "xx",
-   "blurb": "Triplo CD della serie Trojan: il compendio economico e completo del rocksteady classico.",
+   "blurb": "A triple-CD Trojan series set: the affordable, complete compendium of classic rocksteady",
    "startHere": false,
    "id": "various-artists-trojan-rocksteady-box-set"
   }

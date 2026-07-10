@@ -7,14 +7,14 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Blues moderno & revival: 23 album essenziali.",
+ "intro": "Modern blues traces the genre's evolution past its 1950s Chicago and Memphis golden age, through electrified soul-blues, 1960s and '70s revivalist scenes and the hill country rediscoveries of the 1990s. British and American rock guitarists helped introduce blues to new mainstream audiences even as the music's original architects, from B.B. King to Muddy Waters, kept recording and touring into their later decades. The genre's persistence across generations proves the blues never stopped evolving even after its founding era had passed.",
  "albums": [
   {
    "artist": "B.B. King",
    "title": "Live at the Regal",
    "year": 1965,
    "country": "us",
-   "blurb": "Il live blues per antonomasia: dialogo con il pubblico e fraseggio da manuale.",
+   "blurb": "The definitive blues live album: dialogue with the crowd and textbook phrasing",
    "id": "b-b-king-live-at-the-regal",
    "artworkUrl": "https://i.discogs.com/vN00ofclX2pcwkbHda509MdQqoJQXuLLWKcfjhhwEss/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTkz/MjctMTczMzY0NjAw/MS03MzEwLmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Born Under a Bad Sign",
    "year": 1967,
    "country": "us",
-   "blurb": "Con la sezione Stax: i bending che Clapton e Hendrix copiarono nota per nota.",
+   "blurb": "With the Stax house band: the bends Clapton and Hendrix copied note for note",
    "id": "albert-king-born-under-a-bad-sign",
    "artworkUrl": "https://i.discogs.com/jbha1HTzYC5kNPG4L6DB3jkrPQzn9PVw5lCpjr5vlBo/rs:fit/g:sm/q:90/h:297/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzIy/NzMtMTQ2OTc1NTE1/OS0xNjM3LmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Two Steps from the Blues",
    "year": 1961,
    "country": "us",
-   "blurb": "Il vertice del soul blues: voce da chiesa e arrangiamenti Duke perfetti.",
+   "blurb": "The peak of soul blues: a church voice and flawless Duke arrangements",
    "startHere": true,
    "id": "bobby-blue-bland-two-steps-from-the-blues",
    "artworkUrl": "https://i.discogs.com/aREqXCaX-7YMHczx-5MGHr47H5pFPhRaxN2whSKBzO4/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjg2/NzQtMTU5MDI2NjI0/Ny0xMTUyLmpwZWc.jpeg"
@@ -42,7 +42,7 @@
    "title": "Strong Persuader",
    "year": 1986,
    "country": "us",
-   "blurb": "Il blues torna in radio: songwriting soul e chitarra pulita, platino meritato.",
+   "blurb": "Blues returns to radio: soul songwriting and clean guitar, a well-earned platinum record",
    "id": "robert-cray-strong-persuader",
    "artworkUrl": "https://i.discogs.com/epZ8JVwHK6veFngDiuHIjBB16SOyiODDhBvbb1TnVWE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NTkx/OC0xNDcxMzg3NDUw/LTI0OTIuanBlZw.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Too Bad Jim",
    "year": 1994,
    "country": "us",
-   "blurb": "Hill country su Fat Possum: trance a un accordo che riporta il blues ai giovani.",
+   "blurb": "One-chord hill country trance on Fat Possum that brought blues back to young listeners",
    "id": "r-l-burnside-too-bad-jim",
    "artworkUrl": "https://i.discogs.com/5KDLNCDWdIkkKCTxfA1k5LpSu2PxP1lYdiMFc68dbzQ/rs:fit/g:sm/q:90/h:452/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzM0/ODAtMTIxOTMzNTky/OC5qcGVn.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Hard Again",
    "year": 1977,
    "country": "us",
-   "blurb": "Il ritorno prodotto da Johnny Winter: energia intatta, il comeback modello del blues.",
+   "blurb": "The comeback produced by Johnny Winter: energy intact, the model blues return",
    "startHere": false,
    "id": "muddy-waters-hard-again",
    "artworkUrl": "https://i.discogs.com/TmgZDbjI7YuI9Bx4s4UqBT6mydKqeqwig5j64a7Ovuk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTkw/NDAtMTUxMjczOTk0/NS0zNTA3LmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Damn Right, I've Got the Blues",
    "year": 1991,
    "country": "us",
-   "blurb": "Il rilancio anni 90: la furia di Chicago finalmente incisa come merita.",
+   "blurb": "The 90s relaunch: Chicago's fury finally recorded as it deserves",
    "startHere": false,
    "id": "buddy-guy-damn-right-i-ve-got-the-blues",
    "artworkUrl": "https://i.discogs.com/8CivftvM__ACV_Oazs7LLcksky_wLCk4WH1XcG9lsVc/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzAz/MDEtMTYxNjY4Njcw/My04MTA5LmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "The Healer",
    "year": 1989,
    "country": "us",
-   "blurb": "Il patriarca con ospiti di lusso: rilancia il blues nel mercato mainstream.",
+   "blurb": "The patriarch with star guests: relaunching blues into the mainstream market",
    "startHere": false,
    "id": "john-lee-hooker-the-healer",
    "artworkUrl": "https://i.discogs.com/IERXmADMY9e_nm-58M8InnThYoH9lJ-pBuObU1gKpbQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzIw/MzktMTQyNDg3OTk0/MC01Nzc3LmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "Hooker 'n Heat",
    "year": 1971,
    "country": "us",
-   "blurb": "L'incontro tra il boogie originale e i suoi discepoli: doppio album senza riverenze.",
+   "blurb": "The original boogie meets its disciples: a double album with no reverence",
    "startHere": false,
    "id": "canned-heat-john-lee-hooker-hooker-n-heat",
    "artworkUrl": "https://i.discogs.com/IH2DzPhzYU99J01QiX1fuB6KjO88yrt4BLDMuqr1SDI/rs:fit/g:sm/q:90/h:280/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjI1/OTAtMTI2MjczMTQ1/MS5qcGVn.jpeg"
@@ -100,7 +100,7 @@
    "title": "Taj Mahal",
    "year": 1968,
    "country": "us",
-   "blurb": "Il revival colto: country blues elettrificato con rigore da musicologo e groove vero.",
+   "blurb": "The erudite revival: electrified country blues with a musicologist's rigor and real groove",
    "startHere": false,
    "id": "taj-mahal-taj-mahal",
    "artworkUrl": "https://i.discogs.com/H_3EdkWgwVnioZE0th2V7XK0R0C2smH__yT8vn6QTCo/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjI2/NDUtMTQyMzA4Nzg4/Ni03MjEyLmpwZWc.jpeg"
@@ -110,7 +110,7 @@
    "title": "All Night Long",
    "year": 1992,
    "country": "us",
-   "blurb": "Riscoperta: il juke joint di Holly Springs inciso dal vivo, ipnosi pura.",
+   "blurb": "A rediscovery: the Holly Springs juke joint recorded live, pure hypnosis",
    "startHere": false,
    "id": "junior-kimbrough-all-night-long",
    "artworkUrl": "https://i.discogs.com/x87Z35ppoAAmEyMuIC4T5XPxmfyur9JlWFtQe8UP59o/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MTA1/NzMtMTQ0NTU1ODIw/OS01NDI1LmpwZWc.jpeg"
@@ -120,7 +120,7 @@
    "title": "Showdown!",
    "year": 1985,
    "country": "us",
-   "blurb": "Tre generazioni texane in sfida amichevole: Grammy e Alligator al vertice.",
+   "blurb": "Three generations of Texans in friendly competition: a Grammy and peak Alligator",
    "startHere": false,
    "id": "albert-collins-robert-cray-johnny-copeland-showdown",
    "artworkUrl": "https://i.discogs.com/lQCu-eOfdlTAqKPY6NrPyieyYWUsvydOieLT8591i08/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxODEy/NTEtMTM4NjcyNjg2/Ny05NjA2LmpwZWc.jpeg"
@@ -130,7 +130,7 @@
    "title": "Completely Well",
    "year": 1969,
    "country": "us",
-   "blurb": "The Thrill Is Gone con gli archi: il crossover che consacra il re presso il pubblico rock.",
+   "blurb": "The Thrill Is Gone with strings: the crossover that crowns the king with rock audiences",
    "startHere": false,
    "id": "b-b-king-completely-well",
    "artworkUrl": "https://i.discogs.com/o0FJDhAHwaDfovo_9o5jlFv7zRpjBF7QqDBoSZlvVBU/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDkz/NDItMTI3MDMyMTkw/Ni5qcGVn.jpeg"
@@ -140,7 +140,7 @@
    "title": "Live in Cook County Jail",
    "year": 1971,
    "country": "us",
-   "blurb": "Il Regal in carcere: intensità pari, contesto che aggiunge peso a ogni nota.",
+   "blurb": "The Regal, in prison: equal intensity, context that adds weight to every note",
    "startHere": false,
    "id": "b-b-king-live-in-cook-county-jail",
    "artworkUrl": "https://i.discogs.com/K_EOPXNVJqJp0vaQf2nC7ybrUKtw0xNLJFhvUW81_L4/rs:fit/g:sm/q:90/h:280/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDIy/MDQtMTMzNDU1NjUy/OS5qcGVn.jpeg"
@@ -150,7 +150,7 @@
    "title": "Boogie with Canned Heat",
    "year": 1968,
    "country": "us",
-   "blurb": "Il revival californiano: On the Road Again, boogie da studiosi con hit vere.",
+   "blurb": "The Californian revival: On the Road Again, scholarly boogie with real hits",
    "startHere": false,
    "id": "canned-heat-boogie-with-canned-heat",
    "artworkUrl": "https://i.discogs.com/faySglRQTfb0ESk8aznxsEjDkc93Cs8dHa42F3nLZjw/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODA4/MjAtMTQ5MTcyMjg4/NS0xNzMzLmpwZWc.jpeg"
@@ -160,7 +160,7 @@
    "title": "From the Cradle",
    "year": 1994,
    "country": "us",
-   "blurb": "Il ritorno alle radici tutto covers: filologia sentita, numero uno in classifica.",
+   "blurb": "An all-covers return to the roots: heartfelt scholarship, a number one on the charts",
    "startHere": false,
    "id": "eric-clapton-from-the-cradle",
    "artworkUrl": "https://i.discogs.com/ng9ZIrfn7WvaxQZ_kN3IOmzCxHjQB3K9gTcUOwyye18/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODYw/MTktMTQwODExODgw/OS00ODY4LmpwZWc.jpeg"
@@ -170,7 +170,7 @@
    "title": "Still Got the Blues",
    "year": 1990,
    "country": "gb",
-   "blurb": "Il chitarrista hard torna al blues: lirismo enfatico ma sincero, successo enorme.",
+   "blurb": "The hard rock guitarist returns to blues: emphatic but sincere lyricism, huge success",
    "startHere": false,
    "id": "gary-moore-still-got-the-blues",
    "artworkUrl": "https://i.discogs.com/kUKtW0ZJcqukDucvJrtCmxDLXfq5P1eMf2Kmx-K-SdI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDEx/OC0xNjYzMjI4NDg2/LTcyODAuanBlZw.jpeg"
@@ -180,7 +180,7 @@
    "title": "Bonnie Raitt",
    "year": 1971,
    "country": "us",
-   "blurb": "Debutto con Junior Wells ospite: slide femminile e gusto raro nel revival anni 70.",
+   "blurb": "A debut with guest Junior Wells: female slide guitar and rare taste in the 70s revival",
    "startHere": false,
    "id": "bonnie-raitt-bonnie-raitt",
    "artworkUrl": "https://i.discogs.com/FoiQ-Rl1bQox1abmCTROQJF5TYwWIQbOEjPu5Yeu00M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njgy/MzgtMTM5Mzk4MTQ0/MS02MDM3LmpwZWc.jpeg"
@@ -190,7 +190,7 @@
    "title": "Keb' Mo'",
    "year": 1994,
    "country": "us",
-   "blurb": "Il country blues rifatto per gli anni 90: pulito, rispettoso, porta d'ingresso onesta.",
+   "blurb": "Country blues remade for the 90s: clean, respectful, an honest entry point",
    "startHere": false,
    "id": "keb-mo-keb-mo",
    "artworkUrl": "https://i.discogs.com/c31tOzu1iqgdDdFeLCFKyeiCEPTMKisgw1jY-aXNTtI/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzU4/MzktMTQ2MDgzMzc0/MC0xNjM2LmpwZWc.jpeg"
@@ -200,7 +200,7 @@
    "title": "Down Home",
    "year": 1982,
    "country": "us",
-   "blurb": "Riscoperta: Down Home Blues riporta il soul blues nelle classifiche nere, caso Malaco.",
+   "blurb": "A rediscovery: Down Home Blues brings soul blues back to the Black charts, the Malaco story",
    "startHere": false,
    "id": "z-z-hill-down-home",
    "artworkUrl": "https://i.discogs.com/xEmPRJh2h1QP-yXemREnCx5lJ7qDYd-uprHCAbEFsYs/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjk2/MzAtMTQ5MTc2MzMw/My0xNjAyLmpwZWc.jpeg"
@@ -210,7 +210,7 @@
    "title": "Midnight Son",
    "year": 1976,
    "country": "us",
-   "blurb": "Riscoperta: la nuova Chicago anni 70 su Alligator, fiati e chitarra tagliente.",
+   "blurb": "A rediscovery: 70s Chicago reborn on Alligator, horns and razor-sharp guitar",
    "startHere": false,
    "id": "son-seals-midnight-son",
    "artworkUrl": "https://i.discogs.com/thZfUxOLLbratGxFjWIwwoTbgkYHfKFQInosndyePS0/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDcw/ODAtMTI3MjE1NDQy/MC5qcGVn.jpeg"
@@ -220,7 +220,7 @@
    "title": "She-Wolf",
    "year": 1981,
    "country": "us",
-   "blurb": "Riscoperta: hill country al femminile, tamburello e trance da fife and drum.",
+   "blurb": "A rediscovery: female hill country, tambourine and fife-and-drum trance",
    "startHere": false,
    "id": "jessie-mae-hemphill-she-wolf",
    "artworkUrl": "https://i.discogs.com/YydQASCrJLN8odpXp3Hbr9w1vd0Rwaae0vU9-GRBBcI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Mjcy/NzYtMTU1MjYzNTYz/NS03NDcyLmpwZWc.jpeg"
@@ -230,10 +230,11 @@
    "title": "Blue Streak",
    "year": 1995,
    "country": "us",
-   "blurb": "Il ritorno dall'Europa: intensità live da leggenda, tardivo riconoscimento americano.",
+   "blurb": "The return from Europe: legendary live intensity, belated American recognition",
    "startHere": false,
    "id": "luther-allison-blue-streak",
    "artworkUrl": "https://i.discogs.com/3PxjknxpAE9eds7ke1AE1gNMQgEVY2mJLIF05qsd6u8/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTA0/NDEtMTU1MzIwMTE5/My01NTQ4LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "B.B. King, Albert King and Bobby 'Blue' Bland refined blues into a slicker, horn-driven soul-blues sound through the 1960s, King's Live at the Regal capturing the genre's live-performance peak while his Completely Well crossover brought him to rock audiences. That same decade saw a distinct white American and British blues revival take shape, with Canned Heat and Taj Mahal studying and reinterpreting older country and boogie blues for a new counterculture audience, a lineage Bonnie Raitt carried into the 1970s with her own slide-guitar mastery.\n\nThe 1980s and '90s produced two parallel revivals: mainstream artists like Robert Cray, Buddy Guy and Eric Clapton brought polished, chart-friendly blues back to wider audiences, while Fat Possum Records rediscovered Mississippi hill country bluesmen like R.L. Burnside and Junior Kimbrough, whose droning, one-chord trance blues offered a rawer alternative that reached young rock listeners. Alongside these commercial revivals, reissue labels like Alligator resurrected overlooked artists such as Son Seals and Z.Z. Hill, ensuring blues history kept expanding even as its living legends, from Muddy Waters's Johnny Winter-produced comeback to John Lee Hooker's star-studded late career, proved the music's founders were far from finished."
 }

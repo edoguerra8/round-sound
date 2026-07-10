@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "West Coast & G-Funk: 22 album essenziali.",
+ "intro": "West Coast hip-hop rose out of Los Angeles and Compton in the mid-80s as gangsta rap gave voice to street life under Reagan-era policing, and by the early 90s Dr. Dre's G-funk distilled it into whining Moog synths, live-played funk basslines and laid-back Parliament-Funkadelic samples. It defined the sound of the decade and made Death Row Records hip-hop's most dominant label.",
+ "history": "N.W.A's Straight Outta Compton in 1988 announced West Coast rap as a national force, its unflinching street reportage alarming mainstream America and establishing Ice Cube, Eazy-E and Dr. Dre as its central figures. When Dre left for Death Row Records and released The Chronic in 1992, he crystallized G-funk: slow, syrupy tempos, whining synth leads and deep funk samples, introducing a young Snoop Doggy Dogg as his foil and setting the template the entire West Coast would follow.\n\nDeath Row's imperial run through the mid-90s, powered by Snoop, Tha Dogg Pound and an increasingly essential 2Pac, made the label briefly the most powerful force in American music before its collapse amid violence and legal trouble. Parallel scenes thrived alongside it: Bay Area artists like Too Short and E-40 built an independent, slang-driven mobb music culture, while Compton funk auteurs DJ Quik and Suga Free carried the region's musicality forward. G-funk's influence resurfaced in the 2000s and 2010s through The Game and YG, proof of its enduring grip on West Coast identity.",
  "albums": [
   {
    "artist": "Dr. Dre",
    "title": "The Chronic",
    "year": 1992,
    "country": "us",
-   "blurb": "Il G-funk come architettura: synth, Parliament e Snoop debuttante",
+   "blurb": "G-funk as architecture: synths, Parliament samples, Snoop's debut",
    "id": "dr-dre-the-chronic",
    "artworkUrl": "https://i.discogs.com/Txma3EDX1rUx5WS9R4EL-8rGrGFkDwQcI5szoEZ-9MY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTI0/Ni0xNDAzNDM5OTIz/LTEzMTMuanBlZw.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Straight Outta Compton",
    "year": 1988,
    "country": "us",
-   "blurb": "Il reality rap che spaventa l'America: Compton entra nella storia",
+   "blurb": "The reality rap that scared America: Compton enters the history books",
    "startHere": true,
    "id": "n-w-a-straight-outta-compton",
    "artworkUrl": "https://i.discogs.com/ZgTTXLi35oQJzIdZyLtgbW9nOHpwsAOv9GytSSR9gM4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzY0/OC0xNjQyNDEyODMy/LTU0ODAuanBlZw.jpeg"
@@ -33,7 +34,7 @@
    "title": "Doggystyle",
    "year": 1993,
    "country": "us",
-   "blurb": "Il flow più naturale mai registrato sopra il funk liquido di Dre",
+   "blurb": "The most natural flow ever recorded, over Dre's liquid funk",
    "id": "snoop-doggy-dogg-doggystyle",
    "artworkUrl": "https://i.discogs.com/i7q0EA2ldSQbZS5zJmMWqpI65rHVQTXeJ1UyWRTNGhU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MjY3/NC0xNDMyNTUzMjQx/LTI1OTcuanBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "All Eyez on Me",
    "year": 1996,
    "country": "us",
-   "blurb": "Doppio album monumentale: l'apice commerciale e vitale di Pac",
+   "blurb": "A monumental double album: Pac's commercial and creative peak",
    "id": "2pac-all-eyez-on-me",
    "artworkUrl": "https://i.discogs.com/PnszeAPOw97Cd3RmJvIo3zKNOPFMx01DhJXqBiusDco/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTg2/MDUtMTYzOTA0MjY5/Ni01NDIxLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Me Against the World",
    "year": 1995,
    "country": "us",
-   "blurb": "Il Pac più introspettivo: Dear Mama e la vulnerabilità come forza",
+   "blurb": "The most introspective Pac: Dear Mama and vulnerability as strength",
    "startHere": false,
    "id": "2pac-me-against-the-world",
    "artworkUrl": "https://i.discogs.com/DF_wNKNNQ0rmut5tSJZL20afXTKDyAQqqG4Tk5cTTYc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODU1/MTQxLTE2Mjc5MjAw/ODctNTYzMC5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "AmeriKKKa's Most Wanted",
    "year": 1990,
    "country": "us",
-   "blurb": "Cube con la Bomb Squad: rabbia losangelina su beat newyorkesi",
+   "blurb": "Cube with the Bomb Squad: Los Angeles rage over New York beats",
    "startHere": false,
    "id": "ice-cube-amerikkka-s-most-wanted",
    "artworkUrl": "https://i.discogs.com/ukKYqxz-LPzo4RXmvyOeRu4LtMzqtxzpCmwJ8chV1SQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTE1/Ny0xMTk1MzgyNDYz/LmpwZWc.jpeg"
@@ -71,7 +72,7 @@
    "title": "Death Certificate",
    "year": 1991,
    "country": "us",
-   "blurb": "Diagnosi e cura dell'America nera: il Cube più feroce e lucido",
+   "blurb": "Diagnosis and cure for Black America: Cube at his fiercest and clearest",
    "startHere": false,
    "id": "ice-cube-death-certificate",
    "artworkUrl": "https://i.discogs.com/4sBPq5_1SYX3SsALpwzr1I5kSxYxFXKj7S3eya_JfKc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mzc5/Ny0xMTI5Mjc4NjMw/LmpwZWc.jpeg"
@@ -81,7 +82,7 @@
    "title": "Regulate... G Funk Era",
    "year": 1994,
    "country": "us",
-   "blurb": "Il G-funk in versione melodica: Regulate è il singolo perfetto",
+   "blurb": "G-funk in melodic form: Regulate is the perfect single",
    "startHere": false,
    "id": "warren-g-regulate-g-funk-era",
    "artworkUrl": "https://i.discogs.com/IfLljHjb1Bo9E3vaqs9VHwIzBxhAM8k6sAWRY1ljt5I/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MjQy/NzAtMTYyNzM3NTI2/Ni02OTUzLmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "2001",
    "year": 1999,
    "country": "us",
-   "blurb": "Il ritorno del maestro: produzione chirurgica, eredità infinita",
+   "blurb": "The master's return: surgical production, an endless legacy",
    "startHere": false,
    "id": "dr-dre-2001",
    "artworkUrl": "https://i.discogs.com/GHNTAXK6FFH4cKhKsEabncQOnoOUy2aN0npMMnfh034/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDE5/MDUtMTY1MDU1NTYw/Mi05MDk3LmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Cypress Hill",
    "year": 1991,
    "country": "us",
-   "blurb": "Muggs inventa un suono storto e fumoso: latino rap che fa scuola",
+   "blurb": "Muggs invents a crooked, smoke-filled sound: Latino rap that set a school",
    "startHere": false,
    "id": "cypress-hill-cypress-hill",
    "artworkUrl": "https://i.discogs.com/RVHQciSh36Z4ui8uo7Dln2lV9qvxdfcFeR7m_7qCL3c/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU5/MTA4LTE1Mzg2NTQy/NTUtMzIzNS5qcGVn.jpeg"
@@ -111,7 +112,7 @@
    "title": "O.G. Original Gangster",
    "year": 1991,
    "country": "us",
-   "blurb": "Il veterano codifica il termine stesso: gangsta rap con tesi",
+   "blurb": "The veteran codifies the term itself: gangsta rap with a thesis",
    "startHere": false,
    "id": "ice-t-o-g-original-gangster",
    "artworkUrl": "https://i.discogs.com/vT8MNzPqQrJp2gnGsW2yhJyZNy-D7zU3VLLhoro5Hf8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjM1/Ni0xNDA4Mjk3Nzk0/LTUyMjQuanBlZw.jpeg"
@@ -121,7 +122,7 @@
    "title": "Quik Is the Name",
    "year": 1991,
    "country": "us",
-   "blurb": "Funk suonato e autoprodotto: il tocco di Compton più musicale",
+   "blurb": "Live-played, self-produced funk: Compton's most musical touch",
    "startHere": false,
    "id": "dj-quik-quik-is-the-name",
    "artworkUrl": "https://i.discogs.com/AyzNE73wQ0ALJK2AU1kaO3EacijOJNPN1wW_HQoegRA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTk4/NjYwLTE1MDgwNzkz/NTAtNjA4MS5qcGVn.jpeg"
@@ -131,7 +132,7 @@
    "title": "Dogg Food",
    "year": 1995,
    "country": "us",
-   "blurb": "Daz e Kurupt: l'ultima grande fiammata della Death Row classica",
+   "blurb": "Daz and Kurupt: classic Death Row's last great blaze",
    "startHere": false,
    "id": "tha-dogg-pound-dogg-food",
    "artworkUrl": "https://i.discogs.com/Rykk-sVUsWdyRK3LqNjeRWLwRPKCB02eMPT5ggVitxg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM2/OC0xNjUwMTgzMjIz/LTEyNzkuanBlZw.jpeg"
@@ -141,7 +142,7 @@
    "title": "Music to Driveby",
    "year": 1992,
    "country": "us",
-   "blurb": "MC Eiht e il lato noir di Compton: sottovalutato, essenziale",
+   "blurb": "MC Eiht and Compton's noir side: underrated, essential",
    "startHere": false,
    "id": "compton-s-most-wanted-music-to-driveby",
    "artworkUrl": "https://i.discogs.com/6JFnLUzHJxo-__W-LpDXcaHoKTdzwpqttTN7rJFrJno/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODg5/NDQ1LTE1MzA5NjY0/NTctODYxMS5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Black Mafia Life",
    "year": 1993,
    "country": "us",
-   "blurb": "Cold 187um rivendica il G-funk prima di tutti: groove criminale",
+   "blurb": "Cold 187um claims G-funk before anyone else: criminal groove",
    "startHere": false,
    "id": "above-the-law-black-mafia-life",
    "artworkUrl": "https://i.discogs.com/ckNbJlJOCTDocKQP3YGi76_bBit3s19ETkgBH68wQ7c/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTg1/My0xNzM2OTQ3NzI3/LTQ2OTkuanBlZw.jpeg"
@@ -161,7 +162,7 @@
    "title": "In a Major Way",
    "year": 1995,
    "country": "us",
-   "blurb": "La Bay Area ha il suo lessico: slang e mobb music di Vallejo",
+   "blurb": "The Bay Area gets its own lexicon: Vallejo slang and mobb music",
    "startHere": false,
    "id": "e-40-in-a-major-way",
    "artworkUrl": "https://i.discogs.com/GOfT_EmDipH5gDPd-XBLp0tLS5Lf-ujYiDaXEGPMYU0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTg5/MDExLTE3Mjc1MjEz/OTktNTM3NC5qcGVn.jpeg"
@@ -171,7 +172,7 @@
    "title": "Life Is... Too Short",
    "year": 1988,
    "country": "us",
-   "blurb": "Oakland, bassi lenti e pimp talk: un'istituzione indipendente",
+   "blurb": "Oakland, slow bass and pimp talk: an independent institution",
    "startHere": false,
    "id": "too-short-life-is-too-short",
    "artworkUrl": "https://i.discogs.com/9RoCEk2S19hiuPfLEKCzciXf57MNCKtfdf9cpL_0SLQ/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTgx/Ni0xNTQ1NTcyNTUx/LTQ4OTMuanBlZw.jpeg"
@@ -181,7 +182,7 @@
    "title": "The Don Killuminati: The 7 Day Theory",
    "year": 1996,
    "country": "us",
-   "blurb": "Registrato in una settimana: il Pac più cupo e paranoico",
+   "blurb": "Recorded in a week: the darkest, most paranoid Pac",
    "startHere": false,
    "id": "makaveli-the-don-killuminati-the-7-day-theory",
    "artworkUrl": "https://i.discogs.com/CDFFfqZmk2rzVGtxBb_-oRD41yNbHQ6BWkZEmYxGgqU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTk4/NS0xNjQ5MjM4OTQy/LTk4MzguanBlZw.jpeg"
@@ -191,7 +192,7 @@
    "title": "Eazy-Duz-It",
    "year": 1988,
    "country": "us",
-   "blurb": "La voce acida di Compton con le penne di Cube e MC Ren dietro",
+   "blurb": "Compton's acidic voice, with Cube and MC Ren writing behind him",
    "startHere": false,
    "id": "eazy-e-eazy-duz-it",
    "artworkUrl": "https://i.discogs.com/kMevj2e84xfrIa3GQ_nM1BHqaW2eHhIcYnbvhRkhjHw/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODk2/MC0xMzk3NDQ0MDQ4/LTk3NTcuanBlZw.jpeg"
@@ -201,7 +202,7 @@
    "title": "The Documentary",
    "year": 2005,
    "country": "us",
-   "blurb": "Il revival della West con Dre e 50: nostalgia che funziona",
+   "blurb": "The West Coast revival with Dre and 50: nostalgia that actually works",
    "startHere": false,
    "id": "the-game-the-documentary",
    "artworkUrl": "https://i.discogs.com/JCY0vLb6B1VsR-zOPTAuEY9I5y-I1Lb9GVjG0tqEyPk/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDc2/MTg2LTE2OTI1NjE4/NzUtMzUxNy5qcGVn.jpeg"
@@ -211,7 +212,7 @@
    "title": "My Krazy Life",
    "year": 2014,
    "country": "us",
-   "blurb": "DJ Mustard e ratchet music: il gangsta rap di Compton aggiornato",
+   "blurb": "DJ Mustard and ratchet music: Compton gangsta rap updated",
    "startHere": false,
    "id": "yg-my-krazy-life",
    "artworkUrl": "https://i.discogs.com/bBowOUX3mdkvCSPEbPj0vmSfQIwUl1HcgdKIzetY8RI/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzUx/NjA4LTE1NTMxMzEw/MjYtNzA0NC5qcGVn.jpeg"
@@ -221,7 +222,7 @@
    "title": "Street Gospel",
    "year": 1997,
    "country": "us",
-   "blurb": "Pimp rap in falsetto su beat di Quik: culto assoluto della West",
+   "blurb": "Falsetto pimp rap over Quik's beats: an absolute West Coast cult favorite",
    "startHere": false,
    "id": "suga-free-street-gospel",
    "artworkUrl": "https://i.discogs.com/ZE_ZyBmjOuGzLVwaXFNYZGSZ8SoKop96M-JVuqnwGig/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MjAw/OTYtMTc0Njg4NDk4/OS0zMjA1LmpwZWc.jpeg"

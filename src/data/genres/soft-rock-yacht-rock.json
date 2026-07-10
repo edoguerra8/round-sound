@@ -7,14 +7,14 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Soft Rock & Yacht Rock: 22 album essenziali.",
+ "intro": "Soft rock and yacht rock refined 1970s Southern California pop into something smooth, meticulous, and radio-ready. Born from session-musician perfectionism and singer-songwriter introspection, it became the sound of AM gold, chasing the flawless take even when the lyrics carried real heartbreak. Yacht rock, its glossier late-70s branch, wrapped that polish in jazz chords and pristine studio funk.",
  "albums": [
   {
    "artist": "Fleetwood Mac",
    "title": "Rumours",
    "year": 1977,
    "country": "gb",
-   "blurb": "Divorzi incrociati e melodie perfette: il soft rock come dramma",
+   "blurb": "Crossed divorces and perfect melodies: soft rock as drama",
    "id": "fleetwood-mac-rumours",
    "artworkUrl": "https://i.discogs.com/X2kgbJ7rhk0HNH39Nep8tTD_Fly6pmHk2KR_Lptjk88/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjM1/MS0xMjkyMjkzNjg1/LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Aja",
    "year": 1977,
    "country": "us",
-   "blurb": "Perfezionismo jazz-rock da studio: il vertice del suono West Coast",
+   "blurb": "Jazz-rock studio perfectionism: the pinnacle of the West Coast sound",
    "id": "steely-dan-aja",
    "artworkUrl": "https://i.discogs.com/3Pxzvua2yABfdbcOVeiTdXiLvIYxULvquQzSG6Cj-ak/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDIz/MzQtMTMxOTU5NTc4/NC5qcGVn.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Tapestry",
    "year": 1971,
    "country": "us",
-   "blurb": "L'autrice del Brill Building in prima persona: pietra miliare",
+   "blurb": "The Brill Building songwriter steps into the spotlight: a landmark",
    "startHere": true,
    "id": "carole-king-tapestry",
    "artworkUrl": "https://i.discogs.com/re5JdP_ATjuHxGgAp0-wylQCAgbqBsERjCdxO5bwWyU/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTU1/MzAtMTM4OTk0Mzc1/NS01NjAzLmpwZWc.jpeg"
@@ -42,7 +42,7 @@
    "title": "Hotel California",
    "year": 1976,
    "country": "us",
-   "blurb": "Il lato oscuro del sogno californiano: soft rock miliardario e cupo",
+   "blurb": "The dark side of the California dream: soft rock, dark and gigantic",
    "id": "eagles-hotel-california",
    "artworkUrl": "https://i.discogs.com/2JRfmUxxKRn1L1g5bJQ3Z7urblnqF2K17zg2SrBzON0/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzQz/NjctMTM4MzkwODQz/OC00MTc1LmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Can't Buy a Thrill",
    "year": 1972,
    "country": "us",
-   "blurb": "Il debutto già cinico e levigato: hit radiofoniche con doppio fondo",
+   "blurb": "A debut already cynical and polished: radio hits with a hidden depth",
    "startHere": false,
    "id": "steely-dan-can-t-buy-a-thrill",
    "artworkUrl": "https://i.discogs.com/7j892fVFur6TdRFYv0bKwf15Ex1Z06zBqxlZ1sE_ZJc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODA0/OTMtMTM2MTUyMDU0/Mi0yMzgxLmpwZWc.jpeg"
@@ -61,7 +61,7 @@
    "title": "Pretzel Logic",
    "year": 1974,
    "country": "us",
-   "blurb": "Forma-canzone compressa e ironia: la scrittura Dan al suo meglio",
+   "blurb": "Compressed songcraft and irony: Dan's writing at its best",
    "startHere": false,
    "id": "steely-dan-pretzel-logic",
    "artworkUrl": "https://i.discogs.com/CfLE-iIgGuGH7JmNzzJdRFN7hn_hTrZ4Bd-CmFdb2Vs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjM2/Ni0xMzU2OTcwNzkz/LTg0MDAuanBlZw.jpeg"
@@ -71,7 +71,7 @@
    "title": "Sweet Baby James",
    "year": 1970,
    "country": "us",
-   "blurb": "Fire and Rain: il prototipo gentile del cantautorato anni settanta",
+   "blurb": "Fire and Rain: the gentle prototype of 70s singer-songwriting",
    "startHere": false,
    "id": "james-taylor-sweet-baby-james",
    "artworkUrl": "https://i.discogs.com/n-pcHEF4PBqZ-qnunjZKKO0mc2-x0I5ryPsrLirnl-o/rs:fit/g:sm/q:90/h:599/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDg3/NjEtMTQxMzgwMzEz/My0xNDkwLmpwZWc.jpeg"
@@ -81,7 +81,7 @@
    "title": "Silk Degrees",
    "year": 1976,
    "country": "us",
-   "blurb": "Lowdown: soul bianco elegantissimo con la futura Toto in studio",
+   "blurb": "Lowdown: impeccably elegant blue-eyed soul with the future Toto in the studio",
    "startHere": false,
    "id": "boz-scaggs-silk-degrees",
    "artworkUrl": "https://i.discogs.com/TORORM9ZEIjXT9COLj2ZVpVkExNFwMGV6MNaosJB9jw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzUx/OS0xNDM2MjgzMDY1/LTcxNzAuanBlZw.jpeg"
@@ -91,7 +91,7 @@
    "title": "Late for the Sky",
    "year": 1974,
    "country": "us",
-   "blurb": "Il cantautore di Laurel Canyon al vertice: lucidità e malinconia",
+   "blurb": "The Laurel Canyon songwriter at his peak: clarity and melancholy",
    "startHere": false,
    "id": "jackson-browne-late-for-the-sky",
    "artworkUrl": "https://i.discogs.com/EgSa6Z4E9CKBwT8ww_N6bCzwinJ_H5NBhg3BLxmVj2U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTAw/OTgtMTI0NTY1Njg1/MC5qcGVn.jpeg"
@@ -101,7 +101,7 @@
    "title": "Tea for the Tillerman",
    "year": 1970,
    "country": "gb",
-   "blurb": "Father and Son: folk pop spirituale dal tocco infallibile",
+   "blurb": "Father and Son: spiritual folk-pop with an unerring touch",
    "startHere": false,
    "id": "cat-stevens-tea-for-the-tillerman",
    "artworkUrl": "https://i.discogs.com/6KSuCG-YHrJ023zoh7sXrU0aNVEHFrmvZTWHu5SVlSc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTI1/OC0xMTk2MTk0MDA0/LmpwZWc.jpeg"
@@ -111,7 +111,7 @@
    "title": "Court and Spark",
    "year": 1974,
    "country": "ca",
-   "blurb": "Il pop-jazz radiofonico di Joni: successo e sofisticazione insieme",
+   "blurb": "Joni's radio-friendly pop-jazz: success and sophistication together",
    "startHere": false,
    "id": "joni-mitchell-court-and-spark",
    "artworkUrl": "https://i.discogs.com/Ss48s_hGw2i5XyrVDtIHNz-FeXE7yMyMmqUuASvoQhE/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjQx/Ny0xNTE5OTU1ODc2/LTg2MzEuanBlZw.jpeg"
@@ -121,7 +121,7 @@
    "title": "Tusk",
    "year": 1979,
    "country": "gb",
-   "blurb": "Il seguito anticommerciale e geniale: Buckingham in libertà",
+   "blurb": "The anti-commercial, brilliant follow-up: Buckingham set free",
    "startHere": false,
    "id": "fleetwood-mac-tusk",
    "artworkUrl": "https://i.discogs.com/7cCaeBXFp63DNW_J-Hr7-8ocMdKEaZMafoCbdNXEUmo/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjMz/NTI4LTE2NDQxNDk5/MDctNjY1Ny5wbmc.jpeg"
@@ -131,7 +131,7 @@
    "title": "Minute by Minute",
    "year": 1978,
    "country": "us",
-   "blurb": "L'era McDonald: blue-eyed soul levigato, yacht rock per definizione",
+   "blurb": "The McDonald era: polished blue-eyed soul, yacht rock defined",
    "startHere": false,
    "id": "the-doobie-brothers-minute-by-minute",
    "artworkUrl": "https://i.discogs.com/mvGINrc71r1ZvhDUYHLp4zCreS6F6j3eeRtYdsRSJo4/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTgz/OC0xMzMxODU0NDgw/LmpwZWc.jpeg"
@@ -141,7 +141,7 @@
    "title": "Toto IV",
    "year": 1982,
    "country": "us",
-   "blurb": "Africa e Rosanna: i sessionmen di Los Angeles al trionfo",
+   "blurb": "Africa and Rosanna: LA's session players triumphant",
    "startHere": false,
    "id": "toto-toto-iv",
    "artworkUrl": "https://i.discogs.com/tjxBSFRFH-xAw85Ni87QdMo3YD73TjVf7MyBnTDJgm8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAw/NS0xNjEwODczMTY0/LTkxNTMuanBlZw.jpeg"
@@ -151,7 +151,7 @@
    "title": "Christopher Cross",
    "year": 1979,
    "country": "us",
-   "blurb": "Sailing: l'essenza chimicamente pura dello yacht rock",
+   "blurb": "Sailing: the chemically pure essence of yacht rock",
    "startHere": false,
    "id": "christopher-cross-christopher-cross",
    "artworkUrl": "https://i.discogs.com/N0vSFclPtIFtHKWoJxoEvFk99cv1UuHf-PqJks2O14s/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDYx/OS0xNDA3Njc0MjQw/LTQ1MTIuanBlZw.jpeg"
@@ -161,7 +161,7 @@
    "title": "Abandoned Luncheonette",
    "year": 1973,
    "country": "us",
-   "blurb": "Blue-eyed soul di Filadelfia: She's Gone e classe da vendere",
+   "blurb": "Philadelphia blue-eyed soul: She's Gone and class to spare",
    "startHere": false,
    "id": "hall-oates-abandoned-luncheonette",
    "artworkUrl": "https://i.discogs.com/TccD2bVU9CCq-SJvRIKPALxzGh3hv-jvRRn3RWu38y0/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk5/NDQtMTM0OTM3MTA0/MC0zMzQxLmpwZWc.jpeg"
@@ -171,7 +171,7 @@
    "title": "America",
    "year": 1972,
    "country": "us",
-   "blurb": "A Horse with No Name: armonie post-CSN da classifica",
+   "blurb": "A Horse with No Name: post-CSN harmonies climbing the charts",
    "startHere": false,
    "id": "america-america",
    "artworkUrl": "https://i.discogs.com/CVQp2H-cP9TNogAV1TkOv6fhxxLMW08NocqCclMVDtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NzUw/NDYtMTU4ODQ1NzY4/NS03MzM1LmpwZWc.jpeg"
@@ -181,7 +181,7 @@
    "title": "Close to You",
    "year": 1970,
    "country": "us",
-   "blurb": "La voce di Karen: il soft pop più malinconico sotto la superficie",
+   "blurb": "Karen's voice: the most melancholy soft pop beneath the surface",
    "startHere": false,
    "id": "carpenters-close-to-you",
    "artworkUrl": "https://i.discogs.com/JyYlSfgYQ6mO4__DYH-sIgBkVS5eWQgLyP8Oh-8kDsM/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzM2/MTQtMTQ1NzAzMDM2/My03Mzk5LmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "The Original Soundtrack",
    "year": 1975,
    "country": "gb",
-   "blurb": "I'm Not in Love: studio-craft britannico al servizio del sospiro",
+   "blurb": "I'm Not in Love: British studio craft in service of a sigh",
    "startHere": false,
    "id": "10cc-the-original-soundtrack",
    "artworkUrl": "https://i.discogs.com/6OHvrS8O5n8UokX3EwVT4CvLTx-toZn_OX4635oSpJY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3ODc2/Mi0xNDEzMTQ5MjEy/LTg3NTMuanBlZw.jpeg"
@@ -201,7 +201,7 @@
    "title": "City to City",
    "year": 1978,
    "country": "gb",
-   "blurb": "Baker Street e quel sax: songwriting scozzese sottovalutato",
+   "blurb": "Baker Street and that sax: underrated Scottish songwriting",
    "startHere": false,
    "id": "gerry-rafferty-city-to-city",
    "artworkUrl": "https://i.discogs.com/vVeJGu4fHwxBxVnKtKYzaSRZUB_rMi96YBSXnQu8cxY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDYw/Ni0xNDExNzYxNzg1/LTU5OTEuanBlZw.jpeg"
@@ -211,7 +211,7 @@
    "title": "Hard Candy",
    "year": 1976,
    "country": "us",
-   "blurb": "Il segreto meglio custodito dello yacht rock: culto giapponese",
+   "blurb": "Yacht rock's best-kept secret: a cult classic in Japan",
    "startHere": false,
    "id": "ned-doheny-hard-candy",
    "artworkUrl": "https://i.discogs.com/NQ7Jn3IzHguTJ460dlkuBonmmoxSDZPWSWJS1S1PrZ4/rs:fit/g:sm/q:90/h:508/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjM2/NjctMTI3NzQyOTMw/OC5qcGVn.jpeg"
@@ -221,10 +221,11 @@
    "title": "Breakfast in America",
    "year": 1979,
    "country": "gb",
-   "blurb": "Pop-prog da classifica: ironia e Wurlitzer, hit a raffica",
+   "blurb": "Chart-topping pop-prog: irony and Wurlitzer, hits nonstop",
    "startHere": false,
    "id": "supertramp-breakfast-in-america",
    "artworkUrl": "https://i.discogs.com/dAnSPILkX9pc1_zH0iWdoPIfT7fo16z21f-Q7qRMrGw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzQ4/Ni0xNDU5MDM1Mjc2/LTg5MTUuanBlZw.jpeg"
   }
- ]
+ ],
+ "history": "Soft rock emerged from the Laurel Canyon singer-songwriter scene of the late 1960s and early 1970s, as artists like James Taylor, Carole King, and Joni Mitchell traded folk-rock rawness for confessional lyrics wrapped in gentle, radio-friendly arrangements. Labels and producers pushed for smoother, more commercial sounds, and by the mid-1970s the style had absorbed West Coast studio professionalism: Fleetwood Mac's Rumours and the Eagles' Hotel California turned interpersonal drama into immaculately produced blockbusters, while Steely Dan pursued jazz-informed perfectionism with elite session players.\n\nBy the late 1970s a related, more explicitly slick strain took hold, later dubbed yacht rock: acts like Toto, Christopher Cross, and the Doobie Brothers' Michael McDonald era built a sound of gleaming keyboards, funk-inflected bass, and pristine harmonies, largely powered by the same circle of Los Angeles session musicians. Once dismissed as corporate schlock, both soft rock and yacht rock have been reappraised for their studio craftsmanship, influencing generations of pop, R&B, and indie musicians drawn to their warmth and precision."
 }

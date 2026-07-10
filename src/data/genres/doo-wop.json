@@ -7,14 +7,15 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Doo-Wop: 20 album essenziali.",
+ "intro": "Doo-wop grew out of Black street-corner vocal harmony in the late 1940s and 50s, turning gospel quartet traditions and simple chord progressions into some of pop's most enduring ballads. Groups like the Orioles and the Moonglows built the template, while Frankie Lymon's teenage falsetto made doo-wop the first Black youth pop phenomenon. Its close harmonies and vocal bass lines fed directly into soul, Motown, and much of the vocal-group pop that followed.",
+ "history": "Doo-wop emerged in the late 1940s as Black vocal groups, often teenagers singing on urban street corners, adapted gospel quartet harmony and simple three-chord progressions into secular romantic ballads. The Orioles' late-1940s recordings are often cited as the genre's true starting point, followed by the Moonglows' technically advanced blow harmony under Harvey Fuqua, and Clyde McPhatter's gospel-inflected tenor with the Drifters, which brought church intensity directly into rhythm and blues. Frankie Lymon and the Teenagers made doo-wop's teenage energy explicit and commercially enormous, becoming pop's first Black teen idol phenomenon and a direct precursor to Motown's youth marketing and Michael Jackson's own career.\n\nThrough the mid-to-late 1950s, the genre split into distinct registers: the Flamingos and the Five Satins perfected the reverberant, dreamlike romantic ballad, Leiber and Stoller turned the Coasters into a vehicle for comic rhythm and blues storytelling, and uptempo, choreographed groups like the Cadillacs brought showmanship to the form. Italian-American groups like Dion and the Belmonts extended doo-wop's reach beyond its originating Black communities, while rare integrated groups like the Del-Vikings scored national hits at a moment of ongoing segregation. By the early 1960s doo-wop's harmonic sensibility fed directly into soul music, with groups like the Dells carrying its close harmonies into a more mature, Chicago-soul register, and its vocal arrangements remain foundational to the entire lineage of R&B vocal groups that followed.",
  "albums": [
   {
    "artist": "Frankie Lymon & the Teenagers",
    "title": "The Teenagers Featuring Frankie Lymon",
    "year": 1956,
    "country": "us",
-   "blurb": "Il primo idolo adolescente nero: falsetto perfetto, modello per Motown e MJ.",
+   "blurb": "The first Black teen idol: a perfect falsetto, a model for Motown and MJ",
    "startHere": true,
    "id": "frankie-lymon-the-teenagers-the-teenagers-featuring-frankie-lymon",
    "artworkUrl": "https://i.discogs.com/N2v0tGqWjQfba-jJiE-loKRKxYN_3qRMQhGmtrv5bDk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzE0/OTgtMTc2MDc2MzE3/OS0yNDc5LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Flamingo Serenade",
    "year": 1959,
    "country": "us",
-   "blurb": "I Only Have Eyes for You: il doo-wop come sogno riverberato, mai eguagliato.",
+   "blurb": "I Only Have Eyes for You: doo-wop as reverberated dream, never equaled",
    "id": "the-flamingos-flamingo-serenade",
    "artworkUrl": "https://i.discogs.com/bp5AsijwWwILPsPrVZH9vghhud-xcF9CRL0ma8udoZU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NDU4/MDItMTU4OTEzNTI5/Ny01Nzk2Lm1wbw.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "The Doo Wop Box",
    "year": 1993,
    "country": "us",
-   "blurb": "Il cofanetto Rhino che definisce il canone: 101 gemme d'angolo di strada.",
+   "blurb": "The Rhino box that defines the canon: 101 street-corner gems",
    "id": "various-artists-the-doo-wop-box",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cb/38/c0/cb38c03f-3c21-3b35-f5e3-9cff1c0c46c7/081227804763.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/doo-wop-classics-vol-1/528977422"
@@ -43,7 +44,7 @@
    "title": "The Five Satins Sing",
    "year": 1957,
    "country": "us",
-   "blurb": "In the Still of the Nite: registrata in un seminterrato, eterna.",
+   "blurb": "In the Still of the Nite: recorded in a basement, eternal",
    "id": "the-five-satins-the-five-satins-sing",
    "artworkUrl": "https://i.discogs.com/55VeTVKuywF9YAjsNYS_rW5x38RUYkGfca6JXNnMTIo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MjQy/MzYtMTQ3NDU4NTU3/NC03NDIxLmpwZWc.jpeg"
   },
@@ -52,7 +53,7 @@
    "title": "The Magic Touch: An Anthology",
    "year": 1991,
    "country": "us",
-   "blurb": "Il gruppo vocale più venduto degli anni '50: eleganza pop e Tony Williams.",
+   "blurb": "The best-selling vocal group of the 50s: pop elegance and Tony Williams",
    "startHere": false,
    "id": "the-platters-the-magic-touch-an-anthology",
    "artworkUrl": "https://i.discogs.com/sX95-ALvNx5c5SULYfK8mpVK698IPf4BUInRjrGJ1NI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDE2/NzAtMTQwNjkxODc3/NC01MTM3LmpwZWc.jpeg"
@@ -62,7 +63,7 @@
    "title": "Greatest Hits",
    "year": 1991,
    "country": "us",
-   "blurb": "Sonny Til e il prototipo stesso della ballata vocale R&B: qui inizia tutto.",
+   "blurb": "Sonny Til and the very prototype of R&B vocal balladry: it all starts here",
    "startHere": false,
    "id": "the-orioles-greatest-hits",
    "artworkUrl": "https://i.discogs.com/kSWzRrkj-cKDQUCFrrp-HkpIMlH5sbfu8VC7-QXc94k/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTE0/MzQtMTM2Nzk5ODM4/My0zNDA3LmpwZWc.jpeg"
@@ -72,7 +73,7 @@
    "title": "Look! It's the Moonglows",
    "year": 1959,
    "country": "us",
-   "blurb": "Il blow harmony di Fuqua: sensualità e tecnica al vertice del genere.",
+   "blurb": "Fuqua's blow harmony: sensuality and technique at the genre's peak",
    "startHere": false,
    "id": "the-moonglows-look-it-s-the-moonglows",
    "artworkUrl": "https://i.discogs.com/TJcLQA0zgzwjZ6Y-fDBqXKlpNURgYn6gsnHlq2GrXRs/rs:fit/g:sm/q:90/h:592/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTI1/NjItMTE4NDAzODk4/MC5qcGVn.jpeg"
@@ -82,7 +83,7 @@
    "title": "Presenting Dion and the Belmonts",
    "year": 1959,
    "country": "us",
-   "blurb": "Il doo-wop italoamericano del Bronx al suo apice melodico.",
+   "blurb": "Italian-American Bronx doo-wop at its melodic peak",
    "startHere": false,
    "id": "dion-the-belmonts-presenting-dion-and-the-belmonts",
    "artworkUrl": "https://i.discogs.com/LV05KSzQBT8ovPMcTLOYKL9bESMLnZyY6b9kPG8LS1Q/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzI5/MS0xNjEwODUwODY0/LTMyMDguanBlZw.jpeg"
@@ -92,7 +93,7 @@
    "title": "Clyde McPhatter & the Drifters",
    "year": 1956,
    "country": "us",
-   "blurb": "Il tenore gospel di McPhatter porta la chiesa nel rhythm and blues.",
+   "blurb": "McPhatter's gospel tenor brings church into rhythm and blues",
    "startHere": false,
    "id": "the-drifters-clyde-mcphatter-the-drifters",
    "artworkUrl": "https://i.discogs.com/_Xfb8BS9IpijHXQ-gRn3D9S07Y8EEPEwbUwWuqw7uyY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzAx/NDQtMTM1ODk1MjQz/MS00ODYzLmpwZWc.jpeg"
@@ -102,7 +103,7 @@
    "title": "The Coasters",
    "year": 1957,
    "country": "us",
-   "blurb": "Leiber e Stoller trasformano il vocal group in commedia R&B.",
+   "blurb": "Leiber and Stoller turn the vocal group into R&B comedy",
    "startHere": false,
    "id": "the-coasters-the-coasters",
    "artworkUrl": "https://i.discogs.com/lcxVqgyurNOlUBPOKJYPTf_b_Wh_DVKPByPZmDP7dJ8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTkz/ODAtMTUyNzE5MjQw/OS00NzE5LmpwZWc.jpeg"
@@ -112,7 +113,7 @@
    "title": "We Are the Imperials",
    "year": 1959,
    "country": "us",
-   "blurb": "Tears on My Pillow e un falsetto che arriverà fino ai Jackson 5.",
+   "blurb": "Tears on My Pillow and a falsetto that reaches all the way to the Jackson 5",
    "startHere": false,
    "id": "little-anthony-the-imperials-we-are-the-imperials",
    "artworkUrl": "https://i.discogs.com/I_gm1VcFIBJP11luzrAqVQNlorj7LzNrTFwx_Qm9z7w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjY4/MzgtMTM2NTcwODUw/NC04NzA2LmpwZWc.jpeg"
@@ -122,7 +123,7 @@
    "title": "The Spaniels",
    "year": 1960,
    "country": "us",
-   "blurb": "Goodnite Sweetheart: il basso di Gerald Gregory, marchio del genere.",
+   "blurb": "Goodnite Sweetheart: Gerald Gregory's bass voice, a genre trademark",
    "startHere": false,
    "id": "the-spaniels-the-spaniels",
    "artworkUrl": "https://i.discogs.com/3dExyJy4YBZaSJoRY9Zbvl44a1wfgHaz_uIzqv1krKY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDg0/MDgtMTYwMzgyNjIy/MC01ODgzLmpwZWc.jpeg"
@@ -132,7 +133,7 @@
    "title": "The Best of the Penguins",
    "year": 1990,
    "country": "us",
-   "blurb": "Earth Angel da sola vale il posto nel canone: lo-fi e immortale.",
+   "blurb": "Earth Angel alone earns the place in the canon: lo-fi and immortal",
    "startHere": false,
    "id": "the-penguins-the-best-of-the-penguins",
    "artworkUrl": "https://i.discogs.com/9YLMEgRw5osMnYS0E3Dlwd6nF_4Xh5r5Fnvx4gM-c-Q/rs:fit/g:sm/q:90/h:599/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxODk5/NDQtMTM4Njk2OTY4/My0yMjYyLmpwZWc.jpeg"
@@ -142,7 +143,7 @@
    "title": "The Fabulous Cadillacs",
    "year": 1957,
    "country": "us",
-   "blurb": "Speedoo e coreografie: il lato uptempo e spavaldo del doo-wop.",
+   "blurb": "Speedoo and choreography: the uptempo, swaggering side of doo-wop",
    "startHere": false,
    "id": "the-cadillacs-the-fabulous-cadillacs",
    "artworkUrl": "https://i.discogs.com/wC2ehJuA0PLIrSk_f00s5d_g4zJEhISHa-yNmyodv8E/rs:fit/g:sm/q:90/h:599/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NzY1/NS0xMTgwMTUyNzA5/LmpwZWc.jpeg"
@@ -152,7 +153,7 @@
    "title": "The Skyliners",
    "year": 1959,
    "country": "us",
-   "blurb": "Since I Don't Have You: archi e disperazione, ponte verso il pop orchestrale.",
+   "blurb": "Since I Don't Have You: strings and despair, a bridge to orchestral pop",
    "startHere": false,
    "id": "the-skyliners-the-skyliners",
    "artworkUrl": "https://i.discogs.com/ky-puzyV9T0VfMK6VSof3UW719LS-cWM0zTqsw_lopc/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTg0/MTgtMTMzMjc4OTYx/MC5qcGVn.jpeg"
@@ -162,7 +163,7 @@
    "title": "Oh What a Nite",
    "year": 1959,
    "country": "us",
-   "blurb": "Prima vita dei futuri giganti soul: armonie di Chicago già perfette.",
+   "blurb": "The early life of future soul giants: Chicago harmonies already perfect",
    "startHere": false,
    "id": "the-dells-oh-what-a-nite",
    "artworkUrl": "https://i.discogs.com/wKgqhV2xxfmXziQg3Isq89tLZeKGjsoUGiYqKTEHESk/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDcy/OTEtMTQ4OTUzMDY3/Mi04MTkwLmpwZWc.jpeg"
@@ -172,7 +173,7 @@
    "title": "They Sing... They Swing",
    "year": 1957,
    "country": "us",
-   "blurb": "Come Go with Me: raro gruppo interrazziale con hit nazionale nel 1957.",
+   "blurb": "Come Go with Me: a rare interracial group with a 1957 national hit",
    "startHere": false,
    "id": "the-del-vikings-they-sing-they-swing",
    "artworkUrl": "https://i.discogs.com/uDPQjPLKpNPZP8Cpof5uoVQWCFZNrN-y-sMDPPfzAas/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODg2/NzktMTM2MDc4MzU3/My03ODgwLmpwZWc.jpeg"
@@ -182,7 +183,7 @@
    "title": "Heart and Soul",
    "year": 1961,
    "country": "us",
-   "blurb": "Standard riletti con brio adolescenziale: tardo doo-wop in piena forma.",
+   "blurb": "Standards reworked with teenage verve: late doo-wop in full form",
    "startHere": false,
    "id": "the-cleftones-heart-and-soul",
    "artworkUrl": "https://i.discogs.com/A4VQCtiuxsNi7axQ_bKJCvQeSIUqzPRZeNwZuvJ4mjc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjU0/MTEtMTUzOTk2MTcz/Mi00OTk4LmpwZWc.jpeg"
@@ -192,7 +193,7 @@
    "title": "The Best of Doo Wop Ballads",
    "year": 1989,
    "country": "us",
-   "blurb": "Antologia Rhino delle ballate: la porta d'ingresso più economica al genere.",
+   "blurb": "The Rhino ballad anthology: the most affordable entry point into the genre",
    "startHere": false,
    "id": "various-artists-the-best-of-doo-wop-ballads",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/d6/bc/b8/mzi.nkscmemj.jpg/600x600bb.jpg",
@@ -203,7 +204,7 @@
    "title": "Here We Are",
    "year": 1965,
    "country": "us",
-   "blurb": "My True Story e il canto di Eugene Pitt: il doo-wop che sfuma nel soul.",
+   "blurb": "My True Story and Eugene Pitt's singing: doo-wop fading into soul",
    "startHere": false,
    "id": "the-jive-five-here-we-are",
    "artworkUrl": "https://i.discogs.com/bdrP0rwyUQ8WYb8lGXIbrBmuRwN2F7MMiF0byh0JD5M/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDk1/NzYtMTQyNzg1Mzgy/Ny01MDE3LmpwZWc.jpeg"

@@ -7,14 +7,14 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Spiritual Jazz: 15 album essenziali.",
+ "intro": "Spiritual jazz turned improvisation into a form of prayer, drawing on modal harmony, non-Western scales, and explicitly devotional or cosmic themes. It grew out of John Coltrane's late-career search for the transcendent, flourishing through the late 1960s and 70s alongside free jazz and the Black Arts Movement. The genre treats the album as a meditative journey rather than a collection of songs.",
  "albums": [
   {
    "artist": "John Coltrane",
    "title": "A Love Supreme",
    "year": 1965,
    "country": "us",
-   "blurb": "Il punto d'ingresso assoluto del genere. Capolavoro totale.",
+   "blurb": "The genre's absolute entry point. A total masterpiece",
    "startHere": true,
    "id": "john-coltrane-a-love-supreme",
    "artworkUrl": "https://i.discogs.com/I_NiwY25Aur461sQJg4KR-gj4sP4ENSg69YB92EQ1O8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjQ1/MzgtMTUxNDU5Njgw/Ni05OTE4LmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "Karma",
    "year": 1969,
    "country": "us",
-   "blurb": "'The Creator Has a Master Plan': l'essenza dello spiritual jazz.",
+   "blurb": "The Creator Has a Master Plan: the essence of spiritual jazz",
    "id": "pharoah-sanders-karma",
    "artworkUrl": "https://i.discogs.com/J1R01bVnyjwxuvdVOTk3Lsy4amUKC1rxaTkznNuTxCA/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzI2/MS0xNTk5NTk0MDM0/LTQzMzAuanBlZw.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Journey in Satchidananda",
    "year": 1971,
    "country": "us",
-   "blurb": "Arpa, tanpura e meditazione. Tra i dischi più ipnotici di sempre.",
+   "blurb": "Harp, tanpura, and meditation. Among the most hypnotic records ever made",
    "id": "alice-coltrane-journey-in-satchidananda",
    "artworkUrl": "https://i.discogs.com/3vuOpTrhTYTEjYoCZk54HQYwvIZCKsUyFSo23FhkgxY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDE2/MzQzLTE1ODU1NDQw/NzctMzcxNy5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Meditations",
    "year": 1966,
    "country": "us",
-   "blurb": "Il seguito spirituale di A Love Supreme, più libero e turbolento.",
+   "blurb": "The spiritual sequel to A Love Supreme, freer and more turbulent",
    "id": "john-coltrane-meditations",
    "artworkUrl": "https://i.discogs.com/d7mwwCwxQta9R0ZUZixJa85Zxj9Szln3hPQI_vEwxas/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTkz/NzktMTMzMTIxMTQw/MC5qcGVn.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "The Epic",
    "year": 2015,
    "country": "us",
-   "blurb": "Il disco che ha riportato lo spiritual jazz al grande pubblico.",
+   "blurb": "The record that brought spiritual jazz back to a mass audience",
    "id": "kamasi-washington-the-epic",
    "artworkUrl": "https://i.discogs.com/FQknT2LCjlCCqr6kNviLli6SdGU3PjLOA-_iWZQ8Mjk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODM0/OTktMTU0MzE1NjU0/Ny01MTc3LmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Ascension",
    "year": 1966,
    "country": "us",
-   "blurb": "Esperienza caotica e sublime, al confine col free jazz.",
+   "blurb": "A chaotic, sublime experience on the edge of free jazz",
    "startHere": false,
    "id": "john-coltrane-ascension",
    "artworkUrl": "https://i.discogs.com/uPU4mA-Wax2skx2hGOOfveEh2Yd5szCla2w8w_wkupA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MjIx/MDMtMTY5MjY2NjMx/Mi0zMjE1LmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Black Unity",
    "year": 1972,
    "country": "us",
-   "blurb": "Afro-jazz rituale, un'unica suite fluviale.",
+   "blurb": "Ritual Afro-jazz, one continuous flowing suite",
    "startHere": false,
    "id": "pharoah-sanders-black-unity",
    "artworkUrl": "https://i.discogs.com/yrq0bYicvzUrTFxiw41kx8fzZq7Dakp7gQBt9qUVV1c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzY0/NC0xMzU3Mzk0ODgy/LTE2ODcuanBlZw.jpeg"
@@ -80,7 +80,7 @@
    "title": "Organic Music Society",
    "year": 1972,
    "country": "se",
-   "blurb": "Il misticismo world-jazz di Cherry (nella mappa: Don Cherry '77).",
+   "blurb": "Cherry's world-jazz mysticism (see also Don Cherry '77 on the map)",
    "startHere": false,
    "id": "don-cherry-organic-music-society",
    "artworkUrl": "https://i.discogs.com/zciOcBsTsbUl65M0Hbn2QzTxgKp03mQ6SSlRwwJOF00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTYz/ODAtMTQzNTg1Mjk0/OS05Njg5LmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "Sahara",
    "year": 1972,
    "country": "us",
-   "blurb": "Il pianista di Coltrane in versione introspettiva e africana.",
+   "blurb": "Coltrane's pianist in introspective, African mode",
    "startHere": false,
    "id": "mccoy-tyner-sahara",
    "artworkUrl": "https://i.discogs.com/lSvv6xbXafJqisgTq-gAuFseVIlqhCkku391bNwNOJI/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjA5/NjA5LTE1OTg5MzI0/OTctNDAzMy5qcGVn.jpeg"
@@ -100,7 +100,7 @@
    "title": "Sleeping Beauty",
    "year": 1979,
    "country": "us",
-   "blurb": "Il lato più caldo e disteso di Sun Ra.",
+   "blurb": "Sun Ra's warmest, most relaxed side",
    "startHere": false,
    "id": "sun-ra-arkestra-sleeping-beauty",
    "artworkUrl": "https://i.discogs.com/if7651F1gZeh3lpZgBptyoWRMnHfzWZvnlIVy_a_-E8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzM0/ODc3LTE2MTI4ODMz/NzQtMjM0OS5qcGVn.jpeg"
@@ -110,7 +110,7 @@
    "title": "Black Woman",
    "year": 1969,
    "country": "us",
-   "blurb": "Chitarra free e vocalizzi di Linda Sharrock. Radicale.",
+   "blurb": "Free guitar and Linda Sharrock's vocalizing. Radical",
    "startHere": false,
    "id": "sonny-sharrock-black-woman",
    "artworkUrl": "https://i.discogs.com/iRPzd5wulvLblILjp-MXAVWzbi8-ce8tnJLEqrdQQps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDk5/ODQtMTMxNTE0ODYz/NC5qcGVn.jpeg"
@@ -120,7 +120,7 @@
    "title": "King of Kings",
    "year": 1974,
    "country": "us",
-   "blurb": "Groove tribali e flauti impazziti, da Ohio.",
+   "blurb": "Tribal grooves and wild flutes, from Ohio",
    "startHere": false,
    "id": "the-pyramids-king-of-kings",
    "artworkUrl": "https://i.discogs.com/eXqi5NU8W6uri8PvGDKxm0vM3vofSiCUFZ3lktFe7c8/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjUz/NzMtMTM0OTQ0NjA4/OS0yNzM5LmpwZWc.jpeg"
@@ -130,7 +130,7 @@
    "title": "Wisdom of Elders",
    "year": 2016,
    "country": "gb",
-   "blurb": "Londra incontra il jazz sudafricano.",
+   "blurb": "London meets South African jazz",
    "startHere": false,
    "id": "shabaka-and-the-ancestors-wisdom-of-elders",
    "artworkUrl": "https://i.discogs.com/2uzyxknGhSeR6IZZXJHEz7dkLgPoTBiuHOxxAgycVAI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNzI2/NjItMTU5NzAxMzEx/Ny03MjY1LmpwZWc.jpeg"
@@ -140,7 +140,7 @@
    "title": "Polyhymnia",
    "year": 2019,
    "country": "gb",
-   "blurb": "Spiritual jazz con tinte arabe, tromba al femminile.",
+   "blurb": "Spiritual jazz with Arab inflections, trumpet led by a woman",
    "startHere": false,
    "id": "yazz-ahmed-polyhymnia",
    "artworkUrl": "https://i.discogs.com/spxsrOqQXfoyXXX85YEFv-St-xp9-0xJFQsYqyCP9pw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjU2/MjY4LTE1ODIzMDA2/MjUtNTczNy5qcGVn.jpeg"
@@ -150,10 +150,11 @@
    "title": "Nafs at Peace",
    "year": 2021,
    "country": "pk",
-   "blurb": "Raga hindustani + jazz modale, da Lahore.",
+   "blurb": "Hindustani raga plus modal jazz, from Lahore",
    "startHere": false,
    "id": "jaubi-nafs-at-peace",
    "artworkUrl": "https://i.discogs.com/tpsT5fFjPPmF-N8s3ljFuWJ0LOcKBzlZzq1DGtu1tu0/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTE1/Njg4LTE2NjkzNTY3/MTQtNzMzMi5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Spiritual jazz coalesced around John Coltrane's late work, particularly A Love Supreme in 1965, a suite explicitly conceived as an offering of gratitude to God, and it deepened through his final, more turbulent recordings like Ascension and Meditations. After Coltrane's death in 1967, his widow Alice Coltrane and collaborators like Pharoah Sanders carried the search for transcendence forward, incorporating harp, tanpura, and explicitly Eastern and African spiritual frameworks. Sanders's Karma, with its anthem The Creator Has a Master Plan, became one of the genre's defining statements, while McCoy Tyner, Sun Ra, and Don Cherry each pursued their own routes toward cosmic and Afrocentric expression.\n\nThe style flourished through the 1970s as part of a broader wave of Black consciousness in jazz, with groups like the Pyramids traveling to Africa to absorb its rhythms directly, and Sonny Sharrock pushing the genre toward free-jazz abstraction. After decades as a crate-digger's genre, spiritual jazz saw a major revival in the 2010s, led by Kamasi Washington's The Epic and a new generation, including Shabaka Hutchings, Yazz Ahmed, and Pakistan's Jaubi, who extended its devotional, transcultural spirit into the present."
 }

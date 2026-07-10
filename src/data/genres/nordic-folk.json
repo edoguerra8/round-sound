@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Folk nordico & scandinavo: 23 album essenziali.",
+ "intro": "Nordic and Scandinavian folk draws on centuries-old fiddle traditions, Sami joik chant and medieval balladry, reimagined from the 1980s onward through electrification, drones and modern production. Sweden, Norway, Finland and Denmark each developed distinct strands, from Hedningarna's pagan-folk drones to Wardruna's Old Norse ritual music, turning ancient sound worlds into a living, evolving genre.",
+ "history": "Nordic folk revival began in the 1970s and 80s as musicians rediscovered fiddle tunes, polska rhythms and the joik singing of the Sami people, previously suppressed under assimilation policies. Mari Boine brought joik into jazz and world music contexts, while groups like Hedningarna and Värttinä electrified traditional material with drones, unconventional time signatures and fierce vocal harmonies, establishing what became known internationally as Nordic or Scandinavian folk.\n\nFrom the 2000s a darker, more ritualistic strand emerged: Wardruna's Einar Selvik reconstructed Viking-age instruments and runic lore into immersive dark folk, a movement joined by Heilung and Danheim and amplified by television soundtracks and streaming algorithms. Alongside this, instrumental virtuosi like Väsen and Frigg kept the fiddle and nyckelharpa traditions vital, while Garmarna and Sorten Muld fused medieval balladry with gothic electronica. Together these strands turned a regional folk revival into a genre with genuine global reach.",
  "albums": [
   {
    "artist": "Hedningarna",
    "title": "Kaksi!",
    "year": 1992,
    "country": "se",
-   "blurb": "Folk svedese-finnico elettrificato: drones, ghironde e canto arcaico ipnotico.",
+   "blurb": "Electrified Swedish-Finnish folk: drones, jaw harps and hypnotic archaic chant",
    "id": "hedningarna-kaksi",
    "artworkUrl": "https://i.discogs.com/j2j4SqtEOAnis6LwJ0YSxhHhi6NBZ-PuIxTyxn4N1R4/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MzI4/NS0xNDU0NjE4MzUx/LTU2MDEuanBlZw.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Trä",
    "year": 1994,
    "country": "se",
-   "blurb": "Il vertice del pagan folk nordico: ancestrale e potentissimo.",
+   "blurb": "The peak of Nordic pagan folk: ancestral and immensely powerful",
    "id": "hedningarna-tra",
    "artworkUrl": "https://i.discogs.com/5jPG-Q67ZOjUqwQxLWon4OFR0dhXXdSwVcy2rXnG4JY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDkw/NC0xNDAzMDE4ODMw/LTExMDQuanBlZw.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Runaljod – Gap Var Ginnunga",
    "year": 2009,
    "country": "no",
-   "blurb": "Einar Selvik e le rune norrene: il disco che fondò il Nordic dark folk moderno.",
+   "blurb": "Einar Selvik and the Norse runes: the record that founded modern Nordic dark folk",
    "id": "wardruna-runaljod-gap-var-ginnunga",
    "artworkUrl": "https://i.discogs.com/sPiHQiR8OizZoEnzrVDBmMnpBCYiUXzM8Q9cQZeGDt4/rs:fit/g:sm/q:90/h:518/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NDY0/OTQtMTYxODY0NTM5/Mi0xMDQ0LmpwZWc.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "Runaljod – Yggdrasil",
    "year": 2013,
    "country": "no",
-   "blurb": "Strumenti d'epoca vichinga e voci ancestrali: rituale sonoro immersivo.",
+   "blurb": "Viking-age instruments and ancestral voices: immersive sonic ritual",
    "id": "wardruna-runaljod-yggdrasil",
    "artworkUrl": "https://i.discogs.com/voXS9rOHTIrl_3Cut7uFYo-Fec6AxE5lmEN3X7ngCP0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTE2/Njg4LTE1OTMwMTcz/NDUtOTE0Ny5qcGVn.jpeg"
   },
@@ -50,7 +51,7 @@
    "title": "Gula Gula",
    "year": 1989,
    "country": "no",
-   "blurb": "Lo joik sami incontra jazz e world: la voce indigena della Lapponia norvegese.",
+   "blurb": "Sami joik meets jazz and world music: the indigenous voice of Norwegian Lapland",
    "startHere": true,
    "id": "mari-boine-gula-gula",
    "artworkUrl": "https://i.discogs.com/3Ijmr8zK-aJkPWld74I2J13g7YB2NtEKvQ0iUsqW3ds/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODA1/NTctMTUzMjE2OTQ3/OS01NDA4LmpwZWc.jpeg"
@@ -60,7 +61,7 @@
    "title": "Guds spelemän",
    "year": 1996,
    "country": "se",
-   "blurb": "Ballate medievali svedesi e drone dark: gotico e tradizione fusi.",
+   "blurb": "Medieval Swedish ballads and dark drone: gothic and tradition fused",
    "id": "garmarna-guds-speleman",
    "artworkUrl": "https://i.discogs.com/-XLuNIhPwusACi2u8mzFS9NvDkTc-_xs6UHVlPVyEqU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTU2/NTA3LTE1MTg0NTM2/MjItNjMwMi5qcGVn.jpeg"
   },
@@ -69,7 +70,7 @@
    "title": "Oi Dai",
    "year": 1991,
    "country": "fi",
-   "blurb": "Voci femminili careliane e ritmi frenetici: il folk finlandese al mondo.",
+   "blurb": "Karelian female voices and frantic rhythms: Finnish folk goes global",
    "id": "varttina-oi-dai",
    "artworkUrl": "https://i.discogs.com/A6qJrmcsoXdFradhkuy4itBkAMryBkLksIfV65Xxf-Q/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Nzk2/MS0xMzMxNTY2NDA5/LmpwZWc.jpeg"
   },
@@ -78,7 +79,7 @@
    "title": "Runaljod – Ragnarok",
    "year": 2016,
    "country": "no",
-   "blurb": "Il capitolo conclusivo della trilogia runica: apocalisse e rinascita norrena.",
+   "blurb": "The closing chapter of the runic trilogy: Norse apocalypse and rebirth",
    "startHere": false,
    "id": "wardruna-runaljod-ragnarok",
    "artworkUrl": "https://i.discogs.com/aLk12yfTmQmolKV4kCO_r40hx1JdkgUFtrHjCBgDGEE/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxOTQw/MDItMTQ3NjQ0MDgz/OS02MTMwLmpwZWc.jpeg"
@@ -88,7 +89,7 @@
    "title": "Vedergällningen",
    "year": 1999,
    "country": "se",
-   "blurb": "Voce di Emma Härdelin ed elettronica: il lato più oscuro del folk svedese.",
+   "blurb": "Emma Härdelin's voice and electronics: the darkest side of Swedish folk",
    "startHere": false,
    "id": "garmarna-vedergallningen",
    "artworkUrl": "https://i.discogs.com/q5lUwG8u5nHkh5vOFXNb-4YO9ihWTN-EG3lt8RM8bYI/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzIx/MDctMTc3MTc5Mjky/Mi05MjIyLmpwZWc.jpeg"
@@ -98,7 +99,7 @@
    "title": "Aitara",
    "year": 1994,
    "country": "fi",
-   "blurb": "Armonie vocali runiche e groove: uno dei dischi chiave del folk nordico.",
+   "blurb": "Runic vocal harmonies and groove: one of the key records of Nordic folk",
    "startHere": false,
    "id": "varttina-aitara",
    "artworkUrl": "https://i.discogs.com/nY8_KysLMY-7j1bWruhtiWt-BJsOK0kXh_s6xBYCiAE/rs:fit/g:sm/q:90/h:477/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMDQ0/NC0xMTcxMzEyNDcy/LmpwZWc.jpeg"
@@ -108,7 +109,7 @@
    "title": "Whirled",
    "year": 1997,
    "country": "se",
-   "blurb": "La nyckelharpa di Olov Johansson: il polska svedese al suo virtuosismo.",
+   "blurb": "Olov Johansson's nyckelharpa: Swedish polska at its most virtuosic",
    "startHere": false,
    "id": "vasen-whirled",
    "artworkUrl": "https://i.discogs.com/DVOvTCffwxGUwO1ufYlxQKQjztZjCkNJ5jL0srhGpTI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTMy/MDQtMTQ5ODc3Njg2/Ny0zNTM5LmpwZWc.jpeg"
@@ -118,7 +119,7 @@
    "title": "Svarta ballader",
    "year": 2005,
    "country": "se",
-   "blurb": "Poesie di Dan Andersson: il folk d'autore svedese in chiave malinconica.",
+   "blurb": "Poems by Dan Andersson: Swedish singer-songwriter folk in a melancholy key",
    "startHere": false,
    "id": "sofia-karlsson-svarta-ballader",
    "artworkUrl": "https://i.discogs.com/pIrgMLT13xWMvxYcscKouOHe8pBBO93tw51D98PPapM/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjA5/ODkwLTE3MDM1ODUz/NzEtOTgyOS5qcGVn.jpeg"
@@ -128,7 +129,7 @@
    "title": "Eight Seasons",
    "year": 2002,
    "country": "no",
-   "blurb": "Joik sami ed elettronica: spiritualità artica in forma ipnotica.",
+   "blurb": "Sami joik and electronics: arctic spirituality in hypnotic form",
    "startHere": false,
    "id": "mari-boine-eight-seasons",
    "artworkUrl": "https://i.discogs.com/gYSujGTxD-NBJMHqveLnBEGDNMNIlr7B3ZmfQlKk7xw/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMTQ2/NC0xMzgxNzMxMzU3/LTcxNDkuanBlZw.jpeg"
@@ -138,7 +139,7 @@
    "title": "Kvitravn",
    "year": 2021,
    "country": "no",
-   "blurb": "Il corvo bianco: il dark folk norreno di Selvik alla sua massima raffinatezza.",
+   "blurb": "The white raven: Selvik's Norse dark folk at its most refined",
    "startHere": false,
    "id": "wardruna-kvitravn",
    "artworkUrl": "https://i.discogs.com/nMbT-p_ee285GpPjoysMCgUb9qKqNT2SvTDVusajyQw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDUy/NDAyLTE2MjA1NTEz/NDQtNTMyNS5qcGVn.jpeg"
@@ -148,7 +149,7 @@
    "title": "Ofnir",
    "year": 2015,
    "country": "dk",
-   "blurb": "'Amplified history': ritualismo dell'età del ferro europea, cult del neofolk nordico.",
+   "blurb": "'Amplified history': Iron Age European ritualism, a Nordic neofolk cult favorite",
    "startHere": false,
    "id": "heilung-ofnir",
    "artworkUrl": "https://i.discogs.com/eAui-35ZuXatV56MBOFqgns17VDMJws3-LJFnoO_Zoc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODkw/NDI2LTE2NDMyMzAx/NjMtODM0Ni5qcGVn.jpeg"
@@ -158,7 +159,7 @@
    "title": "Sjofn",
    "year": 2000,
    "country": "fi",
-   "blurb": "Folk svedese-finlandese con didgeridoo e viola: fusione nordica ipnotica.",
+   "blurb": "Swedish-Finnish folk with didgeridoo and viola: hypnotic Nordic fusion",
    "startHere": false,
    "id": "gjallarhorn-sjofn",
    "artworkUrl": "https://i.discogs.com/2FlJBsZ7Dd9K2oqyGR9RDBf_pyc1i5_Gou3w6fxHmck/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODI4/NTItMTcxNzU3ODc3/My05MjQ1LmpwZWc.jpeg"
@@ -168,7 +169,7 @@
    "title": "Frigg",
    "year": 2002,
    "country": "fi",
-   "blurb": "Fiddle nordico virtuoso: 'Nordgrass' tra tradizione finnica e bluegrass.",
+   "blurb": "Virtuoso Nordic fiddle: 'Nordgrass' between Finnish tradition and bluegrass",
    "startHere": false,
    "id": "frigg-frigg",
    "artworkUrl": "https://i.discogs.com/_f38SEUWmL_VCW55hBRikq3o7vBo6PAOALWOOQ1n1cU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3OTAy/NjctMTQyNjY4NTY1/My05OTM3LmpwZWc.jpeg"
@@ -178,7 +179,7 @@
    "title": "Futha",
    "year": 2019,
    "country": "dk",
-   "blurb": "Ossa, pelli e canto gutturale: sciamanesimo sonoro nordico immersivo.",
+   "blurb": "Bones, hides and guttural chant: immersive Nordic shamanic sound",
    "startHere": false,
    "id": "heilung-futha",
    "artworkUrl": "https://i.discogs.com/gNP29Flk37ZdKFBWYWzECBz6WaGkWoDEWMegCkmjc3A/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODA0/OTczLTE2NDMyMjk3/MDEtODgzMy5qcGVn.jpeg"
@@ -188,7 +189,7 @@
    "title": "Hippjokk",
    "year": 1997,
    "country": "se",
-   "blurb": "Il gruppo esplora paesaggi sami e artici: folk-ambient nordico.",
+   "blurb": "The group explores Sami and arctic landscapes: Nordic folk-ambient",
    "startHere": false,
    "id": "hedningarna-hippjokk",
    "artworkUrl": "https://i.discogs.com/bauzPg1f4Tmx8vzAuwoxxiFnd1-BSQyH1lYttBCoIAg/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MTk5/NTItMTU1OTY4MDc3/NS0yMjMwLmpwZWc.jpeg"
@@ -198,7 +199,7 @@
    "title": "Mark II",
    "year": 1997,
    "country": "dk",
-   "blurb": "Ballate danesi medievali ed electronica: il folktronica scandinavo.",
+   "blurb": "Medieval Danish ballads and electronica: Scandinavian folktronica",
    "startHere": false,
    "id": "sorten-muld-mark-ii",
    "artworkUrl": "https://i.discogs.com/yS8-u2Yk4KhWi0SA3qE7gGwquMEnthuVaCV6fFZkds4/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NTcy/Mi0xNTQ5NDc1NDQ1/LTY0ODcuanBlZw.jpeg"
@@ -208,7 +209,7 @@
    "title": "Månskratt",
    "year": 1990,
    "country": "se",
-   "blurb": "Uno dei gruppi seminali del nuovo folk svedese strumentale.",
+   "blurb": "One of the seminal groups of the new instrumental Swedish folk",
    "startHere": false,
    "id": "groupa-manskratt",
    "artworkUrl": "https://i.discogs.com/8IcchGZyuYSTplYqEf5PmUL2p8mJFkkHDOo6vyE5JO8/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NzA2/OTQtMTQ0MjE0Njc3/Ni02Mjc2LmpwZWc.jpeg"
@@ -218,7 +219,7 @@
    "title": "Nordman",
    "year": 1994,
    "country": "se",
-   "blurb": "Folk pop svedese con cornamusa: fenomeno commerciale del nordic revival.",
+   "blurb": "Swedish folk pop with bagpipes: a commercial phenomenon of the Nordic revival",
    "startHere": false,
    "id": "nordman-nordman",
    "artworkUrl": "https://i.discogs.com/jSjEqbNKydL6N8C9YPn_4cTDLqIkA1LgTQCz0T906L8/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDI2/OS0xMjk1NjM0MjQ3/LmpwZWc.jpeg"
@@ -228,7 +229,7 @@
    "title": "Herja",
    "year": 2019,
    "country": "dk",
-   "blurb": "Nordic folk elettronico: atmosfere vichinghe per la generazione streaming.",
+   "blurb": "Electronic Nordic folk: Viking atmospheres for the streaming generation",
    "startHere": false,
    "id": "danheim-herja",
    "artworkUrl": "https://i.discogs.com/aUSn5SAbRoFvBTvauZ06j_pBndUxF1MVRrAaXpLVeWk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTUw/NDYxLTE1MjkzMjQy/NjgtNDQyMi5qcGVn.jpeg"

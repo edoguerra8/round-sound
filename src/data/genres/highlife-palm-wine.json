@@ -7,14 +7,14 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Highlife & Palm Wine: 21 album essenziali.",
+ "intro": "Highlife emerged from coastal Ghana in the early 20th century, fusing Akan melody and rhythm with Western brass-band and guitar traditions into dance music for the region's elite ballrooms, later spreading across West Africa in guitar-band and dance-band forms. Palm wine music, its rootsier acoustic cousin, developed among itinerant guitarists playing in palm wine bars along the coast. Both traditions gave rise to some of Africa's most beloved popular music, later feeding directly into Fela Kuti's Afrobeat and decades of West African guitar pop.",
  "albums": [
   {
    "artist": "E.T. Mensah & The Tempos",
    "title": "All for You",
    "year": 1986,
    "country": "xx",
-   "blurb": "Raccolta del 're del highlife': l'eleganza dance-band anni '50 di Accra.",
+   "blurb": "A collection from the 'king of highlife': 1950s dance-band elegance from Accra",
    "id": "e-t-mensah-the-tempos-all-for-you",
    "artworkUrl": "https://i.discogs.com/Ujk7uxCVdPZ76xNg5ai6Vi5EH7xy7EbM6n4z0Ax00D4/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzcy/NTAtMTQ2NjQyNzUy/Mi00MTk0LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Ebo Taylor",
    "year": 1976,
    "country": "xx",
-   "blurb": "Chitarrista e arrangiatore chiave: highlife venato di funk e afrobeat.",
+   "blurb": "A key guitarist and arranger: highlife shot through with funk and Afrobeat",
    "startHere": true,
    "id": "ebo-taylor-ebo-taylor",
    "artworkUrl": "https://i.discogs.com/1kv_S82rtIV7UW_trFcnUBN7VQLWNexJfjj7p3f4mPM/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTUx/NDYtMTcyODIyODAy/NS04ODk5LmpwZWc.jpeg"
@@ -33,7 +33,7 @@
    "title": "Ghana Soundz",
    "year": 2002,
    "country": "xx",
-   "blurb": "Compilation Soundway che riportò alla luce l'afro-highlife funk anni '70.",
+   "blurb": "The Soundway compilation that unearthed 1970s afro-highlife funk",
    "id": "various-artists-ghana-soundz"
   },
   {
@@ -41,7 +41,7 @@
    "title": "Nigeria Special",
    "year": 2007,
    "country": "ng",
-   "blurb": "Doppia antologia Soundway: highlife, afro-funk e disco della Nigeria post-guerra.",
+   "blurb": "A double Soundway anthology: highlife, afro-funk, and disco from post-war Nigeria",
    "id": "various-artists-nigeria-special"
   },
   {
@@ -49,7 +49,7 @@
    "title": "Guitar-Boy Superstar 1970-76",
    "year": 2008,
    "country": "ng",
-   "blurb": "Il mago della chitarra edo, tra highlife e melodie psichedeliche.",
+   "blurb": "The Edo guitar wizard, between highlife and psychedelic melody",
    "startHere": false,
    "id": "sir-victor-uwaifo-guitar-boy-superstar-1970-76",
    "artworkUrl": "https://i.discogs.com/P_nQn-ITAkuDzFQd4ilIFhq--K9dZVpFDz10aI1gMIE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjg0/MDctMTUwODgxMTQx/NS0zMzgxLmpwZWc.jpeg"
@@ -59,7 +59,7 @@
    "title": "Aki Special",
    "year": 1976,
    "country": "ng",
-   "blurb": "Contiene 'Sweet Mother', tra i singoli più venduti di sempre in Africa.",
+   "blurb": "Featuring 'Sweet Mother,' among the best-selling singles ever in Africa",
    "startHere": false,
    "id": "prince-nico-mbarga-rocafil-jazz-aki-special",
    "artworkUrl": "https://i.discogs.com/HmiGV7elIxU809HAOovCMgLTlz82HJq88FRzR6xx-jw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODEy/MjgtMTQ1OTM0NzE2/OC0yNjI4LmpwZWc.jpeg"
@@ -69,7 +69,7 @@
    "title": "Osibisa",
    "year": 1971,
    "country": "xx",
-   "blurb": "Highlife londinese esplosivo: 'criss-cross rhythms that explode with happiness'.",
+   "blurb": "Explosive London highlife: 'criss-cross rhythms that explode with happiness'",
    "startHere": false,
    "id": "osibisa-osibisa",
    "artworkUrl": "https://i.discogs.com/1aBWXM36nIc-sOozTbG5tfEzZCjqjUpOmKk0YkVXmjg/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTU2/NDEtMTI0ODI5NjEz/Ny5qcGVn.jpeg"
@@ -79,7 +79,7 @@
    "title": "The Palm Wine Sounds of S.E. Rogie",
    "year": 1994,
    "country": "xx",
-   "blurb": "Il palm wine più dolce e cullante: chitarra acustica e voce vellutata.",
+   "blurb": "The sweetest, most soothing palm wine music: acoustic guitar and velvet voice",
    "startHere": false,
    "id": "s-e-rogie-the-palm-wine-sounds-of-s-e-rogie",
    "artworkUrl": "https://i.discogs.com/_9kWb0Zd6IqV4uI3D3KVG5C1RPod_pplFhB7IqHZgow/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTIw/MTU3LTE1MTAyNDE4/NzktOTIzOS5qcGVn.jpeg"
@@ -89,7 +89,7 @@
    "title": "Ghana Special",
    "year": 2009,
    "country": "xx",
-   "blurb": "Antologia Soundway di highlife modernizzato e afro-sounds ghanesi 1968-81.",
+   "blurb": "A Soundway anthology of modernized highlife and Ghanaian afro-sounds, 1968-81",
    "startHere": false,
    "id": "various-artists-ghana-special",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/fd/81/36fd8146-1b81-6e66-7bc3-32c57764972c/198342529645_cover.jpg/600x600bb.jpg",
@@ -100,7 +100,7 @@
    "title": "Nigeria 70: The Definitive Story",
    "year": 2001,
    "country": "ng",
-   "blurb": "Il cofanetto Strut che aprì la riscoperta del funk-highlife nigeriano.",
+   "blurb": "The Strut box set that opened up the rediscovery of Nigerian funk-highlife",
    "startHere": false,
    "id": "various-artists-nigeria-70-the-definitive-story"
   },
@@ -109,7 +109,7 @@
    "title": "Sikyi Highlife",
    "year": 1975,
    "country": "xx",
-   "blurb": "Highlife guitar-band ashanti, fiati brillanti e ritmo danzante.",
+   "blurb": "Ashanti guitar-band highlife, bright horns and danceable rhythm",
    "startHere": false,
    "id": "dr-k-gyasi-his-noble-kings-sikyi-highlife",
    "artworkUrl": "https://i.discogs.com/OTbqx_0w48PtELPSwpgPr7ykAu_gHN8wt9cUam_tuck/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTkw/MjEtMTQwNDQ5MDk4/OS0xNjQwLmpwZWc.jpeg"
@@ -119,7 +119,7 @@
    "title": "The Best of Rex Lawson",
    "year": 2000,
    "country": "ng",
-   "blurb": "Highlife del Delta con tromba e voce: raccolta del maestro scomparso giovane.",
+   "blurb": "Delta highlife with trumpet and voice: a collection of the master who died young",
    "startHere": false,
    "id": "cardinal-rex-lawson-the-best-of-rex-lawson",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/89/a8/d8/89a8d803-1282-0201-1409-a34acd1ea9a4/192650220140_cover.jpg/600x600bb.jpg",
@@ -130,7 +130,7 @@
    "title": "Coming Home",
    "year": 2015,
    "country": "xx",
-   "blurb": "Raccolta della 'Golden Voice of Africa': highlife dagli anni '70 agli '80.",
+   "blurb": "A collection from the 'Golden Voice of Africa': highlife from the 70s to the 80s",
    "startHere": false,
    "id": "pat-thomas-coming-home",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/a1/b1/a3/a1b1a369-6282-2424-f1b7-aaccf55422bf/0730003314728_1448.jpg/600x600bb.jpg",
@@ -141,7 +141,7 @@
    "title": "Appia Kwa Bridge",
    "year": 2012,
    "country": "xx",
-   "blurb": "Il patriarca ottantenne rilancia il proprio highlife funk con freschezza intatta.",
+   "blurb": "The eighty-year-old patriarch relaunches his highlife funk with intact freshness",
    "startHere": false,
    "id": "ebo-taylor-appia-kwa-bridge",
    "artworkUrl": "https://i.discogs.com/bx19wBqF_G8Xjs0Oh9U3e1SKXh22ktrDwRjpnV5t_IY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjY3/MTctMTMzNjMzNjk3/NC5qcGVn.jpeg"
@@ -151,7 +151,7 @@
    "title": "African Brothers Band International",
    "year": 1973,
    "country": "xx",
-   "blurb": "La guitar-band di Nana Ampadu, cantastorie del highlife akan.",
+   "blurb": "Nana Ampadu's guitar band, storytellers of Akan highlife",
    "startHere": false,
    "id": "african-brothers-band-african-brothers-band-international",
    "artworkUrl": "https://i.discogs.com/3U9D6nNlzvznabyH-GgSTjjG20ZuhofoQ0IedT2AuTU/rs:fit/g:sm/q:90/h:474/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDkz/ODUtMTM4MjAyNTE1/MS0yNjE0LmpwZWc.jpeg"
@@ -161,7 +161,7 @@
    "title": "Funky Highlife",
    "year": 2010,
    "country": "xx",
-   "blurb": "Raccolta di osode highlife fanti degli anni '70, tra soul e ritmo di pescatori.",
+   "blurb": "A collection of 1970s Fante osode highlife, between soul and fishermen's rhythm",
    "startHere": false,
    "id": "c-k-mann-his-carousel-7-funky-highlife",
    "artworkUrl": "https://i.discogs.com/4oHvgPAtZmnmUQtOnD4Isr1N7IcRhf4MC3v8B-06qLA/rs:fit/g:sm/q:90/h:628/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzk0/OTYtMTM1Mjg5OTc4/Mi0xNTk3LmpwZWc.jpeg"
@@ -171,7 +171,7 @@
    "title": "Simigwa",
    "year": 1975,
    "country": "xx",
-   "blurb": "Highlife jazzato con il rap-scat 'simigwado', invenzione tutta ghanese.",
+   "blurb": "Jazzed-up highlife with the 'simigwado' rap-scat, a purely Ghanaian invention",
    "startHere": false,
    "id": "gyedu-blay-ambolley-simigwa",
    "artworkUrl": "https://i.discogs.com/AslgnvWR9bIcy-3K9qPyH8O0GgbfYNza96x_ZyoTRtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTUw/OTgxLTE1MzgxNTU0/NjUtMTAzMi5qcGVn.jpeg"
@@ -181,7 +181,7 @@
    "title": "Densu",
    "year": 1994,
    "country": "xx",
-   "blurb": "Highlife morbido e romantico degli anni '90 dal 'Maestro'.",
+   "blurb": "Soft, romantic 1990s highlife from 'the Maestro'",
    "startHere": false,
    "id": "kojo-antwi-densu",
    "artworkUrl": "https://i.discogs.com/RBN7qidlXrHJzCRprgouGPy39KfeprByEvUUgm_rt7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzU5/NjgtMTQyODUxNTg4/My02MTgzLmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "Highlife Time",
    "year": 2010,
    "country": "ng",
-   "blurb": "Compilation di highlife nigeriano e ghanese vintage curata da John Collins.",
+   "blurb": "A compilation of vintage Nigerian and Ghanaian highlife curated by John Collins",
    "startHere": false,
    "id": "various-artists-highlife-time",
    "artworkUrl": "https://i.discogs.com/bPXLjQInHQ0y3BHqdB74zRYcwL3_rEtCrXdCPP9zBgE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjc5/NzA2LTE1MDIyNjU1/NTYtOTM0OS5qcGVn.jpeg"
@@ -201,7 +201,7 @@
    "title": "Sika Sika",
    "year": 1990,
    "country": "xx",
-   "blurb": "Pioniere della guitar-band akan: il concert-party highlife delle origini.",
+   "blurb": "A pioneer of the Akan guitar band: the original concert-party highlife",
    "startHere": false,
    "id": "e-k-nyame-sika-sika"
   },
@@ -210,9 +210,10 @@
    "title": "Ebi Te Yie",
    "year": 1970,
    "country": "xx",
-   "blurb": "Highlife allegorico con animali che criticano il potere: astuzia e groove.",
+   "blurb": "Allegorical highlife with animals critiquing power: wit and groove",
    "startHere": false,
    "id": "nana-ampadu-ebi-te-yie"
   }
- ]
+ ],
+ "history": "Highlife's dance-band strand crystallized in 1950s Accra, where E.T. Mensah and The Tempos fused Ghanaian melody with Trinidadian calypso, jazz horns, and Latin rhythm into sophisticated ballroom music for the country's colonial and postcolonial elite, earning Mensah the title \"king of highlife.\" Alongside this urban sound, a rootsier acoustic tradition called palm wine music developed among guitarists like S.E. Rogie, who played gentle, fingerpicked songs in the palm wine bars that gave the style its name, while guitar-band highlife groups like E.K. Nyame's and the African Brothers Band brought storytelling and Akan proverb traditions to a more rural audience.\n\nHighlife spread powerfully into Nigeria, where Prince Nico Mbarga's 'Sweet Mother' became one of the best-selling African singles ever, and Cardinal Rex Lawson and Sir Victor Uwaifo built distinct Igbo and Edo variations on the sound. By the 1970s, artists like Ebo Taylor and Gyedu-Blay Ambolley fused highlife with funk, soul, and jazz influences absorbed from touring American musicians, a hybrid that directly shaped Fela Kuti's Afrobeat and was later excavated by reissue labels like Soundway and Strut. Highlife's guitar-driven melodicism and brass arrangements remain foundational to West African popular music, echoing through generations of Ghanaian and Nigerian pop up to the present."
 }

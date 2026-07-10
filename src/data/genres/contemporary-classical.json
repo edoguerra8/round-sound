@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Contemporanea: 20 album essenziali.",
+ "intro": "After the mid-century avant-garde pushed serialism to its limits, composers from the 1970s onward found new paths: Arvo Pärt's meditative tintinnabuli, Górecki's devastating simplicity, Soviet composers writing under and against state control, and spectralists mapping sound itself as material. Labels like ECM New Series and performers like the Kronos Quartet built new audiences for music that refused both nostalgia and pure abstraction. This room covers roughly the last half-century of classical composition.",
+ "history": "By the 1970s, many composers had grown skeptical of postwar serialism's total abstraction, opening the door to radically different responses: Arvo Pärt developed tintinnabuli, a spare, bell-like style rooted in medieval and sacred music, first captured on ECM's New Series imprint with Tabula Rasa, while Morton Feldman pursued extreme quietude and duration in works like Rothko Chapel. Behind the Iron Curtain, composers like Alfred Schnittke, Sofia Gubaidulina, and Witold Lutosławski wrote music that smuggled spiritual and formal daring past Soviet cultural restrictions, often championed internationally by violinist Gidon Kremer. Henryk Górecki's Symphony No. 3, largely ignored on release, became an unlikely bestseller decades later when its stark, elegiac simplicity found a mainstream audience.\n\nParallel to this, spectralism, developed by Gérard Grisey and others in France, treated the overtone series itself as compositional material, while George Crumb and Toru Takemitsu built vividly theatrical and cross-cultural sound worlds using extended instrumental techniques and non-Western instruments. The Kronos Quartet became a key advocate for new string writing across these different camps, commissioning and popularizing works by Crumb, Feldman, and others outside the traditional concert circuit. Since the 2000s, composers like Kaija Saariaho, Thomas Adès, Caroline Shaw, and Hans Abrahamsen have carried these strands into major opera houses and concert halls, proving contemporary classical music could still win Pulitzers, Grammys, and sold-out premieres well into the streaming era.",
  "albums": [
   {
    "artist": "Arvo Pärt",
    "title": "Tabula Rasa (Kremer, ECM)",
    "year": 1984,
    "country": "xx",
-   "blurb": "Il disco che inaugurò ECM New Series e il tintinnabuli nel mondo.",
+   "blurb": "The record that launched ECM New Series and tintinnabuli worldwide",
    "id": "arvo-part-tabula-rasa-kremer-ecm",
    "artworkUrl": "https://i.discogs.com/0NVImR0l2WPEyNDC15zpigDBR2b8MI5poS_sQnUk6_o/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMjg0/MTUtMTcyMzgxNzE1/OS0zMTc4LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Sinfonia n.3 (Dawn Upshaw, Zinman)",
    "year": 1992,
    "country": "pl",
-   "blurb": "Un milione di copie: il caso discografico della musica contemporanea.",
+   "blurb": "A million copies sold: contemporary music's great chart phenomenon",
    "id": "henryk-gorecki-sinfonia-n-3-dawn-upshaw-zinman"
   },
   {
@@ -31,7 +32,7 @@
    "title": "Sinfonia (Berio, NY Phil, Swingle Singers)",
    "year": 1969,
    "country": "it",
-   "blurb": "Mahler citato e smontato: il collage che definì il postmoderno.",
+   "blurb": "Mahler quoted and dismantled: the collage that defined postmodernism",
    "startHere": true,
    "id": "luciano-berio-sinfonia-berio-ny-phil-swingle-singers"
   },
@@ -40,7 +41,7 @@
    "title": "Black Angels (Kronos Quartet)",
    "year": 1990,
    "country": "us",
-   "blurb": "Il quartetto elettrico sul Vietnam: fondò l'identità dei Kronos.",
+   "blurb": "The electric quartet on Vietnam: founded the Kronos's whole identity",
    "id": "george-crumb-black-angels-kronos-quartet"
   },
   {
@@ -48,7 +49,7 @@
    "title": "Sinfonia n.3 (Esa-Pekka Salonen, LA Phil)",
    "year": 1985,
    "country": "pl",
-   "blurb": "Alea controllata e forma perfetta: il polacco maggiore del dopoguerra.",
+   "blurb": "Controlled aleatorism and perfect form: postwar Poland's major voice",
    "startHere": false,
    "id": "witold-lutoslawski-sinfonia-n-3-esa-pekka-salonen-la-phil"
   },
@@ -57,7 +58,7 @@
    "title": "Rothko Chapel (New Albion)",
    "year": 1991,
    "country": "us",
-   "blurb": "Musica per la cappella di Houston: quiete che interroga.",
+   "blurb": "Music for the Houston chapel: a stillness that questions",
    "startHere": false,
    "id": "morton-feldman-rothko-chapel-new-albion",
    "artworkUrl": "https://i.discogs.com/lMmt76yZwhC_VjjQgN9yfVumDf96br-3nINzFWjLfkI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzc4/OC0xNjU2ODkzMjgy/LTEyMjAuanBlZw.jpeg"
@@ -67,7 +68,7 @@
    "title": "Partita for 8 Voices (Roomful of Teeth)",
    "year": 2012,
    "country": "us",
-   "blurb": "Pulitzer alla voce nuda: il canone del XXI secolo che si forma.",
+   "blurb": "A Pulitzer for bare voices: the 21st-century canon taking shape",
    "startHere": false,
    "id": "caroline-shaw-partita-for-8-voices-roomful-of-teeth",
    "artworkUrl": "https://i.discogs.com/5GAciREI4hX3DfLd5UP_At74YWX560-kz2o5LwpnaS0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzOTg1/OTQtMTUwMDk0MDU4/MC00MjEwLmpwZWc.jpeg"
@@ -77,7 +78,7 @@
    "title": "Alina (ECM)",
    "year": 1999,
    "country": "xx",
-   "blurb": "Spiegel im Spiegel: il silenzio come materiale compositivo.",
+   "blurb": "Spiegel im Spiegel: silence as compositional material",
    "startHere": false,
    "id": "arvo-part-alina-ecm",
    "artworkUrl": "https://i.discogs.com/a4yvSJ66Fr9P4cnqaKHYkcUEN3YNQU7tvjmRXDN8qH0/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NjUw/My0xNDA2MjE5MjMw/LTY5MTkuanBlZw.jpeg"
@@ -87,7 +88,7 @@
    "title": "Concerto grosso n.1 (Gidon Kremer)",
    "year": 1988,
    "country": "ru",
-   "blurb": "Polistilismo come specchio rotto del Novecento sovietico.",
+   "blurb": "Polystylism as a shattered mirror of the Soviet 20th century",
    "startHere": false,
    "id": "alfred-schnittke-concerto-grosso-n-1-gidon-kremer"
   },
@@ -96,7 +97,7 @@
    "title": "Offertorium (Kremer, Dutoit)",
    "year": 1988,
    "country": "ru",
-   "blurb": "Il concerto-sacrificio: misticismo russo del tardo Novecento.",
+   "blurb": "The sacrifice-concerto: Russian mysticism of the late 20th century",
    "startHere": false,
    "id": "sofia-gubaidulina-offertorium-kremer-dutoit",
    "artworkUrl": "https://i.discogs.com/yxNfSF8O-aoHX_Z-ibum5BDVuwMBXfZWhvl78m8dvDU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk5/MzktMTYxNDMzMTQx/OC01OTg2LmpwZWc.jpeg"
@@ -106,7 +107,7 @@
    "title": "Tout un monde lointain (Rostropovich)",
    "year": 1975,
    "country": "fr",
-   "blurb": "Raffinatezza francese post-debussiana, scritta per Slava.",
+   "blurb": "Post-Debussy French refinement, written for Slava",
    "startHere": false,
    "id": "henri-dutilleux-tout-un-monde-lointain-rostropovich"
   },
@@ -115,7 +116,7 @@
    "title": "Il canto sospeso (Abbado, Berliner Philharmoniker)",
    "year": 1993,
    "country": "it",
-   "blurb": "Lettere di condannati a morte: Abbado lo riporta al centro.",
+   "blurb": "Letters from condemned prisoners: Abbado brings it back to the center",
    "startHere": false,
    "id": "luigi-nono-il-canto-sospeso-abbado-berliner-philharmoniker"
   },
@@ -124,7 +125,7 @@
    "title": "Ancient Voices of Children (Jan DeGaetani)",
    "year": 1971,
    "country": "us",
-   "blurb": "Lorca in suoni lunari: l'incisione Nonesuch originale.",
+   "blurb": "Lorca in lunar sounds: the original Nonesuch recording",
    "startHere": false,
    "id": "george-crumb-ancient-voices-of-children-jan-degaetani",
    "artworkUrl": "https://i.discogs.com/3uCdD_3Cpnmk13eFi8A2rvnezK5bxuFyUJBh_X47Wrg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjY1/MTAtMTUxMzA5NjMz/MC0zNjg1LmpwZWc.jpeg"
@@ -134,7 +135,7 @@
    "title": "November Steps (Seiji Ozawa, Saito Kinen)",
    "year": 1990,
    "country": "jp",
-   "blurb": "Biwa e shakuhachi contro orchestra: Oriente e Occidente sospesi.",
+   "blurb": "Biwa and shakuhachi against orchestra: East and West suspended",
    "startHere": false,
    "id": "toru-takemitsu-november-steps-seiji-ozawa-saito-kinen",
    "artworkUrl": "https://i.discogs.com/7Ws4WBkvwT_vnC5kExYFNk2oF-5UJ5UwmIWM0b8yAtw/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDM5/ODktMTc1MTA1MTI5/MC03NzcyLmpwZWc.jpeg"
@@ -144,7 +145,7 @@
    "title": "Piano and String Quartet (Kronos, Aki Takahashi)",
    "year": 1993,
    "country": "us",
-   "blurb": "Ottanta minuti di quasi-nulla: il tardo Feldman ipnotico.",
+   "blurb": "Eighty minutes of near-nothing: hypnotic late Feldman",
    "startHere": false,
    "id": "morton-feldman-piano-and-string-quartet-kronos-aki-takahashi",
    "artworkUrl": "https://i.discogs.com/gwX0zlJ-l_ZfB3xpcADUqWeqFDxRMHL5UAvy2-Vtys0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjUw/OTAtMTM0MDU0MzYw/NC04MjM3LmpwZWc.jpeg"
@@ -154,7 +155,7 @@
    "title": "Les espaces acoustiques (Cambreling)",
    "year": 2005,
    "country": "fr",
-   "blurb": "Lo spettralismo come viaggio dentro l'armonico.",
+   "blurb": "Spectralism as a journey inside the overtone",
    "startHere": false,
    "id": "gerard-grisey-les-espaces-acoustiques-cambreling"
   },
@@ -163,7 +164,7 @@
    "title": "The Protecting Veil (Steven Isserlis)",
    "year": 1992,
    "country": "xx",
-   "blurb": "Il violoncello come icona bizantina: caso discografico anni '90.",
+   "blurb": "The cello as Byzantine icon: a 90s chart phenomenon",
    "startHere": false,
    "id": "john-tavener-the-protecting-veil-steven-isserlis",
    "artworkUrl": "https://i.discogs.com/qNuGlU5dodku840i4cSePAynTDm3n1SYcoz9mn01iG0/rs:fit/g:sm/q:90/h:476/w:469/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTE1/MzMtMTM5Nzk0OTk5/Ni00MDEyLmpwZWc.jpeg"
@@ -173,7 +174,7 @@
    "title": "L'amour de loin (Kent Nagano)",
    "year": 2009,
    "country": "fi",
-   "blurb": "La grande opera contemporanea: luce spettrale, Grammy meritato.",
+   "blurb": "The great contemporary opera: spectral light, a deserved Grammy",
    "startHere": false,
    "id": "kaija-saariaho-l-amour-de-loin-kent-nagano",
    "artworkUrl": "https://i.discogs.com/M9oRn5BE5hApXedeW_DE71WHi2SY4GzD_fthw3aXdCA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzc1/OTgtMTMyMzYwNjQ1/My5qcGVn.jpeg"
@@ -183,7 +184,7 @@
    "title": "Asyla (Simon Rattle, CBSO)",
    "year": 1999,
    "country": "xx",
-   "blurb": "Il prodigio inglese: una techno-sinfonia entrata in repertorio.",
+   "blurb": "The English prodigy: a techno-symphony now firmly in the repertoire",
    "startHere": false,
    "id": "thomas-ades-asyla-simon-rattle-cbso"
   },
@@ -192,7 +193,7 @@
    "title": "let me tell you (Barbara Hannigan)",
    "year": 2016,
    "country": "dk",
-   "blurb": "Ofelia riscritta: Hannigan in stato di grazia, premio Gramophone.",
+   "blurb": "Ophelia rewritten: Hannigan in a state of grace, a Gramophone Award winner",
    "startHere": false,
    "id": "hans-abrahamsen-let-me-tell-you-barbara-hannigan",
    "artworkUrl": "https://i.discogs.com/Om0wiVNV6irEeMx8fL9KgltT41Tw8mJczv87jDFOe3A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MDgy/MTAtMTQ3Njg2NjY1/My04ODY3LmpwZWc.jpeg"

@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Musica araba classica & Tarab: 23 album essenziali.",
+ "intro": "Tarab is the state of musical ecstasy at the heart of Arabic classical song, built on modal maqam improvisation, poetic Arabic verse, and a call-and-response bond between singer and audience. It flowered across 20th-century Cairo, Beirut, and Baghdad, carried by orchestras, radio, and cinema into the region's shared cultural language.",
+ "history": "Tarab's roots reach into Ottoman-era court and religious music, but it was codified in early-20th-century Cairo, where Sayed Darwish fused folk melody with theatrical song and laid the groundwork for a modern Egyptian idiom. Radio and the recording industry then turned tarab into mass culture: Umm Kulthum's monthly broadcasts could empty the streets of Cairo, her hour-long performances built on a single poem stretched through endless variation, ornament, and audience feedback. Composers like Mohammed Abdel Wahab and Riad El Sombati expanded the orchestra with Western strings and harmony while keeping the maqam system intact, and singers such as Abdel Halim Hafez and Farid al-Atrash carried tarab into cinema and youth culture.\n\nIn Lebanon, the Rahbani brothers and Fairuz built a parallel tradition of theatrical song rooted in Mount Lebanon folklore, later modernized by Ziad Rahbani's jazz harmonies. Syrian and Iraqi voices, from Sabah Fakhri's Aleppine muwashshah to Nazem al-Ghazali's Baghdadi maqam, kept regional styles alive within the same pan-Arab framework. Tarab's legacy endures as the shared reference point for Arabic vocal music, still sampled, covered, and revered across the Arab world and its diaspora.",
  "albums": [
   {
    "artist": "Umm Kulthum",
    "title": "Enta Omri",
    "year": 1964,
    "country": "eg",
-   "blurb": "'Sei la mia vita': l'incontro con Abdel Wahab, forse la canzone araba più amata di sempre.",
+   "blurb": "'You are my life': the Abdel Wahab collaboration, perhaps the most beloved Arabic song ever",
    "id": "umm-kulthum-enta-omri",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/36/d3/64/36d364dc-1fff-a8d2-2320-ee417baf4dc9/9681001000674.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/enta-oumry-remastered/922753882"
@@ -24,7 +25,7 @@
    "title": "Al Atlal",
    "year": 1966,
    "country": "eg",
-   "blurb": "'Le rovine': un'ora di tarab strutturato, il vertice assoluto dell'arte della diva egiziana.",
+   "blurb": "'The ruins': an hour of structured tarab, the absolute peak of the diva's art",
    "id": "umm-kulthum-al-atlal",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c7/26/2f/c7262ffe-66c8-ab9b-c980-e06d8a7c897a/El_Atlal.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/el-atlal/1593618899"
@@ -34,7 +35,7 @@
    "title": "Al Quds Fi Al Bal",
    "year": 1971,
    "country": "lb",
-   "blurb": "La voce di Beirut canta Gerusalemme: eleganza dei fratelli Rahbani e lirismo del Levante.",
+   "blurb": "The voice of Beirut sings Jerusalem: Rahbani-brothers elegance and Levantine lyricism",
    "id": "fairuz-al-quds-fi-al-bal"
   },
   {
@@ -42,7 +43,7 @@
    "title": "Ahwak",
    "year": 1957,
    "country": "eg",
-   "blurb": "'Ti amo': l'usignolo bruno del pop egiziano, romanticismo orchestrale che fece sospirare il mondo arabo.",
+   "blurb": "'I love you': the dark nightingale of Egyptian pop, orchestral romance that swooned a whole region",
    "startHere": true,
    "id": "abdel-halim-hafez-ahwak",
    "artworkUrl": "https://i.discogs.com/a7WX1-5als3GRbIEdSHEtrsmFaKi80774hBR9DYs5mk/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTc4/OTAwLTE1Mzc5NzQx/OTItMTYxMC5qcGVn.jpeg"
@@ -52,7 +53,7 @@
    "title": "Cleopatra",
    "year": 1963,
    "country": "eg",
-   "blurb": "Il grande modernizzatore della musica araba: orchestrazioni ambiziose che unirono Oriente e Occidente.",
+   "blurb": "The great modernizer of Arabic music: ambitious orchestration bridging East and West",
    "startHere": false,
    "id": "mohammed-abdel-wahab-cleopatra",
    "artworkUrl": "https://i.discogs.com/y5wfLJr8l_9Qpfelt0y2RkIsoX0baTsq299XPXwHsKQ/rs:fit/g:sm/q:90/h:336/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTMx/MzItMTM1ODc2MDMx/Ny01Mzc0LmpwZWc.jpeg"
@@ -62,7 +63,7 @@
    "title": "Fairuz at Baalbeck",
    "year": 1971,
    "country": "lb",
-   "blurb": "Dal vivo tra le rovine romane di Baalbek: il teatro-canzone dei Rahbani nel suo tempio naturale.",
+   "blurb": "Live among Baalbek's Roman ruins: Rahbani song-theater in its natural temple",
    "startHere": false,
    "id": "fairuz-fairuz-at-baalbeck"
   },
@@ -71,7 +72,7 @@
    "title": "Hagartak",
    "year": 1959,
    "country": "eg",
-   "blurb": "Tarab classico su musica di Riad El Sombati: l'arte dell'improvvisazione modale su un solo verso.",
+   "blurb": "Classic tarab set to Riad El Sombati's music: the art of modal improvisation on a single verse",
    "startHere": false,
    "id": "umm-kulthum-hagartak",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/90/ce/7c/90ce7c86-9fb9-43bd-b384-d26d760dfe2b/9681001000841.jpg/600x600bb.jpg",
@@ -82,7 +83,7 @@
    "title": "Qariat al-Fingan",
    "year": 1976,
    "country": "eg",
-   "blurb": "'La lettrice di fondi di caffè': una delle sue ultime grandi lunghe canzoni, poesia di Nizar Qabbani.",
+   "blurb": "'The coffee-cup reader': one of his last great long songs, poetry by Nizar Qabbani",
    "startHere": false,
    "id": "abdel-halim-hafez-qariat-al-fingan"
   },
@@ -91,7 +92,7 @@
    "title": "Harramt Ahibbak",
    "year": 1979,
    "country": "eg",
-   "blurb": "La 'rosa algerina' del canto egiziano: tarab passionale su musiche di Baligh Hamdi.",
+   "blurb": "The 'Algerian rose' of Egyptian song: passionate tarab set to Baligh Hamdi's music",
    "startHere": false,
    "id": "warda-harramt-ahibbak"
   },
@@ -100,7 +101,7 @@
    "title": "Sabah Fakhri in Concert",
    "year": 1978,
    "country": "eg",
-   "blurb": "Il grande maestro siriano del muwashshah e del tarab di Aleppo: voce potente e ornamentazione infinita.",
+   "blurb": "The great Syrian master of muwashshah and Aleppine tarab: powerful voice, endless ornament",
    "startHere": false,
    "id": "sabah-fakhri-sabah-fakhri-in-concert"
   },
@@ -109,7 +110,7 @@
    "title": "Awwal Hamsa",
    "year": 1958,
    "country": "eg",
-   "blurb": "Il re dell'oud e principe druso: canzone d'amore e virtuosismo strumentale nel cinema egiziano.",
+   "blurb": "The king of oud and Druze prince: love songs and instrumental virtuosity in Egyptian cinema",
    "startHere": false,
    "id": "farid-al-atrash-awwal-hamsa"
   },
@@ -118,7 +119,7 @@
    "title": "The Legend",
    "year": 1998,
    "country": "eg",
-   "blurb": "La rivale di Umm Kulthum morta giovane e misteriosamente: raccolta della voce più cristallina degli anni '40.",
+   "blurb": "Umm Kulthum's rival, dead young and mysteriously: the crystalline voice of the 1940s collected",
    "startHere": false,
    "id": "asmahan-the-legend"
   },
@@ -127,7 +128,7 @@
    "title": "Wahdon",
    "year": 1979,
    "country": "lb",
-   "blurb": "Il pivot verso Ziad Rahbani: jazz, malinconia urbana e la nuova Fairuz più intima e moderna.",
+   "blurb": "The pivot toward Ziad Rahbani: jazz, urban melancholy, a more intimate modern Fairuz",
    "startHere": false,
    "id": "fairuz-wahdon",
    "artworkUrl": "https://i.discogs.com/TquBXTdSowU6-jkoFPRe1hMhFnvsVkD-oM_zJVN7VhM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjkw/OTMyLTE2MjY2MzMw/NTItNTMwMy5qcGVn.jpeg"
@@ -137,7 +138,7 @@
    "title": "Alf Leila wa Leila",
    "year": 1969,
    "country": "eg",
-   "blurb": "'Mille e una notte': una delle sue lunghe canzoni più celebri su musica di Baligh Hamdi.",
+   "blurb": "'A thousand and one nights': one of her most celebrated long songs, music by Baligh Hamdi",
    "startHere": false,
    "id": "umm-kulthum-alf-leila-wa-leila",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/68/10/8868109c-c8c8-5472-9271-f0f586befb2a/9681001000711.jpg/600x600bb.jpg",
@@ -148,7 +149,7 @@
    "title": "Le Rossignol du Liban",
    "year": 1988,
    "country": "lb",
-   "blurb": "Il patriarca della canzone montanara libanese: voce operistica e mawwal improvvisati.",
+   "blurb": "The patriarch of Lebanese mountain song: operatic voice and improvised mawwal",
    "startHere": false,
    "id": "wadih-el-safi-le-rossignol-du-liban"
   },
@@ -157,7 +158,7 @@
    "title": "Al Gondol",
    "year": 1994,
    "country": "eg",
-   "blurb": "Raccolta dei classici primi del compositore-cantante che ridisegnò l'orchestra araba.",
+   "blurb": "Early classics collected from the composer-singer who redrew the Arabic orchestra",
    "startHere": false,
    "id": "mohammed-abdel-wahab-al-gondol"
   },
@@ -166,7 +167,7 @@
    "title": "Meditations",
    "year": 1988,
    "country": "eg",
-   "blurb": "Il sommo maestro iracheno dell'oud solista: maqam meditativi e improvvisazione da camera.",
+   "blurb": "The supreme Iraqi master of solo oud: meditative maqam and chamber improvisation",
    "startHere": false,
    "id": "munir-bashir-meditations",
    "artworkUrl": "https://i.discogs.com/MDZ_GEv4Ggemuxnvv8ioIGdxzorghpiprsMrZjkP9Q8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjAw/NzMtMTI5OTc4OTM1/MS5qcGVn.jpeg"
@@ -176,7 +177,7 @@
    "title": "Instrumental Masterpieces",
    "year": 2000,
    "country": "eg",
-   "blurb": "Il compositore prediletto di Umm Kulthum: raccolta dei suoi capolavori strumentali.",
+   "blurb": "Umm Kulthum's favorite composer: his instrumental masterpieces collected",
    "startHere": false,
    "id": "riad-el-sombati-instrumental-masterpieces"
   },
@@ -185,7 +186,7 @@
    "title": "Tarab: Egyptian Music of the 1970s",
    "year": 2005,
    "country": "eg",
-   "blurb": "Antologia del tarab modernizzato: archi, elettrico e groove del Cairo pre-shaabi.",
+   "blurb": "Anthology of modernized tarab: strings, electric guitar, and pre-shaabi Cairo groove",
    "startHere": false,
    "id": "aa-vv-tarab-egyptian-music-of-the-1970s"
   },
@@ -194,7 +195,7 @@
    "title": "Eh Fi Amal",
    "year": 2010,
    "country": "lb",
-   "blurb": "Fairuz canta ancora Ziad: standard jazz arabizzati e la sua voce eterna oltre i settant'anni.",
+   "blurb": "Fairuz sings Ziad again: Arabized jazz standards and her eternal voice past seventy",
    "startHere": false,
    "id": "fairuz-eh-fi-amal"
   },
@@ -203,7 +204,7 @@
    "title": "The Father of Egyptian Music",
    "year": 1995,
    "country": "eg",
-   "blurb": "Il rivoluzionario di inizio '900 che diede voce al popolo egiziano: fondamenta di tutto il tarab moderno.",
+   "blurb": "The early-1900s revolutionary who gave Egypt's people a voice: foundation of all modern tarab",
    "startHere": false,
    "id": "sayed-darwish-the-father-of-egyptian-music",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/4f/9b/1f/4f9b1f82-058e-c2d8-e887-981b61febf6e/811868941684_cover.jpg/600x600bb.jpg",
@@ -214,7 +215,7 @@
    "title": "Legendary Iraqi Songs",
    "year": 1998,
    "country": "eg",
-   "blurb": "La voce d'oro di Baghdad: il maqam iracheno e le canzoni che tutto il mondo arabo ha cantato.",
+   "blurb": "The golden voice of Baghdad: Iraqi maqam and songs the whole Arab world sang along to",
    "startHere": false,
    "id": "nazem-al-ghazali-legendary-iraqi-songs"
   },
@@ -223,7 +224,7 @@
    "title": "The Rough Guide to Umm Kulthum & the Egyptian Diva",
    "year": 2015,
    "country": "eg",
-   "blurb": "Porta d'ingresso al canto femminile egiziano attorno alla figura della grande Astro d'Oriente.",
+   "blurb": "A gateway into Egyptian female song, orbiting the great Star of the East herself",
    "startHere": false,
    "id": "aa-vv-the-rough-guide-to-umm-kulthum-the-egyptian-diva"
   }

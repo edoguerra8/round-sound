@@ -7,14 +7,14 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Hardcore Punk: 21 album essenziali.",
+ "intro": "Hardcore punk accelerated punk rock past melody and toward pure velocity, shouted vocals, and DIY intensity, emerging simultaneously across American scenes in Los Angeles, Washington DC, and New York around 1979-81. Black Flag and Bad Brains pushed the sound to its harshest, most technically demanding extremes, while Minor Threat's straight-edge ethic gave the movement a moral code as fierce as its music. From there hardcore splintered into countless regional dialects, from youth crew positivity to NYHC crossover thrash.",
  "albums": [
   {
    "artist": "Black Flag",
    "title": "Damaged",
    "year": 1981,
    "country": "us",
-   "blurb": "Arriva Rollins e la rabbia diventa metodo: l'album cardine dell'hardcore",
+   "blurb": "Rollins arrives and rage becomes method: hardcore's cornerstone album",
    "id": "black-flag-damaged",
    "artworkUrl": "https://i.discogs.com/tuP0nWB-DXzINUKh-dqaupL72gx7D-VsnNgAQax4IW8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MTE1/Mi0xNjg4MzAxMjQ0/LTc2MTYuanBlZw.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Bad Brains",
    "year": 1982,
    "country": "us",
-   "blurb": "Rastafariani di Washington a velocità impossibile: tecnica e furia mai eguagliate",
+   "blurb": "Washington Rastafarians at impossible speed: technique and fury never matched",
    "id": "bad-brains-bad-brains",
    "artworkUrl": "https://i.discogs.com/yooMgP17qNp3BpKAmIl5mAKmQZsYMo9lNlxFd0DeODw/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzU0/MzItMTM0OTc3NzI5/OC0yMDQ3LmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Fresh Fruit for Rotting Vegetables",
    "year": 1980,
    "country": "us",
-   "blurb": "Surf avvelenato e satira di Jello Biafra: l'hardcore con il cervello acceso",
+   "blurb": "Poisoned surf and Jello Biafra's satire: hardcore with its brain switched on",
    "startHere": true,
    "id": "dead-kennedys-fresh-fruit-for-rotting-vegetables",
    "artworkUrl": "https://i.discogs.com/qMWJ4rLTV-uKmvycINs5OOZIVwZe9I6SbcLd_9sN83U/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjU2/OC0xMTQxNjcxNzcy/LmpwZWc.jpeg"
@@ -42,7 +42,7 @@
    "title": "Out of Step",
    "year": 1983,
    "country": "us",
-   "blurb": "Straight edge e brevità assoluta: l'etica DIY di Washington in 21 minuti",
+   "blurb": "Straight edge and absolute brevity: Washington's DIY ethic in 21 minutes",
    "id": "minor-threat-out-of-step",
    "artworkUrl": "https://i.discogs.com/SgylIAjrfZ4mqRUUwMBr7UTAH74iSm9_NHdLqfbxKyQ/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjc5/NzktMTY2MjA0MDA4/MC04OTU4LmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Group Sex",
    "year": 1980,
    "country": "us",
-   "blurb": "Quattordici brani in quindici minuti: il metabolismo dell'hardcore di LA",
+   "blurb": "Fourteen songs in fifteen minutes: the metabolism of LA hardcore",
    "startHere": false,
    "id": "circle-jerks-group-sex",
    "artworkUrl": "https://i.discogs.com/RiU3Nm5h7yuaqBy25VFwhn6qKAjYs40PA-oe1RqfI60/rs:fit/g:sm/q:90/h:397/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDQ0/NjUtMTI5ODgxMTc5/NS5qcGVn.jpeg"
@@ -61,7 +61,7 @@
    "title": "(GI)",
    "year": 1979,
    "country": "us",
-   "blurb": "Darby Crash tra caos e poesia, produce Joan Jett: il primo LP hardcore",
+   "blurb": "Darby Crash between chaos and poetry, produced by Joan Jett: the first hardcore LP",
    "startHere": false,
    "id": "germs-gi",
    "artworkUrl": "https://i.discogs.com/WP8N7ln8-YkOnPVMSRlSS4tCfUUcqS-cElAwFeqZDWc/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDM2/NC0xMTcwMTQ4NDY1/LmpwZWc.jpeg"
@@ -71,7 +71,7 @@
    "title": "Adolescents",
    "year": 1981,
    "country": "us",
-   "blurb": "Melodia e nichilismo suburbano di Orange County: il blue album",
+   "blurb": "Melody and suburban nihilism from Orange County: the blue album",
    "startHere": false,
    "id": "adolescents-adolescents",
    "artworkUrl": "https://i.discogs.com/D1CibUqqSG9lF4WvGDqR37OipH0e3gb-h_y_V_TLVH8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTY5/NS0xNDQwNjIxNzk4/LTU5NzIuanBlZw.jpeg"
@@ -81,7 +81,7 @@
    "title": "Victim in Pain",
    "year": 1984,
    "country": "us",
-   "blurb": "NYHC anno zero: undici schegge che fondano una scena intera",
+   "blurb": "NYHC year zero: eleven shards that found an entire scene",
    "startHere": false,
    "id": "agnostic-front-victim-in-pain",
    "artworkUrl": "https://i.discogs.com/Cske9yIJ-d_kWPvXCXKODtCIHCrHKByx5csROb4jjf0/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDE2/MjYtMTI4MTk3NzE0/Mi5qcGVn.jpeg"
@@ -91,7 +91,7 @@
    "title": "The Age of Quarrel",
    "year": 1986,
    "country": "us",
-   "blurb": "Krishna e strada: il crossover newyorkese tra hardcore e metal al suo apice",
+   "blurb": "Krishna and the street: New York crossover between hardcore and metal at its peak",
    "startHere": false,
    "id": "cro-mags-the-age-of-quarrel",
    "artworkUrl": "https://i.discogs.com/cXhbJjelAiTj9JPyGQRi5SVtJu5_yZ2JQHgnnWTECa0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzIz/MzAtMTQ4MDQzNDQ4/Mi02MjQyLmpwZWc.jpeg"
@@ -101,7 +101,7 @@
    "title": "Suffer",
    "year": 1988,
    "country": "us",
-   "blurb": "Melodia, armonie vocali e lessico da saggio: la rinascita del punk californiano",
+   "blurb": "Melody, vocal harmonies, and essay-grade lyrics: California punk's rebirth",
    "startHere": false,
    "id": "bad-religion-suffer",
    "artworkUrl": "https://i.discogs.com/On7Y7skemb1-1YrwmNlTmao0A_p_8iaRzT96l373p_8/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzI4/MzU4LTE1NzIzMTc0/MTUtMjc3OS5qcGVn.jpeg"
@@ -111,7 +111,7 @@
    "title": "My War",
    "year": 1984,
    "country": "us",
-   "blurb": "Lato B a tempo dimezzato: eresia sludge che genera grunge e doom",
+   "blurb": "A half-speed B-side: sludge heresy that seeds grunge and doom",
    "startHere": false,
    "id": "black-flag-my-war",
    "artworkUrl": "https://i.discogs.com/NBChb0TjLi7qhHgcr1WygixXSZqx5ODQtMzRPHqIW-w/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODky/NjctMTUyMjAyMzQy/NC0zMjMyLmpwZWc.jpeg"
@@ -121,7 +121,7 @@
    "title": "Plastic Surgery Disasters",
    "year": 1982,
    "country": "us",
-   "blurb": "Più ambizioso e cupo del debutto: la satira si fa incubo",
+   "blurb": "More ambitious and darker than the debut: satire becomes nightmare",
    "startHere": false,
    "id": "dead-kennedys-plastic-surgery-disasters",
    "artworkUrl": "https://i.discogs.com/GU0CoxSEIEqee4H1jOxAPzWQlJRitmJ7FMpYVtjcR_M/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjEx/MDQtMTI4NTMzODI3/Ny5qcGVn.jpeg"
@@ -131,7 +131,7 @@
    "title": "The Record",
    "year": 1982,
    "country": "us",
-   "blurb": "Provocazione pura e riff tesissimi: odiosi di mestiere, perfetti",
+   "blurb": "Pure provocation and taut riffs: professionally hateful, and perfect",
    "startHere": false,
    "id": "fear-the-record",
    "artworkUrl": "https://i.discogs.com/XPccq4AIBZgdr5FcUr4_fUPQ4pCGupyeCoafgtPQ9eI/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NTcz/MC0xMTc4NTczNzQ0/LmpwZWc.jpeg"
@@ -141,7 +141,7 @@
    "title": "Suicidal Tendencies",
    "year": 1983,
    "country": "us",
-   "blurb": "Institutionalized e paranoia da Venice: il ponte verso lo skate punk",
+   "blurb": "Institutionalized and Venice paranoia: the bridge to skate punk",
    "startHere": false,
    "id": "suicidal-tendencies-suicidal-tendencies",
    "artworkUrl": "https://i.discogs.com/YiJxER4gJEJFsB8rF_A-_M28w4LHc-0WjY91JVwn5mk/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzgx/OS0xNDQwNjA2NjM2/LTU3MzkuanBlZw.jpeg"
@@ -151,7 +151,7 @@
    "title": "Start Today",
    "year": 1989,
    "country": "us",
-   "blurb": "Youth crew ottimista: positività e groove che definiscono un'era",
+   "blurb": "Optimistic youth crew: positivity and groove that define an era",
    "startHere": false,
    "id": "gorilla-biscuits-start-today",
    "artworkUrl": "https://i.discogs.com/tjD4DyNAe4ZCeqDnDavNsEtPK026EsToCwINo0ydupc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDUx/Ni0xNTQ5ODQwMTky/LTUyMDQuanBlZw.jpeg"
@@ -161,7 +161,7 @@
    "title": "The Crew",
    "year": 1984,
    "country": "us",
-   "blurb": "Positive hardcore da Reno: velocità e idealismo senza cinismo",
+   "blurb": "Positive hardcore from Reno: speed and idealism without cynicism",
    "startHere": false,
    "id": "7-seconds-the-crew",
    "artworkUrl": "https://i.discogs.com/HDDjhzsXHw6mtPUnugRbF80cSAmJheeMl7tXiMhafJA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTg0/OC0xMzQwMzQ1MDAy/LTM1OTYuanBlZw.jpeg"
@@ -171,7 +171,7 @@
    "title": "Tied Down",
    "year": 1983,
    "country": "us",
-   "blurb": "Detroit più cattiva di tutti: la voce di John Brannon come arma",
+   "blurb": "Detroit's meanest of all: John Brannon's voice as a weapon",
    "startHere": false,
    "id": "negative-approach-tied-down",
    "artworkUrl": "https://i.discogs.com/BarAF4Djle858Xgz1qBBezc1bRQsW2H7bxklnPVKRU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjM5/MTYtMTM0MTMyNTU0/NC00OTk3LmpwZWc.jpeg"
@@ -181,7 +181,7 @@
    "title": "Feel the Darkness",
    "year": 1990,
    "country": "us",
-   "blurb": "Portland 1990: potenza e autodistruzione, l'hardcore diventato adulto",
+   "blurb": "Portland, 1990: power and self-destruction, hardcore grown up",
    "startHere": false,
    "id": "poison-idea-feel-the-darkness",
    "artworkUrl": "https://i.discogs.com/l0-tl_9HBs-PV9ymI5VFzj7_qgK8SU3VGgTfCYA-t4E/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTQ1/Ny0xMTczMTE2MTE2/LmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "Vicious Circle",
    "year": 1982,
    "country": "us",
-   "blurb": "Indianapolis 1982: produzione nitida e hook, riscoperta essenziale",
+   "blurb": "Indianapolis, 1982: crisp production and hooks, an essential rediscovery",
    "startHere": false,
    "id": "zero-boys-vicious-circle",
    "artworkUrl": "https://i.discogs.com/FSgqrUuibkRVSzBesodOpujRaVXl3Lnhac1xLb13qtU/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODYw/MDMtMTM3NjQyNjg3/My03NDc1LmpwZWc.jpeg"
@@ -201,7 +201,7 @@
    "title": "Lo spirito continua",
    "year": 1986,
    "country": "it",
-   "blurb": "Torino 1986: l'hardcore italiano che l'Europa ci invidiava",
+   "blurb": "Turin, 1986: the Italian hardcore Europe envied",
    "startHere": false,
    "id": "negazione-lo-spirito-continua",
    "artworkUrl": "https://i.discogs.com/isU_WpBMD43Ba0krQxeuFG5tjhu018cTLc-UqvYonWM/rs:fit/g:sm/q:90/h:384/w:381/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjgz/OTktMTI3NTE4MDg1/OS5qcGVn.jpeg"
@@ -211,10 +211,11 @@
    "title": "David Comes to Life",
    "year": 2011,
    "country": "ca",
-   "blurb": "Rock opera hardcore: ambizione da concept e chitarre a strati",
+   "blurb": "A hardcore rock opera: concept-album ambition and layered guitars",
    "startHere": false,
    "id": "fucked-up-david-comes-to-life",
    "artworkUrl": "https://i.discogs.com/jFj5sTQmBjFnOehDDP1L4ACywaSj_8SUqdNWGJI2jsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTEy/OTUtMTUyNzU4OTUy/Ny01Mjk2LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Los Angeles incubated hardcore's earliest wave through Germs's chaotic proto-hardcore and the faster, meaner Black Flag, whose Henry Rollins-fronted 'Damaged' became the genre's definitive statement of controlled rage. Washington DC's Bad Brains brought virtuosic musicianship and reggae influences to hardcore's velocity, while Minor Threat's Ian MacKaye codified the straight-edge ethic of sobriety and DIY integrity that shaped hardcore's moral seriousness for decades. Dead Kennedys added biting political satire to West Coast hardcore's speed, and Orange County's Adolescents brought suburban nihilism and unexpected melody to the same template.\n\nBy the mid-1980s hardcore had fractured into distinct regional dialects: New York hardcore, led by Agnostic Front and later the Krishna-influenced Cro-Mags, fused street toughness with metal riffs into crossover thrash, while youth crew bands like Gorilla Biscuits and 7 Seconds built an optimistic, straight-edge-adjacent counter-scene. Black Flag's own slowed-down 'My War' unexpectedly seeded sludge and doom metal, and international scenes flourished independently, from Italy's Negazione to countless others, proving hardcore's DIY ethic and raw intensity could travel anywhere. The genre's legacy persists through Bad Religion's melodic punk revival and contemporary bands like Fucked Up, who prove hardcore's basic vocabulary can still support genuine ambition."
 }

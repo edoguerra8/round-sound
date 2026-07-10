@@ -7,14 +7,15 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "UK Garage & 2-Step: 15 album essenziali.",
+ "intro": "UK garage emerged from mid-90s London by speeding up and syncopating American house and R&B, and its 2-step strand replaced the four-on-the-floor kick with a skipping, swung rhythm built for pirate radio and rave. Through the late 90s it became Britain's most commercially successful homegrown club sound, and its broken beats seeded grime, dubstep and bassline in turn.",
+ "history": "UK garage grew out of London and New Jersey producers pitching up US garage house for British dancefloors, but its defining leap came when Todd Edwards' chopped-vocal technique and the emerging 2-step rhythm, which dropped the kick on the third beat, gave the sound its distinctly British swing. By the late 90s, artists like Artful Dodger, MJ Cole and Wookie fused soulful UK vocals with sleek, syncopated productions, and the sound crossed over hard, with Craig David and Artful Dodger's Re-Rewind topping the charts.\n\nParallel to the polished pop-garage wave, a rawer, bass-heavy strand thrived on pirate radio, where MC-driven crews like So Solid Crew and Oxide & Neutrino pushed the music toward the dark, sparse aesthetic that would birth grime. Speed garage and bassline carried the genre's low-end energy into the 2000s Midlands and Yorkshire scenes, and a 2010s revival led by Katy B and Rinse FM brought UK garage's swing back into the mainstream, its influence still audible across contemporary UK dance music.",
  "albums": [
   {
    "artist": "MJ Cole",
    "title": "Sincere",
    "year": 2000,
    "country": "gb",
-   "blurb": "Il 2-step come alta sartoria: armonie soul e produzione impeccabile",
+   "blurb": "2-step as haute couture: soul harmonies, flawless production",
    "startHere": true,
    "id": "mj-cole-sincere",
    "artworkUrl": "https://i.discogs.com/F2I95fE4ozjVlThavpSg69F6l8UY59QlyDfBtw-0MQM/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzgt/MTE1MTc0MjAxNy5q/cGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "Born to Do It",
    "year": 2000,
    "country": "gb",
-   "blurb": "La voce del garage: R&B britannico su swing 2-step, successo mondiale",
+   "blurb": "The voice of garage: British R&B over 2-step swing, worldwide success",
    "id": "craig-david-born-to-do-it",
    "artworkUrl": "https://i.discogs.com/JfOC6R6Im96zQmV4siGtNZC8V3xjL3BXGxM2l0S6RiI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTA3/MTIyLTE1MTc1NzQ0/ODItNzc4Ny5qcGVn.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Pure Garage",
    "year": 2000,
    "country": "gb",
-   "blurb": "Mixata da DJ EZ: la summa definitiva dell'era d'oro UKG",
+   "blurb": "Mixed by DJ EZ: the definitive summary of UKG's golden era",
    "id": "aavv-pure-garage"
   },
   {
@@ -41,7 +42,7 @@
    "title": "It's All About the Stragglers",
    "year": 2000,
    "country": "gb",
-   "blurb": "Re-Rewind e il 2-step da classifica: pop garage al punto giusto",
+   "blurb": "Re-Rewind and chart-ready 2-step: pop garage cooked just right",
    "startHere": false,
    "id": "artful-dodger-it-s-all-about-the-stragglers",
    "artworkUrl": "https://i.discogs.com/TD8jgG0fltNbrUpTQvv-3FJkwUFISHsSMQOhR-OJTFI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTU0/My0xNDY0MjYwNDU2/LTgyODcuanBlZw.jpeg"
@@ -51,7 +52,7 @@
    "title": "Wookie",
    "year": 2000,
    "country": "gb",
-   "blurb": "Battle e il gospel del 2-step: il produttore più musicale della scena",
+   "blurb": "Battle and 2-step's gospel side: the scene's most musical producer",
    "startHere": false,
    "id": "wookie-wookie",
    "artworkUrl": "https://i.discogs.com/pFs64AjPhiZIBheqxMVEl7sWbGs08yk4NgA7DH--nDQ/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTg0/MDItMTIzMjQ5NTA2/MC5qcGVn.jpeg"
@@ -61,7 +62,7 @@
    "title": "Full On Vol. 1",
    "year": 1995,
    "country": "us",
-   "blurb": "Il padrino del taglio vocale: da New Jersey la grammatica dell'UKG",
+   "blurb": "The godfather of the chopped vocal: New Jersey wrote UKG's grammar",
    "startHere": false,
    "id": "todd-edwards-full-on-vol-1",
    "artworkUrl": "https://i.discogs.com/RkUd86AcqZIz8JYpIe1LpA8lN0DvqfsW3UoyjOjHh_A/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjg1/MC0xNTE1MzIwOTM1/LTE2OTMuanBlZw.jpeg"
@@ -71,7 +72,7 @@
    "title": "They Don't Know",
    "year": 2001,
    "country": "gb",
-   "blurb": "21 Seconds: il garage collettivo che anticipa il grime",
+   "blurb": "21 Seconds: the collective garage crew that foreshadowed grime",
    "startHere": false,
    "id": "so-solid-crew-they-don-t-know",
    "artworkUrl": "https://i.discogs.com/bkS6EdAL-dj70sJL19EGVAHK3hXFj7mwj82ZIyuCFSg/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTIy/OC0xMzI3MjU5MjEz/LmpwZWc.jpeg"
@@ -81,7 +82,7 @@
    "title": "A Little Deeper",
    "year": 2002,
    "country": "gb",
-   "blurb": "Dal garage al Mercury: coscienza e melodia post-2-step",
+   "blurb": "From garage to the Mercury Prize: conscience and melody post-2-step",
    "startHere": false,
    "id": "ms-dynamite-a-little-deeper",
    "artworkUrl": "https://i.discogs.com/uS9dD7tmbxYaprzr9ABFujTKLyAE4GYYP8d1hxyRjmU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTAw/MTgtMTQ2MDA0MjM5/OC01Mjk1LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Sound of the Pirates",
    "year": 2000,
    "country": "gb",
-   "blurb": "Zed Bias mappa le radio pirata: il garage oscuro pre-dubstep",
+   "blurb": "Zed Bias maps out pirate radio: dark garage before dubstep",
    "startHere": false,
    "id": "aavv-sound-of-the-pirates"
   },
@@ -100,7 +101,7 @@
    "title": "Cut to the Chase",
    "year": 2003,
    "country": "gb",
-   "blurb": "Il mestiere di Sincere raffinato: 2-step adulto",
+   "blurb": "Sincere's craftsmanship refined further: grown-up 2-step",
    "startHere": false,
    "id": "mj-cole-cut-to-the-chase",
    "artworkUrl": "https://i.discogs.com/6TxT4I11rSzZKA5YkBV5gvoJf7IuL82PUjjhkEL0ZfE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTE1/OS0xNDQwMDkxOTE1/LTQ3MzkuanBlZw.jpeg"
@@ -110,7 +111,7 @@
    "title": "On a Mission",
    "year": 2011,
    "country": "gb",
-   "blurb": "Il revival UKG in formato popstar: scuola Rinse FM",
+   "blurb": "The UKG revival in popstar format: schooled by Rinse FM",
    "startHere": false,
    "id": "katy-b-on-a-mission",
    "artworkUrl": "https://i.discogs.com/wfS5hgO6aXjSIFqALkavG5BOk50ibXGw1LsWFrn3hLY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjY5/NDktMTM2OTQ5ODM2/NS04MTE5LmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "Underground Frequencies Volume 1",
    "year": 1998,
    "country": "gb",
-   "blurb": "Speed garage documentato alla fonte: bassline e swing",
+   "blurb": "Speed garage documented at the source: bassline and swing",
    "startHere": false,
    "id": "tuff-jam-underground-frequencies-volume-1",
    "artworkUrl": "https://i.discogs.com/YuNfafs6Q0xl2728gAGun9l_JRUT4eekJH9ucDRL6oQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODgy/LTEzMTQzNjUwMDEu/anBlZw.jpeg"
@@ -130,7 +131,7 @@
    "title": "Execute",
    "year": 2001,
    "country": "gb",
-   "blurb": "Il lato crew e ruvido dell'UKG: sirene, bassi e attitudine",
+   "blurb": "UKG's rough, crew-driven side: sirens, sub-bass and attitude",
    "startHere": false,
    "id": "oxide-neutrino-execute",
    "artworkUrl": "https://i.discogs.com/eLSF947FTFM2yRexrZmsR9CxwABp8flxjcPaiUGxV_k/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYy/Ny0xMzk3MTQ2NjIy/LTMxNjUuanBlZw.jpeg"
@@ -140,7 +141,7 @@
    "title": "Lickin' on Both Sides",
    "year": 2001,
    "country": "gb",
-   "blurb": "R&B in swing 2-step: il garage nelle classifiche pop",
+   "blurb": "R&B set to 2-step swing: garage climbs the pop charts",
    "startHere": false,
    "id": "mis-teeq-lickin-on-both-sides",
    "artworkUrl": "https://i.discogs.com/nIzSu6fazcJdIyuUvMTZMvUb8BDu5naqjl9QKhx0r54/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODMy/NTgtMTM5ODg3Njg4/OS0xMzAyLmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Ineffable",
    "year": 2014,
    "country": "gb",
-   "blurb": "Bassline e nostalgia UKG: il revival del nord in formato album",
+   "blurb": "Bassline and UKG nostalgia: the northern revival in album form",
    "startHere": false,
    "id": "dj-q-ineffable",
    "artworkUrl": "https://i.discogs.com/YFslk9el2rCpd3ileRnILFSUqeJabck29l0g3q1EHL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2OTI1/ODYtMTQwMDA4Mjc0/OC0xNDQyLmpwZWc.jpeg"

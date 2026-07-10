@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Heavy Metal classico & NWOBHM: 19 album essenziali.",
+ "intro": "Heavy metal was born in industrial Birmingham when Black Sabbath slowed blues riffs into something closer to dread. By the late 1970s a new generation of British bands, released independently and championed by rock radio DJs, sharpened that darkness into speed and spectacle: the New Wave of British Heavy Metal. Iron Maiden and Judas Priest turned the movement into an international genre with its own iconography and rulebook.",
+ "history": "Heavy metal's origin point is usually traced to Black Sabbath's 1970 debut, where Tony Iommi's detuned, tritone-heavy riffs turned blues rock into something ominous and physically heavy, a sound Judas Priest sharpened into twin-guitar precision and leather-clad theater through the mid-1970s. By the end of the decade, a wave of young British bands, unable to get major-label deals, self-released singles and built audiences through clubs and rock press coverage; the resulting New Wave of British Heavy Metal produced Iron Maiden, Saxon, Diamond Head, and Angel Witch, favoring speed, galloping basslines, and fantasy or historical imagery over the blues-rock inheritance.\n\nJudas Priest's British Steel and Iron Maiden's run through The Number of the Beast and Powerslave took the movement's energy into arena-scale ambition, while Motörhead fused punk velocity with metal's volume to influence thrash directly. Ronnie James Dio's tenure in Black Sabbath and later his own band brought operatic vocal grandeur to the genre, and Mercyful Fate's occult theatrics pushed NWOBHM's darker fringe toward what would become black and death metal. By the mid-1980s, American thrash bands like Metallica were openly covering Diamond Head and citing NWOBHM as their direct blueprint, cementing the movement's status as heavy metal's second founding moment.",
  "albums": [
   {
    "artist": "Iron Maiden",
    "title": "The Number of the Beast",
    "year": 1982,
    "country": "gb",
-   "blurb": "Dickinson arriva e la NWOBHM trova il suo capolavoro assoluto",
+   "blurb": "Dickinson arrives and NWOBHM finds its absolute masterpiece",
    "id": "iron-maiden-the-number-of-the-beast",
    "artworkUrl": "https://i.discogs.com/nEMq2lTulipXKMU5chmOL68hcUvFrYX7cPpe6I01m_Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTE0/MjEtMTQyODg1MDc0/OC0xNTA2LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "British Steel",
    "year": 1980,
    "country": "gb",
-   "blurb": "Il metal diventa forma canonica: asciutto, marziale, immediato",
+   "blurb": "Metal becomes a canonical form: lean, martial, immediate",
    "startHere": true,
    "id": "judas-priest-british-steel",
    "artworkUrl": "https://i.discogs.com/GGa9GrhLtfIE902sEsTshyzcX3M25hF-WtxTvQ4Kx48/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjkw/ODAtMTY1NzMwNjc0/OS0yNTk2LmpwZWc.jpeg"
@@ -33,7 +34,7 @@
    "title": "Ace of Spades",
    "year": 1980,
    "country": "gb",
-   "blurb": "Punk e metal fusi a velocità folle: influenza incalcolabile",
+   "blurb": "Punk and metal fused at reckless speed: immeasurable influence",
    "id": "motorhead-ace-of-spades",
    "artworkUrl": "https://i.discogs.com/P5n_UgM4jxLXVgQJWUvc_sRv_UtXXix8jl0wRcuSd8c/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzU2/Ni0xNjUyMTk0MjYz/LTkyMTguanBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Black Sabbath",
    "year": 1970,
    "country": "gb",
-   "blurb": "L'atto di nascita: blues rallentato fino al terrore, il tritono che fonda tutto",
+   "blurb": "The birth certificate: blues slowed to terror, the tritone that founds it all",
    "startHere": false,
    "id": "black-sabbath-black-sabbath",
    "artworkUrl": "https://i.discogs.com/2BTLiWcuf9iTkbWELeKGONL5zR4PEQsGK7p4lyAgt7M/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MjQ2/Ni0xNzc4MzYzMTI3/LTEwMDMuanBlZw.jpeg"
@@ -52,7 +53,7 @@
    "title": "Heaven and Hell",
    "year": 1980,
    "country": "gb",
-   "blurb": "Con Dio alla voce la rinascita: epica melodica senza perdere peso",
+   "blurb": "With Dio on vocals, a rebirth: melodic epic without losing weight",
    "startHere": false,
    "id": "black-sabbath-heaven-and-hell",
    "artworkUrl": "https://i.discogs.com/Qhr7LtZd_Bn5GDxMehylN053y43on0VUkLP8cyeEUTY/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjE3/MTk1LTE2MTQ0NjM5/NDgtNTkwOS5qcGVn.jpeg"
@@ -62,7 +63,7 @@
    "title": "Sad Wings of Destiny",
    "year": 1976,
    "country": "gb",
-   "blurb": "Il metal si separa dall'hard rock: doppie chitarre e la voce di Halford",
+   "blurb": "Metal splits from hard rock: twin guitars and Halford's voice",
    "startHere": false,
    "id": "judas-priest-sad-wings-of-destiny",
    "artworkUrl": "https://i.discogs.com/IZhTl4RmC_tlKxT2pVf3wCnXIzz4sJ15ewgU08NdI-Q/rs:fit/g:sm/q:90/h:480/w:479/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzE2/MzYtMTMwOTgwNDA3/Ny5qcGVn.jpeg"
@@ -72,7 +73,7 @@
    "title": "Stained Class",
    "year": 1978,
    "country": "gb",
-   "blurb": "Velocità e precisione: il ponte diretto verso NWOBHM e thrash",
+   "blurb": "Speed and precision: the direct bridge to NWOBHM and thrash",
    "startHere": false,
    "id": "judas-priest-stained-class",
    "artworkUrl": "https://i.discogs.com/Gj59e0QemuQg4RWBCgJBI_ZRlOl_2MT2jQDn8t71wYk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTc2/OTgxLTE1MTEyODI5/MzItMjI2OC5qcGVn.jpeg"
@@ -82,7 +83,7 @@
    "title": "Powerslave",
    "year": 1984,
    "country": "gb",
-   "blurb": "Egitto, Coleridge e gallop: la Maiden al vertice della forma epica",
+   "blurb": "Egypt, Coleridge, and the gallop: Maiden at the peak of epic form",
    "startHere": false,
    "id": "iron-maiden-powerslave",
    "artworkUrl": "https://i.discogs.com/OtS-5NiFh4HNbvm_V7n2ekEVI1ZWZBYlw9U7toLJRh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjgz/OTctMTc0MTYxNjk5/Ny02NDA1LmpwZWc.jpeg"
@@ -92,7 +93,7 @@
    "title": "Seventh Son of a Seventh Son",
    "year": 1988,
    "country": "gb",
-   "blurb": "Concept con synth: la loro vetta melodica e progressiva",
+   "blurb": "A concept album with synths: their melodic, progressive peak",
    "startHere": false,
    "id": "iron-maiden-seventh-son-of-a-seventh-son",
    "artworkUrl": "https://i.discogs.com/6RSb5zs43iQTsb4CKL0raghoc6ewYj7crpC8g8Ez9YA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMjcz/OTgtMTY4NjgyNDMx/My01MTQzLmpwZWc.jpeg"
@@ -102,7 +103,7 @@
    "title": "Holy Diver",
    "year": 1983,
    "country": "us",
-   "blurb": "La voce definitiva del metal in un debutto solista senza cedimenti",
+   "blurb": "Metal's definitive voice in a solo debut with no weak moments",
    "startHere": false,
    "id": "dio-holy-diver",
    "artworkUrl": "https://i.discogs.com/JCtiqoCgmpIIlpTeM-ozCG2ml4qQGGjNT9_3MygRUsk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzUy/MS0xNzgzMjYwMzA0/LTgxNjAuanBlZw.jpeg"
@@ -112,7 +113,7 @@
    "title": "Don't Break the Oath",
    "year": 1984,
    "country": "dk",
-   "blurb": "King Diamond e occultismo teatrale: cerniera tra NWOBHM, thrash e black",
+   "blurb": "King Diamond and theatrical occultism: the hinge between NWOBHM, thrash, and black metal",
    "startHere": false,
    "id": "mercyful-fate-don-t-break-the-oath",
    "artworkUrl": "https://i.discogs.com/eJkGMozlcYwxo-yV_KE9ntc_E49qwRNBuJpRyjc-eOc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODM3/OC0xNDc2NDUxNTIy/LTUwMDYuanBlZw.jpeg"
@@ -122,7 +123,7 @@
    "title": "Screaming for Vengeance",
    "year": 1982,
    "country": "gb",
-   "blurb": "La conquista dell'America: metallo cromato con istinto da hit",
+   "blurb": "The conquest of America: chromed metal with an instinct for hits",
    "startHere": false,
    "id": "judas-priest-screaming-for-vengeance",
    "artworkUrl": "https://i.discogs.com/rqRvLwej03_Sx4g0a5Ldion1f9WfcNkkSUbegh24dLE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMjgx/Ni0xNzQwNTg5ODM3/LTc1ODYuanBlZw.jpeg"
@@ -132,7 +133,7 @@
    "title": "Iron Maiden",
    "year": 1980,
    "country": "gb",
-   "blurb": "Debutto ruvido con Di'Anno: energia di strada e gallop già inconfondibile",
+   "blurb": "A rough debut with Di'Anno: street energy and an already unmistakable gallop",
    "startHere": false,
    "id": "iron-maiden-iron-maiden",
    "artworkUrl": "https://i.discogs.com/la0s1eF413zkdW6iVWo63MYR9_lfeW_dBFg_jgEVunU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTEz/NTktMTc0MTYxNjU1/My03NjI1LmpwZWc.jpeg"
@@ -142,7 +143,7 @@
    "title": "Killers",
    "year": 1981,
    "country": "gb",
-   "blurb": "Produzione più affilata e chitarre in forma: l'ultimo ruggito di Di'Anno",
+   "blurb": "Sharper production and guitars in top form: Di'Anno's last roar",
    "startHere": false,
    "id": "iron-maiden-killers",
    "artworkUrl": "https://i.discogs.com/DAAu_hmyIot7qhqUd32Pyeu_Fh_k9qWgrbAEsOMmn8o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzU3/NzctMTc0MTcxMjMy/MC0xMjQzLmpwZWc.jpeg"
@@ -152,7 +153,7 @@
    "title": "Overkill",
    "year": 1979,
    "country": "gb",
-   "blurb": "Doppia cassa e sporcizia rock'n'roll: il modello di tutto lo speed",
+   "blurb": "Double bass drums and rock'n'roll grime: the blueprint for all of speed metal",
    "startHere": false,
    "id": "motorhead-overkill",
    "artworkUrl": "https://i.discogs.com/TpuIwPWWptBG19A16ZZGz_uKCVrVOedbaRF8ZtXBQIo/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTMx/NjYtMTQzMjY4MTAz/NC01ODM3LmpwZWc.jpeg"
@@ -162,7 +163,7 @@
    "title": "Blizzard of Ozz",
    "year": 1980,
    "country": "gb",
-   "blurb": "Randy Rhoads riscrive la chitarra metal: neoclassico e memorabile",
+   "blurb": "Randy Rhoads rewrites metal guitar: neoclassical and unforgettable",
    "startHere": false,
    "id": "ozzy-osbourne-blizzard-of-ozz",
    "artworkUrl": "https://i.discogs.com/14-lLhP8sQ_1bYv05SFk5DdXRznSpp92xyfIu_HXxLk/rs:fit/g:sm/q:90/h:545/w:544/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTk5/NS0xMzkyNjAzNTYy/LTIxMjAuanBlZw.jpeg"
@@ -172,7 +173,7 @@
    "title": "Lightning to the Nations",
    "year": 1980,
    "country": "gb",
-   "blurb": "Am I Evil? e il canzoniere che i Metallica saccheggeranno con gratitudine",
+   "blurb": "Am I Evil? and the songbook Metallica would gratefully plunder",
    "startHere": false,
    "id": "diamond-head-lightning-to-the-nations",
    "artworkUrl": "https://i.discogs.com/sl-CfUVwKEHoJhIDlaSjnQ02f1pPjZXhWfW54JJm1LM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjkz/NDMtMTcwNTE3NDQw/Ni04MzA4LmpwZWc.jpeg"
@@ -182,7 +183,7 @@
    "title": "Angel Witch",
    "year": 1980,
    "country": "gb",
-   "blurb": "NWOBHM oscura e melodica: un solo grande album, ma decisivo",
+   "blurb": "Dark, melodic NWOBHM: one great album, but a decisive one",
    "startHere": false,
    "id": "angel-witch-angel-witch",
    "artworkUrl": "https://i.discogs.com/1Cz7uTs5s6SbroxkrLvEp6lKVB4zV-oqoXrDmWqFFXc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzc2/NTUtMTQ1MDI4OTY1/NC00MDc2LmpwZWc.jpeg"
@@ -192,7 +193,7 @@
    "title": "Wheels of Steel",
    "year": 1980,
    "country": "gb",
-   "blurb": "NWOBHM operaia: inni diretti su acciaio e strada",
+   "blurb": "Working-class NWOBHM: direct anthems built on steel and road",
    "startHere": false,
    "id": "saxon-wheels-of-steel",
    "artworkUrl": "https://i.discogs.com/fBiT2g54fC9tmGLDXlOZlCkJjX1bGaG3Y47rtX3ZeMw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTYz/OC0xNDI0MTIzODcw/LTM5MDkuanBlZw.jpeg"

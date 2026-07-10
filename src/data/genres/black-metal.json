@@ -7,14 +7,15 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Black Metal: 23 album essenziali.",
+ "intro": "Black metal strips heavy music to icy tremolo riffs, shrieked vocals, and raw, deliberately harsh production, wrapped in an aesthetic of misanthropy, cold, and anti-Christian ritual. It began with early-1980s theatrics from bands like Venom, was radicalized by Norway's violent early-1990s scene, and has since splintered into orthodox, atmospheric, and genre-blending strands worldwide.",
+ "history": "Black metal takes its name from Venom's 1982 album, whose crude speed and satanic theater inspired a first wave including Bathory and Celtic Frost, who added icy Nordic atmosphere and primitive, avant-garde riffing through the mid-1980s. The genre's defining, most notorious chapter arrived in early-1990s Norway, where Mayhem, Burzum, Darkthrone, and Emperor built a stripped-down, lo-fi sound of shrieking vocals and blast beats, an aesthetic inseparable from the scene's real-world arsons and violence that made international headlines. Darkthrone's raw minimalism and Burzum's hypnotic, ambient-tinged solo records set two enduring poles for the genre, while Emperor pushed toward symphonic grandeur.\n\nBy the mid-1990s the sound spread across Scandinavia and beyond: Sweden's Dissection fused black metal with melodic death metal songcraft, Greece's Rotting Christ built an occult mid-tempo alternative, and France's Deathspell Omega and Blut Aus Nord pushed the genre toward theological dissonance and industrial abstraction in the 2000s. American bands like Weakling and Wolves in the Throne Room grafted black metal onto post-rock structure and ecological themes, while Deafheaven's shoegaze-inflected 'blackgaze' provoked fierce debate over genre purity. Despite its scene's dark history, black metal's raw aesthetic and atmospheric ambition continue to influence extreme and experimental music worldwide.",
  "albums": [
   {
    "artist": "Mayhem",
    "title": "De Mysteriis Dom Sathanas",
    "year": 1994,
    "country": "no",
-   "blurb": "Il documento centrale del black norvegese: glaciale, tragico, fondativo",
+   "blurb": "The central document of Norwegian black metal: glacial, tragic, foundational",
    "startHere": true,
    "id": "mayhem-de-mysteriis-dom-sathanas",
    "artworkUrl": "https://i.discogs.com/WjLSEwOMOII3OaGpZDj8C70OBpr-aD6Z3i1XRL-SOhg/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODM0/OTItMTQwNTc5MzA5/MS03MDYyLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Hvis lyset tar oss",
    "year": 1994,
    "country": "no",
-   "blurb": "Quattro tracce di trance oscura: l'atmosfera sopra ogni cosa",
+   "blurb": "Four tracks of dark trance: atmosphere above everything else",
    "id": "burzum-hvis-lyset-tar-oss",
    "artworkUrl": "https://i.discogs.com/uaJ8WFnjKGCjLw_izcVpxdqf5JuLnbMq7K4xDMReR3E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjMw/ODUtMTQ2MjEyOTAz/NC00MjA4LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "In the Nightside Eclipse",
    "year": 1994,
    "country": "no",
-   "blurb": "Il black sinfonico nasce già perfetto: maestà e caos adolescente",
+   "blurb": "Symphonic black metal born already perfect: majesty and teenage chaos",
    "id": "emperor-in-the-nightside-eclipse",
    "artworkUrl": "https://i.discogs.com/oQm_0CqfGl_sKNqWx7lI-IZVbtlINSHYxpgSQie9eEs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDE0/MjE2LTE2NTg5MzA5/OTItMjM2NC5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Transilvanian Hunger",
    "year": 1994,
    "country": "no",
-   "blurb": "Riff ipnotici su blast immobile: il minimalismo black come dogma",
+   "blurb": "Hypnotic riffs over a static blast beat: black metal minimalism as dogma",
    "id": "darkthrone-transilvanian-hunger",
    "artworkUrl": "https://i.discogs.com/ryl14UGYSdpg2tDfinlCnjY0qcwPIhMWMQ81sgFxucs/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Nzc3/MDQtMTY1NjQwOTcy/MS03OTc0LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Filosofem",
    "year": 1996,
    "country": "no",
-   "blurb": "Distorsione come nebbia e ambient finale: il black diventa ipnosi",
+   "blurb": "Distortion as fog and a final ambient stretch: black metal becomes hypnosis",
    "id": "burzum-filosofem",
    "artworkUrl": "https://i.discogs.com/38WMYn6XZco8rT3OIpjzopumC8rsAqBcR_0y7Z47ntI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjMw/OTgtMTQ1NzA4MjY3/OS01MDM5LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Black Metal",
    "year": 1982,
    "country": "gb",
-   "blurb": "Rozzo e teatrale: dà nome e attitudine a tutto il movimento",
+   "blurb": "Crude and theatrical: gives the whole movement its name and attitude",
    "startHere": false,
    "id": "venom-black-metal",
    "artworkUrl": "https://i.discogs.com/zQ5MR1pYJhTRi4vtR55G_j1D6GMeyvlTBcqimy90K7o/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTkz/MjM3LTE3MjAyNTUy/MzMtMjM5Ny5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "Under the Sign of the Black Mark",
    "year": 1987,
    "country": "se",
-   "blurb": "Il modello della seconda ondata: gelo, riverbero e furia lo-fi",
+   "blurb": "The template for the second wave: frost, reverb, and lo-fi fury",
    "startHere": false,
    "id": "bathory-under-the-sign-of-the-black-mark",
    "artworkUrl": "https://i.discogs.com/S4FJxtCHc0CYvreYZgvu1fiQ-noYcCobrdqE6o4YEPs/rs:fit/g:sm/q:90/h:569/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDI5/NS0xNjE1Mjc0NTk5/LTU1MjIuanBlZw.jpeg"
@@ -80,7 +81,7 @@
    "title": "To Mega Therion",
    "year": 1985,
    "country": "xx",
-   "blurb": "Avanguardia primitiva: corni, timpani e riff che pesano tonnellate",
+   "blurb": "Primitive avant-garde: horns, timpani, and riffs that weigh tons",
    "startHere": false,
    "id": "celtic-frost-to-mega-therion",
    "artworkUrl": "https://i.discogs.com/6HLlH_va56EX26lxcTWGI3_mArcaHzVYiMngLyp67C8/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTkw/OC0xNDYxNDg1MzYw/LTEwOTUuanBlZw.jpeg"
@@ -90,7 +91,7 @@
    "title": "A Blaze in the Northern Sky",
    "year": 1992,
    "country": "no",
-   "blurb": "La conversione al black: produzione carbonizzata come manifesto",
+   "blurb": "The conversion to black metal: charred production as manifesto",
    "startHere": false,
    "id": "darkthrone-a-blaze-in-the-northern-sky",
    "artworkUrl": "https://i.discogs.com/Bv2V05o-BxEYm8UCVl9WDsIS1sfsf5PItpcf-q6huhc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI0/MTctMTUwNTExNzIz/OS00NjYyLmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Anthems to the Welkin at Dusk",
    "year": 1997,
    "country": "no",
-   "blurb": "Barocco, virtuosistico, vertiginoso: l'Imperatore al massimo splendore",
+   "blurb": "Baroque, virtuosic, dizzying: Emperor at maximum splendor",
    "startHere": false,
    "id": "emperor-anthems-to-the-welkin-at-dusk",
    "artworkUrl": "https://i.discogs.com/mEh4rJnKEMWVExC6NGeMHopa9rI2wImVo0dbQMs5ySo/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mjk5/Ny0xMzYwMjY2NDI5/LTE3MDguanBlZw.jpeg"
@@ -110,7 +111,7 @@
    "title": "At the Heart of Winter",
    "year": 1999,
    "country": "no",
-   "blurb": "Riff quasi thrash ed epica glaciale: la loro opera più matura",
+   "blurb": "Near-thrash riffs and glacial epic scale: their most mature work",
    "startHere": false,
    "id": "immortal-at-the-heart-of-winter",
    "artworkUrl": "https://i.discogs.com/ouaiRGs_CC6geNqv8y8ys6xw5vR2_2Wd9_GlCSTmnHE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDU4/OC0xMzYwMDE2Mzk4/LTY2MjYuanBlZw.jpeg"
@@ -120,7 +121,7 @@
    "title": "Bergtatt",
    "year": 1995,
    "country": "no",
-   "blurb": "Black e folk fusi in fiaba boschiva: cori puliti, esordio sorprendente",
+   "blurb": "Black metal and folk fused into a woodland fable: clean choirs, a startling debut",
    "startHere": false,
    "id": "ulver-bergtatt",
    "artworkUrl": "https://i.discogs.com/70_5Odr_JQpI77hnRn98825sA1wA9MWjRe2wBHptcvQ/rs:fit/g:sm/q:90/h:646/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTMz/My0xMzM0NzcwMDM3/LmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Storm of the Light's Bane",
    "year": 1995,
    "country": "se",
-   "blurb": "Black melodico svedese: gelo e scrittura classica impeccabile",
+   "blurb": "Melodic Swedish black metal: frost and impeccable classical writing",
    "startHere": false,
    "id": "dissection-storm-of-the-light-s-bane",
    "artworkUrl": "https://i.discogs.com/xEQFECxqTQst94ftTfYH_zWul3WnFNDOIQ9Ig_fBtso/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MzA0/Mi0xNzY0NDIxMjkw/LTg5NDguanBlZw.jpeg"
@@ -140,7 +141,7 @@
    "title": "Under a Funeral Moon",
    "year": 1993,
    "country": "no",
-   "blurb": "Il capitolo più ortodosso della trilogia: nichilismo senza concessioni",
+   "blurb": "The trilogy's most orthodox chapter: nihilism with no concessions",
    "startHere": false,
    "id": "darkthrone-under-a-funeral-moon",
    "artworkUrl": "https://i.discogs.com/wxHbysqbfWo1b9vPEGIWAu0MmDw8wmMeLnzGRvgLwvk/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MTIw/My0xMTY3ODU4MjM0/LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Pure Holocaust",
    "year": 1993,
    "country": "no",
-   "blurb": "Blast beat e inverni immaginari: la velocità come paesaggio",
+   "blurb": "Blast beats and imaginary winters: speed as landscape",
    "startHere": false,
    "id": "immortal-pure-holocaust",
    "artworkUrl": "https://i.discogs.com/DLXTJ9HjhBAl5NHqVO4wXYUn_HstaJlEq7LjAveQ0yM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODg4/OC0xMzYwODcwNTIy/LTIwNTMuanBlZw.jpeg"
@@ -160,7 +161,7 @@
    "title": "Nemesis Divina",
    "year": 1996,
    "country": "no",
-   "blurb": "Il black di metà decennio più maestoso: Mother North come vessillo",
+   "blurb": "The most majestic mid-decade black metal: Mother North as its banner",
    "startHere": false,
    "id": "satyricon-nemesis-divina",
    "artworkUrl": "https://i.discogs.com/RinNJUOfGtI8nWJpCfYtM-EMy8qfUUvhKa018rwPmIA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Mzc2/MDktMTQ2NDE4MTg4/OC0xMDA1LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Thy Mighty Contract",
    "year": 1993,
    "country": "gr",
-   "blurb": "La scuola ellenica: mid-tempo occulto lontano dai cliché norvegesi",
+   "blurb": "The Hellenic school: occult mid-tempo, far from Norwegian clichés",
    "startHere": false,
    "id": "rotting-christ-thy-mighty-contract",
    "artworkUrl": "https://i.discogs.com/WJRzXw4tKB2YqCCsc5Ydf1e0DUA3otJ4dtXObgJw0BE/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTY1/NTQ5LTE1MDY1MTk5/MTItNzg3NS5qcGVn.jpeg"
@@ -180,7 +181,7 @@
    "title": "Dead as Dreams",
    "year": 2000,
    "country": "us",
-   "blurb": "Un solo album che fonda l'intero black americano a venire",
+   "blurb": "One single album that founds all of American black metal to come",
    "startHere": false,
    "id": "weakling-dead-as-dreams",
    "artworkUrl": "https://i.discogs.com/KkLSUJ_WovOFD-jdCPhwG1vVuvHiQIjjUi4FS9G3XeE/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjcz/NDItMTU1MjQ0NzQw/NC01OTU0LmpwZWc.jpeg"
@@ -190,7 +191,7 @@
    "title": "Si Monumentum Requires, Circumspice",
    "year": 2004,
    "country": "fr",
-   "blurb": "Teologia e dissonanza: il black ortodosso francese al suo apice",
+   "blurb": "Theology and dissonance: French orthodox black metal at its peak",
    "startHere": false,
    "id": "deathspell-omega-si-monumentum-requires-circumspice",
    "artworkUrl": "https://i.discogs.com/M3jhU_mYv3kQuIKRJpNBVN17TucL1acgUQ2jw9Xb13w/rs:fit/g:sm/q:90/h:569/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjQy/MzMtMTQyNjEzMjc0/NS0zMzY2LmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "The Work Which Transforms God",
    "year": 2003,
    "country": "fr",
-   "blurb": "Black industriale e disumano: il disco che deforma il genere",
+   "blurb": "Industrial, inhuman black metal: the record that warps the genre",
    "startHere": false,
    "id": "blut-aus-nord-the-work-which-transforms-god",
    "artworkUrl": "https://i.discogs.com/0bU-qCoDwiXIYO3Pc-tSqHCsOVhlbc2MpnzQQ_27v5s/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDYx/MTkxLTE1OTE5MDI1/MjYtODQ1Mi5qcGVn.jpeg"
@@ -210,7 +211,7 @@
    "title": "Two Hunters",
    "year": 2007,
    "country": "us",
-   "blurb": "Cascadia: black atmosferico ed ecologia radicale",
+   "blurb": "Cascadia: atmospheric black metal and radical ecology",
    "startHere": false,
    "id": "wolves-in-the-throne-room-two-hunters",
    "artworkUrl": "https://i.discogs.com/dskSvLegSfyOlXeoow3fHA9BodnCR-IlAFSGMH-YAXM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjU4/NDktMTM1ODcyNzYw/Ni01MjI0LmpwZWc.jpeg"
@@ -220,7 +221,7 @@
    "title": "Sunbather",
    "year": 2013,
    "country": "us",
-   "blurb": "Blackgaze rosa shocking: divisivo, ma ha spostato i confini del genere",
+   "blurb": "Shocking-pink blackgaze: divisive, but it moved the genre's boundaries",
    "startHere": false,
    "id": "deafheaven-sunbather",
    "artworkUrl": "https://i.discogs.com/2k9N0Vp1pG8klJYE70Vow7hrtlw14iVlL8IRSPfEEBI/rs:fit/g:sm/q:90/h:630/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NTU0/OTEtMTc3MTg5NDY1/MS0yNTI5LmpwZWc.jpeg"
@@ -230,7 +231,7 @@
    "title": "Exercises in Futility",
    "year": 2015,
    "country": "pl",
-   "blurb": "Nichilismo polacco in forma classica: riff e testi senza una sbavatura",
+   "blurb": "Polish nihilism in classic form: riffs and lyrics without a single flaw",
    "startHere": false,
    "id": "mgla-exercises-in-futility",
    "artworkUrl": "https://i.discogs.com/7n277h54XU3Sjqb7aOkySkCzjiNYCrS7_0k-hOWelPE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NzMw/NzEtMTQ1MDY0MDIw/My02MDUxLmpwZWc.jpeg"

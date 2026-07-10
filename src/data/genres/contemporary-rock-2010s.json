@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Rock contemporaneo (2010+): 25 album essenziali.",
+ "intro": "In an era when rock lost its commercial center of gravity, the genre splintered into smaller, more specific scenes: American heartland revivalists, British post-punk talkers, hardcore bands embracing dream pop, and a wave of confessional indie songwriters who came of age on the internet. Rather than one dominant sound, the 2010s and 2020s produced dozens of small, fiercely loyal rock ecosystems. This room maps that fragmented but still vital landscape.",
+ "history": "As rock's mainstream chart presence receded through the 2010s, guitar music persisted through overlapping regional and stylistic pockets rather than a single unifying movement. The War on Drugs and Alabama Shakes revived heartland and Southern rock traditions with modern production, while British bands like IDLES and the loosely connected South London Windmill scene (Black Country New Road, Squid, black midi, Dry Cleaning) built a new, art-damaged strain of post-punk defined by spoken-word delivery, jazz-inflected virtuosity, and communal live energy. Meanwhile American indie rock's confessional wing, led by Mitski, Phoebe Bridgers, Angel Olsen, and Big Thief, pushed emotional directness and genre-blurring arrangements to critical acclaim without necessarily chasing radio play.\n\nA parallel current came from bedroom and Bandcamp culture: Car Seat Headrest's Will Toledo brought DIY songwriting to full-band scale, while Snail Mail and Courtney Barnett carried slacker guitar rock's ironic detachment into a new generation. Hardcore and punk also cross-pollinated widely, as Turnstile folded dream pop and R&B into hardcore's aggression, and Wet Leg's deadpan 2022 debut showed guitar pop could still generate viral, mainstream-scale attention. By the 2020s, artists like Wednesday and MJ Lenderman carried classic-rock and slacker influences into a wry, distinctly Gen Z register, proving rock's survival depended less on a dominant sound than on this constellation of overlapping regional scenes.",
  "albums": [
   {
    "artist": "David Bowie",
    "title": "Blackstar",
    "year": 2016,
    "country": "gb",
-   "blurb": "Il congedo pianificato: jazz oscuro e morte come opera d'arte",
+   "blurb": "The planned farewell: dark jazz and death as a work of art",
    "id": "david-bowie-blackstar",
    "artworkUrl": "https://i.discogs.com/hj_PC4P-C1JsF47L5xhmzuWHND6kNf4JujnaJ0w3Vvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MzIw/MzgtMTQ1MjQxNDQ5/Ni05NDIyLmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Lost in the Dream",
    "year": 2014,
    "country": "us",
-   "blurb": "Springsteen e ambient in autostrada: il rock classico rinato",
+   "blurb": "Springsteen and ambient on the highway: classic rock reborn",
    "startHere": true,
    "id": "the-war-on-drugs-lost-in-the-dream",
    "artworkUrl": "https://i.discogs.com/RNKqcAdyvM8VC9u40VR5ssxpUxqgLu0R8sl1CHK_z18/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDcx/NjUtMTU4ODU1Mzc5/MS0yMjI3LmpwZWc.jpeg"
@@ -33,7 +34,7 @@
    "title": "Ants From Up There",
    "year": 2022,
    "country": "gb",
-   "blurb": "Camera-rock sinfonico e addio del cantante: già classico moderno",
+   "blurb": "Symphonic chamber rock and the singer's farewell: already a modern classic",
    "id": "black-country-new-road-ants-from-up-there",
    "artworkUrl": "https://i.discogs.com/---4xMv-kmYIiOGMAeh6I63r1ZdebPNreb8iMeJVe5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTMz/MTQyLTE2NDM0MTE2/NDYtNzI4OC5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Teens of Denial",
    "year": 2016,
    "country": "us",
-   "blurb": "Toledo porta il lo-fi Bandcamp al rock a grandezza naturale",
+   "blurb": "Toledo brings Bandcamp lo-fi up to full-scale rock",
    "id": "car-seat-headrest-teens-of-denial",
    "artworkUrl": "https://i.discogs.com/YXCqf7BIdiO8EiemnQjNrwVwvWY-77mZslBhf86JJN0/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzk2/NDktMTQ2NzkyODEz/Ny05MzM3LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Glow On",
    "year": 2021,
    "country": "us",
-   "blurb": "Hardcore che abbraccia dream pop e groove: consenso trasversale",
+   "blurb": "Hardcore embraces dream pop and groove: crossover consensus",
    "id": "turnstile-glow-on",
    "artworkUrl": "https://i.discogs.com/zDo0GETcubBYwKkmtFOKhBjGQdzYWBzEAjerM-UoHyk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTU1/MDQxLTE3NjQxOTA4/NzItMjk4MC5qcGVn.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "A Moon Shaped Pool",
    "year": 2016,
    "country": "gb",
-   "blurb": "Archi di Jonny Greenwood e congedo sentimentale: tarda grandezza",
+   "blurb": "Jonny Greenwood's strings and a sentimental farewell: late-career greatness",
    "startHere": false,
    "id": "radiohead-a-moon-shaped-pool",
    "artworkUrl": "https://i.discogs.com/t8ArApGQqjtlLQd-719NN0vkCdAV367561Fgu6Zwe54/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1ODE2/MzYtMTc4MDE2MDk5/Mi01OTM1LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "AM",
    "year": 2013,
    "country": "gb",
-   "blurb": "Groove notturno tra r'n'b e hard rock: la reinvenzione riuscita",
+   "blurb": "Nocturnal groove between r'n'b and hard rock: a successful reinvention",
    "startHere": false,
    "id": "arctic-monkeys-am",
    "artworkUrl": "https://i.discogs.com/MohCZfatquytAhecVgsR1eyVULp-kPT7ricg83wi0WE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MDQx/NTgtMTM3ODk5NDA1/My03MjEyLmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Attack on Memory",
    "year": 2012,
    "country": "us",
-   "blurb": "Albini e rabbia giovanile: Wasted Days come esorcismo",
+   "blurb": "Albini and youthful rage: Wasted Days as exorcism",
    "startHere": false,
    "id": "cloud-nothings-attack-on-memory",
    "artworkUrl": "https://i.discogs.com/ec8s9ZBBP6RUNtcJsFOdqp8buzOPCJM3RuJbC2SwTeg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzA2/NDAtMTQ0NDcyMzc1/Ni0yNzE4LmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "Celebration Rock",
    "year": 2012,
    "country": "ca",
-   "blurb": "Otto inni in fiamme: l'entusiasmo come genere musicale",
+   "blurb": "Eight songs on fire: enthusiasm as a genre unto itself",
    "startHere": false,
    "id": "japandroids-celebration-rock",
    "artworkUrl": "https://i.discogs.com/mIWTaOh64DAdnVWaI8U3xMFJ4BKcZeWO3WaYLZ0tPbs/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDEz/NjctMTQ5MzMxMjM3/Ni03MTQxLmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Twin Fantasy",
    "year": 2018,
    "country": "us",
-   "blurb": "Il concept adolescenziale rifatto da adulto: culto generazionale",
+   "blurb": "The teenage concept album remade as an adult: generational cult status",
    "startHere": false,
    "id": "car-seat-headrest-twin-fantasy",
    "artworkUrl": "https://i.discogs.com/7eTknZjG0pfqvLWDf33UEtAU_iGzG29tq47yhvq3F6s/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTU5/MjY3LTE1MTg0ODQy/ODUtODUxMy5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "Puberty 2",
    "year": 2016,
    "country": "us",
-   "blurb": "Your Best American Girl: identità e dinamiche loud-quiet perfette",
+   "blurb": "Your Best American Girl: identity and perfect loud-quiet dynamics",
    "startHere": false,
    "id": "mitski-puberty-2",
    "artworkUrl": "https://i.discogs.com/1stav0cCPJSe_qVQO6_g-VCVGWpopVdOs1YgdxRsGj0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NDk4/OTUtMTYyNTU2NDgz/OS05MzYwLmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "Strange Mercy",
    "year": 2011,
    "country": "us",
-   "blurb": "Chitarre deformate ed eleganza glaciale: Annie Clark al vertice",
+   "blurb": "Warped guitars and glacial elegance: Annie Clark at her peak",
    "startHere": false,
    "id": "st-vincent-strange-mercy",
    "artworkUrl": "https://i.discogs.com/xB_fqAXM4G4owGj69F-bEozK3Qpd-8Q5fKs9hGzZQiY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTcy/MDItMTMxNjg3Nzkw/Mi5qcGVn.jpeg"
@@ -130,7 +131,7 @@
    "title": "Joy as an Act of Resistance",
    "year": 2018,
    "country": "gb",
-   "blurb": "Punk muscolare e vulnerabilità: la rabbia gentile di Bristol",
+   "blurb": "Muscular punk and vulnerability: Bristol's gentle rage",
    "startHere": false,
    "id": "idles-joy-as-an-act-of-resistance",
    "artworkUrl": "https://i.discogs.com/0lM78j4XeccGjn3PUpD5nnVPbwxI4dKX_D1nmalSwG8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQx/ODkzLTE1NDc0Njk5/NjAtNTczNy5qcGVn.jpeg"
@@ -140,7 +141,7 @@
    "title": "U.F.O.F.",
    "year": 2019,
    "country": "us",
-   "blurb": "Folk-rock spettrale e telepatia di gruppo: Adrianne Lenker guida",
+   "blurb": "Spectral folk rock and group telepathy: Adrianne Lenker leads",
    "startHere": false,
    "id": "big-thief-u-f-o-f",
    "artworkUrl": "https://i.discogs.com/tkMUW09acTl4EZI37CFY0p3PebcFHde0wi69XlETkc4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTcw/NDY2LTE2MzEwNjM4/MjUtMTAxMy5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "Sometimes I Sit and Think, and Sometimes I Just Sit",
    "year": 2015,
    "country": "au",
-   "blurb": "Monologhi ironici su chitarre slacker: l'osservatrice di Melbourne",
+   "blurb": "Ironic monologues over slacker guitars: Melbourne's keen observer",
    "startHere": false,
    "id": "courtney-barnett-sometimes-i-sit-and-think-and-sometimes-i-just-sit",
    "artworkUrl": "https://i.discogs.com/eVZV0dbhJX-92g5zrrFVEbKFOqOuW-eFoiIc_egtKPc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MTIx/NTEtMTQyNzEzNjUy/My03Mzk3LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Sound & Color",
    "year": 2015,
    "country": "us",
-   "blurb": "Soul-rock spaziale: la voce di Brittany Howard oltre il revival",
+   "blurb": "Spatial soul rock: Brittany Howard's voice beyond mere revival",
    "startHere": false,
    "id": "alabama-shakes-sound-color",
    "artworkUrl": "https://i.discogs.com/Y9SGh-Ez6AoKrsqywGdqOPLaCUJP8Ni7YHxhGkAphN4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjQw/NDAtMTUwMzgxMzM1/OC02MDk3LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "My Woman",
    "year": 2016,
    "country": "us",
-   "blurb": "Da folk spettrale a rocker in cinemascope: Shut Up Kiss Me",
+   "blurb": "From spectral folk to cinemascope rocker: Shut Up Kiss Me",
    "startHere": false,
    "id": "angel-olsen-my-woman",
    "artworkUrl": "https://i.discogs.com/sxczV9R14L4QCi-TWfm7ZQlUwCPnBgHAiOFP9JEepGM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NzEw/ODMtMTc0MTk3ODY5/NS03NjIyLmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Punisher",
    "year": 2020,
    "country": "us",
-   "blurb": "Apocalissi sussurrate: il songwriting indie del lockdown",
+   "blurb": "Whispered apocalypses: lockdown-era indie songwriting",
    "startHere": false,
    "id": "phoebe-bridgers-punisher",
    "artworkUrl": "https://i.discogs.com/ZXp-c5c3m3tLYdpXgJYJajxCJSPtYhqrX0h4gngwIOg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDky/Mzg5LTE2MDY5Njgy/MTItMzAwOC5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Lush",
    "year": 2018,
    "country": "us",
-   "blurb": "Chitarre pulite e cuore adolescente: il nuovo indie rock classico",
+   "blurb": "Clean guitars and a teenage heart: the new classic indie rock",
    "startHere": false,
    "id": "snail-mail-lush",
    "artworkUrl": "https://i.discogs.com/CmKcug8ph3eIcfHH2Rhg7lwzai9Rn93G1RTq0Q2d4Fw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTAw/NjM4LTE1Mjg4OTUw/MDItNzIzMC5qcGVn.jpeg"
@@ -200,7 +201,7 @@
    "title": "Bright Green Field",
    "year": 2021,
    "country": "gb",
-   "blurb": "Funk nervoso e dissonanza: la scena Windmill più ballabile",
+   "blurb": "Nervous funk and dissonance: the Windmill scene at its most danceable",
    "startHere": false,
    "id": "squid-bright-green-field",
    "artworkUrl": "https://i.discogs.com/H1rt5E35b1PeE5U_pRhb2iAs9bkJ4155rZ_ezQDqS3U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjAw/MjE3LTE2MjA0ODk5/OTYtNDcxNi5qcGVn.jpeg"
@@ -210,7 +211,7 @@
    "title": "New Long Leg",
    "year": 2021,
    "country": "gb",
-   "blurb": "Spoken word flemmatico su post-punk elastico: formula unica",
+   "blurb": "Deadpan spoken word over elastic post-punk: a unique formula",
    "startHere": false,
    "id": "dry-cleaning-new-long-leg",
    "artworkUrl": "https://i.discogs.com/fdbdl-UB0NKKVw1fzcXjwuagHB_F2pGglbEleOvE6_A/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDcx/NzY3LTE3MTkwNzE4/NzktODgxNi5qcGVn.jpeg"
@@ -220,7 +221,7 @@
    "title": "Wet Leg",
    "year": 2022,
    "country": "gb",
-   "blurb": "Ironia deadpan dall'isola di Wight: debutto irresistibile",
+   "blurb": "Deadpan irony from the Isle of Wight: an irresistible debut",
    "startHere": false,
    "id": "wet-leg-wet-leg",
    "artworkUrl": "https://i.discogs.com/NiWxt6jfOVQfp9_CFn8I-p0H8xVc8I4OltmTMcGN5tY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzU1/NTY5LTE2NDkwMzU5/OTAtNTM4NC5qcGVn.jpeg"
@@ -230,7 +231,7 @@
    "title": "Hellfire",
    "year": 2022,
    "country": "gb",
-   "blurb": "Prog, swing e teatro dell'assurdo: virtuosismo londinese",
+   "blurb": "Prog, swing, and theater of the absurd: London virtuosity",
    "startHere": false,
    "id": "black-midi-hellfire",
    "artworkUrl": "https://i.discogs.com/9GN6i-WyCNI5ijewbStNuBRuUQaBBhNJwFntwQQzbHY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODg4/NTcwLTE2NTc4NTMy/NDktMTAxMS5qcGVn.jpeg"
@@ -240,7 +241,7 @@
    "title": "Rat Saw God",
    "year": 2023,
    "country": "us",
-   "blurb": "Country-gaze dal North Carolina: storie di provincia americana",
+   "blurb": "Country-gaze from North Carolina: stories of small-town America",
    "startHere": false,
    "id": "wednesday-rat-saw-god",
    "artworkUrl": "https://i.discogs.com/_zLu9-83mgxOm6HtpI45HGJeHoFhdKF1Ck_JiiOrES4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjU0/NjcyLTE2ODA2ODAw/MTAtMTEyNi5qcGVn.jpeg"
@@ -250,7 +251,7 @@
    "title": "Manning Fireworks",
    "year": 2024,
    "country": "us",
-   "blurb": "Slack-rock alla Neil Young con ironia gen Z: consenso immediato",
+   "blurb": "Neil Young-style slack rock with Gen Z irony: instant consensus",
    "startHere": false,
    "id": "mj-lenderman-manning-fireworks",
    "artworkUrl": "https://i.discogs.com/GjJixU6u2FqO_oCYVx822NeOBgRb__EyliaawT_6IpY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjcw/MzM5LTE3NDU5NDA3/MTgtMjQ1Ny5qcGVn.jpeg"

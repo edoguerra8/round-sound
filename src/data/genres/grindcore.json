@@ -7,14 +7,14 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Grindcore: 21 album essenziali.",
+ "intro": "Grindcore compresses hardcore punk, death metal, and noise into songs sometimes lasting mere seconds, prioritizing blast-beat speed and abrasive extremity over any conventional song structure. Britain's Napalm Death codified the genre with 1987's 'Scum,' and America's Repulsion independently arrived at similarly punishing speeds around the same time. Decades later the form remains a testing ground for extremity, splintering into goregrind, crust-grind, and increasingly experimental hybrids.",
  "albums": [
   {
    "artist": "Napalm Death",
    "title": "Scum",
    "year": 1987,
    "country": "gb",
-   "blurb": "Il grindcore fondato in 28 brani: You Suffer come manifesto di un secondo",
+   "blurb": "Grindcore founded in 28 songs: You Suffer as a one-second manifesto",
    "startHere": true,
    "id": "napalm-death-scum",
    "artworkUrl": "https://i.discogs.com/0M7BnNUtOrxeE7GGku_xJIIz4vfUcrwKf4RK6Xmpd94/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzM2/NS0xNDE3Mjk2MzY5/LTgzOTQuanBlZw.jpeg"
@@ -24,7 +24,7 @@
    "title": "World Downfall",
    "year": 1989,
    "country": "us",
-   "blurb": "Grind e death in equilibrio perfetto: la batteria di Sandoval devasta",
+   "blurb": "Grind and death in perfect balance: Sandoval's drumming devastates",
    "id": "terrorizer-world-downfall",
    "artworkUrl": "https://i.discogs.com/hMnJQoYbBosxPIvOEMqvMUAO0QoHOAfeZD_Wghv4BfE/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjQ2/MC0xNjg1MDkwNjQ2/LTU3NTMuanBlZw.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Horrified",
    "year": 1989,
    "country": "us",
-   "blurb": "Registrato nel 1986: il prototipo del grind, velocità mai udita prima",
+   "blurb": "Recorded in 1986: grindcore's prototype, speed never heard before",
    "id": "repulsion-horrified",
    "artworkUrl": "https://i.discogs.com/UT2vVoVcmdctViAE_BvZWu6H87yIBgdYUnnDYar6pEQ/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTA4/ODYyLTE2NzQ4NzQ5/MTUtOTkyOS5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Prowler in the Yard",
    "year": 2001,
    "country": "us",
-   "blurb": "Grind letterario e ossessivo: violenza con racconto d'autore",
+   "blurb": "Literary, obsessive grind: violence with auteur storytelling",
    "id": "pig-destroyer-prowler-in-the-yard",
    "artworkUrl": "https://i.discogs.com/JvdeyupVGe28wl0Hiw72HbJbLaK55C6w09qTMPRPhdA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTY1/Mjk0LTE2Nzc2MTY5/NjMtNDU5OS5qcGVn.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "From Enslavement to Obliteration",
    "year": 1988,
    "country": "gb",
-   "blurb": "La formazione classica: politica e blast senza tregua",
+   "blurb": "The classic lineup: politics and relentless blast beats",
    "startHere": false,
    "id": "napalm-death-from-enslavement-to-obliteration",
    "artworkUrl": "https://i.discogs.com/g-CnSpZefboKTRrLwhqITDyK_o7aOxMWn_ofzRS9s3s/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzM1/Ny0xNDAwNjY3NjA2/LTM5NDcuanBlZw.jpeg"
@@ -61,7 +61,7 @@
    "title": "Symphonies of Sickness",
    "year": 1989,
    "country": "gb",
-   "blurb": "Il gore si fa musica: produzione piena e riff da patologia",
+   "blurb": "Gore becomes music: full production, pathology-grade riffs",
    "startHere": false,
    "id": "carcass-symphonies-of-sickness",
    "artworkUrl": "https://i.discogs.com/z8yli7mQge0LGM-qYKyjRZFGSU6IFxAjPnsZ75wjTX8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjM4/NC0xMjExNDU3NjM4/LmpwZWc.jpeg"
@@ -71,7 +71,7 @@
    "title": "Necroticism - Descanting the Insalubrious",
    "year": 1991,
    "country": "gb",
-   "blurb": "Death-grind chirurgico: tecnica e humour nero al vertice",
+   "blurb": "Surgical death-grind: technique and dark humor at their peak",
    "startHere": false,
    "id": "carcass-necroticism-descanting-the-insalubrious",
    "artworkUrl": "https://i.discogs.com/CljCsZFOAzbh3-Zcf_aS5QFIHloYiO1D3X_T8Xpz_uA/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjMw/Ny0xNDYxMDA1NjMy/LTgxMTEuanBlZw.jpeg"
@@ -81,7 +81,7 @@
    "title": "Extreme Conditions Demand Extreme Responses",
    "year": 1992,
    "country": "us",
-   "blurb": "Grind americano espanso: sperimentazione e furia insieme",
+   "blurb": "American grind expanded: experimentation and fury together",
    "startHere": false,
    "id": "brutal-truth-extreme-conditions-demand-extreme-responses",
    "artworkUrl": "https://i.discogs.com/dBuxs61kji0AZhYv7vQUV9HZzTWLljQqgkIh8WN187w/rs:fit/g:sm/q:90/h:487/w:491/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTgy/NzctMTYxMDk2NDQz/OC05MDU4LmpwZWc.jpeg"
@@ -91,7 +91,7 @@
    "title": "The Inalienable Dreamless",
    "year": 2000,
    "country": "us",
-   "blurb": "Grind astratto e straziante: 23 minuti di avanguardia pura",
+   "blurb": "Abstract, harrowing grind: 23 minutes of pure avant-garde",
    "startHere": false,
    "id": "discordance-axis-the-inalienable-dreamless",
    "artworkUrl": "https://i.discogs.com/ru76bkkw8iE-1Wzp2u9sOUaEX2dnntBrLabNBy7QPDo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTM1/OTEtMTYzMDM1MDg4/OC03MDcwLmpwZWc.jpeg"
@@ -101,7 +101,7 @@
    "title": "Reek of Putrefaction",
    "year": 1988,
    "country": "gb",
-   "blurb": "Goregrind da referto medico: lo-fi ripugnante e fondativo",
+   "blurb": "Goregrind like a medical report: repulsive, foundational lo-fi",
    "startHere": false,
    "id": "carcass-reek-of-putrefaction",
    "artworkUrl": "https://i.discogs.com/2-dTPt4iU81uc0SIekDo8V_GGBCCJSLLw0TQ3R7HUZI/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzM4/NS0xMjI5MDQwNDQ3/LmpwZWc.jpeg"
@@ -111,7 +111,7 @@
    "title": "A Holocaust in Your Head",
    "year": 1989,
    "country": "gb",
-   "blurb": "Crust-grind a due voci: la via inglese più politica",
+   "blurb": "Two-voiced crust-grind: England's most political route",
    "startHere": false,
    "id": "extreme-noise-terror-a-holocaust-in-your-head",
    "artworkUrl": "https://i.discogs.com/CSVRuN747DnrVMpg27aI-Usy7FeMGQciwyWAae6xYNk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQ0/NS0xNzQ3NzYxNzM4/LTY4NzMuanBlZw.jpeg"
@@ -121,7 +121,7 @@
    "title": "Anticapital",
    "year": 1991,
    "country": "us",
-   "blurb": "Grind anarchico e compatto: nessuna nota sprecata",
+   "blurb": "Anarchist, compact grind: not a note wasted",
    "startHere": false,
    "id": "assuck-anticapital",
    "artworkUrl": "https://i.discogs.com/IaMFdIWGEjQJFfJVVVZfvGu1vqKNvaGoV7mQsBm4USE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MzE4/Ni0xMzQzMDE1MjI5/LTk0MDIuanBlZw.jpeg"
@@ -131,7 +131,7 @@
    "title": "Human 2.0",
    "year": 2000,
    "country": "se",
-   "blurb": "Il grind svedese moderno: produzione potente, scrittura vera",
+   "blurb": "Modern Swedish grind: powerful production, real songwriting",
    "startHere": false,
    "id": "nasum-human-2-0",
    "artworkUrl": "https://i.discogs.com/p920K0p8uy9UDqORIUk7WqDrCyfZRKaRu1_ImJe5kGY/rs:fit/g:sm/q:90/h:500/w:491/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDMw/MjItMTQyMDc0Nzk0/NS03MTg1LmpwZWc.jpeg"
@@ -141,7 +141,7 @@
    "title": "Terrifyer",
    "year": 2004,
    "country": "us",
-   "blurb": "Più denso e curato: la conferma dei virginiani",
+   "blurb": "Denser and more polished: the Virginians' confirmation",
    "startHere": false,
    "id": "pig-destroyer-terrifyer",
    "artworkUrl": "https://i.discogs.com/hZNBphI8iWo4iDhxb3ki476Ej6atYg0L5pAZVilGuC0/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODIz/ODkxLTE2NzQwNjU0/NTgtNTc2Ny5qcGVn.jpeg"
@@ -151,7 +151,7 @@
    "title": "The Codex Necro",
    "year": 2001,
    "country": "gb",
-   "blurb": "Black-grind industriale: il puro suono della fine del mondo",
+   "blurb": "Industrial black-grind: the pure sound of the end of the world",
    "startHere": false,
    "id": "anaal-nathrakh-the-codex-necro",
    "artworkUrl": "https://i.discogs.com/tQBaY9-Ugr_bI1EhSOCBvARzGVWt_7bafBzzJ2jRYuA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODY5/Ni0xMzUxMTcyMzc1/LTcyNzMuanBlZw.jpeg"
@@ -161,7 +161,7 @@
    "title": "Murderworks",
    "year": 2002,
    "country": "fi",
-   "blurb": "Grind finlandese a motosega: efficienza brutale",
+   "blurb": "Finnish chainsaw grind: brutal efficiency",
    "startHere": false,
    "id": "rotten-sound-murderworks",
    "artworkUrl": "https://i.discogs.com/5tfNIbowTYvss_fVllEdyiYYaEZGBEFpET49fJx2doc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTMy/MTUtMTMyNjcxOTM2/OS5qcGVn.jpeg"
@@ -171,7 +171,7 @@
    "title": "Altered States of America",
    "year": 2003,
    "country": "us",
-   "blurb": "100 tracce con drum machine: il grind portato al limite fisico",
+   "blurb": "100 tracks with drum machine: grind pushed to its physical limit",
    "startHere": false,
    "id": "agoraphobic-nosebleed-altered-states-of-america",
    "artworkUrl": "https://i.discogs.com/9ElvJw0je84aX_nK7bZRF5A_-hAIWsL6r84rRoNFxP4/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTkw/Ni0xMjM4MzM3NzE0/LmpwZWc.jpeg"
@@ -181,7 +181,7 @@
    "title": "World Extermination",
    "year": 2007,
    "country": "us",
-   "blurb": "Ortodossia grind perfetta: culto immediato di Houston",
+   "blurb": "Perfect grind orthodoxy: an instant Houston cult classic",
    "startHere": false,
    "id": "insect-warfare-world-extermination",
    "artworkUrl": "https://i.discogs.com/-pZfv1YWmWSjXsvzoWfL_mvaJQoKfuZDNU40NEZWdTA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDQ2/NDktMTUzMDE1MDAx/OS05NDc4LmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "Monolith of Inhumanity",
    "year": 2012,
    "country": "us",
-   "blurb": "Deathgrind ecologista: la voce tra pulito e mostruoso",
+   "blurb": "Ecologist deathgrind: a voice split between clean and monstrous",
    "startHere": false,
    "id": "cattle-decapitation-monolith-of-inhumanity",
    "artworkUrl": "https://i.discogs.com/gQ7NS9Mevg_mt3MbFsL_DYnA7eFtBnOxks0uxzUwuy8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDQ5/ODQtMTM5Nzg0MjU3/OS03MTA1LmpwZWc.jpeg"
@@ -201,7 +201,7 @@
    "title": "Longhena",
    "year": 2014,
    "country": "us",
-   "blurb": "Grind iperveloce e stranamente melodico: un congedo splendido",
+   "blurb": "Hyper-fast, strangely melodic grind: a splendid farewell",
    "startHere": false,
    "id": "gridlink-longhena",
    "artworkUrl": "https://i.discogs.com/HNaAuiyQSQ3YroywjtculMcsvtzfhZ4VcfgIJiBLtAo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MjU0/NDgtMTM5NzMwNTU4/MS02NDE2LmpwZWc.jpeg"
@@ -211,10 +211,11 @@
    "title": "Voices",
    "year": 2016,
    "country": "sg",
-   "blurb": "Da Singapore il grind più creativo della sua generazione",
+   "blurb": "From Singapore, the most creative grind of its generation",
    "startHere": false,
    "id": "wormrot-voices",
    "artworkUrl": "https://i.discogs.com/lbjexvTdDjE90OuWaRZ_UJ1huprodI-8GD4tmWrA5Rw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNDM2/MzEtMTQ3NTUyMzY5/My02ODkwLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Napalm Death's 'Scum' fused crust punk's political fury with death metal's heaviness and unprecedented tempo, distilled into 28 songs and codifying grindcore as a genre built around the blast beat, extreme speed, and brutal brevity, exemplified by the one-second song 'You Suffer.' Michigan's Repulsion arrived independently at similarly punishing extremity on 1986 recordings later released as 'Horrified,' while Britain's Carcass took the aesthetic toward goregrind, pairing grind's velocity with graphic medical and anatomical lyrical obsessions on 'Reek of Putrefaction' and 'Symphonies of Sickness.'\n\nThe genre split into distinct regional and stylistic dialects through the 1990s and 2000s: America's Brutal Truth and Pig Destroyer pushed grind toward greater experimentation and literary ambition, Sweden's Nasum and Finland's Rotten Sound refined the sound with modern production, and bands like Assuck and Extreme Noise Terror kept its crust-punk political roots alive. More recent generations, from Singapore's Wormrot to America's Cattle Decapitation and the industrial extremity of Anaal Nathrakh, have proven grindcore's compressed brutality remains a globally vital and endlessly mutating extreme metal subgenre."
 }

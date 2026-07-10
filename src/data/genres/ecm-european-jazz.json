@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "ECM & Jazz europeo: 21 album essenziali.",
+ "intro": "Founded in Munich in 1969, Manfred Eicher's ECM label built a distinct aesthetic for jazz: pristine, reverberant recording, folk and classical influence, and space favored over density. Keith Jarrett's solo piano concerts became its commercial flagship, while Scandinavian and Eastern European musicians brought their own folk melodies and cool restraint into the catalog. ECM effectively created a European alternative to American jazz's harder-swinging tradition.",
+ "history": "ECM Records, founded by Manfred Eicher in Munich in 1969, built its identity around meticulous, spacious studio sound and musicians willing to slow down and leave room for silence, distinguishing it sharply from the harder-driving American jazz mainstream. Keith Jarrett's solo improvised concerts, especially The Köln Concert, became the label's best-selling and most iconic statement, while his so-called European quartet with Jan Garbarek married American jazz phrasing to Nordic folk melody and cool restraint. Norwegian, Swedish, and Polish musicians found a natural home on the label: Jan Garbarek's icy saxophone tone, Terje Rypdal's guitar landscapes, Eberhard Weber's cello-like electric bass, and Krzysztof Komeda's lyrical Polish jazz, which shaped a young Tomasz Stańko, all helped define a specifically European sensibility distinct from bebop and hard bop.\n\nThrough the 1970s, ECM extended this aesthetic to visiting American and British musicians, including Dave Holland, Gary Burton, Chick Corea, Ralph Towner, and Pat Metheny, whose Bright Size Life debut helped define a new, chiming jazz-guitar vocabulary. The label's range widened further with crossover projects like Jan Garbarek and the Hilliard Ensemble's Officium, pairing saxophone with medieval polyphony, and with international voices like Tunisian oud player Anouar Brahem, who brought Mediterranean and Arabic music directly into the ECM catalog. Later Scandinavian groups like the Esbjörn Svensson Trio proved the label's aesthetic could still attract rock and pop audiences decades after its founding, cementing ECM's reputation as the most consistent vehicle for a specifically European jazz identity.",
  "albums": [
   {
    "artist": "Keith Jarrett",
    "title": "The Köln Concert",
    "year": 1975,
    "country": "us",
-   "blurb": "Il piano solo più venduto di sempre: improvvisazione totale come canto",
+   "blurb": "The best-selling solo piano record ever: total improvisation as song",
    "id": "keith-jarrett-the-koln-concert",
    "artworkUrl": "https://i.discogs.com/OTlKHUBv0-DJA2sljMLGnnwWDdZFJn6WkpFneAGxCvg/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzU5/NzgtMTUwNTQxOTIw/MC03ODk1LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Belonging",
    "year": 1974,
    "country": "us",
-   "blurb": "Il quartetto europeo con Garbarek: gospel nordico, scrittura ai massimi",
+   "blurb": "The European quartet with Garbarek: Nordic gospel, songwriting at its peak",
    "id": "keith-jarrett-belonging"
   },
   {
@@ -31,7 +32,7 @@
    "title": "Astigmatic",
    "year": 1966,
    "country": "pl",
-   "blurb": "Il vertice del jazz polacco: lirismo slavo e libertà, con Stańko ventenne",
+   "blurb": "The peak of Polish jazz: Slavic lyricism and freedom, with a twenty-year-old Stańko",
    "id": "krzysztof-komeda-astigmatic",
    "artworkUrl": "https://i.discogs.com/XAH7ae2vdOOqAOeEMyBCaZuyl5gm-6xd_iSTYp_Aq-A/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTUz/OTctMTY0NzgxODUw/Mi0xNDY4LmpwZWc.jpeg"
   },
@@ -40,7 +41,7 @@
    "title": "Jazz på svenska",
    "year": 1964,
    "country": "se",
-   "blurb": "Folk svedese per piano e basso: quiete assoluta, disco jazz più venduto in Svezia",
+   "blurb": "Swedish folk for piano and bass: absolute calm, Sweden's best-selling jazz record",
    "startHere": true,
    "id": "jan-johansson-jazz-pa-svenska",
    "artworkUrl": "https://i.discogs.com/S8FM4k95r7nliPg3VzV6owSlU71QWh_4NMu1mh-ul7o/rs:fit/g:sm/q:90/h:569/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDQy/NjItMTU5MTE4OTA4/NS04MjQyLmpwZWc.jpeg"
@@ -50,7 +51,7 @@
    "title": "Gnu High",
    "year": 1976,
    "country": "ca",
-   "blurb": "Il flicorno malinconico con Jarrett sideman: scrittura obliqua, tono unico",
+   "blurb": "Melancholic flugelhorn with Jarrett as sideman: oblique writing, a unique tone",
    "startHere": false,
    "id": "kenny-wheeler-gnu-high",
    "artworkUrl": "https://i.discogs.com/zhbMt7zTkl_XxNa96MtFdALfP8VNQLO9NWx8vl3YXm4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTUy/NC0xMjk4OTAxMTU2/LmpwZWc.jpeg"
@@ -60,7 +61,7 @@
    "title": "Conference of the Birds",
    "year": 1973,
    "country": "gb",
-   "blurb": "Con Braxton e Rivers: l'avanguardia in forma da camera, classico ECM",
+   "blurb": "With Braxton and Rivers: the avant-garde in chamber form, an ECM classic",
    "startHere": false,
    "id": "dave-holland-conference-of-the-birds",
    "artworkUrl": "https://i.discogs.com/o0zBDqI6Zyz4T1fmnHfSjOKYjPoiJHvE43CHKCZIrvA/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDE5/NjEtMTI3NDczMzg3/Ny5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "Crystal Silence",
    "year": 1973,
    "country": "us",
-   "blurb": "Vibrafono e pianoforte in duo: il suono cristallino ECM fatto manifesto",
+   "blurb": "Vibraphone and piano in duo: the crystalline ECM sound made manifesto",
    "startHere": false,
    "id": "gary-burton-chick-corea-crystal-silence",
    "artworkUrl": "https://i.discogs.com/0MmsIxNo33R5NE630Re8L4pT6aANdkA4AKyRxVzr91U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDY0/OS0xNDY0ODYzMTEy/LTEyNjYuanBlZw.jpeg"
@@ -80,7 +81,7 @@
    "title": "Officium",
    "year": 1994,
    "country": "no",
-   "blurb": "Sax sopra polifonia sacra: il crossover ECM che riempì le cattedrali",
+   "blurb": "Sax over sacred polyphony: the ECM crossover that filled cathedrals",
    "startHere": false,
    "id": "jan-garbarek-the-hilliard-ensemble-officium",
    "artworkUrl": "https://i.discogs.com/9HbJfXRfEej-86U8idNt-ttA_50jtvkOGlDRLoKD4KA/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTcw/ODgtMTM1NTA4NDcy/NC0zMzI4LmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "Facing You",
    "year": 1972,
    "country": "us",
-   "blurb": "Il primo piano solo in studio: il seme di tutti i concerti a venire",
+   "blurb": "The first studio solo piano album: the seed of every concert to come",
    "startHere": false,
    "id": "keith-jarrett-facing-you",
    "artworkUrl": "https://i.discogs.com/X3jPjBl0bTA0Me3edLCUO_DX9rYvBa5fLHJdek-zoic/rs:fit/g:sm/q:90/h:592/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDUy/MDItMTYxNjI1NzA3/OC00MDkwLmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "The Colours of Chloë",
    "year": 1974,
    "country": "de",
-   "blurb": "Il basso elettrico come violoncello: l'estetica ECM definita in un esordio",
+   "blurb": "Electric bass as cello: the ECM aesthetic defined in a debut",
    "startHere": false,
    "id": "eberhard-weber-the-colours-of-chloe",
    "artworkUrl": "https://i.discogs.com/D2guH5oHFLT_-9qZ1hFt2s1pkvZLBt-THSHexchR5rw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1OTkw/NTItMTU4NjA5NzM5/OC04OTk3LmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "Odyssey",
    "year": 1975,
    "country": "no",
-   "blurb": "Chitarra tra fiordi e Mahler: ambient-jazz prima che esistesse la parola",
+   "blurb": "Guitar between fjords and Mahler: ambient jazz before the word existed",
    "startHere": false,
    "id": "terje-rypdal-odyssey",
    "artworkUrl": "https://i.discogs.com/fI-z2og2bUenbFoFETcSGWX-cb4phNaAMItI7uis3Aw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTQy/NC0xNjQyOTM4ODgy/LTM4ODAuanBlZw.jpeg"
@@ -120,7 +121,7 @@
    "title": "From Gagarin's Point of View",
    "year": 1999,
    "country": "se",
-   "blurb": "Il trio che portò il pubblico rock al jazz: melodia pop, dinamiche da band",
+   "blurb": "The trio that brought rock audiences to jazz: pop melody, band dynamics",
    "startHere": false,
    "id": "esbjorn-svensson-trio-from-gagarin-s-point-of-view",
    "artworkUrl": "https://i.discogs.com/z1iS4DOaV22ERE7i_GQJF55L1kQYhoPQZbEy9e2Dnf4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Njk3/MjAtMTM5NDU2MjQy/Ny0yNTU5LmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Open, to Love",
    "year": 1973,
    "country": "ca",
-   "blurb": "Piano solo di spazi e attese: l'anti-Jarrett, influenza carsica enorme",
+   "blurb": "Solo piano of space and waiting: the anti-Jarrett, an enormous hidden influence",
    "startHere": false,
    "id": "paul-bley-open-to-love",
    "artworkUrl": "https://i.discogs.com/8NiTZbD50WM_7N5MYLxBXvS1mesFQkWkckIjy6xWzS4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDky/Ni0xMzkxOTQzODA0/LTM4MjEuanBlZw.jpeg"
@@ -140,7 +141,7 @@
    "title": "The Pilgrim and the Stars",
    "year": 1975,
    "country": "it",
-   "blurb": "La tromba italiana su ECM: lirismo cinematografico, debutto internazionale",
+   "blurb": "Italian trumpet on ECM: cinematic lyricism, an international debut",
    "startHere": false,
    "id": "enrico-rava-the-pilgrim-and-the-stars",
    "artworkUrl": "https://i.discogs.com/d0OUQnrCdn4qgFU74XIvMe-F7h8s0EFJVMqoBbCH7PA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Mzg4/Mi0xNTQyNzM4Mzcz/LTcwODcuanBlZw.jpeg"
@@ -150,7 +151,7 @@
    "title": "Bright Size Life",
    "year": 1976,
    "country": "us",
-   "blurb": "Esordio a 21 anni con Jaco: il vocabolario della chitarra moderna in nuce",
+   "blurb": "A debut at 21 with Jaco: the vocabulary of modern guitar in embryo",
    "startHere": false,
    "id": "pat-metheny-bright-size-life",
    "artworkUrl": "https://i.discogs.com/GUSHiW2cR8SPDvKgPiMFEzKdwKpSSOd1crJNnuAxSBM/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDA1/NzAtMTYxMjEwNDQ3/MC00MDcyLmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Solstice",
    "year": 1975,
    "country": "us",
-   "blurb": "Chitarra 12 corde con Garbarek: cameristica ECM al grado di purezza massimo",
+   "blurb": "12-string guitar with Garbarek: ECM chamber music at peak purity",
    "startHere": false,
    "id": "ralph-towner-solstice",
    "artworkUrl": "https://i.discogs.com/PY5CJ3sybAMFMu_HF42MccKRY4V8NAq1WkyNTMkdfmE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mjgx/My0xNTg4NTI3MzA0/LTgxNzAuanBlZw.jpeg"
@@ -170,7 +171,7 @@
    "title": "Thimar",
    "year": 1998,
    "country": "tn",
-   "blurb": "Oud con Surman e Holland: il Mediterraneo dentro il catalogo ECM",
+   "blurb": "Oud with Surman and Holland: the Mediterranean inside the ECM catalog",
    "startHere": false,
    "id": "anouar-brahem-thimar",
    "artworkUrl": "https://i.discogs.com/s9GZtvB94Ie4BP1HwSuCbRMnqe75VDOZQInZXUybpog/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3Nzgw/NS0xMjMzNTE0ODM2/LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Litania",
    "year": 1997,
    "country": "pl",
-   "blurb": "Il ritorno a Komeda: la tromba fragile di Stańko come memoria nazionale",
+   "blurb": "A return to Komeda: Stańko's fragile trumpet as national memory",
    "startHere": false,
    "id": "tomasz-stanko-litania"
   },
@@ -189,7 +190,7 @@
    "title": "The Survivors' Suite",
    "year": 1977,
    "country": "us",
-   "blurb": "Il quartetto americano al culmine: suite epica, il lato selvaggio di Jarrett",
+   "blurb": "The American quartet at its peak: an epic suite, Jarrett's wilder side",
    "startHere": false,
    "id": "keith-jarrett-the-survivors-suite",
    "artworkUrl": "https://i.discogs.com/JI0VbATVeKe6GanQv3GTA0JvzYZEgmNZLQNPU4DXfY8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDkw/NS0xNTg0NzkxNzUx/LTExMTguanBlZw.jpeg"
@@ -199,7 +200,7 @@
    "title": "Upon Reflection",
    "year": 1979,
    "country": "gb",
-   "blurb": "Sassofoni e synth in solitudine: il pastorale inglese secondo ECM",
+   "blurb": "Saxophones and synths in solitude: the English pastoral according to ECM",
    "startHere": false,
    "id": "john-surman-upon-reflection",
    "artworkUrl": "https://i.discogs.com/8YqfEXw3lnB85yyjb1eIexRc87sFBxIYc0-f8ocxqRg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTIz/MC0xMjk3NjA3MzQ0/LmpwZWc.jpeg"
@@ -209,7 +210,7 @@
    "title": "Stone in the Water",
    "year": 2009,
    "country": "it",
-   "blurb": "Il trio danese di Bollani su ECM: tocco e ironia al servizio della forma",
+   "blurb": "Bollani's Danish trio on ECM: touch and wit in service of form",
    "startHere": false,
    "id": "stefano-bollani-stone-in-the-water",
    "artworkUrl": "https://i.discogs.com/-MmHrc6hw_9_nVbJ9kfSQnpsQ_c9tv_UHMf3N-mGeMQ/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTUz/MDUtMTM3OTk2Njkw/NS02NjcwLmpwZWc.jpeg"

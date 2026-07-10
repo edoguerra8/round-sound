@@ -7,14 +7,14 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Folk Rock: 24 album essenziali.",
+ "intro": "Folk rock married the acoustic protest tradition of the early-1960s folk revival to the electric jangle of rock and roll, a collision Bob Dylan detonated at the 1965 Newport Folk Festival. The Byrds turned his songs into twelve-string Rickenbacker anthems, Fairport Convention electrified British traditional ballads, and Laurel Canyon's songwriters built a whole confessional singer-songwriter culture on its foundation. The genre proved that literary ambition and rock's volume were not opposites.",
  "albums": [
   {
    "artist": "Bob Dylan",
    "title": "Highway 61 Revisited",
    "year": 1965,
    "country": "us",
-   "blurb": "Like a Rolling Stone: il rock diventa letteratura in presa diretta",
+   "blurb": "Like a Rolling Stone: rock becomes literature captured live",
    "startHere": true,
    "id": "bob-dylan-highway-61-revisited",
    "artworkUrl": "https://i.discogs.com/WDXI1oI7pHvE9yql9vx-xyic5miAhSQyiQfVtQ-Mtzw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NjQ3/MDgtMTQ3Mjk0NTMx/MS00MTI0LmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "Blonde on Blonde",
    "year": 1966,
    "country": "us",
-   "blurb": "Il doppio mercuriale di Nashville: vertice della trilogia elettrica",
+   "blurb": "The mercurial Nashville double album: the peak of the electric trilogy",
    "id": "bob-dylan-blonde-on-blonde",
    "artworkUrl": "https://i.discogs.com/94etNC31PRI2Y48s2soarp3Kjclut__0hGwJtd1F1CA/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzE2/MDEtMTM4NzE0MTM4/MC04MDg1LmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Mr. Tambourine Man",
    "year": 1965,
    "country": "us",
-   "blurb": "Rickenbacker a dodici corde su Dylan: il folk rock nasce qui",
+   "blurb": "Twelve-string Rickenbacker meets Dylan: folk rock is born here",
    "id": "the-byrds-mr-tambourine-man",
    "artworkUrl": "https://i.discogs.com/GWCBqqIOzcL5LYgHzlZFdGvTJKpcZN39gzJZNgxM52A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTY2/MzYtMTIyMTEwMzY4/OS5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Liege & Lief",
    "year": 1969,
    "country": "gb",
-   "blurb": "Ballate tradizionali elettrificate: nasce il folk rock britannico",
+   "blurb": "Traditional ballads electrified: British folk rock is born",
    "id": "fairport-convention-liege-lief",
    "artworkUrl": "https://i.discogs.com/5ayjzVD0L4pGtOlwtXchyD2i2ijuVPKeiR6U3mzppXE/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjQ1/NzAtMTU4MTI4NzQ0/NC00NzE3LmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Blue",
    "year": 1971,
    "country": "ca",
-   "blurb": "La confessione come forma d'arte: il disco intimo per eccellenza",
+   "blurb": "Confession as art form: the definitive intimate album",
    "id": "joni-mitchell-blue",
    "artworkUrl": "https://i.discogs.com/My4PyjnrLCtBdBCmn-AnQRU_bswrrNT-f4M87oqMZlI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDI4/MzgxLTE0OTAzODMz/MjEtNTc4OS5qcGVn.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Astral Weeks",
    "year": 1968,
    "country": "ie",
-   "blurb": "Flusso di coscienza jazz-folk: un disco senza precedenti né eredi",
+   "blurb": "Jazz-folk stream of consciousness: an album without precedent or heirs",
    "startHere": false,
    "id": "van-morrison-astral-weeks",
    "artworkUrl": "https://i.discogs.com/ZNwcF121Uo-ePpsIQIM9_N1PEdYQ6XS_xULbPYbMAvE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTYz/NDQtMTQ1MTUwMTU2/My0xODA0LmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Bringing It All Back Home",
    "year": 1965,
    "country": "us",
-   "blurb": "Metà elettrico, metà acustico: la diga si rompe qui",
+   "blurb": "Half electric, half acoustic: the dam breaks here",
    "startHere": false,
    "id": "bob-dylan-bringing-it-all-back-home",
    "artworkUrl": "https://i.discogs.com/1PZjyWQWhcQ7Zw9iyo01J_iQFyqd-PyCwABti95GvsU/rs:fit/g:sm/q:90/h:564/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjI5/MTUtMTM0Mzg0NTI3/MS05NTc4LmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "Blood on the Tracks",
    "year": 1975,
    "country": "us",
-   "blurb": "Il divorzio come capolavoro: scrittura confessionale insuperata",
+   "blurb": "Divorce as masterpiece: unmatched confessional songwriting",
    "startHere": false,
    "id": "bob-dylan-blood-on-the-tracks",
    "artworkUrl": "https://i.discogs.com/Aq5gLIL8zUSEBQpOiutdVfApi41taYrIU5DYAcUmMZI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDY5/NDEtMTMzNzQzMzg5/MS01MTc2LmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "Bookends",
    "year": 1968,
    "country": "us",
-   "blurb": "America e la vecchiaia: il folk pop più letterario degli anni sessanta",
+   "blurb": "America and old age: the most literary folk pop of the sixties",
    "startHere": false,
    "id": "simon-and-garfunkel-bookends",
    "artworkUrl": "https://i.discogs.com/TqqdQavDE_DGVNdV3qpn7K-pS6F9SwJQ3mT-WUQi0C4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzkz/MC0xNDk1NDM5Mjc4/LTc3MjAuanBlZw.jpeg"
@@ -100,7 +100,7 @@
    "title": "Buffalo Springfield Again",
    "year": 1967,
    "country": "us",
-   "blurb": "Stills, Young e Furay: il laboratorio del country rock californiano",
+   "blurb": "Stills, Young, and Furay: the laboratory of California country rock",
    "startHere": false,
    "id": "buffalo-springfield-buffalo-springfield-again",
    "artworkUrl": "https://i.discogs.com/r1wizUIuZw9Sd9kbi4wyYnzw4xc5K02Ujr9HCQ1nlys/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTQ4/NTctMTU3MDIwNjcy/NS0zNDk3LmpwZWc.jpeg"
@@ -110,7 +110,7 @@
    "title": "After the Gold Rush",
    "year": 1970,
    "country": "ca",
-   "blurb": "Fragilità e piano: il songwriting di Young al suo massimo di grazia",
+   "blurb": "Fragility and piano: Young's songwriting at its most graceful",
    "startHere": false,
    "id": "neil-young-after-the-gold-rush",
    "artworkUrl": "https://i.discogs.com/ylWWw2Y1IrETuPJ1AFAfTSLAR_9s4pL-RTOXmnNLo6o/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDUy/OTAtMTQxNTEyMjQy/NC00MDU3LmpwZWc.jpeg"
@@ -120,7 +120,7 @@
    "title": "Harvest",
    "year": 1972,
    "country": "ca",
-   "blurb": "Il bestseller country-folk: Heart of Gold e la casa nel ranch",
+   "blurb": "The country-folk bestseller: Heart of Gold and the ranch house",
    "startHere": false,
    "id": "neil-young-harvest",
    "artworkUrl": "https://i.discogs.com/HIG9DTdEHes_xcLLoiYh-VV0yl1SDOwUkieABv6BrUY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDQy/ODctMTQwMDMyNzM1/OS02OTM1LmpwZWc.jpeg"
@@ -130,7 +130,7 @@
    "title": "Pink Moon",
    "year": 1972,
    "country": "gb",
-   "blurb": "Ventotto minuti di voce e chitarra: il culto postumo più meritato",
+   "blurb": "Twenty-eight minutes of voice and guitar: the most deserved posthumous cult",
    "startHere": false,
    "id": "nick-drake-pink-moon",
    "artworkUrl": "https://i.discogs.com/u3hTaqbdI0CZRJPPa_k7xL3oUtjUP2tsbO7iAvSMnl0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMzA0/NTctMTYzNDY0ODg4/Ni02OTEzLmpwZWc.jpeg"
@@ -140,7 +140,7 @@
    "title": "Bridge over Troubled Water",
    "year": 1970,
    "country": "us",
-   "blurb": "Il congedo monumentale: mestiere di scrittura ai massimi livelli",
+   "blurb": "The monumental farewell: songwriting craft at its peak",
    "startHere": false,
    "id": "simon-and-garfunkel-bridge-over-troubled-water",
    "artworkUrl": "https://i.discogs.com/61Q3XhLDIxrT9iP9hFkEew-X32b9rLThkRbNOOKApGk/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTMy/OC0xNDM3NTUwNzI4/LTI0NDAuanBlZw.jpeg"
@@ -150,7 +150,7 @@
    "title": "Unhalfbricking",
    "year": 1969,
    "country": "gb",
-   "blurb": "Sandy Denny su Who Knows Where the Time Goes: già leggenda",
+   "blurb": "Sandy Denny on Who Knows Where the Time Goes: already legendary",
    "startHere": false,
    "id": "fairport-convention-unhalfbricking",
    "artworkUrl": "https://i.discogs.com/Yqgnu4ThXtMWhbfIx3vyJkOd8zvVtrnpMyNDfDT5aBU/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MTk1/Ny0xNDQ2ODUwMzgw/LTcwNTkuanBlZw.jpeg"
@@ -160,7 +160,7 @@
    "title": "Crosby, Stills & Nash",
    "year": 1969,
    "country": "us",
-   "blurb": "Le armonie che definiscono Laurel Canyon: debutto luminoso",
+   "blurb": "The harmonies that define Laurel Canyon: a luminous debut",
    "startHere": false,
    "id": "crosby-stills-and-nash-crosby-stills-nash",
    "artworkUrl": "https://i.discogs.com/FHd9UKsWUe92tvVbtqRP74JJnDgFFHYiVhPoCqz3WFQ/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjQ1/MTQtMTc2Mzg3ODk3/OS02NzMyLmpwZWc.jpeg"
@@ -170,7 +170,7 @@
    "title": "Déjà Vu",
    "year": 1970,
    "country": "us",
-   "blurb": "Quattro solisti in equilibrio precario: il supergruppo per definizione",
+   "blurb": "Four soloists in precarious balance: the supergroup, defined",
    "startHere": false,
    "id": "crosby-stills-nash-and-young-deja-vu",
    "artworkUrl": "https://i.discogs.com/uJWFjtkWet6BGK6XIxacO6Hfh8qHYiAdPQ06WZtmsDw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzIx/OTUtMTU5ODkwNDE0/NC0zNzk0LmpwZWc.jpeg"
@@ -180,7 +180,7 @@
    "title": "Songs of Leonard Cohen",
    "year": 1967,
    "country": "ca",
-   "blurb": "Suzanne e la poesia fatta canzone: il debutto del poeta di Montreal",
+   "blurb": "Suzanne and poetry turned song: the Montreal poet's debut",
    "startHere": false,
    "id": "leonard-cohen-songs-of-leonard-cohen",
    "artworkUrl": "https://i.discogs.com/eSW2PLZDQJeQ6xlGSJs1f4q2B-ZxTc3maffyErivjSM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjgy/NjEtMTI3MjEyNDc3/My5qcGVn.jpeg"
@@ -190,7 +190,7 @@
    "title": "If You Can Believe Your Eyes and Ears",
    "year": 1966,
    "country": "us",
-   "blurb": "California Dreamin': il folk pop vocale della West Coast",
+   "blurb": "California Dreamin': West Coast vocal folk pop",
    "startHere": false,
    "id": "the-mamas-and-the-papas-if-you-can-believe-your-eyes-and-ears",
    "artworkUrl": "https://i.discogs.com/UfduocnOseiG4MECELm2RMqW6N6BFnMCPM2PWORB_H0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMjI5/NzgtMTQ1NTU3MDk2/Mi0xNTkyLmpwZWc.jpeg"
@@ -200,7 +200,7 @@
    "title": "Sunshine Superman",
    "year": 1966,
    "country": "gb",
-   "blurb": "Il menestrello scozzese incontra la psichedelia: eleganza fatata",
+   "blurb": "The Scottish minstrel meets psychedelia: fairy-tale elegance",
    "startHere": false,
    "id": "donovan-sunshine-superman",
    "artworkUrl": "https://i.discogs.com/W9QaaW-yYcxnJC5N23bduBUR79jJApQJSXqNe4Cxgys/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEw/MDMtMTU4MDY3MTgx/MS0yNDk5LmpwZWc.jpeg"
@@ -210,7 +210,7 @@
    "title": "Basket of Light",
    "year": 1969,
    "country": "gb",
-   "blurb": "Jansch e Renbourn tra folk e jazz: acustica cameristica britannica",
+   "blurb": "Jansch and Renbourn between folk and jazz: British chamber acoustics",
    "startHere": false,
    "id": "pentangle-basket-of-light",
    "artworkUrl": "https://i.discogs.com/BTVX30dWhIal9nDFyLnKvUyYPz-XrYwu-gSC4fN29oc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTg1/MjgxLTE1NTI2NTM1/NTEtNjg1OC5qcGVn.jpeg"
@@ -220,7 +220,7 @@
    "title": "I Want to See the Bright Lights Tonight",
    "year": 1974,
    "country": "gb",
-   "blurb": "Cupezza e chitarra sublime: gemma da riscoprire del folk rock inglese",
+   "blurb": "Darkness and sublime guitar: an English folk rock gem to rediscover",
    "startHere": false,
    "id": "richard-and-linda-thompson-i-want-to-see-the-bright-lights-tonight",
    "artworkUrl": "https://i.discogs.com/u1Q4OlIO24SssxvAUyx-Vi3pGjo6b9ouadx7X4JxB6Q/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODY0/OC0xNjQ4MDkwMzk2/LTkxNTIuanBlZw.jpeg"
@@ -230,7 +230,7 @@
    "title": "Goodbye and Hello",
    "year": 1967,
    "country": "us",
-   "blurb": "Voce sconfinata e barocco folk: prima delle derive siderali",
+   "blurb": "A boundless voice and baroque folk: before the cosmic drift",
    "startHere": false,
    "id": "tim-buckley-goodbye-and-hello",
    "artworkUrl": "https://i.discogs.com/omZxMQ5h33DjUEzObUB2uz7l817wVZwqdw35zDanC5w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTY2/MzctMTU0OTc5ODcz/Ny02OTE1LmpwZWc.jpeg"
@@ -240,10 +240,11 @@
    "title": "The Hangman's Beautiful Daughter",
    "year": 1968,
    "country": "gb",
-   "blurb": "Psych folk visionario e strumenti esotici: eccentricità britannica",
+   "blurb": "Visionary psych folk and exotic instruments: British eccentricity",
    "startHere": false,
    "id": "the-incredible-string-band-the-hangman-s-beautiful-daughter",
    "artworkUrl": "https://i.discogs.com/6nq8uM9P0M4n-3aZiNafGjRCngKJACSPShmuyk8ozWE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTMx/NTAtMTE5NjQzOTQ3/MC5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Bob Dylan's shift from acoustic protest singer to electric rock provocateur, culminating in his controversial plugged-in set at Newport in 1965 and albums like 'Bringing It All Back Home' and 'Highway 61 Revisited,' gave folk rock its founding shock. The Byrds crystallized the sound commercially, wrapping Dylan covers in chiming twelve-string guitars, while in Britain, Fairport Convention took the reverse route, electrifying centuries-old traditional ballads on 'Liege & Lief' to found British folk rock alongside Pentangle's more jazz-inflected acoustic hybrid.\n\nBy the late 1960s the genre had splintered into confessional singer-songwriter territory, with Joni Mitchell, Leonard Cohen, and Nick Drake turning inward toward intimate, literary songcraft, while Laurel Canyon's community of Crosby, Stills, Nash & Young and Buffalo Springfield built lush vocal harmonies atop country-inflected folk rock arrangements. Simon and Garfunkel carried the genre's melodic and lyrical sophistication to mass audiences, and Neil Young's solo run extended its emotional range through the 1970s. Folk rock's legacy runs through country rock, Americana, and every singer-songwriter tradition that treats the song itself as literature."
 }

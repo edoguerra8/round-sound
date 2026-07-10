@@ -7,14 +7,14 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Medievale & Rinascimentale: 20 album essenziali.",
+ "intro": "Medieval and Renaissance music spans nearly a thousand years of European sound, from monastic plainchant and the earliest notated polyphony through the golden age of Franco-Flemish and English vocal composition. It was overwhelmingly sacred in function, written for liturgy and devotion, though secular song and dance also flourished at court. This room presents that history largely through the 20th-century early-music revival, whose scholarly recordings restored these centuries-old works to audible life.",
  "albums": [
   {
    "artist": "Hildegard von Bingen",
    "title": "A Feather on the Breath of God (Gothic Voices, Emma Kirkby)",
    "year": 1982,
    "country": "xx",
-   "blurb": "Il disco che ha riaperto il Medioevo al pubblico moderno. Kirkby eterea, perfetta.",
+   "blurb": "The record that reopened the Middle Ages to modern audiences. Kirkby ethereal, flawless",
    "id": "hildegard-von-bingen-a-feather-on-the-breath-of-god-gothic-voices-emma-kirkby",
    "artworkUrl": "https://i.discogs.com/maGZReB8d62ktxT9fppYDsSc8ABQk8Ad0kuLnhCxisI/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MzYx/ODQtMTUwODM3NjAy/NC0zODA1LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Pérotin (Hilliard Ensemble)",
    "year": 1989,
    "country": "xx",
-   "blurb": "L'organum di Notre-Dame come architettura sonora: ECM al servizio del XII secolo.",
+   "blurb": "Notre-Dame organum as sonic architecture: ECM in service of the 12th century",
    "id": "perotin-perotin-hilliard-ensemble",
    "artworkUrl": "https://i.discogs.com/olz7_yHFZr-XrM8BRoBpQfLLlojlxt8cYHG1g4DYbSg/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTcw/MjUtMTM3ODkxNjgw/MC0zNTA0LmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Missa Pange lingua (Tallis Scholars)",
    "year": 1986,
    "country": "xx",
-   "blurb": "Gramophone Record of the Year: Josquin come vertice del contrappunto vocale.",
+   "blurb": "Gramophone Record of the Year: Josquin as the summit of vocal counterpoint",
    "id": "josquin-desprez-missa-pange-lingua-tallis-scholars"
   },
   {
@@ -40,7 +40,7 @@
    "title": "Messe de Nostre Dame (Ensemble Organum)",
    "year": 1995,
    "country": "fr",
-   "blurb": "Pérès sceglie un suono aspro e orientale: divisivo ma rivelatore.",
+   "blurb": "Pérès chooses a harsh, Eastern-tinged sound: divisive but revealing",
    "id": "guillaume-de-machaut-messe-de-nostre-dame-ensemble-organum",
    "artworkUrl": "https://i.discogs.com/mDD_0vYXAfHux7VMQj9HVz2ZPLR5GV114z1YDO2SR9c/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzEy/NzMwLTE2NjA3Mzc1/NzctNTMxMy5qcGVn.jpeg"
   },
@@ -49,7 +49,7 @@
    "title": "Missa Papae Marcelli (Tallis Scholars)",
    "year": 1980,
    "country": "xx",
-   "blurb": "La polifonia romana nella lettura che ha definito lo standard moderno.",
+   "blurb": "Roman polyphony in the reading that set the modern standard",
    "startHere": true,
    "id": "giovanni-pierluigi-da-palestrina-missa-papae-marcelli-tallis-scholars",
    "artworkUrl": "https://i.discogs.com/pT61QXTdwhDkYkYxdUjYT-HqsrwO_t2ObbL0eXKV9kM/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQx/Mzg2LTE2MjgyODYx/NjYtOTAzNC5qcGVn.jpeg"
@@ -59,7 +59,7 @@
    "title": "Spem in alium (Tallis Scholars)",
    "year": 1985,
    "country": "xx",
-   "blurb": "Il mottetto a 40 voci: vertigine spaziale resa con chiarezza assoluta.",
+   "blurb": "The 40-voice motet: spatial vertigo rendered with absolute clarity",
    "startHere": false,
    "id": "thomas-tallis-spem-in-alium-tallis-scholars",
    "artworkUrl": "https://i.discogs.com/mkNo9ZPxjuCpNCMONvPHDmND8J-tcUFbyIapY38RqU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDg4/MTMtMTcxNTI2MTk1/Mi03ODAzLmpwZWc.jpeg"
@@ -69,7 +69,7 @@
    "title": "Le tre Messe (Tallis Scholars)",
    "year": 1984,
    "country": "xx",
-   "blurb": "Musica clandestina per cattolici perseguitati: intimità e tensione.",
+   "blurb": "Clandestine music for persecuted Catholics: intimacy and tension",
    "startHere": false,
    "id": "william-byrd-le-tre-messe-tallis-scholars"
   },
@@ -78,7 +78,7 @@
    "title": "Requiem 1605 (Tallis Scholars)",
    "year": 1987,
    "country": "xx",
-   "blurb": "Il capolavoro funebre spagnolo: luce scura, misticismo controllato.",
+   "blurb": "The Spanish funerary masterpiece: dark light, controlled mysticism",
    "startHere": false,
    "id": "tomas-luis-de-victoria-requiem-1605-tallis-scholars"
   },
@@ -87,7 +87,7 @@
    "title": "Tenebrae Responsoria (Hilliard Ensemble)",
    "year": 1991,
    "country": "xx",
-   "blurb": "Cromatismi al limite della tonalità: il principe assassino al suo apice.",
+   "blurb": "Chromaticism at the edge of tonality: the murderous prince at his peak",
    "startHere": false,
    "id": "carlo-gesualdo-tenebrae-responsoria-hilliard-ensemble"
   },
@@ -96,7 +96,7 @@
    "title": "Missa Se la face ay pale (Diabolus in Musica)",
    "year": 2004,
    "country": "fr",
-   "blurb": "La messa su chanson che inaugura il Rinascimento franco-fiammingo.",
+   "blurb": "The chanson mass that inaugurates the Franco-Flemish Renaissance",
    "startHere": false,
    "id": "guillaume-dufay-missa-se-la-face-ay-pale-diabolus-in-musica",
    "artworkUrl": "https://i.discogs.com/9ym6-cZbLizTOf5-O6yTkbYU3BlZDPif4HZArryCXFo/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjY2/ODctMTQ5NDI4NjU1/NS04ODM1LmpwZWc.jpeg"
@@ -106,7 +106,7 @@
    "title": "Llibre Vermell de Montserrat (Hespèrion XX, Savall)",
    "year": 1979,
    "country": "es",
-   "blurb": "Canti di pellegrinaggio catalani: Savall al massimo dell'immaginazione.",
+   "blurb": "Catalan pilgrimage songs: Savall at his most imaginative",
    "startHere": false,
    "id": "anonimo-llibre-vermell-de-montserrat-hesperion-xx-savall"
   },
@@ -115,7 +115,7 @@
    "title": "Madrigali Libro VI (La Compagnia del Madrigale)",
    "year": 2013,
    "country": "it",
-   "blurb": "Il sesto libro nella lettura italiana di riferimento recente.",
+   "blurb": "The sixth book in the recent reference Italian reading",
    "startHere": false,
    "id": "carlo-gesualdo-madrigali-libro-vi-la-compagnia-del-madrigale"
   },
@@ -124,7 +124,7 @@
    "title": "Requiem (Ensemble Organum)",
    "year": 1992,
    "country": "fr",
-   "blurb": "Il più antico Requiem polifonico superstite, in lettura austera.",
+   "blurb": "The oldest surviving polyphonic Requiem, in an austere reading",
    "startHere": false,
    "id": "johannes-ockeghem-requiem-ensemble-organum",
    "artworkUrl": "https://i.discogs.com/IXBg48odmjfKN3w2kdGw061u7JHd43O7Ctcg8t5LtwM/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDE5/ODktMTc1NTExMzM0/MS0xNzM0LmpwZWc.jpeg"
@@ -134,7 +134,7 @@
    "title": "Carmina Burana medievali (Clemencic Consort)",
    "year": 1975,
    "country": "xx",
-   "blurb": "I Carmina originali, non Orff: crudi, teatrali, filologicamente audaci.",
+   "blurb": "The original Carmina, not Orff: raw, theatrical, boldly researched",
    "startHere": false,
    "id": "anonimo-carmina-burana-medievali-clemencic-consort"
   },
@@ -143,7 +143,7 @@
    "title": "First Booke of Songes (The Consort of Musicke)",
    "year": 1976,
    "country": "xx",
-   "blurb": "La malinconia elisabettiana alla fonte: Rooley e la scuola inglese.",
+   "blurb": "Elizabethan melancholy at its source: Rooley and the English school",
    "startHere": false,
    "id": "john-dowland-first-booke-of-songes-the-consort-of-musicke",
    "artworkUrl": "https://i.discogs.com/BnQNNd8ktfv8DnpK2WEmkaV9jh8ATOvPKXXNoqqhau0/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODkx/NTI1LTE3MTgwNzU5/ODctNzQ0MS5qcGVn.jpeg"
@@ -153,7 +153,7 @@
    "title": "Canto Gregoriano (Abbazia di Santo Domingo de Silos)",
    "year": 1973,
    "country": "es",
-   "blurb": "Il gregoriano che divenne fenomeno globale nel 1994: puro, monastico.",
+   "blurb": "The Gregorian chant that became a global phenomenon in 1994: pure, monastic",
    "startHere": false,
    "id": "coro-dei-monaci-di-silos-canto-gregoriano-abbazia-di-santo-domingo-de-silos"
   },
@@ -162,7 +162,7 @@
    "title": "Lagrime di San Pietro (Herreweghe)",
    "year": 1993,
    "country": "be",
-   "blurb": "Il testamento spirituale di Lasso, scolpito da Herreweghe.",
+   "blurb": "Lasso's spiritual testament, sculpted by Herreweghe",
    "startHere": false,
    "id": "orlando-di-lasso-lagrime-di-san-pietro-herreweghe"
   },
@@ -171,7 +171,7 @@
    "title": "Missa Gloria tibi Trinitas (The Sixteen)",
    "year": 1990,
    "country": "xx",
-   "blurb": "Il Tudor prima di Tallis: linee lunghissime, splendore liturgico.",
+   "blurb": "The Tudor before Tallis: extremely long lines, liturgical splendor",
    "startHere": false,
    "id": "john-taverner-missa-gloria-tibi-trinitas-the-sixteen",
    "artworkUrl": "https://i.discogs.com/o__8AE0Y6yseOdlaSmOFdrVG-9SSUaquHDh-ioJdysA/rs:fit/g:sm/q:90/h:515/w:521/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTQy/MjU3LTE1MTE2Mzc5/NTAtODg4OS5qcGVn.jpeg"
@@ -181,7 +181,7 @@
    "title": "Mottetti (Hilliard Ensemble)",
    "year": 1983,
    "country": "xx",
-   "blurb": "La contenance angloise che cambiò l'Europa: terze dolci, voci pure.",
+   "blurb": "The contenance angloise that changed Europe: sweet thirds, pure voices",
    "startHere": false,
    "id": "john-dunstable-mottetti-hilliard-ensemble"
   },
@@ -190,10 +190,11 @@
    "title": "Terpsichore (New London Consort)",
    "year": 1986,
    "country": "xx",
-   "blurb": "Danze rinascimentali in veste brillante: il lato profano del 1612.",
+   "blurb": "Renaissance dances in brilliant dress: the secular side of 1612",
    "startHere": false,
    "id": "michael-praetorius-terpsichore-new-london-consort",
    "artworkUrl": "https://i.discogs.com/ZHfq5rBEHX8aiCfgD5tZQArNvars7MLlhujiA6mMMtQ/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTEw/MTAtMTM4MjIxMDcz/My03NzIxLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "European sacred music began as single-line Gregorian chant before Notre-Dame composers like Pérotin pioneered multi-voice organum in the 12th century, layering additional melodic lines atop plainchant to create the first true polyphony. The 14th and 15th centuries saw composers such as Guillaume de Machaut and Guillaume Dufay refine that polyphonic language, while John Dunstable's sweeter, thirds-based English style, the so-called contenance angloise, reshaped continental composition and paved the way for Josquin Desprez and Johannes Ockeghem's Franco-Flemish mastery.\n\nThe 16th century produced the era's towering monuments: Palestrina's clarified Roman polyphony, Tomás Luis de Victoria's Spanish mysticism, Thomas Tallis and William Byrd's English sacred and clandestine Catholic music, and Carlo Gesualdo's chromatic extremes pushed tonal boundaries decades ahead of their time. Much of this repertoire nearly vanished from performance until the 20th-century early-music movement, led by ensembles like the Tallis Scholars, Hilliard Ensemble and Jordi Savall's Hespèrion XX, painstakingly reconstructed period performance practice and returned this music to concert halls and recordings worldwide."
 }

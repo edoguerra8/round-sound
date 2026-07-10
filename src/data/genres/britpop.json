@@ -7,14 +7,15 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Britpop: 21 album essenziali.",
+ "intro": "In the mid-1990s, British guitar bands turned inward, trading American grunge for a proudly local pop tradition rooted in the Kinks, Bowie, and glam. Oasis and Blur's chart rivalry became tabloid war, but the scene ran much wider, from Suede's decadent glamour to Pulp's class-conscious wit. It was Britain's last great monoculture moment for guitar pop.",
+ "history": "Britpop emerged as a reaction against American grunge, with Suede's self-titled 1993 debut widely credited as the spark, reviving Bowie-esque glamour and English suburban sleaze. Blur followed with Parklife, an ironic, music-hall-inflected portrait of English life, while Oasis brought working-class swagger and enormous, Beatles-indebted choruses. The Stone Roses and Madchester's baggy scene supplied an important prehistory, and by 1995 the Blur-versus-Oasis chart battle for number one had made the genre a national news story, complete with tabloid coverage and a sense of pop as class conflict by other means.\n\nBeyond the two headline acts, the scene held real range: Pulp's Jarvis Cocker brought sharp class and desire commentary to Different Class, Manic Street Preachers moved from bleak post-punk to widescreen anthems, and The Verve closed the era with orchestral grandeur. By decade's end the mood had curdled into hangover records like Pulp's This Is Hardcore, and Britpop gave way to post-Britpop bands and the more electronic, internationally minded sound of the 2000s, but its songs remain fixtures of British pop identity.",
  "albums": [
   {
    "artist": "Oasis",
    "title": "Definitely Maybe",
    "year": 1994,
    "country": "gb",
-   "blurb": "Arroganza working class e ritornelli giganti: il debutto che accende tutto",
+   "blurb": "Working-class arrogance and giant choruses: the debut that ignites everything",
    "id": "oasis-definitely-maybe",
    "artworkUrl": "https://i.discogs.com/p7vAFOaR_hTjKOlV-jivNBx4ODDxcSs5pN9oZ6lpHw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2OTc3/OTEtMTQxMTA0OTUy/Ni0zMjYwLmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Parklife",
    "year": 1994,
    "country": "gb",
-   "blurb": "Ritratto pop dell'Inghilterra tra Kinks e ironia: il manifesto del genere",
+   "blurb": "A pop portrait of England between the Kinks and irony: the genre's manifesto",
    "id": "blur-parklife",
    "artworkUrl": "https://i.discogs.com/cLVNiXoeE_KfLpbBP5uecVZlmBWbMpEgilkK6meaULg/rs:fit/g:sm/q:90/h:608/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NDMx/MS0xNDE1NTQ4NjYz/LTg5OTYuanBlZw.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Different Class",
    "year": 1995,
    "country": "gb",
-   "blurb": "Jarvis Cocker canta classi sociali e desiderio: il britpop più intelligente",
+   "blurb": "Jarvis Cocker sings social class and desire: britpop's smartest record",
    "id": "pulp-different-class",
    "artworkUrl": "https://i.discogs.com/EDv4npoFVPArGx_0FTHOljc8gHMKIrMsoTY0RgRegxQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Njgx/OTItMTQ2Njg2Mzk3/Ny0yOTU5LmpwZWc.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "(What's the Story) Morning Glory?",
    "year": 1995,
    "country": "gb",
-   "blurb": "Wonderwall e stadi interi: il picco commerciale dell'epoca",
+   "blurb": "Wonderwall and packed stadiums: the era's commercial peak",
    "id": "oasis-what-s-the-story-morning-glory",
    "artworkUrl": "https://i.discogs.com/aVA62gG7KcEE6lO4TobdpQ_ykCXd3OgtDHvCjclVzI4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjc4/NzEtMTQ5NDg2NzQz/OC0yNzAxLmpwZWc.jpeg"
   },
@@ -50,7 +51,7 @@
    "title": "The Stone Roses",
    "year": 1989,
    "country": "gb",
-   "blurb": "Madchester in stato di grazia: il modello di tutta la scena a venire",
+   "blurb": "Madchester in a state of grace: the blueprint for the whole scene to come",
    "startHere": true,
    "id": "the-stone-roses-the-stone-roses",
    "artworkUrl": "https://i.discogs.com/WVsSWYX8zoNLrF_Tbk9kNzJk0WjtBh6WPB5KcdM2zNQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODEw/NzgtMTQyMTE2ODY3/NS04NzkxLmpwZWc.jpeg"
@@ -60,7 +61,7 @@
    "title": "Dog Man Star",
    "year": 1994,
    "country": "gb",
-   "blurb": "Glam decadente e ambizione orchestrale: il capolavoro oscuro di Anderson",
+   "blurb": "Decadent glam and orchestral ambition: Anderson's dark masterpiece",
    "startHere": false,
    "id": "suede-dog-man-star",
    "artworkUrl": "https://i.discogs.com/8YGFdVuCz2J1FdVWggWl6ltzRqelKA6fYxp_iP34N4w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNjg5/NS0xMTUyMDMwOTgy/LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "Suede",
    "year": 1993,
    "country": "gb",
-   "blurb": "Il debutto che inventa il britpop prima del nome: Bowie più sesso suburbano",
+   "blurb": "The debut that invents britpop before the name existed: Bowie plus suburban sex",
    "startHere": false,
    "id": "suede-suede",
    "artworkUrl": "https://i.discogs.com/sBaBcRLRfxlDUkKSy9lMlnOFIctpGSplY8br3esyeHg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Mzgx/MzAtMTQyMTE5MjA0/Ni05Njc5LmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Urban Hymns",
    "year": 1997,
    "country": "gb",
-   "blurb": "Il congedo sinfonico del movimento: Bitter Sweet Symphony e maestosità",
+   "blurb": "The movement's symphonic farewell: Bitter Sweet Symphony and sheer grandeur",
    "startHere": false,
    "id": "the-verve-urban-hymns",
    "artworkUrl": "https://i.discogs.com/TLP6LW4ZgXRpjUcit-D4MAHWyl6iY6WqO665aAlrclA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNTc3/NTMtMTQ3NDM3NjY4/Mi04MDg4LmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "This Is Hardcore",
    "year": 1998,
    "country": "gb",
-   "blurb": "Il dopo-festa: fama, pornografia e disincanto in cinemascope",
+   "blurb": "The morning after the party: fame, pornography, and disillusion in cinemascope",
    "startHere": false,
    "id": "pulp-this-is-hardcore",
    "artworkUrl": "https://i.discogs.com/uhSgy4XCbvsqopNmwBU-77GrBDDTltHjUfCDZ0jFe1c/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Njc1/NDctMTYxNjY5MTEw/OS04OTU4LmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "The Holy Bible",
    "year": 1994,
    "country": "gb",
-   "blurb": "Post-punk teso e testi di Richey Edwards: il disco più nero dei novanta UK",
+   "blurb": "Tense post-punk and Richey Edwards's lyrics: the darkest record of UK 90s",
    "startHere": false,
    "id": "manic-street-preachers-the-holy-bible",
    "artworkUrl": "https://i.discogs.com/lcq1pFIJaQlx_BXbfO4tfVwYZiy-LYMOdoMZpv_hb4Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzI3/MDQtMTQ2MDAzNTI5/Ny04NzYxLmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "The La's",
    "year": 1990,
    "country": "gb",
-   "blurb": "Un solo album e There She Goes: il jangle perfetto pre-britpop",
+   "blurb": "One album and There She Goes: perfect pre-britpop jangle",
    "startHere": false,
    "id": "the-la-s-the-la-s",
    "artworkUrl": "https://i.discogs.com/l0iLMYFTWgEkOpCBI3DYpT7-aWHEG5Bj_zZO-7BDKpo/rs:fit/g:sm/q:90/h:388/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjE5/NzI1LTE1MDIwMzk5/MTAtMTU0My5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "Modern Life Is Rubbish",
    "year": 1993,
    "country": "gb",
-   "blurb": "La svolta anglocentrica che apre la strada a Parklife",
+   "blurb": "The Anglocentric turn that paves the way for Parklife",
    "startHere": false,
    "id": "blur-modern-life-is-rubbish",
    "artworkUrl": "https://i.discogs.com/83d4TvuugpQUuQ0EHAOdH0MoycH24YcvZc1SXhup5Kk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzM1/MTktMTQ5MzkxOTIw/Ni00Nzk1LmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Elastica",
    "year": 1995,
    "country": "gb",
-   "blurb": "Wire e Stranglers riciclati con sfrontatezza: scattante e memorabile",
+   "blurb": "Wire and the Stranglers recycled with nerve: snappy and memorable",
    "startHere": false,
    "id": "elastica-elastica",
    "artworkUrl": "https://i.discogs.com/U8OQdOGRVhC1khsAxT_-oMrAhwOHtIaHSzGEazQnHNU/rs:fit/g:sm/q:90/h:475/w:475/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjQ1/MDUtMTMyOTE3OTA2/OS5qcGVn.jpeg"
@@ -140,7 +141,7 @@
    "title": "I Should Coco",
    "year": 1995,
    "country": "gb",
-   "blurb": "Energia adolescenziale e Alright: il lato spensierato della scena",
+   "blurb": "Teenage energy and Alright: the scene's carefree side",
    "startHere": false,
    "id": "supergrass-i-should-coco",
    "artworkUrl": "https://i.discogs.com/pLiwUFyTXO7Nrx8SBOC97ZiFCr-wFitM1jELPe1MxUQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODE4/Nzg5LTE2NjU3NTUz/MjItODEwOC5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "Everything Must Go",
    "year": 1996,
    "country": "gb",
-   "blurb": "La rinascita in cinemascope dopo la scomparsa di Richey",
+   "blurb": "The widescreen rebirth after Richey's disappearance",
    "startHere": false,
    "id": "manic-street-preachers-everything-must-go",
    "artworkUrl": "https://i.discogs.com/pbpH1LCpgfM-dXZFzDzavsMRNwGNaWf3h7m5QcF2N6o/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTY3/OC0xMjUyNjg1OTI1/LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "The Great Escape",
    "year": 1995,
    "country": "gb",
-   "blurb": "L'ultima recita del pop sociologico di Albarn prima della svolta",
+   "blurb": "Albarn's last act of sociological pop before the turn",
    "startHere": false,
    "id": "blur-the-great-escape",
    "artworkUrl": "https://i.discogs.com/SUrtqTNZCmde7-Ly1pARME0xA8JWiIol9sl3BP8A_LA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODY1/OTYtMTQ5MzkyMDMw/MS03NzQ3LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "His 'n' Hers",
    "year": 1994,
    "country": "gb",
-   "blurb": "Il primo Cocker maturo: kitsch, sintetizzatori e voyeurismo",
+   "blurb": "The first mature Cocker: kitsch, synths, and voyeurism",
    "startHere": false,
    "id": "pulp-his-n-hers",
    "artworkUrl": "https://i.discogs.com/dq2ohI2zjrFDx0TOE37W3pP3IkeT4z_RCOttbf_uBCs/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDY2/OTAtMTQ5MzMxNDkz/Mi01MTA2LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "1977",
    "year": 1996,
    "country": "gb",
-   "blurb": "Pop-punk nordirlandese in piena onda britpop: singoli fulminanti",
+   "blurb": "Northern Irish pop-punk riding the britpop wave: blazing singles",
    "startHere": false,
    "id": "ash-1977",
    "artworkUrl": "https://i.discogs.com/nv5biP4XBpQyuD3apmVPq3MtuUUUSZ_PVmvfxGjXEKM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMDIx/My0xMzc4NzI0OTU5/LTE3NDAuanBlZw.jpeg"
@@ -190,7 +191,7 @@
    "title": "Some Friendly",
    "year": 1990,
    "country": "gb",
-   "blurb": "Organo Hammond e groove baggy: il ponte tra Madchester e britpop",
+   "blurb": "Hammond organ and baggy groove: the bridge between Madchester and britpop",
    "startHere": false,
    "id": "the-charlatans-some-friendly",
    "artworkUrl": "https://i.discogs.com/NpzzoLYJOBRhwcP-lVTe3WTfRnaIjY2J4J5kuFO24os/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTU0/MS0xMTQ4MzI0NjM3/LmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Casanova",
    "year": 1996,
    "country": "ie",
-   "blurb": "Pop orchestrale e wit alla Scott Walker ai margini della scena",
+   "blurb": "Orchestral pop and Scott Walker-style wit on the scene's fringe",
    "startHere": false,
    "id": "the-divine-comedy-casanova",
    "artworkUrl": "https://i.discogs.com/IF8EgbRjuLWEm64ZkR5xSu3yNjtZ2ajPIEJSlEvXg_E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDM4/NjAyLTE2MDkxOTY0/MDAtODk4NC5qcGVn.jpeg"
@@ -210,7 +211,7 @@
    "title": "Radiator",
    "year": 1997,
    "country": "gb",
-   "blurb": "L'ala gallese ed eccentrica: psichedelia pop fuori formato",
+   "blurb": "The eccentric Welsh wing: pop psychedelia off the standard format",
    "startHere": false,
    "id": "super-furry-animals-radiator",
    "artworkUrl": "https://i.discogs.com/M--6MIdNFN7I9vXqT86ZaCzAMhjVgmw4rxGk0LTaIfk/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDA5/LTE0NTk4NTU1NDkt/MTM0MC5qcGVn.jpeg"

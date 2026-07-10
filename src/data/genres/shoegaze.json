@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Shoegaze: 20 album essenziali.",
+ "intro": "Shoegaze emerged from the UK guitar underground in the late 1980s, its name mocking musicians who stood motionless staring down at banks of effects pedals while walls of distorted, reverb-drenched guitar buried the vocals beneath the noise. It turned volume and texture into songwriting tools rather than aggression, producing some of alternative rock's most physically overwhelming records. Decades later it resurfaced as a global bedroom-recording phenomenon.",
+ "history": "The genre coalesced in London and Reading around 1988-91, when bands like My Bloody Valentine, Ride, Slowdive, and Chapterhouse layered guitar noise, whammy-bar pitch bends, and hushed, half-buried vocals into dense sonic washes. My Bloody Valentine's Loveless, famously expensive and painstaking to make, became the genre's defining achievement, an album whose guitar processing still resists easy explanation. The British music press, dismissive at the time, coined shoegaze as an insult, and by the mid-1990s Britpop's guitar-pop backlash pushed the sound off the charts, with Slowdive dropped by their label after 1995's Pygmalion.\n\nAmerican bands like Swirlies, Drop Nineteens, and Swervedriver kept the sound alive through the 1990s with their own regional variations, while the genre's reputation quietly rebuilt through reissues and word of mouth. A 2010s and 2020s revival, fueled by online forums and streaming rediscovery, brought reunions from My Bloody Valentine and Slowdive alongside a new generation, including Korea's bedroom-recorded Parannoul, that treated shoegaze's wall of sound as a global, DIY-accessible language rather than a specifically British one.",
  "albums": [
   {
    "artist": "My Bloody Valentine",
    "title": "Loveless",
    "year": 1991,
    "country": "gb",
-   "blurb": "Il vertice assoluto: chitarre piegate come sogni, produzione leggendaria",
+   "blurb": "The absolute peak: guitars bent like dreams, a legendary production",
    "id": "my-bloody-valentine-loveless",
    "artworkUrl": "https://i.discogs.com/TKVifr22Gisr9AwA5WtzAJ5nvDx7IWYQyRdl_VnJ4FE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzkz/Njk2LTE2MjE2NDA3/MzItMzAwNS5qcGVn.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Souvlaki",
    "year": 1993,
    "country": "gb",
-   "blurb": "Malinconia liquida e melodie sommerse: il lato emotivo del genere",
+   "blurb": "Liquid melancholy and submerged melodies: the genre's emotional side",
    "id": "slowdive-souvlaki",
    "artworkUrl": "https://i.discogs.com/FMy3IrKVVC-PN9TeWz23u500lmHTXOWioO-2aDaGg1w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjAw/MjgtMTM5NDU2ODQy/MC01MzMwLmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Isn't Anything",
    "year": 1988,
    "country": "gb",
-   "blurb": "L'invenzione del vocabolario: glide guitar e voci come strumenti",
+   "blurb": "The invention of the vocabulary: glide guitar and voices as instruments",
    "startHere": true,
    "id": "my-bloody-valentine-isn-t-anything",
    "artworkUrl": "https://i.discogs.com/zFXYM_4JJ1XQK3HIfYuNDMgKJMuQLqqmLat2wjd88-I/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzkz/NDgwLTE2MjE2MDU4/MjEtNjYzMi5qcGVn.jpeg"
@@ -42,7 +43,7 @@
    "title": "Nowhere",
    "year": 1990,
    "country": "gb",
-   "blurb": "Energia e armonie beatlesiane sotto la tempesta: il debutto perfetto",
+   "blurb": "Energy and Beatlesque harmonies under the storm: the perfect debut",
    "id": "ride-nowhere",
    "artworkUrl": "https://i.discogs.com/M-MTrulP5dqtMsn5goq4sqDqVTT2NWzyw4B-bCrqLYU/rs:fit/g:sm/q:90/h:517/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2OTEy/NzQtMTQ0NjkzNDY3/Ny04NzgwLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "m b v",
    "year": 2013,
    "country": "gb",
-   "blurb": "Il ritorno dopo 22 anni: prosegue Loveless come se nulla fosse",
+   "blurb": "The return after 22 years: continuing Loveless as if no time had passed",
    "startHere": false,
    "id": "my-bloody-valentine-m-b-v",
    "artworkUrl": "https://i.discogs.com/687MSIBPtyF9jXMbjvCizVVgqcj0Q3daMh-yDENBzWw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMzE3/NDctMTM2ODM4MjMz/NC02OTIyLmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Slowdive",
    "year": 2017,
    "country": "gb",
-   "blurb": "Reunion senza nostalgia: il suono aggiornato con dignità rara",
+   "blurb": "A reunion without nostalgia: the sound updated with rare dignity",
    "startHere": false,
    "id": "slowdive-slowdive",
    "artworkUrl": "https://i.discogs.com/dRQnuX0bK11cr7-NGHaxLfdEyFGxZ26rk85bufDb_UE/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjA2/MjI1LTE0OTcyMzU5/NjYtMzA3Mi5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "To See the Next Part of the Dream",
    "year": 2021,
    "country": "kr",
-   "blurb": "Shoegaze cameretta da Seul: il fenomeno internet diventato canone",
+   "blurb": "Bedroom shoegaze from Seoul: the internet phenomenon turned canon",
    "startHere": false,
    "id": "parannoul-to-see-the-next-part-of-the-dream",
    "artworkUrl": "https://i.discogs.com/UXI9oOI57DoomCCyF0fr7hPELM2z95I_PCnRBBPFzm8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDM1/Njc4LTE2NTkxMDk0/NzctODk4OC5qcGVn.jpeg"
@@ -81,7 +82,7 @@
    "title": "Just for a Day",
    "year": 1991,
    "country": "gb",
-   "blurb": "Il debutto più etereo e lento: nebbia prima di Souvlaki",
+   "blurb": "The more ethereal, slower debut: fog before Souvlaki",
    "startHere": false,
    "id": "slowdive-just-for-a-day",
    "artworkUrl": "https://i.discogs.com/0UeuHZHysBbiSvh31DNOdeyx5GjA3yuKhFOZM1XLHDA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTQz/ODUtMTM2ODU1MDk5/My01OTg4LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Pygmalion",
    "year": 1995,
    "country": "gb",
-   "blurb": "Quasi ambient: il congedo incompreso, riscoperto dai posteri",
+   "blurb": "Nearly ambient: the misunderstood farewell, rediscovered by later generations",
    "startHere": false,
    "id": "slowdive-pygmalion",
    "artworkUrl": "https://i.discogs.com/KGDtWMDdbbAeTWOkDswJcLunnqCLJlNyVlZbVniHh_E/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTcx/NTgtMTQwNzMzOTQ5/My01NjgwLmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Going Blank Again",
    "year": 1992,
    "country": "gb",
-   "blurb": "Più pop e muscolare: Leave Them All Behind apre alla grandezza",
+   "blurb": "More pop and muscular: Leave Them All Behind opens onto greatness",
    "startHere": false,
    "id": "ride-going-blank-again",
    "artworkUrl": "https://i.discogs.com/n3sZDU0u_t8irFlhgMFcU1YyirTLRJ3LlSrc6Kkescc/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2OTAy/Ni0xMzA0Mjg0MTQ2/LmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "Spooky",
    "year": 1992,
    "country": "gb",
-   "blurb": "Prodotte da Guthrie: il ramo 4AD della scena, voci intrecciate",
+   "blurb": "Produced by Guthrie: the scene's 4AD branch, voices intertwined",
    "startHere": false,
    "id": "lush-spooky",
    "artworkUrl": "https://i.discogs.com/KvhpY91CqEBOfBNFNNxL-VYTpoHc_xm5NZrpJj-Jnhk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODQ4/OS0xNDk1NDgyOTE4/LTI5NTguanBlZw.jpeg"
@@ -121,7 +122,7 @@
    "title": "Split",
    "year": 1994,
    "country": "gb",
-   "blurb": "Il loro disco più completo: tra gaze e pop cristallino",
+   "blurb": "Their most complete record: between gaze and crystalline pop",
    "startHere": false,
    "id": "lush-split",
    "artworkUrl": "https://i.discogs.com/IW3gCv4g3HaLJINTKx8_thX_QDpkBijirsa_RQS3_-g/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwODQy/My0xNzUzMjgxMDI2/LTEyMTQuanBlZw.jpeg"
@@ -131,7 +132,7 @@
    "title": "Whirlpool",
    "year": 1991,
    "country": "gb",
-   "blurb": "Groove danzabile sotto la coltre: la scena di Reading",
+   "blurb": "A danceable groove beneath the haze: the Reading scene",
    "startHere": false,
    "id": "chapterhouse-whirlpool",
    "artworkUrl": "https://i.discogs.com/FU-BFGDLzhxwIrfebpD4wfbwAzdkuqL4xwiJQcj_gss/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMzY2/Ny0xMjY5NzEyNDEx/LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Mezcal Head",
    "year": 1993,
    "country": "gb",
-   "blurb": "Il lato muscoloso e motoristico: shoegaze con motore americano",
+   "blurb": "The muscular, motorized side: shoegaze with an American engine",
    "startHere": false,
    "id": "swervedriver-mezcal-head",
    "artworkUrl": "https://i.discogs.com/Z3eHy__kBijDN3q3PWJn5AmP_KAvCPsZHd03CM9QjVc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDc1/MzcwLTE2ODY1MTcy/ODAtNzQwNi5qcGVn.jpeg"
@@ -151,7 +152,7 @@
    "title": "Ferment",
    "year": 1992,
    "country": "gb",
-   "blurb": "Songwriting solido sotto i pedali: Black Metallic come biglietto",
+   "blurb": "Solid songwriting beneath the pedals: Black Metallic as calling card",
    "startHere": false,
    "id": "catherine-wheel-ferment",
    "artworkUrl": "https://i.discogs.com/CpT3NzTvHZQ0idNwC6V1rbVrUl5JGCX2-3lThTBnC6A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDM0/Ny0xNTIzMTQzMjA4/LTkzMzMuanBlZw.jpeg"
@@ -161,7 +162,7 @@
    "title": "Delaware",
    "year": 1992,
    "country": "us",
-   "blurb": "La risposta americana da Boston: Winona e chitarre in cascata",
+   "blurb": "The American answer from Boston: Winona and cascading guitars",
    "startHere": false,
    "id": "drop-nineteens-delaware",
    "artworkUrl": "https://i.discogs.com/Xzgbkw0cno8EYmt68gJH1HRpKyC8vtM3PRpzx0eC7xY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM0/MjctMTc2OTgwMDgz/OS01OTM5LmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "Blonder Tongue Audio Baton",
    "year": 1993,
    "country": "us",
-   "blurb": "Versione sperimentale e sghemba: culto del gaze americano",
+   "blurb": "An experimental, lopsided version: a cult of American gaze",
    "startHere": false,
    "id": "swirlies-blonder-tongue-audio-baton",
    "artworkUrl": "https://i.discogs.com/dNzJ41zAuaXyKwBfITKkFqDmndkP7y_UIdDiMLYrE8U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwOTcz/ODUtMTYwODM0NDcw/NC0yMDc2LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Velocity : Design : Comfort",
    "year": 2003,
    "country": "us",
-   "blurb": "Glitch ed elettronica dentro il gaze: riscoperto da internet",
+   "blurb": "Glitch and electronics inside the gaze: rediscovered by the internet",
    "startHere": false,
    "id": "sweet-trip-velocity-design-comfort",
    "artworkUrl": "https://i.discogs.com/27BrxX8y8kjwBx-Tc3JY104L5PpSJskb_VrqZbm5Ngs/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzE1/ODIwLTE2MzkyNjE0/NTAtNjI0NC5qcGVn.jpeg"
@@ -191,7 +192,7 @@
    "title": "Deceiver",
    "year": 2019,
    "country": "us",
-   "blurb": "Il revival serio: peso grunge e riabilitazione personale",
+   "blurb": "The serious revival: grunge weight and personal rehabilitation",
    "startHere": false,
    "id": "diiv-deceiver",
    "artworkUrl": "https://i.discogs.com/Dcf9z87FJWR2lRAfhAAVnRpZOY6tV3LLr0BmmhJiwdk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTg2/MzcyLTE1NzEzMzk0/NzctNzg5NS5qcGVn.jpeg"
@@ -201,7 +202,7 @@
    "title": "The Great Dismal",
    "year": 2020,
    "country": "us",
-   "blurb": "Gaze pesante di Philadelphia: la scena contemporanea al suo meglio",
+   "blurb": "Heavy Philadelphia gaze: the contemporary scene at its best",
    "startHere": false,
    "id": "nothing-the-great-dismal",
    "artworkUrl": "https://i.discogs.com/5EVbxoUG4g1wh9WucMEQM9DEYvLSevBqkvknTGnStzE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTM4/MTAyLTE2MDQwNzc3/NjEtMjg4MS5qcGVn.jpeg"

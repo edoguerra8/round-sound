@@ -7,14 +7,14 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Metalcore & affini: 21 album essenziali.",
+ "intro": "Metalcore fuses hardcore punk's breakdowns and straight-edge intensity with extreme metal's riffing and technicality, built around a signature alternation of chugging, moshable grooves and blast-heavy aggression. It coalesced in American hardcore scenes of the early-to-mid 1990s before splintering into a chaotic, technical mathcore wing and a more melodic, radio-ready strand that would dominate mainstream rock by the 2000s. The genre's breakdown, more than any riff or scream, became its most exported and imitated signature.",
  "albums": [
   {
    "artist": "The Dillinger Escape Plan",
    "title": "Calculating Infinity",
    "year": 1999,
    "country": "us",
-   "blurb": "Velocità e dissonanza inumane: il mathcore raggiunge il limite",
+   "blurb": "Inhuman speed and dissonance: mathcore reaches its limit",
    "startHere": true,
    "id": "the-dillinger-escape-plan-calculating-infinity",
    "artworkUrl": "https://i.discogs.com/LmMaY5qL7leREwqgXXAA_a9ZKLOZwNLTXXvIQCqNVKU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzM5/NTY5LTE2OTMzNjI2/MzAtOTgwOC5qcGVn.jpeg"
@@ -24,7 +24,7 @@
    "title": "Jane Doe",
    "year": 2001,
    "country": "us",
-   "blurb": "Cuore spezzato e caos: il capolavoro emotivo dell'hardcore estremo",
+   "blurb": "A broken heart and chaos: the emotional masterpiece of extreme hardcore",
    "id": "converge-jane-doe",
    "artworkUrl": "https://i.discogs.com/i3MzIyKjLrrtGD786ODI_iwpYAygiSPjyYwuZrgb7Lk/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTk0/NTEtMTU5ODE5MzI4/NC0yMDgyLmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "We Are the Romans",
    "year": 1999,
    "country": "us",
-   "blurb": "Mathcore angolare e ironico: un disco di culto totale",
+   "blurb": "Angular, ironic mathcore: an absolute cult record",
    "id": "botch-we-are-the-romans",
    "artworkUrl": "https://i.discogs.com/7AbDacJx5K9N3XiiLdYuxo2Frg5tO33lsW_9Sx-i1o4/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDI0/NTUyLTE2Njg5NjI1/OTEtODgwMC5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Alive or Just Breathing",
    "year": 2002,
    "country": "us",
-   "blurb": "Il metalcore melodico codificato: Göteborg incontra il breakdown",
+   "blurb": "Melodic metalcore codified: Gothenburg meets the breakdown",
    "id": "killswitch-engage-alive-or-just-breathing",
    "artworkUrl": "https://i.discogs.com/tTjJ6sQT4eOapz-qMqm37vlW4zyuHo_iLZ516ZXSeX0/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDM5/MDAtMTY5ODI2MDk4/Ni02NTU5LmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Those Who Fear Tomorrow",
    "year": 1991,
    "country": "us",
-   "blurb": "Hardcore e Slayer fusi per primi: il metalcore ha un padre",
+   "blurb": "Hardcore and Slayer fused for the first time: metalcore has a father",
    "startHere": false,
    "id": "integrity-those-who-fear-tomorrow",
    "artworkUrl": "https://i.discogs.com/iT5EPIvwUKX9UeRSbFDHZPp42kkr110HclR6jfmDouk/rs:fit/g:sm/q:90/h:526/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODYw/MzYtMTUxNzA2Njg1/MC04MzA5LmpwZWc.jpeg"
@@ -61,7 +61,7 @@
    "title": "Satisfaction Is the Death of Desire",
    "year": 1997,
    "country": "us",
-   "blurb": "Il metallic hardcore ridotto all'osso: inni da pit universali",
+   "blurb": "Metallic hardcore stripped to the bone: universal pit anthems",
    "startHere": false,
    "id": "hatebreed-satisfaction-is-the-death-of-desire",
    "artworkUrl": "https://i.discogs.com/IWCJDQPRw-XSwBzaj_jZhNpa5scNaIYuBSWrNuF7m4I/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzIz/NDY1LTE1MTQyMjY1/ODgtOTYyMy5qcGVn.jpeg"
@@ -71,7 +71,7 @@
    "title": "Until Your Heart Stops",
    "year": 1998,
    "country": "us",
-   "blurb": "Metalcore spaziale del Massachusetts: tecnica e melodia latente",
+   "blurb": "Spacey Massachusetts metalcore: technique and latent melody",
    "startHere": false,
    "id": "cave-in-until-your-heart-stops",
    "artworkUrl": "https://i.discogs.com/bQe5RLQi_c1dD8pqyFPw2uID4iPAsB1gg_WguAYGt_w/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzI4/ODk2LTE3NjQwMDk1/NzMtNTA0Mi5qcGVn.jpeg"
@@ -81,7 +81,7 @@
    "title": "Destroy the Machines",
    "year": 1995,
    "country": "us",
-   "blurb": "Vegan straight edge su riff death: la militanza anni 90",
+   "blurb": "Vegan straight edge over death riffs: 90s militancy",
    "startHere": false,
    "id": "earth-crisis-destroy-the-machines",
    "artworkUrl": "https://i.discogs.com/g1qaO_gqUn9gOj7CPdyJgQixGqdQXw8D6eg8vB04NKE/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzA3/OTEtMTI1MjMwNzM5/NC5qcGVn.jpeg"
@@ -91,7 +91,7 @@
    "title": "Give Them Rope",
    "year": 1997,
    "country": "us",
-   "blurb": "Caos calcolato: il mathcore prima del nome",
+   "blurb": "Calculated chaos: mathcore before it had the name",
    "startHere": false,
    "id": "coalesce-give-them-rope",
    "artworkUrl": "https://i.discogs.com/u497B2PgqF2zxMnT9uL_-_PXeCgtnUGVxdH8gP47JJE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDgy/Mi0xMjY3NjUxMDk2/LmpwZWc.jpeg"
@@ -101,7 +101,7 @@
    "title": "Hearts Once Nourished with Hope and Compassion",
    "year": 1997,
    "country": "us",
-   "blurb": "Melodia e filosofia nell'hardcore: influenza sotterranea enorme",
+   "blurb": "Melody and philosophy in hardcore: an enormous underground influence",
    "startHere": false,
    "id": "shai-hulud-hearts-once-nourished-with-hope-and-compassion",
    "artworkUrl": "https://i.discogs.com/B0yDv9JDpHdlrRaqKT4hHTzurdTtTAfakJthQC4Zo6I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODYy/MTgtMTQwMDk0NTc3/Ny0xNzE4LmpwZWc.jpeg"
@@ -111,7 +111,7 @@
    "title": "Where Blood and Fire Bring Rest",
    "year": 1998,
    "country": "us",
-   "blurb": "Metalcore spirituale e devastato: intensità rara",
+   "blurb": "Spiritual, devastated metalcore: rare intensity",
    "startHere": false,
    "id": "zao-where-blood-and-fire-bring-rest",
    "artworkUrl": "https://i.discogs.com/g07Ght5zOrYL-38meaJzbHilSqLMpJq4IFRTHRKJi2E/rs:fit/g:sm/q:90/h:170/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MDU4/NS0xMTY2MzY2MjIw/LmpwZWc.jpeg"
@@ -121,7 +121,7 @@
    "title": "The Opposite of December",
    "year": 1999,
    "country": "us",
-   "blurb": "Il ponte verso l'emo: durezza e ritornelli feriti",
+   "blurb": "The bridge toward emo: hardness and wounded choruses",
    "startHere": false,
    "id": "poison-the-well-the-opposite-of-december",
    "artworkUrl": "https://i.discogs.com/cKoM1VUvgutqCE7WOYfoxKjtKqnJPbgT0xfyLnBbKH8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTM2/My0xNjg4MDQ3ODUy/LTIxNjIuanBlZw.jpeg"
@@ -131,7 +131,7 @@
    "title": "Bless the Martyr and Kiss the Child",
    "year": 2002,
    "country": "us",
-   "blurb": "Caos sudista e fede: il metalcore artistico di Atlanta",
+   "blurb": "Southern chaos and faith: Atlanta's artistic metalcore",
    "startHere": false,
    "id": "norma-jean-bless-the-martyr-and-kiss-the-child",
    "artworkUrl": "https://i.discogs.com/2CRc_fJHhax2mLPGkfB3qGWnoccRr8iwPlp-3M7nLEc/rs:fit/g:sm/q:90/h:479/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTMw/Mi0xNjk1NzcxNjM4/LTgxMDcuanBlZw.jpeg"
@@ -141,7 +141,7 @@
    "title": "Hot Damn!",
    "year": 2003,
    "country": "us",
-   "blurb": "Southern rock e mathcore da bar: divertimento feroce",
+   "blurb": "Southern rock and bar-band mathcore: fierce fun",
    "startHere": false,
    "id": "every-time-i-die-hot-damn",
    "artworkUrl": "https://i.discogs.com/LYToiqshzdGHnPXhL7GOQ_xPqXz_m0EcqRd1Dhqwiqo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTc1/MTc1LTE3MTExMzg2/MDQtNTQ1OS5qcGVn.jpeg"
@@ -151,7 +151,7 @@
    "title": "Waking the Fallen",
    "year": 2003,
    "country": "us",
-   "blurb": "Metalcore melodico ambizioso prima della svolta da arena",
+   "blurb": "Ambitious melodic metalcore before the arena turn",
    "startHere": false,
    "id": "avenged-sevenfold-waking-the-fallen",
    "artworkUrl": "https://i.discogs.com/mOTwhueZclfhV-CX__-9LECbBe-w5iJAQC0VTsH18IA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTA0/Ny0xNTM3NzYxMTU0/LTg1MzUuanBlZw.jpeg"
@@ -161,7 +161,7 @@
    "title": "The End of Heartache",
    "year": 2004,
    "country": "us",
-   "blurb": "La formula con Howard Jones: potenza e melodia radiofonica",
+   "blurb": "The formula with Howard Jones: power and radio-ready melody",
    "startHere": false,
    "id": "killswitch-engage-the-end-of-heartache",
    "artworkUrl": "https://i.discogs.com/9DPKexKB8RhH9wbBitRUc2zJV1XRJcs9t6PU4lQdVLk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzI4/MDgxLTE2Mzk0Nzg2/NTItMTc4NC5qcGVn.jpeg"
@@ -171,7 +171,7 @@
    "title": "The Oncoming Storm",
    "year": 2004,
    "country": "us",
-   "blurb": "Riff thrash e breakdown: il mestiere del New England",
+   "blurb": "Thrash riffs and breakdowns: the New England craft",
    "startHere": false,
    "id": "unearth-the-oncoming-storm",
    "artworkUrl": "https://i.discogs.com/_kE06QiuFOxhv-3qGLMCot1LViwkpZSGXdeP3Qzpqug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDEx/MC0xMTU2MDExODM1/LmpwZWc.jpeg"
@@ -181,7 +181,7 @@
    "title": "Nocturnal",
    "year": 2007,
    "country": "us",
-   "blurb": "Melodeath americano ad altissimo regime: gli affini al loro top",
+   "blurb": "American melodeath at full throttle: the adjacent scene's peak",
    "startHere": false,
    "id": "the-black-dahlia-murder-nocturnal",
    "artworkUrl": "https://i.discogs.com/E2B0239rYz1CK6E_edC3l5Ar4ZXHJK_ow8hCZSLDNZY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjU3/NTItMTMyMzA5MDIx/OC5qcGVn.jpeg"
@@ -191,7 +191,7 @@
    "title": "Horizons",
    "year": 2007,
    "country": "au",
-   "blurb": "Il metalcore australiano: breakdown oceanici e nessun fronzolo",
+   "blurb": "Australian metalcore: oceanic breakdowns, no frills",
    "startHere": false,
    "id": "parkway-drive-horizons",
    "artworkUrl": "https://i.discogs.com/oPgOMNcj60yMa31nY4QshfqYg-HZ7TDvusgBk8s21qs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTM0/MTAtMTY3NzY0NTU2/MC04NTEzLmpwZWc.jpeg"
@@ -201,7 +201,7 @@
    "title": "An Ocean Between Us",
    "year": 2007,
    "country": "us",
-   "blurb": "Metalcore melodico di mestiere altissimo: riff e coro puliti",
+   "blurb": "Melodic metalcore at the highest craft: clean riffs and choruses",
    "startHere": false,
    "id": "as-i-lay-dying-an-ocean-between-us",
    "artworkUrl": "https://i.discogs.com/pD6ZLy7QdiRI95-OETEVyv_TmeWc5n2XKeTVAB1gDZE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTQ2/NzItMTcwNDg0NzQ1/OC0xNDg1LmpwZWc.jpeg"
@@ -211,10 +211,11 @@
    "title": "Sempiternal",
    "year": 2013,
    "country": "gb",
-   "blurb": "Elettronica e ritornelli enormi: il metalcore cambia decennio",
+   "blurb": "Electronics and huge choruses: metalcore changes decade",
    "startHere": false,
    "id": "bring-me-the-horizon-sempiternal",
    "artworkUrl": "https://i.discogs.com/Eq6urUHmbqxNIPTvZpN9Zjk_SGP7Xhn6vbj09NmAhMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NjUy/NDctMTUzNzkxMTMy/My02MDMzLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Bands like Integrity fused hardcore's fury with Slayer-style thrash riffing in the early 1990s, laying groundwork that Earth Crisis and Hatebreed hardened into militant, breakdown-driven metallic hardcore later that decade. A parallel, more chaotic strand emerged through Coalesce, Botch and The Dillinger Escape Plan, whose dissonant time-signature shifts and technical extremity crystallized into mathcore, a lineage Converge's Jane Doe (2001) elevated into one of the genre's emotional and structural high-water marks alongside Cave In's more melodic experimentation.\n\nBy the early 2000s, Massachusetts's Killswitch Engage codified a cleaner, more melodic metalcore blending Gothenburg death metal riffing with sung choruses, a formula Unearth, As I Lay Dying and eventually Avenged Sevenfold pushed toward radio and arena success. The genre continued diversifying through the decade, from Every Time I Die's Southern-rock swagger and Norma Jean's chaotic spirituality to Australia's Parkway Drive, before Bring Me the Horizon's electronic-tinged Sempiternal (2013) signaled metalcore's move into a more pop-adjacent, festival-headlining future."
 }

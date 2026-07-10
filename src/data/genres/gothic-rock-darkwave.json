@@ -7,14 +7,14 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Gothic Rock & Darkwave: 22 album essenziali.",
+ "intro": "Gothic rock emerged from post-punk's colder, more theatrical fringes in the late 1970s, trading punk's aggression for reverb-drenched guitars, funereal basslines, and a fascination with death, romance, and the macabre. Bauhaus's 1980 debut and Siouxsie and the Banshees' icy geometry set the template, and The Cure and The Sisters of Mercy carried it to arena scale through the decade. Its synth-based cousin darkwave developed in parallel across Britain and continental Europe, and both strands remain vital today, resurfacing in scenes from Turkey to Belarus.",
  "albums": [
   {
    "artist": "Bauhaus",
    "title": "In the Flat Field",
    "year": 1980,
    "country": "gb",
-   "blurb": "Claustrofobia e teatralità di Peter Murphy: il gotico nasce qui",
+   "blurb": "Peter Murphy's claustrophobia and theatricality: gothic rock is born here",
    "startHere": true,
    "id": "bauhaus-in-the-flat-field",
    "artworkUrl": "https://i.discogs.com/AP8lyu0PECn5CDa8H9JirXLPmQhk1gQ6IgF9XiZzXNk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTcw/MS0xMzE0MDQyNTEw/LmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "Pornography",
    "year": 1982,
    "country": "gb",
-   "blurb": "It doesn't matter if we all die: il nichilismo come cattedrale sonora",
+   "blurb": "It doesn't matter if we all die: nihilism as a cathedral of sound",
    "id": "the-cure-pornography",
    "artworkUrl": "https://i.discogs.com/f0aaIWxUKNKDstLPFnZ07vIHr5t0Tgcn29G9Gr36ioU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDEx/MjQ4LTE1OTI2NjI3/MjQtOTcxOC5qcGVn.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Disintegration",
    "year": 1989,
    "country": "gb",
-   "blurb": "Sintesi maestosa di pop e tenebra: il capolavoro commerciale del dark",
+   "blurb": "A majestic synthesis of pop and darkness: goth's commercial masterpiece",
    "id": "the-cure-disintegration",
    "artworkUrl": "https://i.discogs.com/NTr_iQuWs6ug_jOa-CtUPGAnCQ5l_0gFolhalxKYYpE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjM4/OTQtMTI3ODg0NTYw/My5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Juju",
    "year": 1981,
    "country": "gb",
-   "blurb": "Spellbound e la chitarra di McGeoch: il goth nella sua forma più alta",
+   "blurb": "Spellbound and McGeoch's guitar: goth in its highest form",
    "id": "siouxsie-and-the-banshees-juju",
    "artworkUrl": "https://i.discogs.com/bNvnZvk70ZpiR5_VCc42g8M_0lmIiFv9lWbSpsCX8ZY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjcx/My0xNjk4ODM1MDIx/LTM2NTYuanBlZw.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "First and Last and Always",
    "year": 1985,
    "country": "gb",
-   "blurb": "Baritono di Eldritch e drum machine: il gotico si fa epica",
+   "blurb": "Eldritch's baritone and drum machine: gothic rock becomes epic",
    "id": "the-sisters-of-mercy-first-and-last-and-always",
    "artworkUrl": "https://i.discogs.com/6DSIqdH4clq09yx9j-keVC5nQvy-8XNpZSdiOZoRrUQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzEw/OTUtMTY2MzU4MDQ1/Ny04NTkxLmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "The Scream",
    "year": 1978,
    "country": "gb",
-   "blurb": "Post-punk gelido e geometrico: la matrice di tutta l'estetica dark",
+   "blurb": "Icy, geometric post-punk: the matrix of the entire dark aesthetic",
    "startHere": false,
    "id": "siouxsie-and-the-banshees-the-scream",
    "artworkUrl": "https://i.discogs.com/9GSG-yNqE8elbf5TDr7KULtyx1SJU_cfHcDfj51bsF4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDg1/My0xMzE0MDQ2MzU4/LmpwZWc.jpeg"
@@ -70,7 +70,7 @@
    "title": "Faith",
    "year": 1981,
    "country": "gb",
-   "blurb": "Grigio come stato dell'anima: basso in primo piano e liturgia",
+   "blurb": "Gray as a state of the soul: bass upfront, liturgy in tone",
    "startHere": false,
    "id": "the-cure-faith",
    "artworkUrl": "https://i.discogs.com/BmVJTSZoRIDDFp-KPl6WE4Mvjkm8g3HFvO-kJVJgXV8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODc2/MDgtMTQ3MzM0NzM3/Ny0xODcwLmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "Floodland",
    "year": 1987,
    "country": "gb",
-   "blurb": "Produzione monumentale e This Corrosion: il barocco secondo Eldritch",
+   "blurb": "Monumental production and This Corrosion: baroque, according to Eldritch",
    "startHere": false,
    "id": "the-sisters-of-mercy-floodland",
    "artworkUrl": "https://i.discogs.com/dUq7o5qnFJG3KehwM8H8j16qgDJ47tY6cwH_a-B-y6c/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzg5/OS0xMzAwNTAzNTQ4/LmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "Only Theatre of Pain",
    "year": 1982,
    "country": "us",
-   "blurb": "Il deathrock di Los Angeles: sporco, blasfemo e fondativo",
+   "blurb": "Los Angeles deathrock: dirty, blasphemous, and foundational",
    "startHere": false,
    "id": "christian-death-only-theatre-of-pain",
    "artworkUrl": "https://i.discogs.com/bPf7xjluZJX6sEOteYXCVr5L47gusItZSvnE-ZY_Vfk/rs:fit/g:sm/q:90/h:616/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTM5/Ni0xNTI3MDc4OTkx/LTkwNzguanBlZw.jpeg"
@@ -100,7 +100,7 @@
    "title": "Script of the Bridge",
    "year": 1983,
    "country": "gb",
-   "blurb": "Malinconia di Manchester tra riverberi infiniti: culto da riscoprire",
+   "blurb": "Manchester melancholy amid endless reverb: a cult record to rediscover",
    "startHere": false,
    "id": "the-chameleons-script-of-the-bridge",
    "artworkUrl": "https://i.discogs.com/9b8R-rJJcs_xMMHlPHjlax043LR40e-e32H2yWyQzQI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTQ4/MzctMTQxNTAzNTE4/Mi01MjU5LmpwZWc.jpeg"
@@ -110,7 +110,7 @@
    "title": "Within the Realm of a Dying Sun",
    "year": 1987,
    "country": "au",
-   "blurb": "Orchestrale e funebre: la darkwave si fa musica sacra",
+   "blurb": "Orchestral and funereal: darkwave becomes sacred music",
    "startHere": false,
    "id": "dead-can-dance-within-the-realm-of-a-dying-sun",
    "artworkUrl": "https://i.discogs.com/WJc0VIssuP59zIMuRz-ndi0gPS4FpXUUusjKcGY645Y/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODI3/Mi0xNTgwNjY2ODI5/LTQ2NzYuanBlZw.jpeg"
@@ -120,7 +120,7 @@
    "title": "Mask",
    "year": 1981,
    "country": "gb",
-   "blurb": "Funk spettrale e sperimentazione: i Bauhaus allargano il campo",
+   "blurb": "Spectral funk and experimentation: Bauhaus widen their scope",
    "startHere": false,
    "id": "bauhaus-mask",
    "artworkUrl": "https://i.discogs.com/DiQYlQrXrlm_U5ZHlpxblVaeDDTShORYQ3KvMKsPHso/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzIy/NS0xNDM4Nzk5NDcw/LTczMzguanBlZw.jpeg"
@@ -130,7 +130,7 @@
    "title": "Seventeen Seconds",
    "year": 1980,
    "country": "gb",
-   "blurb": "Minimalismo notturno: A Forest indica la strada",
+   "blurb": "Nocturnal minimalism: A Forest points the way",
    "startHere": false,
    "id": "the-cure-seventeen-seconds",
    "artworkUrl": "https://i.discogs.com/oHb5XU05SNGsU2grL5pSEOpfURq6QXw5jJVxRzOTpYU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDgw/OC0xNDAxMzA2Mzky/LTU5NzIuanBlZw.jpeg"
@@ -140,7 +140,7 @@
    "title": "God's Own Medicine",
    "year": 1986,
    "country": "gb",
-   "blurb": "Dodici corde e misticismo: il ramo epico del goth inglese",
+   "blurb": "Twelve strings and mysticism: the epic branch of English goth",
    "startHere": false,
    "id": "the-mission-god-s-own-medicine",
    "artworkUrl": "https://i.discogs.com/ahATxCfZqF2yqeyenkfNGWR9j6gcpTYI1qCIy8naE88/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjQ2/NDktMTMyNzU4MjUw/NS5qcGVn.jpeg"
@@ -150,7 +150,7 @@
    "title": "The Nephilim",
    "year": 1988,
    "country": "gb",
-   "blurb": "Polvere, Morricone e occultismo: il gotico da stadio",
+   "blurb": "Dust, Morricone, and occultism: goth built for stadiums",
    "startHere": false,
    "id": "fields-of-the-nephilim-the-nephilim",
    "artworkUrl": "https://i.discogs.com/em_3XzzUYo2PAR4RTRdBZf2kZMun572Fmzw25WoEfXU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MTk0/My0xNTAwMDQ1MzQz/LTUwMDUuanBlZw.jpeg"
@@ -160,7 +160,7 @@
    "title": "Garlands",
    "year": 1982,
    "country": "gb",
-   "blurb": "I Cocteau più dark: drum machine e voce come incantesimo",
+   "blurb": "The Cocteaus at their darkest: drum machine and voice as incantation",
    "startHere": false,
    "id": "cocteau-twins-garlands",
    "artworkUrl": "https://i.discogs.com/x7-K9Iy7leSU7KIKTf7V1b6szikxZsd1d9V1-2cJd7g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTEx/LTEzNDczMTMxMjUt/NzQ3MC5qcGVn.jpeg"
@@ -170,7 +170,7 @@
    "title": "Clan of Xymox",
    "year": 1985,
    "country": "xx",
-   "blurb": "Synth e malinconia su 4AD: il modello della darkwave continentale",
+   "blurb": "Synth and melancholy on 4AD: the template for continental darkwave",
    "startHere": false,
    "id": "clan-of-xymox-clan-of-xymox",
    "artworkUrl": "https://i.discogs.com/oBS23HSL05zYGDYiDm4gPQShpgZemI7tc13d235ddvw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMDE4/LTE0NzQzMjY4Njkt/NTA5Ny5qcGVn.jpeg"
@@ -180,7 +180,7 @@
    "title": "Love",
    "year": 1985,
    "country": "gb",
-   "blurb": "Psichedelia dark da arena: She Sells Sanctuary come vetta",
+   "blurb": "Dark psychedelia at arena scale: She Sells Sanctuary as its peak",
    "startHere": false,
    "id": "the-cult-love",
    "artworkUrl": "https://i.discogs.com/lQ_KbMTMiohToNebKYJsAbvnFxYdXHqNXjoCHOQKAnw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODk5/MC0xMzk5OTI3MTU3/LTMwMjEuanBlZw.jpeg"
@@ -190,7 +190,7 @@
    "title": "...If I Die, I Die",
    "year": 1982,
    "country": "ie",
-   "blurb": "Rituale e teatro dai margini di Dublino, produce Colin Newman",
+   "blurb": "Ritual and theater from Dublin's margins, produced by Colin Newman",
    "startHere": false,
    "id": "virgin-prunes-if-i-die-i-die",
    "artworkUrl": "https://i.discogs.com/d4OIPdib6CloYXpqP0yzKuqhBbV-FHvle88GxuSrcmY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTM1/Ni0xNTI5ODY4MjA1/LTM3MjkuanBlZw.jpeg"
@@ -200,7 +200,7 @@
    "title": "Fetisch",
    "year": 1983,
    "country": "de",
-   "blurb": "Amburgo 1983: la risposta tedesca al goth inglese, urgente e vera",
+   "blurb": "Hamburg 1983: Germany's answer to English goth, urgent and true",
    "startHere": false,
    "id": "xmal-deutschland-fetisch",
    "artworkUrl": "https://i.discogs.com/3UVWE8IAoolnD6yyvaNWIYcxAjWJGxJh-DTqT1K_ci8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDgz/NS0xMzQxNTE0ODY5/LTQ2OTYuanBlZw.jpeg"
@@ -210,7 +210,7 @@
    "title": "Etazhi",
    "year": 2018,
    "country": "xx",
-   "blurb": "Synth sovietici e riverbero: il fenomeno darkwave dell'era streaming",
+   "blurb": "Soviet synths and reverb: the streaming era's darkwave phenomenon",
    "startHere": false,
    "id": "molchat-doma-etazhi",
    "artworkUrl": "https://i.discogs.com/rUX0QD41Os5SzqZnAsyqUALQGqWcqAOFGpFBHDv4BgI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDUw/MzAzLTE1Mzg1MDAw/MjgtODgyMy5qcGVn.jpeg"
@@ -220,10 +220,11 @@
    "title": "Belirdi Gece",
    "year": 2010,
    "country": "tr",
-   "blurb": "Darkwave in turco: la formula anni 80 rigenerata nel 2010",
+   "blurb": "Darkwave in Turkish: the 80s formula regenerated in 2010",
    "startHere": false,
    "id": "she-past-away-belirdi-gece",
    "artworkUrl": "https://i.discogs.com/y1CxOrPu4CtJ0-fDeY46dMBDwg9hbK1Po-y3VS5ZOjk/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTYw/NTMtMTM5NzU2NzE3/MS04NzY5LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "Gothic rock grew directly from post-punk's bleaker corners: Siouxsie and the Banshees' geometric, icy sound and Bauhaus's theatrical, funereal debut 'In the Flat Field' established the genre's core vocabulary of chorus-drenched guitar, driving basslines, and macabre romanticism around 1979-80. The Cure moved from minimalist gloom on 'Seventeen Seconds' and 'Faith' toward the maximalist despair of 'Pornography' before achieving mainstream crossover with the more accessible 'Disintegration,' while Los Angeles's Christian Death pioneered a rawer, more transgressive American strand known as deathrock.\n\nThe mid-1980s produced the genre's most commercially successful bands: The Sisters of Mercy fused Andrew Eldritch's baritone with drum machines into epic, arena-scale gothic rock, while The Mission and Fields of the Nephilim pushed the style toward mystical, Western-tinged bombast. A parallel, synth-driven strand called darkwave developed through Cocteau Twins' early records, Clan of Xymox's 4AD releases, and German and Dutch scenes like Xmal Deutschland, favoring atmosphere and melancholy over guitar aggression. The genre proved remarkably durable and globally portable, resurfacing decades later through Belarus's Molchat Doma and Turkey's She Past Away, proof that gothic rock's reverb-and-melancholy formula travels across any border or era."
 }

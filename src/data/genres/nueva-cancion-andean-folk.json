@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Nueva Canción & folklore andino: 22 album essenziali.",
+ "intro": "Nueva Canción bound Latin American folk instrumentation, Andean melodies and openly political lyrics into a continental movement, taking shape in Chile and Argentina during the 1960s alongside similar currents in Cuba and beyond. Singers like Violeta Parra, Víctor Jara and Mercedes Sosa turned traditional song into a vehicle for social conscience, a stance that would cost some of them their lives under military dictatorship.",
+ "history": "Nueva Canción began in Chile in the early 1960s, led by Violeta Parra, who had spent years collecting rural folk songs before channeling that research into her own devastating compositions, including 'Gracias a la Vida'. Víctor Jara, Quilapayún and Inti-Illimani built on her legacy, blending Andean panpipes and charango with protest lyrics tied to the Unidad Popular government of Salvador Allende. Parallel movements flourished in Argentina with Mercedes Sosa and Atahualpa Yupanqui, and in Cuba with the nueva trova of Silvio Rodríguez and Pablo Milanés.\n\nThe 1973 Chilean coup violently interrupted the movement: Jara was tortured and killed, while Parra had died by suicide in 1967 and many other musicians were forced into exile, from where Inti-Illimani and Quilapayún continued recording and touring for years. Mercedes Sosa became the movement's most enduring international ambassador, carrying nueva canción's repertoire and political weight across Latin America and Europe until her death in 2009. Its legacy runs through Latin American singer-songwriters and Andean-rock fusions ever since.",
  "albums": [
   {
    "artist": "Violeta Parra",
    "title": "Las Últimas Composiciones",
    "year": 1966,
    "country": "cl",
-   "blurb": "L'ultimo disco prima del suicidio contiene 'Gracias a la Vida': testamento immortale.",
+   "blurb": "Her last record before suicide contains 'Gracias a la Vida': an immortal testament",
    "startHere": true,
    "id": "violeta-parra-las-ultimas-composiciones",
    "artworkUrl": "https://i.discogs.com/UDogDujkgdrdJLgVYSBGY0jTuNO5KBwTKrveYNbqwF8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTc5/NzUtMTMzODM2OTM4/OC02NzExLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Pongo en Tus Manos Abiertas",
    "year": 1969,
    "country": "cl",
-   "blurb": "Il cantore assassinato dal golpe: 'Te Recuerdo Amanda', tenerezza e lotta.",
+   "blurb": "The singer murdered by the coup: 'Te Recuerdo Amanda', tenderness and struggle",
    "id": "victor-jara-pongo-en-tus-manos-abiertas",
    "artworkUrl": "https://i.discogs.com/apoAoKGzPg4WFTI__Lh3XtYNuUqLpErOEwNs6uZjJrc/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzY0/NjUtMTQ2NzMzNzI0/OC03MjY3LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Cantata Santa María de Iquique",
    "year": 1970,
    "country": "cl",
-   "blurb": "Cantata popolare di Advis sul massacro dei minatori: opera epica della nueva canción.",
+   "blurb": "Advis's popular cantata on the mining massacre: an epic work of nueva canción",
    "id": "quilapayun-cantata-santa-maria-de-iquique",
    "artworkUrl": "https://i.discogs.com/QTS3JCK8z1fWj0fRFglWxLg1JOQHLKiZ3mIp3VJ2rps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTAy/NTctMTMyNTAwOTQy/OC5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Mujeres Argentinas",
    "year": 1969,
    "country": "ar",
-   "blurb": "Con Ramírez e Luna, ritratti di donne storiche: pietra miliare del folklore d'autore.",
+   "blurb": "With Ramírez and Luna, portraits of historic women: a milestone of art-song folklore",
    "id": "mercedes-sosa-mujeres-argentinas",
    "artworkUrl": "https://i.discogs.com/LeCT8L1Lt9l78a3W2xMi_XZ_Ev4nAlfEHJ0rRSGELUM/rs:fit/g:sm/q:90/h:412/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTA4/ODgtMTM0MjUzNjMz/OS03NjYzLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Días y Flores",
    "year": 1975,
    "country": "xx",
-   "blurb": "Il vertice della nueva trova cubana: poesia sofisticata e chitarra intimista.",
+   "blurb": "The peak of Cuban nueva trova: sophisticated poetry and intimate guitar",
    "id": "silvio-rodriguez-dias-y-flores",
    "artworkUrl": "https://i.discogs.com/H8WQ1wIUo05hPWqTJg9wlWFIYNPkfq8TUHlBqkxf9cY/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDYy/NjYtMTMxODA5MDU2/NC5qcGVn.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Soy Libre! Soy Bueno!",
    "year": 1968,
    "country": "ar",
-   "blurb": "Il padre del folklore d'autore argentino, chitarra e poesia della pampa.",
+   "blurb": "The father of Argentine art-song folklore, guitar and pampa poetry",
    "startHere": false,
    "id": "atahualpa-yupanqui-soy-libre-soy-bueno",
    "artworkUrl": "https://i.discogs.com/k_G8uSLEng7pJo1kVJ070qDE3A4K14TfgsFcOlk8rIg/rs:fit/g:sm/q:90/h:384/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU3/ODUtMTIzMTA2MDA4/MC5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "Alturas de Machu Picchu",
    "year": 1981,
    "country": "cl",
-   "blurb": "Il poema di Neruda musicato in chiave prog-andina: capolavoro del rock latino.",
+   "blurb": "Neruda's poem set to prog-Andean music: a landmark of Latin rock",
    "startHere": false,
    "id": "los-jaivas-alturas-de-machu-picchu",
    "artworkUrl": "https://i.discogs.com/T3i3C_bgBywOpvklYnd55xkFHvtS5gbPRh1q4Iyf0ps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NjYx/NTAtMTc3NDMwMTEz/OS0xOTExLmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Canto al Programa",
    "year": 1970,
    "country": "cl",
-   "blurb": "La colonna sonora dell'Unidad Popular, folklore andino e impegno collettivo.",
+   "blurb": "The soundtrack of the Unidad Popular, Andean folklore and collective commitment",
    "startHere": false,
    "id": "inti-illimani-canto-al-programa",
    "artworkUrl": "https://i.discogs.com/hU_9hr8L7-WjBDkq3n6wWQxNPbovFPYygo-X4jSDaBk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzQ0/NDAtMTQ4ODgyNTQ0/Ny04NDI1LmpwZWc.jpeg"
@@ -90,7 +91,7 @@
    "title": "Canto Libre",
    "year": 1970,
    "country": "cl",
-   "blurb": "Canzoni di terra e libertà del più grande cantautore cileno impegnato.",
+   "blurb": "Songs of land and freedom from Chile's greatest committed singer-songwriter",
    "startHere": false,
    "id": "victor-jara-canto-libre",
    "artworkUrl": "https://i.discogs.com/icwzaYqp02FeMnYLWEGMzNJqcLvzq2NbdP3eTbeIHY0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjc3/ODUtMTU1NzMxMTQx/NS0xMDE1LmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Cantata Sudamericana",
    "year": 1972,
    "country": "ar",
-   "blurb": "La 'voz de América Latina' in una suite continentale di orgoglio e denuncia.",
+   "blurb": "The 'voice of Latin America' in a continental suite of pride and protest",
    "startHere": false,
    "id": "mercedes-sosa-cantata-sudamericana",
    "artworkUrl": "https://i.discogs.com/W0_YKxVG7WUHgoEnUm69a1SIacgyMQroAykFdk-PNMM/rs:fit/g:sm/q:90/h:460/w:463/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTMy/MDYtMTMxMDI1NjQ3/OC5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "Viva Chile!",
    "year": 1973,
    "country": "cl",
-   "blurb": "Registrato in Italia poco prima dell'esilio, sintesi del suono andino militante.",
+   "blurb": "Recorded in Italy just before exile, a synthesis of militant Andean sound",
    "startHere": false,
    "id": "inti-illimani-viva-chile",
    "artworkUrl": "https://i.discogs.com/vvHLDPliUnLiIsdtt6shdqw_0Zr_HQ0ptDAF8UO1vqQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzQx/OTAtMTU3MDQ2MDQ0/NC04MzY2LmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "Recordando a Chile (Una Chilena en París)",
    "year": 1965,
    "country": "cl",
-   "blurb": "Registrata a Parigi, la ricercatrice del folklore contadino canta la sua terra.",
+   "blurb": "Recorded in Paris, the folklore researcher sings her homeland",
    "startHere": false,
    "id": "violeta-parra-recordando-a-chile-una-chilena-en-paris",
    "artworkUrl": "https://i.discogs.com/2ECnEk6Pi5FKvMos2_yGmATJ7z5Sf7WDbIqdMJE0xsI/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDQx/NTA0LTE1NDY5ODcx/MTAtMzUzNi5qcGVn.jpeg"
@@ -130,7 +131,7 @@
    "title": "Unicornio",
    "year": 1982,
    "country": "xx",
-   "blurb": "'Unicornio' e 'El Necio': il trovador cubano al suo apice poetico.",
+   "blurb": "'Unicornio' and 'El Necio': the Cuban troubadour at his poetic peak",
    "startHere": false,
    "id": "silvio-rodriguez-unicornio",
    "artworkUrl": "https://i.discogs.com/REEEMaNHGCwNkCUya0jodQpD769z-d4l9sQK4zX9JLc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mzgy/MDAtMTU0MDA1OTQ2/Mi0xNjg1LmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Versos Sencillos de José Martí",
    "year": 1973,
    "country": "xx",
-   "blurb": "L'altra grande voce della trova musica i versi del poeta nazionale cubano.",
+   "blurb": "The other great voice of nueva trova sets the national poet's verses to music",
    "startHere": false,
    "id": "pablo-milanes-versos-sencillos-de-jose-marti",
    "artworkUrl": "https://i.discogs.com/HUKTOlacPnfocCfmJ31lFdiJxE2eDC2Nvwq0vNl1lXI/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzg1/MTg2LTE1ODE1NDc5/NTEtNjcwMS5qcGVn.jpeg"
@@ -150,7 +151,7 @@
    "title": "Cantora 1",
    "year": 2009,
    "country": "ar",
-   "blurb": "Testamento della 'Negra' con ospiti da tutto il continente, ultimo capolavoro.",
+   "blurb": "The 'Negra's' testament with guests from across the continent, a final masterpiece",
    "startHere": false,
    "id": "mercedes-sosa-cantora-1",
    "artworkUrl": "https://i.discogs.com/1Hqs2mTL5QChy6-uEqqe2pg3z0WYgczNIQHOWN7rPng/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjk1/MjM3LTE3MDI1ODk3/OTItNDE4Ni5qcGVn.jpeg"
@@ -160,7 +161,7 @@
    "title": "Quilapayún Tres",
    "year": 1968,
    "country": "cl",
-   "blurb": "Voci maschili e strumenti andini, rigore politico e potenza corale.",
+   "blurb": "Male voices and Andean instruments, political rigor and choral power",
    "startHere": false,
    "id": "quilapayun-quilapayun-tres",
    "artworkUrl": "https://i.discogs.com/8bbM3XivlZ_nCww_Z2pUFCLDmNeXRRxE6yrN7Ip1PPk/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTQ5/MjMzLTE1Mzc0MTY2/MjktNjIwMy5qcGVn.jpeg"
@@ -170,7 +171,7 @@
    "title": "El Canto de Illapu",
    "year": 1978,
    "country": "cl",
-   "blurb": "Generazione andina post-golpe, virtuosismo strumentale e radici del nord.",
+   "blurb": "Post-coup Andean generation, instrumental virtuosity and northern roots",
    "startHere": false,
    "id": "illapu-el-canto-de-illapu",
    "artworkUrl": "https://i.discogs.com/u1aLTTTZzoe1WPEin6a2EJ7hpn-KHKncnBXeyIwkWiw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NDM3/MjQtMTM5MzI2NTIy/My04OTk5LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Canto a la Mujer de Mi Pueblo",
    "year": 1981,
    "country": "bo",
-   "blurb": "Autori di 'Llorando se Fue' (poi 'Lambada'), portabandiera del folklore boliviano.",
+   "blurb": "Authors of 'Llorando se Fue' (later 'Lambada'), flagbearers of Bolivian folklore",
    "startHere": false,
    "id": "los-kjarkas-canto-a-la-mujer-de-mi-pueblo",
    "artworkUrl": "https://i.discogs.com/ZBmQ582jEXat0WDjHGIOwr2IXRgvMvwoRgH26D8yGgs/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODgw/NDEtMTQ0NDYzMDI0/NC01MzQ2LmpwZWc.jpeg"
@@ -190,7 +191,7 @@
    "title": "Mi Vida",
    "year": 1970,
    "country": "ar",
-   "blurb": "'No Soy de Aquí ni Soy de Allá': il cantautore vagabondo e filosofico.",
+   "blurb": "'No Soy de Aquí ni Soy de Allá': the wandering, philosophical singer-songwriter",
    "startHere": false,
    "id": "facundo-cabral-mi-vida",
    "artworkUrl": "https://i.discogs.com/SVK3CSd1DNIoMpFUhgvSW5RsvwUzCD8a-_Ox5HyEksU/rs:fit/g:sm/q:90/h:567/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTAy/NTgtMTMyNDIwNDAx/My5qcGVn.jpeg"
@@ -200,7 +201,7 @@
    "title": "Imaginación",
    "year": 1984,
    "country": "cl",
-   "blurb": "Dall'esilio italiano, apertura melodica senza perdere l'anima andina.",
+   "blurb": "From Italian exile, melodic openness without losing the Andean soul",
    "startHere": false,
    "id": "inti-illimani-imaginacion",
    "artworkUrl": "https://i.discogs.com/DXm7JHFX9xRtQuRXIZ5G16koXj1_lmpgHgIImE3QScU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDI4/NzEtMTM2NDI4NTk2/MS01MDc2LmpwZWc.jpeg"
@@ -210,7 +211,7 @@
    "title": "La Población",
    "year": 1972,
    "country": "cl",
-   "blurb": "Concept sulle baraccopoli di Santiago: reportage cantato dai margini urbani.",
+   "blurb": "A concept album on Santiago's shantytowns: reportage sung from the margins",
    "startHere": false,
    "id": "victor-jara-la-poblacion",
    "artworkUrl": "https://i.discogs.com/T1xqSRI5Wtxu_ueFVX1V7V8WV86uTQadZHJfCMX3YQY/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDkw/NDAtMTMzMjM1NjE0/Ni5qcGVn.jpeg"
@@ -220,7 +221,7 @@
    "title": "Ángel Parra y Su Guitarra",
    "year": 1965,
    "country": "cl",
-   "blurb": "Figlio di Violeta, animatore della Peña de los Parra, cuore della nueva canción.",
+   "blurb": "Violeta's son, host of the Peña de los Parra, the heart of nueva canción",
    "startHere": false,
    "id": "angel-parra-angel-parra-y-su-guitarra",
    "artworkUrl": "https://i.discogs.com/hnVpBwwUAioivzZVZJ9cn7NtidWHX8icoILKF3qgybI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTAz/NTYtMTM5MjI2NjU0/My01NTg2LmpwZWc.jpeg"

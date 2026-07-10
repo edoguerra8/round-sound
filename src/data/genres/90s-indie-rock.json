@@ -7,14 +7,15 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Indie Rock anni '90: 23 album essenziali.",
+ "intro": "After grunge dragged alternative rock into the mainstream, a parallel underground kept faith with crooked melodies, cassette-four-track production and stubborn independence. Centered on labels like Matador, Merge and Drag City, 1990s indie rock prized wit and imperfection over arena polish, and quietly defined what \"indie\" would mean for decades after.",
+ "history": "The scene grew out of the 1980s college-rock underground but found its own identity once grunge's commercial explosion split alternative culture in two. Bands like Pavement, Guided by Voices and Sebadoh embraced hiss, dropped notes and warped tape as aesthetic virtues, recording on four-tracks in basements and bedrooms rather than chasing studio budgets. Matador Records became the decade's defining indie label, while Chicago's Drag City and Bloomington's Secretly Canadian nurtured a similarly unpolished sensibility; Fugazi's DIY ethics on Dischord offered a stricter, more political parallel path.\n\nBy mid-decade the underground had splintered into confessional songwriting (Elliott Smith, Liz Phair), riot-grrrl-adjacent post-punk (Sleater-Kinney, PJ Harvey), and a more melodic, radio-friendly wing (Weezer, Built to Spill) that blurred lines with alternative rock proper. Neutral Milk Hotel's In the Aeroplane Over the Sea, largely ignored on release, would become the decade's most mythologized cult record only years later. The era's legacy shaped an entire generation's idea of authenticity: cheap recording and crooked songwriting as marks of honesty rather than limitation.",
  "albums": [
   {
    "artist": "Pavement",
    "title": "Slanted and Enchanted",
    "year": 1992,
    "country": "us",
-   "blurb": "Lo-fi sghembo e melodie storte: la pietra angolare dell'indie americano",
+   "blurb": "Crooked lo-fi and warped melodies: the cornerstone of American indie",
    "startHere": true,
    "id": "pavement-slanted-and-enchanted",
    "artworkUrl": "https://i.discogs.com/yJuDDUxaCcaetfeROYuTX4eL7_lKrwrvQKxBrloTq_o/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDEz/MzM3LTE2NTkzOTgx/MzItNjQxMi5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "In the Aeroplane Over the Sea",
    "year": 1998,
    "country": "us",
-   "blurb": "Folk-punk visionario su Anna Frank: da culto a canone assoluto",
+   "blurb": "Visionary folk-punk about Anne Frank: from cult to absolute canon",
    "id": "neutral-milk-hotel-in-the-aeroplane-over-the-sea",
    "artworkUrl": "https://i.discogs.com/WoR2D9WPuRKT6IlKYFQjKWOsV_Jiakk2J2zUV5bsyoI/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzM4/MzMtMTY0MDYwNzUx/Mi0zNTAxLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "OK Computer",
    "year": 1997,
    "country": "gb",
-   "blurb": "Alienazione pre-millennio in forma di art rock: il classico dei novanta",
+   "blurb": "Pre-millennium alienation as art rock: the decade's defining classic",
    "id": "radiohead-ok-computer",
    "artworkUrl": "https://i.discogs.com/VnYA9gk2yWIQtPwljiI9I4_d_lXODBY582RquPzs_sg/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODcx/NjgtMTY0NzQ0NTg0/My00ODU0LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Crooked Rain, Crooked Rain",
    "year": 1994,
    "country": "us",
-   "blurb": "Il lato quasi classic rock degli slacker: Cut Your Hair e malinconia",
+   "blurb": "The slackers' almost-classic-rock side: Cut Your Hair and melancholy",
    "id": "pavement-crooked-rain-crooked-rain",
    "artworkUrl": "https://i.discogs.com/hhyxOSzCdyCLqz17cTcJNyf28L21YD21HrFL92_0eVY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTU3/OTMtMTQ5MzE4MTA5/My05NjQ0LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "The Lonesome Crowded West",
    "year": 1997,
    "country": "us",
-   "blurb": "Spazi americani e nevrosi in espansione: il picco della band",
+   "blurb": "American sprawl and expanding neurosis: the band's peak",
    "id": "modest-mouse-the-lonesome-crowded-west",
    "artworkUrl": "https://i.discogs.com/-qnTvVpDdEQbWf5xEN8iO9YoSS16ViPdndFsJt9Ul-Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMzc4/OTQtMTUyMjUwOTc0/OS02MDQ2LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "The Bends",
    "year": 1995,
    "country": "gb",
-   "blurb": "Il salto da Creep alla grandezza: chitarre e falsetto già inimitabili",
+   "blurb": "The leap from Creep to greatness: guitars and falsetto already inimitable",
    "startHere": false,
    "id": "radiohead-the-bends",
    "artworkUrl": "https://i.discogs.com/F1_Y0SRt1wmr_LK9-4XYnyFVHmvBysX1xZLV9ryyvR8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQw/NjEtMTQyOTIzNzM1/NS03MDQ1LmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "Bee Thousand",
    "year": 1994,
    "country": "us",
-   "blurb": "Venti frammenti registrati in cantina: il lo-fi come estetica compiuta",
+   "blurb": "Twenty fragments recorded in a basement: lo-fi as finished aesthetic",
    "startHere": false,
    "id": "guided-by-voices-bee-thousand",
    "artworkUrl": "https://i.discogs.com/Visq4bAO2VLOFDcFd52s4UsG-y0pQbl3c7w56IoqYn4/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Nzk3/MTQtMTQyMjgzNjIy/NC05Nzg4LmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "I Can Hear the Heart Beating as One",
    "year": 1997,
    "country": "us",
-   "blurb": "Enciclopedia sentimentale dell'indie: feedback, bossa e sussurri",
+   "blurb": "Indie's sentimental encyclopedia: feedback, bossa nova and whispers",
    "startHere": false,
    "id": "yo-la-tengo-i-can-hear-the-heart-beating-as-one",
    "artworkUrl": "https://i.discogs.com/M1f3sz-DV9VrwmlUmKURp2WB7f3Mk4qV6WIv4X30Xac/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MzA2/NS0xNjk5NjI4MzY3/LTcyMDguanBlZw.jpeg"
@@ -90,7 +91,7 @@
    "title": "Dig Me Out",
    "year": 1997,
    "country": "us",
-   "blurb": "Riot grrrl che diventa grande rock: due chitarre e urgenza pura",
+   "blurb": "Riot grrrl grows into great rock: two guitars and pure urgency",
    "startHere": false,
    "id": "sleater-kinney-dig-me-out",
    "artworkUrl": "https://i.discogs.com/NimO4wqQ304pTXYUB3z8OlKOOzT_hmFnw5MGANkQRqA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTY0/ODktMTUwMDgwMzEy/Ny01MzEzLmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Weezer (Blue Album)",
    "year": 1994,
    "country": "us",
-   "blurb": "Power pop per nerd: ritornelli perfetti e falsetto Ric Ocasek-style",
+   "blurb": "Power pop for nerds: perfect hooks and Ric Ocasek-style falsetto",
    "startHere": false,
    "id": "weezer-weezer-blue-album",
    "artworkUrl": "https://i.discogs.com/1jjPHC78FdTkgBQZessoUKUfC-SxSfBdtENfFvQ1aWY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTgw/ODcxLTE2OTczMDA3/MTktMTU4Mi5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "Siamese Dream",
    "year": 1993,
    "country": "us",
-   "blurb": "Muri di chitarre stratificate e fragilità: l'alt-rock più sontuoso",
+   "blurb": "Layered walls of guitar and fragility: alt-rock at its most lush",
    "startHere": false,
    "id": "smashing-pumpkins-siamese-dream",
    "artworkUrl": "https://i.discogs.com/pL3rARtwDDyN4-M3i5wYbdISURP73LIrP_s6vaoaZdw/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTU0/NzMtMTUxODgyNzk3/MS0xOTg3LmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "Exile in Guyville",
    "year": 1993,
    "country": "us",
-   "blurb": "Risposta traccia per traccia agli Stones: candore e sfida",
+   "blurb": "A track-by-track answer to the Stones: candor as defiance",
    "startHere": false,
    "id": "liz-phair-exile-in-guyville",
    "artworkUrl": "https://i.discogs.com/l1-Cuea6FgvOi8wFU__ByD5-6eRIRgIZHVlww_scqVo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTEz/MTMyLTE1OTYyNTg3/MTUtNjA5NS5qcGVn.jpeg"
@@ -130,7 +131,7 @@
    "title": "Rid of Me",
    "year": 1993,
    "country": "gb",
-   "blurb": "Blues scorticato da Albini: la Harvey più feroce",
+   "blurb": "Flayed blues, produced by Albini: Harvey at her fiercest",
    "startHere": false,
    "id": "pj-harvey-rid-of-me",
    "artworkUrl": "https://i.discogs.com/mwuvTfb8BczRqmkM-zgM-VFPelqwfTlPTQjVeDWJRnQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTc4/MTItMTIyNDE3MDc2/My5qcGVn.jpeg"
@@ -140,7 +141,7 @@
    "title": "Either/Or",
    "year": 1997,
    "country": "us",
-   "blurb": "Sussurri a doppia traccia: il songwriting depresso più fine del decennio",
+   "blurb": "Double-tracked whispers: the decade's finest depressive songwriting",
    "startHere": false,
    "id": "elliott-smith-either-or",
    "artworkUrl": "https://i.discogs.com/jqKEqWpv-ZxGnfzzJRz_2IOTk-JpfTOu-JtTafw27k0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNDIz/MzMtMTYwMTEyMTE5/Mi05MjYyLmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Perfect From Now On",
    "year": 1997,
    "country": "us",
-   "blurb": "Chitarre prog in formato indie: composizioni lunghe e commoventi",
+   "blurb": "Prog guitars in indie form: long, moving compositions",
    "startHere": false,
    "id": "built-to-spill-perfect-from-now-on",
    "artworkUrl": "https://i.discogs.com/4ui87NxxyH3Kvaj2CIoJ8tMmq2fapT9bqjNp7xkEgZc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzIz/MjAtMTU3Mjc4OTg1/OS03MTk3LmpwZWc.jpeg"
@@ -160,7 +161,7 @@
    "title": "Keep It Like a Secret",
    "year": 1999,
    "country": "us",
-   "blurb": "La stessa grandezza in formato canzone: immediato e generoso",
+   "blurb": "The same greatness in song form: immediate and generous",
    "startHere": false,
    "id": "built-to-spill-keep-it-like-a-secret",
    "artworkUrl": "https://i.discogs.com/kNS4moDO1PKNCmtk-Lgasad7X5ofzRPNwGacWzfYRFk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODM2/OTMtMTQ0MTc0MDc3/Mi0zMTY1LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Alien Lanes",
    "year": 1995,
    "country": "us",
-   "blurb": "28 canzoni in 41 minuti: il flusso di coscienza di Pollard",
+   "blurb": "28 songs in 41 minutes: Pollard's stream of consciousness",
    "startHere": false,
    "id": "guided-by-voices-alien-lanes",
    "artworkUrl": "https://i.discogs.com/zOTjK3xfYWQiMnVrhZ-ORw8zGXbtZnwvJfRpYh6M8fs/rs:fit/g:sm/q:90/h:598/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzQ1/MS0xMTg4NzQyMTI1/LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Pinkerton",
    "year": 1996,
    "country": "us",
-   "blurb": "Confessioni imbarazzanti stroncate all'uscita, poi rivalutate a classico",
+   "blurb": "Embarrassing confessions panned on release, later reappraised as a classic",
    "startHere": false,
    "id": "weezer-pinkerton",
    "artworkUrl": "https://i.discogs.com/0FSAWq-LCNfxWZ2IXzQozh8sYSMFbHwOKw-U7K0UmrU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNTg1/ODUtMTYzOTUwNDA2/Ny03MTg0LmpwZWc.jpeg"
@@ -190,7 +191,7 @@
    "title": "Last Splash",
    "year": 1993,
    "country": "us",
-   "blurb": "Kim Deal fuori dai Pixies: Cannonball e pop obliquo",
+   "blurb": "Kim Deal outside the Pixies: Cannonball and oblique pop",
    "startHere": false,
    "id": "the-breeders-last-splash",
    "artworkUrl": "https://i.discogs.com/2u2RJUerPkr_0gOj5sAqzOJvA86XCrTOVXDoJ4Y2sTc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjE3/OS0xMjY1NjYxOTg1/LmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Repeater",
    "year": 1990,
    "country": "us",
-   "blurb": "Etica DIY e groove post-hardcore: l'integrità fatta disco",
+   "blurb": "DIY ethics and post-hardcore groove: integrity turned into a record",
    "startHere": false,
    "id": "fugazi-repeater",
    "artworkUrl": "https://i.discogs.com/cxhvB_jjEnJq3dBoxHplLXSbkwZXX3hnOR9hLwt7VIc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MzUx/NS0xNDQ1MTY1MjQw/LTkzNTQuanBlZw.jpeg"
@@ -210,7 +211,7 @@
    "title": "Mellon Collie and the Infinite Sadness",
    "year": 1995,
    "country": "us",
-   "blurb": "Doppio megalomane: dall'orchestra al metal, l'ambizione anni novanta",
+   "blurb": "A megalomaniac double album: from orchestra to metal, nineties ambition",
    "startHere": false,
    "id": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness",
    "artworkUrl": "https://i.discogs.com/KLYa_Yy9Nj7HiZa_lnbv7oxxcM62AMcIBeGa70InPA0/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODI4/NzQtMTY5OTk4NzE1/OC00MTkyLmpwZWc.jpeg"
@@ -220,7 +221,7 @@
    "title": "Icky Mettle",
    "year": 1993,
    "country": "us",
-   "blurb": "Chitarre storte del North Carolina: l'indie rock rumoroso da manuale",
+   "blurb": "Crooked North Carolina guitars: textbook noisy indie rock",
    "startHere": false,
    "id": "archers-of-loaf-icky-mettle",
    "artworkUrl": "https://i.discogs.com/0XK3gDvpqviq1H8YMRDlgpiuDboLz-G9Y1SrwfE1bNk/rs:fit/g:sm/q:90/h:226/w:226/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTky/NjQtMTMxMTk4MDgx/OS5qcGVn.jpeg"
@@ -230,7 +231,7 @@
    "title": "Bakesale",
    "year": 1994,
    "country": "us",
-   "blurb": "Barlow al massimo della messa a fuoco: lo-fi che diventa canzone",
+   "blurb": "Barlow at his sharpest: lo-fi turned into song",
    "startHere": false,
    "id": "sebadoh-bakesale",
    "artworkUrl": "https://i.discogs.com/SKbhOabhlE3eO-yGiedr2G4oSBj3jVauxJ5PEy4rZzI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NjIw/NTQtMTcyNDUzNjQ3/NC05Mzg0LmpwZWc.jpeg"

@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Death Metal: 23 album essenziali.",
+ "intro": "Emerging from Florida's tape-trading scene in the mid-1980s, death metal pushed thrash's speed and aggression toward guttural vocals, downtuned guitars, and lyrical obsessions with mortality and gore. Chuck Schuldiner's band Death gave the genre its name and its most restless creative arc, while Morbid Angel, Obituary, and Deicide made Florida its capital. A parallel Swedish scene built its own chainsaw-guitar identity around Stockholm's Sunlight Studio.",
+ "history": "Death metal grew directly out of thrash and early extreme metal, crystallizing in Florida in the mid-1980s around Chuck Schuldiner's band Death, whose Scream Bloody Gore and Leprosy set the genre's initial vocabulary before Schuldiner pushed the sound toward increasingly technical and eventually melodic songwriting on Human, Symbolic, and The Sound of Perseverance. Morbid Angel, Obituary, and Deicide built out Florida's reputation for both technical intensity and outright blasphemy, while in England, Bolt Thrower and Carcass pursued war-themed brutality and, eventually, a more melodic register that anticipated melodic death metal entirely.\n\nA parallel Swedish scene emerged around Stockholm's Sunlight Studio, where Entombed's use of the Boss HM-2 pedal created the signature buzzsaw guitar tone that defined the Swedish sound, carried forward by Dismember and later refined into the more melodic, harmony-driven style of At the Gates, In Flames, and Dark Tranquillity, whose Gothenburg scene effectively created melodic death metal and metalcore's future toolkit. Through the 1990s and 2000s, the genre split further into increasingly technical and dissonant strains: Gorguts and Atheist pushed toward jazz-informed dissonance, Suffocation and Immolation built New York's brutal-technical school, Cannibal Corpse became death metal's most commercially visible face, and Nile's Egyptological maximalism and Demilich's alien, gurgling originality showed just how far the genre's musical vocabulary could stretch while still answering to the death metal name.",
  "albums": [
   {
    "artist": "Death",
    "title": "Symbolic",
    "year": 1995,
    "country": "us",
-   "blurb": "Melodia, tecnica e scrittura: il testamento più perfetto di Schuldiner",
+   "blurb": "Melody, technique, and songwriting: Schuldiner's most perfect testament",
    "id": "death-symbolic",
    "artworkUrl": "https://i.discogs.com/Y4GTjY9hHe-sAIp1pZPyRGtn86XJB26uaZ2jsPW9b1k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMjYw/MTEtMTY0NDUyMzIx/Ny0zOTkxLmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Altars of Madness",
    "year": 1989,
    "country": "us",
-   "blurb": "Il big bang del death metal: caos controllato e riff luciferini",
+   "blurb": "The big bang of death metal: controlled chaos and luciferian riffs",
    "startHere": true,
    "id": "morbid-angel-altars-of-madness",
    "artworkUrl": "https://i.discogs.com/OkIpoPPEXNEds0ljtJ_RLlQVpyRKYpkwRsn9VbChgDc/rs:fit/g:sm/q:90/h:587/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjM3/Ny0xNTU2NDYzMzIx/LTc0MjMuanBlZw.jpeg"
@@ -33,7 +34,7 @@
    "title": "Left Hand Path",
    "year": 1990,
    "country": "se",
-   "blurb": "Il suono motosega del pedale HM-2: nasce la scuola svedese",
+   "blurb": "The HM-2 pedal's chainsaw sound: the Swedish school is born",
    "id": "entombed-left-hand-path",
    "artworkUrl": "https://i.discogs.com/6VtaslSJP91ry66kJUiWVUlSL-8zUwEFqbB5V6Qc5Bg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzI4/NC0xNzYxNzIzMzUz/LTE5ODIuanBlZw.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Slaughter of the Soul",
    "year": 1995,
    "country": "se",
-   "blurb": "Göteborg in 34 minuti: genera metalcore e melodeath moderni",
+   "blurb": "Gothenburg in 34 minutes: spawns modern metalcore and melodeath",
    "id": "at-the-gates-slaughter-of-the-soul",
    "artworkUrl": "https://i.discogs.com/evLYM716bB2TbUxi8oHH_TY7cbEVdpX1Jw_MV-snV74/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTM1/MzEtMTQwOTg2MTUy/NC03Mzc4LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Human",
    "year": 1991,
    "country": "us",
-   "blurb": "Svolta tecnica con sezione ritmica jazz: il death diventa adulto",
+   "blurb": "A technical turn with a jazz rhythm section: death metal grows up",
    "startHere": false,
    "id": "death-human",
    "artworkUrl": "https://i.discogs.com/ZE6DLY7rJ2FCCBjYe1-s3E-rtwVKkgTIecWsKO_yGAI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3Mzg1/OS0xNDMyNDk3MDA3/LTU5NzcuanBlZw.jpeg"
@@ -61,7 +62,7 @@
    "title": "Blessed Are the Sick",
    "year": 1991,
    "country": "us",
-   "blurb": "Più lento e maestoso: il death come liturgia oscura",
+   "blurb": "Slower and more majestic: death metal as dark liturgy",
    "startHere": false,
    "id": "morbid-angel-blessed-are-the-sick",
    "artworkUrl": "https://i.discogs.com/SKfxK4gXyR77kHcq_KvJ4kDALvVIc19fd6BOEalgEW4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODMy/MS0xNzE5MjYxOTA0/LTUzMzIuanBlZw.jpeg"
@@ -71,7 +72,7 @@
    "title": "Cause of Death",
    "year": 1990,
    "country": "us",
-   "blurb": "Groove paludoso della Florida e il ruggito inimitabile di Tardy",
+   "blurb": "Florida's swampy groove and Tardy's inimitable growl",
    "startHere": false,
    "id": "obituary-cause-of-death",
    "artworkUrl": "https://i.discogs.com/qD-T5KAnigzxGms_omwCb3sDsjAuhezHkR6kkYggI0s/rs:fit/g:sm/q:90/h:586/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzIy/NC0xNTU2NDY1NTY4/LTMzNDIuanBlZw.jpeg"
@@ -81,7 +82,7 @@
    "title": "Realm of Chaos",
    "year": 1989,
    "country": "gb",
-   "blurb": "Death metal come guerra di trincea: riff carro armato, zero fronzoli",
+   "blurb": "Death metal as trench warfare: tank-like riffs, zero frills",
    "startHere": false,
    "id": "bolt-thrower-realm-of-chaos",
    "artworkUrl": "https://i.discogs.com/8GX2GuZKHoByR3QV0VM810oZmWpRPfDB8kga2Oi2sLA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDkw/MDQ4LTE2MTA0MzQ5/OTgtNzM4Mi5qcGVn.jpeg"
@@ -91,7 +92,7 @@
    "title": "Heartwork",
    "year": 1993,
    "country": "gb",
-   "blurb": "Il death melodico nasce qui: chitarre gemelle ed eleganza chirurgica",
+   "blurb": "Melodic death metal is born here: twin guitars and surgical elegance",
    "startHere": false,
    "id": "carcass-heartwork",
    "artworkUrl": "https://i.discogs.com/vHpYSylH0hzYetsHF1WHrYiPvR7U2juiWcRrOvgLbvs/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzAy/MDktMTM1OTQxODY5/Ny01MTYxLmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Obscura",
    "year": 1998,
    "country": "ca",
-   "blurb": "Il death decostruito: dissonanza radicale che apre un intero filone",
+   "blurb": "Death metal deconstructed: radical dissonance that opens a whole subgenre",
    "startHere": false,
    "id": "gorguts-obscura",
    "artworkUrl": "https://i.discogs.com/rlMlaYRC50ulaZKxvBL4GM3artq0kx5RT5V-oJaqGl4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzk0/NjYtMTMzOTUyNzQ0/OS00MTEzLmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "Leprosy",
    "year": 1988,
    "country": "us",
-   "blurb": "Il death primitivo trova struttura: Schuldiner detta le regole",
+   "blurb": "Primitive death metal finds structure: Schuldiner sets the rules",
    "startHere": false,
    "id": "death-leprosy",
    "artworkUrl": "https://i.discogs.com/HD0pwwi0BXLd9rXD0okz_rJG8ESCwdAHZ1fXxCMzE4c/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODE1/NC0xNDg0NjY5Nzk1/LTI3NzQuanBlZw.jpeg"
@@ -121,7 +122,7 @@
    "title": "The Sound of Perseverance",
    "year": 1998,
    "country": "us",
-   "blurb": "L'ultimo capitolo: progressivo, virtuoso, commiato di un fondatore",
+   "blurb": "The final chapter: progressive, virtuosic, a founder's farewell",
    "startHere": false,
    "id": "death-the-sound-of-perseverance",
    "artworkUrl": "https://i.discogs.com/ubsbdeG9dc8j151OoRR4fPHk8p_k6KtJgA5wxTtSiRg/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjIx/MzItMTM3NDQzNjQ1/Ni0zMzUwLmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "Like an Ever Flowing Stream",
    "year": 1991,
    "country": "se",
-   "blurb": "Stoccolma seconda ondata: melodia funerea e chitarre seghettate",
+   "blurb": "Stockholm's second wave: funereal melody and serrated guitars",
    "startHere": false,
    "id": "dismember-like-an-ever-flowing-stream",
    "artworkUrl": "https://i.discogs.com/PC_p3gjpA7dNMbs8I3lYcW6H7Ez3D_6l-YzEolP_qjM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MzU2/OC0xMzg5Mjc0Nzk2/LTI5OTMuanBlZw.jpeg"
@@ -141,7 +142,7 @@
    "title": "Mental Funeral",
    "year": 1991,
    "country": "us",
-   "blurb": "Death-doom malato e strisciante: l'orrore senza velocità",
+   "blurb": "Sick, crawling death-doom: horror without speed",
    "startHere": false,
    "id": "autopsy-mental-funeral",
    "artworkUrl": "https://i.discogs.com/cFxUlOVbiyGFTE-X0Tf9rausEAY150s7KP9MYXe5TgE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDQ0/OS0xMzk5OTAzMTQ3/LTkyMzIuanBlZw.jpeg"
@@ -151,7 +152,7 @@
    "title": "Tomb of the Mutilated",
    "year": 1992,
    "country": "us",
-   "blurb": "Il brutal death portato al grande pubblico: Hammer Smashed Face inclusa",
+   "blurb": "Brutal death metal reaches the mainstream: Hammer Smashed Face included",
    "startHere": false,
    "id": "cannibal-corpse-tomb-of-the-mutilated",
    "artworkUrl": "https://i.discogs.com/VjsonPOwxz7s1_0uAb7b5pJu1BxAFcfFkRpxDFjWbd8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDMw/NS0xMzQwNDYzNDYy/LTM2NzQuanBlZw.jpeg"
@@ -161,7 +162,7 @@
    "title": "Deicide",
    "year": 1990,
    "country": "us",
-   "blurb": "Blasfemia in formato compatto: il debutto più cattivo della Florida",
+   "blurb": "Blasphemy in compact form: Florida's most vicious debut",
    "startHere": false,
    "id": "deicide-deicide",
    "artworkUrl": "https://i.discogs.com/emU9XcALshHE82HORx93HtSQuwvQ90zBfl9QRqAN1c8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzUw/NC0xNTU3NDIwMDk4/LTcxMTEuanBlZw.jpeg"
@@ -171,7 +172,7 @@
    "title": "The Jester Race",
    "year": 1996,
    "country": "se",
-   "blurb": "Melodia folk e chitarre armonizzate: l'altro volto di Göteborg",
+   "blurb": "Folk melody and harmonized guitars: the other face of Gothenburg",
    "startHere": false,
    "id": "in-flames-the-jester-race",
    "artworkUrl": "https://i.discogs.com/4_UGeRbDd5nYcfr_B0AkcF6LppqA35jGpZvz9NBhbyU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTkz/Mi0xNTMyMjA2OTY4/LTYwNDUuanBlZw.jpeg"
@@ -181,7 +182,7 @@
    "title": "The Gallery",
    "year": 1995,
    "country": "se",
-   "blurb": "Il melodeath più raffinato della triade svedese",
+   "blurb": "The most refined melodeath of the Swedish triad",
    "startHere": false,
    "id": "dark-tranquillity-the-gallery",
    "artworkUrl": "https://i.discogs.com/a5QicRRwNGX7JITKBo49x7QhuQrChujuLpaq_xYdSt0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzY2/MC0xNjc5OTc0Mjk5/LTM0MDkuanBlZw.jpeg"
@@ -191,7 +192,7 @@
    "title": "Effigy of the Forgotten",
    "year": 1991,
    "country": "us",
-   "blurb": "Il brutal-tech di New York: slam e complessità, scuola per centinaia",
+   "blurb": "New York's brutal-tech: slam and complexity, a school for hundreds",
    "startHere": false,
    "id": "suffocation-effigy-of-the-forgotten",
    "artworkUrl": "https://i.discogs.com/cmefAMOb-hfHu8m0QfG7mG37aXskOQQq66U0Uto2Kkc/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTI2/MjktMTIyNzI2NTkw/NS5qcGVn.jpeg"
@@ -201,7 +202,7 @@
    "title": "Close to a World Below",
    "year": 2000,
    "country": "us",
-   "blurb": "Death dissonante e antireligioso: architetture oblique da maestri",
+   "blurb": "Dissonant, anti-religious death metal: oblique architecture from masters",
    "startHere": false,
    "id": "immolation-close-to-a-world-below",
    "artworkUrl": "https://i.discogs.com/dZycovzeg39bn9eqUsWRqTllwCXlNdeeXD4lBb4GyzI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTUz/NS0xMTI4MDgzNDA3/LmpwZWc.jpeg"
@@ -211,7 +212,7 @@
    "title": "Annihilation of the Wicked",
    "year": 2005,
    "country": "us",
-   "blurb": "Egittologia e tecnica estrema: il death monumentale anni 2000",
+   "blurb": "Egyptology and extreme technique: monumental death metal of the 2000s",
    "startHere": false,
    "id": "nile-annihilation-of-the-wicked",
    "artworkUrl": "https://i.discogs.com/LuXVMz8Qruus7hU-9G_OHdpSkKB1EJ5AJl3jZwOevxI/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTU5/MS0xNDcxODA4MDgz/LTc3NjIuanBlZw.jpeg"
@@ -221,7 +222,7 @@
    "title": "Nespithe",
    "year": 1993,
    "country": "fi",
-   "blurb": "Alieno, gorgogliante, unico: il culto finlandese per eccellenza",
+   "blurb": "Alien, gurgling, unique: the Finnish cult favorite par excellence",
    "startHere": false,
    "id": "demilich-nespithe",
    "artworkUrl": "https://i.discogs.com/8lpsMfskulsgQTjTWYRof28JWaLFK2zeWJi7zFsiMA8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjIw/MzUtMTU3OTM5MTQ5/Ny0zNjAxLmpwZWc.jpeg"
@@ -231,7 +232,7 @@
    "title": "Unquestionable Presence",
    "year": 1991,
    "country": "us",
-   "blurb": "Jazz-death pionieristico: swing e brutalità in equilibrio impossibile",
+   "blurb": "Pioneering jazz-death: swing and brutality in impossible balance",
    "startHere": false,
    "id": "atheist-unquestionable-presence",
    "artworkUrl": "https://i.discogs.com/PvQ_660IcWjPiRkOBxIhztnaJuv-cJVS5eLvSu0Cx1A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDE1/OTUtMTMzNTE4NDQ5/Ni5qcGVn.jpeg"

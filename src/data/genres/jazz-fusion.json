@@ -7,7 +7,7 @@
   "accent": "#2b5c8a",
   "fg": "#0d1b26"
  },
- "intro": "The moment jazz plugged in. From Miles Davis' electric séances to the virtuoso engine rooms of Weather Report, Mahavishnu and Casiopea — complexity played with rock's voltage and funk's pulse.",
+ "intro": "Jazz fusion emerged in the late 1960s when jazz musicians plugged in, absorbing rock's amplified voltage and funk's rhythmic pulse without abandoning improvisational complexity. Miles Davis' electric experiments opened the floodgates, and a generation of virtuoso bandleaders built entire ensembles around the hybrid. The genre prized technical mastery and studio ambition in equal measure, expanding jazz's vocabulary through electronics, odd meters and global influence.",
  "albums": [
   {
    "id": "bitches-brew",
@@ -160,5 +160,6 @@
    "appleMusicUrl": "https://music.apple.com/us/album/casiopea/1535034715",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/3b/f9/223bf969-6836-e8f1-b1a6-8d785be61a16/4582290414218.jpg/600x600bb.jpg"
   }
- ]
+ ],
+ "history": "Miles Davis' In a Silent Way (1969) and Bitches Brew (1970) supplied the ignition point, pairing electric keyboards and rock rhythm sections with jazz's improvisational freedom and studio techniques like tape editing and overdubbing. Sidemen from those sessions scattered to found the genre's defining bands: John McLaughlin's Mahavishnu Orchestra brought guitar-hero intensity and odd time signatures, Chick Corea's Return to Forever paired Latin and progressive rock textures with virtuoso interplay, and Joe Zawinul and Wayne Shorter's Weather Report became fusion's most influential unit, later anchored by bassist Jaco Pastorius's revolutionary fretless technique.\n\nHerbie Hancock's Head Hunters pulled the genre toward funk and commercial crossover, while Frank Zappa pursued a stranger, more compositionally rigorous fusion of his own. The style radiated internationally through the 1970s and beyond, from Jean-Luc Ponty's French prog-fusion to Japan's Casiopea, who fused the idiom with city pop sheen, cementing jazz fusion's legacy as a genre defined by virtuosity, electricity and genre-blind ambition."
 }

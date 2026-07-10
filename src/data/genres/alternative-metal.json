@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Alternative Metal: 15 album essenziali.",
+ "intro": "Alternative metal broke down the wall between heavy riffs and everything else — funk, rap, art rock, hardcore — refusing metal's genre purity in favor of collision and reinvention. Built through the late 1980s and 1990s by bands like Faith No More, Rage Against the Machine and Living Colour, it made crossover itself the point.",
+ "history": "The genre's foundations were laid by San Francisco's Faith No More, whose 1989 breakthrough The Real Thing fused funk, rap and metal into something no single scene could claim, and by New York's Living Colour, whose virtuosic, politically charged Vivid brought Black musicians to metal's commercial forefront. Rage Against the Machine's 1992 debut fused Tom Morello's turntablism-inspired guitar textures with Zack de la Rocha's revolutionary rhetoric, turning rap-metal into a vehicle for explicit political confrontation rather than novelty.\n\nThroughout the 1990s the sound diversified rapidly: Primus and Mr. Bungle pushed it toward absurdist, avant-garde extremes, Alice in Chains and Life of Agony brought grunge-adjacent melancholy, and Tool's early records hinted at the progressive ambition that would define their later career. Deftones eventually took the alt-metal template furthest from its roots, layering shoegaze atmosphere and sensuality over crushing riffs on White Pony, still considered the genre's artistic high point. The style's restless hybridity directly seeded nu metal's commercial explosion in the late 1990s, even as its more art-damaged wing, carried by Deftones and Tool, proved alt-metal could keep evolving long after its original crossover peers had faded.",
  "albums": [
   {
    "artist": "Faith No More",
    "title": "Angel Dust",
    "year": 1992,
    "country": "us",
-   "blurb": "Il disco alternative metal per antonomasia: pop malato e sperimentazione",
+   "blurb": "The definitive alternative metal record: sick pop and experimentation",
    "startHere": true,
    "id": "faith-no-more-angel-dust",
    "artworkUrl": "https://i.discogs.com/3SEqW1bpJ1G2fJwHBVyaI_-AXoGA-7xpsjjrs-PzORk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTA5/MDItMTQ0NTE5MDQy/MS0xMTk5LmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "White Pony",
    "year": 2000,
    "country": "us",
-   "blurb": "Shoegaze e pesantezza sensuale: l'alt metal come arte, punto più alto",
+   "blurb": "Shoegaze and sensual heaviness: alt metal as art, at its peak",
    "id": "deftones-white-pony",
    "artworkUrl": "https://i.discogs.com/4TwSsMegRurbHdwexYbPbXCC84-ZFZJd_IxXuBKesow/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDgz/MjAtMTI4NDYxMDI0/Mi5qcGVn.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Rage Against the Machine",
    "year": 1992,
    "country": "us",
-   "blurb": "Rap metal come insurrezione: i riff di Morello e la furia di de la Rocha",
+   "blurb": "Rap metal as insurrection: Morello's riffs and de la Rocha's fury",
    "id": "rage-against-the-machine-rage-against-the-machine",
    "artworkUrl": "https://i.discogs.com/b7mfQOAKwu6kFsrAX23m7ocCNX1_mql_mdlQlpR6BWM/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNzMw/MjMtMTU3ODI1Njky/OS0yODkwLmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "The Real Thing",
    "year": 1989,
    "country": "us",
-   "blurb": "Funk, rap e metal con Patton: il crossover si fa songwriting",
+   "blurb": "Funk, rap and metal with Patton: crossover becomes songwriting",
    "startHere": false,
    "id": "faith-no-more-the-real-thing",
    "artworkUrl": "https://i.discogs.com/v9ZMpEuDaxxwFrZSUn6Xx6tw9olUHVqoRX1R8XlmBCM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzM3/MS0xNDg2MDc1MDc2/LTgyMjAuanBlZw.jpeg"
@@ -52,7 +53,7 @@
    "title": "Vivid",
    "year": 1988,
    "country": "us",
-   "blurb": "Funk metal virtuoso e politico: Cult of Personality come vessillo",
+   "blurb": "Virtuosic, political funk metal: Cult of Personality as banner",
    "startHere": false,
    "id": "living-colour-vivid",
    "artworkUrl": "https://i.discogs.com/-O7zpMSTxR-35MTMjuTCCPq8_ZnLmQRYy5riSGO8yK0/rs:fit/g:sm/q:90/h:598/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDA4/MTgtMTE5NTMzOTc0/NS5qcGVn.jpeg"
@@ -62,7 +63,7 @@
    "title": "Facelift",
    "year": 1990,
    "country": "us",
-   "blurb": "Il debutto: Man in the Box e la cupezza già a fuoco",
+   "blurb": "The debut: Man in the Box and a darkness already fully in focus",
    "startHere": false,
    "id": "alice-in-chains-facelift",
    "artworkUrl": "https://i.discogs.com/mMNjA5sffMyL3MSq7TZWRpM2kwKrlnHEZfAjjAg00FM/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTky/NTEyLTE2MDUzNzQ4/NTgtMTIzNi5qcGVn.jpeg"
@@ -72,7 +73,7 @@
    "title": "Sailing the Seas of Cheese",
    "year": 1991,
    "country": "us",
-   "blurb": "Basso mutante e assurdo: il funk metal senza copie possibili",
+   "blurb": "Mutant bass and absurdity: funk metal with no possible copies",
    "startHere": false,
    "id": "primus-sailing-the-seas-of-cheese",
    "artworkUrl": "https://i.discogs.com/AipL4O8nJrhQSH8DtQrBy_g-TwEFkRlcvc3SGlWosbA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODg4/MzMtMTQ2NzcxNDI3/My00MzYyLmpwZWc.jpeg"
@@ -82,7 +83,7 @@
    "title": "Mr. Bungle",
    "year": 1991,
    "country": "us",
-   "blurb": "Circo, ska e death: Patton e il caos organizzato",
+   "blurb": "Circus, ska and death metal: Patton and organized chaos",
    "startHere": false,
    "id": "mr-bungle-mr-bungle",
    "artworkUrl": "https://i.discogs.com/2O6vvl2-Rz3UZx_GStQKbIehWswFLyG2abiss_8upN0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDEw/ODYtMTQxODMyMTk4/MC05MTkzLmpwZWc.jpeg"
@@ -92,7 +93,7 @@
    "title": "River Runs Red",
    "year": 1993,
    "country": "us",
-   "blurb": "Concept tra hardcore e melodia: il culto di Brooklyn",
+   "blurb": "A concept album between hardcore and melody: Brooklyn's cult record",
    "startHere": false,
    "id": "life-of-agony-river-runs-red",
    "artworkUrl": "https://i.discogs.com/Wwt1CbnvM0sZ7sHae5YImRh3GxUsrmM0KKyHpxrM688/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxOTgz/NzctMTU3MDc0MzMy/MS02NTUyLmpwZWc.jpeg"
@@ -102,7 +103,7 @@
    "title": "Undertow",
    "year": 1993,
    "country": "us",
-   "blurb": "Il debutto: alt metal ossessivo prima della trasfigurazione prog",
+   "blurb": "The debut: obsessive alt metal before the progressive transfiguration",
    "startHere": false,
    "id": "tool-undertow",
    "artworkUrl": "https://i.discogs.com/tuiz6GMPldn1u7q362_T-Pomhyfn6frvk_Px__UqcD0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTc1/OTgtMTM4NzEwNzE3/Mi0xNzI0LmpwZWc.jpeg"
@@ -112,7 +113,7 @@
    "title": "Troublegum",
    "year": 1994,
    "country": "gb",
-   "blurb": "Punk-metal nordirlandese: ganci pop e nervi scoperti",
+   "blurb": "Northern Irish punk-metal: pop hooks and raw nerves",
    "startHere": false,
    "id": "therapy-troublegum",
    "artworkUrl": "https://i.discogs.com/kfobngDtt8Xejcqkw-Be2Uu90ZEIB_bo7KmabvQm9Es/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODA4/NDQ1LTE2MTU2ODQ5/MjgtNTEwNi5qcGVn.jpeg"
@@ -122,7 +123,7 @@
    "title": "King for a Day... Fool for a Lifetime",
    "year": 1995,
    "country": "us",
-   "blurb": "Schizofrenia stilistica assoluta: dal country all'hardcore in un disco",
+   "blurb": "Absolute stylistic schizophrenia: from country to hardcore in one record",
    "startHere": false,
    "id": "faith-no-more-king-for-a-day-fool-for-a-lifetime",
    "artworkUrl": "https://i.discogs.com/tzbfsOfqA2DNxttjATEx4THS3A2iUZ5rerUUAxBuMSc/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDU1/NDItMTM4NzE5OTUy/Mi00NzE1LmpwZWc.jpeg"
@@ -132,7 +133,7 @@
    "title": "The Battle of Los Angeles",
    "year": 1999,
    "country": "us",
-   "blurb": "La macchina rodata: groove e slogan al massimo peso",
+   "blurb": "The machine fully tuned: groove and slogans at maximum weight",
    "startHere": false,
    "id": "rage-against-the-machine-the-battle-of-los-angeles",
    "artworkUrl": "https://i.discogs.com/aquyrESKiM5u0AFuFVRvlxkf26OLnngcNIDzu2LM1nk/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTc0/NDgwLTE1Mzc4ODk1/MTgtMTI2My5qcGVn.jpeg"
@@ -142,7 +143,7 @@
    "title": "Mer de Noms",
    "year": 2000,
    "country": "us",
-   "blurb": "Il lato melodico di Keenan: alt metal elegante e arioso",
+   "blurb": "Keenan's melodic side: elegant, airy alt metal",
    "startHere": false,
    "id": "a-perfect-circle-mer-de-noms",
    "artworkUrl": "https://i.discogs.com/sMgINNlz_KXC0KGLVyBauZILX80WBzBJ2ROijUp_8rM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTQ0/OC0xMzQ3MTE2MDI5/LTYyNjIuanBlZw.jpeg"
@@ -152,7 +153,7 @@
    "title": "Diamond Eyes",
    "year": 2010,
    "country": "us",
-   "blurb": "La rinascita dopo la tragedia: pesantezza luminosa",
+   "blurb": "Rebirth after tragedy: luminous heaviness",
    "startHere": false,
    "id": "deftones-diamond-eyes",
    "artworkUrl": "https://i.discogs.com/0dQDQK1aYpqkm3ZeQepOQ5qgVgxj-T8CqtsqDQfpvTY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODI5/MjAzLTE2Mjg3MjA2/NTktOTgyMy5qcGVn.jpeg"

@@ -7,14 +7,14 @@
   "accent": "#e74c3c",
   "fg": "#1a1a1a"
  },
- "intro": "Golden Age & East Coast: 25 album essenziali.",
+ "intro": "Hip-hop's late-1980s to mid-1990s golden age turned New York's boroughs into rival laboratories of lyrical technique, sample-based production, and street storytelling. Eric B. & Rakim redefined flow and rhyme structure in 1987, and by the mid-1990s Nas, The Notorious B.I.G., and Wu-Tang Clan had pushed East Coast rap into its most narratively and technically ambitious form. Boom-bap drums, jazz and soul samples, and dense wordplay defined an era widely considered hip-hop's creative peak.",
  "albums": [
   {
    "artist": "Nas",
    "title": "Illmatic",
    "year": 1994,
    "country": "us",
-   "blurb": "Dieci tracce perfette: il vertice assoluto della scrittura rap",
+   "blurb": "Ten perfect tracks: the absolute peak of rap songwriting",
    "id": "nas-illmatic",
    "artworkUrl": "https://i.discogs.com/URbHPCy0MCWHRZDgwx_sC3iOz_9DPt9JQNwlCiBvSG8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTUx/Ny0xMzk2Mjg0MzQ2/LTczODIuanBlZw.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Paid in Full",
    "year": 1987,
    "country": "us",
-   "blurb": "Rakim rivoluziona flow e metrica: prima e dopo questo disco",
+   "blurb": "Rakim revolutionizes flow and meter: rap before and after this record",
    "startHere": true,
    "id": "eric-b-rakim-paid-in-full",
    "artworkUrl": "https://i.discogs.com/rCZ4d11YJmHIrdyHOW09gp9D4_LYilsGCyi9T4tvDgM/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMDY2/MzYtMTc0NjYyNzQ1/MC02ODg4LmpwZWc.jpeg"
@@ -33,7 +33,7 @@
    "title": "Enter the Wu-Tang (36 Chambers)",
    "year": 1993,
    "country": "us",
-   "blurb": "Nove MC, kung fu e soul polveroso: RZA rifonda New York",
+   "blurb": "Nine MCs, kung fu, and dusty soul: RZA refounds New York",
    "id": "wu-tang-clan-enter-the-wu-tang-36-chambers",
    "artworkUrl": "https://i.discogs.com/JVtYto3PpCrhttx7V3aR09GKcOlPw4SE8RYrdxaWPTk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzc0/OS0xMTg1MTM0MTM1/LmpwZWc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Ready to Die",
    "year": 1994,
    "country": "us",
-   "blurb": "Narrativa cinematografica e flow impeccabile: Brooklyn al centro del mondo",
+   "blurb": "Cinematic storytelling and flawless flow: Brooklyn at the center of the world",
    "id": "the-notorious-b-i-g-ready-to-die",
    "artworkUrl": "https://i.discogs.com/x53zObMAOY-SawNQV8qWAvq5KH3WdXmu7oMUj9NdW4E/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQ0/Nzk1LTE2NzY2MzYx/MTAtNTc0NS5qcGVn.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Liquid Swords",
    "year": 1995,
    "country": "us",
-   "blurb": "Il solista Wu più affilato: scacchi, lame e beat gelidi di RZA",
+   "blurb": "The sharpest Wu soloist: chess, blades, and RZA's icy beats",
    "id": "gza-liquid-swords",
    "artworkUrl": "https://i.discogs.com/lLDsxDsstHQBB-4AZabDV-b73W9cJ1rGmBDl0kGDqA0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjMw/MDUtMTM1ODkxOTIw/OC05OTEyLmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Only Built 4 Cuban Linx...",
    "year": 1995,
    "country": "us",
-   "blurb": "Il mafioso rap definitivo: cinema criminale in purple tape",
+   "blurb": "The definitive mafioso rap record: crime cinema on purple tape",
    "startHere": false,
    "id": "raekwon-only-built-4-cuban-linx",
    "artworkUrl": "https://i.discogs.com/XQdSULhxhGszaU6tOGnjoeqQNDqW-W7KpSbT93BOwkg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTY5/Ny0xNTA0NDM4NzU3/LTM0OTguanBlZw.jpeg"
@@ -70,7 +70,7 @@
    "title": "Reasonable Doubt",
    "year": 1996,
    "country": "us",
-   "blurb": "L'esordio più elegante del rap hustler: già maturo, mai superato da lui",
+   "blurb": "The most elegant hustler-rap debut: already mature, never topped by him",
    "startHere": false,
    "id": "jay-z-reasonable-doubt",
    "artworkUrl": "https://i.discogs.com/n5pJGyZZzPhCoTjw8t-RtJjJXLzuoX2MSouolvZsQK4/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzAy/MS0xNjg4OTA3NjEw/LTE3MzguanBlZw.jpeg"
@@ -80,7 +80,7 @@
    "title": "Criminal Minded",
    "year": 1987,
    "country": "us",
-   "blurb": "KRS-One e Scott La Rock: il progenitore di hardcore e gangsta",
+   "blurb": "KRS-One and Scott La Rock: the progenitor of hardcore and gangsta rap",
    "startHere": false,
    "id": "boogie-down-productions-criminal-minded",
    "artworkUrl": "https://i.discogs.com/iKG3Y821V4w8ZThd9IrP9VvivxIdfgXSsxhU4-9xQzU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODg0/MDYtMTU5NzE4MzEw/Ny0yMjg0LmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "Long Live the Kane",
    "year": 1988,
    "country": "us",
-   "blurb": "Velocità, charme e Marley Marl: il tecnico più imitato dell'epoca",
+   "blurb": "Speed, charm, and Marley Marl: the era's most imitated technician",
    "startHere": false,
    "id": "big-daddy-kane-long-live-the-kane",
    "artworkUrl": "https://i.discogs.com/vkMSZffepJKtV4n0G0sbBjMSPru3sDH67lrAOwO-kE4/rs:fit/g:sm/q:90/h:490/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MzI1/MS0xMTc2MzE5MDY3/LmpwZWc.jpeg"
@@ -100,7 +100,7 @@
    "title": "The Great Adventures of Slick Rick",
    "year": 1988,
    "country": "us",
-   "blurb": "Il più grande narratore del rap: Children's Story è scuola pura",
+   "blurb": "Rap's greatest storyteller: Children's Story is a pure master class",
    "startHere": false,
    "id": "slick-rick-the-great-adventures-of-slick-rick",
    "artworkUrl": "https://i.discogs.com/nv8roC5QhdQRMIFgdhYbuQLCBl7eAwKQMKcJPH_RWsg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjE0/Ni0xMzA2NDA4NzEz/LmpwZWc.jpeg"
@@ -110,7 +110,7 @@
    "title": "Critical Beatdown",
    "year": 1988,
    "country": "us",
-   "blurb": "Kool Keith e Ced-Gee: campionamenti SP-1200 avanti di dieci anni",
+   "blurb": "Kool Keith and Ced-Gee: SP-1200 sampling a decade ahead of its time",
    "startHere": false,
    "id": "ultramagnetic-mc-s-critical-beatdown",
    "artworkUrl": "https://i.discogs.com/6dQkb2d9G55tNSvB3KTcd8Tf864iVAPWE3triaeE1sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTg2/NC0xNDczMjMxNjg3/LTg0OTYuanBlZw.jpeg"
@@ -120,7 +120,7 @@
    "title": "Breaking Atoms",
    "year": 1991,
    "country": "us",
-   "blurb": "Large Professor produttore-chiave e il debutto su disco di Nas",
+   "blurb": "Key producer Large Professor, and Nas's recorded debut",
    "startHere": false,
    "id": "main-source-breaking-atoms",
    "artworkUrl": "https://i.discogs.com/U5YHThK9u9kuduDntIT-ghQ-5rWl2V1TQ8UkyrDmHR0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODEz/Njk2LTE2MzA1MDk5/NDMtOTE5MS5qcGVn.jpeg"
@@ -130,7 +130,7 @@
    "title": "Moment of Truth",
    "year": 1998,
    "country": "us",
-   "blurb": "Guru e Premier al culmine: il boom bap come forma classica",
+   "blurb": "Guru and Premier at their peak: boom bap as a classical form",
    "startHere": false,
    "id": "gang-starr-moment-of-truth",
    "artworkUrl": "https://i.discogs.com/a_iuIm9bw4QpzAiTsc_Skmldj3RDoqT7qIk8EvFlYYY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjQ3/MC0xNjc4NzkxMzE5/LTk0OTYuanBlZw.jpeg"
@@ -140,7 +140,7 @@
    "title": "Supreme Clientele",
    "year": 2000,
    "country": "us",
-   "blurb": "Surrealismo verbale e soul accelerato: la seconda vita del Wu",
+   "blurb": "Verbal surrealism and sped-up soul: the Wu's second life",
    "startHere": false,
    "id": "ghostface-killah-supreme-clientele",
    "artworkUrl": "https://i.discogs.com/QH_jaW4hXDSPgjKMpiWF7VleumLPcEfnK4x9CzJ6X6w/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTAy/MDctMTM0ODEzMzQw/NS0zNDAyLmpwZWc.jpeg"
@@ -150,7 +150,7 @@
    "title": "Follow the Leader",
    "year": 1988,
    "country": "us",
-   "blurb": "Il seguito alza la posta tecnica: Rakim in volo supersonico",
+   "blurb": "The follow-up raises the technical stakes: Rakim in supersonic flight",
    "startHere": false,
    "id": "eric-b-rakim-follow-the-leader",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/ca/ab/53caabae-f289-5265-c483-0e1ff454858f/00602547742131.rgb.jpg/600x600bb.jpg",
@@ -161,7 +161,7 @@
    "title": "Strictly Business",
    "year": 1988,
    "country": "us",
-   "blurb": "Funk campionato e flow rilassato: il business del duo di Long Island",
+   "blurb": "Sampled funk and a relaxed flow: the Long Island duo's business",
    "startHere": false,
    "id": "epmd-strictly-business",
    "artworkUrl": "https://i.discogs.com/zA27kRtIj4gxRmQa7KvY_FmY6PfuxV0wZSWj-MKd5_M/rs:fit/g:sm/q:90/h:571/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MDQ0/LTEyMzYxNjY0NzYu/anBlZw.jpeg"
@@ -171,7 +171,7 @@
    "title": "Step in the Arena",
    "year": 1991,
    "country": "us",
-   "blurb": "Il primo grande disco del duo: scratch e filosofia da strada",
+   "blurb": "The duo's first great album: scratching and street philosophy",
    "startHere": false,
    "id": "gang-starr-step-in-the-arena",
    "artworkUrl": "https://i.discogs.com/U_OSc2WxsDV3_rRTELyolpJVibdR_WAZkLAKbbv6WNc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTg5/MC0xMTU5Mzc1NzQx/LmpwZWc.jpeg"
@@ -181,7 +181,7 @@
    "title": "Return to the 36 Chambers",
    "year": 1995,
    "country": "us",
-   "blurb": "Il jolly del Wu: sguaiato, geniale, irripetibile",
+   "blurb": "The Wu's wildcard: brash, brilliant, unrepeatable",
    "startHere": false,
    "id": "ol-dirty-bastard-return-to-the-36-chambers",
    "artworkUrl": "https://i.discogs.com/UYAeifpYMEp6RVXtCXbXuLRoBITQ2eqkWr9GDtdOWP8/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTUx/OC0xMDgwNTc3OTk4/LmpwZw.jpeg"
@@ -191,7 +191,7 @@
    "title": "Whut? Thee Album",
    "year": 1992,
    "country": "us",
-   "blurb": "Funk sporco di Erick Sermon e umorismo tossico del New Jersey",
+   "blurb": "Erick Sermon's dirty funk and New Jersey's toxic humor",
    "startHere": false,
    "id": "redman-whut-thee-album",
    "artworkUrl": "https://i.discogs.com/zXFM5kWXB5NM0rTyCL6Z6t4vLAp3cqOsazXlhMNO_W4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDU0/NC0xNDc3NTA1MjMz/LTcxNjYuanBlZw.jpeg"
@@ -201,7 +201,7 @@
    "title": "Live and Let Die",
    "year": 1992,
    "country": "us",
-   "blurb": "Il padrino del mafioso rap: tecnica multisillabica ineguagliata",
+   "blurb": "The godfather of mafioso rap: unmatched multisyllabic technique",
    "startHere": false,
    "id": "kool-g-rap-dj-polo-live-and-let-die",
    "artworkUrl": "https://i.discogs.com/RFZiqp_U97864liZxa9HfM2ZkL8Jrpf17EiOH6gZLEk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzcw/Ni0xNjc5NDI2MTM4/LTk0MzMuanBlZw.jpeg"
@@ -211,7 +211,7 @@
    "title": "Word...Life",
    "year": 1994,
    "country": "us",
-   "blurb": "Time's Up e la dignità del rap senza compromessi commerciali",
+   "blurb": "Time's Up and the dignity of rap without commercial compromise",
    "startHere": false,
    "id": "o-c-word-life",
    "artworkUrl": "https://i.discogs.com/JF4-lo9UXXV6zzqQHIErGPN1YZRhT1TCN8EKM4OXX7Q/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzIz/MC0xNjI3ODIzOTc3/LTcwMDkuanBlZw.jpeg"
@@ -221,7 +221,7 @@
    "title": "Enta da Stage",
    "year": 1993,
    "country": "us",
-   "blurb": "Bassi Beatminerz e attitudine Boot Camp: il lato cupo del 1993",
+   "blurb": "Beatminerz bass and Boot Camp attitude: 1993's dark side",
    "startHere": false,
    "id": "black-moon-enta-da-stage",
    "artworkUrl": "https://i.discogs.com/qbPtYdvSbH-M2Oy8hTPpqy6EWwaWgPyhAoJBT2UcyB8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTEz/MzYtMTQ2NzcyMTA3/My00MjA2LmpwZWc.jpeg"
@@ -231,7 +231,7 @@
    "title": "Dah Shinin'",
    "year": 1995,
    "country": "us",
-   "blurb": "Bucktown sound: fumo, fratellanza e bassi subacquei",
+   "blurb": "The Bucktown sound: smoke, brotherhood, and submarine bass",
    "startHere": false,
    "id": "smif-n-wessun-dah-shinin",
    "artworkUrl": "https://i.discogs.com/guw1vQ8PtwM53t5NAQUhorSsg0yrx-e63gm_CPFx68w/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODQ1/NS0xNDY0NTQ5Nzkz/LTk4NDAuanBlZw.jpeg"
@@ -241,7 +241,7 @@
    "title": "Stunts, Blunts and Hip Hop",
    "year": 1992,
    "country": "us",
-   "blurb": "D.I.T.C. al meglio: il produttore-rapper con i dischi giusti in cantina",
+   "blurb": "D.I.T.C. at its best: the producer-rapper with the right records in the crates",
    "startHere": false,
    "id": "diamond-d-stunts-blunts-and-hip-hop",
    "artworkUrl": "https://i.discogs.com/G8ARtIeNPk6MX_r1v6WOWmXstFY9vKkt9XFMMEurm28/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDQ4/OTEtMTM5MDU4ODIy/MS04MTkxLmpwZWc.jpeg"
@@ -251,10 +251,11 @@
    "title": "Life After Death",
    "year": 1997,
    "country": "us",
-   "blurb": "Doppio testamento: dalla trap song al pop rap, tutto già scritto qui",
+   "blurb": "A double testament: from trap song to pop rap, all written here first",
    "startHere": false,
    "id": "the-notorious-b-i-g-life-after-death",
    "artworkUrl": "https://i.discogs.com/3o8Y0Ss1T-xH-V2TsQAjFaDrdshYApbes41pTRkooGA/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODA5/MC0xNjU0MTAwMzU0/LTg3NTIuanBlZw.jpeg"
   }
- ]
+ ],
+ "history": "Eric B. & Rakim's 1987 'Paid in Full' rewired rap's rhythmic and lyrical possibilities, introducing internal rhyme schemes and a laid-back, jazz-inflected flow that every subsequent MC had to reckon with, alongside foundational hardcore statements from Boogie Down Productions and technical showcases from Big Daddy Kane and Slick Rick. Producers like Marley Marl and the sample-heavy innovations of Ultramagnetic MC's built the sonic infrastructure, dusty drum breaks, chopped soul and jazz loops, that came to define boom-bap as New York's signature sound through the early 1990s.\n\nBy the mid-1990s, New York's rap scene reached its narrative and technical peak: Nas's 'Illmatic' distilled Queensbridge life into ten note-perfect tracks, Wu-Tang Clan's RZA rebuilt the city's sound around kung-fu samples and grimy soul loops across a nine-MC ensemble, and The Notorious B.I.G. turned Brooklyn storytelling into cinematic, technically flawless rap. Alongside these landmark albums, a dense underground ecosystem of crews, Gang Starr, EPMD, D.I.T.C., the Boot Camp Clik, thrived on regional loyalty and lyrical craft, cementing an era whose boom-bap drums and dense wordplay remain hip-hop's most widely cited creative gold standard."
 }

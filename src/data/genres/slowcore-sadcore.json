@@ -7,14 +7,15 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Slowcore & Sadcore: 21 album essenziali.",
+ "intro": "Slowcore and sadcore stretched indie rock to a near standstill, trading distortion for space and speed for weight. Emerging in the early 1990s across American underground scenes, it turned tempo itself into an emotional statement. This room gathers the records that made stillness sound urgent.",
+ "history": "Slowcore took shape in the early 1990s as a reaction against both the noise of grunge and the irony of alternative rock. Bands like Codeine in New York, Low in Duluth, and Bedhead in Texas stripped songs down to their bones, favoring hushed vocals, sparse arrangements, and glacial tempos. The related term sadcore, often applied to Red House Painters and American Music Club, emphasized the emotional rawness and confessional weight of the songwriting over the formal minimalism, though the two labels overlapped heavily and were sometimes used interchangeably by critics and fans.\n\nThrough the 1990s and 2000s the style migrated outward: Duster brought a hazy, lo-fi psychedelia to it from San Jose, while Songs: Ohia and Sun Kil Moon (Mark Kozelek's post-Red House Painters project) folded in folk and Americana. Steve Albini's engineering gave several key records their dry, unadorned clarity. The lineage continues today through acts like Mount Eerie and Have a Nice Life, who pushed the genre's emotional extremity into grief and existential dread, proving that slowness, far from being a limitation, could carry the heaviest feelings in music.",
  "albums": [
   {
    "artist": "Low",
    "title": "Things We Lost in the Fire",
    "year": 2001,
    "country": "us",
-   "blurb": "Armonie coniugali e produzione Albini: la lentezza come grazia",
+   "blurb": "Marital harmonies and Albini production: slowness as grace",
    "id": "low-things-we-lost-in-the-fire",
    "artworkUrl": "https://i.discogs.com/eKmo3JU9A42tR02gu4a4XdLGUyNTQ4xqYk4ntJ_cMLM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTEz/MC0xNjUyMDI2NjQ1/LTk0NjYuanBlZw.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Rollercoaster",
    "year": 1993,
    "country": "us",
-   "blurb": "Kozelek mette a nudo la depressione: il sadcore definitivo",
+   "blurb": "Kozelek lays depression bare: sadcore at its most definitive",
    "id": "red-house-painters-rollercoaster"
   },
   {
@@ -31,7 +32,7 @@
    "title": "Frigid Stars",
    "year": 1990,
    "country": "us",
-   "blurb": "Il tempo dimezzato come scelta radicale: atto fondativo dello slowcore",
+   "blurb": "Tempo halved as radical choice: the founding act of slowcore",
    "startHere": true,
    "id": "codeine-frigid-stars",
    "artworkUrl": "https://i.discogs.com/VdObEIL7AjSqgv8pCzRKnivoydAYUIe89v_q8cmx7Fs/rs:fit/g:sm/q:90/h:249/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTUy/NC0xMTE3NzQwMTgw/LmpwZw.jpeg"
@@ -41,7 +42,7 @@
    "title": "Stratosphere",
    "year": 1998,
    "country": "us",
-   "blurb": "Lo-fi spaziale da San Jose: da oscurità totale a culto generazionale",
+   "blurb": "Spaced-out lo-fi from San Jose: from total obscurity to generational cult",
    "id": "duster-stratosphere",
    "artworkUrl": "https://i.discogs.com/Y4bx5cbjHstNBSUdr2wpIeNpru86q2iiqpZksA6wG5U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzYy/MDc5LTE1NjA1NjQ5/MjEtNTI2My5qcGVn.jpeg"
   },
@@ -50,7 +51,7 @@
    "title": "I Could Live in Hope",
    "year": 1994,
    "country": "us",
-   "blurb": "Mormon di Duluth contro il grunge: silenzio come dissenso",
+   "blurb": "Mormons from Duluth against grunge: silence as dissent",
    "startHere": false,
    "id": "low-i-could-live-in-hope",
    "artworkUrl": "https://i.discogs.com/hhDm29T4zMjE8d0bnqCxMRcWh7i21YUpkzfv6-L5sQ0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzc0/MTItMTMyMzU4ODgz/Ni5qcGVn.jpeg"
@@ -60,7 +61,7 @@
    "title": "Down Colorful Hill",
    "year": 1992,
    "country": "us",
-   "blurb": "Sei demo diventati debutto: dolore in presa diretta",
+   "blurb": "Six demos become a debut: pain caught live",
    "startHere": false,
    "id": "red-house-painters-down-colorful-hill",
    "artworkUrl": "https://i.discogs.com/63w7IrmH1Xh7mkwMqQP3DcigkBEp7B-SaEkaQZUsHu8/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyOTUw/ODMtMTQzODIyNzkz/NS05NDYwLmpwZWc.jpeg"
@@ -70,7 +71,7 @@
    "title": "WhatFunLifeWas",
    "year": 1994,
    "country": "us",
-   "blurb": "Tre chitarre pulite intrecciate: il ramo texano e cerebrale",
+   "blurb": "Three clean guitars interwoven: the cerebral Texan branch",
    "startHere": false,
    "id": "bedhead-whatfunlifewas",
    "artworkUrl": "https://i.discogs.com/3szKPIfb4tK8khUg1ZYcJ4BRc98magQj13HN-__Odj8/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTAz/MTgtMTU5NTQ0MDYx/Mi01MTE5LmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Ghosts of the Great Highway",
    "year": 2003,
    "country": "us",
-   "blurb": "Kozelek rinato: pugili, ricordi e chitarre in cinemascope",
+   "blurb": "Kozelek reborn: boxers, memories, and cinemascope guitars",
    "startHere": false,
    "id": "sun-kil-moon-ghosts-of-the-great-highway",
    "artworkUrl": "https://i.discogs.com/EVPf9aFyMcFWgy4jrKgMUj2uVnMbqG9Gdg6gFanEemY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTU5/Njk1LTE1MTg0OTIx/NTgtMjA0Mi5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "Benji",
    "year": 2014,
    "country": "us",
-   "blurb": "Cronaca parlata di morti e famiglia: il late style di Kozelek",
+   "blurb": "Spoken chronicle of death and family: Kozelek's late style",
    "startHere": false,
    "id": "sun-kil-moon-benji",
    "artworkUrl": "https://i.discogs.com/NolsJCCnBMBfyg_qhOokEHZcS9qBpEmi8pSVyqUOxyQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjUz/MzUtMTU1Mzk0MDM3/NC04NjMyLmpwZWc.jpeg"
@@ -100,7 +101,7 @@
    "title": "Double Negative",
    "year": 2018,
    "country": "us",
-   "blurb": "La distruzione digitale del proprio suono: capolavoro tardo",
+   "blurb": "The digital dismantling of their own sound: a late-career masterpiece",
    "startHere": false,
    "id": "low-double-negative",
    "artworkUrl": "https://i.discogs.com/dLDi9VpWcKH2SK3KnbDEhtVgtF8QSPrNA_N6h_jVFJc/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTE0/MTQyLTE3NDk0MTY2/NzAtMjAxNi5qcGVn.jpeg"
@@ -110,7 +111,7 @@
    "title": "The White Birch",
    "year": 1994,
    "country": "us",
-   "blurb": "Ancora più lento e definitivo: il congedo della band",
+   "blurb": "Even slower and more definitive: the band's farewell",
    "startHere": false,
    "id": "codeine-the-white-birch",
    "artworkUrl": "https://i.discogs.com/3e8Fm_mRplAcHyJ6SjYy2NX7pAJLmAoWKSRDaT-ZHHI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjAy/MDMtMTM0MTY3Njc0/NS02NTUyLmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "Everclear",
    "year": 1991,
    "country": "us",
-   "blurb": "Mark Eitzel patrono del sadcore: canzoni da ultimo bicchiere",
+   "blurb": "Mark Eitzel, patron saint of sadcore: last-call songs",
    "startHere": false,
    "id": "american-music-club-everclear",
    "artworkUrl": "https://i.discogs.com/w6Mrptjr3AAFb8f2_4M70lfcQ6_S1y82pqi-wwKAMeA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MTQ3/Ni0xNDY4MjQ5Nzc0/LTk5MDAuanBlZw.jpeg"
@@ -130,7 +131,7 @@
    "title": "Moon Pix",
    "year": 1998,
    "country": "us",
-   "blurb": "Registrato in Australia dopo un incubo: scarno e magnetico",
+   "blurb": "Recorded in Australia after a nightmare: stark and magnetic",
    "startHere": false,
    "id": "cat-power-moon-pix",
    "artworkUrl": "https://i.discogs.com/ejAgiu-60VrFrvZK6cWuXONf9CwjpKAadptPVeQIpxc/rs:fit/g:sm/q:90/h:575/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDY3/NS0xMjg2NDg1ODk0/LmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "Didn't It Rain",
    "year": 2002,
    "country": "us",
-   "blurb": "Molina in cerchio attorno a un microfono: gospel della pianura",
+   "blurb": "Molina in a circle around one microphone: gospel of the plains",
    "startHere": false,
    "id": "songs-ohia-didn-t-it-rain",
    "artworkUrl": "https://i.discogs.com/WQGA4AJoM9ScXwDy4fUEk8U8w2mGKRWQ1pjnRX0k1ww/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTgw/NjktMTQxNzI3Nzk4/MS0xMjQ4LmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Secret Name",
    "year": 1999,
    "country": "us",
-   "blurb": "Con Albini: la versione più raffinata del primo periodo",
+   "blurb": "With Albini: the most refined version of their early period",
    "startHere": false,
    "id": "low-secret-name",
    "artworkUrl": "https://i.discogs.com/WiJFlKrijNyrYA-8lPQBUqavUF4Wg0_JjYZ1Bo4ADH4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNzky/My0xNjcwMTk1MTkz/LTg0NDcuanBlZw.jpeg"
@@ -160,7 +161,7 @@
    "title": "The Blue Moods of Spain",
    "year": 1995,
    "country": "us",
-   "blurb": "Slow-jazz notturno: Untitled 1 come lento perfetto",
+   "blurb": "Nocturnal slow-jazz: Untitled 1 as the perfect ballad",
    "startHere": false,
    "id": "spain-the-blue-moods-of-spain",
    "artworkUrl": "https://i.discogs.com/TXdoe2LmdjCJjY5J7fYRAyqgZWMIfaaaEF9CyQUnGUY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjc2/MDItMTM0NTk4NTk1/MS02NTAxLmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Songs About Leaving",
    "year": 2002,
    "country": "us",
-   "blurb": "Sussurri e archi da Seattle: culto pre-Band of Horses",
+   "blurb": "Whispers and strings from Seattle: cult status before Band of Horses",
    "startHere": false,
    "id": "carissa-s-wierd-songs-about-leaving",
    "artworkUrl": "https://i.discogs.com/Q0hIho6zqSsEMIkc6U0XhYVwS2Pb6uW-A3-SYcK1kvQ/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTI4/ODQtMTYwNDc0NzE5/MS05MjY3LmpwZWc.jpeg"
@@ -180,7 +181,7 @@
    "title": "Year After Year",
    "year": 1993,
    "country": "us",
-   "blurb": "Chitarre a quattro corde e apatia: il sadcore di Los Angeles",
+   "blurb": "Four-string guitars and apathy: Los Angeles sadcore",
    "startHere": false,
    "id": "idaho-year-after-year",
    "artworkUrl": "https://i.discogs.com/ypVK5MC0Xnh3aaSJEXGs9B8ZWBALYI94bPjF1uvQF90/rs:fit/g:sm/q:90/h:491/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODkz/NDEtMTMyMzk0OTA4/MC5qcGVn.jpeg"
@@ -190,7 +191,7 @@
    "title": "Knock Knock",
    "year": 1999,
    "country": "us",
-   "blurb": "Bill Callahan tra ironia gelida e aperture corali",
+   "blurb": "Bill Callahan between icy irony and choral openings",
    "startHere": false,
    "id": "smog-knock-knock",
    "artworkUrl": "https://i.discogs.com/1ULcDWz3BmckRvqLdqxn4E1qqE5q0W6mntNe1GWPvPk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTc0/NjItMTYzNjg1MjM2/OS01MjgyLmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Deathconsciousness",
    "year": 2008,
    "country": "us",
-   "blurb": "Doppio funebre autoprodotto: leggenda assoluta di internet",
+   "blurb": "Self-released funereal double album: an internet legend",
    "startHere": false,
    "id": "have-a-nice-life-deathconsciousness",
    "artworkUrl": "https://i.discogs.com/AOg7bVOFQ6_B_K_XsgklYAURXfDcPAXtKVRK7Bvmf9A/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NzE4/MDctMTY0ODQ5NTIz/MS0xMDY1LmpwZWc.jpeg"
@@ -210,7 +211,7 @@
    "title": "A Crow Looked at Me",
    "year": 2017,
    "country": "us",
-   "blurb": "Il lutto senza metafore: ascolto necessario e irripetibile",
+   "blurb": "Grief without metaphor: essential, unrepeatable listening",
    "startHere": false,
    "id": "mount-eerie-a-crow-looked-at-me",
    "artworkUrl": "https://i.discogs.com/A1WLg_FohagiV8GNRBUqf3Uu-SYAyAajc-H0kHuLSY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDE3/NDA1LTE2MDIxMjU4/NjAtNzkxMC5qcGVn.jpeg"

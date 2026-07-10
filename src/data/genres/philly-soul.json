@@ -7,14 +7,15 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "Philly Soul: 22 album essenziali.",
+ "intro": "Philly Soul, engineered by Kenny Gamble and Leon Huff's Philadelphia International Records in the early 1970s, wrapped soul music in lush orchestral strings, tight rhythm-section grooves and socially conscious lyrics. The Sound of Philadelphia, or TSOP, became disco's direct ancestor while producing some of soul's most elegant, symphonic recordings through The O'Jays, Harold Melvin & the Blue Notes and The Stylistics.",
+ "history": "Philadelphia International Records, founded by Kenny Gamble and Leon Huff in 1971, built on the city's earlier soul groundwork from Thom Bell's productions for The Delfonics and Jerry Butler. Gamble and Huff paired lush string and horn arrangements with the airtight rhythm section MFSB, whose instrumental 'Love Is the Message' became a foundational disco text, sampled and covered for decades. The O'Jays' 'Back Stabbers' and Harold Melvin & the Blue Notes' recordings with lead singer Teddy Pendergrass gave the sound both social commentary and romantic intensity.\n\nThom Bell, working parallel to PIR, refined an even more orchestral, falsetto-driven style with The Stylistics and The Spinners, extending Philly's reach beyond Gamble and Huff's own label. By the mid-1970s Philly Soul had effectively defined disco's musical vocabulary before disco existed as a named genre, while acts like The Three Degrees and Billy Paul carried its sophistication into pop crossover hits. Though PIR's commercial dominance faded by decade's end, the Philly sound's lush arrangement style remains foundational to soul, disco and quiet storm alike.",
  "albums": [
   {
    "artist": "The O'Jays",
    "title": "Back Stabbers",
    "year": 1972,
    "country": "us",
-   "blurb": "Il manifesto Philadelphia International: paranoia sociale su archi di seta.",
+   "blurb": "The Philadelphia International manifesto: social paranoia over silken strings",
    "id": "the-o-jays-back-stabbers",
    "artworkUrl": "https://i.discogs.com/YT_9a3ITcaw8MLXLm9vhyb8nYNzbN58DQ_hPPaCJWag/rs:fit/g:sm/q:90/h:619/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTEz/NjEtMTU3NzkyMzk2/OC01MTU3LmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "The Stylistics",
    "year": 1971,
    "country": "us",
-   "blurb": "Thom Bell e il falsetto di Russell Thompkins: la ballata soul perfetta.",
+   "blurb": "Thom Bell and Russell Thompkins's falsetto: the perfect soul ballad",
    "startHere": true,
    "id": "the-stylistics-the-stylistics",
    "artworkUrl": "https://i.discogs.com/b2sF_5FftfGybtIv0V7QaV_0wIdQfgzhMENyH5LlKCs/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjUw/MjgtMTU2Mzc2MTUx/MC0xNTk0LmpwZWc.jpeg"
@@ -33,7 +34,7 @@
    "title": "Spinners",
    "year": 1973,
    "country": "us",
-   "blurb": "Scartati dalla Motown, consacrati da Thom Bell: hit a raffica.",
+   "blurb": "Dropped by Motown, crowned by Thom Bell: hit after hit",
    "id": "spinners-spinners",
    "artworkUrl": "https://i.discogs.com/GwvVnhcFvvp0RBoAZ6WU_hTsvrfQeBQiXCmuxreiBcc/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU2/MTgtMTI0NzAzNjA1/Mi5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Love Is the Message",
    "year": 1973,
    "country": "us",
-   "blurb": "La house band TSOP: la title track è la stele di Rosetta della disco.",
+   "blurb": "The TSOP house band: the title track is disco's Rosetta Stone",
    "id": "mfsb-love-is-the-message",
    "artworkUrl": "https://i.discogs.com/5kVnWaSDxOGL4bencSSv5dSGMQeHzrpNSe3fE3wmm6I/rs:fit/g:sm/q:90/h:590/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTgz/OC0xNDI0NjIxNjEw/LTQ5MDkuanBlZw.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Ship Ahoy",
    "year": 1973,
    "country": "us",
-   "blurb": "Il concept sulla nave negriera: Gamble e Huff al massimo dell'ambizione.",
+   "blurb": "The slave-ship concept album: Gamble and Huff at their most ambitious",
    "startHere": false,
    "id": "the-o-jays-ship-ahoy",
    "artworkUrl": "https://i.discogs.com/An8komz_MAu4nSpQEHRl4-Wpjq64MRXyQjyreTPGbeE/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNjky/OS0xNDcxODczODM2/LTUwNTMuanBlZw.jpeg"
@@ -61,7 +62,7 @@
    "title": "Harold Melvin & the Blue Notes",
    "year": 1972,
    "country": "us",
-   "blurb": "If You Don't Know Me by Now: Teddy Pendergrass si annuncia al mondo.",
+   "blurb": "If You Don't Know Me by Now: Teddy Pendergrass announces himself to the world",
    "startHere": false,
    "id": "harold-melvin-the-blue-notes-harold-melvin-the-blue-notes",
    "artworkUrl": "https://i.discogs.com/V8yikKdhOI_vgIihtjnkB55s7PVVN9PXfz5Edcb2mUg/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTg0/NTctMTczMDQ3NDUw/MS0xODY4LnBuZw.jpeg"
@@ -71,7 +72,7 @@
    "title": "Wake Up Everybody",
    "year": 1975,
    "country": "us",
-   "blurb": "Ultimo atto con Teddy: la title track è un sermone civile definitivo.",
+   "blurb": "The last record with Teddy: the title track is a definitive civic sermon",
    "startHere": false,
    "id": "harold-melvin-the-blue-notes-wake-up-everybody",
    "artworkUrl": "https://i.discogs.com/oFpVWNEeOYjt2CMlhduuc0L-rJ_u4cEIww5QZz1kOWs/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njg3/NTg3LTE1Nzk2Mzk1/MDctODYxOC5qcGVn.jpeg"
@@ -81,7 +82,7 @@
    "title": "La La Means I Love You",
    "year": 1968,
    "country": "us",
-   "blurb": "Il prototipo del Philly sound: Thom Bell inventa la dolcezza orchestrale.",
+   "blurb": "The prototype of the Philly sound: Thom Bell invents orchestral sweetness",
    "startHere": false,
    "id": "the-delfonics-la-la-means-i-love-you",
    "artworkUrl": "https://i.discogs.com/Q73aNKFw2zW3Wli9gwSa-O-fHhmOVJpRsPNRyvampes/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNDIw/OTctMTQ1OTcxNjAx/MS01NDM2LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "The Delfonics",
    "year": 1970,
    "country": "us",
-   "blurb": "Didn't I Blow Your Mind This Time: falsetto e archi in equilibrio perfetto.",
+   "blurb": "Didn't I Blow Your Mind This Time: falsetto and strings in perfect balance",
    "startHere": false,
    "id": "the-delfonics-the-delfonics",
    "artworkUrl": "https://i.discogs.com/p9CfNYII1CxvCNLXsyB6OChJvfDNoOajuJ5KUW7TFk0/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDY5/OTEtMTUxOTk3NTUx/OC05NjMzLmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "360 Degrees of Billy Paul",
    "year": 1972,
    "country": "us",
-   "blurb": "Me and Mrs. Jones e un cantante jazz prestato al soul adulto.",
+   "blurb": "Me and Mrs. Jones and a jazz singer lent to adult soul",
    "startHere": false,
    "id": "billy-paul-360-degrees-of-billy-paul",
    "artworkUrl": "https://i.discogs.com/wnfhlsYHz2KfPBqYSOyxfA5bnI-o3g5I2d9nxG6hCNQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDQ2/Ny0xMjU3NTYyNjQy/LmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "The Ice Man Cometh",
    "year": 1968,
    "country": "us",
-   "blurb": "Gamble e Huff fanno le prove generali del suono di Filadelfia.",
+   "blurb": "Gamble and Huff rehearse the Philadelphia sound",
    "startHere": false,
    "id": "jerry-butler-the-ice-man-cometh",
    "artworkUrl": "https://i.discogs.com/RSt1VU7PiQF8_BW_KMoKZzQnLdTjwxVozieRGMvb43Y/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTEz/OTAtMTM0NjkxMDUx/Ni00MzY5LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Round 2",
    "year": 1972,
    "country": "us",
-   "blurb": "Break Up to Make Up: la formula Bell-Creed ancora infallibile.",
+   "blurb": "Break Up to Make Up: the Bell-Creed formula still infallible",
    "startHere": false,
    "id": "the-stylistics-round-2",
    "artworkUrl": "https://i.discogs.com/Nh97uzl8whItqYN5qlrhFlI21O4KhEaoJ6Qu2GePyqQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzAx/MS0xNjI0NDczNjE1/LTMyNDMuanBlZw.jpeg"
@@ -131,7 +132,7 @@
    "title": "Mighty Love",
    "year": 1974,
    "country": "us",
-   "blurb": "Il seguito che non cala: mestiere altissimo e voci intrecciate.",
+   "blurb": "The follow-up that doesn't dip: superb craft and interwoven voices",
    "startHere": false,
    "id": "spinners-mighty-love",
    "artworkUrl": "https://i.discogs.com/0uO4Se1aa65lJNau_xwAAz4zUI63W-hqxr9Nt6YUxe4/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjE4/MjYtMTUxNjgxMTEx/Ny0zNDM1LmpwZWc.jpeg"
@@ -141,7 +142,7 @@
    "title": "Pick of the Litter",
    "year": 1975,
    "country": "us",
-   "blurb": "Games People Play: il Philly sound maturo di metà decennio.",
+   "blurb": "Games People Play: the mature Philly sound of the mid-decade",
    "startHere": false,
    "id": "spinners-pick-of-the-litter",
    "artworkUrl": "https://i.discogs.com/AQA1LjbrIKNlu1w55h-0L0_mOyoM9CNt1ngefqj15h0/rs:fit/g:sm/q:90/h:430/w:433/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODcz/Ni0xMzcwNTExMDky/LTEzMjQuanBlZw.jpeg"
@@ -151,7 +152,7 @@
    "title": "Family Reunion",
    "year": 1975,
    "country": "us",
-   "blurb": "I Love Music e la title track: dal dancefloor al pranzo di famiglia.",
+   "blurb": "I Love Music and the title track: from dancefloor to family dinner",
    "startHere": false,
    "id": "the-o-jays-family-reunion",
    "artworkUrl": "https://i.discogs.com/QoW7sPU3a8B72PeuAy-VOB2XZNHrOp0qetXX_o3AXBk/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDAw/Mi0xNDc0NTc1NTY3/LTQ4ODQuanBlZw.jpeg"
@@ -161,7 +162,7 @@
    "title": "To Be True",
    "year": 1975,
    "country": "us",
-   "blurb": "Bad Luck: il Philly sound al confine con la disco militante.",
+   "blurb": "Bad Luck: the Philly sound bordering on militant disco",
    "startHere": false,
    "id": "harold-melvin-the-blue-notes-to-be-true",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3a/2d/f7/3a2df73d-79a7-0cd4-1319-7afb95892671/886446424187.jpg/600x600bb.jpg",
@@ -172,7 +173,7 @@
    "title": "Cowboys to Girls",
    "year": 1968,
    "country": "us",
-   "blurb": "I primi figli di Gamble e Huff: grezzo ma già riconoscibile.",
+   "blurb": "Gamble and Huff's first sons: rough but already recognizable",
    "startHere": false,
    "id": "the-intruders-cowboys-to-girls",
    "artworkUrl": "https://i.discogs.com/iap7SwGS3W0jzXAxiAKN4pKdlKBFg1bPmsmTvdOmh_I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDc5/OTUtMTI5OTI1MTkw/Ny5qcGVn.jpeg"
@@ -182,7 +183,7 @@
    "title": "Blue Magic",
    "year": 1974,
    "country": "us",
-   "blurb": "Sideshow: l'ultima grande fioritura del falsetto di Filadelfia.",
+   "blurb": "Sideshow: the last great flowering of Philadelphia falsetto",
    "startHere": false,
    "id": "blue-magic-blue-magic",
    "artworkUrl": "https://i.discogs.com/kN2a3ezcQO3ATUD5-aqINzcFLEfxIpyv0Otvp_ZPyfM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzMx/OS0xNDI5NjMxODg3/LTI1MTkucG5n.jpeg"
@@ -192,7 +193,7 @@
    "title": "The Three Degrees",
    "year": 1973,
    "country": "us",
-   "blurb": "When Will I See You Again: il volto femminile della PIR.",
+   "blurb": "When Will I See You Again: the female face of PIR",
    "startHere": false,
    "id": "the-three-degrees-the-three-degrees",
    "artworkUrl": "https://i.discogs.com/yjAglghtk4MviBvBrlYEvgvhGr8xIuHphUhk70ihxM0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTA2/My0xNjk1ODkyNjc0/LTgxMzcuanBlZw.jpeg"
@@ -202,7 +203,7 @@
    "title": "All Things in Time",
    "year": 1976,
    "country": "us",
-   "blurb": "You'll Never Find: baritono jazz rilanciato dalla macchina PIR.",
+   "blurb": "You'll Never Find: a jazz baritone relaunched by the PIR machine",
    "startHere": false,
    "id": "lou-rawls-all-things-in-time",
    "artworkUrl": "https://i.discogs.com/nFgEe6TPB7HfTp2FbgD66TfdnmI1eFkbfBEBpRSGzgg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNjQ0/MC0xNDkzMjA5ODYw/LTMwOTAuanBlZw.jpeg"
@@ -212,7 +213,7 @@
    "title": "Life on Mars",
    "year": 1976,
    "country": "us",
-   "blurb": "Il lato cosmico e strumentale della PIR: riscoperta da crate digger.",
+   "blurb": "PIR's cosmic, instrumental side: a crate-digger rediscovery",
    "startHere": false,
    "id": "dexter-wansel-life-on-mars",
    "artworkUrl": "https://i.discogs.com/DmqnM2luKfZKuie-lO-snfoG-7pDrN7HhO37cyWSu-k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTE1/Ni0xNTQ4NzczNDM1/LTc2NTcuanBlZw.jpeg"
@@ -222,7 +223,7 @@
    "title": "The Jones Girls",
    "year": 1979,
    "country": "us",
-   "blurb": "You Gonna Make Me Love Somebody Else: tardo Philly amatissimo dai DJ.",
+   "blurb": "You Gonna Make Me Love Somebody Else: late Philly beloved by DJs",
    "startHere": false,
    "id": "the-jones-girls-the-jones-girls",
    "artworkUrl": "https://i.discogs.com/diwGOm-8FKkEL_5xgYJ1W_A9J45AsqLCMHqsBPsowjo/rs:fit/g:sm/q:90/h:433/w:429/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTA3/Ni0xMTk2NzE3NzU1/LmpwZWc.jpeg"

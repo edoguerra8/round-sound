@@ -7,14 +7,15 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Acid & Rave: 20 album essenziali.",
+ "intro": "Acid house was born from a mistake: Chicago producers discovering that the Roland TB-303, a failed bass-guitar practice tool, could squelch and warp into something otherworldly. Exported to Britain in the late 1980s, it fused with ecstasy culture and warehouse parties to ignite the rave explosion, a movement equal parts music, chemistry and civil disobedience.",
+ "history": "Acid house's origin point is Chicago, 1987, where Phuture's DJ Pierre and collaborators discovered the TB-303's squelching resonance almost by accident, releasing Acid Tracks and giving the genre its name. The sound crossed the Atlantic fast: Ibiza's Balearic clubs and London's early acid house parties primed British youth for a genre that, combined with MDMA, exploded into the illegal warehouse rave scene of 1988's so-called Second Summer of Love. Manchester (808 State, A Guy Called Gerald), Leeds (Nightmares on Wax) and the home-counties hardcore scene (Altern-8) each built regional variants, while the UK government's Criminal Justice Act of 1994 turned raving itself into a political flashpoint.\n\nBy the early 1990s the rave impulse had splintered into breakbeat hardcore, ambient techno (Orbital, The Future Sound of London) and increasingly harder, faster strains that would soon become jungle and drum and bass. Germany's Hardfloor and Richard D. James (as AFX) kept the 303 itself alive as a standalone instrument well past rave's commercial peak. The era's legacy is enormous: it built the template — DIY sound systems, all-night dancing, drug-fueled utopianism — that every subsequent dance music subculture has drawn from.",
  "albums": [
   {
    "artist": "The Prodigy",
    "title": "Experience",
    "year": 1992,
    "country": "gb",
-   "blurb": "Il rave britannico in formato album: breakbeat, sirene e gioventù chimica",
+   "blurb": "British rave in album form: breakbeats, sirens and chemical youth",
    "id": "the-prodigy-experience",
    "artworkUrl": "https://i.discogs.com/Mm7SFR3Nm-PSOrNwBRRkDZGBjK3UG-gMqCh5LvuybJ8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTkz/LTEzMTM5MDkzODgu/anBlZw.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Music for the Jilted Generation",
    "year": 1994,
    "country": "gb",
-   "blurb": "Il rave si fa cupo e politico: risposta furiosa al Criminal Justice Act",
+   "blurb": "Rave turns dark and political: a furious answer to the Criminal Justice Act",
    "id": "the-prodigy-music-for-the-jilted-generation",
    "artworkUrl": "https://i.discogs.com/r_KqzFE3mSa7xZR-Uz-UPMpkX_MB269nUUAAk21CNa4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MjYt/MTM3MDg2MjY3Ny0y/NjI3LmpwZWc.jpeg"
   },
@@ -32,7 +33,7 @@
    "title": "Sheet One",
    "year": 1993,
    "country": "ca",
-   "blurb": "La 303 come mantra: acid cerebrale da ascolto, non solo da warehouse",
+   "blurb": "The 303 as mantra: cerebral acid built for listening, not just warehouses",
    "id": "plastikman-sheet-one",
    "artworkUrl": "https://i.discogs.com/vgi1u9DfwWFW-HEOQRGrmYZ1rBdYqXjTnU46hyBqvUA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDUw/MzQ4LTE3NTk1NzI2/ODItMzAxMi5qcGVn.jpeg"
   },
@@ -41,7 +42,7 @@
    "title": "The House Sound of Chicago Vol. III: Acid Tracks",
    "year": 1988,
    "country": "us",
-   "blurb": "Phuture e soci: la 303 deragliata che battezza l'acid",
+   "blurb": "Phuture and friends: the derailed 303 that christened acid",
    "startHere": true,
    "id": "aavv-the-house-sound-of-chicago-vol-iii-acid-tracks"
   },
@@ -50,7 +51,7 @@
    "title": "Newbuild",
    "year": 1988,
    "country": "gb",
-   "blurb": "Acid house di Manchester prima del pop: grezzo e visionario",
+   "blurb": "Manchester acid house before the pop crossover: raw and visionary",
    "startHere": false,
    "id": "808-state-newbuild",
    "artworkUrl": "https://i.discogs.com/EDNrJtc7PdzfIOmZIeUEG5MoFt-zvTvEaDU4XQ4zOEU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTEt/MTI3NDQ2NDUzNy5q/cGVn.jpeg"
@@ -60,7 +61,7 @@
    "title": "Ninety",
    "year": 1989,
    "country": "gb",
-   "blurb": "Pacific State: l'acid house impara la melodia e il sassofono",
+   "blurb": "Pacific State: acid house learns melody and saxophone",
    "startHere": false,
    "id": "808-state-ninety",
    "artworkUrl": "https://i.discogs.com/gYj7A6DASNKK7McZAjM9x7zCURraiyvADBkh2xVjgrg/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTct/MTIyMTgxNTMxMi5q/cGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "Orbital",
    "year": 1991,
    "country": "gb",
-   "blurb": "Il Green Album: Chime e l'idealismo della prima ondata rave",
+   "blurb": "The Green Album: Chime and first-wave rave idealism",
    "startHere": false,
    "id": "orbital-orbital",
    "artworkUrl": "https://i.discogs.com/U7xoCrI1VJVlg8ODnYpo0xJh_Ct7WWOZgqtARU9ZJpQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjY5/LTEyOTkzMTgyMzcu/anBlZw.jpeg"
@@ -80,7 +81,7 @@
    "title": "Accelerator",
    "year": 1991,
    "country": "gb",
-   "blurb": "Papua New Guinea e il breakbeat rave al suo momento più iconico",
+   "blurb": "Papua New Guinea and breakbeat rave at its most iconic",
    "startHere": false,
    "id": "the-future-sound-of-london-accelerator",
    "artworkUrl": "https://i.discogs.com/eP089wIwlOlPxiKw4f3VYJlDzva5wvvKMdiP7QZ44_Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzc4/LTE0MTEyMTE3Nzkt/NjY2OS5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "The White Room",
    "year": 1991,
    "country": "gb",
-   "blurb": "Stadium house: il rave diventa pop epico senza perdere l'ironia",
+   "blurb": "Stadium house: rave becomes epic pop without losing its irony",
    "startHere": false,
    "id": "the-klf-the-white-room",
    "artworkUrl": "https://i.discogs.com/7cW_vFhSsllbE2m_t8VpIXhEn8CnnsqRr6oNQjnzdZY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDU4/OC0xNjE1MTQxMjM0/LTYzODAuanBlZw.jpeg"
@@ -100,7 +101,7 @@
    "title": "Automanikk",
    "year": 1990,
    "country": "gb",
-   "blurb": "Dopo Voodoo Ray: acid house di Manchester in transito verso la giungla",
+   "blurb": "After Voodoo Ray: Manchester acid house on its way to jungle",
    "startHere": false,
    "id": "a-guy-called-gerald-automanikk",
    "artworkUrl": "https://i.discogs.com/1tftkXcZL0qp-HZgVUVRNR1zrccnG3s0AfLCRO9Fku0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzIz/LTExOTMwNTkyODgu/anBlZw.jpeg"
@@ -110,7 +111,7 @@
    "title": "Full On.. Mask Hysteria",
    "year": 1992,
    "country": "gb",
-   "blurb": "Maschere antigas e piano stab: l'inno hardcore della provincia inglese",
+   "blurb": "Gas masks and piano stabs: the hardcore anthem of provincial England",
    "startHere": false,
    "id": "altern-8-full-on-mask-hysteria",
    "artworkUrl": "https://i.discogs.com/uyhA0ab8MGXHfi5CYM7VIzjXHaxJtxamvdp7FZYCeMs/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzc3/LTE1MjQ1OTAyOTAt/NzAzNy5qcGVn.jpeg"
@@ -120,7 +121,7 @@
    "title": "TB Resuscitation",
    "year": 1993,
    "country": "de",
-   "blurb": "La 303 resuscitata in Germania: acid trance muscolare",
+   "blurb": "The 303 resuscitated in Germany: muscular acid trance",
    "startHere": false,
    "id": "hardfloor-tb-resuscitation",
    "artworkUrl": "https://i.discogs.com/uZYGFXod7DtUK4rHjA2yQqpYCOHv-pdp9vRlQEBqR-M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzI1/LTEyOTEwNjY3MTUu/anBlZw.jpeg"
@@ -130,7 +131,7 @@
    "title": "En-Tact",
    "year": 1990,
    "country": "gb",
-   "blurb": "Indie convertiti al rave: psichedelia da classifica con Move Any Mountain",
+   "blurb": "Indie converts to rave: chart-topping psychedelia with Move Any Mountain",
    "startHere": false,
    "id": "the-shamen-en-tact",
    "artworkUrl": "https://i.discogs.com/sCGp0y3absn6cu_RHknv0WzAxF45dXA_d1_CsBwiuMk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzE4/LTE0NTA1Njc1NzEt/NjgyOS5qcGVn.jpeg"
@@ -140,7 +141,7 @@
    "title": "Dance Before the Police Come!",
    "year": 1991,
    "country": "gb",
-   "blurb": "Breakbeat illegale e hip-hop britannico: le radici sociali della giungla",
+   "blurb": "Illegal breakbeats and British hip hop: the social roots of jungle",
    "startHere": false,
    "id": "shut-up-and-dance-dance-before-the-police-come",
    "artworkUrl": "https://i.discogs.com/LvdGM3FQdNVNg28fyR5CO4eE__gjucnpZE1ReIVGSxs/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjUz/NS0xNzMzNjAwMjA5/LTYxNTUuanBlZw.jpeg"
@@ -150,7 +151,7 @@
    "title": "A Word of Science",
    "year": 1991,
    "country": "gb",
-   "blurb": "Bleep e bassi di Leeds: prima del trip-hop c'era il rave",
+   "blurb": "Bleeps and bass from Leeds: before trip-hop there was rave",
    "startHere": false,
    "id": "nightmares-on-wax-a-word-of-science",
    "artworkUrl": "https://i.discogs.com/BWgiWV4ob0GwbGZBimGR6lReNTHe6BZCKdRbiMasw0Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTU0/OS0xNTIzNzM5MzQz/LTE5MTkuanBlZw.jpeg"
@@ -160,7 +161,7 @@
    "title": "Fordtrax",
    "year": 1988,
    "country": "gb",
-   "blurb": "Acid house inglese della primissima ora: Oochy Koochy e dintorni",
+   "blurb": "British acid house from the very first hour: Oochy Koochy and beyond",
    "startHere": false,
    "id": "baby-ford-fordtrax",
    "artworkUrl": "https://i.discogs.com/E_8J1K_TDJRUO7tx2z8KsQtnJzNdLS-tIr49FE4ym5Y/rs:fit/g:sm/q:90/h:425/w:495/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTk2/MC0xNDQ1MTg3MTkz/LTUyMjYuanBlZw.jpeg"
@@ -170,7 +171,7 @@
    "title": "Original Soundtrack",
    "year": 1989,
    "country": "gb",
-   "blurb": "Acid house da hit parade: campionamenti disco e glitter",
+   "blurb": "Acid house for the hit parade: disco samples and glitter",
    "startHere": false,
    "id": "s-express-original-soundtrack",
    "artworkUrl": "https://i.discogs.com/9AwgvwONU4PxBrTzPYJXMONNmO4Q8L41fTd1xDlrTkw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODMw/Mi0xNzgwNjAxNjk2/LTkwNTAuanBlZw.jpeg"
@@ -180,7 +181,7 @@
    "title": "XL Recordings: The Second Chapter",
    "year": 1991,
    "country": "gb",
-   "blurb": "La fotografia dell'hardcore britannico un attimo prima della giungla",
+   "blurb": "A snapshot of British hardcore a moment before jungle",
    "startHere": false,
    "id": "aavv-xl-recordings-the-second-chapter"
   },
@@ -189,7 +190,7 @@
    "title": "Moby",
    "year": 1992,
    "country": "us",
-   "blurb": "Go e l'anima rave americana: euforia sintetica ante Play",
+   "blurb": "Go and the American rave soul: synthetic euphoria before Play",
    "startHere": false,
    "id": "moby-moby",
    "artworkUrl": "https://i.discogs.com/K9E_dUjff1KZkCEA5yekjHfBILvax_KhY_7m6U-Dd6I/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NjQ0/LTExODg2Mzk0OTMu/anBlZw.jpeg"
@@ -199,7 +200,7 @@
    "title": "Chosen Lords",
    "year": 2006,
    "country": "gb",
-   "blurb": "Il meglio delle Analord: Richard James restituisce l'acid alla 303",
+   "blurb": "The best of the Analord series: Richard James returns acid to the 303",
    "startHere": false,
    "id": "afx-chosen-lords",
    "artworkUrl": "https://i.discogs.com/_FOS7lHsXCXZezDYZ_ULe3-K2cFj9LDVzLd1NIajNiE/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NzI1/My0xMzA0NTEwMTA5/LmpwZWc.jpeg"

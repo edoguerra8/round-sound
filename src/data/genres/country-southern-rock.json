@@ -7,14 +7,15 @@
   "accent": "#2980b9",
   "fg": "#1a1a1a"
  },
- "intro": "Country & Southern Rock: 21 album essenziali.",
+ "intro": "In the late 1960s, rock musicians on both coasts turned toward country's twang and storytelling, led by Gram Parsons's vision of a Cosmic American Music blending Nashville tradition with rock candor. In the South, the Allman Brothers and Lynyrd Skynyrd built a parallel, blues-rooted strain heavy on twin guitars and extended jams. Together these movements reshaped both genres and pointed toward the alt-country and Americana scenes that followed decades later.",
+ "history": "Country rock's founding moment is usually traced to the Byrds' Sweetheart of the Rodeo, where Gram Parsons steered the band toward Nashville tradition, and to Parsons's own vision of Cosmic American Music, pursued with the Flying Burrito Brothers and later on his two solo albums with Emmylou Harris, who would carry his sound forward after his early death. Parallel West Coast acts like Poco, Michael Nesmith, and the Eagles built a smoother, harmony-driven country rock that eventually became enormously commercial, while Linda Ronstadt and the Grateful Dead's more sober, songwriting-focused records showed the style's range between polish and looseness.\n\nIn the South, a distinct and heavier strain developed: the Allman Brothers Band fused blues, jazz improvisation, and twin lead guitars into extended live jams, memorialized on At Fillmore East, while Lynyrd Skynyrd's triple-guitar attack and regional pride on songs like Sweet Home Alabama and Free Bird defined southern rock as a genre unto itself, soon joined by the Marshall Tucker Band and the Charlie Daniels Band. Meanwhile in Texas and Nashville, Willie Nelson and Waylon Jennings pushed outlaw country's stripped-down, rock-adjacent honesty against the industry's polished countrypolitan sound. Both strands fed directly into the alt-country and Americana movements of the 1990s and beyond.",
  "albums": [
   {
    "artist": "The Byrds",
    "title": "Sweetheart of the Rodeo",
    "year": 1968,
    "country": "us",
-   "blurb": "Con Gram Parsons i Byrds vanno a Nashville: nasce il country rock",
+   "blurb": "With Gram Parsons the Byrds go to Nashville: country rock is born",
    "startHere": true,
    "id": "the-byrds-sweetheart-of-the-rodeo",
    "artworkUrl": "https://i.discogs.com/w3L3zwHZgSsakxz3aLwUyDFCw3abnEwgnxP3iaYTA40/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODEx/NjUtMTQzODIxMDIx/MS04NTkxLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Grievous Angel",
    "year": 1974,
    "country": "us",
-   "blurb": "Il testamento di Parsons: duetti celesti e dolore autentico",
+   "blurb": "Parsons's testament: celestial duets and authentic pain",
    "id": "gram-parsons-grievous-angel",
    "artworkUrl": "https://i.discogs.com/EiRRtc3PajQBKhVIUZx64FLBRpVWqDKOvisaZeI0AtA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMTI3/ODMtMTQ1NTM3OTA1/OC02ODkwLmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "At Fillmore East",
    "year": 1971,
    "country": "us",
-   "blurb": "Il live perfetto: jam, blues e le due chitarre gemelle in stato di grazia",
+   "blurb": "The perfect live album: jams, blues, and twin guitars in a state of grace",
    "id": "the-allman-brothers-band-at-fillmore-east",
    "artworkUrl": "https://i.discogs.com/VpDWgTtw2YDc4sOCVhuyGbg7ZsEYYYUi1m-yYAx46pw/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzk5/MDgtMTI4MDYxOTg2/NC5qcGVn.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "(Pronounced Leh-nerd Skin-nerd)",
    "year": 1973,
    "country": "us",
-   "blurb": "Free Bird e tre chitarre: il manifesto del southern rock",
+   "blurb": "Free Bird and three guitars: the manifesto of southern rock",
    "id": "lynyrd-skynyrd-pronounced-leh-nerd-skin-nerd",
    "artworkUrl": "https://i.discogs.com/ZOHpvlKwmydXNVb1yjRLwlRmFLcAjXR9H5WG3v3oA5w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDE0/NTYtMTM2MTEzODI4/MS0zOTc4LmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "American Beauty",
    "year": 1970,
    "country": "us",
-   "blurb": "Ripple e Box of Rain: il capolavoro country-folk dei Dead",
+   "blurb": "Ripple and Box of Rain: the Dead's country-folk masterpiece",
    "id": "grateful-dead-american-beauty",
    "artworkUrl": "https://i.discogs.com/CFcbNgcfVEO4kx_FHmw0tyVIeMPlxLmYoOHNTnIOTV4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MTk0/NS0xMTk5NDAzMzIz/LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "The Gilded Palace of Sin",
    "year": 1969,
    "country": "us",
-   "blurb": "Cosmic American Music: lustrini Nudie e pedal steel visionaria",
+   "blurb": "Cosmic American Music: Nudie rhinestones and visionary pedal steel",
    "startHere": false,
    "id": "flying-burrito-brothers-the-gilded-palace-of-sin",
    "artworkUrl": "https://i.discogs.com/777s16jc4mGjesoe2XR2CP87gJ5ACY3d4kqgp_xGgzU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTgz/MjI1LTE3NzE3OTA3/OTctNjEwNC5qcGVn.jpeg"
@@ -70,7 +71,7 @@
    "title": "Eat a Peach",
    "year": 1972,
    "country": "us",
-   "blurb": "Il lutto per Duane trasformato in doppio album generoso e luminoso",
+   "blurb": "Grief for Duane transformed into a generous, luminous double album",
    "startHere": false,
    "id": "the-allman-brothers-band-eat-a-peach",
    "artworkUrl": "https://i.discogs.com/XpKJutYlsYqjQqV5KQ4RyuhySNee8JSPi_ZFKcSggZ8/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODQ3/ODQtMTY3ODM3MDQw/NS02ODE4LmpwZWc.jpeg"
@@ -80,7 +81,7 @@
    "title": "Second Helping",
    "year": 1974,
    "country": "us",
-   "blurb": "Sweet Home Alabama: la risposta del Sud, orgogliosa e ambigua",
+   "blurb": "Sweet Home Alabama: the South's answer, proud and ambiguous",
    "startHere": false,
    "id": "lynyrd-skynyrd-second-helping",
    "artworkUrl": "https://i.discogs.com/6o9bQO8AfUnXF8BojgFFfUF811tPa8HYnaBNTZ6CXEE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzQx/NTYtMTIzMzUyNzE5/Mi5qcGVn.jpeg"
@@ -90,7 +91,7 @@
    "title": "Workingman's Dead",
    "year": 1970,
    "country": "us",
-   "blurb": "I Dead scoprono le armonie e la sobrietà: songwriting cristallino",
+   "blurb": "The Dead discover harmony and sobriety: crystalline songwriting",
    "startHere": false,
    "id": "grateful-dead-workingman-s-dead",
    "artworkUrl": "https://i.discogs.com/GFR2C_TxUom5_hmTCeImfYGYx9CFZgky2ZArLW2eMe0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzky/NTAyLTE2NDQ1MDc1/NzMtMjA2MC5qcGVn.jpeg"
@@ -100,7 +101,7 @@
    "title": "Heart Like a Wheel",
    "year": 1974,
    "country": "us",
-   "blurb": "La voce del country rock californiano: interprete sopraffina",
+   "blurb": "The voice of Californian country rock: a superb interpreter",
    "startHere": false,
    "id": "linda-ronstadt-heart-like-a-wheel",
    "artworkUrl": "https://i.discogs.com/OwqBNkBZL25VqgXpYeL96ckRJGDOoBtOZhwlmiLjh08/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjI1/NzItMTQ3NjE4NjUy/Mi0yNjY3LmpwZWc.jpeg"
@@ -110,7 +111,7 @@
    "title": "Red Headed Stranger",
    "year": 1975,
    "country": "us",
-   "blurb": "Concept outlaw scarno e ipnotico: Nashville non ci credeva",
+   "blurb": "A stark, hypnotic outlaw concept album: Nashville didn't believe in it",
    "startHere": false,
    "id": "willie-nelson-red-headed-stranger",
    "artworkUrl": "https://i.discogs.com/fhat5CADYWANhC1T0U-kY4l9dmgeU2VCB0HtMVVqWVQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjA0/NTAtMTUzOTgzNjE4/OC01OTMzLmpwZWc.jpeg"
@@ -120,7 +121,7 @@
    "title": "GP",
    "year": 1973,
    "country": "us",
-   "blurb": "Il debutto solista con Emmylou: purezza country senza compromessi",
+   "blurb": "The solo debut with Emmylou: country purity with no compromise",
    "startHere": false,
    "id": "gram-parsons-gp",
    "artworkUrl": "https://i.discogs.com/yesJ_zZbVM8ho6-Bua5K5By4HVLBy98QvJkYI-ld5ZI/rs:fit/g:sm/q:90/h:575/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDE3/MTgtMTM2ODM1NTU2/NC05MjM2LmpwZWc.jpeg"
@@ -130,7 +131,7 @@
    "title": "Brothers and Sisters",
    "year": 1973,
    "country": "us",
-   "blurb": "Jessica e Ramblin' Man: la svolta country dopo le tragedie",
+   "blurb": "Jessica and Ramblin' Man: the country turn after the tragedies",
    "startHere": false,
    "id": "the-allman-brothers-band-brothers-and-sisters",
    "artworkUrl": "https://i.discogs.com/cfSPWz-vzcirmI2U1khbF9jcTgZ_0efoKCcom8bDg4U/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjAx/MjEtMTYxNzk5OTYw/OS01ODMyLmpwZWc.jpeg"
@@ -140,7 +141,7 @@
    "title": "The Marshall Tucker Band",
    "year": 1973,
    "country": "us",
-   "blurb": "Flauto e jam morbide: il lato gentile del southern rock",
+   "blurb": "Flute and gentle jams: the softer side of southern rock",
    "startHere": false,
    "id": "the-marshall-tucker-band-the-marshall-tucker-band",
    "artworkUrl": "https://i.discogs.com/lX7OclLVgJ68DpXIyVQF3ngI3JoBfjkUKS1JAGm3m_w/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDQ1/NTctMTU4ODA5Mzk5/NS0xMjAxLmpwZWc.jpeg"
@@ -150,7 +151,7 @@
    "title": "Fire on the Mountain",
    "year": 1974,
    "country": "us",
-   "blurb": "Violino e boogie sudista: mestiere solido della seconda linea",
+   "blurb": "Fiddle and southern boogie: solid second-tier craft",
    "startHere": false,
    "id": "the-charlie-daniels-band-fire-on-the-mountain",
    "artworkUrl": "https://i.discogs.com/vt646-7G8pFb3LRTpabmp9sLBSXHyfF9UUdtYyvypoA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzI1/Ny0xNzEwNDU5ODUw/LTE3NTEuanBlZw.jpeg"
@@ -160,7 +161,7 @@
    "title": "Pickin' Up the Pieces",
    "year": 1969,
    "country": "us",
-   "blurb": "Dalle ceneri dei Buffalo Springfield: country rock solare e pulito",
+   "blurb": "From the ashes of Buffalo Springfield: sunny, clean country rock",
    "startHere": false,
    "id": "poco-pickin-up-the-pieces",
    "artworkUrl": "https://i.discogs.com/aZKi3Oomo5wNLrab4sprAyg-Gii2O89bG9DAUKwJA_0/rs:fit/g:sm/q:90/h:450/w:476/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjkz/MjYtMTM3NDk0Mzcz/NS0yNzI5LmpwZWc.jpeg"
@@ -170,7 +171,7 @@
    "title": "Magnetic South",
    "year": 1970,
    "country": "us",
-   "blurb": "L'ex Monkee pioniere del country rock: riscoperta di culto",
+   "blurb": "The ex-Monkee, country rock pioneer: a cult rediscovery",
    "startHere": false,
    "id": "michael-nesmith-and-the-first-national-band-magnetic-south",
    "artworkUrl": "https://i.discogs.com/ZCzGiyHdEob_BvHplVhy-Xbn8KOnBI-426GxXV5_HMs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNjUw/Ny0xNjE4NDk5ODQ2/LTQ2NDIucG5n.jpeg"
@@ -180,7 +181,7 @@
    "title": "Desperado",
    "year": 1973,
    "country": "us",
-   "blurb": "Concept western: il country rock prima della svolta miliardaria",
+   "blurb": "A western concept album: country rock before the billion-dollar turn",
    "startHere": false,
    "id": "eagles-desperado",
    "artworkUrl": "https://i.discogs.com/3A8BzEmQlI6YSqF_aTEpJ1BgVo54gLe6bdH0FvMbUDM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTg2/NjktMTQ1NDE3MDMz/NS02MDgxLmpwZWc.jpeg"
@@ -190,7 +191,7 @@
    "title": "Pieces of the Sky",
    "year": 1975,
    "country": "us",
-   "blurb": "L'erede di Parsons trova la sua strada: grazia country impeccabile",
+   "blurb": "Parsons's heir finds her own path: flawless country grace",
    "startHere": false,
    "id": "emmylou-harris-pieces-of-the-sky",
    "artworkUrl": "https://i.discogs.com/LK0DyCSb4UrRU8q28HzNd3tPuz0pUMiX7-VJITQquFM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzc5/NTQtMTU4NzE0ODU0/Ni01NzUwLmpwZWc.jpeg"
@@ -200,7 +201,7 @@
    "title": "Honky Tonk Heroes",
    "year": 1973,
    "country": "us",
-   "blurb": "L'outlaw country al bivio col rock: canzoni di Billy Joe Shaver",
+   "blurb": "Outlaw country at the crossroads with rock: songs by Billy Joe Shaver",
    "startHere": false,
    "id": "waylon-jennings-honky-tonk-heroes",
    "artworkUrl": "https://i.discogs.com/bWGVnnlwNhOkMIThxPKWo1rtCRrzLEgIBzRsLqTOxBc/rs:fit/g:sm/q:90/h:439/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDc0/OTgtMTM5Mjg1NDM2/MC0yNDg3LmpwZWc.jpeg"
@@ -210,7 +211,7 @@
    "title": "The Fantastic Expedition of Dillard & Clark",
    "year": 1968,
    "country": "us",
-   "blurb": "Gene Clark tra bluegrass e malinconia: gemma nascosta del 68",
+   "blurb": "Gene Clark between bluegrass and melancholy: a hidden gem of '68",
    "startHere": false,
    "id": "dillard-clark-the-fantastic-expedition-of-dillard-clark",
    "artworkUrl": "https://i.discogs.com/BBnb6xneYFmLIiIfWxCp8UcqKgzpzuM0aZFw-l7WpyM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTI1/MDgtMTI2OTAxNjk2/NC5qcGVn.jpeg"

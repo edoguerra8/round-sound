@@ -7,14 +7,15 @@
   "accent": "#16a085",
   "fg": "#1a1a1a"
  },
- "intro": "Techno: 22 album essenziali.",
+ "intro": "Techno was invented in mid-1980s Detroit by Black musicians reimagining Kraftwerk's electronic futurism through the lens of post-industrial decline and Afrofuturist optimism. Built on drum machines, sequencers, and relentless four-on-the-floor rhythm, it became a global club music while retaining its origins as a music of both machinery and utopia.",
+ "history": "Techno's foundational trio—Juan Atkins, Derrick May, and Kevin Saunderson, later dubbed the Belleville Three after their Detroit-area high school—fused Kraftwerk, P-Funk, and Italo disco into a stark new electronic sound in the mid-1980s. Atkins's Cybotron and Model 500 releases and May's Rhythim Is Rhythim project (especially Strings of Life) established techno's language: repetitive, futurist, and emotionally expansive despite its mechanical materials. Labels like Transmat and Metroplex, and later the militant Underground Resistance collective, gave the Detroit scene its identity as both dance music and a form of Black techno-futurist expression amid the city's economic collapse.\n\nThe sound crossed the Atlantic in the late 1980s, taking hold in the UK (Warp Records, LFO) and especially Berlin, where the fall of the Wall and a wave of abandoned industrial spaces gave rise to a harder, more minimal strain championed by Jeff Mills, Basic Channel's dub techno, and later the Berghain-associated sound of Ben Klock and Marcel Dettmann. Techno fragmented into countless subgenres—minimal, dub, industrial, hard techno—while remaining anchored to its founding idea: machines, repetition, and human feeling are not opposites but collaborators.",
  "albums": [
   {
    "artist": "Derrick May",
    "title": "Innovator",
    "year": 1997,
    "country": "us",
-   "blurb": "Strings of Life e l'intera visione di Rhythim Is Rhythim: Detroit come utopia",
+   "blurb": "Strings of Life and Rhythim Is Rhythim's full vision: Detroit as utopia",
    "startHere": true,
    "id": "derrick-may-innovator",
    "artworkUrl": "https://i.discogs.com/z30IP_YvpyKMMgsp05y0cMrv_FYGQQnXTEwXqbB6d6A/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjY3/LTE1NDI4ODQwNzQt/MjE4OS5qcGVn.jpeg",
@@ -25,7 +26,7 @@
    "title": "Waveform Transmission Vol. 1",
    "year": 1992,
    "country": "us",
-   "blurb": "La techno come assalto minimalista: Berlino e Detroit saldate per sempre",
+   "blurb": "Techno as minimalist assault: Berlin and Detroit welded together for good",
    "id": "jeff-mills-waveform-transmission-vol-1",
    "artworkUrl": "https://i.discogs.com/azCw27OEJo7oyv1pwTdrbNbJ2o7UHWpbGgRxX4jTjPM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTE4/LTExODY5MTM0NTMu/anBlZw.jpeg",
    "path": 2
@@ -35,7 +36,7 @@
    "title": "dubnobasswithmyheadman",
    "year": 1994,
    "country": "gb",
-   "blurb": "La techno impara a cantare: flusso di coscienza su groove impeccabili",
+   "blurb": "Techno learns to sing: stream-of-consciousness over impeccable grooves",
    "id": "underworld-dubnobasswithmyheadman",
    "artworkUrl": "https://i.discogs.com/Bupt-a59wsb5xNw1iQZEDKVrOvC0bscKS_Un8dw3o_E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTU0/MTEtMTY0MTY0NDg4/My00NTgwLmpwZWc.jpeg"
   },
@@ -44,7 +45,7 @@
    "title": "Orbital 2",
    "year": 1993,
    "country": "gb",
-   "blurb": "Il Brown Album: melodia, malinconia e casse dritte da headphone e da rave",
+   "blurb": "The Brown Album: melody, melancholy, and four-on-the-floor for both headphones and raves",
    "id": "orbital-orbital-2",
    "artworkUrl": "https://i.discogs.com/GvcmBFh46V9CxgmYHeVIyY2NXA5qsKBOG-_dFKSpCoI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTQ3/LTEzNjU0NTM2MjIt/MTUwMy5qcGVn.jpeg"
   },
@@ -53,7 +54,7 @@
    "title": "BCD",
    "year": 1995,
    "country": "de",
-   "blurb": "Dub techno inventato in nove tracce: profondità e riduzione, scuola infinita",
+   "blurb": "Dub techno invented in nine tracks: depth and reduction, an endless school",
    "startHere": false,
    "id": "basic-channel-bcd",
    "artworkUrl": "https://i.discogs.com/mGxq8R-QrRXL8Oisj5SwBHmVM0HyId8iC40nLyDx_OQ/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzcx/MjAtMTMzNjMyMzA0/NS5qcGVn.jpeg"
@@ -63,7 +64,7 @@
    "title": "Deep Space",
    "year": 1995,
    "country": "us",
-   "blurb": "Juan Atkins in orbita: l'origine di Detroit in formato album maturo",
+   "blurb": "Juan Atkins in orbit: Detroit's origins in mature album form",
    "startHere": false,
    "id": "model-500-deep-space",
    "artworkUrl": "https://i.discogs.com/WTpS_fuWeNTfSF6oCFkK5X2QJTyhgYvkykX4hIDkEF8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTUz/LTE1NDMxODEyNjct/NDQ1Ni5qcGVn.jpeg"
@@ -73,7 +74,7 @@
    "title": "Interstellar Fugitives",
    "year": 1998,
    "country": "us",
-   "blurb": "Militanza e macchine: il collettivo UR al massimo della compattezza",
+   "blurb": "Militancy and machines: the UR collective at its most cohesive",
    "startHere": false,
    "id": "underground-resistance-interstellar-fugitives",
    "artworkUrl": "https://i.discogs.com/i_wXSME4flLoxyReRKX6aC8jrQok_nmJMq00Ds28FYM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTgt/MTQ1OTgwMTIzMy05/MjYwLmpwZWc.jpeg",
@@ -84,7 +85,7 @@
    "title": "More Songs About Food and Revolutionary Art",
    "year": 1997,
    "country": "us",
-   "blurb": "La seconda ondata di Detroit si fa sinfonica: techno come composizione",
+   "blurb": "Detroit's second wave goes symphonic: techno as composition",
    "startHere": false,
    "id": "carl-craig-more-songs-about-food-and-revolutionary-art",
    "artworkUrl": "https://i.discogs.com/KeZvGK2ylnfcnopGvlEFaL3SrO8IgIwqKJlfkA-mnXQ/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODgz/LTE0Mjc4NjExODUt/NDg2MS5qcGVn.jpeg"
@@ -94,7 +95,7 @@
    "title": "Frequencies",
    "year": 1991,
    "country": "gb",
-   "blurb": "Bleep e bassi sismici da Sheffield: il primo classico di casa Warp",
+   "blurb": "Bleeps and seismic bass from Sheffield: Warp's first classic",
    "startHere": false,
    "id": "lfo-frequencies",
    "artworkUrl": "https://i.discogs.com/EltNX_2UbneCmc7NXBA7RuGCLmJaVfTftZmI4TDi8Lc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MzY2/LTE0Njc5NjgyNTUt/MTMwNy5qcGVn.jpeg"
@@ -104,7 +105,7 @@
    "title": "Biokinetics",
    "year": 1996,
    "country": "de",
-   "blurb": "Dub techno subacquea: pressione idrostatica in dieci tracce",
+   "blurb": "Underwater dub techno: hydrostatic pressure across ten tracks",
    "startHere": false,
    "id": "porter-ricks-biokinetics",
    "artworkUrl": "https://i.discogs.com/QqqYolnBabHZAijI6j2KVQ3GBg1dxirX4SyCGwCAGNc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDg2/NjgtMTMyNzE0ODU0/MC5qcGVn.jpeg"
@@ -114,7 +115,7 @@
    "title": "Force + Form",
    "year": 1999,
    "country": "gb",
-   "blurb": "Birmingham d'acciaio: la techno britannica più fisica e astratta",
+   "blurb": "Steel Birmingham: the most physical and abstract British techno",
    "startHere": false,
    "id": "surgeon-force-form",
    "artworkUrl": "https://i.discogs.com/c74-SMGLpZLWEnRjGNAmTSFaXZV0RDib6VNY-z8A0MM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTA0/LTEzNTAwNTA4MzAt/MTY1NS5qcGVn.jpeg"
@@ -124,7 +125,7 @@
    "title": "Feed-Forward",
    "year": 2010,
    "country": "gb",
-   "blurb": "La techno del nuovo secolo: grigio industriale, dettaglio maniacale",
+   "blurb": "The new century's techno: industrial grey, obsessive detail",
    "startHere": false,
    "id": "sandwell-district-feed-forward",
    "artworkUrl": "https://i.discogs.com/M0QvlG461k69c-lQza18oKTS2yVRvVhHwaDYGnAZUGc/rs:fit/g:sm/q:90/h:395/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTkx/NTEtMTI5NTAyNTcy/My5qcGVn.jpeg"
@@ -134,7 +135,7 @@
    "title": "Internal Empire",
    "year": 1994,
    "country": "us",
-   "blurb": "Riduzione come dottrina: il fratello austero di Minimal Nation",
+   "blurb": "Reduction as doctrine: the austere sibling of Minimal Nation",
    "startHere": false,
    "id": "robert-hood-internal-empire",
    "artworkUrl": "https://i.discogs.com/h5oIZ31qCxRahln5lEp8yaSd0fRqY1YMFg5Rl8EIfUI/rs:fit/g:sm/q:90/h:343/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTQy/LTEwOTU4NDIzOTQu/anBn.jpeg"
@@ -144,7 +145,7 @@
    "title": "The Sound of Music",
    "year": 1995,
    "country": "us",
-   "blurb": "Carl Craig sotto pseudonimo: techno jazz astratta e irripetibile",
+   "blurb": "Carl Craig under a pseudonym: abstract, unrepeatable jazz techno",
    "startHere": false,
    "id": "69-the-sound-of-music",
    "artworkUrl": "https://i.discogs.com/1VBX0j6jBNZ4lmo4eGn07BwpJPh3vqE51fqhL3OVK20/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDI0/LTE1MDA4MjQ2NzIt/NzYwMy5qcGVn.jpeg"
@@ -154,7 +155,7 @@
    "title": "Archive One",
    "year": 1996,
    "country": "gb",
-   "blurb": "Red e dintorni: la techno inglese più dura con groove da DJ vero",
+   "blurb": "Red and its neighbors: the hardest English techno with a true DJ's groove",
    "startHere": false,
    "id": "dave-clarke-archive-one",
    "artworkUrl": "https://i.discogs.com/4jNoTpGm4gUcH9_86hSwS_hWNcy-bsu4sExjdjAK2gI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM0/LTE3NDU5MzE2MDQt/NDc2MC5qcGVn.jpeg"
@@ -164,7 +165,7 @@
    "title": "Ginger",
    "year": 1993,
    "country": "xx",
-   "blurb": "Techno ambientale olandese: la serie Artificial Intelligence al meglio",
+   "blurb": "Dutch ambient techno: the Artificial Intelligence series at its best",
    "startHere": false,
    "id": "speedy-j-ginger",
    "artworkUrl": "https://i.discogs.com/cT44r_zrQJPx9ng2IWmwNc9bmA3qx_Flcw96upxn-Zo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODk0/LTE0NTA3NjU5OTkt/NjYzMC5wbmc.jpeg"
@@ -174,7 +175,7 @@
    "title": "Azimuth",
    "year": 1994,
    "country": "us",
-   "blurb": "Seconda scuola di Detroit: eleganza melodica e funk siderale",
+   "blurb": "Detroit's second school: melodic elegance and cosmic funk",
    "startHere": false,
    "id": "kenny-larkin-azimuth",
    "artworkUrl": "https://i.discogs.com/p4U29ziozq0owrdwKBmVhKNzDwHU033RKlZrt0HczzU/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Njgz/LTAwMi5qcGc.jpeg"
@@ -184,7 +185,7 @@
    "title": "One",
    "year": 2009,
    "country": "de",
-   "blurb": "Il suono del Berghain in formato album: peso e pazienza",
+   "blurb": "The Berghain sound in album form: weight and patience",
    "startHere": false,
    "id": "ben-klock-one",
    "artworkUrl": "https://i.discogs.com/bcvpUAimjI69E-A1EikaZ4WLUSFe1ABi38cSc4qLbmM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTU0/NDQtMTY3NDI1MDY0/Ni05OTI4LmpwZWc.jpeg"
@@ -194,7 +195,7 @@
    "title": "Flatland",
    "year": 2014,
    "country": "de",
-   "blurb": "Techno da laboratorio: precisione balistica tra IDM e club",
+   "blurb": "Laboratory techno: ballistic precision between IDM and club",
    "startHere": false,
    "id": "objekt-flatland",
    "artworkUrl": "https://i.discogs.com/LS1txha5-uU0au2i-f1hj5WhcMd_aPAl7eLyWGzNMzc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTg3/MTQtMTQxNDMyMjEz/Ni0xOTc5LmpwZWc.jpeg"
@@ -204,7 +205,7 @@
    "title": "Voices from the Lake",
    "year": 2012,
    "country": "it",
-   "blurb": "Donato Dozzy e Neel: techno idrofila e ipnotica, orgoglio italiano",
+   "blurb": "Donato Dozzy and Neel: hydrophilic, hypnotic techno, Italian pride",
    "startHere": false,
    "id": "voices-from-the-lake-voices-from-the-lake",
    "artworkUrl": "https://i.discogs.com/usBG70tedscXZB7au33EPrcwthMoLfSO3hBVh0jMzAw/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjQy/MTUtMTM1NDAzNjMw/Ny0xNzY5LmpwZWc.jpeg"
@@ -214,7 +215,7 @@
    "title": "In Sides",
    "year": 1996,
    "country": "gb",
-   "blurb": "Il momento più cinematico del duo: techno emotiva su lunga distanza",
+   "blurb": "The duo's most cinematic moment: long-distance emotional techno",
    "startHere": false,
    "id": "orbital-in-sides",
    "artworkUrl": "https://i.discogs.com/1h8tLnyVflhoLD0XpOKxufWW7wvNUGs9oOVNLQ-zIes/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NjQ0/LTEyOTk1MzA1NTMu/anBlZw.jpeg"
@@ -224,7 +225,7 @@
    "title": "Gymnastics",
    "year": 1994,
    "country": "gb",
-   "blurb": "Downwards e la scuola di Birmingham: brutalismo ritmico fondativo",
+   "blurb": "Downwards and the Birmingham school: foundational rhythmic brutalism",
    "startHere": false,
    "id": "regis-gymnastics",
    "artworkUrl": "https://i.discogs.com/r_Vn__2HyXErzyUj-abgCCiJtx9D4G3ijPcQ7D0fG1I/rs:fit/g:sm/q:90/h:502/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODIy/LTEzNTg0MjE4Njkt/MzExNi5qcGVn.jpeg"

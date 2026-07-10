@@ -7,14 +7,14 @@
   "accent": "#3498db",
   "fg": "#1a1a1a"
  },
- "intro": "Industrial Metal: 20 album essenziali.",
+ "intro": "Industrial metal fused the mechanized noise and confrontational ethos of 1970s industrial music with the riffs and aggression of heavy metal, forging a sound built around programmed rhythm, distorted samples and dehumanized repetition. It took shape in the mid-to-late 1980s in the US and UK before exploding into mainstream visibility in the following decade. The genre framed the body as machine and the world as factory, turning alienation into a physical, danceable assault.",
  "albums": [
   {
    "artist": "Ministry",
    "title": "Psalm 69",
    "year": 1992,
    "country": "us",
-   "blurb": "Il crossover industrial-metal perfetto: NWO e Just One Fix come martelli",
+   "blurb": "The perfect industrial-metal crossover: NWO and Just One Fix as hammers",
    "id": "ministry-psalm-69",
    "artworkUrl": "https://i.discogs.com/BYrlO7v5WO0qz1dz34jZF0gGTx9Wq-lOe77N-CYFTn8/rs:fit/g:sm/q:90/h:390/w:442/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MTEy/MzgtMTQyMzA2MzMy/Mi02MTIzLmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "Streetcleaner",
    "year": 1989,
    "country": "gb",
-   "blurb": "Drum machine e disumanizzazione: il capolavoro oppressivo di Broadrick",
+   "blurb": "Drum machine and dehumanization: Broadrick's oppressive masterpiece",
    "startHere": true,
    "id": "godflesh-streetcleaner",
    "artworkUrl": "https://i.discogs.com/ebwVUIIsYgk8rvgQGQo5f-byj9IMdhSs4fWnWOhk2M8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTY4/NC0xMzQyNjcyNzU1/LTUyNzcuanBlZw.jpeg"
@@ -33,7 +33,7 @@
    "title": "The Downward Spiral",
    "year": 1994,
    "country": "us",
-   "blurb": "Discesa autodistruttiva in suono: l'industrial entra nel canone pop",
+   "blurb": "A self-destructive descent in sound: industrial enters the pop canon",
    "id": "nine-inch-nails-the-downward-spiral",
    "artworkUrl": "https://i.discogs.com/wF5-GfAWNtHksUqmCIJi2ZOsc4bX0hUl078zn9uU8_M/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjcy/NzQ0LTE2Mzk1OTAy/MTMtNzc4My5wbmc.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Demanufacture",
    "year": 1995,
    "country": "us",
-   "blurb": "Uomo contro macchina: precisione ritmica che anticipa vent'anni di metal",
+   "blurb": "Man versus machine: rhythmic precision that anticipated twenty years of metal",
    "id": "fear-factory-demanufacture",
    "artworkUrl": "https://i.discogs.com/I1mADeors7ljT09mTWEMJpQ-NYWVsInwxhKpOyh6Qv8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTM1/NTQ5LTE2MjEwMDU2/OTctODQyNS5qcGVn.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "Mutter",
    "year": 2001,
    "country": "de",
-   "blurb": "La loro scrittura migliore: inni cupi e melodie da orchestra",
+   "blurb": "Their best songwriting: dark anthems and orchestral melodies",
    "id": "rammstein-mutter",
    "artworkUrl": "https://i.discogs.com/8zfdUAKHCGC-evo0HUf8IyocA1D0zkVwQaa1rjySTYE/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjQ3/NDA4LTE1MTI4MTAx/ODQtMzM2Mi5qcGVn.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "The Land of Rape and Honey",
    "year": 1988,
    "country": "us",
-   "blurb": "L'EBM incontra le chitarre: nasce il metal industriale",
+   "blurb": "EBM meets guitars: industrial metal is born",
    "startHere": false,
    "id": "ministry-the-land-of-rape-and-honey",
    "artworkUrl": "https://i.discogs.com/QKFtF-wUlVSMXNmHm5v2vt57T-tpOkzk1z5lk-wDiS0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODUw/LTE3MDc3NzcxMjIt/NjE3NC5qcGVn.jpeg"
@@ -70,7 +70,7 @@
    "title": "Broken",
    "year": 1992,
    "country": "us",
-   "blurb": "L'EP più metallico di Reznor: rabbia compressa e chitarre vere",
+   "blurb": "Reznor's most metallic EP: compressed rage and real guitars",
    "startHere": false,
    "id": "nine-inch-nails-broken",
    "artworkUrl": "https://i.discogs.com/XP9ivwZTkyBgGe7CQTnCv3xrXe7ki430Tz-m-0-OfGc/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjkz/OTY1LTE1MTIxMjQ1/ODUtNzAzMi5qcGVn.jpeg"
@@ -80,7 +80,7 @@
    "title": "Antichrist Superstar",
    "year": 1996,
    "country": "us",
-   "blurb": "Provocazione come opera rock: l'industrial diventa fenomeno culturale",
+   "blurb": "Provocation as rock opera: industrial becomes a cultural phenomenon",
    "startHere": false,
    "id": "marilyn-manson-antichrist-superstar",
    "artworkUrl": "https://i.discogs.com/2k-IVUvgrh5yAP29Y1IkdzZUzogJsZWZp_5Z1tgsWL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTA1/MzMxLTE1NTU0NTYx/MjUtODY2My5qcGVn.jpeg"
@@ -90,7 +90,7 @@
    "title": "Sehnsucht",
    "year": 1997,
    "country": "de",
-   "blurb": "Tanz-Metall in marcia: Du Hast e l'export tedesco definitivo",
+   "blurb": "Tanz-Metall on the march: Du Hast and the ultimate German export",
    "startHere": false,
    "id": "rammstein-sehnsucht",
    "artworkUrl": "https://i.discogs.com/RyIFuf0_sOFmCze1-TpJNYhuE0g40jtYEK43nIn23b4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjQ3/MzQyLTE3NjczMzE4/MjUtNzAyMS5qcGVn.jpeg"
@@ -100,7 +100,7 @@
    "title": "City",
    "year": 1997,
    "country": "ca",
-   "blurb": "Muro di suono isterico: l'estremo industriale di Devin Townsend",
+   "blurb": "A hysterical wall of sound: Devin Townsend's industrial extreme",
    "startHere": false,
    "id": "strapping-young-lad-city",
    "artworkUrl": "https://i.discogs.com/33z3vdW_cOJIV93bBRoeJRXgm5B3GJ3Rm7qLLTHlXBw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTY0/Mi0xMzk4MDI4NjEz/LTg5MjYuanBlZw.jpeg"
@@ -110,7 +110,7 @@
    "title": "The Mind Is a Terrible Thing to Taste",
    "year": 1989,
    "country": "us",
-   "blurb": "Groove meccanico e campionamenti: la macchina prende velocità",
+   "blurb": "Mechanical groove and sampling: the machine picks up speed",
    "startHere": false,
    "id": "ministry-the-mind-is-a-terrible-thing-to-taste",
    "artworkUrl": "https://i.discogs.com/EUc2csRv1qvuGVEV7CC8QqRaZItcXipU_sP50D0pWeM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjI2/LTExNjExOTA2NTYu/anBlZw.jpeg"
@@ -120,7 +120,7 @@
    "title": "Pure",
    "year": 1992,
    "country": "gb",
-   "blurb": "La ripetizione come schiacciamento: il seguito più ipnotico",
+   "blurb": "Repetition as crushing weight: their most hypnotic follow-up",
    "startHere": false,
    "id": "godflesh-pure",
    "artworkUrl": "https://i.discogs.com/itxzZDTJjPTKRo8tefpS9PAN3EyxgTA6iGuqMndtCDM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjE1/My0xMjEwMDcyNzEw/LmpwZWc.jpeg"
@@ -130,7 +130,7 @@
    "title": "Pretty Hate Machine",
    "year": 1989,
    "country": "us",
-   "blurb": "Synth-industrial in forma canzone: il talento pop di Reznor già chiaro",
+   "blurb": "Synth-industrial in song form: Reznor's pop talent already clear",
    "startHere": false,
    "id": "nine-inch-nails-pretty-hate-machine",
    "artworkUrl": "https://i.discogs.com/Jl7u7-zRGQU7YTo5uC6F1M4PEeQdOruqIH8rfiDRYX8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNTQ4/NjgtMTQ3NTc1MTIx/Ni03NzA5LmpwZWc.jpeg"
@@ -140,7 +140,7 @@
    "title": "Obsolete",
    "year": 1998,
    "country": "us",
-   "blurb": "Il concept distopico rifinito: la formula al massimo della potenza",
+   "blurb": "The dystopian concept refined: the formula at maximum power",
    "startHere": false,
    "id": "fear-factory-obsolete",
    "artworkUrl": "https://i.discogs.com/TKNRPaeWu-Nx-RuUe857NE-xbxM6a9XJyPXxluSwGcc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDEw/ODUwLTE1OTU0NTQ2/MjEtMjE2My5qcGVn.jpeg"
@@ -150,7 +150,7 @@
    "title": "Point Blank",
    "year": 1994,
    "country": "br",
-   "blurb": "Cavalera e Newport: industrial-thrash senza diplomazia",
+   "blurb": "Cavalera and Newport: industrial-thrash with no diplomacy",
    "startHere": false,
    "id": "nailbomb-point-blank",
    "artworkUrl": "https://i.discogs.com/DDK90fUaMofskiJPtp-F8UeuVWo4Mr-VUivGXsxNCLU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDUx/MDMtMTU4NzczNjI3/OS05OTAyLmpwZWc.jpeg"
@@ -160,7 +160,7 @@
    "title": "Cleansing",
    "year": 1994,
    "country": "us",
-   "blurb": "Groove tagliente e minimale: influenza enorme e poco riconosciuta",
+   "blurb": "Sharp, minimal groove: huge, underrecognized influence",
    "startHere": false,
    "id": "prong-cleansing",
    "artworkUrl": "https://i.discogs.com/_lv7fks_jyDq75vro0IN9s9xSVh0xLJkicn1ScApSaU/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMTk2/My0xNTExODg5MTU0/LTk4MTAuanBlZw.jpeg"
@@ -170,7 +170,7 @@
    "title": "Nihil",
    "year": 1995,
    "country": "de",
-   "blurb": "Industrial-dance con chitarre: ironia e slogan da manifesto",
+   "blurb": "Industrial-dance with guitars: irony and manifesto slogans",
    "startHere": false,
    "id": "kmfdm-nihil",
    "artworkUrl": "https://i.discogs.com/4Y4jfaKjkz3HyEJJ8z-D0a3fquSN1LEq0oKYS1P7N8s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNTk2/LTE0NjIxNDI5Njct/MTQ1Mi5qcGVn.jpeg"
@@ -180,7 +180,7 @@
    "title": "Astro-Creep: 2000",
    "year": 1995,
    "country": "us",
-   "blurb": "Horror da b-movie e groove: l'industrial da classifica",
+   "blurb": "B-movie horror and groove: industrial hits the charts",
    "startHere": false,
    "id": "white-zombie-astro-creep-2000",
    "artworkUrl": "https://i.discogs.com/sRCZVFBKLKMQIl2IpazQ40GtfccBAwMEYO1auyIiIII/rs:fit/g:sm/q:90/h:355/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzg2/MzY1LTE2NTg1MDM2/NjgtNDE1OC5qcGVn.jpeg"
@@ -190,7 +190,7 @@
    "title": "Wisconsin Death Trip",
    "year": 1999,
    "country": "us",
-   "blurb": "Evil disco: l'industrial più diretto e ballabile dell'era nu",
+   "blurb": "Evil disco: the most direct, danceable industrial of the nu era",
    "startHere": false,
    "id": "static-x-wisconsin-death-trip",
    "artworkUrl": "https://i.discogs.com/R7HkR_dRKwsByKRB50wbLu5ZK30dzGr_a9fodNEKXnY/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNDA5/NzItMTQ4NjgxMTEw/MC04ODgzLmpwZWc.jpeg"
@@ -200,10 +200,11 @@
    "title": "Hellbilly Deluxe",
    "year": 1998,
    "country": "us",
-   "blurb": "Il luna park horror di Zombie: groove e immaginario pulp",
+   "blurb": "Zombie's horror funhouse: groove and pulp imagery",
    "startHere": false,
    "id": "rob-zombie-hellbilly-deluxe",
    "artworkUrl": "https://i.discogs.com/sY7LmcDfGaSTTlPT5lxHGSOqAgm6zTTQnGJpF2cqYNA/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjYy/MTM1LTE2Mzg3ODAz/ODItMzc0Ni5qcGVn.jpeg"
   }
- ]
+ ],
+ "history": "Ministry's shift from synth-pop to guitar-driven aggression on The Land of Rape and Honey (1988) and Godflesh's crushing, drum-machine-powered debut Streetcleaner (1989) set the template, pairing metal's weight with industrial's mechanical repetition. Trent Reznor's Nine Inch Nails brought the hybrid into songcraft and eventually pop consciousness, while Fear Factory paired sci-fi concept albums with rhythmic precision that anticipated later metal production techniques.\n\nThe mid-1990s saw the sound break commercially: Marilyn Manson turned it into shock theater, White Zombie and Rob Zombie married it to B-movie horror kitsch, and Rammstein exported a theatrical, martial variant from Germany that became an arena phenomenon. Static-X and the nu-metal era pushed it toward a leaner, dance-club groove before the style's influence dispersed into metal production at large, its mechanized rhythms and sample-heavy aesthetic leaving a permanent mark on how heavy music sounds and is made."
 }

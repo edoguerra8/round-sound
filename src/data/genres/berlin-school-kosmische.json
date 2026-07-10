@@ -7,14 +7,15 @@
   "accent": "#d68910",
   "fg": "#1a1a1a"
  },
- "intro": "Berlin School & Kosmische: 16 album essenziali.",
+ "intro": "Berlin School and kosmische music turned the synthesizer into a vehicle for cosmic, meditative travel, favoring long sequencer pulses and analog textures over song form. It grew out of West Berlin and Düsseldorf's early-1970s experimental scene, where bands treated electronics as a spiritual and psychedelic instrument rather than a novelty, laying groundwork for ambient, techno, and film scoring alike.",
+ "history": "The movement emerged in West Germany around 1970, as bands like Tangerine Dream, Klaus Schulze, and Popol Vuh rejected Anglo-American rock structures in favor of extended, largely improvised electronic and acoustic soundscapes, part of the broader Krautrock scene that critics dubbed kosmische musik. Schulze and Tangerine Dream's Edgar Froese pushed the modular synthesizer and analog sequencer into hypnotic, side-long journeys, with Tangerine Dream's mid-1970s Virgin Records run, especially Phaedra and Rubycon, defining what became known as the Berlin School sound. Manuel Göttsching's work with Ash Ra Tempel and as Ashra bridged the scene's guitar-driven psychedelia with its purely electronic wing, culminating in the day-long, sequenced hypnosis of E2-E4.\n\nThe style's influence spread quickly beyond Germany: Jean-Michel Jarre and Vangelis brought its synthesizer language to mainstream pop and film scoring, Isao Tomita applied it to orchestral reinterpretation in Japan, and France's Heldon gave it a darker, Robert Fripp-indebted edge. E2-E4 in particular became a direct bridge to house and techno production a decade later. Contemporary artists like Emeralds and Oneohtrix Point Never revived the aesthetic in the 2000s, and Berlin School's legacy now runs through ambient, synth-driven film scores, and much of modern electronic music's sense of vast, slow-building space.",
  "albums": [
   {
    "artist": "Klaus Schulze",
    "title": "Timewind",
    "year": 1975,
    "country": "de",
-   "blurb": "Wagner al sintetizzatore: mezz'ore ipnotiche che definiscono il genere",
+   "blurb": "Wagner on synthesizer: hypnotic half-hours that define the genre",
    "startHere": true,
    "id": "klaus-schulze-timewind",
    "artworkUrl": "https://i.discogs.com/CPZhVNt1OaIUcoG53OvxnWVfK1biPLfuj_ZjKbQ0oZI/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MTIw/LTE2MzAxNzM2MTYt/MjE3MC5qcGVn.jpeg"
@@ -24,7 +25,7 @@
    "title": "E2-E4",
    "year": 1984,
    "country": "de",
-   "blurb": "Un'ora di chitarra e sequencer: il ponte diretto verso house e techno",
+   "blurb": "An hour of guitar and sequencer: the direct bridge to house and techno",
    "id": "manuel-gottsching-e2-e4",
    "artworkUrl": "https://i.discogs.com/ye324BN1QlOjkKPZKDcMaQbvT2TYTZUCWpE7V671K_g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODk0/NzMtMTQ3NjM0NTg2/MC0xOTI0LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Oxygène",
    "year": 1976,
    "country": "fr",
-   "blurb": "La kosmische diventa pop planetario: melodia sintetica per milioni",
+   "blurb": "Kosmische becomes planetary pop: synthetic melody for millions",
    "id": "jean-michel-jarre-oxygene",
    "artworkUrl": "https://i.discogs.com/tS7LGQGUODXMWgaWqdDDZHD59cbWvK5nA-RvlVujaTU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDM2/OS0xMTcxMzg1NDU4/LmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Moondawn",
    "year": 1976,
    "country": "de",
-   "blurb": "Il Big Moog come una cattedrale: Schulze al vertice espressivo",
+   "blurb": "The Big Moog as cathedral: Schulze at his expressive peak",
    "startHere": false,
    "id": "klaus-schulze-moondawn",
    "artworkUrl": "https://i.discogs.com/Gb2EV6BMSXjrcadUDhz80YwYoA5Y9tp9eIhqv8XoYVs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNTc0/LTE1MzIyOTE0Mzct/NTU3Ny5qcGVn.jpeg"
@@ -52,7 +53,7 @@
    "title": "New Age of Earth",
    "year": 1976,
    "country": "de",
-   "blurb": "Göttsching in modalità liquida: kosmische luminosa e melodica",
+   "blurb": "Göttsching in liquid mode: luminous, melodic kosmische",
    "startHere": false,
    "id": "ashra-new-age-of-earth",
    "artworkUrl": "https://i.discogs.com/XYMN53RFmEKCm8FYAiDTLou9GqJz99GoI4NlK6R76jE/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDI0/NTctMTM3Mjc0Nzg1/Ny04MDMyLmpwZWc.jpeg"
@@ -62,7 +63,7 @@
    "title": "Blade Runner",
    "year": 1994,
    "country": "gr",
-   "blurb": "CS-80 e neon: il futuro malinconico per antonomasia, inciso nel 1982",
+   "blurb": "CS-80 and neon: the definitive melancholic future, recorded in 1982",
    "startHere": false,
    "id": "vangelis-blade-runner",
    "artworkUrl": "https://i.discogs.com/l9cJ3yBjZATxgJQILd0GjzMPvlup_BEPuwaql9ZGpLs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTc4/MjgtMTU2Mjg5MDc4/NC04Nzk1LmpwZWc.jpeg"
@@ -72,7 +73,7 @@
    "title": "Zeit",
    "year": 1972,
    "country": "de",
-   "blurb": "Largo cosmico senza ritmo: il momento più radicale e astratto del gruppo",
+   "blurb": "A cosmic largo with no rhythm: the band's most radical, abstract moment",
    "startHere": false,
    "id": "tangerine-dream-zeit",
    "artworkUrl": "https://i.discogs.com/v92K9jCc4RMi_QpKd26Vxq-Fo65pmBKttB-UGTzd3I8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDAy/NC0xMjc1ODk0MTY5/LmpwZWc.jpeg"
@@ -82,7 +83,7 @@
    "title": "Ricochet",
    "year": 1975,
    "country": "de",
-   "blurb": "Live rielaborato in studio: la macchina berlinese al massimo slancio",
+   "blurb": "Live sets reworked in studio: the Berlin machine at full momentum",
    "startHere": false,
    "id": "tangerine-dream-ricochet",
    "artworkUrl": "https://i.discogs.com/u8T5Bes1TcDehjCXXOBJvfE380Rf4KN1N8yuVUiw8aE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzk3/MzAtMTU5OTE3MTE2/Ny0yMDA2LmpwZWc.jpeg"
@@ -92,7 +93,7 @@
    "title": "Epsilon in Malaysian Pale",
    "year": 1975,
    "country": "de",
-   "blurb": "Il capolavoro solista di Froese: mellotron tropicale e quiete siderale",
+   "blurb": "Froese's solo masterpiece: tropical mellotron and stellar quiet",
    "startHere": false,
    "id": "edgar-froese-epsilon-in-malaysian-pale",
    "artworkUrl": "https://i.discogs.com/wkqoKRlOORZgSxK0m6luu0TAkBf9m9WOkZ-dhLSFk_w/rs:fit/g:sm/q:90/h:552/w:553/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMTI5/LTEyNTM0NzkwMjEu/anBlZw.jpeg"
@@ -102,7 +103,7 @@
    "title": "Irrlicht",
    "year": 1972,
    "country": "de",
-   "blurb": "Organo e orchestra filtrata: proto-ambient gotico e visionario",
+   "blurb": "Organ and filtered orchestra: gothic, visionary proto-ambient",
    "startHere": false,
    "id": "klaus-schulze-irrlicht",
    "artworkUrl": "https://i.discogs.com/9iB6mxvjyQLwGfNRVycL2E_Hb5fa7XGSn1Xz0G5ACpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTgz/Ny0xNDkzNTQ1OTE2/LTcyNzYuanBlZw.jpeg"
@@ -112,7 +113,7 @@
    "title": "In den Gärten Pharaos",
    "year": 1971,
    "country": "de",
-   "blurb": "Moog e percussioni sacre: misticismo elettronico pre-ambient",
+   "blurb": "Moog and sacred percussion: electronic mysticism before ambient existed",
    "startHere": false,
    "id": "popol-vuh-in-den-garten-pharaos",
    "artworkUrl": "https://i.discogs.com/F2coGYc_5QyCRcDFcBB7r1GpJobro035CLx7xS0A0VY/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTI3/Mi0xMjQyNzI0MDUz/LmpwZWc.jpeg"
@@ -122,7 +123,7 @@
    "title": "Rot",
    "year": 1973,
    "country": "de",
-   "blurb": "Elettronica astratta e ostinata: l'anima più radicale di Berlino",
+   "blurb": "Abstract, stubborn electronics: Berlin's most radical soul",
    "startHere": false,
    "id": "conrad-schnitzler-rot",
    "artworkUrl": "https://i.discogs.com/JiR43mpEjOP0KprJIIxYA2LHC6691WwPSSoiI6EWoHY/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODcw/NTUtMTQ4ODAzMTY3/MC03NzA1LmpwZWc.jpeg"
@@ -132,7 +133,7 @@
    "title": "Snowflakes Are Dancing",
    "year": 1974,
    "country": "jp",
-   "blurb": "Debussy rifatto al Moog: virtuosismo timbrico giapponese",
+   "blurb": "Debussy redone on the Moog: Japanese timbral virtuosity",
    "startHere": false,
    "id": "tomita-snowflakes-are-dancing",
    "artworkUrl": "https://i.discogs.com/MWyVjrinGtwD9VN3QozDB9RuBUlMHvl9NG6E1JQ41N0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDE1/LTE0NDUxMjAzMTEt/NDk3My5qcGVn.jpeg"
@@ -142,7 +143,7 @@
    "title": "Interface",
    "year": 1977,
    "country": "fr",
-   "blurb": "Fripp incontra le macchine: la risposta francese, cupa e abrasiva",
+   "blurb": "Fripp meets the machines: the French answer, dark and abrasive",
    "startHere": false,
    "id": "heldon-interface",
    "artworkUrl": "https://i.discogs.com/vX4DrOWdUsSQBKcNw6I0HeRQ3vlhJ4Vh1cTL0d11i6k/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzY3/NTIwLTE1ODE0MTY0/MTEtMjkwMS5qcGVn.jpeg"
@@ -152,7 +153,7 @@
    "title": "Does It Look Like I'm Here?",
    "year": 2010,
    "country": "us",
-   "blurb": "Revival kosmische americano: arpeggi in fibra ottica",
+   "blurb": "American kosmische revival: arpeggios by fiber-optic cable",
    "startHere": false,
    "id": "emeralds-does-it-look-like-i-m-here",
    "artworkUrl": "https://i.discogs.com/J1J7GIkHsz390u1sGZ0m_dywz3hPL-ykl6S5FykmuFQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTYy/MzktMTc3NDkzMTE5/Mi0xODk4LmpwZWc.jpeg"
@@ -162,7 +163,7 @@
    "title": "Rifts",
    "year": 2009,
    "country": "us",
-   "blurb": "Juno-60 e memoria: la Berlin School riletta dall'era digitale",
+   "blurb": "Juno-60 and memory: the Berlin School reread by the digital age",
    "startHere": false,
    "id": "oneohtrix-point-never-rifts",
    "artworkUrl": "https://i.discogs.com/9groGx4VelIT89b-Yf2xDp4eMXBxctq8XDM7ohFDfkw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMTg4/MzEtMTM1NTkxNzkz/Ni01NjA4LmpwZWc.jpeg"

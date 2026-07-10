@@ -7,14 +7,14 @@
   "accent": "#27ae60",
   "fg": "#1a1a1a"
  },
- "intro": "Emo & Midwest Emo: 22 album essenziali.",
+ "intro": "Emo grew out of Washington DC's mid-1980s hardcore scene, where bands like Rites of Spring turned punk's aggression inward toward vulnerability and confession. A decade later the Midwest United States reinvented it as intricate, mathy guitar interplay, and by the 2000s a third wave had carried its raw emotion into arenas and MTV rotation.",
  "albums": [
   {
    "artist": "Sunny Day Real Estate",
    "title": "Diary",
    "year": 1994,
    "country": "us",
-   "blurb": "Il disco che definisce la seconda ondata: dinamiche e catarsi",
+   "blurb": "The record that defines the second wave: dynamics and catharsis",
    "startHere": true,
    "id": "sunny-day-real-estate-diary",
    "artworkUrl": "https://i.discogs.com/TuFJ-ax2B39tEIIp_IDzSQKNw5EpGHUaVyQrj8SFGr4/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjYw/MTctMTM2MTQ1NzM2/MS02NzMzLmpwZWc.jpeg"
@@ -24,7 +24,7 @@
    "title": "American Football",
    "year": 1999,
    "country": "us",
-   "blurb": "Trombe, arpeggi e autunno del Midwest: il canone del twinkle",
+   "blurb": "Trumpets, arpeggios, and Midwest autumn: the twinkle canon",
    "id": "american-football-american-football",
    "artworkUrl": "https://i.discogs.com/Qf9sO1DbVe__KETe-L8PU0riwdYCTUkOlrZVmk9l5bA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODUx/NzktMTM1MTQyNDYy/OC05MzEyLmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Nothing Feels Good",
    "year": 1997,
    "country": "us",
-   "blurb": "L'emo diventa pop senza tradirsi: titolo generazionale",
+   "blurb": "Emo turns pop without selling out: a generational title",
    "id": "the-promise-ring-nothing-feels-good",
    "artworkUrl": "https://i.discogs.com/zeSnJl6fk8m7tX9L79pamMeV66EMPyIHBLW3RYaowtw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODg0/NDI0LTE2MTgwOTg0/ODQtNDA1My5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Clarity",
    "year": 1999,
    "country": "us",
-   "blurb": "Produzione ambiziosa e melodie enormi: il ponte verso il mainstream",
+   "blurb": "Ambitious production and huge melodies: the bridge to the mainstream",
    "id": "jimmy-eat-world-clarity",
    "artworkUrl": "https://i.discogs.com/t7iT_Zba_p_EUoZlJcW6VEWw8A9Ivs0hKkhlVKqn69E/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDc0/NjktMTYzMDE5NTc1/OS05MDQ1LmpwZWc.jpeg"
   },
@@ -51,7 +51,7 @@
    "title": "The Black Parade",
    "year": 2006,
    "country": "us",
-   "blurb": "Concept-rock opera sull'aldilà: l'emo conquista gli stadi",
+   "blurb": "A concept-rock opera about the afterlife: emo conquers stadiums",
    "id": "my-chemical-romance-the-black-parade",
    "artworkUrl": "https://i.discogs.com/ELyuUbZl49yvjjSKd8qdqpvLfZV_tl83KNvUSgKuhks/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDUy/OTItMTM5MjIyMjQz/Ni0yODMwLmpwZWc.jpeg"
   },
@@ -60,7 +60,7 @@
    "title": "Shmap'n Shmazz",
    "year": 1995,
    "country": "us",
-   "blurb": "I fratelli Kinsella inventano il caos midwest: seme di tutto",
+   "blurb": "The Kinsella brothers invent Midwest chaos: the seed of everything",
    "startHere": false,
    "id": "cap-n-jazz-shmap-n-shmazz",
    "artworkUrl": "https://i.discogs.com/3pjhmH_We2GL6oeVY12IWm_mI5tLmFOz9UHAwApEYps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjEw/MTc0LTE3NDAxNzM0/OTMtNDM3OS5qcGVn.jpeg"
@@ -70,7 +70,7 @@
    "title": "Rites of Spring",
    "year": 1985,
    "country": "us",
-   "blurb": "Washington DC 1985: l'hardcore scopre le emozioni, nasce il nome",
+   "blurb": "Washington DC, 1985: hardcore discovers emotion, the name is born",
    "startHere": false,
    "id": "rites-of-spring-rites-of-spring",
    "artworkUrl": "https://i.discogs.com/EBc1P65qeOInenF3XlJ510C0uaVtlpN6M2v6d5Z1T00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjI2/NDQtMTUwMzYxODA4/OS05MzAyLmpwZWc.jpeg"
@@ -80,7 +80,7 @@
    "title": "24 Hour Revenge Therapy",
    "year": 1994,
    "country": "us",
-   "blurb": "Punk letterario e gola distrutta: il songbook della scena",
+   "blurb": "Literary punk and a shredded throat: the scene's songbook",
    "startHere": false,
    "id": "jawbreaker-24-hour-revenge-therapy",
    "artworkUrl": "https://i.discogs.com/zhlR0YAmDTiZBjyyvpC1AOHwCBmCoAY9ByR4IPya6T0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTUw/MDQtMTQ4MTgwNDM3/NC03ODM3LmpwZWc.jpeg"
@@ -90,7 +90,7 @@
    "title": "The Power of Failing",
    "year": 1997,
    "country": "us",
-   "blurb": "Quiete e deflagrazione: il modello emotivo della seconda ondata",
+   "blurb": "Quiet and detonation: the second wave's emotional blueprint",
    "startHere": false,
    "id": "mineral-the-power-of-failing",
    "artworkUrl": "https://i.discogs.com/lQ-YjINwkALfAESKqtsz2RsylHIv8Zee8HUF3iOIPqE/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMTMz/ODMtMTU4NjYwNTE4/Mi0yNTIxLmdpZg.jpeg"
@@ -100,7 +100,7 @@
    "title": "Frame & Canvas",
    "year": 1998,
    "country": "us",
-   "blurb": "Ritmiche storte e doppie voci: l'algebra emotiva del Midwest",
+   "blurb": "Crooked rhythms and dual vocals: the Midwest's emotional algebra",
    "startHere": false,
    "id": "braid-frame-canvas",
    "artworkUrl": "https://i.discogs.com/FyqY2dNWJ8zgmYBTY2e2rv5Ol4imn-iMzxhWwnUGgzc/rs:fit/g:sm/q:90/h:438/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTIx/MjgtMTI2NTU2NDE4/Ny5qcGVn.jpeg"
@@ -110,7 +110,7 @@
    "title": "The Devil and God Are Raging Inside Me",
    "year": 2006,
    "country": "us",
-   "blurb": "La terza ondata al suo apice oscuro: colpa e tensione religiosa",
+   "blurb": "The third wave at its darkest peak: guilt and religious tension",
    "startHere": false,
    "id": "brand-new-the-devil-and-god-are-raging-inside-me",
    "artworkUrl": "https://i.discogs.com/j3KT6T08dlAXC8mbxts2uCf_VDEB1IhzbtvyR7mOuPw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNTM5/MDgtMTc3MTc5NDA3/Mi01NjUyLmpwZWc.jpeg"
@@ -120,7 +120,7 @@
    "title": "LP2",
    "year": 1995,
    "country": "us",
-   "blurb": "Il disco rosa: registrato mentre la band si scioglieva",
+   "blurb": "The pink album: recorded as the band was falling apart",
    "startHere": false,
    "id": "sunny-day-real-estate-lp2",
    "artworkUrl": "https://i.discogs.com/mSC_VG0hIenb7ImDN7HivgfiE1Vhp5_hNYi3wtKlcEc/rs:fit/g:sm/q:90/h:618/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjc1/NDctMTY1MTQwNTQ5/NC00MTU0LmpwZWc.jpeg"
@@ -130,7 +130,7 @@
    "title": "Do You Know Who You Are?",
    "year": 1996,
    "country": "us",
-   "blurb": "Unico album e influenza sproporzionata: emo di New York",
+   "blurb": "One album, disproportionate influence: New York emo",
    "startHere": false,
    "id": "texas-is-the-reason-do-you-know-who-you-are",
    "artworkUrl": "https://i.discogs.com/vPzo0U4_P9UUMQImOD8aKY8TcoWFksHLGSF-kCKtsHA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNTM0/NS0xMzc3NzI5MjM2/LTUzMjIuanBlZw.jpeg"
@@ -140,7 +140,7 @@
    "title": "Something to Write Home About",
    "year": 1999,
    "country": "us",
-   "blurb": "Ritornelli zuccherini dal Kansas: il lato pop della scena",
+   "blurb": "Sugary choruses from Kansas: the scene's pop side",
    "startHere": false,
    "id": "the-get-up-kids-something-to-write-home-about",
    "artworkUrl": "https://i.discogs.com/vKpZKofNMQy85UziLVseND0139POmGlNo3QakWhhBiw/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjI5/MTUtMTU5MDYyNTA2/Mi0xNzIxLmpwZWc.jpeg"
@@ -150,7 +150,7 @@
    "title": "Bleed American",
    "year": 2001,
    "country": "us",
-   "blurb": "The Middle e il successo: mestiere pop impeccabile",
+   "blurb": "The Middle and mainstream success: flawless pop craft",
    "startHere": false,
    "id": "jimmy-eat-world-bleed-american",
    "artworkUrl": "https://i.discogs.com/3S5b1u_nxNa7X3Qzzyfyk0dEPet2hPAyuHgAbA9TW7s/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDMx/NDYtMTU5MzgxMDM5/NC0xNTE2LmpwZWc.jpeg"
@@ -160,7 +160,7 @@
    "title": "Deja Entendu",
    "year": 2003,
    "country": "us",
-   "blurb": "Il salto di maturità dalla scena pop-punk di Long Island",
+   "blurb": "The maturity leap from a Long Island pop-punk scene",
    "startHere": false,
    "id": "brand-new-deja-entendu",
    "artworkUrl": "https://i.discogs.com/WAQ9tVZskyv8D95Z_ddZ8hHDKdy0ymD-rCmXs9AHMzo/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NjMz/MDgtMTUwMzQ0NTE2/My01NTIzLmpwZWc.jpeg"
@@ -170,7 +170,7 @@
    "title": "Tell All Your Friends",
    "year": 2002,
    "country": "us",
-   "blurb": "Voci in botta e risposta: manifesto della terza ondata",
+   "blurb": "Call-and-response vocals: the third wave's manifesto",
    "startHere": false,
    "id": "taking-back-sunday-tell-all-your-friends",
    "artworkUrl": "https://i.discogs.com/7aslBEX_3oO7UHSKGNftEZ5nm-t_u0G4jFN2q2IT1_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTUx/MjYtMTM2NjUxMjM5/MS00ODUyLmpwZWc.jpeg"
@@ -180,7 +180,7 @@
    "title": "Through Being Cool",
    "year": 1999,
    "country": "us",
-   "blurb": "Il punto esatto tra pop punk ed emo: influenza enorme",
+   "blurb": "The exact midpoint of pop-punk and emo: enormous influence",
    "startHere": false,
    "id": "saves-the-day-through-being-cool",
    "artworkUrl": "https://i.discogs.com/k4PvO3p3VhcQuR6N1j_tKZj5VRX8cJikS9W_HVrKGNs/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDc5/MjktMTUwMzQzOTQ0/MC05ODg4LmpwZWc.jpeg"
@@ -190,7 +190,7 @@
    "title": "Full Collapse",
    "year": 2001,
    "country": "us",
-   "blurb": "Post-hardcore urlato del New Jersey: apre le porte allo screamo",
+   "blurb": "Screamed post-hardcore from New Jersey: opens the door to screamo",
    "startHere": false,
    "id": "thursday-full-collapse",
    "artworkUrl": "https://i.discogs.com/fdGVVgqpHUhb_sNszfrQpehsl7A-ba5qKu_t7JM_JZc/rs:fit/g:sm/q:90/h:508/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNjE2/Ni0xNjY3NjU4Mjky/LTQ3MjUuanBlZw.jpeg"
@@ -200,7 +200,7 @@
    "title": "Whenever, If Ever",
    "year": 2013,
    "country": "us",
-   "blurb": "Il revival orchestrale: emo come collettivo espanso",
+   "blurb": "The orchestral revival: emo as an expanded collective",
    "startHere": false,
    "id": "the-world-is-a-beautiful-place-i-am-no-longer-afraid-to-die-whenever-if-ever",
    "artworkUrl": "https://i.discogs.com/LH9II9dXXR9XwGz8_mM4zkJxmfPHU42w3qjSn7_3mFY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Njk5/OTEtMTM3MTcxMDk3/MS0yNDU3LmpwZWc.jpeg"
@@ -210,7 +210,7 @@
    "title": "The Albatross",
    "year": 2013,
    "country": "us",
-   "blurb": "Trombe e falsetto da St. Louis: la quarta ondata più elegante",
+   "blurb": "Trumpets and falsetto from St. Louis: the fourth wave's most elegant entry",
    "startHere": false,
    "id": "foxing-the-albatross",
    "artworkUrl": "https://i.discogs.com/79c7vltUgW9vrw4Onqpuj-k8YqlFx1j1i9GMSoeEVmg/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDk3/NzktMTQ2NDEwNTg0/OS00OTE3LmpwZWc.jpeg"
@@ -220,10 +220,11 @@
    "title": "Some Kind of Cadwallader",
    "year": 2008,
    "country": "us",
-   "blurb": "Il ritorno del twinkle: Philadelphia riaccende il Midwest",
+   "blurb": "The twinkle's return: Philadelphia reignites the Midwest",
    "startHere": false,
    "id": "algernon-cadwallader-some-kind-of-cadwallader",
    "artworkUrl": "https://i.discogs.com/3ig9spcCrBhzdCQ91Lh6PodokNAlfGG0weHsH9ni7Hk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjE3/MTctMTYyMDg0NjIy/Ny02NDQ4LmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "The term traces to Rites of Spring's 1985 self-titled album, which took DC hardcore's intensity and redirected it toward introspection and heartbreak, spawning \"emotional hardcore\" and the whole Dischord-adjacent scene around Fugazi and Jawbreaker's diaristic punk. In the mid-1990s the sound migrated to the Midwest, where Sunny Day Real Estate, Cap'n Jazz, and American Football built a second wave defined by dynamic builds, unconventional time signatures, and the chiming \"twinkle\" guitar tone that would define Midwest emo as its own regional dialect.\n\nBy the turn of the millennium a third wave, led by Jimmy Eat World, The Get Up Kids, and Taking Back Sunday, fused emo's emotional directness with pop-punk hooks and pushed the genre onto radio and MTV, culminating in My Chemical Romance's stadium-scale theatrics. The 2010s brought a revivalist fourth wave, with bands like The World Is a Beautiful Place and Foxing reviving twinkly guitars and orchestral ambition for a new generation raised on the genre's earlier eras."
 }

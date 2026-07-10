@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Texas & West Coast Blues: 22 album essenziali.",
+ "intro": "Texas and West Coast blues developed as electric guitar and jazz-inflected sophistication reshaped the blues after World War II, as Southern migrants carried the music to Houston, Los Angeles, and beyond. Defined by jazzy single-note phrasing, horn-driven arrangements, and a smoother urban swing than the Mississippi Delta tradition, it produced the lineage that would electrify rock guitar for decades.",
+ "history": "T-Bone Walker, a Dallas-born guitarist steeped in jazz and swing, essentially invented electric blues guitar in the late 1930s and 40s, pioneering the fluid, horn-like phrasing that would define the Texas style and directly influence B.B. King. Meanwhile Los Angeles became a hub for a related, more urbane sound: pianist Charles Brown and singer-songwriter Percy Mayfield built a smoky, after-hours 'club blues' aimed at Black urban audiences, distinct from the rawer Chicago sound emerging simultaneously. Lightnin' Hopkins kept a rootsier Texas country-blues tradition alive on acoustic and electric guitar, while Freddie King's instrumental hits like Hide Away became a foundational text for a generation of British and American guitarists.\n\nIn the 1960s and 70s, Texas blues found new energy through Johnny Winter's high-velocity slide playing and Austin's blues-rock revival, led by the Fabulous Thunderbirds. The tradition reached its commercial peak with Stevie Ray Vaughan, whose 1983 debut Texas Flood reintroduced blues guitar virtuosity to mainstream rock audiences. Alongside these figures, West Coast contemporaries like Albert Collins and Lowell Fulson kept refining the electric, horn-backed sound, ensuring Texas and West Coast blues remained a vital bridge between prewar blues and modern rock guitar.",
  "albums": [
   {
    "artist": "T-Bone Walker",
    "title": "T-Bone Blues",
    "year": 1959,
    "country": "us",
-   "blurb": "Il padre della chitarra blues elettrica: fraseggio jazz che ha istruito B.B. e tutti gli altri.",
+   "blurb": "The father of electric blues guitar: jazz phrasing that schooled B.B. and everyone else",
    "startHere": true,
    "id": "t-bone-walker-t-bone-blues",
    "artworkUrl": "https://i.discogs.com/JFn6MYdRIned5PJ7rV08xLXSaXe8U1rWx-ooaICSdp8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNzcz/ODAtMTQ1ODQ4NzEx/Ni0yMTcxLmpwZWc.jpeg"
@@ -24,7 +25,7 @@
    "title": "Lightnin' Hopkins",
    "year": 1959,
    "country": "us",
-   "blurb": "La riscoperta Folkways: il country blues texano ridotto a voce, chitarra e genio.",
+   "blurb": "The Folkways rediscovery: Texas country blues reduced to voice, guitar, and genius",
    "id": "lightnin-hopkins-lightnin-hopkins",
    "artworkUrl": "https://i.discogs.com/TZT3FbJPxYDK2ixd1aw2IlPECeajzn3XXSFTN0gGC8o/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzU5/NTgtMTUxMjE4OTE3/My0xMzk2LmpwZWc.jpeg"
   },
@@ -33,7 +34,7 @@
    "title": "Texas Flood",
    "year": 1983,
    "country": "us",
-   "blurb": "Il debutto che riporta il blues in classifica: tono monumentale, tecnica al servizio.",
+   "blurb": "The debut that brought blues back to the charts: monumental tone, technique in service",
    "id": "stevie-ray-vaughan-texas-flood",
    "artworkUrl": "https://i.discogs.com/45iMo65l_-34mhbSKfhS44i_ghAI0E56zOzeK72VGV0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTkw/NjctMTc0ODc4NDUy/Ny01MzQxLmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "Ice Pickin'",
    "year": 1978,
    "country": "us",
-   "blurb": "Il maestro del Telecaster ghiacciato rilanciato da Alligator: attacco tagliente unico.",
+   "blurb": "The master of the icy Telecaster, relaunched by Alligator: a uniquely cutting attack",
    "id": "albert-collins-ice-pickin",
    "artworkUrl": "https://i.discogs.com/EZEoP4sktU830xD-f4jkKHeRlw-_DZFBqKFb9EjIQ7A/rs:fit/g:sm/q:90/h:630/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4Mzg1/NjItMTY0NTAyMzEx/MC05ODYxLmpwZWc.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "The Complete Imperial Recordings 1950-1954",
    "year": 1991,
    "country": "us",
-   "blurb": "Il periodo Imperial integrale: eleganza da big band e assoli che fecero scuola.",
+   "blurb": "The complete Imperial period: big-band elegance and solos that set the standard",
    "startHere": false,
    "id": "t-bone-walker-the-complete-imperial-recordings-1950-1954",
    "artworkUrl": "https://i.discogs.com/szsK1YpzgxuxlkSOnXjiQYw5RtEW8akzI_6NgQbO05o/rs:fit/g:sm/q:90/h:465/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODg4/MTEtMTUxNjM1NTc5/OC05NDc2LmpwZWc.jpeg"
@@ -61,7 +62,7 @@
    "title": "Freddy King Sings",
    "year": 1961,
    "country": "us",
-   "blurb": "La voce oltre la chitarra: Have You Ever Loved a Woman, canone del Texas elettrico.",
+   "blurb": "The voice beyond the guitar: Have You Ever Loved a Woman, a canon of electric Texas blues",
    "startHere": false,
    "id": "freddie-king-freddy-king-sings",
    "artworkUrl": "https://i.discogs.com/1cowV_emIlTGOI3K3vnml0WDcQBdd7Yigjn6URrh26I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjE5/MDcxLTE3NDM5NDIw/OTAtOTU3NC5qcGVn.jpeg"
@@ -71,7 +72,7 @@
    "title": "Let's Hide Away and Dance Away with Freddy King",
    "year": 1961,
    "country": "us",
-   "blurb": "Strumentali come Hide Away: il manuale su cui studiò Clapton, nota per nota.",
+   "blurb": "Instrumentals like Hide Away: the manual Clapton studied note for note",
    "startHere": false,
    "id": "freddie-king-let-s-hide-away-and-dance-away-with-freddy-king",
    "artworkUrl": "https://i.discogs.com/CzR4IIa_uJQHL8SmPIB52SwwAVsz5EnKIkmxbt2HXUs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTMy/MzYtMTMyNDMxOTk3/OC5qcGVn.jpeg"
@@ -81,7 +82,7 @@
    "title": "Johnny Winter",
    "year": 1969,
    "country": "us",
-   "blurb": "Il debutto Columbia: fuoco texano bianco, slide e velocità con radici vere.",
+   "blurb": "The Columbia debut: white-hot Texas fire, slide and speed with real roots",
    "startHere": false,
    "id": "johnny-winter-johnny-winter",
    "artworkUrl": "https://i.discogs.com/H95N1IcI4BGnDAKI6DzItWgJFL2nanwByhtjCjJ3AVM/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4Mzkz/Ny0xMjg2NjQxODc5/LmpwZWc.jpeg"
@@ -91,7 +92,7 @@
    "title": "Driftin' Blues: The Best of Charles Brown",
    "year": 1992,
    "country": "us",
-   "blurb": "Il club blues vellutato di Los Angeles: piano notturno che influenzò Ray Charles.",
+   "blurb": "Los Angeles's velvety club blues: nocturnal piano that influenced Ray Charles",
    "startHere": false,
    "id": "charles-brown-driftin-blues-the-best-of-charles-brown",
    "artworkUrl": "https://i.discogs.com/KTY1VewHplHEDD9tXen0lLdbcfsZMG9Z_kw8cu8hHXI/rs:fit/g:sm/q:90/h:300/w:305/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDY0/NDItMTQwOTY4MzAz/My05NTY1LmpwZWc.jpeg"
@@ -101,7 +102,7 @@
    "title": "Poet of the Blues",
    "year": 1990,
    "country": "us",
-   "blurb": "Riscoperta Specialty: il poeta del blues, autore di Hit the Road Jack, testi superiori.",
+   "blurb": "A Specialty rediscovery: the poet of the blues, author of Hit the Road Jack, superior lyrics",
    "startHere": false,
    "id": "percy-mayfield-poet-of-the-blues",
    "artworkUrl": "https://i.discogs.com/M1oafE8WVPI8xkt2eu-IDCsm3aYZ4Hj5-GPVAEdCJ9s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Nzc0/MjEtMTM5NzA0Mzg4/NC0xMDc2LmpwZWc.jpeg"
@@ -111,7 +112,7 @@
    "title": "Couldn't Stand the Weather",
    "year": 1984,
    "country": "us",
-   "blurb": "Conferma immediata: Tin Pan Alley e l'omaggio a Hendrix senza complessi.",
+   "blurb": "An immediate follow-up: Tin Pan Alley and a shameless tribute to Hendrix",
    "startHere": false,
    "id": "stevie-ray-vaughan-couldn-t-stand-the-weather",
    "artworkUrl": "https://i.discogs.com/oZ0Mnrn1QLZIJne24KRtjYi-GXOygTgyb1lJ7g1ns3c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzY1/MzUtMTU4NDg5MjE1/MC0yMjY4LmpwZWc.jpeg"
@@ -121,7 +122,7 @@
    "title": "Mojo Hand",
    "year": 1962,
    "country": "us",
-   "blurb": "Groove scuro su etichetta Fire: uno dei suoi LP elettrici più compatti e citati.",
+   "blurb": "Dark groove on the Fire label: one of his most compact, cited electric LPs",
    "startHere": false,
    "id": "lightnin-hopkins-mojo-hand",
    "artworkUrl": "https://i.discogs.com/cAHVA-VehpggmqxIJ9NomemPFqRyBPpgdu2hV1EbNZ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDU3/NTctMTYyOTEyOTU3/Ni05NzA4LmpwZWc.jpeg"
@@ -131,7 +132,7 @@
    "title": "The Original Peacock Recordings",
    "year": 1983,
    "country": "us",
-   "blurb": "Riscoperta: violino, chitarra e swing texano, Okie Dokie Stomp è una lezione.",
+   "blurb": "A rediscovery: violin, guitar, and Texas swing, Okie Dokie Stomp is a masterclass",
    "startHere": false,
    "id": "clarence-gatemouth-brown-the-original-peacock-recordings",
    "artworkUrl": "https://i.discogs.com/l8AfPfFZt-ONjETJ-6Cf5biopwZsfkmQ_SUP55ETg6Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4ODMx/NC0xNTM3MDQ0ODc1/LTk3MjMuanBlZw.jpeg"
@@ -141,7 +142,7 @@
    "title": "Hung Down Head",
    "year": 1970,
    "country": "us",
-   "blurb": "Antologia Chess: Reconsider Baby e il ponte tra Texas, West Coast e soul blues.",
+   "blurb": "A Chess anthology: Reconsider Baby and the bridge between Texas, West Coast, and soul blues",
    "startHere": false,
    "id": "lowell-fulson-hung-down-head",
    "artworkUrl": "https://i.discogs.com/t1lEAUMul6NlMKG4fkBtuG91bNN9rqajEffd1xQUkHc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MjMw/MzUtMTM3NDk4NDk1/Ny00NDUyLmpwZWc.jpeg"
@@ -151,7 +152,7 @@
    "title": "Sufferin' Mind",
    "year": 1991,
    "country": "us",
-   "blurb": "The Things That I Used to Do e distorsione pionieristica: influenza enorme su tutto il Sud.",
+   "blurb": "The Things That I Used to Do and pioneering distortion: a huge influence across the South",
    "startHere": false,
    "id": "guitar-slim-sufferin-mind",
    "artworkUrl": "https://i.discogs.com/6hZFK4FTddmuNbEtD9WqVq1YbaBBlV44eQNsGraxt1s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDY2/OTAtMTcwMTUzMzEw/Ni04MTE4LmpwZWc.jpeg"
@@ -161,7 +162,7 @@
    "title": "Truckin' with Albert Collins",
    "year": 1969,
    "country": "us",
-   "blurb": "Gli strumentali ghiacciati anni 60: funk texano essenziale prima della fama.",
+   "blurb": "The icy instrumentals of the 60s: essential Texas funk before fame",
    "startHere": false,
    "id": "albert-collins-truckin-with-albert-collins",
    "artworkUrl": "https://i.discogs.com/N4LOi33kBtYt0KdL8P4C4WpZEoL_8HRSXD5rvpai51o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTc2/OTYtMTQzNjkwNzc1/NC04NzgwLmpwZWc.jpeg"
@@ -171,7 +172,7 @@
    "title": "The Fabulous Thunderbirds",
    "year": 1979,
    "country": "us",
-   "blurb": "Austin rilancia il roots: Kim Wilson e Jimmie Vaughan, bar blues senza grasso.",
+   "blurb": "Austin relaunches roots blues: Kim Wilson and Jimmie Vaughan, lean bar blues",
    "startHere": false,
    "id": "the-fabulous-thunderbirds-the-fabulous-thunderbirds",
    "artworkUrl": "https://i.discogs.com/yxwaJ2mn5mbbRAtsZ8Ys4Adi1VG6SL7l2kxb7_4HwWk/rs:fit/g:sm/q:90/h:337/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMTA3/ODctMTQ4MzcyNDg3/MC0xMDc5LmpwZWc.jpeg"
@@ -181,7 +182,7 @@
    "title": "Copeland Special",
    "year": 1981,
    "country": "us",
-   "blurb": "Riscoperta: il Texas Twister tra Houston e Harlem, fiati e voce da gigante.",
+   "blurb": "A rediscovery: the Texas Twister between Houston and Harlem, horns and a giant's voice",
    "startHere": false,
    "id": "johnny-copeland-copeland-special",
    "artworkUrl": "https://i.discogs.com/0ZBoCz9Hwlsbm2X1W2nVn_6WRWWSs5_U6K1ZjhAQPgM/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzg5/NzgtMTM0NzY3MTE1/NS0zNTM2LmpwZWc.jpeg"
@@ -191,7 +192,7 @@
    "title": "Second Winter",
    "year": 1969,
    "country": "us",
-   "blurb": "Tre facciate incise su quattro: Highway 61 Revisited in versione tornado texano.",
+   "blurb": "Three sides cut out of four: Highway 61 Revisited as a Texas tornado",
    "startHere": false,
    "id": "johnny-winter-second-winter",
    "artworkUrl": "https://i.discogs.com/DElIYVmayoVJvQ3Xs-88f9vo5obt_eOH34BTtFNQdoU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDQ3/MTMtMTI2OTAzNzM1/My5qcGVn.jpeg"
@@ -201,7 +202,7 @@
    "title": "Texas Blues Man",
    "year": 1968,
    "country": "us",
-   "blurb": "Arhoolie tarda ma pura: Hopkins come narratore, prendere o lasciare.",
+   "blurb": "A late but pure Arhoolie session: Hopkins as storyteller, take it or leave it",
    "startHere": false,
    "id": "lightnin-hopkins-texas-blues-man",
    "artworkUrl": "https://i.discogs.com/a0x154ZYmQlpkpvuT9bpE_OHNPKvHXcF1pboFs1fysA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjY0/MjktMTYwNzk2MTc0/MS05NTMxLmpwZWc.jpeg"
@@ -211,7 +212,7 @@
    "title": "In Step",
    "year": 1989,
    "country": "us",
-   "blurb": "Il disco della sobrietà: Crossfire e la maturità piena, un anno prima della fine.",
+   "blurb": "The sobriety album: Crossfire and full maturity, a year before the end",
    "startHere": false,
    "id": "stevie-ray-vaughan-in-step",
    "artworkUrl": "https://i.discogs.com/ATMnAUE7lvBmBFjb1Ywf0XEHvEjKIm15BZfMKiJFsTE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTM3/NjEtMTQzOTg1NzMw/MS0xNjEyLmpwZWc.jpeg"
@@ -221,7 +222,7 @@
    "title": "Hollywood Fats Band",
    "year": 1979,
    "country": "us",
-   "blurb": "Riscoperta di culto: il West Coast blues revival suonato con autorità da studiosi veri.",
+   "blurb": "A cult rediscovery: the West Coast blues revival played with true scholarly authority",
    "startHere": false,
    "id": "hollywood-fats-band-hollywood-fats-band",
    "artworkUrl": "https://i.discogs.com/p9SiUVX7Tiv71_nUWJnGOF9bBElhCQDZw0TWza5Qd5U/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNTU3/MTYtMTUxNzY1NTY0/Mi01MTYzLmpwZWc.jpeg"

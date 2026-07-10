@@ -7,14 +7,14 @@
   "accent": "#f39c12",
   "fg": "#1a1a1a"
  },
- "intro": "Neo-Soul: 21 album essenziali.",
+ "intro": "Neo-soul revived 1970s soul's warmth, live instrumentation and vocal expressiveness in the mid-1990s, fusing it with hip-hop's rhythmic sensibility and jazz's harmonic sophistication. Rooted in Philadelphia and New York's Soulquarians collective, it positioned itself as a deliberate, organic counterweight to the era's slicker, more synthetic R&B production. The genre prized musicianship, spirituality and social consciousness, treating soul less as a nostalgia act than as an ongoing, evolving tradition.",
  "albums": [
   {
    "artist": "D'Angelo",
    "title": "Voodoo",
    "year": 2000,
    "country": "us",
-   "blurb": "Groove dietro il beat con i Soulquarians: il disco sacro del neo-soul.",
+   "blurb": "Groove behind the beat with the Soulquarians: the sacred text of neo-soul",
    "id": "d-angelo-voodoo",
    "artworkUrl": "https://i.discogs.com/j7KySeRGWkBInbRJbmfrPPdqD8yrOfglk9Zk7NnoK8g/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Mjc5/OTQtMTYzNjIyNTc1/Ny0xNTU3LmpwZWc.jpeg"
   },
@@ -23,7 +23,7 @@
    "title": "The Miseducation of Lauryn Hill",
    "year": 1998,
    "country": "us",
-   "blurb": "Rap, soul e vangelo personale: il crossover più premiato del suo tempo.",
+   "blurb": "Rap, soul and personal gospel: the most acclaimed crossover of its time",
    "id": "lauryn-hill-the-miseducation-of-lauryn-hill",
    "artworkUrl": "https://i.discogs.com/I0kfeLY7Jo3mhf3IB7lE7URdBu98gf4N8VKh3zQM1rU/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzAy/MC0xMzAxMjQzNTM1/LmpwZWc.jpeg"
   },
@@ -32,7 +32,7 @@
    "title": "Baduizm",
    "year": 1997,
    "country": "us",
-   "blurb": "On & On: la sacerdotessa del movimento definisce estetica e vocabolario.",
+   "blurb": "On & On: the movement's high priestess defines its aesthetic and vocabulary",
    "id": "erykah-badu-baduizm",
    "artworkUrl": "https://i.discogs.com/N465QTjmrDFelpW5394e8qvL6LB8owbGhIe3ne2uG9U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDE0/OTktMTQ4MDM1OTEx/OC00ODYxLmpwZWc.jpeg"
   },
@@ -41,7 +41,7 @@
    "title": "Brown Sugar",
    "year": 1995,
    "country": "us",
-   "blurb": "L'esordio che battezza il genere: Marvin e l'hip hop nella stessa stanza.",
+   "blurb": "The debut that baptizes the genre: Marvin and hip hop in the same room",
    "startHere": true,
    "id": "d-angelo-brown-sugar",
    "artworkUrl": "https://i.discogs.com/roXrwLonQzsbX1zofE2mFO86-AKWek_Qvj_y-lY37O8/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MDk4/MTgtMTQ0MDkyNTM5/NC00NDUzLmpwZWc.jpeg"
@@ -51,7 +51,7 @@
    "title": "Mama's Gun",
    "year": 2000,
    "country": "us",
-   "blurb": "Il gemello femminile di Voodoo: stessi studi, stessa profondità.",
+   "blurb": "Voodoo's female twin: same studios, same depth",
    "startHere": false,
    "id": "erykah-badu-mama-s-gun",
    "artworkUrl": "https://i.discogs.com/excZnhFMKaIBZ2b-sG3K_VaFQsnb5JhiHJ5fyL9DigE/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTg5/Nzg2LTE2MDU3Mzcz/MDctMTY4Ny5qcGVn.jpeg"
@@ -61,7 +61,7 @@
    "title": "Maxwell's Urban Hang Suite",
    "year": 1996,
    "country": "us",
-   "blurb": "Suite concettuale sull'amore adulto: quiet storm rinato per i '90.",
+   "blurb": "A concept suite on adult love: quiet storm reborn for the 90s",
    "startHere": false,
    "id": "maxwell-maxwell-s-urban-hang-suite",
    "artworkUrl": "https://i.discogs.com/wkoUQ3m9QDp3aE3jjBk_18Cb-34Z0jD4tuEbKGY2hlI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMjI5/MjUtMTQ3Njk0NjIx/My0yODcyLmpwZWc.jpeg"
@@ -71,7 +71,7 @@
    "title": "Who Is Jill Scott? Words and Sounds Vol. 1",
    "year": 2000,
    "country": "us",
-   "blurb": "Spoken word e soul di Philadelphia: esordio caldo e letterario.",
+   "blurb": "Spoken word and Philadelphia soul: a warm, literary debut",
    "startHere": false,
    "id": "jill-scott-who-is-jill-scott-words-and-sounds-vol-1",
    "artworkUrl": "https://i.discogs.com/6lF7RFbmHkKK1HtDUtvIpDyeMk0mZ281il6fzy_soaI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTY0/NjMtMTI5NTE1OTU0/OS5qcGVn.jpeg"
@@ -81,7 +81,7 @@
    "title": "Songs in A Minor",
    "year": 2001,
    "country": "us",
-   "blurb": "Fallin': pianismo classico e soul di strada, debutto da cinque Grammy.",
+   "blurb": "Fallin': classical pianism and street soul, a five-Grammy debut",
    "startHere": false,
    "id": "alicia-keys-songs-in-a-minor",
    "artworkUrl": "https://i.discogs.com/iEcXqr-95uMtLatGQ8Kx1nR0QwbBVbB1plSt2OYn8gI/rs:fit/g:sm/q:90/h:624/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNjk1/ODktMTUyMjU4Mjcy/NC0xNzQ5LmpwZWc.jpeg"
@@ -91,7 +91,7 @@
    "title": "New Amerykah Part One (4th World War)",
    "year": 2008,
    "country": "us",
-   "blurb": "Il capitolo sperimentale e politico: Madlib e Dilla in cabina.",
+   "blurb": "The experimental, political chapter: Madlib and Dilla at the boards",
    "startHere": false,
    "id": "erykah-badu-new-amerykah-part-one-4th-world-war",
    "artworkUrl": "https://i.discogs.com/lW2jHDHTxpF9Mor-G1vQO_KUEWXJcVm4KE-be7_uFRo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODA0/NjEtMTIzMDYzMTUx/OS5qcGVn.jpeg"
@@ -101,7 +101,7 @@
    "title": "Black Messiah",
    "year": 2014,
    "country": "us",
-   "blurb": "Quattordici anni dopo Voodoo: funk sporco e rabbia civile, ritorno perfetto.",
+   "blurb": "Fourteen years after Voodoo: dirty funk and civic rage, a perfect return",
    "startHere": false,
    "id": "d-angelo-and-the-vanguard-black-messiah",
    "artworkUrl": "https://i.discogs.com/iQWpx85r7bCZKZwVcfOLEXUk4IMYN2yMTtVHVDG_xIY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MjU3/OTUtMTc2NjAwODM5/MS01ODA5LmpwZWc.jpeg"
@@ -111,7 +111,7 @@
    "title": "Back to Black",
    "year": 2006,
    "country": "gb",
-   "blurb": "Il soul sixties riscritto con penna tragica: fenomeno globale meritato.",
+   "blurb": "Sixties soul rewritten with a tragic pen: a deserved global phenomenon",
    "startHere": false,
    "id": "amy-winehouse-back-to-black",
    "artworkUrl": "https://i.discogs.com/NdldQe0P5ktTkjDoBFm9HLE0iiQ4xlqnDR2vNQ_Z0WU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDgw/MDktMTM5MDk5MDQ4/OS02OTc5LmpwZWc.jpeg"
@@ -121,7 +121,7 @@
    "title": "Aijuswanaseing",
    "year": 2000,
    "country": "us",
-   "blurb": "Il romantico di Philadelphia: neo-soul in formato canzone radiofonica.",
+   "blurb": "Philadelphia's romantic: neo-soul in radio-song form",
    "startHere": false,
    "id": "musiq-soulchild-aijuswanaseing",
    "artworkUrl": "https://i.discogs.com/5zKUh8RGsXhiVz1wgB9EeYMRNpZ0yjvTJsilfNWOQMY/rs:fit/g:sm/q:90/h:594/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzM3/MDEtMTMwOTk4Mjg4/OC5qcGVn.jpeg"
@@ -131,7 +131,7 @@
    "title": "1st Born Second",
    "year": 2001,
    "country": "us",
-   "blurb": "Voce estrema e produzione Soulquarians: culto dei musicisti.",
+   "blurb": "An extreme voice and Soulquarians production: a musicians' cult favorite",
    "startHere": false,
    "id": "bilal-1st-born-second",
    "artworkUrl": "https://i.discogs.com/8i82cRyjqZf3xLrOUZ0Zqwi58nZ_4FXW0rBl8yND0V4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjU3/NjgtMTI1Mjg2NTA3/Ny5qcGVn.jpeg"
@@ -141,7 +141,7 @@
    "title": "Acoustic Soul",
    "year": 2001,
    "country": "us",
-   "blurb": "Video: neo-soul acustico e affermativo, successo trasversale.",
+   "blurb": "Video: acoustic, affirmative neo-soul, a crossover success",
    "startHere": false,
    "id": "india-arie-acoustic-soul",
    "artworkUrl": "https://i.discogs.com/WQ4vNlQCxNCQ2RquL1mG7-NEY8J7OAUFSJJfAGxj9YM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDk5/NC0xMTI4Njk4NDc4/LmpwZWc.jpeg"
@@ -151,7 +151,7 @@
    "title": "Black Diamond",
    "year": 1999,
    "country": "us",
-   "blurb": "La veterana del movimento: scrittura solida e radici gospel.",
+   "blurb": "A veteran of the movement: solid songwriting and gospel roots",
    "startHere": false,
    "id": "angie-stone-black-diamond",
    "artworkUrl": "https://i.discogs.com/DpNRN7HO8bFMuZsQxO4-tQZk8wlXdtNz4_7nfZxbZXQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NjA1/Ni0xNTM1NjI1NjM1/LTM1OTMuanBlZw.jpeg"
@@ -161,7 +161,7 @@
    "title": "Instant Vintage",
    "year": 2002,
    "country": "us",
-   "blurb": "Il produttore-architetto del genere finalmente in proprio.",
+   "blurb": "The genre's architect-producer, finally on his own",
    "startHere": false,
    "id": "raphael-saadiq-instant-vintage",
    "artworkUrl": "https://i.discogs.com/vqisHyny0EUKUEsjhwYLV7ufqfK1e2NzTqB3X7KW0CY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTU5/OS0xMzQxOTI4NzUw/LTMzNzguanBlZw.jpeg"
@@ -171,7 +171,7 @@
    "title": "Comin' from Where I'm From",
    "year": 2003,
    "country": "us",
-   "blurb": "La voce più southern del neo-soul: grinta da juke joint moderno.",
+   "blurb": "Neo-soul's most Southern voice: modern juke-joint grit",
    "startHere": false,
    "id": "anthony-hamilton-comin-from-where-i-m-from",
    "artworkUrl": "https://i.discogs.com/KkecGBfF-8W8XbnAROxT4Uweo5suX9czVbTFaT9ta6w/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDkw/NC0xMzY3OTg1MTEy/LTczNjUuanBlZw.jpeg"
@@ -181,7 +181,7 @@
    "title": "BLACKsummers'night",
    "year": 2009,
    "country": "us",
-   "blurb": "Il ritorno dopo otto anni: fiati veri e falsetto intatto.",
+   "blurb": "The return after eight years: real horns and an intact falsetto",
    "startHere": false,
    "id": "maxwell-blacksummers-night",
    "artworkUrl": "https://i.discogs.com/F4iiYwBLWhfO09bhz2d2jz6ls2qi-f5ahsV6QGjtsmY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMjE2/ODktMTY4MDM1NzM5/OS01NzE3LmpwZWc.jpeg"
@@ -191,7 +191,7 @@
    "title": "Kiwanuka",
    "year": 2019,
    "country": "gb",
-   "blurb": "Soul orchestrale e identità: il classicismo aggiornato con Danger Mouse.",
+   "blurb": "Orchestral soul and identity: classicism updated with Danger Mouse",
    "startHere": false,
    "id": "michael-kiwanuka-kiwanuka",
    "artworkUrl": "https://i.discogs.com/Ld2Q_TgDgESuAgxVwM4K319ydg7A7jPNDTLn_EbObNg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzMz/ODcwLTE1NzU1NDA5/OTYtMjY4OS5qcGVn.jpeg"
@@ -201,7 +201,7 @@
    "title": "Untitled (Black Is)",
    "year": 2020,
    "country": "gb",
-   "blurb": "Collettivo misterioso e urgenza politica: il soul UK del presente.",
+   "blurb": "A mysterious collective and political urgency: UK soul for the present",
    "startHere": false,
    "id": "sault-untitled-black-is",
    "artworkUrl": "https://i.discogs.com/A8WxdSHv4nvwiN4VfyDGZ3Wx0djFCyQNLiGzFM-bYcI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTEy/NDMwLTE2MDAwNzQ0/MzEtNTU5NS5qcGVn.jpeg"
@@ -211,10 +211,11 @@
    "title": "Coming Home",
    "year": 2015,
    "country": "us",
-   "blurb": "Revival alla Sam Cooke eseguito con grazia filologica.",
+   "blurb": "A Sam Cooke-style revival performed with scholarly grace",
    "startHere": false,
    "id": "leon-bridges-coming-home",
    "artworkUrl": "https://i.discogs.com/vo5u0Qn12fDzE0Yme4HWhE6huIERCYiboeUk9mHnOuI/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNDYx/ODctMTc3NzY5OTMy/OC02NDIyLmpwZWc.jpeg"
   }
- ]
+ ],
+ "history": "D'Angelo's Brown Sugar (1995) effectively baptized the genre, fusing Marvin Gaye's vocal lineage with hip-hop rhythm, while Erykah Badu's Baduizm and Lauryn Hill's genre-crossing The Miseducation of Lauryn Hill brought neo-soul's aesthetic and spiritual ambitions to mainstream and critical acclaim within a few years. The movement's creative core crystallized around the Soulquarians, a loose Philadelphia and New York collective including D'Angelo, Questlove, J Dilla and Erykah Badu, whose collaborative sessions produced D'Angelo's Voodoo (2000), the genre's most reverently regarded studio statement, built on deliberately behind-the-beat, live-band grooves.\n\nThrough the 2000s, artists like Jill Scott, Maxwell and Musiq Soulchild carried the sound into radio-friendly and more overtly romantic territory, while Badu's later, more experimental New Amerykah records and D'Angelo's long-awaited Black Messiah (2014) proved the genre could still carry political urgency. British artists including Amy Winehouse and later Michael Kiwanuka and the collective SAULT extended neo-soul's vocabulary into vintage-soul revivalism and contemporary Black British identity respectively, ensuring the movement's organic, historically grounded approach to soul kept finding new voices decades after its 1990s emergence."
 }

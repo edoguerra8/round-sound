@@ -7,14 +7,15 @@
   "accent": "#d35400",
   "fg": "#1a1a1a"
  },
- "intro": "Zamrock & Afro-Rock: 21 album essenziali.",
+ "intro": "Zamrock erupted in newly independent Zambia in the early 1970s, as bands like WITCH fused fuzzed-out psychedelic rock with James Brown funk and homegrown pride under President Kaunda's cultural policies. Across the continent, Nigerian and other West African afro-rock acts pursued a parallel fusion of rock, funk and traditional rhythm, both scenes now celebrated as one of Africa's boldest, most electrifying musical moments.",
+ "history": "Zambia's newly independent government mandated local-content radio quotas in the early 1970s, and bands like WITCH (We Intend To Cause Havoc), Amanaz and the Ngozi Family answered by grafting heavy fuzz guitar and Hendrix- and Cream-inspired psychedelia onto Zambian rhythms and Bemba-language lyrics, creating zamrock's raw, hypnotic sound. The scene thrived through the mid-70s around Lusaka's clubs before collapsing under the weight of the AIDS crisis, economic decline and lack of documentation, leaving many of its key musicians dead or forgotten by the 1980s.\n\nParallel afro-rock scenes flourished elsewhere in Africa, especially Nigeria, where post-civil-war bands like The Funkees, BLO, Ofege and Mono Mono fused rock and funk with highlife and Yoruba rhythm, and South African exiles like Assagai carried horn-driven afro-rock to London. Decades of obscurity ended when reissue labels, especially Now-Again Records, unearthed and repackaged this music for new audiences in the 2010s, sparking international rediscovery, sample culture interest and, in WITCH's case, an improbable full reunion and new album a half-century after their debut.",
  "albums": [
   {
    "artist": "WITCH",
    "title": "Lazy Bones!!",
    "year": 1975,
    "country": "xx",
-   "blurb": "Il vertice dello zamrock: garage psichedelico e fuzz dalla Lusaka anni '70.",
+   "blurb": "Zamrock's summit: psychedelic garage and fuzz from 70s Lusaka",
    "id": "witch-lazy-bones",
    "artworkUrl": "https://i.discogs.com/MN943PpBVJnkumDEqJZQcuMul80Vx9ORDlvC8oM3v0k/rs:fit/g:sm/q:90/h:225/w:224/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTU3/MDYtMTM2Mzc0Njg1/My03NDEwLmpwZWc.jpeg"
   },
@@ -23,7 +24,7 @@
    "title": "Introduction",
    "year": 1973,
    "country": "xx",
-   "blurb": "Il debutto della band capofila dello zamrock: rock crudo e ipnotico.",
+   "blurb": "The debut of zamrock's flagship band: raw, hypnotic rock",
    "startHere": true,
    "id": "witch-introduction",
    "artworkUrl": "https://i.discogs.com/DlXV9eQ5-2xv_H6fQ1aqJuPQRmUTz7Af46DA9hNJMp0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMzA3/NjktMTUwMDY2ODMw/MS0yNDY2LmpwZWc.jpeg"
@@ -33,7 +34,7 @@
    "title": "Africa",
    "year": 1975,
    "country": "xx",
-   "blurb": "Il santo graal dello zamrock: psichedelia lisergica e chitarre riverberate.",
+   "blurb": "The zamrock holy grail: lysergic psychedelia and reverb-drenched guitars",
    "id": "amanaz-africa",
    "artworkUrl": "https://i.discogs.com/PWaPz0z4FMGQ4V5P-YyNWbHqx1oB9MaXFdcV7zS1lRg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTI1/NDUtMTQyOTkxMTM1/MS00OTUyLmpwZWc.jpeg"
   },
@@ -42,7 +43,7 @@
    "title": "45,000 Volts",
    "year": 1977,
    "country": "xx",
-   "blurb": "Il chitarrista Paul Ngozi scarica hard-rock ad alto voltaggio dalla Zambia.",
+   "blurb": "Guitarist Paul Ngozi unleashes high-voltage hard rock from Zambia",
    "id": "ngozi-family-45000-volts",
    "artworkUrl": "https://i.discogs.com/aT1ZRex_UUqbQbBBuudZ9N9gH7pNTiPVfI1ScZsTxgE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzU4/MTMzLTE2MTMwMDY3/NDItMTA3Ny5qcGVn.jpeg"
   },
@@ -51,7 +52,7 @@
    "title": "Chapter One",
    "year": 1973,
    "country": "ng",
-   "blurb": "Afro-rock nigeriano da ex Ginger Baker's Airforce: fusione funk-psichedelica.",
+   "blurb": "Nigerian afro-rock from ex-Ginger Baker's Airforce members: funk-psych fusion",
    "id": "blo-chapter-one",
    "artworkUrl": "https://i.discogs.com/j5lT3Wyu3DX4cHl8IijxwOfGLQoPgIdydSOrc0evM-8/rs:fit/g:sm/q:90/h:500/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTg5/ODgtMTQ0OTc2MjYz/Ni01NDA2LmpwZWc.jpeg"
   },
@@ -60,7 +61,7 @@
    "title": "Welcome to Zamrock! Vol. 1",
    "year": 2017,
    "country": "xx",
-   "blurb": "L'antologia Now-Again che definì il canone dello zamrock 1972-77.",
+   "blurb": "The Now-Again anthology that defined the zamrock canon, 1972-77",
    "id": "various-artists-welcome-to-zamrock-vol-1",
    "artworkUrl": "https://i.discogs.com/spn5r8SzoPfZ1Zovayv3BIW8vwMBEtOFNgM4vj-ii7A/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjg1/MzYxLTE0OTQ2NzM2/MjAtODE3NC5wbmc.jpeg"
   },
@@ -69,7 +70,7 @@
    "title": "Dark Sunrise",
    "year": 2010,
    "country": "xx",
-   "blurb": "Antologia del pioniere dello zamrock: fuzz, funk e psichedelia zambiana.",
+   "blurb": "An anthology of zamrock's pioneer: fuzz, funk and Zambian psychedelia",
    "startHere": false,
    "id": "rikki-ililonga-musi-o-tunya-dark-sunrise"
   },
@@ -78,7 +79,7 @@
    "title": "Lukombo Vibes",
    "year": 1976,
    "country": "xx",
-   "blurb": "WITCH più funk e ballabile: il groove dello zamrock in evoluzione.",
+   "blurb": "A funkier, more danceable WITCH: zamrock's groove in evolution",
    "startHere": false,
    "id": "witch-lukombo-vibes",
    "artworkUrl": "https://i.discogs.com/sO8EbcsKEPAI1lWE8Dck5pfcngY9wIUhuRZey_n9SQg/rs:fit/g:sm/q:90/h:170/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MDE0/NDYtMTM2MzkwMjE0/MC00NDM5LmpwZWc.jpeg"
@@ -88,7 +89,7 @@
    "title": "Try and Love",
    "year": 1973,
    "country": "ng",
-   "blurb": "Studenti liceali di Lagos: pop-rock psichedelico di sorprendente freschezza.",
+   "blurb": "Lagos high school students: psychedelic pop-rock of surprising freshness",
    "startHere": false,
    "id": "ofege-try-and-love",
    "artworkUrl": "https://i.discogs.com/_GfAwfOIHx3ng21gOmC4B37vOqqA52PP2XJ1antD-oA/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTI3/MzMtMTI0NjU1OTkw/OC5qcGVn.jpeg"
@@ -98,7 +99,7 @@
    "title": "Wake Up You! Vol. 1",
    "year": 2016,
    "country": "ng",
-   "blurb": "Antologia Now-Again dell'afro-rock nigeriano post-guerra civile.",
+   "blurb": "A Now-Again anthology of post-civil-war Nigerian afro-rock",
    "startHere": false,
    "id": "various-artists-wake-up-you-vol-1",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/9b/d3/ed9bd33c-42aa-54d9-8cb9-fede7fc1a252/cover.jpg/600x600bb.jpg",
@@ -109,7 +110,7 @@
    "title": "Black Power",
    "year": 1975,
    "country": "xx",
-   "blurb": "Afro-rock zambiano militante: chitarre fuzz e coscienza panafricana.",
+   "blurb": "Militant Zambian afro-rock: fuzz guitars and pan-African consciousness",
    "startHere": false,
    "id": "the-peace-black-power",
    "artworkUrl": "https://i.discogs.com/dYAviidVZaxEN2Mhv7_bAGYHSIqTC-63rGhZ9EUaxMs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTkz/MjctMTQ3MTI2OTM5/My03NzU4LmpwZWc.jpeg"
@@ -119,7 +120,7 @@
    "title": "My Ancestors",
    "year": 1976,
    "country": "xx",
-   "blurb": "Il batterista della Ngozi Family in versione oscura e visionaria.",
+   "blurb": "The Ngozi Family's drummer, in dark and visionary mode",
    "startHere": false,
    "id": "chrissy-zebby-tembo-ngozi-family-my-ancestors",
    "artworkUrl": "https://i.discogs.com/7DwzRvY5ot1fLh0_R6Khs77yhBAORT8qexRRZBNsPsk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NDA2/MjEtMTY2MjM4Njc3/Mi05NDIyLmpwZWc.jpeg"
@@ -129,7 +130,7 @@
    "title": "Allah Wakbarr",
    "year": 2009,
    "country": "ng",
-   "blurb": "Il singolo-culto dell'afro-rock nigeriano: garage pesante e ipnotico.",
+   "blurb": "Nigerian afro-rock's cult single: heavy, hypnotic garage rock",
    "startHere": false,
    "id": "ofo-the-black-company-allah-wakbarr"
   },
@@ -138,7 +139,7 @@
    "title": "Welcome to Zamrock! Vol. 2",
    "year": 2017,
    "country": "xx",
-   "blurb": "Il secondo volume Now-Again: altre gemme fuzz della Lusaka anni '70.",
+   "blurb": "The second Now-Again volume: more fuzz gems from 70s Lusaka",
    "startHere": false,
    "id": "various-artists-welcome-to-zamrock-vol-2",
    "artworkUrl": "https://i.discogs.com/spn5r8SzoPfZ1Zovayv3BIW8vwMBEtOFNgM4vj-ii7A/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjg1/MzYxLTE0OTQ2NzM2/MjAtODE3NC5wbmc.jpeg"
@@ -148,7 +149,7 @@
    "title": "Point of No Return",
    "year": 1974,
    "country": "ng",
-   "blurb": "Afro-funk-rock nigeriano post-Biafra: groove serrato e organo caldo.",
+   "blurb": "Post-Biafra Nigerian afro-funk-rock: tight groove and warm organ",
    "startHere": false,
    "id": "the-funkees-point-of-no-return",
    "artworkUrl": "https://i.discogs.com/aNF3a6ehDXHqFQzNpTUCfwxkB0-8OirCnYqJAmfpv60/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTg3/MjYtMTM5MjA0MDEx/Ni03NzIyLmpwZWc.jpeg"
@@ -158,7 +159,7 @@
    "title": "Give the Beggar a Chance",
    "year": 1973,
    "country": "ng",
-   "blurb": "Joni Haastrup e il suo afro-rock psichedelico yoruba di forte intensità.",
+   "blurb": "Joni Haastrup and his intensely psychedelic Yoruba afro-rock",
    "startHere": false,
    "id": "mono-mono-give-the-beggar-a-chance"
   },
@@ -167,7 +168,7 @@
    "title": "Assagai",
    "year": 1971,
    "country": "xx",
-   "blurb": "Esuli sudafricani a Londra: afro-rock fiatistico ed esplosivo.",
+   "blurb": "South African exiles in London: horn-driven, explosive afro-rock",
    "startHere": false,
    "id": "assagai-assagai",
    "artworkUrl": "https://i.discogs.com/AXsEV_tVTsNxnY71A-_fLfixar4Z8w7q79Zk9Ri9saw/rs:fit/g:sm/q:90/h:553/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk5/NzgtMTM4Mzk5OTQ5/NC01NDg3LmpwZWc.jpeg"
@@ -177,7 +178,7 @@
    "title": "In the Ghetto",
    "year": 1976,
    "country": "xx",
-   "blurb": "Il 're dello zamrock' in solitaria: rabbia proletaria e chitarra distorta.",
+   "blurb": "The 'king of zamrock' going solo: working-class rage and distorted guitar",
    "startHere": false,
    "id": "paul-ngozi-in-the-ghetto",
    "artworkUrl": "https://i.discogs.com/jQBHI0JCUaUlgxrc_mAkGy7JPaClb10SuyfC_yy1YS4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzk4/OTEtMTc4MzA3NjA2/Ni02NjIwLmpwZWc.jpeg"
@@ -187,7 +188,7 @@
    "title": "Blk Sonshine",
    "year": 2000,
    "country": "xx",
-   "blurb": "Afro-acustico più recente: chitarre intrecciate e groove folk sudafricano.",
+   "blurb": "A more recent afro-acoustic entry: interwoven guitars, South African folk groove",
    "startHere": false,
    "id": "blk-sonshine-blk-sonshine",
    "artworkUrl": "https://i.discogs.com/UmUY9RSv8Atxwo8EKJBGnQULJnNWncFeaJidkNC_NVc/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjA3/NDgwLTE1MTE4NzQw/ODQtNTMxMC5qcGVn.jpeg"
@@ -197,7 +198,7 @@
    "title": "Salt",
    "year": 1973,
    "country": "xx",
-   "blurb": "Zamrock più raro: hard-rock ruvido inciso a Lusaka.",
+   "blurb": "One of zamrock's rarest: raw hard rock cut in Lusaka",
    "startHere": false,
    "id": "salt-salt",
    "artworkUrl": "https://i.discogs.com/Hbzm5kM9CVTB_Fb6sMXS_aO2zegymZOM5sCuBP6KRRY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTg4/OTctMTU5NDM1Mjc3/MS0xMTIyLmpwZWc.jpeg"
@@ -207,7 +208,7 @@
    "title": "Zango",
    "year": 2023,
    "country": "xx",
-   "blurb": "Reunion di Emanyeo Jagari Chanda: lo zamrock rinasce mezzo secolo dopo.",
+   "blurb": "Emanyeo Jagari Chanda's reunion: zamrock reborn half a century later",
    "startHere": false,
    "id": "witch-zango",
    "artworkUrl": "https://i.discogs.com/UuVosyJj37hpEYpm_c7G7JR8HWjBz6tvY0r-Gf6K_ZE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjcy/MzEwLTE2ODU3NzY5/NDgtNjEyMy5qcGVn.jpeg"

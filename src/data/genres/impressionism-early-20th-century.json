@@ -7,14 +7,14 @@
   "accent": "#8e44ad",
   "fg": "#1a1a1a"
  },
- "intro": "Impressionismo & primo '900: 21 album essenziali.",
+ "intro": "Musical impressionism and its early-20th-century contemporaries dissolved late-Romantic drama into shimmering color, ambiguous harmony, and evocative atmosphere. Claude Debussy and Maurice Ravel led the French break from Germanic tradition, while composers across Europe and America, Sibelius, Strauss, Elgar, Rachmaninoff, Gershwin, pursued their own paths between fading Romanticism and emerging modernism. The era produced some of the most performed and beloved orchestral and piano repertoire in the classical canon.",
  "albums": [
   {
    "artist": "Claude Debussy",
    "title": "Préludes Libro I (Arturo Benedetti Michelangeli)",
    "year": 1978,
    "country": "it",
-   "blurb": "Controllo del suono ai limiti del possibile: Debussy come assoluto.",
+   "blurb": "Sound control at the edge of the possible: Debussy as absolute",
    "id": "claude-debussy-preludes-libro-i-arturo-benedetti-michelangeli"
   },
   {
@@ -22,7 +22,7 @@
    "title": "Quattro ultimi Lieder (Schwarzkopf, Szell)",
    "year": 1965,
    "country": "de",
-   "blurb": "Il congedo dal romanticismo: Schwarzkopf definitiva.",
+   "blurb": "A farewell to Romanticism: Schwarzkopf's definitive reading",
    "id": "richard-strauss-quattro-ultimi-lieder-schwarzkopf-szell"
   },
   {
@@ -30,7 +30,7 @@
    "title": "Concerto per violoncello (Jacqueline du Pré, Barbirolli)",
    "year": 1965,
    "country": "xx",
-   "blurb": "Una ventiduenne che brucia la partitura: mito assoluto del disco.",
+   "blurb": "A twenty-two-year-old who burns through the score: an absolute recording legend",
    "id": "edward-elgar-concerto-per-violoncello-jacqueline-du-pre-barbirolli"
   },
   {
@@ -38,7 +38,7 @@
    "title": "La Mer e Notturni (Karajan, Berliner Philharmoniker)",
    "year": 1964,
    "country": "xx",
-   "blurb": "Il mare sinfonico in versione lussuosa e precisa: classico DG.",
+   "blurb": "The symphonic sea in its lush, precise version: a DG classic",
    "startHere": true,
    "id": "claude-debussy-la-mer-e-notturni-karajan-berliner-philharmoniker"
   },
@@ -47,7 +47,7 @@
    "title": "Gymnopédies e Gnossiennes (Aldo Ciccolini)",
    "year": 1966,
    "country": "it",
-   "blurb": "Ciccolini riportò Satie al mondo: ironia e malinconia dosate.",
+   "blurb": "Ciccolini brought Satie back into the world: irony and melancholy in perfect measure",
    "id": "erik-satie-gymnopedies-e-gnossiennes-aldo-ciccolini",
    "artworkUrl": "https://i.discogs.com/PfiWs6owV4QmXvKIjLBZSsyZMEesH5il5EPue7gHiLw/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NDYx/MDItMTQzMDIyMzg4/OS01ODA2LmpwZWc.jpeg"
   },
@@ -56,7 +56,7 @@
    "title": "Daphnis et Chloé (Pierre Monteux, LSO)",
    "year": 1959,
    "country": "fr",
-   "blurb": "Monteux diresse la prima nel 1912: qui la memoria diventa disco.",
+   "blurb": "Monteux conducted the 1912 premiere: here memory becomes recording",
    "startHere": false,
    "id": "maurice-ravel-daphnis-et-chloe-pierre-monteux-lso"
   },
@@ -65,7 +65,7 @@
    "title": "Concerto in sol (Michelangeli, Gracis)",
    "year": 1957,
    "country": "it",
-   "blurb": "Con il Rachmaninov n.4: uno dei dischi di concerto più perfetti mai incisi.",
+   "blurb": "Paired with Rachmaninoff No. 4: one of the most perfect concerto recordings ever made",
    "startHere": false,
    "id": "maurice-ravel-concerto-in-sol-michelangeli-gracis",
    "artworkUrl": "https://i.discogs.com/N1zUgxiQl618Lmdj60Mabyw40jknNYp-3DPsg8CnYB8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDE2/NjcwLTE1NTQzMTky/NTktNDk3My5qcGVn.jpeg"
@@ -75,7 +75,7 @@
    "title": "Quartetti di Debussy e Ravel (Quartetto Italiano)",
    "year": 1965,
    "country": "it",
-   "blurb": "I due quartetti gemelli nella lettura più amata di sempre.",
+   "blurb": "The two twin quartets in the most beloved reading ever recorded",
    "startHere": false,
    "id": "maurice-ravel-quartetti-di-debussy-e-ravel-quartetto-italiano"
   },
@@ -84,7 +84,7 @@
    "title": "Gaspard de la nuit (Ivo Pogorelich)",
    "year": 1983,
    "country": "xx",
-   "blurb": "Scarbo come incubo virtuosistico: Pogorelich al suo apice.",
+   "blurb": "Scarbo as virtuosic nightmare: Pogorelich at his peak",
    "startHere": false,
    "id": "maurice-ravel-gaspard-de-la-nuit-ivo-pogorelich",
    "artworkUrl": "https://i.discogs.com/QtWQpoRv-np49ItK1bdK9e2EpqzRQDC7mfeHMQae2e8/rs:fit/g:sm/q:90/h:591/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDY0/OTAtMTM5ODk1MDA3/MS03MTgwLmpwZWc.jpeg"
@@ -94,7 +94,7 @@
    "title": "Sinfonie n.5 e 7 (Karajan, Berliner Philharmoniker)",
    "year": 1965,
    "country": "xx",
-   "blurb": "Il Sibelius di Karajan: geologia sonora, crescendo inesorabili.",
+   "blurb": "Karajan's Sibelius: sonic geology, inexorable crescendos",
    "startHere": false,
    "id": "jean-sibelius-sinfonie-n-5-e-7-karajan-berliner-philharmoniker"
   },
@@ -103,7 +103,7 @@
    "title": "Tallis Fantasia e The Lark Ascending (Barbirolli)",
    "year": 1963,
    "country": "xx",
-   "blurb": "Il pastoralismo inglese al vertice: archi come paesaggio.",
+   "blurb": "English pastoralism at its peak: strings as landscape",
    "startHere": false,
    "id": "ralph-vaughan-williams-tallis-fantasia-e-the-lark-ascending-barbirolli"
   },
@@ -112,7 +112,7 @@
    "title": "The Planets (Adrian Boult, LPO)",
    "year": 1978,
    "country": "xx",
-   "blurb": "Boult, che ne diresse la prima: autorità e splendore.",
+   "blurb": "Boult, who conducted the premiere: authority and splendor",
    "startHere": false,
    "id": "gustav-holst-the-planets-adrian-boult-lpo"
   },
@@ -121,7 +121,7 @@
    "title": "Concerto per pianoforte n.2 (Richter, Wisłocki)",
    "year": 1959,
    "country": "ru",
-   "blurb": "Il Rach 2 di riferimento: tempo dilatato, tensione insostenibile.",
+   "blurb": "The reference recording of Rach 2: stretched tempo, unbearable tension",
    "startHere": false,
    "id": "sergej-rachmaninov-concerto-per-pianoforte-n-2-richter-wislocki"
   },
@@ -130,7 +130,7 @@
    "title": "Concerto per pianoforte n.3 (Argerich, Chailly, live)",
    "year": 1982,
    "country": "ar",
-   "blurb": "Il live berlinese: il Rach 3 più elettrizzante su disco.",
+   "blurb": "The Berlin live recording: the most electrifying Rach 3 on disc",
    "startHere": false,
    "id": "sergej-rachmaninov-concerto-per-pianoforte-n-3-argerich-chailly-live"
   },
@@ -139,7 +139,7 @@
    "title": "Rhapsody in Blue (Bernstein, Columbia SO)",
    "year": 1959,
    "country": "us",
-   "blurb": "Bernstein al piano e sul podio: il crossover originale.",
+   "blurb": "Bernstein at piano and podium: the original crossover",
    "startHere": false,
    "id": "george-gershwin-rhapsody-in-blue-bernstein-columbia-so"
   },
@@ -148,7 +148,7 @@
    "title": "Concerto per violino (Jascha Heifetz, Hendl)",
    "year": 1959,
    "country": "us",
-   "blurb": "Ghiaccio e fuoco: la stereofonia RCA al servizio della leggenda.",
+   "blurb": "Ice and fire: RCA stereo in service of the legend",
    "startHere": false,
    "id": "jean-sibelius-concerto-per-violino-jascha-heifetz-hendl"
   },
@@ -157,7 +157,7 @@
    "title": "Also sprach Zarathustra (Karajan, Berliner Philharmoniker)",
    "year": 1973,
    "country": "xx",
-   "blurb": "Oltre Kubrick: opulenza orchestrale allo stato puro.",
+   "blurb": "Beyond Kubrick: orchestral opulence in pure form",
    "startHere": false,
    "id": "richard-strauss-also-sprach-zarathustra-karajan-berliner-philharmoniker",
    "artworkUrl": "https://i.discogs.com/mlPcx61jvejacxRlvmJPX3REIMsaw15K6eLIm6NNLwk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjYz/MTAtMTM3NTgwOTE2/OS0zNjQxLmpwZWc.jpeg"
@@ -167,7 +167,7 @@
    "title": "Sinfonietta e Taras Bulba (Mackerras, Wiener Phil)",
    "year": 1980,
    "country": "au",
-   "blurb": "Mackerras, massimo janáčkiano: ottoni come fanfara di libertà.",
+   "blurb": "Mackerras, the ultimate Janáček conductor: brass as a fanfare of freedom",
    "startHere": false,
    "id": "leos-janacek-sinfonietta-e-taras-bulba-mackerras-wiener-phil"
   },
@@ -176,7 +176,7 @@
    "title": "Sinfonia n.5 (Leonard Bernstein, New York Phil)",
    "year": 1962,
    "country": "us",
-   "blurb": "Bernstein lanciò Nielsen in Occidente: guerra e affermazione vitale.",
+   "blurb": "Bernstein launched Nielsen in the West: war and vital affirmation",
    "startHere": false,
    "id": "carl-nielsen-sinfonia-n-5-leonard-bernstein-new-york-phil"
   },
@@ -185,7 +185,7 @@
    "title": "Pini e Fontane di Roma (Toscanini, NBC)",
    "year": 1953,
    "country": "it",
-   "blurb": "Toscanini nel repertorio scritto per lui: documento e spettacolo.",
+   "blurb": "Toscanini in repertoire written for him: document and spectacle",
    "startHere": false,
    "id": "ottorino-respighi-pini-e-fontane-di-roma-toscanini-nbc",
    "artworkUrl": "https://i.discogs.com/3i9HWVt13oY3u8xnKJSXkcQgtsU61RGz7M6MAzVLAvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzMz/NTYtMTY0Mjg2MDY4/Ni01NjYwLmpwZWc.jpeg"
@@ -195,9 +195,10 @@
    "title": "Il cappello a tre punte (Ansermet, Suisse Romande)",
    "year": 1961,
    "country": "xx",
-   "blurb": "Ritmo spagnolo e nitidezza Decca: un classico dell'alta fedeltà.",
+   "blurb": "Spanish rhythm and Decca clarity: a hi-fi classic",
    "startHere": false,
    "id": "manuel-de-falla-il-cappello-a-tre-punte-ansermet-suisse-romande"
   }
- ]
+ ],
+ "history": "Claude Debussy's harmonically ambiguous, coloristic piano and orchestral works, from the Preludes to 'La Mer,' dissolved traditional tonal function into washes of timbre and mood, a language Maurice Ravel refined into even greater precision and instrumental brilliance across works like 'Daphnis et Chloé' and 'Gaspard de la nuit.' Erik Satie's spare, ironic miniatures offered a minimalist counterpoint to both composers' lushness, while Richard Strauss carried German late-Romanticism to its most opulent extreme in tone poems like 'Also sprach Zarathustra' before bidding it a valedictory farewell in the 'Four Last Songs.'\n\nBeyond France and Germany, the era's national schools flourished independently: Jean Sibelius's Nordic symphonies and violin concerto forged a granite-hard Northern voice, Edward Elgar and Ralph Vaughan Williams built a distinctly English pastoral and elegiac idiom, and Leoš Janáček, Carl Nielsen, and Manuel de Falla each developed sharply individual national voices from Czech, Danish, and Spanish folk material. Sergei Rachmaninoff's late-Romantic piano concertos and George Gershwin's jazz-inflected 'Rhapsody in Blue' proved Romanticism's emotional directness could coexist with modernist innovation, cementing this era as one of the classical repertoire's richest and most stylistically varied."
 }

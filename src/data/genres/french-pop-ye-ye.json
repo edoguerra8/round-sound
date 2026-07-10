@@ -7,14 +7,14 @@
   "accent": "#9b59b6",
   "fg": "#1a1a1a"
  },
- "intro": "French Pop & Yé-yé: 18 album essenziali.",
+ "intro": "Yé-yé was France's answer to the early-1960s British and American beat boom, a bright, youthful pop sound named for the ubiquitous English \"yeah yeah\" backing vocals. Singers like Françoise Hardy, France Gall, and Sylvie Vartan, often paired with sharp songwriters like Serge Gainsbourg, turned French pop into a stylish, internationally admired genre. By the late 1960s it had matured into more sophisticated orchestral pop and laid groundwork for decades of French pop to follow.",
  "albums": [
   {
    "artist": "Françoise Hardy",
    "title": "Tous les garçons et les filles",
    "year": 1962,
    "country": "fr",
-   "blurb": "L'esordio con l'omonimo tormentone: la malinconia elegante del yé-yé.",
+   "blurb": "The debut with its title hit: yé-yé's elegant melancholy",
    "startHere": true,
    "id": "francoise-hardy-tous-les-garcons-et-les-filles",
    "artworkUrl": "https://i.discogs.com/EFFnf0bVPz-7GA9UOTAosHuMZq4Q_xPFphZMRd5j518/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDIz/NTA4LTE3NzIzNDEw/MDctMTcyMy5qcGVn.jpeg"
@@ -24,7 +24,7 @@
    "title": "La question",
    "year": 1971,
    "country": "fr",
-   "blurb": "Album intimista con Tuca alla chitarra: il vertice artistico di Hardy.",
+   "blurb": "An intimate album with Tuca on guitar: Hardy's artistic peak",
    "id": "francoise-hardy-la-question",
    "artworkUrl": "https://i.discogs.com/EO3HnS9W40Zw_KXg5ZjqvGpX6SLmbqPi3Ps06REITdo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMjg5/NzUtMTQ1OTQ2MDM1/NS01ODgzLmpwZWc.jpeg"
   },
@@ -33,7 +33,7 @@
    "title": "Poupée de son",
    "year": 1965,
    "country": "fr",
-   "blurb": "Contiene 'Poupée de cire poupée de son' di Gainsbourg, vincitrice dell'Eurovision.",
+   "blurb": "Featuring Gainsbourg's Eurovision-winning 'Poupée de cire poupée de son'",
    "id": "france-gall-poupee-de-son",
    "artworkUrl": "https://i.discogs.com/pmmrdX1TykLxMyoqg3gBRkmtJjuVbUhhv9uvkO5EiAM/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTA2/NzktMTI1ODM4Njk1/MS5qcGVn.jpeg"
   },
@@ -42,7 +42,7 @@
    "title": "Jacques Dutronc",
    "year": 1966,
    "country": "fr",
-   "blurb": "'Et moi, et moi, et moi': il dandy beat più ironico della scena parigina.",
+   "blurb": "'Et moi, et moi, et moi': the Parisian scene's most ironic beat dandy",
    "startHere": false,
    "id": "jacques-dutronc-jacques-dutronc",
    "artworkUrl": "https://i.discogs.com/dBzrTYstj33aRKKM2dOn62m0zP4kqzEP1diT1-QT0cI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQ0/NzMtMTczNTgyOTA1/NC0zNjQ2LmpwZWc.jpeg"
@@ -52,7 +52,7 @@
    "title": "Jane Birkin - Serge Gainsbourg",
    "year": 1969,
    "country": "fr",
-   "blurb": "Contiene 'Je t'aime... moi non plus': il duetto più scandaloso degli anni '60.",
+   "blurb": "Featuring 'Je t'aime... moi non plus': the sixties' most scandalous duet",
    "startHere": false,
    "id": "jane-birkin-serge-gainsbourg-jane-birkin-serge-gainsbourg",
    "artworkUrl": "https://i.discogs.com/aTiaVVgZRw-Tmd8HsAWuA8HHxFtKgtc5aZBmVLkS9vc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDgy/OC0xMTY4Mjg3MjE3/LmpwZWc.jpeg"
@@ -62,7 +62,7 @@
    "title": "Love Me, Please Love Me",
    "year": 1966,
    "country": "fr",
-   "blurb": "La title track e 'La poupée qui fait non': pop barocco e voce d'angelo.",
+   "blurb": "The title track and 'La poupée qui fait non': baroque pop, angelic voice",
    "startHere": false,
    "id": "michel-polnareff-love-me-please-love-me",
    "artworkUrl": "https://i.discogs.com/-BxELLhc89bHQU3TDT8wZi_RbncQHrYM0bz-qvUv8vc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODE1/MzItMTMxODUxOTcy/MC5qcGVn.jpeg"
@@ -72,7 +72,7 @@
    "title": "Initials B.B.",
    "year": 1968,
    "country": "fr",
-   "blurb": "Pop-orchestrale con 'Bonnie and Clyde': il ponte verso Melody Nelson.",
+   "blurb": "Orchestral pop with 'Bonnie and Clyde': the bridge to Melody Nelson",
    "startHere": false,
    "id": "serge-gainsbourg-initials-b-b",
    "artworkUrl": "https://i.discogs.com/10L67dSN6LR66pIkaQ2394M8iefpP30m2I9uyjVgQ2k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2OTk4/NzMtMTQ2ODQzMTA5/MC02MTM0LmpwZWc.jpeg"
@@ -82,7 +82,7 @@
    "title": "Comment te dire adieu",
    "year": 1968,
    "country": "fr",
-   "blurb": "La title track adattata da Gainsbourg: chic assoluto della fine yé-yé.",
+   "blurb": "The title track, adapted by Gainsbourg: absolute chic at yé-yé's twilight",
    "startHere": false,
    "id": "francoise-hardy-comment-te-dire-adieu",
    "artworkUrl": "https://i.discogs.com/j25o4WtQP0EIYZg6TzT18MRfwdoIp3181AcDTuVRja8/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDYy/NTgtMTUxNDQ3NzAw/MS0yMjkwLmpwZWc.jpeg"
@@ -92,7 +92,7 @@
    "title": "Wolfgang Amadeus Phoenix",
    "year": 2009,
    "country": "fr",
-   "blurb": "'1901' e '1979': pop-rock francese elegante che conquista il mondo.",
+   "blurb": "'1901' and '1979': elegant French pop-rock conquers the world",
    "startHere": false,
    "id": "phoenix-wolfgang-amadeus-phoenix",
    "artworkUrl": "https://i.discogs.com/IUWYABKsnVcjc3lMdlz5mf1GHWIKp9cU5yCde7ZCADo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDY2/ODQtMTQwMjY0NTYy/Ny02NTAyLmpwZWc.jpeg"
@@ -102,7 +102,7 @@
    "title": "Les Mots bleus",
    "year": 1974,
    "country": "fr",
-   "blurb": "La title track è un capolavoro di pop sofisticato e sussurrato.",
+   "blurb": "The title track is a masterpiece of hushed, sophisticated pop",
    "startHere": false,
    "id": "christophe-les-mots-bleus",
    "artworkUrl": "https://i.discogs.com/RuLlOiQ-ggAO_pxwh9-2PYQheV-CjwWrsr9rgZszryE/rs:fit/g:sm/q:90/h:441/w:441/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NTM0/MTAtMTM3Mzk3ODA3/MC00Njg4LmpwZWc.jpeg"
@@ -112,7 +112,7 @@
    "title": "Sylvie",
    "year": 1962,
    "country": "fr",
-   "blurb": "L'esordio della regina del twist francese e icona degli 'idoles des jeunes'.",
+   "blurb": "The debut of the queen of French twist, an idole des jeunes icon",
    "startHere": false,
    "id": "sylvie-vartan-sylvie",
    "artworkUrl": "https://i.discogs.com/i1g5glKXQFwSNuOwCj4qtsNAZv3RjJISr6GFbcPvIiU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDQz/OTctMTU3NzAyNTQ5/My03Mjg5LmpwZWc.jpeg"
@@ -122,7 +122,7 @@
    "title": "Brigitte Bardot Show 67",
    "year": 1968,
    "country": "fr",
-   "blurb": "Colonna sonora del suo speciale TV: 'Harley Davidson' e pop glamour.",
+   "blurb": "Soundtrack to her TV special: 'Harley Davidson' and pop glamour",
    "startHere": false,
    "id": "brigitte-bardot-brigitte-bardot-show-67",
    "artworkUrl": "https://i.discogs.com/n1KTqlI8vzNWfdRUiC_mejYS4MqFtH1pxrDkLyGYR6o/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTQ5/ODgtMTM1MTcyNjQ0/Ni03ODk0LmpwZWc.jpeg"
@@ -132,7 +132,7 @@
    "title": "1968",
    "year": 1968,
    "country": "fr",
-   "blurb": "Contiene 'Nous ne sommes pas des anges': la fase psichedelica della Gall.",
+   "blurb": "Featuring 'Nous ne sommes pas des anges': Gall's psychedelic phase",
    "startHere": false,
    "id": "france-gall-1968",
    "artworkUrl": "https://i.discogs.com/5z3DnTLNbNt5WDOPuBs8ItaA1jLY7B5pjKs525S3dQo/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDk0/MTUtMTYxNjQzOTU2/Ni0yNTUwLmpwZWc.jpeg"
@@ -142,7 +142,7 @@
    "title": "Il est cinq heures",
    "year": 1968,
    "country": "fr",
-   "blurb": "Contiene 'Il est cinq heures, Paris s'éveille': istantanea della città all'alba.",
+   "blurb": "Featuring 'Il est cinq heures, Paris s'éveille': a snapshot of the city at dawn",
    "startHere": false,
    "id": "dutronc-il-est-cinq-heures",
    "artworkUrl": "https://i.discogs.com/8j-BwtlXcloe2DoLITgrmrnwfdNDkc8Ug98geoHkn9s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzOTUx/ODUtMTUzNDYzNDg3/Mi04ODM2LmpwZWc.jpeg"
@@ -152,7 +152,7 @@
    "title": "Enregistrement public",
    "year": 1966,
    "country": "fr",
-   "blurb": "Soul e r&b francese: 'Mirza' e 'Les Cornichons', il lato groovy del beat.",
+   "blurb": "French soul and R&B: 'Mirza' and 'Les Cornichons', beat's groovy side",
    "startHere": false,
    "id": "nino-ferrer-enregistrement-public",
    "artworkUrl": "https://i.discogs.com/prZBzPBWQidbP2sBBcfDDVV28LffThba1RKIJjinKxg/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTY2/NzItMTQyNzY0NTM2/Ni04ODYwLmpwZWc.jpeg"
@@ -162,7 +162,7 @@
    "title": "Rectangle",
    "year": 1979,
    "country": "fr",
-   "blurb": "Synth-pop minimale pionieristico: ponte tra yé-yé ed elettronica francese.",
+   "blurb": "Pioneering minimal synth-pop: a bridge from yé-yé to French electronica",
    "startHere": false,
    "id": "jacno-rectangle",
    "artworkUrl": "https://i.discogs.com/3GC3IwLwVWuo7dEpSegX5jA4mytv_qU4I-J5X9BG8F0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDMz/NS0xNDMwMDQ2NTYw/LTM2NDYuanBlZw.jpeg"
@@ -172,7 +172,7 @@
    "title": "Cœur de pirate",
    "year": 2008,
    "country": "fr",
-   "blurb": "Pop-piano che rilancia il fascino della chanson femminile contemporanea.",
+   "blurb": "Piano pop that revives the appeal of contemporary female chanson",
    "startHere": false,
    "id": "coeur-de-pirate-coeur-de-pirate",
    "artworkUrl": "https://i.discogs.com/dnhTrui_DFWvpWfuoBwhIuh-KHQFCVjpOrUrvyg3Jcg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTMx/NjYzLTE1MTEwMzYw/NTQtNzg5Mi5qcGVn.jpeg"
@@ -182,11 +182,12 @@
    "title": "C'est bien Bernard",
    "year": 1966,
    "country": "fr",
-   "blurb": "Icona minore del yé-yé, apparsa in 'Masculin féminin' di Godard.",
+   "blurb": "A minor yé-yé icon, seen in Godard's 'Masculin féminin'",
    "startHere": false,
    "id": "chantal-goya-c-est-bien-bernard",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7d/02/2e/7d022e2e-81e2-9b53-20c0-21fcfddec35f/3663729140142_cover.jpg/600x600bb.jpg",
    "appleMusicUrl": "https://music.apple.com/us/album/cest-guignol/1542088987"
   }
- ]
+ ],
+ "history": "Yé-yé emerged in the early 1960s as French radio and television embraced American rock and roll and British pop, translating their energy into homegrown stars marketed to teenagers, the \"idoles des jeunes.\" Françoise Hardy's self-penned melancholy, Sylvie Vartan's twist-era glamour, and France Gall's Gainsbourg-written hits (including the controversial Eurovision winner 'Poupée de cire, poupée de son') defined the genre's sound: light, catchy, and stylish, often masking surprisingly knowing lyrics beneath innocent melodies.\n\nSerge Gainsbourg became the scene's most important songwriter and provocateur, writing hits for Gall and Bardot before pursuing his own increasingly experimental career, famously scandalizing listeners with 'Je t'aime... moi non plus' alongside Jane Birkin. Jacques Dutronc and Michel Polnareff brought a more ironic, baroque sensibility to French pop's beat-era output, while by the early 1970s artists like Hardy and Christophe pushed toward more mature, orchestrated singer-songwriter territory. The tradition's stylish melodicism echoes through later French pop, from Jacno's synth minimalism to Phoenix's globally successful indie-pop and Cœur de pirate's piano-driven revival of chanson femininity."
 }
