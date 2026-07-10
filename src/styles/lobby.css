@@ -11,11 +11,20 @@
   color: var(--accent);
 }
 
+.lobby__kicker::before {
+  content: "→  ";
+}
+
+.lobby__kicker::after {
+  content: "  ←";
+}
+
 .lobby__title {
   font-size: var(--text-hero);
-  font-stretch: 125%;
-  line-height: 0.92;
-  letter-spacing: -0.03em;
+  line-height: 0.94;
+  letter-spacing: -0.01em;
+  font-weight: 900;
+  font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1;
 }
 
 .lobby__intro {
@@ -25,7 +34,7 @@
 /* ——— kinetic marquee ——— */
 .marquee {
   overflow: hidden;
-  border-block: 1px solid var(--line);
+  border-block: 4px double var(--line-strong);
   padding: 10px 0;
   background: var(--bg-elevated);
 }

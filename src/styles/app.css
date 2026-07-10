@@ -42,17 +42,54 @@
   gap: var(--space-2);
 }
 
-.site-header__brand-disc {
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: radial-gradient(circle at center, var(--bg) 0 18%, var(--fg) 20% 34%, var(--bg-sunken) 35% 43%, var(--fg) 44% 100%);
-  animation: vinyl-spin 4s linear infinite;
-  animation-play-state: paused;
+.site-header__badge {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
 }
 
-.site-header__brand:hover .site-header__brand-disc {
-  animation-play-state: running;
+.museum-badge__ring {
+  transform-origin: 50% 50%;
+  animation: vinyl-spin 26s linear infinite;
+}
+
+.site-header__brand:hover .museum-badge__ring {
+  animation-duration: 6s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .museum-badge__ring {
+    animation: none;
+  }
+}
+
+/* ——— the record at the edge of the page ——— */
+.vinyl-companion {
+  display: none;
+  position: fixed;
+  top: 50%;
+  right: 0;
+  width: min(46vmin, 440px);
+  transform: translate(54%, -50%);
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.16;
+}
+
+.vinyl-companion__label {
+  transition: fill var(--dur-med) ease;
+}
+
+@media (min-width: 1200px) {
+  .vinyl-companion {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vinyl-companion {
+    display: none;
+  }
 }
 
 .site-header__tagline {
@@ -200,7 +237,7 @@
     padding: 0 var(--space-2);
   }
 
-  .site-header__brand-disc {
+  .site-header__badge {
     display: none;
   }
 

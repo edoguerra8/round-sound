@@ -28,7 +28,8 @@
    "blurb": "Iconic on all fronts: the album that brought NYC back to hip-hop's center stage. Highly influential rhymes and production that serve as the catalyst for future generations of East Coast rappers.",
    "startHere": true,
    "appleMusicUrl": "https://music.apple.com/us/album/illmatic/856131729",
-   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/eb/cc/b9ebccbc-5ba4-2cdb-5332-b065739abd9a/886444567619.jpg/600x600bb.jpg"
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/eb/cc/b9ebccbc-5ba4-2cdb-5332-b065739abd9a/886444567619.jpg/600x600bb.jpg",
+   "path": 1
   },
   {
    "id": "36-chambers",
@@ -38,7 +39,8 @@
    "country": "us",
    "blurb": "A standalone hit: cold production seeping through with insane energy, martial-arts samples, and nine hungry voices. Prepare for revealing re-listens.",
    "appleMusicUrl": "https://music.apple.com/us/album/enter-the-wu-tang-36-chambers/1746566237",
-   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/20/1f/8c201f03-7617-2d8b-3d8d-e0ba2d55041b/196872123784.jpg/600x600bb.jpg"
+   "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/20/1f/8c201f03-7617-2d8b-3d8d-e0ba2d55041b/196872123784.jpg/600x600bb.jpg",
+   "path": 2
   },
   {
    "id": "lifestylez",
@@ -56,7 +58,8 @@
    "year": 1995,
    "country": "us",
    "blurb": "A cornerstone of the decade and a masterpiece of hardcore hip-hop: no-frills production and full paranoia. Hard to believe Prodigy and Havoc met at a Manhattan art school.",
-   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/d6e9c1a3ce072c0ecfe60abff98f06b9/1000x1000-000000-80-0-0.jpg"
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/d6e9c1a3ce072c0ecfe60abff98f06b9/1000x1000-000000-80-0-0.jpg",
+   "path": 4
   },
   {
    "id": "ready-to-die",
@@ -84,7 +87,8 @@
    "year": 1998,
    "country": "us",
    "blurb": "Captures the unique sound of jazz rap, gangsta rap, and the essential boom bap East Coast sound DJ Premier is renowned for. The album is full of steez.",
-   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/948a4770e3066d7020edf0fc13b7e4ca/1000x1000-000000-80-0-0.jpg"
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/948a4770e3066d7020edf0fc13b7e4ca/1000x1000-000000-80-0-0.jpg",
+   "path": 3
   },
   {
    "id": "stress-extinction-agenda",
@@ -123,7 +127,8 @@
    "year": 1992,
    "country": "us",
    "blurb": "A massive undertaking following a highly acclaimed EP: golden-age chemistry, horn loops and jazz-soaked soul on a monumental double LP.",
-   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/70710ff6f6be35d8d47c666ab8861209/1000x1000-000000-80-0-0.jpg"
+   "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/70710ff6f6be35d8d47c666ab8861209/1000x1000-000000-80-0-0.jpg",
+   "path": 5
   },
   {
    "id": "internal-affairs",
@@ -169,7 +174,6 @@
    "year": 1999,
    "country": "us",
    "blurb": "Recorded at the legendary Electric Lady Studios, The Roots relay their live sound into a cohesive, progressive hip-hop album. Don't skip this one!",
-   "startHere": true,
    "appleMusicUrl": "https://music.apple.com/us/album/things-fall-apart/1479929235",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/93/71/d3/9371d36d-3498-2534-fc78-ea209f944c23/06UMGIM02261.rgb.jpg/600x600bb.jpg"
   },

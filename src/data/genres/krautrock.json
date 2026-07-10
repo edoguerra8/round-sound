@@ -17,7 +17,8 @@
    "blurb": "Ritmo circolare e montaggio in studio: il vertice sperimentale tedesco",
    "startHere": true,
    "id": "can-tago-mago",
-   "artworkUrl": "https://i.discogs.com/GTJLK3Vw0NjHdmffNoRfce-jK-IFp9Cnf6Zgcw1alO0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjEz/Mi0xNDM4MjAxODM5/LTI4NzYuanBlZw.jpeg"
+   "artworkUrl": "https://i.discogs.com/GTJLK3Vw0NjHdmffNoRfce-jK-IFp9Cnf6Zgcw1alO0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjEz/Mi0xNDM4MjAxODM5/LTI4NzYuanBlZw.jpeg",
+   "path": 1
   },
   {
    "artist": "Neu!",
@@ -25,9 +26,9 @@
    "year": 1972,
    "country": "de",
    "blurb": "Il motorik: un ritmo che genera punk, post-punk ed elettronica",
-   "startHere": true,
    "id": "neu-neu",
-   "artworkUrl": "https://i.discogs.com/CF-Xi1ACfwI3tspz0uMKaoLQMVg8yJWHGuqvsiNcpUw/rs:fit/g:sm/q:90/h:577/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDU3/NDUyLTE1MzQ3MDY0/MzgtMzQyMS5qcGVn.jpeg"
+   "artworkUrl": "https://i.discogs.com/CF-Xi1ACfwI3tspz0uMKaoLQMVg8yJWHGuqvsiNcpUw/rs:fit/g:sm/q:90/h:577/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDU3/NDUyLTE1MzQ3MDY0/MzgtMzQyMS5qcGVn.jpeg",
+   "path": 2
   },
   {
    "artist": "Can",
@@ -35,7 +36,6 @@
    "year": 1972,
    "country": "de",
    "blurb": "Il lato accessibile dei Can: groove ipnotico e Damo Suzuki in forma",
-   "startHere": true,
    "id": "can-ege-bamyasi",
    "artworkUrl": "https://i.discogs.com/qXo7ZEhUbcEE4prf6fEnTkGJ3kqaVPzidnHL_sPBN-0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTA4/NjUtMTYyMTI4MjIz/MS05NzI5LmpwZWc.jpeg"
   },
@@ -45,9 +45,9 @@
    "year": 1974,
    "country": "de",
    "blurb": "L'autostrada come sinfonia elettronica: il futuro parte da qui",
-   "startHere": true,
    "id": "kraftwerk-autobahn",
-   "artworkUrl": "https://i.discogs.com/y5N0vrYWgKccXEPYMnNJLKjVzwDalY7wwPEGwIx-iCE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTU5/LTE0MzgwMzU0OTQt/MTYxMS5qcGVn.jpeg"
+   "artworkUrl": "https://i.discogs.com/y5N0vrYWgKccXEPYMnNJLKjVzwDalY7wwPEGwIx-iCE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTU5/LTE0MzgwMzU0OTQt/MTYxMS5qcGVn.jpeg",
+   "path": 3
   },
   {
    "artist": "Can",
@@ -77,7 +77,8 @@
    "blurb": "Collage, ironia e Krautrock autocosciente: il loro disco più diretto",
    "startHere": false,
    "id": "faust-faust-iv",
-   "artworkUrl": "https://i.discogs.com/26NIpZ_74UzkOyGe-gtFTZX7sGz5oa2UiPNYWFUoIGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzgw/Mi0xNjMxMzE3MDc0/LTU3MzkuanBlZw.jpeg"
+   "artworkUrl": "https://i.discogs.com/26NIpZ_74UzkOyGe-gtFTZX7sGz5oa2UiPNYWFUoIGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzgw/Mi0xNjMxMzE3MDc0/LTU3MzkuanBlZw.jpeg",
+   "path": 4
   },
   {
    "artist": "Amon Düül II",
@@ -157,7 +158,8 @@
    "blurb": "Misticismo, piano e voce: la quiete sacra della kosmische musik",
    "startHere": false,
    "id": "popol-vuh-hosianna-mantra",
-   "artworkUrl": "https://i.discogs.com/qD_ehQeg3m2gHmEhQVNmUxuhns5BQbjwakATZ1btDp8/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODE5/NjYtMTIzNTMzNjkz/MS5qcGVn.jpeg"
+   "artworkUrl": "https://i.discogs.com/qD_ehQeg3m2gHmEhQVNmUxuhns5BQbjwakATZ1btDp8/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODE5/NjYtMTIzNTMzNjkz/MS5qcGVn.jpeg",
+   "path": 5
   },
   {
    "artist": "Tangerine Dream",

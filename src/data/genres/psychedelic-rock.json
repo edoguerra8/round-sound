@@ -17,7 +17,8 @@
    "blurb": "Nastri al contrario e Tomorrow Never Knows: lo studio diventa strumento",
    "startHere": true,
    "id": "the-beatles-revolver",
-   "artworkUrl": "https://i.discogs.com/F0b4RjNU5mGz9FPhYgtDLKoMNwOPkecN-jZwrd59PiU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjU0/MTc4LTE1MDE3NjQ4/OTQtMTkzMS5qcGVn.jpeg"
+   "artworkUrl": "https://i.discogs.com/F0b4RjNU5mGz9FPhYgtDLKoMNwOPkecN-jZwrd59PiU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjU0/MTc4LTE1MDE3NjQ4/OTQtMTkzMS5qcGVn.jpeg",
+   "path": 1
   },
   {
    "artist": "The Beatles",
@@ -25,7 +26,6 @@
    "year": 1967,
    "country": "gb",
    "blurb": "L'album come opera totale: il 1967 ruota attorno a questo disco",
-   "startHere": true,
    "id": "the-beatles-sgt-pepper-s-lonely-hearts-club-band",
    "artworkUrl": "https://i.discogs.com/JNbAKGFjLM_LrPZVRlNtWlYTgpUwXTZcqbC5okuCP-M/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTQ5/Ny0xNDU2MDQ3Mzgz/LTk0ODkuanBlZw.jpeg"
   },
@@ -35,9 +35,9 @@
    "year": 1967,
    "country": "gb",
    "blurb": "La psichedelia inglese di Barrett: fiabe spaziali e caos controllato",
-   "startHere": true,
    "id": "pink-floyd-the-piper-at-the-gates-of-dawn",
-   "artworkUrl": "https://i.discogs.com/F010ow9i7Nal3gtgMfOFeBl64tpYYEdIHEYhUKNrA0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTM1/MjEtMTYzNzE2NDY5/NS04NDY2LmpwZWc.jpeg"
+   "artworkUrl": "https://i.discogs.com/F010ow9i7Nal3gtgMfOFeBl64tpYYEdIHEYhUKNrA0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTM1/MjEtMTYzNzE2NDY5/NS04NDY2LmpwZWc.jpeg",
+   "path": 2
   },
   {
    "artist": "The Jimi Hendrix Experience",
@@ -45,9 +45,9 @@
    "year": 1967,
    "country": "us",
    "blurb": "La chitarra elettrica riscritta da zero: debutto senza precedenti",
-   "startHere": true,
    "id": "the-jimi-hendrix-experience-are-you-experienced",
-   "artworkUrl": "https://i.discogs.com/2RjtnKmDEIJLK6idih_zTYkgiLFiW4VlrBDDh9w1snI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzUz/ODQtMTczMDIyODY0/NS04NTk1LmpwZWc.jpeg"
+   "artworkUrl": "https://i.discogs.com/2RjtnKmDEIJLK6idih_zTYkgiLFiW4VlrBDDh9w1snI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzUz/ODQtMTczMDIyODY0/NS04NTk1LmpwZWc.jpeg",
+   "path": 3
   },
   {
    "artist": "Love",
@@ -55,9 +55,9 @@
    "year": 1967,
    "country": "us",
    "blurb": "Orchestrazioni agrodolci e paranoia: il capolavoro segreto del 1967",
-   "startHere": true,
    "id": "love-forever-changes",
-   "artworkUrl": "https://i.discogs.com/5vwzwWrEoMGLEpOL6XcX6A8UEnFUtumkEXDW0nL4pSQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTcz/MDMtMTI2NDQ0NDkw/NC5qcGVn.jpeg"
+   "artworkUrl": "https://i.discogs.com/5vwzwWrEoMGLEpOL6XcX6A8UEnFUtumkEXDW0nL4pSQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTcz/MDMtMTI2NDQ0NDkw/NC5qcGVn.jpeg",
+   "path": 5
   },
   {
    "artist": "The Jimi Hendrix Experience",
@@ -157,7 +157,8 @@
    "blurb": "Il vangelo lisergico di Roky Erickson: più profondo del debutto",
    "startHere": false,
    "id": "13th-floor-elevators-easter-everywhere",
-   "artworkUrl": "https://i.discogs.com/GvTBZpIizGB0iz_ApdNCHjbk4mtc7Gcm7rjCF9JDe7Q/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NjYx/OS0xNTgwOTU2NTA3/LTU3MDguanBlZw.jpeg"
+   "artworkUrl": "https://i.discogs.com/GvTBZpIizGB0iz_ApdNCHjbk4mtc7Gcm7rjCF9JDe7Q/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NjYx/OS0xNTgwOTU2NTA3/LTU3MDguanBlZw.jpeg",
+   "path": 4
   },
   {
    "artist": "The United States of America",

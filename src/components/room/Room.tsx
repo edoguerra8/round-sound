@@ -15,9 +15,12 @@ export default function Room() {
   const { genre, missing } = useGenre(genreId);
 
   useEffect(() => {
-    if (genre) document.title = `${genre.title} — Diggers' Museum`;
+    if (!genre) return;
+    document.title = `${genre.title} — Diggers' Museum`;
+    document.documentElement.style.setProperty("--vinyl-accent", genre.palette.accent);
     return () => {
       document.title = "Diggers' Museum — nothing is for sale";
+      document.documentElement.style.removeProperty("--vinyl-accent");
     };
   }, [genre]);
 
@@ -80,6 +83,11 @@ export default function Room() {
             {genre.tier && <span className="room__tier"> · tier {genre.tier}</span>}
           </p>
           <p className="wall-text room__intro">{genre.intro}</p>
+          {genre.albums.some((a) => a.path) && (
+            <p className="mono-label room__path-hint">
+              the numbered sleeves mark a listening path — walk it in order
+            </p>
+          )}
         </div>
         <RoomFilters genre={genre} filters={filters} onChange={setFilters} />
       </header>

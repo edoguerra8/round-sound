@@ -142,14 +142,38 @@
   position: absolute;
   top: -12px;
   left: 50%;
-  transform: translateX(-50%);
-  background: var(--room-accent, var(--accent));
-  color: var(--accent-ink);
+  transform: translateX(-50%) rotate(-3deg);
+  background: var(--bg-elevated);
+  color: var(--room-accent, var(--accent));
+  border: 1.5px dashed currentColor;
+  border-radius: 3px;
   padding: 3px 10px;
-  border-radius: 999px;
   z-index: 5;
   white-space: nowrap;
   letter-spacing: 0.18em;
+  font-weight: 700;
+}
+
+.shelf-item__path {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 5;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  color: var(--room-accent, var(--accent));
+  border: 1.5px solid currentColor;
+  font-weight: 700;
+  transform: rotate(6deg);
+}
+
+.room__path-hint {
+  margin-top: var(--space-2);
+  color: var(--room-accent, var(--accent));
 }
 
 .shelf-item__crate-dot {

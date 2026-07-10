@@ -1,11 +1,12 @@
 /* ————————————————————————————————————————————
    DIGGERS' MUSEUM — design tokens
    A record shop where nothing is for sale.
+   Paper & ink: warm shop-paper by day, warm ink by night.
    ———————————————————————————————————————————— */
 
 :root {
   /* type */
-  --font-display: "Archivo", "Archivo Expanded", system-ui, sans-serif;
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
   --font-body: "Archivo", system-ui, sans-serif;
   --font-mono: "Space Mono", "SF Mono", ui-monospace, monospace;
 
@@ -14,7 +15,7 @@
   --text-md: 1rem;
   --text-lg: 1.375rem;
   --text-xl: clamp(1.75rem, 4vw, 2.75rem);
-  --text-hero: clamp(2.5rem, 9vw, 7rem);
+  --text-hero: clamp(2.75rem, 9vw, 7.5rem);
 
   /* rhythm */
   --space-1: 0.25rem;
@@ -35,53 +36,53 @@
   --dur-slow: 900ms;
 
   --header-h: 64px;
-  --z-graph: 1;
   --z-drawer: 40;
   --z-header: 50;
   --z-omni: 60;
   --z-noise: 80;
 }
 
-/* dark — the museum at night (default) */
+/* paper — the shop by day (default) */
 :root,
-[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #0e0d0b;
-  --bg-elevated: #171512;
-  --bg-sunken: #080807;
-  --surface: #1d1a16;
-  --line: #2e2a24;
-  --line-strong: #4a443b;
-  --fg: #ece7dd;
-  --fg-muted: #a49c8d;
-  --fg-faint: #6b6459;
-  --accent: #e8542f;          /* needle-drop orange */
-  --accent-ink: #120602;
-  --gold: #c9a35c;            /* museum plaque brass */
-  --spotlight: rgba(232, 84, 47, 0.14);
-  --shadow-sleeve: 0 24px 60px -18px rgba(0, 0, 0, 0.75);
-  --shadow-drawer: -30px 0 80px -20px rgba(0, 0, 0, 0.8);
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f1e6cf;              /* shop paper */
+  --bg-elevated: #f7efdd;
+  --bg-sunken: #e5d6b6;
+  --surface: #fbf5e7;
+  --line: #d6c5a0;
+  --line-strong: #ab9a72;
+  --fg: #211b12;              /* warm ink */
+  --fg-muted: #5f5340;
+  --fg-faint: #94856388;
+  --accent: #c2491d;          /* needle-drop rust */
+  --accent-ink: #fbf5e7;
+  --gold: #9c7327;            /* ochre plaque */
+  --spotlight: rgba(194, 73, 29, 0.1);
+  --shadow-sleeve: 0 20px 50px -20px rgba(70, 50, 20, 0.45);
+  --shadow-drawer: -30px 0 80px -30px rgba(70, 50, 20, 0.4);
   --grain-opacity: 0.05;
 }
 
-[data-theme="light"] {
-  color-scheme: light;
-  --bg: #f3efe6;              /* aged sleeve card */
-  --bg-elevated: #faf7f0;
-  --bg-sunken: #e8e2d4;
-  --surface: #ffffff;
-  --line: #ddd5c4;
-  --line-strong: #b7ad97;
-  --fg: #191713;
-  --fg-muted: #5f584c;
-  --fg-faint: #948b7a;
-  --accent: #d43d1a;
-  --accent-ink: #fff6f2;
-  --gold: #9a742f;
-  --spotlight: rgba(212, 61, 26, 0.1);
-  --shadow-sleeve: 0 20px 50px -20px rgba(60, 45, 20, 0.45);
-  --shadow-drawer: -30px 0 80px -30px rgba(60, 45, 20, 0.4);
-  --grain-opacity: 0.035;
+/* ink — the museum at night */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14100b;
+  --bg-elevated: #1c1710;
+  --bg-sunken: #0b0906;
+  --surface: #241e15;
+  --line: #372c1f;
+  --line-strong: #55482f;
+  --fg: #efe3c8;
+  --fg-muted: #ab9c7d;
+  --fg-faint: #716450;
+  --accent: #e86234;
+  --accent-ink: #170702;
+  --gold: #cfa759;
+  --spotlight: rgba(232, 98, 52, 0.14);
+  --shadow-sleeve: 0 24px 60px -18px rgba(0, 0, 0, 0.75);
+  --shadow-drawer: -30px 0 80px -20px rgba(0, 0, 0, 0.8);
+  --grain-opacity: 0.06;
 }
 
 @media (prefers-reduced-motion: reduce) {

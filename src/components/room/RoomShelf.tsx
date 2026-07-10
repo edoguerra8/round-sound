@@ -27,6 +27,11 @@ export default function RoomShelf({ genre, matches, filtersActive }: Props) {
               aria-label={`${album.title} by ${album.artist}, ${album.year}`}
             >
               {album.startHere && <span className="shelf-item__start-tag mono-label">start here</span>}
+              {album.path && album.path > 1 && (
+                <span className="shelf-item__path mono-label" title={`Listening path — step ${album.path}`}>
+                  {album.path}
+                </span>
+              )}
               <span className="shelf-item__sleeve">
                 <AlbumCover album={album} size={300} />
                 {crate.includes(globalAlbumId(genre.id, album.id)) && (

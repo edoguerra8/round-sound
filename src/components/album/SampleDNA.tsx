@@ -41,9 +41,7 @@ export default function SampleDNA({ album, samples }: Props) {
           ))}
         </ul>
       ) : (
-        <p className="sample-dna__empty">
-          No curated sample lineage for this record yet — the tree may still run deep.
-        </p>
+        <p className="sample-dna__empty">No curated lineage yet — the tree may still run deep.</p>
       )}
       <a
         className="sample-dna__gateway"
@@ -51,7 +49,7 @@ export default function SampleDNA({ album, samples }: Props) {
         target="_blank"
         rel="noopener noreferrer"
       >
-        Trace the full genealogy on WhoSampled ↗
+        WhoSampled ↗
       </a>
     </section>
   );

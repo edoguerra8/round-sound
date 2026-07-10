@@ -17,7 +17,8 @@
    "blurb": "Strings of Life e l'intera visione di Rhythim Is Rhythim: Detroit come utopia",
    "startHere": true,
    "id": "derrick-may-innovator",
-   "artworkUrl": "https://i.discogs.com/z30IP_YvpyKMMgsp05y0cMrv_FYGQQnXTEwXqbB6d6A/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjY3/LTE1NDI4ODQwNzQt/MjE4OS5qcGVn.jpeg"
+   "artworkUrl": "https://i.discogs.com/z30IP_YvpyKMMgsp05y0cMrv_FYGQQnXTEwXqbB6d6A/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjY3/LTE1NDI4ODQwNzQt/MjE4OS5qcGVn.jpeg",
+   "path": 1
   },
   {
    "artist": "Jeff Mills",
@@ -25,9 +26,9 @@
    "year": 1992,
    "country": "us",
    "blurb": "La techno come assalto minimalista: Berlino e Detroit saldate per sempre",
-   "startHere": true,
    "id": "jeff-mills-waveform-transmission-vol-1",
-   "artworkUrl": "https://i.discogs.com/azCw27OEJo7oyv1pwTdrbNbJ2o7UHWpbGgRxX4jTjPM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTE4/LTExODY5MTM0NTMu/anBlZw.jpeg"
+   "artworkUrl": "https://i.discogs.com/azCw27OEJo7oyv1pwTdrbNbJ2o7UHWpbGgRxX4jTjPM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTE4/LTExODY5MTM0NTMu/anBlZw.jpeg",
+   "path": 2
   },
   {
    "artist": "Underworld",
@@ -35,7 +36,6 @@
    "year": 1994,
    "country": "gb",
    "blurb": "La techno impara a cantare: flusso di coscienza su groove impeccabili",
-   "startHere": true,
    "id": "underworld-dubnobasswithmyheadman",
    "artworkUrl": "https://i.discogs.com/Bupt-a59wsb5xNw1iQZEDKVrOvC0bscKS_Un8dw3o_E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTU0/MTEtMTY0MTY0NDg4/My00NTgwLmpwZWc.jpeg"
   },
@@ -45,7 +45,6 @@
    "year": 1993,
    "country": "gb",
    "blurb": "Il Brown Album: melodia, malinconia e casse dritte da headphone e da rave",
-   "startHere": true,
    "id": "orbital-orbital-2",
    "artworkUrl": "https://i.discogs.com/GvcmBFh46V9CxgmYHeVIyY2NXA5qsKBOG-_dFKSpCoI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTQ3/LTEzNjU0NTM2MjIt/MTUwMy5qcGVn.jpeg"
   },
@@ -77,7 +76,8 @@
    "blurb": "Militanza e macchine: il collettivo UR al massimo della compattezza",
    "startHere": false,
    "id": "underground-resistance-interstellar-fugitives",
-   "artworkUrl": "https://i.discogs.com/i_wXSME4flLoxyReRKX6aC8jrQok_nmJMq00Ds28FYM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTgt/MTQ1OTgwMTIzMy05/MjYwLmpwZWc.jpeg"
+   "artworkUrl": "https://i.discogs.com/i_wXSME4flLoxyReRKX6aC8jrQok_nmJMq00Ds28FYM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTgt/MTQ1OTgwMTIzMy05/MjYwLmpwZWc.jpeg",
+   "path": 3
   },
   {
    "artist": "Carl Craig",

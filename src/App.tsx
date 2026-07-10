@@ -4,6 +4,8 @@ import { useTheme } from "./lib/theme";
 import { useCrate } from "./lib/crate";
 import NoiseOverlay from "./components/shared/NoiseOverlay";
 import ScrollMemory from "./components/shared/ScrollMemory";
+import MuseumBadge from "./components/shared/MuseumBadge";
+import VinylCompanion from "./components/shared/VinylCompanion";
 import ThemeToggle from "./components/shared/ThemeToggle";
 import Lobby from "./components/lobby/Lobby";
 import CrateDrawer from "./components/crate/CrateDrawer";
@@ -23,7 +25,7 @@ export default function App() {
       <ScrollMemory />
       <header className="site-header">
         <Link to="/" className="site-header__brand">
-          <span className="site-header__brand-disc" aria-hidden="true" />
+          <MuseumBadge className="site-header__badge" />
           Diggers&rsquo; Museum
         </Link>
         <span className="site-header__tagline">nothing for sale · choose, and listen</span>
@@ -47,6 +49,7 @@ export default function App() {
         </Routes>
       </Suspense>
 
+      <VinylCompanion />
       <CrateDrawer open={crateOpen} onClose={() => setCrateOpen(false)} />
       <Suspense fallback={null}>
         <SearchOmni open={omniOpen} setOpen={setOmniOpen} />

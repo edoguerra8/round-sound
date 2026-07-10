@@ -18,7 +18,8 @@
    "startHere": true,
    "id": "bob-marley-the-wailers-exodus",
    "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/fa/f8/23faf820-c4fa-2bf1-d672-846971f5cf5c/06UMGIM31355.rgb.jpg/600x600bb.jpg",
-   "appleMusicUrl": "https://music.apple.com/us/album/exodus-2013-remaster/1625213430"
+   "appleMusicUrl": "https://music.apple.com/us/album/exodus-2013-remaster/1625213430",
+   "path": 1
   },
   {
    "artist": "Bob Marley & The Wailers",
@@ -26,7 +27,6 @@
    "year": 1974,
    "country": "xx",
    "blurb": "Primo album senza Tosh e Livingston: 'No Woman No Cry' e le I-Threes al coro.",
-   "startHere": true,
    "id": "bob-marley-the-wailers-natty-dread",
    "artworkUrl": "https://i.discogs.com/OnivsrH6yMOwrLh3tl6rOB51nWJqVjJGlMytTCysUyQ/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTk2/OC0xMzM3ODg4MzE0/LTY5MjcuanBlZw.jpeg"
   },
@@ -36,9 +36,9 @@
    "year": 1975,
    "country": "xx",
    "blurb": "Winston Rodney canta Garvey su ritmi Black Disciples: roots ipnotico e nyabinghi.",
-   "startHere": true,
    "id": "burning-spear-marcus-garvey",
-   "artworkUrl": "https://i.discogs.com/3AvOIoB_WzYLIMFGMyLLktaWRkLg24YnDDariQbt8H8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTM2/NTgtMTQxNjkxNzc1/OS0yMzg5LmpwZWc.jpeg"
+   "artworkUrl": "https://i.discogs.com/3AvOIoB_WzYLIMFGMyLLktaWRkLg24YnDDariQbt8H8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTM2/NTgtMTQxNjkxNzc1/OS0yMzg5LmpwZWc.jpeg",
+   "path": 2
   },
   {
    "artist": "The Abyssinians",
@@ -46,7 +46,6 @@
    "year": 1976,
    "country": "xx",
    "blurb": "La title track in amarico è un salmo rasta: armonie sacre e minori profondissimi.",
-   "startHere": true,
    "id": "the-abyssinians-satta-massagana",
    "artworkUrl": "https://i.discogs.com/jkebRo9Nh_lAshiBxDPZ3riTYHjkyXehPHLjtk7AfGY/rs:fit/g:sm/q:90/h:400/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjkz/ODktMTQzODc2MzAz/MS03NzUzLmpwZWc.jpeg"
   },
@@ -56,9 +55,9 @@
    "year": 1977,
    "country": "xx",
    "blurb": "La profezia di Joseph Hill sul 7 luglio 1977 paralizzò Kingston: apocalisse in armonia.",
-   "startHere": true,
    "id": "culture-two-sevens-clash",
-   "artworkUrl": "https://i.discogs.com/MDrrlyCdvyLx7W5QPwoPXbTJqQqux1-gzGBCiOPcwj0/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODUx/MzEtMTM4MzQ5NzA1/Ni04NTEyLmpwZWc.jpeg"
+   "artworkUrl": "https://i.discogs.com/MDrrlyCdvyLx7W5QPwoPXbTJqQqux1-gzGBCiOPcwj0/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODUx/MzEtMTM4MzQ5NzA1/Ni04NTEyLmpwZWc.jpeg",
+   "path": 3
   },
   {
    "artist": "The Congos",
@@ -66,7 +65,6 @@
    "year": 1977,
    "country": "xx",
    "blurb": "Prodotto da Lee Perry al Black Ark: falsetto di Cedric Myton e mix denso come nessun altro.",
-   "startHere": true,
    "id": "the-congos-heart-of-the-congos",
    "artworkUrl": "https://i.discogs.com/_nddXwqOXUN-YHArRC3lKLoglwUqe95tuPr7HMn0-BA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTY5/MS0xNjI4NDU4Mjcz/LTExMzMuanBlZw.jpeg"
   },
