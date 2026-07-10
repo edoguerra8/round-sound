@@ -1,0 +1,223 @@
+{
+  "id": "alternative-metal",
+  "title": "Alternative Metal",
+  "family": "metal",
+  "palette": {
+    "bg": "#f5eef8",
+    "accent": "#9b59b6",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Alternative Metal: 15 album essenziali.",
+  "albums": [
+    {
+      "artist": "Faith No More",
+      "title": "Angel Dust",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Il disco alternative metal per antonomasia: pop malato e sperimentazione",
+      "startHere": true,
+      "id": "faith-no-more-angel-dust",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/3SEqW1bpJ1G2fJwHBVyaI_-AXoGA-7xpsjjrs-PzORk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTA5/MDItMTQ0NTE5MDQy/MS0xMTk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Deftones",
+      "title": "White Pony",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Shoegaze e pesantezza sensuale: l'alt metal come arte, punto più alto",
+      "startHere": true,
+      "id": "deftones-white-pony",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/4TwSsMegRurbHdwexYbPbXCC84-ZFZJd_IxXuBKesow/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDgz/MjAtMTI4NDYxMDI0/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rage Against the Machine",
+      "title": "Rage Against the Machine",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Rap metal come insurrezione: i riff di Morello e la furia di de la Rocha",
+      "startHere": true,
+      "id": "rage-against-the-machine-rage-against-the-machine",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/b7mfQOAKwu6kFsrAX23m7ocCNX1_mql_mdlQlpR6BWM/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNzMw/MjMtMTU3ODI1Njky/OS0yODkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Faith No More",
+      "title": "The Real Thing",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Funk, rap e metal con Patton: il crossover si fa songwriting",
+      "startHere": false,
+      "id": "faith-no-more-the-real-thing",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/v9ZMpEuDaxxwFrZSUn6Xx6tw9olUHVqoRX1R8XlmBCM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzM3/MS0xNDg2MDc1MDc2/LTgyMjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Living Colour",
+      "title": "Vivid",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Funk metal virtuoso e politico: Cult of Personality come vessillo",
+      "startHere": false,
+      "id": "living-colour-vivid",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/-O7zpMSTxR-35MTMjuTCCPq8_ZnLmQRYy5riSGO8yK0/rs:fit/g:sm/q:90/h:598/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDA4/MTgtMTE5NTMzOTc0/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Alice in Chains",
+      "title": "Facelift",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Il debutto: Man in the Box e la cupezza già a fuoco",
+      "startHere": false,
+      "id": "alice-in-chains-facelift",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/mMNjA5sffMyL3MSq7TZWRpM2kwKrlnHEZfAjjAg00FM/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTky/NTEyLTE2MDUzNzQ4/NTgtMTIzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Primus",
+      "title": "Sailing the Seas of Cheese",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Basso mutante e assurdo: il funk metal senza copie possibili",
+      "startHere": false,
+      "id": "primus-sailing-the-seas-of-cheese",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/AipL4O8nJrhQSH8DtQrBy_g-TwEFkRlcvc3SGlWosbA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODg4/MzMtMTQ2NzcxNDI3/My00MzYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mr. Bungle",
+      "title": "Mr. Bungle",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Circo, ska e death: Patton e il caos organizzato",
+      "startHere": false,
+      "id": "mr-bungle-mr-bungle",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/2O6vvl2-Rz3UZx_GStQKbIehWswFLyG2abiss_8upN0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDEw/ODYtMTQxODMyMTk4/MC05MTkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Life of Agony",
+      "title": "River Runs Red",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Concept tra hardcore e melodia: il culto di Brooklyn",
+      "startHere": false,
+      "id": "life-of-agony-river-runs-red",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Wwt1CbnvM0sZ7sHae5YImRh3GxUsrmM0KKyHpxrM688/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxOTgz/NzctMTU3MDc0MzMy/MS02NTUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tool",
+      "title": "Undertow",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Il debutto: alt metal ossessivo prima della trasfigurazione prog",
+      "startHere": false,
+      "id": "tool-undertow",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/tuiz6GMPldn1u7q362_T-Pomhyfn6frvk_Px__UqcD0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTc1/OTgtMTM4NzEwNzE3/Mi0xNzI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Therapy?",
+      "title": "Troublegum",
+      "year": 1994,
+      "country": "gb",
+      "blurb": "Punk-metal nordirlandese: ganci pop e nervi scoperti",
+      "startHere": false,
+      "id": "therapy-troublegum",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/kfobngDtt8Xejcqkw-Be2Uu90ZEIB_bo7KmabvQm9Es/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODA4/NDQ1LTE2MTU2ODQ5/MjgtNTEwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Faith No More",
+      "title": "King for a Day... Fool for a Lifetime",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Schizofrenia stilistica assoluta: dal country all'hardcore in un disco",
+      "startHere": false,
+      "id": "faith-no-more-king-for-a-day-fool-for-a-lifetime",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/tzbfsOfqA2DNxttjATEx4THS3A2iUZ5rerUUAxBuMSc/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDU1/NDItMTM4NzE5OTUy/Mi00NzE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rage Against the Machine",
+      "title": "The Battle of Los Angeles",
+      "year": 1999,
+      "country": "us",
+      "blurb": "La macchina rodata: groove e slogan al massimo peso",
+      "startHere": false,
+      "id": "rage-against-the-machine-the-battle-of-los-angeles",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/aquyrESKiM5u0AFuFVRvlxkf26OLnngcNIDzu2LM1nk/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTc0/NDgwLTE1Mzc4ODk1/MTgtMTI2My5qcGVn.jpeg"
+    },
+    {
+      "artist": "A Perfect Circle",
+      "title": "Mer de Noms",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Il lato melodico di Keenan: alt metal elegante e arioso",
+      "startHere": false,
+      "id": "a-perfect-circle-mer-de-noms",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/sMgINNlz_KXC0KGLVyBauZILX80WBzBJ2ROijUp_8rM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTQ0/OC0xMzQ3MTE2MDI5/LTYyNjIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Deftones",
+      "title": "Diamond Eyes",
+      "year": 2010,
+      "country": "us",
+      "blurb": "La rinascita dopo la tragedia: pesantezza luminosa",
+      "startHere": false,
+      "id": "deftones-diamond-eyes",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0dQDQK1aYpqkm3ZeQepOQ5qgVgxj-T8CqtsqDQfpvTY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODI5/MjAzLTE2Mjg3MjA2/NTktOTgyMy5qcGVn.jpeg"
+    }
+  ]
+}

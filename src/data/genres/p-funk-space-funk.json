@@ -1,0 +1,307 @@
+{
+  "id": "p-funk-space-funk",
+  "title": "P-Funk & Space Funk",
+  "family": "soul-rnb",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "P-Funk & Space Funk: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Funkadelic",
+      "title": "Maggot Brain",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Il solo di Hazel in apertura: acid rock e funk fusi per sempre.",
+      "startHere": true,
+      "id": "funkadelic-maggot-brain",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/LKBv4tdYvbWvbbTCGXM2QZ-XpRUZf2uGKlSlSgOMlBI/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MzU4/Ny0xMjUyNTkzNTcx/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Parliament",
+      "title": "Mothership Connection",
+      "year": 1975,
+      "country": "us",
+      "blurb": "L'astronave atterra: mitologia afrofuturista e fiati di Fred Wesley.",
+      "startHere": true,
+      "id": "parliament-mothership-connection",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/d0gal3CpBHAdq73hzqhIge16bdiJp0THPwZJteHOdso/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDA3/MjgtMTMxMTExOTM1/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Funkadelic",
+      "title": "One Nation Under a Groove",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Il funk come nazione: l'inno definitivo dell'impero di Clinton.",
+      "startHere": true,
+      "id": "funkadelic-one-nation-under-a-groove",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ssPdrzEuocRhPv9wB7qHO1mHpKIC6PYdCewpR8Yvyd8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NTE1/My0xMTc0OTc3NTE5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Funkadelic",
+      "title": "Funkadelic",
+      "year": 1970,
+      "country": "us",
+      "blurb": "L'esordio lisergico: chiedi a chiunque cosa sia il funk, risponde questo riff.",
+      "startHere": false,
+      "id": "funkadelic-funkadelic",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Eq9Mj7AiuvbKSDvQMvGv0gi857WUvb5RATEyyaHwcvI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjA4/MTEtMTQzOTU1MDIx/MS00OTI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Funkadelic",
+      "title": "Free Your Mind... and Your Ass Will Follow",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Registrato in acido in un giorno: il titolo è il programma.",
+      "startHere": false,
+      "id": "funkadelic-free-your-mind-and-your-ass-will-follow",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/wgur0CRX8Iajxdaurej_BLR7xufurSsQ97KchYdMqbk/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODEz/ODEtMTYyODIwNzk1/Ni03NDk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Funkadelic",
+      "title": "Standing on the Verge of Getting It On",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Hazel torna e brucia tutto: il disco più rock del catalogo.",
+      "startHere": false,
+      "id": "funkadelic-standing-on-the-verge-of-getting-it-on",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/No6mxRYdg6aGqkBfmnKZYqP91ofERGnuDg7GlMBZFtw/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDI1/NC0xMzQ4MDI2MTg0/LTQxMzUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Parliament",
+      "title": "The Clones of Dr. Funkenstein",
+      "year": 1976,
+      "country": "us",
+      "blurb": "La mitologia si espande: fantascienza funk a episodi.",
+      "startHere": false,
+      "id": "parliament-the-clones-of-dr-funkenstein",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/7FVKXehVAN37TIg8mBCy7mPyL8htkhPpmwZE5C2MIwk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjg1/LTEyNDgwMTUxNzQu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Parliament",
+      "title": "Funkentelechy vs. the Placebo Syndrome",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Flash Light: il basso al synth di Worrell riscrive il futuro.",
+      "startHere": false,
+      "id": "parliament-funkentelechy-vs-the-placebo-syndrome",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/qfrYz_MZj-suN5Yy0Q6vTGItfgXczc2eKTNg3MRkZW0/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjg4/LTEzMzQzMzkwNzYu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Bootsy's Rubber Band",
+      "title": "Stretchin' Out in Bootsy's Rubber Band",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Il basso stellare di Collins in proprio: cartoon-funk irresistibile.",
+      "startHere": false,
+      "id": "bootsy-s-rubber-band-stretchin-out-in-bootsy-s-rubber-band",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/1VwhNzCk5Hlz1FwOI6ArBtRccJiXyYBlR0Ah9d4z72Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDc2/OS0xMjQ1NDY4NTgz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Zapp",
+      "title": "Zapp",
+      "year": 1980,
+      "country": "us",
+      "blurb": "More Bounce to the Ounce: il talk box di Troutman fonda l'elettro-funk.",
+      "startHere": false,
+      "id": "zapp-zapp",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/FHuPKRVSdRa--rP2bZ9QsymA2OReLkC8Lx4I1UEYmjQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDUz/Ni0xNzQ4MDExNDUz/LTE1NTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Funkadelic",
+      "title": "Cosmic Slop",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Title track tragica e groove sporchissimo: il culto dei fan.",
+      "startHere": false,
+      "id": "funkadelic-cosmic-slop",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/cQmntiJsARa7tKxuiUpTMxu00eDVHYOE5ypjBWjcf3c/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjc0/MDYtMTMxODg5NDkz/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Funkadelic",
+      "title": "America Eats Its Young",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Doppio caotico e politico: entra la sezione ritmica di Bootsy.",
+      "startHere": false,
+      "id": "funkadelic-america-eats-its-young",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/zkr0vieQDnnV0DPySko2rrlMo3dDd-SMnGjLP0vRfA8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MjQz/ODMtMTQzODY0ODA5/MS0zNDUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Funkadelic",
+      "title": "Let's Take It to the Stage",
+      "year": 1975,
+      "country": "us",
+      "blurb": "Il ponte tra la fase acida e l'impero disco-funk.",
+      "startHere": false,
+      "id": "funkadelic-let-s-take-it-to-the-stage",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/oE6fI7hBwLgNdwPAHhTPILiPF07bE9n1Cabbmr26J70/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDc0/NC0xMzc1ODIwNDAw/LTMyNTQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Parliament",
+      "title": "Chocolate City",
+      "year": 1975,
+      "country": "us",
+      "blurb": "Washington ribattezzata: il funk immagina il potere nero.",
+      "startHere": false,
+      "id": "parliament-chocolate-city",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2SikVmIHoTv3Nn5NS4wjHN7X1Hp3jRpu4aRG58SCaJA/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTk4/NS0xNTk0Njc1ODUw/LTY2NTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Parliament",
+      "title": "Motor Booty Affair",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Il funk sott'acqua: Aqua Boogie e mitologia sommersa.",
+      "startHere": false,
+      "id": "parliament-motor-booty-affair",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/hNTJ3v2h-iXyZ6myjy_PeKRy2374rMtYaTJ91l3j7NU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjk5/Ny0xNTU0MDY5NDQw/LTUxNjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Bootsy's Rubber Band",
+      "title": "Ahh... The Name Is Bootsy, Baby!",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Il personaggio Bootsy al massimo splendore stellare.",
+      "startHere": false,
+      "id": "bootsy-s-rubber-band-ahh-the-name-is-bootsy-baby",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/M_vksG_V2-9Nfj6jyBn0--h_g-QDwQ9ecQEyy2MeHvs/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDI2/OS0xMTMzMzQ4MjM2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Hazel",
+      "title": "Game, Dames and Guitar Thangs",
+      "year": 1977,
+      "country": "us",
+      "blurb": "L'unico solista di Hazel: chitarra hendrixiana, riscoperta di culto.",
+      "startHere": false,
+      "id": "eddie-hazel-game-dames-and-guitar-thangs",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/EeJ2thQbx-6R1Hht1ldHSz0ckOHa2zbfCJb-HD-YuJk/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTMw/MS0xMTMzMzQ4MTgz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Brides of Funkenstein",
+      "title": "Funk or Walk",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Il ramo femminile dell'impero P-Funk: Disco to Go.",
+      "startHere": false,
+      "id": "the-brides-of-funkenstein-funk-or-walk",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/yiZYp3jQ_PTcC93XaY3QGrepSX9UgPHo5-BY219DAGk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTQ4/Mi0xNDUzMzgzOTEw/LTU4MjcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Zapp",
+      "title": "Zapp II",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Dance Floor: il talk box che nutrirà tutto il G-funk.",
+      "startHere": false,
+      "id": "zapp-zapp-ii",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HMZpMdt3BSRSUL-bZL0Y1nNwQbmC7SuwbRivBNINzkg/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzQ3/My0xMjk3NTc2OTMy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dâm-Funk",
+      "title": "Toeachizown",
+      "year": 2009,
+      "country": "us",
+      "blurb": "Il custode moderno del funk galattico: synth L.A. su cinque facciate.",
+      "startHere": false,
+      "id": "dam-funk-toeachizown",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/LB_YHxgHLsqrV72Sl26s2UCqLwB3NZS86Zeo6Jps07Y/rs:fit/g:sm/q:90/h:455/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTU4/MTYtMTI2NDg4ODU3/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Thundercat",
+      "title": "Drunk",
+      "year": 2017,
+      "country": "us",
+      "blurb": "Basso virtuoso ed eredi di Bootsy in chiave post-internet.",
+      "startHere": false,
+      "id": "thundercat-drunk",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/VG68Tthqi31vu6KNVpna8Ih_O8fkWjYvKw8q4S6KhpI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4ODgx/NjMtMTQ4ODE0NTgx/My03MzEwLmpwZWc.jpeg"
+    }
+  ]
+}

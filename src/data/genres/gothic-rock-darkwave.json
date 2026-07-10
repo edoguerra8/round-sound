@@ -1,0 +1,321 @@
+{
+  "id": "gothic-rock-darkwave",
+  "title": "Gothic Rock & Darkwave",
+  "family": "punk",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Gothic Rock & Darkwave: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Bauhaus",
+      "title": "In the Flat Field",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Claustrofobia e teatralità di Peter Murphy: il gotico nasce qui",
+      "startHere": true,
+      "id": "bauhaus-in-the-flat-field",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/AP8lyu0PECn5CDa8H9JirXLPmQhk1gQ6IgF9XiZzXNk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTcw/MS0xMzE0MDQyNTEw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Cure",
+      "title": "Pornography",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "It doesn't matter if we all die: il nichilismo come cattedrale sonora",
+      "startHere": true,
+      "id": "the-cure-pornography",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/f0aaIWxUKNKDstLPFnZ07vIHr5t0Tgcn29G9Gr36ioU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDEx/MjQ4LTE1OTI2NjI3/MjQtOTcxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Cure",
+      "title": "Disintegration",
+      "year": 1989,
+      "country": "gb",
+      "blurb": "Sintesi maestosa di pop e tenebra: il capolavoro commerciale del dark",
+      "startHere": true,
+      "id": "the-cure-disintegration",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/NTr_iQuWs6ug_jOa-CtUPGAnCQ5l_0gFolhalxKYYpE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjM4/OTQtMTI3ODg0NTYw/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Siouxsie and The Banshees",
+      "title": "Juju",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Spellbound e la chitarra di McGeoch: il goth nella sua forma più alta",
+      "startHere": true,
+      "id": "siouxsie-and-the-banshees-juju",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/bNvnZvk70ZpiR5_VCc42g8M_0lmIiFv9lWbSpsCX8ZY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjcx/My0xNjk4ODM1MDIx/LTM2NTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Sisters of Mercy",
+      "title": "First and Last and Always",
+      "year": 1985,
+      "country": "gb",
+      "blurb": "Baritono di Eldritch e drum machine: il gotico si fa epica",
+      "startHere": true,
+      "id": "the-sisters-of-mercy-first-and-last-and-always",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/6DSIqdH4clq09yx9j-keVC5nQvy-8XNpZSdiOZoRrUQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzEw/OTUtMTY2MzU4MDQ1/Ny04NTkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Siouxsie and The Banshees",
+      "title": "The Scream",
+      "year": 1978,
+      "country": "gb",
+      "blurb": "Post-punk gelido e geometrico: la matrice di tutta l'estetica dark",
+      "startHere": false,
+      "id": "siouxsie-and-the-banshees-the-scream",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9GSG-yNqE8elbf5TDr7KULtyx1SJU_cfHcDfj51bsF4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDg1/My0xMzE0MDQ2MzU4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Cure",
+      "title": "Faith",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Grigio come stato dell'anima: basso in primo piano e liturgia",
+      "startHere": false,
+      "id": "the-cure-faith",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/BmVJTSZoRIDDFp-KPl6WE4Mvjkm8g3HFvO-kJVJgXV8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODc2/MDgtMTQ3MzM0NzM3/Ny0xODcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Sisters of Mercy",
+      "title": "Floodland",
+      "year": 1987,
+      "country": "gb",
+      "blurb": "Produzione monumentale e This Corrosion: il barocco secondo Eldritch",
+      "startHere": false,
+      "id": "the-sisters-of-mercy-floodland",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/dUq7o5qnFJG3KehwM8H8j16qgDJ47tY6cwH_a-B-y6c/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzg5/OS0xMzAwNTAzNTQ4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Christian Death",
+      "title": "Only Theatre of Pain",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Il deathrock di Los Angeles: sporco, blasfemo e fondativo",
+      "startHere": false,
+      "id": "christian-death-only-theatre-of-pain",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/bPf7xjluZJX6sEOteYXCVr5L47gusItZSvnE-ZY_Vfk/rs:fit/g:sm/q:90/h:616/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTM5/Ni0xNTI3MDc4OTkx/LTkwNzguanBlZw.jpeg"
+    },
+    {
+      "artist": "The Chameleons",
+      "title": "Script of the Bridge",
+      "year": 1983,
+      "country": "gb",
+      "blurb": "Malinconia di Manchester tra riverberi infiniti: culto da riscoprire",
+      "startHere": false,
+      "id": "the-chameleons-script-of-the-bridge",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9b8R-rJJcs_xMMHlPHjlax043LR40e-e32H2yWyQzQI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTQ4/MzctMTQxNTAzNTE4/Mi01MjU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dead Can Dance",
+      "title": "Within the Realm of a Dying Sun",
+      "year": 1987,
+      "country": "au",
+      "blurb": "Orchestrale e funebre: la darkwave si fa musica sacra",
+      "startHere": false,
+      "id": "dead-can-dance-within-the-realm-of-a-dying-sun",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/WJc0VIssuP59zIMuRz-ndi0gPS4FpXUUusjKcGY645Y/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODI3/Mi0xNTgwNjY2ODI5/LTQ2NzYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Bauhaus",
+      "title": "Mask",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Funk spettrale e sperimentazione: i Bauhaus allargano il campo",
+      "startHere": false,
+      "id": "bauhaus-mask",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/DiQYlQrXrlm_U5ZHlpxblVaeDDTShORYQ3KvMKsPHso/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzIy/NS0xNDM4Nzk5NDcw/LTczMzguanBlZw.jpeg"
+    },
+    {
+      "artist": "The Cure",
+      "title": "Seventeen Seconds",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Minimalismo notturno: A Forest indica la strada",
+      "startHere": false,
+      "id": "the-cure-seventeen-seconds",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/oHb5XU05SNGsU2grL5pSEOpfURq6QXw5jJVxRzOTpYU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDgw/OC0xNDAxMzA2Mzky/LTU5NzIuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Mission",
+      "title": "God's Own Medicine",
+      "year": 1986,
+      "country": "gb",
+      "blurb": "Dodici corde e misticismo: il ramo epico del goth inglese",
+      "startHere": false,
+      "id": "the-mission-god-s-own-medicine",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ahATxCfZqF2yqeyenkfNGWR9j6gcpTYI1qCIy8naE88/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjQ2/NDktMTMyNzU4MjUw/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fields of the Nephilim",
+      "title": "The Nephilim",
+      "year": 1988,
+      "country": "gb",
+      "blurb": "Polvere, Morricone e occultismo: il gotico da stadio",
+      "startHere": false,
+      "id": "fields-of-the-nephilim-the-nephilim",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/em_3XzzUYo2PAR4RTRdBZf2kZMun572Fmzw25WoEfXU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MTk0/My0xNTAwMDQ1MzQz/LTUwMDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Cocteau Twins",
+      "title": "Garlands",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "I Cocteau più dark: drum machine e voce come incantesimo",
+      "startHere": false,
+      "id": "cocteau-twins-garlands",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/x7-K9Iy7leSU7KIKTf7V1b6szikxZsd1d9V1-2cJd7g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTEx/LTEzNDczMTMxMjUt/NzQ3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Clan of Xymox",
+      "title": "Clan of Xymox",
+      "year": 1985,
+      "country": "xx",
+      "blurb": "Synth e malinconia su 4AD: il modello della darkwave continentale",
+      "startHere": false,
+      "id": "clan-of-xymox-clan-of-xymox",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/oBS23HSL05zYGDYiDm4gPQShpgZemI7tc13d235ddvw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMDE4/LTE0NzQzMjY4Njkt/NTA5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Cult",
+      "title": "Love",
+      "year": 1985,
+      "country": "gb",
+      "blurb": "Psichedelia dark da arena: She Sells Sanctuary come vetta",
+      "startHere": false,
+      "id": "the-cult-love",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/lQ_KbMTMiohToNebKYJsAbvnFxYdXHqNXjoCHOQKAnw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODk5/MC0xMzk5OTI3MTU3/LTMwMjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Virgin Prunes",
+      "title": "...If I Die, I Die",
+      "year": 1982,
+      "country": "ie",
+      "blurb": "Rituale e teatro dai margini di Dublino, produce Colin Newman",
+      "startHere": false,
+      "id": "virgin-prunes-if-i-die-i-die",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/d4OIPdib6CloYXpqP0yzKuqhBbV-FHvle88GxuSrcmY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTM1/Ni0xNTI5ODY4MjA1/LTM3MjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Xmal Deutschland",
+      "title": "Fetisch",
+      "year": 1983,
+      "country": "de",
+      "blurb": "Amburgo 1983: la risposta tedesca al goth inglese, urgente e vera",
+      "startHere": false,
+      "id": "xmal-deutschland-fetisch",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/3UVWE8IAoolnD6yyvaNWIYcxAjWJGxJh-DTqT1K_ci8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDgz/NS0xMzQxNTE0ODY5/LTQ2OTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Molchat Doma",
+      "title": "Etazhi",
+      "year": 2018,
+      "country": "xx",
+      "blurb": "Synth sovietici e riverbero: il fenomeno darkwave dell'era streaming",
+      "startHere": false,
+      "id": "molchat-doma-etazhi",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/rUX0QD41Os5SzqZnAsyqUALQGqWcqAOFGpFBHDv4BgI/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDUw/MzAzLTE1Mzg1MDAw/MjgtODgyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "She Past Away",
+      "title": "Belirdi Gece",
+      "year": 2010,
+      "country": "tr",
+      "blurb": "Darkwave in turco: la formula anni 80 rigenerata nel 2010",
+      "startHere": false,
+      "id": "she-past-away-belirdi-gece",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/y1CxOrPu4CtJ0-fDeY46dMBDwg9hbK1Po-y3VS5ZOjk/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTYw/NTMtMTM5NzU2NzE3/MS04NzY5LmpwZWc.jpeg"
+    }
+  ]
+}

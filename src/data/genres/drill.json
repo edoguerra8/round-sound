@@ -1,0 +1,293 @@
+{
+  "id": "drill",
+  "title": "Drill",
+  "family": "hiphop",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Drill: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Chief Keef",
+      "title": "Finally Rich",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Love Sosa e I Don't Like: il drill di Chicago diventa mondiale",
+      "startHere": true,
+      "id": "chief-keef-finally-rich",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/eep11XOyMZj5NFk_bz2VA4dx1LyAPTgJwNLCC7h2Ndk/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDYw/NzA0LTE2NzYxMzQ1/MzktODc0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pop Smoke",
+      "title": "Meet the Woo 2",
+      "year": 2020,
+      "country": "us",
+      "blurb": "La voce baritonale di Brooklyn su beat UK: drill bicontinentale",
+      "startHere": true,
+      "id": "pop-smoke-meet-the-woo-2",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/CcePvBiMQDUiRIAmuqhMIcAs94hvOyY22R_Rr5qQtcg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDI2/Mzc0LTE3MjU4MDY4/NzctMzAwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "G Herbo",
+      "title": "Welcome to Fazoland",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Il lato lirico del drill: cronaca lucida dall'East Side di Chicago",
+      "startHere": true,
+      "id": "g-herbo-welcome-to-fazoland",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1Au1eQ0auW8e1HHfh11HWHaVHU_IdKspAbhbE1Oi_60/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDMw/NzctMTM5NTA1NjI5/My03NjY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chief Keef",
+      "title": "Back from the Dead",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Il mixtape primigenio: Young Chop e la matrice del suono drill",
+      "startHere": false,
+      "id": "chief-keef-back-from-the-dead",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/W1bsc4FKzvLcnAexP8O1IJ2K6LAVEWodJDAnP1iOe_s/rs:fit/g:sm/q:90/h:416/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTQ3/MTMxLTE1OTMzOTE2/NTktMjQ3Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "King Von",
+      "title": "Welcome to O'Block",
+      "year": 2020,
+      "country": "us",
+      "blurb": "Storytelling da O Block: il narratore più dotato della scena",
+      "startHere": false,
+      "id": "king-von-welcome-to-o-block",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/N4us-zn-aBcEwg29mgPskTSozygd-qLruZO87MyGH5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTIy/MTYzLTE3MDQwMTY2/NzUtMzk4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Polo G",
+      "title": "Die a Legend",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Il drill melodico e malinconico: pianoforti e sopravvivenza",
+      "startHere": false,
+      "id": "polo-g-die-a-legend",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/CF52revKDfTUuRJ0QGTFJurhiXQm22Vn4cZLEnIvfQU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDA1/NTk3LTE3MDI3MjU1/MzktMzUwNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Headie One",
+      "title": "Music x Road",
+      "year": 2019,
+      "country": "gb",
+      "blurb": "Il volto del drill britannico: scivolate di 808 e voce spettrale",
+      "startHere": false,
+      "id": "headie-one-music-x-road",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://st.discogs.com/96812c9f8ec5aaef345fdce4fe7ef29f08072038/images/spacer.gif"
+    },
+    {
+      "artist": "Lil Durk",
+      "title": "Signed to the Streets",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Autotune e dolore: l'ala melodica della prima ondata di Chicago",
+      "startHere": false,
+      "id": "lil-durk-signed-to-the-streets",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Ho0lKw18SgBmftRyxumftuN8ImkG_TSpOcYb5v4-dE8/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTAw/NTgyLTE1NjM2NDUz/MjYtMTk2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chief Keef",
+      "title": "Almighty So",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Rifiutato all'uscita, rivalutato come culto lo-fi visionario",
+      "startHere": false,
+      "id": "chief-keef-almighty-so",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/TXsouhdEijSgPnQgO0kTKVX4vGnV4pAwDExPG57zKo8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDk2/MzE2LTE3MDUzMzUz/NzEtMzUwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lil Bibby",
+      "title": "Free Crack",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Voce roca e maturità precoce: la promessa di Chicago",
+      "startHere": false,
+      "id": "lil-bibby-free-crack",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_OWRZCgyJSkdxehkKh9GsXLVoJDmnYSgKOnFa1CUCs0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDEy/ODItMTQwOTU2MzQ2/Ny0xMDA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "G Herbo",
+      "title": "Ballin Like I'm Kobe",
+      "year": 2015,
+      "country": "us",
+      "blurb": "La conferma: memoria dei caduti e penna sempre più affilata",
+      "startHere": false,
+      "id": "g-herbo-ballin-like-i-m-kobe",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/_-V4j4e3kFeprp-wUM7u6runl_IBtaQefvCAy2V2qmI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDkx/MDQtMTY2NTI0MzM1/NS01MDAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fredo Santana",
+      "title": "Trappin Ain't Dead",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Il volto più cupo della GBE: trap house e occhiaie",
+      "startHere": false,
+      "id": "fredo-santana-trappin-ain-t-dead",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ZNV5AY0xLaicMtOK5bpZ1_BoOQfbDgMdOU-FhjUeqPY/rs:fit/g:sm/q:90/h:577/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDYx/MzktMTM5MDEzMTMz/Ny00NzQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "King Louie",
+      "title": "Drilluminati",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Uno dei padri del termine drill: Chicago prima dell'esplosione",
+      "startHere": false,
+      "id": "king-louie-drilluminati",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0b5k1fq5W5SpRf5u4UmX-AbNtO_HttE3PPGUhqyUNis/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODg4/MjktMTM3MjI4NDQ4/Mi0xODQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Young Pappy",
+      "title": "2 Cups Part 2 of Everything",
+      "year": 2015,
+      "country": "us",
+      "blurb": "Culto postumo di Uptown: tecnica sopra la media della scena",
+      "startHere": false,
+      "id": "young-pappy-2-cups-part-2-of-everything",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/SWV6rbu_5WurSPPdzxyQafcsB3NMvDrNxif9z-Un6_A/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTA2/NTYtMTQ2MTg2MTk4/Ni03NzA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pop Smoke",
+      "title": "Meet the Woo",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Welcome to the Party: Brooklyn trova il suo suono in una notte",
+      "startHere": false,
+      "id": "pop-smoke-meet-the-woo",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Hd9A5cDPynDoMNTiBzi2u69_sFb997HLFWfFPpoppPQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjgx/MDY4LTE2MDY1MDUy/NDItOTIwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pop Smoke",
+      "title": "Shoot for the Stars, Aim for the Moon",
+      "year": 2020,
+      "country": "us",
+      "blurb": "Il postumo che consacra: drill levigato per le classifiche",
+      "startHere": false,
+      "id": "pop-smoke-shoot-for-the-stars-aim-for-the-moon",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/qnq0ImqlRkDC_W2DH4IDirGL4V4-6bpj4MCPwIz2w18/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTM4/Mjc5LTE2MTA3MTYy/MjAtMjgyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fivio Foreign",
+      "title": "800 B.C.",
+      "year": 2020,
+      "country": "us",
+      "blurb": "Big Drip e l'energia del drill di Brooklyn seconda ondata",
+      "startHere": false,
+      "id": "fivio-foreign-800-b-c",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/wELRSBdaR49LZCv0KjKlIgobbzAVW3uCOg-YQoO0ZDA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDg1/MDQzLTE2NTkwNDI2/MzYtMjA2OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sheff G",
+      "title": "The Unluccy Luccy Kid",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Pioniere di Flatbush: il drill di Brooklyn prima di Pop Smoke",
+      "startHere": false,
+      "id": "sheff-g-the-unluccy-luccy-kid",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/A0rDDud8ET86glaDZt317PoWcfKpK6TGyDgurVpjaCQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTEz/NTQ3LTE3MzA0ODg5/OTUtNzI0MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Digga D",
+      "title": "Made in the Pyrex",
+      "year": 2021,
+      "country": "gb",
+      "blurb": "Il drill UK tra censura e classifiche: flow chirurgico",
+      "startHere": false,
+      "id": "digga-d-made-in-the-pyrex",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/TyDnJnOyG9vN6uJrzbWmWL0iSpR6OvIkwODQYeJSIzc/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjA1/MzUyLTE2NTU0Nzk4/MTctNjcwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "67",
+      "title": "Let's Lurk",
+      "year": 2016,
+      "country": "gb",
+      "blurb": "Brixton Hill: il collettivo che definisce il primo drill inglese",
+      "startHere": false,
+      "id": "67-let-s-lurk",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Ru7FHnvn7tZTZswJ3oxM66R6uwieJxlYXUpMRMwR5oo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNjQ1/NjYtMTQ3NDE0NTAy/OS01Njg3LmpwZWc.jpeg"
+    }
+  ]
+}

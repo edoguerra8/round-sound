@@ -1,0 +1,302 @@
+{
+  "id": "musique-concrete-elettroacustica",
+  "title": "Musique concrète & elettroacustica",
+  "family": "experimental",
+  "palette": {
+    "bg": "#eafaf1",
+    "accent": "#27ae60",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Musique concrète & elettroacustica: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Pierre Schaeffer",
+      "title": "Étude aux chemins de fer / Cinq études de bruits",
+      "year": 1948,
+      "country": "fr",
+      "blurb": "L'atto di nascita della musique concrète: suoni di treni montati su disco.",
+      "startHere": true,
+      "id": "pierre-schaeffer-etude-aux-chemins-de-fer-cinq-etudes-de-bruits",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1tQ_I5jHjXecJUqf7mml9_Dg6viHBkWjsmYuOJvo_0w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDU5/MDk4LTE3NjcxMjg1/MDgtODc2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Luc Ferrari",
+      "title": "Presque rien",
+      "year": 1970,
+      "country": "fr",
+      "blurb": "Un'alba su una spiaggia jugoslava: il paesaggio sonoro come composizione.",
+      "startHere": true,
+      "id": "luc-ferrari-presque-rien",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/WojLU4ZOIYwCqVLJmDH-Hd_8g1o6GHQv7orgnQnbyC8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDE0/MDMtMTQ1OTMxNzIx/MC02NjAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Iannis Xenakis",
+      "title": "Electro-Acoustic Music",
+      "year": 1997,
+      "country": "fr",
+      "blurb": "Raccolta con 'Bohor' e 'Concret PH': densità granulare e violenza sonora.",
+      "startHere": false,
+      "id": "iannis-xenakis-electro-acoustic-music",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/YBwaxjdv3RVVURCJaICrgZaebww2Map1cSiUrhcKVCo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTkx/MzctMTM3NTk0OTg2/NS05NDYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pierre Henry",
+      "title": "Variations pour une porte et un soupir",
+      "year": 1963,
+      "country": "fr",
+      "blurb": "Un'intera opera costruita col cigolio di una porta e un sospiro.",
+      "startHere": false,
+      "id": "pierre-henry-variations-pour-une-porte-et-un-soupir",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/4dYdStlfptQleasbbDg9OGCXGlJuYJ6FLJ1c_Z-PrtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NTYz/NjQtMTQzMDM5NjM1/My05NTA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Edgard Varèse",
+      "title": "Poème électronique",
+      "year": 1958,
+      "country": "fr",
+      "blurb": "Composto per il padiglione Philips di Le Corbusier all'Expo di Bruxelles.",
+      "startHere": false,
+      "id": "edgard-varese-poeme-electronique",
+      "grid": {
+        "col": 5,
+        "row": 1
+      }
+    },
+    {
+      "artist": "François Bayle",
+      "title": "L'Expérience acoustique",
+      "year": 1972,
+      "country": "fr",
+      "blurb": "Monumentale ciclo GRM sull'ascolto e la percezione dell'immagine sonora.",
+      "startHere": false,
+      "id": "francois-bayle-l-experience-acoustique",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ZqWCyaJ-rwGcnT9gOVym39gNPVl4xaZAdrPbhlMaESc/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTc0/NDEtMTM3ODgwMjUx/My04Mjc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jean-Claude Risset",
+      "title": "Sud",
+      "year": 1985,
+      "country": "fr",
+      "blurb": "Sintesi digitale e registrazioni marine intrecciate con rigore matematico.",
+      "startHere": false,
+      "id": "jean-claude-risset-sud",
+      "grid": {
+        "col": 2,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Delia Derbyshire / BBC Radiophonic Workshop",
+      "title": "BBC Radiophonic Music",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Il laboratorio britannico che elettrificò la sigla di Doctor Who.",
+      "startHere": false,
+      "id": "delia-derbyshire-bbc-radiophonic-workshop-bbc-radiophonic-music",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/vuqMS-g7XRAYlwWU_57m-q2FiUii_cjJ4Q8fgm5Rf0Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDc2/NzAtMTU1NzU3NTM0/My01ODEwLnBuZw.jpeg"
+    },
+    {
+      "artist": "Tod Dockstader",
+      "title": "Quatermass",
+      "year": 1964,
+      "country": "us",
+      "blurb": "Outsider autodidatta: musica concreta viscerale realizzata fuori dai conservatori.",
+      "startHere": false,
+      "id": "tod-dockstader-quatermass",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/HjYKTexxKPOJRp-_8MyscowGD8W6KF_V_-PgFbqOjFw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTEz/Ny0xMzM5MDY2MjM4/LTgyNTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Luciano Berio",
+      "title": "Thema (Omaggio a Joyce)",
+      "year": 1958,
+      "country": "it",
+      "blurb": "La voce di Cathy Berberian che legge Joyce, disintegrata su nastro a Milano.",
+      "startHere": false,
+      "id": "luciano-berio-thema-omaggio-a-joyce",
+      "grid": {
+        "col": 5,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Bebe & Louis Barron",
+      "title": "Forbidden Planet",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Prima colonna sonora interamente elettronica, con circuiti costruiti a mano.",
+      "startHere": false,
+      "id": "bebe-louis-barron-forbidden-planet",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/HgrCzl7JKdeqAd4S0-FCbLy0YKF4QbAfozjOQ8xDrYI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNzgy/Ny0xNDY5NDE0MTE0/LTY2NTEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Ilhan Mimaroglu",
+      "title": "Wings of the Delirious Demon",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Antologia elettronica del compositore turco-americano, tra ironia e collage.",
+      "startHere": false,
+      "id": "ilhan-mimaroglu-wings-of-the-delirious-demon",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/bH1TaTOWYOmKhhMYMPvhI3Qj_xwIDFTEc8otq9Ll8bc/rs:fit/g:sm/q:90/h:937/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MzUy/NjQtMTQwMDM3Mzgx/My03NjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michel Chion",
+      "title": "Requiem",
+      "year": 1978,
+      "country": "fr",
+      "blurb": "Voci liturgiche processate in un'imponente messa concreta.",
+      "startHere": false,
+      "id": "michel-chion-requiem",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/XKZOtiVezYmeEGwhIwNCg9_U4jfJPTp_BoiP8_yahVA/rs:fit/g:sm/q:90/h:529/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTA3/My0xMTgyMzcyNDI5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Beatriz Ferreyra",
+      "title": "GRM Works",
+      "year": 2015,
+      "country": "ar",
+      "blurb": "Raccolta dei lavori GRM di una delle pioniere del montaggio concreto.",
+      "startHere": false,
+      "id": "beatriz-ferreyra-grm-works",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/uspNrahYAhnQnuxjSPKaEf8RNcS12mLtduhpJFsqKg0/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTE1/NTItMTQyOTM1OTYz/My04MDU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Vladimir Ussachevsky & Otto Luening",
+      "title": "Tape Recorder Music",
+      "year": 1955,
+      "country": "us",
+      "blurb": "Pionieri americani del nastro magnetico alla Columbia University.",
+      "startHere": false,
+      "id": "vladimir-ussachevsky-otto-luening-tape-recorder-music",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/O-xeOpnL6GhpnxxzgRaCxXaaFXYXuPht4Mf8ZM19DbA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzM2/MjAtMTM4Mjc5MTYy/MC0yODU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Éliane Radigue",
+      "title": "Elemental II",
+      "year": 2004,
+      "country": "fr",
+      "blurb": "Prima delle drone, un raro lavoro concreto su nastro dei tardi anni '60.",
+      "startHere": false,
+      "id": "eliane-radigue-elemental-ii",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/xDSIhsSmBgof-qzxjo2RrhRH-BhXdFv8dlJ30Eds4z8/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxODM3/NC0xMjM0NzIwMDgy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pauline Oliveros",
+      "title": "Reverberations: Tape & Electronic Music 1961–1970",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Cofanetto degli esperimenti su nastro del San Francisco Tape Music Center.",
+      "startHere": false,
+      "id": "pauline-oliveros-reverberations-tape-electronic-music-1961-1970",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/r5oold5PwVQimPRymdSsY_Ku18wHtCOdawp8UnZDkFs/rs:fit/g:sm/q:90/h:626/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM5/NTAtMTYxODkzMDUx/OC0zMzM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bernard Parmegiani",
+      "title": "La Roue Ferris",
+      "year": 1971,
+      "country": "fr",
+      "blurb": "Vortici e rotazioni sonore, tra i suoi lavori GRM più vertiginosi.",
+      "startHere": false,
+      "id": "bernard-parmegiani-la-roue-ferris",
+      "grid": {
+        "col": 3,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Henri Pousseur",
+      "title": "Scambi",
+      "year": 1957,
+      "country": "be",
+      "blurb": "Composizione aperta di rumore bianco filtrato allo Studio di Fonologia di Milano.",
+      "startHere": false,
+      "id": "henri-pousseur-scambi",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Christian Zanési",
+      "title": "Stop! l'horizon",
+      "year": 1988,
+      "country": "fr",
+      "blurb": "Acusmatica GRM che intreccia voci, treni e paesaggi interiori.",
+      "startHere": false,
+      "id": "christian-zanesi-stop-l-horizon",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/IRXvHgFXZakseWo4N6sHdkwhtS8cbKfybWToL5GklF8/rs:fit/g:sm/q:90/h:344/w:344/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjE3/ODQxLTE1MTk1MDE4/NjEtMTAyNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Denis Smalley",
+      "title": "Sources / scènes",
+      "year": 2000,
+      "country": "nz",
+      "blurb": "Spettromorfologia in azione: uno dei teorici centrali dell'acusmatica.",
+      "startHere": false,
+      "id": "denis-smalley-sources-scenes",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/LB25zwJBDerxmHAQHkvq8SkSxXJrEDwlgMjSvJ_xdNk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjQ5/NS0xMzkwOTMxNjA5/LTMwMjMuanBlZw.jpeg"
+    }
+  ]
+}

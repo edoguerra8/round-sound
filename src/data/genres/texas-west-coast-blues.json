@@ -1,0 +1,321 @@
+{
+  "id": "texas-west-coast-blues",
+  "title": "Texas & West Coast Blues",
+  "family": "blues",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Texas & West Coast Blues: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "T-Bone Walker",
+      "title": "T-Bone Blues",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Il padre della chitarra blues elettrica: fraseggio jazz che ha istruito B.B. e tutti gli altri.",
+      "startHere": true,
+      "id": "t-bone-walker-t-bone-blues",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/JFn6MYdRIned5PJ7rV08xLXSaXe8U1rWx-ooaICSdp8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNzcz/ODAtMTQ1ODQ4NzEx/Ni0yMTcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lightnin' Hopkins",
+      "title": "Lightnin' Hopkins",
+      "year": 1959,
+      "country": "us",
+      "blurb": "La riscoperta Folkways: il country blues texano ridotto a voce, chitarra e genio.",
+      "startHere": true,
+      "id": "lightnin-hopkins-lightnin-hopkins",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/TZT3FbJPxYDK2ixd1aw2IlPECeajzn3XXSFTN0gGC8o/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzU5/NTgtMTUxMjE4OTE3/My0xMzk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stevie Ray Vaughan",
+      "title": "Texas Flood",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Il debutto che riporta il blues in classifica: tono monumentale, tecnica al servizio.",
+      "startHere": true,
+      "id": "stevie-ray-vaughan-texas-flood",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/45iMo65l_-34mhbSKfhS44i_ghAI0E56zOzeK72VGV0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTkw/NjctMTc0ODc4NDUy/Ny01MzQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Albert Collins",
+      "title": "Ice Pickin'",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Il maestro del Telecaster ghiacciato rilanciato da Alligator: attacco tagliente unico.",
+      "startHere": true,
+      "id": "albert-collins-ice-pickin",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/EZEoP4sktU830xD-f4jkKHeRlw-_DZFBqKFb9EjIQ7A/rs:fit/g:sm/q:90/h:630/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4Mzg1/NjItMTY0NTAyMzEx/MC05ODYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "T-Bone Walker",
+      "title": "The Complete Imperial Recordings 1950-1954",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Il periodo Imperial integrale: eleganza da big band e assoli che fecero scuola.",
+      "startHere": false,
+      "id": "t-bone-walker-the-complete-imperial-recordings-1950-1954",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/szsK1YpzgxuxlkSOnXjiQYw5RtEW8akzI_6NgQbO05o/rs:fit/g:sm/q:90/h:465/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODg4/MTEtMTUxNjM1NTc5/OC05NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie King",
+      "title": "Freddy King Sings",
+      "year": 1961,
+      "country": "us",
+      "blurb": "La voce oltre la chitarra: Have You Ever Loved a Woman, canone del Texas elettrico.",
+      "startHere": false,
+      "id": "freddie-king-freddy-king-sings",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/1cowV_emIlTGOI3K3vnml0WDcQBdd7Yigjn6URrh26I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjE5/MDcxLTE3NDM5NDIw/OTAtOTU3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie King",
+      "title": "Let's Hide Away and Dance Away with Freddy King",
+      "year": 1961,
+      "country": "us",
+      "blurb": "Strumentali come Hide Away: il manuale su cui studiò Clapton, nota per nota.",
+      "startHere": false,
+      "id": "freddie-king-let-s-hide-away-and-dance-away-with-freddy-king",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/CzR4IIa_uJQHL8SmPIB52SwwAVsz5EnKIkmxbt2HXUs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTMy/MzYtMTMyNDMxOTk3/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Johnny Winter",
+      "title": "Johnny Winter",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Il debutto Columbia: fuoco texano bianco, slide e velocità con radici vere.",
+      "startHere": false,
+      "id": "johnny-winter-johnny-winter",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/H95N1IcI4BGnDAKI6DzItWgJFL2nanwByhtjCjJ3AVM/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4Mzkz/Ny0xMjg2NjQxODc5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Charles Brown",
+      "title": "Driftin' Blues: The Best of Charles Brown",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Il club blues vellutato di Los Angeles: piano notturno che influenzò Ray Charles.",
+      "startHere": false,
+      "id": "charles-brown-driftin-blues-the-best-of-charles-brown",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/KTY1VewHplHEDD9tXen0lLdbcfsZMG9Z_kw8cu8hHXI/rs:fit/g:sm/q:90/h:300/w:305/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDY0/NDItMTQwOTY4MzAz/My05NTY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Percy Mayfield",
+      "title": "Poet of the Blues",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Riscoperta Specialty: il poeta del blues, autore di Hit the Road Jack, testi superiori.",
+      "startHere": false,
+      "id": "percy-mayfield-poet-of-the-blues",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/M1oafE8WVPI8xkt2eu-IDCsm3aYZ4Hj5-GPVAEdCJ9s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Nzc0/MjEtMTM5NzA0Mzg4/NC0xMDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stevie Ray Vaughan",
+      "title": "Couldn't Stand the Weather",
+      "year": 1984,
+      "country": "us",
+      "blurb": "Conferma immediata: Tin Pan Alley e l'omaggio a Hendrix senza complessi.",
+      "startHere": false,
+      "id": "stevie-ray-vaughan-couldn-t-stand-the-weather",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/oZ0Mnrn1QLZIJne24KRtjYi-GXOygTgyb1lJ7g1ns3c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzY1/MzUtMTU4NDg5MjE1/MC0yMjY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lightnin' Hopkins",
+      "title": "Mojo Hand",
+      "year": 1962,
+      "country": "us",
+      "blurb": "Groove scuro su etichetta Fire: uno dei suoi LP elettrici più compatti e citati.",
+      "startHere": false,
+      "id": "lightnin-hopkins-mojo-hand",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/cAHVA-VehpggmqxIJ9NomemPFqRyBPpgdu2hV1EbNZ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDU3/NTctMTYyOTEyOTU3/Ni05NzA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Clarence \"Gatemouth\" Brown",
+      "title": "The Original Peacock Recordings",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Riscoperta: violino, chitarra e swing texano, Okie Dokie Stomp è una lezione.",
+      "startHere": false,
+      "id": "clarence-gatemouth-brown-the-original-peacock-recordings",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/l8AfPfFZt-ONjETJ-6Cf5biopwZsfkmQ_SUP55ETg6Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4ODMx/NC0xNTM3MDQ0ODc1/LTk3MjMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Lowell Fulson",
+      "title": "Hung Down Head",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Antologia Chess: Reconsider Baby e il ponte tra Texas, West Coast e soul blues.",
+      "startHere": false,
+      "id": "lowell-fulson-hung-down-head",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/t1lEAUMul6NlMKG4fkBtuG91bNN9rqajEffd1xQUkHc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MjMw/MzUtMTM3NDk4NDk1/Ny00NDUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Guitar Slim",
+      "title": "Sufferin' Mind",
+      "year": 1991,
+      "country": "us",
+      "blurb": "The Things That I Used to Do e distorsione pionieristica: influenza enorme su tutto il Sud.",
+      "startHere": false,
+      "id": "guitar-slim-sufferin-mind",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/6hZFK4FTddmuNbEtD9WqVq1YbaBBlV44eQNsGraxt1s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDY2/OTAtMTcwMTUzMzEw/Ni04MTE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Albert Collins",
+      "title": "Truckin' with Albert Collins",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Gli strumentali ghiacciati anni 60: funk texano essenziale prima della fama.",
+      "startHere": false,
+      "id": "albert-collins-truckin-with-albert-collins",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/N4LOi33kBtYt0KdL8P4C4WpZEoL_8HRSXD5rvpai51o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTc2/OTYtMTQzNjkwNzc1/NC04NzgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Fabulous Thunderbirds",
+      "title": "The Fabulous Thunderbirds",
+      "year": 1979,
+      "country": "us",
+      "blurb": "Austin rilancia il roots: Kim Wilson e Jimmie Vaughan, bar blues senza grasso.",
+      "startHere": false,
+      "id": "the-fabulous-thunderbirds-the-fabulous-thunderbirds",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/yxwaJ2mn5mbbRAtsZ8Ys4Adi1VG6SL7l2kxb7_4HwWk/rs:fit/g:sm/q:90/h:337/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMTA3/ODctMTQ4MzcyNDg3/MC0xMDc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Johnny Copeland",
+      "title": "Copeland Special",
+      "year": 1981,
+      "country": "us",
+      "blurb": "Riscoperta: il Texas Twister tra Houston e Harlem, fiati e voce da gigante.",
+      "startHere": false,
+      "id": "johnny-copeland-copeland-special",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/0ZBoCz9Hwlsbm2X1W2nVn_6WRWWSs5_U6K1ZjhAQPgM/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Nzg5/NzgtMTM0NzY3MTE1/NS0zNTM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Johnny Winter",
+      "title": "Second Winter",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Tre facciate incise su quattro: Highway 61 Revisited in versione tornado texano.",
+      "startHere": false,
+      "id": "johnny-winter-second-winter",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/DElIYVmayoVJvQ3Xs-88f9vo5obt_eOH34BTtFNQdoU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDQ3/MTMtMTI2OTAzNzM1/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lightnin' Hopkins",
+      "title": "Texas Blues Man",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Arhoolie tarda ma pura: Hopkins come narratore, prendere o lasciare.",
+      "startHere": false,
+      "id": "lightnin-hopkins-texas-blues-man",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/a0x154ZYmQlpkpvuT9bpE_OHNPKvHXcF1pboFs1fysA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjY0/MjktMTYwNzk2MTc0/MS05NTMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stevie Ray Vaughan",
+      "title": "In Step",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Il disco della sobrietà: Crossfire e la maturità piena, un anno prima della fine.",
+      "startHere": false,
+      "id": "stevie-ray-vaughan-in-step",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/ATMnAUE7lvBmBFjb1Ywf0XEHvEjKIm15BZfMKiJFsTE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTM3/NjEtMTQzOTg1NzMw/MS0xNjEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hollywood Fats Band",
+      "title": "Hollywood Fats Band",
+      "year": 1979,
+      "country": "us",
+      "blurb": "Riscoperta di culto: il West Coast blues revival suonato con autorità da studiosi veri.",
+      "startHere": false,
+      "id": "hollywood-fats-band-hollywood-fats-band",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/p9SiUVX7Tiv71_nUWJnGOF9bBElhCQDZw0TWza5Qd5U/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNTU3/MTYtMTUxNzY1NTY0/Mi01MTYzLmpwZWc.jpeg"
+    }
+  ]
+}

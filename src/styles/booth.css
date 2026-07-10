@@ -1,0 +1,283 @@
+.booth-scrim {
+  position: fixed;
+  inset: 0;
+  background: color-mix(in srgb, var(--bg-sunken) 55%, transparent);
+  backdrop-filter: blur(3px);
+  z-index: calc(var(--z-drawer) - 1);
+  cursor: pointer;
+}
+
+.booth {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(480px, 100%);
+  background: var(--bg-elevated);
+  border-left: 1px solid var(--line);
+  box-shadow: var(--shadow-drawer);
+  z-index: var(--z-drawer);
+  display: flex;
+  flex-direction: column;
+}
+
+.booth__topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.booth__topbar a:hover {
+  color: var(--room-accent, var(--accent));
+}
+
+.booth__close {
+  font-size: var(--text-md);
+  color: var(--fg-muted);
+  padding: 4px 8px;
+}
+
+.booth__close:hover {
+  color: var(--fg);
+}
+
+.booth__scroll {
+  overflow-y: auto;
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  overscroll-behavior: contain;
+}
+
+/* ——— sleeve with vinyl peek ——— */
+.sleeve-art {
+  position: relative;
+  margin-top: var(--space-2);
+}
+
+.sleeve-art__jacket {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sleeve);
+  transition: transform var(--dur-fast) ease-out;
+  will-change: transform;
+  z-index: 2;
+  font-size: 64px;
+}
+
+.sleeve-art__vinyl {
+  position: absolute;
+  top: 4%;
+  right: 0;
+  width: 92%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at center,
+      var(--gold) 0 8%,
+      #111 9% 30%,
+      #1c1c1c 31% 33%,
+      #111 34% 52%,
+      #191919 53% 55%,
+      #111 56% 100%);
+  z-index: 1;
+  transition: transform var(--dur-slow) var(--ease-out-expo);
+}
+
+.sleeve-art:hover .sleeve-art__vinyl {
+  transform: translateX(18%) rotate(80deg);
+}
+
+.sleeve-art__price-tag {
+  position: absolute;
+  top: 14px;
+  left: -6px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding: 6px 14px 6px 18px;
+  clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%);
+  letter-spacing: 0.22em;
+  z-index: 3;
+  box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.5);
+}
+
+/* ——— heading ——— */
+.booth__artist {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--room-accent, var(--accent));
+}
+
+.booth__title {
+  font-size: var(--text-xl);
+  margin-top: 4px;
+}
+
+.booth__year {
+  margin-top: 6px;
+}
+
+.booth__start-chip {
+  color: var(--gold);
+}
+
+.booth__blurb {
+  border-left: 3px solid var(--room-accent, var(--accent));
+  padding-left: var(--space-3);
+}
+
+/* ——— actions ——— */
+.booth__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.discover-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--fg);
+  color: var(--bg);
+  transition: transform var(--dur-fast) var(--ease-spring), box-shadow var(--dur-med) ease;
+}
+
+.discover-btn:hover {
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: var(--shadow-sleeve);
+}
+
+.discover-btn__disc {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, var(--bg) 0 16%, currentColor 18% 100%);
+  animation: vinyl-spin 3.2s linear infinite;
+  animation-play-state: paused;
+}
+
+.discover-btn:hover .discover-btn__disc {
+  animation-play-state: running;
+}
+
+.discover-btn__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.discover-btn__price {
+  color: color-mix(in srgb, var(--bg) 70%, var(--fg));
+}
+
+.discover-btn__arrow {
+  font-size: var(--text-lg);
+}
+
+.crate-toggle {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--line-strong);
+  color: var(--fg-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  transition: all var(--dur-fast) ease;
+}
+
+.crate-toggle:hover {
+  border-color: var(--gold);
+  color: var(--fg);
+}
+
+.crate-toggle--in {
+  border-style: solid;
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* ——— sample DNA ——— */
+.sample-dna {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  background: var(--surface);
+}
+
+.sample-dna__title {
+  color: var(--room-accent, var(--accent));
+  margin-bottom: var(--space-2);
+}
+
+.sample-dna__list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.sample-dna__item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sample-dna__direction {
+  color: var(--gold);
+}
+
+.sample-dna__link {
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
+.sample-dna__link:hover {
+  color: var(--room-accent, var(--accent));
+}
+
+.sample-dna__empty {
+  font-size: var(--text-sm);
+  color: var(--fg-muted);
+  margin-bottom: var(--space-3);
+}
+
+.sample-dna__gateway {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  transition: all var(--dur-fast) ease;
+}
+
+.sample-dna__gateway:hover {
+  border-color: var(--room-accent, var(--accent));
+  color: var(--room-accent, var(--accent));
+}
+
+@media (max-width: 700px) {
+  .booth {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 86dvh;
+    border-left: none;
+    border-top: 1px solid var(--line);
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  }
+}

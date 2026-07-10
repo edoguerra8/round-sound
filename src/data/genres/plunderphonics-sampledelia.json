@@ -1,0 +1,250 @@
+{
+  "id": "plunderphonics-sampledelia",
+  "title": "Plunderphonics & Sampledelia",
+  "family": "experimental",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Plunderphonics & Sampledelia: 17 album essenziali.",
+  "albums": [
+    {
+      "artist": "John Oswald",
+      "title": "Plunderphonic",
+      "year": 1989,
+      "country": "ca",
+      "blurb": "L'EP che diede nome al genere: fu ritirato dopo la denuncia di Michael Jackson.",
+      "startHere": true,
+      "id": "john-oswald-plunderphonic",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/v5EbzpNm9uCN2HRZBFru1nnaf0ORUct0RAHUrV8-Teg/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTg3/MzEyLTE2NTg2OTAx/NTUtNDM4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bomb Squad / Public Enemy",
+      "title": "It Takes a Nation of Millions to Hold Us Back",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Densità di campioni senza pari: il muro sonoro che ridefinì l'hip-hop.",
+      "startHere": true,
+      "id": "the-bomb-squad-public-enemy-it-takes-a-nation-of-millions-to-hold-us-back",
+      "grid": {
+        "col": 2,
+        "row": 1
+      }
+    },
+    {
+      "artist": "The Books",
+      "title": "The Lemon of Pink",
+      "year": 2003,
+      "country": "us",
+      "blurb": "Frammenti vocali trovati e folktronica intrecciati con precisione miniaturista.",
+      "startHere": false,
+      "id": "the-books-the-lemon-of-pink",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ojOk917SDx_Ms8J9WfT8C3xZCMLK2n_d9sn1HvH8Te0/rs:fit/g:sm/q:90/h:552/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzI1/MjYtMTQ3OTMwNzc5/NC05ODU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Negativland",
+      "title": "Escape from Noise",
+      "year": 1987,
+      "country": "us",
+      "blurb": "Culture jamming e collage radiofonico, campioni come satira dei media.",
+      "startHere": false,
+      "id": "negativland-escape-from-noise",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/QvWUT0pDJ3hYmouhLutaIjV-pWJdCkv3meHQkNwnYn8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTcz/LTEzMzM4NjE4Mzgu/anBlZw.jpeg"
+    },
+    {
+      "artist": "The Caretaker",
+      "title": "An Empty Bliss Beyond This World",
+      "year": 2011,
+      "country": "xx",
+      "blurb": "Dischi a 78 giri anni '30 come metafora sonora della memoria che sfuma.",
+      "startHere": false,
+      "id": "the-caretaker-an-empty-bliss-beyond-this-world",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/T7tt5SRP3KiVdF5gykxd7W5zE4FBP8RZCgOTstePkxw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDI5/NjQtMTMwNjc1MzU1/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "DJ Food",
+      "title": "Jazz Brakes Vol. 1",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Break e collage strumentali della scuderia Ninja Tune agli esordi.",
+      "startHere": false,
+      "id": "dj-food-jazz-brakes-vol-1",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/dohUYLSHZXWq6VmiDNcR4W2Ib_TwvN4C3O6B8k9HGN4/rs:fit/g:sm/q:90/h:318/w:317/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTU0/OC0xMzUxOTYyODE1/LTU1NDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Coldcut",
+      "title": "What's That Noise?",
+      "year": 1989,
+      "country": "xx",
+      "blurb": "Pionieri britannici del cut-and-paste, tra house, hip-hop e trovate pop.",
+      "startHere": false,
+      "id": "coldcut-what-s-that-noise",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/mTQEIImMJXP-2U_Pvm-0uj-RoEOLgVBazewIN1lJs64/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjY4/My0xNDgwNTM0Nzc0/LTY3NTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Avalanches",
+      "title": "Wildflower",
+      "year": 2016,
+      "country": "au",
+      "blurb": "Il ritorno dopo sedici anni: sampledelia soleggiata e psichedelica.",
+      "startHere": false,
+      "id": "the-avalanches-wildflower",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9NADFEDgIU-v_5xq7rgEyY9bc3sHopz5AXNIZYEyxMs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NDgx/ODUtMTcyNzM4NDcw/MS02NjU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Steinski",
+      "title": "Nothing to Fear: A Rough Mix",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Il pioniere del cut-up hip-hop raccolto: 'The Lessons' che fecero scuola.",
+      "startHere": false,
+      "id": "steinski-nothing-to-fear-a-rough-mix",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/zLJX0W-wHe6kTn6Li9Kl-AfTGyxOgeW3jvcKfaqjHSg/rs:fit/g:sm/q:90/h:562/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NzE1/MC0xMTc4Nzk3Mjk3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Prefuse 73",
+      "title": "Vocal Studies + Uprock Narratives",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Voci hip-hop tagliuzzate a microscopio: il glitch entra nel sampledelia.",
+      "startHere": false,
+      "id": "prefuse-73-vocal-studies-uprock-narratives",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/x-iGdQVyi5NrDNmLlowmybK4NEwZFxIKnCjAfWIqRR0/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTU2/LTE0OTM1NjMxNzIt/ODQ0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Go! Team",
+      "title": "Thunder, Lightning, Strike",
+      "year": 2004,
+      "country": "xx",
+      "blurb": "Cheerleader, break funk e colonne sonore anni '70 in collage euforico.",
+      "startHere": false,
+      "id": "the-go-team-thunder-lightning-strike",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/aK05m2BsgOEf6xTbX5oySfW2rTE8BBJhNvi8gOTFA70/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzM4/Ny0xMjE1OTgxNzk2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Girl Talk",
+      "title": "Night Ripper",
+      "year": 2006,
+      "country": "us",
+      "blurb": "Centinaia di hit pop mashate senza sosta: il sample come festa e provocazione legale.",
+      "startHere": false,
+      "id": "girl-talk-night-ripper",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/MHOz2A2oJKRZ-An_eedoCHyrxeP_yFPXNpXEavGcshM/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTQz/MjgtMTI4NDI2NDQw/NC5wbmc.jpeg"
+    },
+    {
+      "artist": "Christian Marclay",
+      "title": "More Encores",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Il turntablist d'avanguardia manipola i dischi altrui come materia plastica.",
+      "startHere": false,
+      "id": "christian-marclay-more-encores",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/DOPLEmmmm2KEFoYyy-YhfeY6q1Txktuu7UDJFzoazVw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzI0/MC0xNDY2Njg0ODIz/LTg2ODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "People Like Us",
+      "title": "Recyclopaedia Britannica",
+      "year": 2003,
+      "country": "xx",
+      "blurb": "Vicki Bennett collages archivi trovati in plunderphonics ironica e vintage.",
+      "startHere": false,
+      "id": "people-like-us-recyclopaedia-britannica",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/e0naaFGJzTEEPp05GYC4VGkM7R5lgwSWSgSCwqaXGiQ/rs:fit/g:sm/q:90/h:290/w:290/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NjM4/MjctMTQ1MjUzNDU0/Ni04OTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "V/Vm",
+      "title": "The Death of Rave",
+      "year": 2006,
+      "country": "xx",
+      "blurb": "Rave e pop degradati e distorti fino al grottesco: plunderphonics malato.",
+      "startHere": false,
+      "id": "v-vm-the-death-of-rave",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/CNTopuDkvAo1-OJT9A_lT7jHca1AQoU76i3fTYsMFe8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NTUy/MS0xMTc3NTk1NTU0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Osymyso",
+      "title": "Intro-Inspection",
+      "year": 2003,
+      "country": "xx",
+      "blurb": "Celebre mashup che cuce insieme decine di intro pop riconoscibili.",
+      "startHere": false,
+      "id": "osymyso-intro-inspection",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/JPF6rjHtyjcQBF_Ad46TUXUx3m5nOlceXmlCP2FimZo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjUx/LTEyNTAzNzA5NTQu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Cassetteboy",
+      "title": "The Parker Tapes",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "Satira tagliente costruita interamente ricomponendo voci campionate.",
+      "startHere": false,
+      "id": "cassetteboy-the-parker-tapes",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/eQ_N7Vy4Zy6Y5MFyU_UmjOH9mxYNpKFX2X5J-C-3aEI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNDEx/LTE0OTE0MjU4MTEt/OTcyNS5qcGVn.jpeg"
+    }
+  ]
+}

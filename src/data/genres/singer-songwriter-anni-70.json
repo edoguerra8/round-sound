@@ -1,0 +1,237 @@
+{
+  "id": "singer-songwriter-anni-70",
+  "title": "Singer-Songwriter anni '70",
+  "family": "folk",
+  "palette": {
+    "bg": "#fef5e7",
+    "accent": "#d68910",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Singer-Songwriter anni '70: 16 album essenziali.",
+  "albums": [
+    {
+      "artist": "Nick Drake",
+      "title": "Five Leaves Left",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Debutto con gli archi di Kirby: malinconia orchestrata alla perfezione",
+      "startHere": false,
+      "id": "nick-drake-five-leaves-left",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/_4OdW3STLaHZKPyBkvxjLPlJlPGTax9WVQs0CcD8Il0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Njg3/MzAtMTQzODYxMjM5/Mi0yNDg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Leonard Cohen",
+      "title": "Songs of Love and Hate",
+      "year": 1971,
+      "country": "ca",
+      "blurb": "Il Cohen più cupo e tagliente: Avalanche e Famous Blue Raincoat",
+      "startHere": false,
+      "id": "leonard-cohen-songs-of-love-and-hate",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/PZuAteAtFa7_k3OQzhW6uSeoqw61lhRrwY6kqYIwe0o/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Mzcy/NS0xNjk3MjM2ODAy/LTgwOTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Townes Van Zandt",
+      "title": "Townes Van Zandt",
+      "year": 1969,
+      "country": "xx",
+      "blurb": "Il songwriter dei songwriter: poesia texana essenziale",
+      "startHere": false,
+      "id": "townes-van-zandt-townes-van-zandt",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/SrQHDmaZqUdDDvvxPa7TRTY7Dcd7ybYccHXmeBflqpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzQy/NjEtMTQ4NzU3MTg1/My02MjQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Prine",
+      "title": "John Prine",
+      "year": 1971,
+      "country": "xx",
+      "blurb": "Debutto miracoloso: umorismo e compassione da postino di Chicago",
+      "startHere": false,
+      "id": "john-prine-john-prine",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/HV1eBx1GlVr9reoxMjO8_9ShjKwgSpfT9kzWeqe3vrg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTI5/NTU2LTE2MDkzNzE5/NDUtOTY4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joni Mitchell",
+      "title": "Ladies of the Canyon",
+      "year": 1970,
+      "country": "ca",
+      "blurb": "Laurel Canyon in musica: Big Yellow Taxi e The Circle Game",
+      "startHere": false,
+      "id": "joni-mitchell-ladies-of-the-canyon",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DMyjrIAXHHRntjnvdZyj3J48x2H8t7brumteKn6GLL0/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc2/ODEtMTM0NTgzNTMx/Mi05ODQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joni Mitchell",
+      "title": "Hejira",
+      "year": 1976,
+      "country": "ca",
+      "blurb": "Il viaggio con il basso di Jaco: la Mitchell più libera",
+      "startHere": false,
+      "id": "joni-mitchell-hejira",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/VOLirf5O15_wfQOjkIYDMDyIFPrkP-u-9LPtdrePm7Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MDMy/My0xNjU0MzUxMzc3/LTg3ODYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Nick Drake",
+      "title": "Bryter Layter",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Il Drake arrangiato e urbano, tra bossa e Velvet",
+      "startHere": false,
+      "id": "nick-drake-bryter-layter",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/tPuWptwpXR3cNfiyLRaCqaHW96RkGvkUCnnjcOCfRgg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MzU2/MDYtMTcxNTgxMTAw/NS00Mjc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Townes Van Zandt",
+      "title": "Live at the Old Quarter Houston Texas",
+      "year": 1977,
+      "country": "xx",
+      "blurb": "Il canzoniere di Townes nella sua forma più pura: voce e chitarra dal vivo",
+      "startHere": false,
+      "id": "townes-van-zandt-live-at-the-old-quarter-houston-texas",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/S37oTBk_hcaOVscz-PyDZajAYzD_rWyKSeDVOlc1VYU/rs:fit/g:sm/q:90/h:477/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODQy/NzktMTM4NjY5Njkx/Ny05ODQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Judee Sill",
+      "title": "Heart Food",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Bach e gospel nel canyon: culto assoluto riscoperto tardi",
+      "startHere": false,
+      "id": "judee-sill-heart-food",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9lZ5QN1RjS9gGKDxQ5VO9QVnYyPh5sashbgjLJpBb3Q/rs:fit/g:sm/q:90/h:277/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDEy/NzktMTI0NzA5MTkw/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Karen Dalton",
+      "title": "In My Own Time",
+      "year": 1971,
+      "country": "xx",
+      "blurb": "La Billie Holiday del folk: voce spezzata e riscoperta postuma",
+      "startHere": false,
+      "id": "karen-dalton-in-my-own-time",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/xW4-u99uWXmUWyOo9IgdIqaJ91Uqt53iRvSGLiNW7-o/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDAx/MTMyLTE0ODk5Mzg5/MzEtNjc5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tim Buckley",
+      "title": "Happy Sad",
+      "year": 1969,
+      "country": "xx",
+      "blurb": "Il folk che si scioglie nel jazz modale: voce come strumento",
+      "startHere": false,
+      "id": "tim-buckley-happy-sad",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/U7gT2OnW0wMP2VCud-NmKr-qjqzw74qQSSPLcSomSEw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM1/NzktMTQ0ODUwNjY5/Mi00MTg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Randy Newman",
+      "title": "Sail Away",
+      "year": 1972,
+      "country": "xx",
+      "blurb": "Ironia e orchestrazioni: il songwriter come romanziere satirico",
+      "startHere": false,
+      "id": "randy-newman-sail-away",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/MnTK99iqCKrTuJ_voFWz1jWOd-Xm0aMg6_GJT3SrKV0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTUx/NjQtMTUyOTYzODM4/My00NTY0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Laura Nyro",
+      "title": "Eli and the Thirteenth Confession",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Soul, Broadway e confessione: influenza enorme su tutte le cantautrici",
+      "startHere": false,
+      "id": "laura-nyro-eli-and-the-thirteenth-confession",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/op5mWhYHdQzTYG_rhl8Sf02itbEkFXbFw4xahyk62wQ/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDM0/MzQtMTc0MzY0MDUy/Mi00MjcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gordon Lightfoot",
+      "title": "If You Could Read My Mind",
+      "year": 1970,
+      "country": "ca",
+      "blurb": "Il balladeer canadese nel suo momento di scrittura più alto",
+      "startHere": false,
+      "id": "gordon-lightfoot-if-you-could-read-my-mind",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/gl8s8ni9svXQtrd1uLXrH_s3NC1SnMCAXniEpq6Tvkw/rs:fit/g:sm/q:90/h:595/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEw/NDktMTI4NTU1ODAw/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Terry Callier",
+      "title": "What Color Is Love",
+      "year": 1972,
+      "country": "xx",
+      "blurb": "Folk, jazz e soul di Chicago fusi con arrangiamenti sontuosi",
+      "startHere": false,
+      "id": "terry-callier-what-color-is-love",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/oz2r9KLMcP1odYIOH3MLL3hdhsmsLJCNvlKA2eK-eVQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzQ2/MjEtMTQzNjI3Mzk2/NS00NzgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kate & Anna McGarrigle",
+      "title": "Kate & Anna McGarrigle",
+      "year": 1975,
+      "country": "ca",
+      "blurb": "Armonie sorelle e scrittura obliqua: gioiello quebecchese",
+      "startHere": false,
+      "id": "kate-anna-mcgarrigle-kate-anna-mcgarrigle",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/mNGuplbuDzQEMb5KJkp_JY5WoWQNSVnlTxN9jm86vQo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTUz/MjEtMTMwNjYyODQz/NS5qcGVn.jpeg"
+    }
+  ]
+}

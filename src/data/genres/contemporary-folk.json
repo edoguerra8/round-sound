@@ -1,0 +1,307 @@
+{
+  "id": "contemporary-folk",
+  "title": "Contemporary Folk",
+  "family": "folk",
+  "palette": {
+    "bg": "#fef5e7",
+    "accent": "#d68910",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Contemporary Folk: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Tracy Chapman",
+      "title": "Tracy Chapman",
+      "year": 1988,
+      "country": "xx",
+      "blurb": "Fast Car: il folk di protesta torna in cima alle classifiche mondiali",
+      "startHere": true,
+      "id": "tracy-chapman-tracy-chapman",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/yfAiCJnStLMlbQTN1mYWdV4fIwNX4Mmx9nHFz9uWE74/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTk1/MS0xNDUzNjAxMzg4/LTIxODcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Suzanne Vega",
+      "title": "Suzanne Vega",
+      "year": 1985,
+      "country": "xx",
+      "blurb": "Il folk letterario e urbano che riapre la strada alle cantautrici",
+      "startHere": true,
+      "id": "suzanne-vega-suzanne-vega",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/smxHlle2LWXNwhhGPiei3b4fOdDo9Yxb8kGru8nvGVA/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODA2/MDAtMTMwNDE0OTYz/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gillian Welch",
+      "title": "Revival",
+      "year": 1996,
+      "country": "xx",
+      "blurb": "Il debutto prodotto da Burnett: old-time riscritto da zero",
+      "startHere": true,
+      "id": "gillian-welch-revival",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/v8j_nTyF5qhJ6jjzzLhUGP-TK7NDkuNHjZXMQU5IgDs/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDA5/OTktMTYwNTU1NzEy/MS05MzU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Bragg & Wilco",
+      "title": "Mermaid Avenue",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Testi inediti di Guthrie messi in musica: ponte tra epoche del folk",
+      "startHere": true,
+      "id": "billy-bragg-wilco-mermaid-avenue",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/IkZQRMLmmiWOSz8P7COv19VV9_phSD409njqpKWYulE/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDY0/ODQtMTY5MjA0MzQ0/MC0zMzgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Suzanne Vega",
+      "title": "Solitude Standing",
+      "year": 1987,
+      "country": "xx",
+      "blurb": "Luka e Tom's Diner: il picco commerciale del nuovo folk",
+      "startHere": false,
+      "id": "suzanne-vega-solitude-standing",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/SBQKEzyzGzNukoq96zDEVM0VOIU4G68dPCW9kihr8vA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzQ4/MC0xNjg4Mjg2MDQ0/LTU0NTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Iris DeMent",
+      "title": "Infamous Angel",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Voce d'altri tempi e scrittura semplicissima: Our Town e Let the Mystery Be",
+      "startHere": false,
+      "id": "iris-dement-infamous-angel",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/cocugAKdzX59nRs4hhWO6s9fE607b-5t027LgOvmWxI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzEw/NDczLTE2NDIxNzU2/NzgtNjk5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Billy Bragg",
+      "title": "Talking with the Taxman About Poetry",
+      "year": 1986,
+      "country": "gb",
+      "blurb": "Il folk punk politico inglese nella sua forma più compiuta",
+      "startHere": false,
+      "id": "billy-bragg-talking-with-the-taxman-about-poetry",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/LMMUMrSvqYWNyb5vKlMhHpI83wOEvp7sDIC-7LfQj0k/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzgx/MjAtMTM4OTk3NjUz/Mi0yMTUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ani DiFranco",
+      "title": "Dilate",
+      "year": 1996,
+      "country": "xx",
+      "blurb": "Il folk indipendente e femminista degli anni '90 al suo apice",
+      "startHere": false,
+      "id": "ani-difranco-dilate",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/pARpsSMVd0DDvyerW67dTIfrH6_nVOUwviP4OtWfTaA/rs:fit/g:sm/q:90/h:575/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDEw/MzctMTQxNDc4ODM2/Mi0zNTYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nanci Griffith",
+      "title": "Other Voices Other Rooms",
+      "year": 1993,
+      "country": "xx",
+      "blurb": "Atlante cantato del folk americano: repertorio scelto da maestra",
+      "startHere": false,
+      "id": "nanci-griffith-other-voices-other-rooms",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/NAcqIV6it4Ygr2sQjfbUfIV4CBdIlk5lkYlV_kXJmbo/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTQz/NjEtMTMwNjA3OTk1/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Anaïs Mitchell",
+      "title": "Hadestown",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "La folk opera su Orfeo poi diventata fenomeno a Broadway",
+      "startHere": false,
+      "id": "anais-mitchell-hadestown",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/pXywCSSESm3Qq7KkZLyImww2lhu_s_NvDbk_RXsNK4g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTA3/NjI2LTE1NDgxODQ0/MDYtNzU2My5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Prine",
+      "title": "The Missing Years",
+      "year": 1991,
+      "country": "xx",
+      "blurb": "La seconda giovinezza di Prine, Grammy compreso",
+      "startHere": false,
+      "id": "john-prine-the-missing-years",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/QhvNtSBDW6JElG5b7lA-gnXDoLltdIt71SQPXmyecVk/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDIx/OTUtMTM3MjcyOTAz/NC04MzE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Indigo Girls",
+      "title": "Indigo Girls",
+      "year": 1989,
+      "country": "xx",
+      "blurb": "Armonie e chitarre acustiche: il folk da college anni '80",
+      "startHere": false,
+      "id": "indigo-girls-indigo-girls",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YuuBr3xiXoCDixZbszuyzdEIdin4kPmCnbGRKuYr-oo/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjU1/NzgtMTM3MDEwNTE0/NC02NTg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shawn Colvin",
+      "title": "Steady On",
+      "year": 1989,
+      "country": "xx",
+      "blurb": "Songwriting rifinito della scena folk newyorkese post-Vega",
+      "startHere": false,
+      "id": "shawn-colvin-steady-on",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/iBMmpx0koi1Fo1LyOVfCS9vKvVmB_5Sxled_Yawj7B4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDgy/NzktMTQ0ODg3OTg4/OS0zNjYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michelle Shocked",
+      "title": "Short Sharp Shocked",
+      "year": 1988,
+      "country": "xx",
+      "blurb": "Folk texano ruvido tra punk e tradizione",
+      "startHere": false,
+      "id": "michelle-shocked-short-sharp-shocked",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/7Sz8lEolvJ0wUAJtLsvQUEglgLygW17HXAlK3tx73I4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODA1/MC0xNDU4MTUzNDY5/LTg3NjguanBlZw.jpeg"
+    },
+    {
+      "artist": "Patty Griffin",
+      "title": "Living with Ghosts",
+      "year": 1996,
+      "country": "xx",
+      "blurb": "Demo voce e chitarra pubblicati così: intensità che basta a se stessa",
+      "startHere": false,
+      "id": "patty-griffin-living-with-ghosts",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/AO8VX3R9Jl0EJh3SUCiHdwjybeEYO2vkUZ8TX54zNWk/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzkx/OS0xNDQ0NTY3MDcz/LTE5MDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Christy Moore",
+      "title": "Ride On",
+      "year": 1984,
+      "country": "ie",
+      "blurb": "Il cantore irlandese per eccellenza nel suo disco più amato",
+      "startHere": false,
+      "id": "christy-moore-ride-on",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/I8lg9SvmtBtHKrPY9rJ57lXB-0XDSIRjjQDyASfjOZY/rs:fit/g:sm/q:90/h:325/w:330/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODE4/OTMtMTIzNjU1OTE2/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Roches",
+      "title": "The Roches",
+      "year": 1979,
+      "country": "xx",
+      "blurb": "Tre sorelle, armonie oblique e Robert Fripp: unicum newyorkese",
+      "startHere": false,
+      "id": "the-roches-the-roches",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/YW6K6edz5WudM0gsAcZ227zhAMQ31SmGIHLrdgmOHOM/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NDY4/NTQtMTU4ODExMDUx/Ny00ODg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Josh Ritter",
+      "title": "The Animal Years",
+      "year": 2006,
+      "country": "xx",
+      "blurb": "Folk narrativo e biblico del miglior allievo di Dylan anni 2000",
+      "startHere": false,
+      "id": "josh-ritter-the-animal-years",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/TbCn4zyhhGH_Rz1_6d45-wu7H45lLDqQ6rFfOVEUbMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njkw/NjItMTUyOTQ0ODg4/MS03NjE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Damien Rice",
+      "title": "O",
+      "year": 2002,
+      "country": "ie",
+      "blurb": "Il folk da camera irlandese che segna gli anni 2000",
+      "startHere": false,
+      "id": "damien-rice-o",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/TnI9zGRxxm4s8OFmF_COjL9a-iEfk2dkBtTZAHX54sc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjkz/OTgyLTE1MjUxOTI3/NDktNTA3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rhiannon Giddens",
+      "title": "Freedom Highway",
+      "year": 2017,
+      "country": "xx",
+      "blurb": "La storia afroamericana riportata al centro del folk",
+      "startHere": false,
+      "id": "rhiannon-giddens-freedom-highway",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/5m9PQPfnA7ZiPYvWAn_jNKFfaf_CBB8d6mw3sCbWHtc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4ODc1/NDgtMTQ4Nzk3OTI2/My0zODk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kate Rusby",
+      "title": "Sleepless",
+      "year": 1999,
+      "country": "gb",
+      "blurb": "Il revival inglese di fine millennio nella sua voce più limpida",
+      "startHere": false,
+      "id": "kate-rusby-sleepless",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/YIFfe0Wl9B68cMjTKOFlhP0XI15tTFHkmI9PXZl5X3c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzk2/MzEtMTQ4NDMxNTgw/Ni0xMjU3LmpwZWc.jpeg"
+    }
+  ]
+}

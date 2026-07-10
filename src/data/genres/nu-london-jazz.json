@@ -1,0 +1,222 @@
+{
+  "id": "nu-london-jazz",
+  "title": "Nu London Jazz",
+  "family": "jazz",
+  "palette": {
+    "bg": "#f3b8d8",
+    "accent": "#d81b60",
+    "fg": "#2a0e1e"
+  },
+  "intro": "The renaissance happening right now: a generation of South and East London players fusing spiritual jazz with grime, broken beat, Afrobeat and club pressure. The scene that put the NU in nu-jazz.",
+  "albums": [
+    {
+      "id": "black-focus",
+      "artist": "Yussef Kamaal",
+      "title": "Black Focus",
+      "year": 2016,
+      "country": "gb",
+      "blurb": "A cult classic among jazz, hip-hop and crate diggers alike: a tight set of fusion pieces highlighted by Yussef Dayes' impeccable drumming. An album that marked a shift for the scene.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/black-focus/1561774995",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7a/65/c2/7a65c212-d5b8-2e3c-4d08-77bc4e4a65ac/3614970930488.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "your-queen-is-a-reptile",
+      "artist": "Sons of Kemet",
+      "title": "Your Queen Is a Reptile",
+      "year": 2018,
+      "country": "gb",
+      "blurb": "A powerhouse including Shabaka Hutchings, Seb Rochford and Tom Skinner (now of The Smile): earth-shattering jazz-fusion blended with free jazz, Afrofuturism, over-blowing techniques and explosive motifs. Foundational to this scene.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/774aae46bf31799b4bbdac27e6e93226/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "endlessness",
+      "artist": "Nala Sinephro",
+      "title": "Endlessness",
+      "year": 2024,
+      "country": "be",
+      "blurb": "The Caribbean-Belgian ambient jazz composer's second record is a massive jump: spiritual jazz mixed with hip-hop and minimalist electro-acoustics.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/endlessness/1752836259",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/b8/46/98b84638-476a-ea68-151f-e844017594de/5056614798067.png/600x600bb.jpg"
+    },
+    {
+      "id": "we-out-here",
+      "artist": "Various Artists (Brownswood)",
+      "title": "We Out Here",
+      "year": 2018,
+      "country": "gb",
+      "blurb": "Gilles Peterson's Brownswood label captures a snapshot of London's jazz renaissance, with contributions from Moses Boyd, Shabaka Hutchings, Nubya Garcia and more.",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/we-out-here/1561770961",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/e6/af/c1e6aff2-d170-5a9b-3b63-b6cb6686a803/5060180323301.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "trust-in-the-lifeforce",
+      "artist": "The Comet Is Coming",
+      "title": "Trust in the Lifeforce of the Deep Mystery",
+      "year": 2019,
+      "country": "gb",
+      "blurb": "Shabaka pushed further into the ether with this record, uncovering some of the boldest and most out-there spiritual jazz of recent decades. Deserving of the highest praise.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/trust-in-the-lifeforce-of-the-deep-mystery/1449207816",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/9d/36/3d9d36ec-d86c-98ee-e0ea-601fc6e32504/00602577388385.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "perceive-its-beauty",
+      "artist": "Shabaka",
+      "title": "Perceive Its Beauty, Acknowledge Its Grace",
+      "year": 2024,
+      "country": "gb",
+      "blurb": "The ex-Sons of Kemet leader's powerful release of jazz and new age music, with massive features: Floating Points, Laraaji, E L U C I D, Lianne La Havas, Moses Sumney.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/perceive-its-beauty-acknowledge-its-grace/1731422250",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6b/13/b3/6b13b3b6-0c28-f090-b899-09f7e7148fd2/24UMGIM15429.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "nafs-at-peace",
+      "artist": "Jaubi",
+      "title": "Nafs at Peace",
+      "year": 2021,
+      "country": "pk",
+      "blurb": "Originally from Pakistan and now part of the London jazz orbit, Jaubi fold sarangi, tabla, kalimba and cajón into their Hindustani-influenced music.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/nafs-at-peace-feat-latarnik-tenderlonious/1583274318",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b7/07/7c/b7077ce9-4e5d-79ee-dd20-9397ba9d0595/196292343298.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "where-im-meant-to-be",
+      "artist": "Ezra Collective",
+      "title": "Where I'm Meant to Be",
+      "year": 2022,
+      "country": "gb",
+      "blurb": "A good word for this one is 'rollercoaster': tons of contrasting grooves, insane improvisation, and a crazy display of talent from a group deeply entwined in London jazz circles.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/where-im-meant-to-be/1783202971",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/5e/dd/e65eddba-91d7-8755-13e3-dbe12f6803c1/0720841302001_Cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "liminal-space",
+      "artist": "Ill Considered",
+      "title": "Liminal Space",
+      "year": 2021,
+      "country": "gb",
+      "blurb": "A staple of the scene with hints of Afro-jazz and fusion to top off their avant-garde ideals. Features Ahnansé, founder of the seminal Steam Down venue.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/liminal-space/1660086838",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f7/0b/b2/f70bb29d-bfaa-1b5c-6c97-a336e5e914ee/3616559130548.png/600x600bb.jpg"
+    },
+    {
+      "id": "when-the-world-was-one",
+      "artist": "Matthew Halsall & The Gondwana Orchestra",
+      "title": "When the World Was One",
+      "year": 2014,
+      "country": "gb",
+      "blurb": "Think Alice Coltrane, Pharoah Sanders, even early Sun Ra: Halsall brings together a warm blanket of drone, ambient, and spiritual awakenings.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/when-the-world-was-one-deluxe-edition/1579027954",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/dc/8b/79dc8b3b-e1f5-8c01-15bf-b3a8ff011e30/5050580614680_cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "polyhymnia",
+      "artist": "Yazz Ahmed",
+      "title": "Polyhymnia",
+      "year": 2019,
+      "country": "gb",
+      "blurb": "The acclaimed Camden artist is everything New London Jazz: traditional, spiritual and avant-garde jazz blended with neo-soul and hip-hop. A powerful exploration of the self.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/polyhymnia/1759212917",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/c4/d5/16c4d599-04cf-fdb7-0115-1e433f6697ad/5060391095134.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "antiphon",
+      "artist": "Alfa Mist",
+      "title": "Antiphon",
+      "year": 2017,
+      "country": "gb",
+      "blurb": "A record that harkens back to the lounge, low-lit era of 60s NYC jazz, with neo-soul, cool jazz and Nordic jazz influences. Do NOT call this 'cafe-core'.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/antiphon/1451211664",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/a2/69/dca269e7-e81b-f54a-d6a6-e8e2f0cf80f6/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "feeding-the-machine",
+      "artist": "Binker & Moses",
+      "title": "Feeding the Machine",
+      "year": 2022,
+      "country": "gb",
+      "blurb": "Built from the improvisational methods of the London scene: grounded free-performers reaching for the avant-garde without losing sight of the ethereal. A great record.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/feeding-the-machine-feat-max-luthert-binker-golding/1707028529",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2b/ce/17/2bce1752-d569-6a1a-b34f-8d3c7a7b4a08/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "london-brew",
+      "artist": "London Brew",
+      "title": "London Brew",
+      "year": 2023,
+      "country": "gb",
+      "blurb": "The scene coming together for one LP — an expressive album channeling Miles Davis' jazz fusion explorations with an all-star cast.",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/5b54c05b39bf8c77668ce87e63d6ee51/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "source",
+      "artist": "Nubya Garcia",
+      "title": "Source",
+      "year": 2020,
+      "country": "gb",
+      "blurb": "Willed from the ether of pure musicianship. Anyone who loves Shabaka Hutchings' saxophone writing will adore Nubya Garcia's output.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/source/1523554803",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/01/0b/96/010b9654-4059-150f-8650-38f94faa62cf/20CRGIM21278.rgb.jpg/600x600bb.jpg"
+    }
+  ]
+}

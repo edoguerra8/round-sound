@@ -1,0 +1,307 @@
+{
+  "id": "electropop-hyperpop",
+  "title": "Electropop & Hyperpop",
+  "family": "pop",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Electropop & Hyperpop: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Robyn",
+      "title": "Body Talk",
+      "year": 2010,
+      "country": "se",
+      "blurb": "Dancing On My Own: la malinconia da pista che ridefinisce il pop 2010s.",
+      "startHere": true,
+      "id": "robyn-body-talk",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Vbd44_di41MzEk7XcJ3iFDlt0qb3UPbJ7ZZ7RpxWKio/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDY0/MzUwLTE1NTUyMzQ2/MjQtNTA1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Charli XCX",
+      "title": "Pop 2",
+      "year": 2017,
+      "country": "gb",
+      "blurb": "Il mixtape che apre la strada all'hyperpop: autotune come materia viva.",
+      "startHere": true,
+      "id": "charli-xcx-pop-2",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/uVwHCU8kLYd8lwddLwJgbUKZBhw8nYhtmdfTLXDS10o/rs:fit/g:sm/q:90/h:569/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjYz/ODQzLTE2ODk0NzYw/NjktODQxNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carly Rae Jepsen",
+      "title": "Emotion",
+      "year": 2015,
+      "country": "ca",
+      "blurb": "Il culto assoluto del pop anni dieci: synth-pop senza un brano debole.",
+      "startHere": true,
+      "id": "carly-rae-jepsen-emotion",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/NekPisID0Sp9lt9RgNDyrDW0EN-zoJHDGkTJ-SqpCbY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1Nzk1/ODctMTQ0NDQ1ODE0/Ni00MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "100 gecs",
+      "title": "1000 gecs",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Massimalismo internettiano in 23 minuti: l'hyperpop diventa fenomeno.",
+      "startHere": true,
+      "id": "100-gecs-1000-gecs",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/JP7qgzq-M_hrBPsRGpz7iHxM97IgMMrhsx54AFmOQHU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTY0/MDQ3LTE2ODY0Nzk2/OTEtMTkwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Charli XCX",
+      "title": "Brat",
+      "year": 2024,
+      "country": "gb",
+      "blurb": "Club, ansia e onestà: l'estate brat come evento culturale.",
+      "startHere": false,
+      "id": "charli-xcx-brat",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/m9Ef7BYQabBdG1IcSuk7SEMivIlm85ygUMLyTR3NdM8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODkx/MTQ0LTE3MjcwNjgz/ODctMzU4OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Charli XCX",
+      "title": "How I'm Feeling Now",
+      "year": 2020,
+      "country": "gb",
+      "blurb": "Scritto in lockdown col pubblico: processo aperto e cuore esposto.",
+      "startHere": false,
+      "id": "charli-xcx-how-i-m-feeling-now",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/JfihtVRZNs8oiHpVGdYoyf65ewrZyv_rKbsWOLmJtTM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTI2/MzAxLTE2MDAzNDQ5/ODAtNzc4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Grimes",
+      "title": "Visions",
+      "year": 2012,
+      "country": "ca",
+      "blurb": "GarageBand e insonnia: l'electropop etereo del decennio.",
+      "startHere": false,
+      "id": "grimes-visions",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/XGCvwxGQBWgiRYXPPWohlzNVWEQa-MwqSGQIqLHpVM4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTk2/NjgtMTYzNjc4MTI0/MC0yNjYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lorde",
+      "title": "Melodrama",
+      "year": 2017,
+      "country": "nz",
+      "blurb": "La festa e il dopofesta: pop d'autore con Jack Antonoff.",
+      "startHere": false,
+      "id": "lorde-melodrama",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/r4w-HpFGkEskWR7mVT_k3yZxeM3vyDfMf27G2W32o9s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODE1/OTgyLTE1MjQxNTI1/MDktNjczMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lady Gaga",
+      "title": "The Fame Monster",
+      "year": 2009,
+      "country": "us",
+      "blurb": "Otto tracce senza scarti: Bad Romance e l'electropop imperiale.",
+      "startHere": false,
+      "id": "lady-gaga-the-fame-monster",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/oDFm9vOT9cA-6iesDbppP81TNK2oY1sUeY9wsbgN94o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzQ5/OTY4LTE1OTgzMDIy/MjctNTc4My5wbmc.jpeg"
+    },
+    {
+      "artist": "Caroline Polachek",
+      "title": "Desire, I Want to Turn Into You",
+      "year": 2023,
+      "country": "us",
+      "blurb": "Voce virtuosa e pop obliquo: la maturità dell'avant-pop anni venti.",
+      "startHere": false,
+      "id": "caroline-polachek-desire-i-want-to-turn-into-you",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/oYPpNh0RGtSQvsqVxwkp1If68w4qjPZjwJ5i2rf3ipM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Njg2/OTQzLTE3MDAyMTEx/MDYtODkzNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Grimes",
+      "title": "Art Angels",
+      "year": 2015,
+      "country": "ca",
+      "blurb": "La svolta pop dichiarata: hook enormi, produzione tutta sua.",
+      "startHere": false,
+      "id": "grimes-art-angels",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/nHGQBFkoep9VvPVY5gO7jHbhc6F_fjGuHACuLUPCE3I/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MTY5/MzItMTQ0OTQwMzA2/OS02MzIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lorde",
+      "title": "Pure Heroine",
+      "year": 2013,
+      "country": "nz",
+      "blurb": "Minimalismo suburbano a 16 anni: Royals cambia la radio.",
+      "startHere": false,
+      "id": "lorde-pure-heroine",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/C0JkhEQmdmDWCbFwBKZgFLx7QYjEuKRopeVA8mAR8xI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjE4/NzYtMTUyNTg0NTQ5/My0yMTUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "A. G. Cook",
+      "title": "Apple",
+      "year": 2020,
+      "country": "gb",
+      "blurb": "Il cervello di PC Music tra glitch e cantautorato deformato.",
+      "startHere": false,
+      "id": "a-g-cook-apple",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/G_UNO2gXG5Vh8g9ozBaXiW5tZlOzg0X60H85SfxlqlQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzk1/MTg1LTE2MTMzNDEx/MzQtNTA1OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "La Roux",
+      "title": "La Roux",
+      "year": 2009,
+      "country": "gb",
+      "blurb": "Synth-pop revival tagliente: falsetto e spigoli anni ottanta.",
+      "startHere": false,
+      "id": "la-roux-la-roux",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3EYlT8rihj8MdTp2R_N2USL-3IRC2mjrgnQcvrEV36w/rs:fit/g:sm/q:90/h:568/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODM2/NDYtMTQ2MjEyNDQ2/OC00OTM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ladytron",
+      "title": "Light & Magic",
+      "year": 2002,
+      "country": "gb",
+      "blurb": "Electroclash glaciale: il ponte tra synth-pop e anni zero.",
+      "startHere": false,
+      "id": "ladytron-light-magic",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/cDTGotInbibzt7JiEbJKRcVVjF_dq9qH6e-Xlge6lXQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzUy/LTE3Nzg3MTc4MzIt/MjE5MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Goldfrapp",
+      "title": "Black Cherry",
+      "year": 2003,
+      "country": "gb",
+      "blurb": "Glam elettronico e sensualità analogica.",
+      "startHere": false,
+      "id": "goldfrapp-black-cherry",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/6EzT_LOhNVAI_BKDVX6G5D4HisGCUSREchlDNmfnTWI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTgy/OTMyLTE2MzQ4NDA3/MzYtODQwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sky Ferreira",
+      "title": "Night Time, My Time",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Pop notturno e grana grunge: culto istantaneo.",
+      "startHere": false,
+      "id": "sky-ferreira-night-time-my-time",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/oV41i2bhK5v_v-yZ25PbIyOzvoE5D7TCB_H1Us9cTIA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzM1/NTctMTc2NTE5OTY4/NC00NjkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hannah Diamond",
+      "title": "Reflections",
+      "year": 2019,
+      "country": "gb",
+      "blurb": "PC Music in purezza: artificio lucido e sentimento vero.",
+      "startHere": false,
+      "id": "hannah-diamond-reflections",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/0-OU-WSFLk79neGzXSy4dDuR0af37CZ6yAUxw07RETc/rs:fit/g:sm/q:90/h:462/w:457/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzQw/MTEzLTE2MDU0MDgw/MjEtNTk5MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dorian Electra",
+      "title": "Flamboyant",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Hyperpop queer e teatrale: genere e generi in frantumi.",
+      "startHere": false,
+      "id": "dorian-electra-flamboyant",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/dJlVBfvKUI_qtrhJqTu4mZc2XKy4y0tZFLO7CIMtYsI/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjQ0/OTIzLTE2NDgyNDU3/ODAtMjQ0MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jane Remover",
+      "title": "Frailty",
+      "year": 2021,
+      "country": "us",
+      "blurb": "Digicore adolescenziale: la seconda generazione hyperpop.",
+      "startHere": false,
+      "id": "jane-remover-frailty",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/BnQ0uA6A_eyTo0O55sFaM_UbMp155kyP3kRnwHXAMmo/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NjIx/Nzk0LTE3MzY3Mjgx/NDItODEzOS5wbmc.jpeg"
+    },
+    {
+      "artist": "underscores",
+      "title": "fishmonger",
+      "year": 2021,
+      "country": "us",
+      "blurb": "Pop, emo e glitch fusi con naturalezza: culto della scena online.",
+      "startHere": false,
+      "id": "underscores-fishmonger",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/Sii70spddVBEZaYrjOxPESEsoxwU4zEfOJVSNJ-4HaM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODU0/MTIyLTE2NDk3NjY2/NDYtNjg4NC5qcGVn.jpeg"
+    }
+  ]
+}

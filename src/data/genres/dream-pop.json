@@ -1,0 +1,293 @@
+{
+  "id": "dream-pop",
+  "title": "Dream Pop",
+  "family": "rock",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Dream Pop: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Cocteau Twins",
+      "title": "Treasure",
+      "year": 1984,
+      "country": "gb",
+      "blurb": "La voce di Fraser come glossolalia: il modello di tutto il dream pop",
+      "startHere": true,
+      "id": "cocteau-twins-treasure",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0Y8pAVx9xitnO_0NHxj9sGWOYaSdi80fjIYNhJoI36E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTkz/LTE0Mzg4ODExNDEt/OTYxNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cocteau Twins",
+      "title": "Heaven or Las Vegas",
+      "year": 1990,
+      "country": "gb",
+      "blurb": "Il loro disco più caldo e melodico: perfezione eterea con radici pop",
+      "startHere": true,
+      "id": "cocteau-twins-heaven-or-las-vegas",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/4aoOARpeUF-cbEjniCDG7t2BafKYFCNcEaVW5d05OO8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NzY0/NjUtMTQwNTk0NzIz/Mi0zMTY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Galaxie 500",
+      "title": "On Fire",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Tre accordi al rallentatore: intimità e riverbero come poetica",
+      "startHere": true,
+      "id": "galaxie-500-on-fire",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/u0ISk7XHrlUNCMc7ynEwJEEeMbU1kVw0nGpfwjuxd2c/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTQ0/ODctMTU4MjU4NTU5/OC03MTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mazzy Star",
+      "title": "So Tonight That I Might See",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Fade Into You e deserto notturno: languore folk-psichedelico",
+      "startHere": true,
+      "id": "mazzy-star-so-tonight-that-i-might-see",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/FwLtXiLnBvb_RA2LWYPkY19VsYcth_3xALppQJmMxCk/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzE5/ODAtMTQwNTg5MTA5/OS0zNDg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Beach House",
+      "title": "Teen Dream",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Il duo di Baltimora rifonda il genere per il nuovo secolo",
+      "startHere": true,
+      "id": "beach-house-teen-dream",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/TD0NVHEXlCqrasK0DF7ci5B2pmYAe58QKEAt5TuVpBk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTE4/NDMtMTQzMDM5NjE3/NS00MzU5LnBuZw.jpeg"
+    },
+    {
+      "artist": "This Mortal Coil",
+      "title": "It'll End in Tears",
+      "year": 1984,
+      "country": "gb",
+      "blurb": "Il collettivo 4AD e la Song to the Siren definitiva",
+      "startHere": false,
+      "id": "this-mortal-coil-it-ll-end-in-tears",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/pCllJSL_WyMyfDtOHAlZy-UCvZTzpCH3C5Sb19DYtJQ/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDEw/Ny0xNDQzNjU0NDAy/LTg1NTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Beach House",
+      "title": "Bloom",
+      "year": 2012,
+      "country": "us",
+      "blurb": "La formula portata alla massima ampiezza: cattedrali di organo e voce",
+      "startHere": false,
+      "id": "beach-house-bloom",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ZwG8Jnwi9KctxtFWcOxP5hNmvSf3n-TD2OWlNPfVmCQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTkw/MzktMTQ5MzM0OTg0/Mi03NDg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Julee Cruise",
+      "title": "Floating into the Night",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Badalamenti e Lynch: il dream pop come colonna sonora dell'inconscio",
+      "startHere": false,
+      "id": "julee-cruise-floating-into-the-night",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/gJTCqDhYeNRckiEV1u9KHbJlxO1wOgX4zfLc6NnORXg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODc1/Ny0xNDk4NzUxOTQz/LTgzODEuanBlZw.jpeg"
+    },
+    {
+      "artist": "A.R. Kane",
+      "title": "69",
+      "year": 1988,
+      "country": "gb",
+      "blurb": "Gli inventori dimenticati del termine: dub, noise e sogno",
+      "startHere": false,
+      "id": "a-r-kane-69",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/8Hv07OREup-Cchh-Y83Sze5mFxaBZWzTDjq402EIoEw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NzQ5/LTEzNjU5NDMzNTEt/MTI4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cocteau Twins",
+      "title": "Blue Bell Knoll",
+      "year": 1988,
+      "country": "gb",
+      "blurb": "Arpeggi come carillon: la transizione verso la luce",
+      "startHere": false,
+      "id": "cocteau-twins-blue-bell-knoll",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/KIho7jUjdcDw6OjDuDUft32lEUMqXBxOUPPk4WOw7xg/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODI3/Ni0xNzc3MDcwMjgy/LTk5MzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Cocteau Twins",
+      "title": "Victorialand",
+      "year": 1986,
+      "country": "gb",
+      "blurb": "Quasi senza batteria: il loro disco più rarefatto",
+      "startHere": false,
+      "id": "cocteau-twins-victorialand",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/OsqwoqbAfbTWIiSJA5t7DZyTPZQjBZcsR9s_oMfKh38/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMDA5/LTE0MDAwOTgzOTct/OTg5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Sundays",
+      "title": "Reading, Writing and Arithmetic",
+      "year": 1990,
+      "country": "gb",
+      "blurb": "Jangle etereo tra Smiths e Cocteau: debutto di grazia assoluta",
+      "startHere": false,
+      "id": "the-sundays-reading-writing-and-arithmetic",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/lTrOhMw-cn3nloRJADRx1XeP7E6lWlJODeq2hjfImsU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NzEz/OC0xNTU3Njc4NjUw/LTQ2NjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Mazzy Star",
+      "title": "She Hangs Brightly",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Blues allucinato e voce di Hope Sandoval: il primo incantesimo",
+      "startHere": false,
+      "id": "mazzy-star-she-hangs-brightly",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/EOKVnjYwSwYhSmjP1d34HyaHU7ffW9n5cHxU6oYG8VU/rs:fit/g:sm/q:90/h:261/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NDQy/Ni0xMTI5NjU1NzM4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Galaxie 500",
+      "title": "Today",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Il debutto naif: la lentezza come rivelazione",
+      "startHere": false,
+      "id": "galaxie-500-today",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/TyS19pukcSNPLz8tM25XQpqE_iCOfhq9MiF-rQ7O7pc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTI4/NTAtMTcxMzA3MTk1/MC03MDYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Beach House",
+      "title": "Depression Cherry",
+      "year": 2015,
+      "country": "us",
+      "blurb": "Ritorno all'essenziale dopo il picco: drum machine e vertigine",
+      "startHere": false,
+      "id": "beach-house-depression-cherry",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/dme_u6eexgyWfo9LrBH6y1MHk8RRsDCBYuJrY5puT5Y/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTY5/MjgtMTYzMTA2MzIy/OC04NDgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Beach House",
+      "title": "7",
+      "year": 2018,
+      "country": "us",
+      "blurb": "La svolta più scura e sperimentale del duo",
+      "startHere": false,
+      "id": "beach-house-7",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Qeeu6lQ5pBaKL7qUclyYATS2zDYVSb1-spbXoM3u83g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTc1/MDkxLTE1MjU4NzI1/MTktNzA4Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wild Nothing",
+      "title": "Nocturne",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Revival anni ottanta con mestiere: il dream pop dei blog",
+      "startHere": false,
+      "id": "wild-nothing-nocturne",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/cP5TrIEdRTrdA_VlhRncXW0pr0yoVX_ODsfXE0M5ito/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjU5/NDQtMTQyNDYyNjQ4/Ny01NDU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cigarettes After Sex",
+      "title": "Cigarettes After Sex",
+      "year": 2017,
+      "country": "us",
+      "blurb": "Ballate al neon tutte uguali e tutte efficaci: fenomeno globale",
+      "startHere": false,
+      "id": "cigarettes-after-sex-cigarettes-after-sex",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/UZtXI53f5MNhy8Hy9rzYCd3N7Tu1MOrARwSiHLUqA2o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzU2/NTA4LTE0OTU5MDc1/NzItNzk2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Alvvays",
+      "title": "Antisocialites",
+      "year": 2017,
+      "country": "ca",
+      "blurb": "Jangle e sogno con songwriting affilato: il meglio del revival",
+      "startHere": false,
+      "id": "alvvays-antisocialites",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/BXxz0rzDgsxofigaFFekVxMzHUkVg6nbHyvbK5mEQbM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODE0/NjI4LTE1MDQ5MTU3/NjYtOTkzNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Beach House",
+      "title": "Once Twice Melody",
+      "year": 2022,
+      "country": "us",
+      "blurb": "Doppio sontuoso: la maturità del progetto in cinemascope",
+      "startHere": false,
+      "id": "beach-house-once-twice-melody",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/EES6m523oRoOZ8sLbx4FX5dWkyDnz_iS6mPHSLRiOfU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTYx/MjgzLTE3NDI2MTEx/NTEtMzM1My5qcGVn.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "avant-folk",
+  "title": "Avant-Folk",
+  "family": "folk",
+  "palette": {
+    "bg": "#b9d6a3",
+    "accent": "#3e7d32",
+    "fg": "#14230c"
+  },
+  "intro": "Folk with the safety off: freak harmonies, medieval dread, Greek entechno and records that sound like campfires in haunted forests. Someone give Tim Buckley a hug.",
+  "albums": [
+    {
+      "id": "vrachnos-profitis",
+      "artist": "Thanasis Papakonstantinou",
+      "title": "Vrachnos Profitis",
+      "year": 2000,
+      "country": "gr",
+      "blurb": "Greek folk (entechno) territory: less pop-y, but every bit as creative.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/9306bbc2b43446b657a77647eab30bd4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "sung-tongs",
+      "artist": "Animal Collective",
+      "title": "Sung Tongs",
+      "year": 2004,
+      "country": "us",
+      "blurb": "Two acoustic guitars, campfire yelps and pure joy — the freak-folk moment distilled into one ecstatic record.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/sung-tongs/1484067224",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/4f/92/564f921a-afdc-1b3a-acd4-a268a78c98aa/194606000660.png/600x600bb.jpg"
+    },
+    {
+      "id": "phoenix",
+      "artist": "Eartheater",
+      "title": "Phoenix: Flames Are Dew Upon My Skin",
+      "year": 2020,
+      "country": "us",
+      "blurb": "More ambient and elongated soundscapes — folk instruments dissolving into digital fire.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/phoenix-flames-are-dew-upon-my-skin/1524723121",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/11/b3/8b/11b38b48-4570-ef9e-961b-89dfdced19ad/723849813081.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "peasant",
+      "artist": "Richard Dawson",
+      "title": "Peasant",
+      "year": 2016,
+      "country": "gb",
+      "blurb": "As anthemic as it is medieval: a village of beggars, weavers and prostitutes sung into existence by Newcastle's bard.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/peasant/1221702805",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/c5/ac/86c5ac47-4a77-a4dd-4c98-2907e431099b/887833008768.png/600x600bb.jpg"
+    },
+    {
+      "id": "mount-eerie",
+      "artist": "The Microphones",
+      "title": "Mount Eerie",
+      "year": 2003,
+      "country": "us",
+      "blurb": "More sombre and spiritual: Phil Elverum stages his own death and rebirth on a mountain of tape hiss.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/mount-eerie/483209747",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/62/0c/e4/mzi.utggufyj.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "first-utterance",
+      "artist": "Comus",
+      "title": "First Utterance",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "More sinister and unforgiving — acid folk's most feral hour, all hand percussion and predatory strings.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/0c537a5fe2861567e63617f382776bc0/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "desertshore",
+      "artist": "Nico",
+      "title": "Desertshore",
+      "year": 1970,
+      "country": "de",
+      "blurb": "Less digital, colder tones: harmonium dirges from the iciest voice in the room. Not similar to anything, really — just listen to Nico.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/desertshore/1728713720",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/49/65/b5/4965b532-085d-f4c7-a34c-ffc4348eab07/887830014694.png/600x600bb.jpg"
+    },
+    {
+      "id": "lorca",
+      "artist": "Tim Buckley",
+      "title": "Lorca",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Calmer and prog-ish — Buckley drifting away from folk-rock into open water, five songs deep and getting weirder.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/lorca/300949547",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/45/24/mzi.etgwgrqt.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "complete-guide-to-insufficiency",
+      "artist": "David Thomas Broughton",
+      "title": "The Complete Guide to Insufficiency",
+      "year": 2005,
+      "country": "gb",
+      "blurb": "As depressive but less busy: recorded in one take in a York church, loops and self-sabotage included. Similar but spookier.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/the-complete-guide-to-insufficiency/341706875",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bf/6f/93/bf6f93f7-0e93-ab7a-5559-a3c2d5d2d809/dj.sasukztn.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "ame-debout",
+      "artist": "Catherine Ribeiro + Alpes",
+      "title": "Âme Debout",
+      "year": 1971,
+      "country": "fr",
+      "blurb": "The same vibe but in French: Ribeiro's volcanic voice over Alpes' hypnotic pulse. Another eccentric vocalist for the collection.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/%C3%A2me-debout/1443097596",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c9/4b/34/c94b3402-7be1-0a25-1053-328acc1a15d1/00602547280947.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "starsailor",
+      "artist": "Tim Buckley",
+      "title": "Starsailor",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Don't trust his little innocent face — this shit is fucking scary. Unsettling, dissonant, and the outer limit of what a voice can do.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/starsailor/110692372",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/6d/77/756d778e-5dd6-2410-5733-580960b3ea34/mzi.rwpzzuze.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "big-blood",
+      "artist": "Big Blood & the Bleedin' Hearts",
+      "title": "Big Blood & the Bleedin' Hearts",
+      "year": 2008,
+      "country": "us",
+      "blurb": "Noisier and more country vibes: Maine's basement-folk cult heroes at their rawest.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/big-blood-the-bleedin-hearts/1740370742",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/3c/78/c43c78d3-8924-39ec-6544-0c91b8b9a449/657628446293.jpg/600x600bb.jpg"
+    }
+  ]
+}

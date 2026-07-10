@@ -1,0 +1,322 @@
+{
+  "id": "pionieri-library-music",
+  "title": "Pionieri & Library Music",
+  "family": "electronic",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Pionieri & Library Music: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Karlheinz Stockhausen",
+      "title": "Kontakte",
+      "year": 1960,
+      "country": "de",
+      "blurb": "Elettronica e percussioni fuse in un continuum: il big bang della musica su nastro",
+      "startHere": true,
+      "id": "karlheinz-stockhausen-kontakte",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ClbYU3eArDzFQ3bU8JkNvjButMlXndoxV_pC1lA7WS0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzIw/MjItMTMyMzM0OTE5/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Morton Subotnick",
+      "title": "Silver Apples of the Moon",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Il Buchla in forma d'album: la prima elettronica commissionata per il vinile",
+      "startHere": true,
+      "id": "morton-subotnick-silver-apples-of-the-moon",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/_KIjpYAhbdgqnb6QUiRq3J4gXvI63EgK1gn9N7Z_cSw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwOTc3/LTEzMzAwNjE0Nzku/anBlZw.jpeg"
+    },
+    {
+      "artist": "Wendy Carlos",
+      "title": "Switched-On Bach",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Bach come cavallo di Troia: il Moog conquista le classifiche e gli studi",
+      "startHere": true,
+      "id": "wendy-carlos-switched-on-bach",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/XP1Qg1enyed0p7k_H3Lj3vRAUnN2q8dsJTqqRqiGQrQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NjI0/NC0xNjI0MzA4MjA2/LTk0NDYuanBlZw.jpeg"
+    },
+    {
+      "artist": "BBC Radiophonic Workshop",
+      "title": "BBC Radiophonic Music",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "Derbyshire e soci: l'avanguardia entra nei salotti via sigle radiofoniche",
+      "startHere": true,
+      "id": "bbc-radiophonic-workshop-bbc-radiophonic-music",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/vuqMS-g7XRAYlwWU_57m-q2FiUii_cjJ4Q8fgm5Rf0Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDc2/NzAtMTU1NzU3NTM0/My01ODEwLnBuZw.jpeg"
+    },
+    {
+      "artist": "White Noise",
+      "title": "An Electric Storm",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Derbyshire in versione pop lisergica: psichedelia su nastro senza chitarre",
+      "startHere": true,
+      "id": "white-noise-an-electric-storm",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/bL4fzwNAxJLxAUD50RAnqTVAssJgkX1E839EvXopDD8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njcy/Ny0xMjg2MjM0ODk2/LnBuZw.jpeg"
+    },
+    {
+      "artist": "Karlheinz Stockhausen",
+      "title": "Gesang der Jünglinge",
+      "year": 1956,
+      "country": "de",
+      "blurb": "Voce di fanciullo e sinusoidi: la prima grande opera elettroacustica",
+      "startHere": false,
+      "id": "karlheinz-stockhausen-gesang-der-junglinge",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/kXz-W0hNX04EV_3YEkZ7NsBA2GzVadn03R2YKMwioC0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTQy/MzctMTMzMzQ2NTEy/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pierre Schaeffer & Pierre Henry",
+      "title": "Symphonie pour un homme seul",
+      "year": 1950,
+      "country": "fr",
+      "blurb": "Il manifesto della musique concrète: il rumore diventa materiale musicale",
+      "startHere": false,
+      "id": "pierre-schaeffer-pierre-henry-symphonie-pour-un-homme-seul",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/tzzqqafxfemZQ_WF1km5KANCdaDINviQTDaO3Z1FECI/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzU2/My0xNTI3OTU2MzYw/LTcxMTcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Louis & Bebe Barron",
+      "title": "Forbidden Planet OST",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Prima colonna sonora interamente elettronica: circuiti che cantano e muoiono",
+      "startHere": false,
+      "id": "louis-bebe-barron-forbidden-planet-ost",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d20/h02/s05.ulrcpeic.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/forbidden-planet-original-mgm-soundtrack/73117021"
+    },
+    {
+      "artist": "Terry Riley",
+      "title": "A Rainbow in Curved Air",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Organi e nastri in loop: il minimalismo che genera ambient e kosmische",
+      "startHere": false,
+      "id": "terry-riley-a-rainbow-in-curved-air",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/uUPT1YKX-Zk3kFS8eUc-DzxrEMzOKhtUji9hXzi3aq0/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzg3/NzYtMTQ5MTUzMzc5/My0yMzcyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bernard Parmegiani",
+      "title": "De Natura Sonorum",
+      "year": 1975,
+      "country": "fr",
+      "blurb": "Vertice dell'acusmatica GRM: microsuoni scolpiti con precisione chirurgica",
+      "startHere": false,
+      "id": "bernard-parmegiani-de-natura-sonorum",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/r_wswJyhTaYVx5-HVHFj0SzGxzWrTGqp-AV8GZim0t8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODI5/NzQtMTQ1ODU1Njg3/MC0xNjc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Piero Umiliani",
+      "title": "To-Day's Sound",
+      "year": 1973,
+      "country": "it",
+      "blurb": "Library italiana al vertice: funk, Moog e scrittura da maestro dello studio",
+      "startHere": false,
+      "id": "piero-umiliani-to-day-s-sound",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/kFyHMWhfopOSPPdVMio0i2M_uJZlSr20oY9T8cygQp0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzI4/MzUtMTQzMjEzMDA0/MC0yMzUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pierre Henry & Michel Colombier",
+      "title": "Messe pour le temps présent",
+      "year": 1967,
+      "country": "fr",
+      "blurb": "La concrète incontra il beat: Psyché Rock verrà saccheggiata per decenni",
+      "startHere": false,
+      "id": "pierre-henry-michel-colombier-messe-pour-le-temps-present",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/KgqzN14E0ujMWxgZW4Aq23NO_Os30rp0absWxsOQoh8/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODQ4/My0xMTA5MzMzMTE1/LmpwZw.jpeg"
+    },
+    {
+      "artist": "Raymond Scott",
+      "title": "Soothing Sounds for Baby Vol. 1",
+      "year": 1962,
+      "country": "us",
+      "blurb": "Ambient e minimalismo con decenni d'anticipo, travestiti da ninnenanne",
+      "startHere": false,
+      "id": "raymond-scott-soothing-sounds-for-baby-vol-1",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/wI6uRkJPEByQWghIYQPm94oewg8zFZOSftlSLxf3TQM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNDYy/LTE2MTU3NjUxNTYt/OTgzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tom Dissevelt & Kid Baltan",
+      "title": "Song of the Second Moon",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Space age olandese: pop elettronico quando i computer erano fantascienza",
+      "startHere": false,
+      "id": "tom-dissevelt-kid-baltan-song-of-the-second-moon",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Hfh5lv0oVKWRRu63cLSQMqv9OsTtKhf720ByZxD0rCo/rs:fit/g:sm/q:90/h:432/w:444/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MzE3/Ny0xMzgzMzQyNjYy/LTUyNDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Perrey & Kingsley",
+      "title": "The In Sound from Way Out!",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Moog e nastri al servizio del novelty pop: allegria sperimentale contagiosa",
+      "startHere": false,
+      "id": "perrey-kingsley-the-in-sound-from-way-out",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/6hZYg6U7l_3zw_oGbxwOhNxOnIMCg1OeDVcBxEcgz_4/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMzI2/MjUtMTM1Mjk5MzEw/MS03OTk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bruce Haack",
+      "title": "The Electric Lucifer",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Psichedelia elettronica artigianale tra pop, vocoder e teologia fai-da-te",
+      "startHere": false,
+      "id": "bruce-haack-the-electric-lucifer",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/tr9ffJeMLqrFm8UDZ0STMhr1VrnCIuwXSS9ew4V1RSY/rs:fit/g:sm/q:90/h:597/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjc1/NjQtMTQxODM1NjIw/OS02NzU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tonto's Expanding Head Band",
+      "title": "Zero Time",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Il mega-synth TONTO in azione: il suono che Stevie Wonder farà suo",
+      "startHere": false,
+      "id": "tonto-s-expanding-head-band-zero-time",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/o6KDdFzSR2g-IR3ICJcYDp3lpuFrk7kOT_urOlF5VyM/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTUw/ODktMTE5MzU5MDQw/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Iannis Xenakis",
+      "title": "Persepolis",
+      "year": 1972,
+      "country": "gr",
+      "blurb": "Muro elettroacustico monumentale: l'estremismo sonoro prima dell'industrial",
+      "startHere": false,
+      "id": "iannis-xenakis-persepolis",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ZzmYMBHcYbNfA3JdDp6hcDudnh20HZL8CNYk_UW6EWs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTEy/ODE3LTE1MDY0MTk3/NTMtOTAzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Piero Umiliani",
+      "title": "Synthi Time",
+      "year": 1971,
+      "country": "it",
+      "blurb": "Solo sintetizzatore EMS: bozzetti library che anticipano synth-pop e ambient",
+      "startHere": false,
+      "id": "piero-umiliani-synthi-time",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/I_6LPMnNEbzp5L29wrARcKZRxGq6j6-SSVYl0hgwc6o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMjYw/NDktMTM4MjQ4MjAy/Mi01MzQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alessandro Alessandroni",
+      "title": "Prisma Sonoro",
+      "year": 1974,
+      "country": "it",
+      "blurb": "Il fischiatore di Morricone tra synth e chitarre: library ipnotica e rara",
+      "startHere": false,
+      "id": "alessandro-alessandroni-prisma-sonoro",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/wh9NNJj-x4aHsTZm8Dc_CZotU0zpRB2cyyKfHAUqeQQ/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTMw/NDEtMTUxMzI4ODQ1/OS03NDU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mort Garson",
+      "title": "Mother Earth's Plantasia",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Moog per le piante: dolcezza sintetica riscoperta come classico di culto",
+      "startHere": false,
+      "id": "mort-garson-mother-earth-s-plantasia",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/tJAKP1NYBXEXLmSGRNg67yBBroloy3YUAVo_b706HJg/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg2/MTY3LTE2MjY1NjU1/MjQtMzY3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Daphne Oram",
+      "title": "Oramics",
+      "year": 2007,
+      "country": "gb",
+      "blurb": "Antologia della pioniera del suono disegnato: registrazioni 1957-77",
+      "startHere": false,
+      "id": "daphne-oram-oramics",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/4MKNVw1GjbJOyrJcK83XcpXyS0RHsM8PG2rnYDKf9sE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzgz/ODQtMTI4MzgxOTQ2/MC5qcGVn.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "id": "jazz-rap-native-tongues",
+  "title": "Jazz Rap & Native Tongues",
+  "family": "hiphop",
+  "palette": {
+    "bg": "#fef5e7",
+    "accent": "#d68910",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Jazz Rap & Native Tongues: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "A Tribe Called Quest",
+      "title": "The Low End Theory",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Bassi jazz e filosofia Native Tongues: l'equilibrio perfetto del rap",
+      "startHere": true,
+      "id": "a-tribe-called-quest-the-low-end-theory",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DpgfGsnv80b9T_afDjWYiadeeMft7zzTlTrcuyJ41mM/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDQx/MS0xNDMzMDA1Mzc0/LTMzODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "A Tribe Called Quest",
+      "title": "Midnight Marauders",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Il gemello caldo di Low End: groove impeccabile, zero cali",
+      "startHere": true,
+      "id": "a-tribe-called-quest-midnight-marauders",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/BTkJhAP-XrREK2wzcjU5EVjEJjhkdZtbwoNnV9g5HXo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNjM1/LTE2OTEwMDE2OTIt/MzkxMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "De La Soul",
+      "title": "3 Feet High and Rising",
+      "year": 1989,
+      "country": "us",
+      "blurb": "La D.A.I.S.Y. Age: campionamento come collage pop, umorismo come arma",
+      "startHere": true,
+      "id": "de-la-soul-3-feet-high-and-rising",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/q1666Gr4Ifaz7MY_2ItVad8sColjUPBf-3oy1nuVkvQ/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjkw/NTE5LTE1ODA5Njg3/MDUtNzkzOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pete Rock & CL Smooth",
+      "title": "Mecca and the Soul Brother",
+      "year": 1992,
+      "country": "us",
+      "blurb": "T.R.O.Y. e i fiati di Pete Rock: il suono soul-jazz definitivo",
+      "startHere": true,
+      "id": "pete-rock-cl-smooth-mecca-and-the-soul-brother",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/bcifxaPD0HDMY5jsZswo3Upc-dvMrYMuNZHCg6FZ-lc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mzc1/Mi0xMTE0ODI2OTc0/LmpwZw.jpeg"
+    },
+    {
+      "artist": "The Pharcyde",
+      "title": "Bizarre Ride II the Pharcyde",
+      "year": 1992,
+      "country": "us",
+      "blurb": "La risposta californiana ai Native Tongues: irriverente e malinconica",
+      "startHere": true,
+      "id": "the-pharcyde-bizarre-ride-ii-the-pharcyde",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ys38C33apAB2gppXHomSDuMtx9zsItJs5BLmsvsFYaE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODA0/LTE2ODI5NzIzMzct/NjM3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "De La Soul",
+      "title": "De La Soul Is Dead",
+      "year": 1991,
+      "country": "us",
+      "blurb": "La distruzione del proprio mito: più cupo, forse più grande",
+      "startHere": false,
+      "id": "de-la-soul-de-la-soul-is-dead",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Rn0-cr-TMHInouw3E4avrGy__4nUzoX4dAdVMocsvOE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjMz/MTMyLTE2ODExNTgy/NjItODQ1OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jungle Brothers",
+      "title": "Done by the Forces of Nature",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Afrocentrismo e house: i fondatori Native Tongues al vertice",
+      "startHere": false,
+      "id": "jungle-brothers-done-by-the-forces-of-nature",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/MBF8imt9f5_aumIUF-fhyLRdPlfv8pGOMnV2JRGRFZE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NjAw/LTEzMzI2NDU5NTIu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Souls of Mischief",
+      "title": "93 'til Infinity",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Hieroglyphics e la title track eterna: jazz rap della Bay Area",
+      "startHere": false,
+      "id": "souls-of-mischief-93-til-infinity",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/T8ahmLpTpB7rsxDCRBKnDwwigtpkECmX-1_ZpS01G-0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNTQ2/LTExMDQ5NjQxMTIu/anBn.jpeg"
+    },
+    {
+      "artist": "Digable Planets",
+      "title": "Blowout Comb",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Jazz suonato e coscienza politica: più profondo del debutto premiato",
+      "startHere": false,
+      "id": "digable-planets-blowout-comb",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/sOf3ommeLcW28ZWRaZbxhwS1pLOPdYN5VqWE53zMvjE/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDIx/MS0xNzU5ODQ4MjUw/LTE4NDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Freestyle Fellowship",
+      "title": "Innercity Griots",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Los Angeles underground: virtuosismo vocale da free jazz",
+      "startHere": false,
+      "id": "freestyle-fellowship-innercity-griots",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/DI0S7mh5pJDkI8iKccCWIcqN8dy-LUof7P03bNNax0c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODk3/OS0xNDcyNzQ3NjIx/LTUyNzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Common",
+      "title": "Resurrection",
+      "year": 1994,
+      "country": "us",
+      "blurb": "I Used to Love H.E.R. e No I.D.: il jazz rap di Chicago",
+      "startHere": false,
+      "id": "common-resurrection",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/vVfmzFFTGGJSOtJpGHNlq3x1fEK--XrRg0RI8f56-9s/rs:fit/g:sm/q:90/h:500/w:491/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTcz/NTktMTM3NjI1NTY3/MS04MTU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Slum Village",
+      "title": "Fantastic, Vol. 2",
+      "year": 2000,
+      "country": "us",
+      "blurb": "J Dilla ridefinisce il groove: il battito storto che tutti inseguono",
+      "startHere": false,
+      "id": "slum-village-fantastic-vol-2",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/GEx6AD5jRYaXXVsTnJAr_APkOq9HukTNtfGKkzT1rVQ/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTA0/NS0xMzQ2MjcxMjgz/LTg1OTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "A Tribe Called Quest",
+      "title": "People's Instinctive Travels and the Paths of Rhythm",
+      "year": 1990,
+      "country": "us",
+      "blurb": "L'esordio giocoso: Q-Tip disegna la mappa del viaggio",
+      "startHere": false,
+      "id": "a-tribe-called-quest-people-s-instinctive-travels-and-the-paths-of-rhythm",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/aUSQjRjBQcRLreubXT9_cO2J9ZSTjIA7DhL4quHIJ3s/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNjQw/LTE2Nzk0MTAzOTgt/NDAwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "De La Soul",
+      "title": "Buhloone Mindstate",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Cresce ma non esplode mai pop: il capitolo più raffinato del trio",
+      "startHere": false,
+      "id": "de-la-soul-buhloone-mindstate",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ipZ55s9JgiEy5_C0POB3rRv5uvuutPpvGIOZGkpyde4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzUy/MTgtMTYzODM3MDEy/Ni0yNjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Guru",
+      "title": "Jazzmatazz, Vol. 1",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Jazzisti veri in studio: l'incontro formale tra i due mondi",
+      "startHere": false,
+      "id": "guru-jazzmatazz-vol-1",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/4ZDN1VFKMWzKgsgZRfgzpBQbUr2k1S4xAicTy93PY2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjY3/MTEtMTQwMjIxNjI1/MC0xNjgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Digable Planets",
+      "title": "Reachin' (A New Refutation of Time and Space)",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Cool like dat: jazz rap da Grammy con eleganza beatnik",
+      "startHere": false,
+      "id": "digable-planets-reachin-a-new-refutation-of-time-and-space",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-Jj2lduFkVhU17r3yVzEY3SNcQQZtmHtg3tSimlnEAg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NzU1/Ni0xNTA1MDQ5MTI1/LTcwODYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Black Sheep",
+      "title": "A Wolf in Sheep's Clothing",
+      "year": 1991,
+      "country": "us",
+      "blurb": "L'ala sarcastica dei Native Tongues: The Choice Is Yours",
+      "startHere": false,
+      "id": "black-sheep-a-wolf-in-sheep-s-clothing",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/VwgGv-E7rDS_ObkxC3sH17vCv2Sa4Hpfghg_9yKAPjU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTc0/NC0xNTM1NDA0MjU4/LTIzODAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Queen Latifah",
+      "title": "All Hail the Queen",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Ladies First: regalità femminile nell'orbita Native Tongues",
+      "startHere": false,
+      "id": "queen-latifah-all-hail-the-queen",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/qbS1MjCGA6vDHnJzKGu9D0BCphLHpovqXR9ZKKIDvvQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzM5/MTc0LTE3NTE3MDU2/ODYtNDA4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dream Warriors",
+      "title": "And Now the Legacy Begins",
+      "year": 1991,
+      "country": "ca",
+      "blurb": "Toronto jazz rap: eccentrico, colto, ingiustamente dimenticato",
+      "startHere": false,
+      "id": "dream-warriors-and-now-the-legacy-begins",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/7FMSH84TuRqWYOcxUBYhoVhEkexKMl-2_EBBzCPTp_U/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NjU5/LTE0NTYwMDM0MDAt/NTA4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Roots",
+      "title": "Do You Want More?!!!??!",
+      "year": 1995,
+      "country": "us",
+      "blurb": "La band di Philadelphia suona il jazz rap dal vivo, senza campioni",
+      "startHere": false,
+      "id": "the-roots-do-you-want-more",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/71WxTQfB3zo9WiHl_L27UgIIc_tj1ts6J_f39vIe2CI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NjIy/MjMtMTQ1OTM0MjU4/My0yNzYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Camp Lo",
+      "title": "Uptown Saturday Night",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Slang blaxploitation e beat di Ski: lusso anni Settanta in rima",
+      "startHere": false,
+      "id": "camp-lo-uptown-saturday-night",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/tZOwIFXlT-VPodDtDQPVAI7yGQuEthVUv3h8SYqnOMM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTUx/NC0xNjg1MDI1Mjc1/LTIwOTcuanBlZw.jpeg"
+    },
+    {
+      "artist": "A Tribe Called Quest",
+      "title": "We Got It from Here... Thank You 4 Your Service",
+      "year": 2016,
+      "country": "us",
+      "blurb": "Il congedo perfetto: attuale, arrabbiato, degno del passato",
+      "startHere": false,
+      "id": "a-tribe-called-quest-we-got-it-from-here-thank-you-4-your-service",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/ArQVTaQOvCMKpypy1ioJybVGRbWtmBVlwdANh7iAMMs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Mzc5/MDItMTQ4MjYwNzcz/NS05NzUzLnBuZw.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "power-speed-metal",
+  "title": "Power & Speed Metal",
+  "family": "metal",
+  "palette": {
+    "bg": "#f5eef8",
+    "accent": "#9b59b6",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Power & Speed Metal: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Helloween",
+      "title": "Keeper of the Seven Keys Part II",
+      "year": 1988,
+      "country": "de",
+      "blurb": "Il canone del power europeo: inni immortali e coda epica",
+      "startHere": true,
+      "id": "helloween-keeper-of-the-seven-keys-part-ii",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/fDMN6hcEMNhwsMRexFhL_aBOozWr1JxFwjnrCzfm2nc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMzE0/Ni0xMTYzNDE0NDM3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blind Guardian",
+      "title": "Imaginations from the Other Side",
+      "year": 1995,
+      "country": "de",
+      "blurb": "Il power più potente e oscuro mai scritto: nessun riempitivo",
+      "startHere": true,
+      "id": "blind-guardian-imaginations-from-the-other-side",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/FokWH_GIB4eKrkxWh3cgexzUGiC8N0gLXuLH8wRg-xs/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjA4/NC0xNzY4NTc4MTEz/LTU0NDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Judas Priest",
+      "title": "Painkiller",
+      "year": 1990,
+      "country": "gb",
+      "blurb": "La rinascita in velocità pura: lo speed metal perfetto e definitivo",
+      "startHere": true,
+      "id": "judas-priest-painkiller",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/8e1hbmfqmuQbdB-VWVjePznPweYw7VV3VFO-NwpeV4Y/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjAz/MDk2LTE1MTQ3MDcy/OTgtNzM3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Blind Guardian",
+      "title": "Nightfall in Middle-Earth",
+      "year": 1998,
+      "country": "de",
+      "blurb": "Il Silmarillion in musica: il concept tolkieniano definitivo",
+      "startHere": true,
+      "id": "blind-guardian-nightfall-in-middle-earth",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/hgD1LOviAZiEtyJn5HalCfOZ011fM57e2fqqJznR7xc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjc0/OC0xMzA5NzAxODM5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Helloween",
+      "title": "Keeper of the Seven Keys Part I",
+      "year": 1987,
+      "country": "de",
+      "blurb": "Melodia, velocità e Kiske: il power metal trova la formula",
+      "startHere": false,
+      "id": "helloween-keeper-of-the-seven-keys-part-i",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/F_q5K7tx2aQ1pOkWvMJEEnD570dWSbIdxrXzbp0tVdM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwOTA4/Mi0xNzU3ODQ3NDI5/LTU2NDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Blind Guardian",
+      "title": "Somewhere Far Beyond",
+      "year": 1992,
+      "country": "de",
+      "blurb": "Speed epico e cori stratificati: i bardi trovano la via",
+      "startHere": false,
+      "id": "blind-guardian-somewhere-far-beyond",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/OWpNRYEO8LThi3Of2_6J9JFpCPg01YCUzvQXiLGLTSs/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mzgx/MTYtMTYyOTMxNjEx/Ni0yNTMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kamelot",
+      "title": "The Black Halo",
+      "year": 2005,
+      "country": "us",
+      "blurb": "Faust in chiave power-prog: eleganza e voce di Khan al vertice",
+      "startHere": false,
+      "id": "kamelot-the-black-halo",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/QUFsZA1PO6f5voosR5LnXEiXaZxsjgLPSe8WcEw1cx8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjAx/My0xNTU0NzUxMzQ4/LTQxMDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Exciter",
+      "title": "Heavy Metal Maniac",
+      "year": 1983,
+      "country": "ca",
+      "blurb": "Lo speed metal canadese delle origini: rozzo e fulmineo",
+      "startHere": false,
+      "id": "exciter-heavy-metal-maniac",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9tFQog1s5j19xxtgEo7vpd0jn4DEesu4ARBHeNuRPQg/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDI1/MTctMTUyNDQ4NDM4/Mi00MDAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Helloween",
+      "title": "Walls of Jericho",
+      "year": 1985,
+      "country": "de",
+      "blurb": "Speed teutonico pre-Kiske: la rampa di lancio del power europeo",
+      "startHere": false,
+      "id": "helloween-walls-of-jericho",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/RU2CGKJ1odx3yBiC41xVgkathA5Lw62DMgDcJmM6mJ4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MTkz/My0xNjI5NTYxNzkx/LTkzMDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Gamma Ray",
+      "title": "Land of the Free",
+      "year": 1995,
+      "country": "de",
+      "blurb": "Hansen riparte da zero: power solare e diretto",
+      "startHere": false,
+      "id": "gamma-ray-land-of-the-free",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/DxavMnXcJAjB19FNy4pSbAYzLEn0twmrEpMIEaV6OFI/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTY2/Ny0xNDM0MjI0NDM0/LTgyNDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Running Wild",
+      "title": "Death or Glory",
+      "year": 1989,
+      "country": "de",
+      "blurb": "Pirati e speed metal quadrato: onestà teutonica assoluta",
+      "startHere": false,
+      "id": "running-wild-death-or-glory",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/tODmcNGUTy4JxbQbgazzb3fWhO-WpN6cVhDGo-AOlEk/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTAx/NS0xNzM1NTEyNzg0/LTU5MzMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Riot",
+      "title": "Thundersteel",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Power americano ad alta quota: velocità e acuti senza barocchismi",
+      "startHere": false,
+      "id": "riot-thundersteel",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/R9EnYoWRJHdMNeT4ci4aC8MrxolIhXbNl_c5Y50jsM4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODc2/MDctMTM5ODc5NDUy/OC0yNjE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Savatage",
+      "title": "Hall of the Mountain King",
+      "year": 1987,
+      "country": "us",
+      "blurb": "Heavy-power teatrale: i fratelli Oliva al massimo della grinta",
+      "startHere": false,
+      "id": "savatage-hall-of-the-mountain-king",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/704JTmBUeorRjQqJOvYprqMButXzWXZctGO0URM7EPo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mjk0/MC0xNzU3Nzc2MjE5/LTMwNjcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Manowar",
+      "title": "Hail to England",
+      "year": 1984,
+      "country": "us",
+      "blurb": "Epica muscolare senza ironia: prendere o lasciare",
+      "startHere": false,
+      "id": "manowar-hail-to-england",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/AL8sV17NRkFoEbVpVl1zeTza-kT8PYdxpMGvAFfNXTo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MjEx/MzMtMTM5MjkzMDE1/My04OTAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Angra",
+      "title": "Holy Land",
+      "year": 1996,
+      "country": "br",
+      "blurb": "Power progressivo con ritmi brasiliani: esotismo riuscito",
+      "startHere": false,
+      "id": "angra-holy-land",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/VEnwr43nhvaCs8SOg9AAN71DZ16VsBtF-RgM85uOsGo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTUy/NDYtMTM0NzM1OTkx/MS01NzczLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stratovarius",
+      "title": "Visions",
+      "year": 1997,
+      "country": "fi",
+      "blurb": "Neoclassicismo finlandese: tastiere e chitarra al servizio della melodia",
+      "startHere": false,
+      "id": "stratovarius-visions",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/E4sygqWzyKc_8hqzQHe-hN9CH5jQ1FOCRfLrg_5OmXw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Nzg0/Ny0xNTI5MjY4ODg5/LTY4NzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rhapsody",
+      "title": "Symphony of Enchanted Lands",
+      "year": 1998,
+      "country": "it",
+      "blurb": "Colonna sonora fantasy all'italiana: l'eccesso sinfonico come stile",
+      "startHere": false,
+      "id": "rhapsody-symphony-of-enchanted-lands",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/vD41z5ZjFbGkd6OqZFxTAzif7qIzFupjNECpjOau0IQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMTgy/Ny0xNjAwNzcyMTIx/LTg0OTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "HammerFall",
+      "title": "Glory to the Brave",
+      "year": 1997,
+      "country": "se",
+      "blurb": "Il revival che risveglia il power negli anni del nu metal",
+      "startHere": false,
+      "id": "hammerfall-glory-to-the-brave",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HQMWI-B8Alz-4Dp9hz93d4UUirA_i4Zd88A6kFP_syc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDMy/OC0xNDI0Mzg1Nzgx/LTc1MDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Sonata Arctica",
+      "title": "Ecliptica",
+      "year": 1999,
+      "country": "fi",
+      "blurb": "Power veloce e giovanile: melodie che restano",
+      "startHere": false,
+      "id": "sonata-arctica-ecliptica",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/3Wt8X576KopKNORwec-8ljzhNbv0-LzqxP-W35wCcDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NzAy/Ni0xNzc0Nzc4ODk5/LTQyODgucG5n.jpeg"
+    },
+    {
+      "artist": "Iced Earth",
+      "title": "Night of the Stormrider",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Tra thrash e power: riff triplicati e ambizione narrativa",
+      "startHere": false,
+      "id": "iced-earth-night-of-the-stormrider",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/wI783l_w8APigxwlKDMnE6amJLHpzv1o44aibhnl3TQ/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMDU3/My0xNzU3MjUyMjA1/LTUyOTUuanBlZw.jpeg"
+    }
+  ]
+}

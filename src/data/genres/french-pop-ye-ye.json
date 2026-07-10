@@ -1,0 +1,266 @@
+{
+  "id": "french-pop-ye-ye",
+  "title": "French Pop & Yé-yé",
+  "family": "europe",
+  "palette": {
+    "bg": "#f5eef8",
+    "accent": "#9b59b6",
+    "fg": "#1a1a1a"
+  },
+  "intro": "French Pop & Yé-yé: 18 album essenziali.",
+  "albums": [
+    {
+      "artist": "Françoise Hardy",
+      "title": "Tous les garçons et les filles",
+      "year": 1962,
+      "country": "fr",
+      "blurb": "L'esordio con l'omonimo tormentone: la malinconia elegante del yé-yé.",
+      "startHere": true,
+      "id": "francoise-hardy-tous-les-garcons-et-les-filles",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/EFFnf0bVPz-7GA9UOTAosHuMZq4Q_xPFphZMRd5j518/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDIz/NTA4LTE3NzIzNDEw/MDctMTcyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Françoise Hardy",
+      "title": "La question",
+      "year": 1971,
+      "country": "fr",
+      "blurb": "Album intimista con Tuca alla chitarra: il vertice artistico di Hardy.",
+      "startHere": true,
+      "id": "francoise-hardy-la-question",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/EO3HnS9W40Zw_KXg5ZjqvGpX6SLmbqPi3Ps06REITdo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMjg5/NzUtMTQ1OTQ2MDM1/NS01ODgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "France Gall",
+      "title": "Poupée de son",
+      "year": 1965,
+      "country": "fr",
+      "blurb": "Contiene 'Poupée de cire poupée de son' di Gainsbourg, vincitrice dell'Eurovision.",
+      "startHere": true,
+      "id": "france-gall-poupee-de-son",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/pmmrdX1TykLxMyoqg3gBRkmtJjuVbUhhv9uvkO5EiAM/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTA2/NzktMTI1ODM4Njk1/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jacques Dutronc",
+      "title": "Jacques Dutronc",
+      "year": 1966,
+      "country": "fr",
+      "blurb": "'Et moi, et moi, et moi': il dandy beat più ironico della scena parigina.",
+      "startHere": false,
+      "id": "jacques-dutronc-jacques-dutronc",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/dBzrTYstj33aRKKM2dOn62m0zP4kqzEP1diT1-QT0cI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQ0/NzMtMTczNTgyOTA1/NC0zNjQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jane Birkin & Serge Gainsbourg",
+      "title": "Jane Birkin - Serge Gainsbourg",
+      "year": 1969,
+      "country": "fr",
+      "blurb": "Contiene 'Je t'aime... moi non plus': il duetto più scandaloso degli anni '60.",
+      "startHere": false,
+      "id": "jane-birkin-serge-gainsbourg-jane-birkin-serge-gainsbourg",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/aTiaVVgZRw-Tmd8HsAWuA8HHxFtKgtc5aZBmVLkS9vc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDgy/OC0xMTY4Mjg3MjE3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michel Polnareff",
+      "title": "Love Me, Please Love Me",
+      "year": 1966,
+      "country": "fr",
+      "blurb": "La title track e 'La poupée qui fait non': pop barocco e voce d'angelo.",
+      "startHere": false,
+      "id": "michel-polnareff-love-me-please-love-me",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/-BxELLhc89bHQU3TDT8wZi_RbncQHrYM0bz-qvUv8vc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODE1/MzItMTMxODUxOTcy/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Serge Gainsbourg",
+      "title": "Initials B.B.",
+      "year": 1968,
+      "country": "fr",
+      "blurb": "Pop-orchestrale con 'Bonnie and Clyde': il ponte verso Melody Nelson.",
+      "startHere": false,
+      "id": "serge-gainsbourg-initials-b-b",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/10L67dSN6LR66pIkaQ2394M8iefpP30m2I9uyjVgQ2k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2OTk4/NzMtMTQ2ODQzMTA5/MC02MTM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Françoise Hardy",
+      "title": "Comment te dire adieu",
+      "year": 1968,
+      "country": "fr",
+      "blurb": "La title track adattata da Gainsbourg: chic assoluto della fine yé-yé.",
+      "startHere": false,
+      "id": "francoise-hardy-comment-te-dire-adieu",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/j25o4WtQP0EIYZg6TzT18MRfwdoIp3181AcDTuVRja8/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDYy/NTgtMTUxNDQ3NzAw/MS0yMjkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Phoenix",
+      "title": "Wolfgang Amadeus Phoenix",
+      "year": 2009,
+      "country": "fr",
+      "blurb": "'1901' e '1979': pop-rock francese elegante che conquista il mondo.",
+      "startHere": false,
+      "id": "phoenix-wolfgang-amadeus-phoenix",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/IUWYABKsnVcjc3lMdlz5mf1GHWIKp9cU5yCde7ZCADo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDY2/ODQtMTQwMjY0NTYy/Ny02NTAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Christophe",
+      "title": "Les Mots bleus",
+      "year": 1974,
+      "country": "fr",
+      "blurb": "La title track è un capolavoro di pop sofisticato e sussurrato.",
+      "startHere": false,
+      "id": "christophe-les-mots-bleus",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/RuLlOiQ-ggAO_pxwh9-2PYQheV-CjwWrsr9rgZszryE/rs:fit/g:sm/q:90/h:441/w:441/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NTM0/MTAtMTM3Mzk3ODA3/MC00Njg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sylvie Vartan",
+      "title": "Sylvie",
+      "year": 1962,
+      "country": "fr",
+      "blurb": "L'esordio della regina del twist francese e icona degli 'idoles des jeunes'.",
+      "startHere": false,
+      "id": "sylvie-vartan-sylvie",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/i1g5glKXQFwSNuOwCj4qtsNAZv3RjJISr6GFbcPvIiU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NDQz/OTctMTU3NzAyNTQ5/My03Mjg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Brigitte Bardot",
+      "title": "Brigitte Bardot Show 67",
+      "year": 1968,
+      "country": "fr",
+      "blurb": "Colonna sonora del suo speciale TV: 'Harley Davidson' e pop glamour.",
+      "startHere": false,
+      "id": "brigitte-bardot-brigitte-bardot-show-67",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/n1KTqlI8vzNWfdRUiC_mejYS4MqFtH1pxrDkLyGYR6o/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTQ5/ODgtMTM1MTcyNjQ0/Ni03ODk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "France Gall",
+      "title": "1968",
+      "year": 1968,
+      "country": "fr",
+      "blurb": "Contiene 'Nous ne sommes pas des anges': la fase psichedelica della Gall.",
+      "startHere": false,
+      "id": "france-gall-1968",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5z3DnTLNbNt5WDOPuBs8ItaA1jLY7B5pjKs525S3dQo/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDk0/MTUtMTYxNjQzOTU2/Ni0yNTUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dutronc",
+      "title": "Il est cinq heures",
+      "year": 1968,
+      "country": "fr",
+      "blurb": "Contiene 'Il est cinq heures, Paris s'éveille': istantanea della città all'alba.",
+      "startHere": false,
+      "id": "dutronc-il-est-cinq-heures",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/8j-BwtlXcloe2DoLITgrmrnwfdNDkc8Ug98geoHkn9s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzOTUx/ODUtMTUzNDYzNDg3/Mi04ODM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nino Ferrer",
+      "title": "Enregistrement public",
+      "year": 1966,
+      "country": "fr",
+      "blurb": "Soul e r&b francese: 'Mirza' e 'Les Cornichons', il lato groovy del beat.",
+      "startHere": false,
+      "id": "nino-ferrer-enregistrement-public",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/prZBzPBWQidbP2sBBcfDDVV28LffThba1RKIJjinKxg/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTY2/NzItMTQyNzY0NTM2/Ni04ODYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jacno",
+      "title": "Rectangle",
+      "year": 1979,
+      "country": "fr",
+      "blurb": "Synth-pop minimale pionieristico: ponte tra yé-yé ed elettronica francese.",
+      "startHere": false,
+      "id": "jacno-rectangle",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/3GC3IwLwVWuo7dEpSegX5jA4mytv_qU4I-J5X9BG8F0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDMz/NS0xNDMwMDQ2NTYw/LTM2NDYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Cœur de pirate",
+      "title": "Cœur de pirate",
+      "year": 2008,
+      "country": "fr",
+      "blurb": "Pop-piano che rilancia il fascino della chanson femminile contemporanea.",
+      "startHere": false,
+      "id": "coeur-de-pirate-coeur-de-pirate",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/dnhTrui_DFWvpWfuoBwhIuh-KHQFCVjpOrUrvyg3Jcg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTMx/NjYzLTE1MTEwMzYw/NTQtNzg5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chantal Goya",
+      "title": "C'est bien Bernard",
+      "year": 1966,
+      "country": "fr",
+      "blurb": "Icona minore del yé-yé, apparsa in 'Masculin féminin' di Godard.",
+      "startHere": false,
+      "id": "chantal-goya-c-est-bien-bernard",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7d/02/2e/7d022e2e-81e2-9b53-20c0-21fcfddec35f/3663729140142_cover.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/cest-guignol/1542088987"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "indie-folk-2010s",
+  "title": "2010's Indie Folk",
+  "family": "folk",
+  "palette": {
+    "bg": "#e57368",
+    "accent": "#b71c1c",
+    "fg": "#280808"
+  },
+  "intro": "The decade folk got devastating again: from the flannel revival to bedroom confessionals. Warning labels apply — some of these records are not for the faint of heart.",
+  "albums": [
+    {
+      "id": "helplessness-blues",
+      "artist": "Fleet Foxes",
+      "title": "Helplessness Blues",
+      "year": 2011,
+      "country": "us",
+      "blurb": "At the height of the indie-folk revival that brought flannel and Urban Outfitters vinyl, Fleet Foxes crushed it: chamber folk, progressive song structures, heart-pulling lyricism, existential metaphors and addicting hooks.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/helplessness-blues/425059566",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/06/04/db/0604db2a-2970-19e1-c550-21b2cf87dec1/098787088861.png/600x600bb.jpg"
+    },
+    {
+      "id": "carrie-and-lowell",
+      "artist": "Sufjan Stevens",
+      "title": "Carrie & Lowell",
+      "year": 2015,
+      "country": "us",
+      "blurb": "Estranged family, failed relationships, mental health: Stevens' 2015 album is as intimate, heartfelt, and soul-crushing as it gets.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/carrie-lowell-live/1227779973",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music91/v4/6b/20/6a/6b206ac1-e1b5-316d-334d-59df7b727fb6/656605613666.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "stranger-in-the-alps",
+      "artist": "Phoebe Bridgers",
+      "title": "Stranger in the Alps",
+      "year": 2017,
+      "country": "us",
+      "blurb": "A phenomenal debut by a young-beyond-her-years songwriter: starkness with subtle humor, and a voice that rises and falls like mainstream pop but cuts much deeper.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/2997ab06ce41e0f172ae8033259daf53/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "i-love-you-honeybear",
+      "artist": "Father John Misty",
+      "title": "I Love You, Honeybear",
+      "year": 2015,
+      "country": "us",
+      "blurb": "The former Fleet Foxes drummer is deeply honest and refreshingly self-aware, mockingly recounting his own romantic journey while questioning the very concept of love.",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/4fe63fc7fe849f76e176b9c482e1d33a/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "bon-iver",
+      "artist": "Bon Iver",
+      "title": "Bon Iver, Bon Iver",
+      "year": 2011,
+      "country": "us",
+      "blurb": "In 2011 everyone was swooning over the heavily anticipated project by darling Justin Vernon — and for good reason. An indie folk classic.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/1457f0d27076538d484625fa706541b7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "rocket",
+      "artist": "(Sandy) Alex G",
+      "title": "Rocket",
+      "year": 2017,
+      "country": "us",
+      "blurb": "The prolific Bandcamp maestro's wonderfully crafted folk-driven album — for many, the entry point to the artist, and one of his best. It splits itself into many layers of folklore.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Z3w2svSZ5-Z3jxKCcPETN-9kHd5WF6-qbTN3atXVlFw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDYx/MDA5LTE1MDU2NzI5/NDAtNTIwOS5qcGVn.jpeg"
+    },
+    {
+      "id": "a-sides",
+      "artist": "Adrianne Lenker & Buck Meek",
+      "title": "a-sides",
+      "year": 2018,
+      "country": "us",
+      "blurb": "More than a musical partnership — a singular human split across two intersecting train tracks. Dueling harmonies and palpable human emotion, before Big Thief.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/a-sides-and-b-sides/1852542218",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/17/0a/56170a72-adfd-06cd-04e1-f46259d1d12e/191400089860.png/600x600bb.jpg"
+    },
+    {
+      "id": "break-mirrors",
+      "artist": "Blake Mills",
+      "title": "Break Mirrors",
+      "year": 2010,
+      "country": "us",
+      "blurb": "The guitar virtuoso composed some of the most underrated folk tunes of the decade: straightforward pop songs merged with heartbreaking lyricism and cutting wit. Powerful, singular, overlooked.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/GeEw8r7uLmn8PtAdvCb-aFQeQfrsH-z_LFOQF673DdQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTE3/OTktMTQ5NzkzMDMw/NC0yOTkyLmpwZWc.jpeg"
+    },
+    {
+      "id": "burn-your-fire",
+      "artist": "Angel Olsen",
+      "title": "Burn Your Fire for No Witness",
+      "year": 2014,
+      "country": "us",
+      "blurb": "The breakout album: Olsen revamped a lo-fi folk sound with the help of esteemed producer John Congleton. The touch of country heightens the folky foundation.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/burn-your-fire-for-no-witness/738001888",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/36/62/e63662cd-1f44-9ccb-2490-fd1d0090ba79/656605224466.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "on-your-own-love-again",
+      "artist": "Jessica Pratt",
+      "title": "On Your Own Love Again",
+      "year": 2015,
+      "country": "us",
+      "blurb": "There is something so soothing and distinctive about Pratt's fairy-esque, nasally high-pitched timbre — cut from the cloth of the music gods. A transcendental album.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/on-your-own-love-again/1785241792",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/03/1a/94031af0-f128-9818-2966-c23bb8d93221/539774.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "ufof",
+      "artist": "Big Thief",
+      "title": "U.F.O.F.",
+      "year": 2019,
+      "country": "us",
+      "blurb": "They are a family, and we are here to merely consume what they create. Adrianne's songwriting is vulnerable beyond comprehension.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/u-f-o-f/1452026004",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/71/2b/c2712ba8-9fb4-da63-6b2a-f1f25275e9e6/Big_Thief_UFOF.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "smoke-ring-for-my-halo",
+      "artist": "Kurt Vile",
+      "title": "Smoke Ring for My Halo",
+      "year": 2011,
+      "country": "us",
+      "blurb": "There's an edge to Vile's hazy tracks: brash humor pulled from self-doubt and cynicism, honed by the gnarliest guitar playing you've heard on a folk album.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/smoke-ring-for-my-halo/1589215720",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/31/e9/33/31e933fa-17bd-7446-3278-dabd1df2a516/744861093855.png/600x600bb.jpg"
+    },
+    {
+      "id": "a-crow-looked-at-me",
+      "artist": "Mount Eerie",
+      "title": "A Crow Looked at Me",
+      "year": 2017,
+      "country": "us",
+      "blurb": "Arguably the most tragic album in existence, recorded directly after the death of Phil Elverum's wife Geneviève Castrée. Zero inhibition between the true experience of grief and the record.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/75b9f63a3afc3686b1cee2f1cd30f5e4/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "if-blue-could-be-happiness",
+      "artist": "Florist",
+      "title": "If Blue Could Be Happiness",
+      "year": 2017,
+      "country": "us",
+      "blurb": "A stark, ethereal album where Emily Sprague confronts all the tropes of folk — grief, death, relationships — communicating naturalist beauty in a world of over-connected insincerity.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/if-blue-could-be-happiness/1505811811",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/20/d8/b2/20d8b2ae-b10a-02bb-4476-8467b358974e/811774028233.jpg/600x600bb.jpg"
+    }
+  ]
+}

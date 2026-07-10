@@ -1,0 +1,307 @@
+{
+  "id": "synth-pop",
+  "title": "Synth-pop",
+  "family": "pop",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Synth-pop: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "The Human League",
+      "title": "Dare",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Il synth-pop diventa pop totale: Don't You Want Me e produzione Rushent.",
+      "startHere": true,
+      "id": "the-human-league-dare",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/kbaFQ0fqG_TF99Cn7IPM1tJYWiVL4cMp1M5s6UuTiww/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzI5/LTE2ODcxODc4MDgt/MzQ3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Depeche Mode",
+      "title": "Violator",
+      "year": 1990,
+      "country": "gb",
+      "blurb": "Cupezza, blues elettronico e hit perfette: la maturità del genere.",
+      "startHere": true,
+      "id": "depeche-mode-violator",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DTZx33OqUlUowjvskQDAhExfHXlkaULg9vFSA0iUQys/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTA1/LTE2NjYyMDQ3Mzgt/OTUzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Orchestral Manoeuvres in the Dark",
+      "title": "Architecture & Morality",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Malinconia corale e sperimentazione: il synth-pop più emozionante.",
+      "startHere": true,
+      "id": "orchestral-manoeuvres-in-the-dark-architecture-morality",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/hvMMYBukx07n0rcDFgVqEZG__rCx8DmC4fm6x0vBtvo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDMx/LTE0NjYzNDc4MTgt/NDg5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Soft Cell",
+      "title": "Non-Stop Erotic Cabaret",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Squallore e cabaret elettronico: Tainted Love è solo l'inizio.",
+      "startHere": true,
+      "id": "soft-cell-non-stop-erotic-cabaret",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/JhcRmWYx8vCQKbJgblZHAq--7hzWf8USIEpCVZ_UJ3E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODg3/Ny0xNTI0ODA5MjQ4/LTIwMDMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Depeche Mode",
+      "title": "Black Celebration",
+      "year": 1986,
+      "country": "gb",
+      "blurb": "La svolta notturna: atmosfera prima delle hit.",
+      "startHere": false,
+      "id": "depeche-mode-black-celebration",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/v7LI-YdzwcHc5dpEuf_fzZtHIG9SCt0v8tSxfqm6mtw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzky/Mi0xNTM3NTYwMzEx/LTQ3ODEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Tubeway Army",
+      "title": "Replicas",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Androidi e Moog: Numan porta la fantascienza in classifica.",
+      "startHere": false,
+      "id": "tubeway-army-replicas",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/GV8UevBavnD9UjuzVRtPgD0Lsmt5FEkEPtKXki4Rtcg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjM1/LTE0ODUyODY1ODQt/OTA2NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Yazoo",
+      "title": "Upstairs at Eric's",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "Clarke e la voce soul di Alison Moyet: sintesi perfetta uomo-macchina.",
+      "startHere": false,
+      "id": "yazoo-upstairs-at-eric-s",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/GhkWChE7Hf4J8d7wJQ3EqfGx574OZejutjOEGL__yFM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MjMw/LTE1Mjg1NjEwMTYt/NTg4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pet Shop Boys",
+      "title": "Actually",
+      "year": 1987,
+      "country": "gb",
+      "blurb": "Ironia, classe e critica sociale in formato hit: il duo al vertice.",
+      "startHere": false,
+      "id": "pet-shop-boys-actually",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/8MNHisqalU-ieJ86Lk6M5af2JC47g8w0UvrbXNalCgk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODkz/LTE3MDEyNjQ4OTEt/Mzk2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "New Order",
+      "title": "Power, Corruption & Lies",
+      "year": 1983,
+      "country": "gb",
+      "blurb": "Dal lutto Joy Division alla pista: basso, sequencer e melodia.",
+      "startHere": false,
+      "id": "new-order-power-corruption-lies",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/yKMGeDJfpgVwKT5GVsipPsSsLzl9sJzY6T3m_RLY0cs/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODQ4/LTExNjkzMDU4NDku/anBlZw.jpeg"
+    },
+    {
+      "artist": "Eurythmics",
+      "title": "Sweet Dreams (Are Made of This)",
+      "year": 1983,
+      "country": "gb",
+      "blurb": "Il riff sintetico più riconoscibile del decennio e la voce di Annie Lennox.",
+      "startHere": false,
+      "id": "eurythmics-sweet-dreams-are-made-of-this",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/2O7aPTeeAAfe_AWT4e6XDZzJKjrQAijPAFapXmiW4rk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDQz/MC0xMzY2MTUwNDI3/LTg3MDcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Pet Shop Boys",
+      "title": "Behaviour",
+      "year": 1990,
+      "country": "gb",
+      "blurb": "Il loro disco più malinconico e amato dalla critica.",
+      "startHere": false,
+      "id": "pet-shop-boys-behaviour",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/yLDeLHnFPZmfiMHMJypyUhJ2i8KHC_A-S8RjLnvIj-Y/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTc3/ODUtMTQ2NDc3MzQ0/Mi0yNDk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Depeche Mode",
+      "title": "Music for the Masses",
+      "year": 1987,
+      "country": "gb",
+      "blurb": "Il ponte tra culto europeo e stadi americani.",
+      "startHere": false,
+      "id": "depeche-mode-music-for-the-masses",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/NQ433_y3ASq5JzNNR73WPxmkUBjRBoLWhGZOcrjkg8o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MjUy/LTEzNjAzNzgyMjMt/ODA1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Heaven 17",
+      "title": "Penthouse and Pavement",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Funk elettronico e satira del capitale: la costola colta della League.",
+      "startHere": false,
+      "id": "heaven-17-penthouse-and-pavement",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Ztn6iWlB5JOh39R9OffK9YUPmyrOKmNJimrYOHt0v40/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Njk3/LTEyMTIyMjc4NDEu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Thomas Dolby",
+      "title": "The Golden Age of Wireless",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "Synth-pop da inventore eccentrico, tra scienza e melodia.",
+      "startHere": false,
+      "id": "thomas-dolby-the-golden-age-of-wireless",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5PJW0A-gkHKsn7OHyBnsA44mrAotK4XJJIGgF81nFG4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTc4/ODAtMTY1NjM1NzU1/MC04MDY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Buggles",
+      "title": "The Age of Plastic",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Video Killed the Radio Star: il futuro annunciato con il sorriso.",
+      "startHere": false,
+      "id": "the-buggles-the-age-of-plastic",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/LZiAbFXw1g0theGARPd96DXFRGemh9DSNLvvK0fJ4SM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzM3/NjQ1LTE1ODY5NDEw/MjktNjA5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Foxx",
+      "title": "Metamatic",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Freddezza ballardiana assoluta: il synth-pop più scarno e grigio.",
+      "startHere": false,
+      "id": "john-foxx-metamatic",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/h1gYB_h8RLUrVRIeBNkbjYYO-zI-eLloVxgpQXdFjxA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MzM4/LTE1Mzg1NjE0MzEt/NjMzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Erasure",
+      "title": "The Innocents",
+      "year": 1988,
+      "country": "gb",
+      "blurb": "Vince Clarke terza vita: melodie infallibili e voce gospel-pop.",
+      "startHere": false,
+      "id": "erasure-the-innocents",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/WAy37616rAksOF9zaxzZK1hgqw5Thn-rYe22UiVUUu4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY1/OC0xNjU3MTYyNTA4/LTc1MjYuanBlZw.jpeg"
+    },
+    {
+      "artist": "a-ha",
+      "title": "Hunting High and Low",
+      "year": 1985,
+      "country": "no",
+      "blurb": "Take On Me e un songwriting più cupo di quanto ricordi il pubblico.",
+      "startHere": false,
+      "id": "a-ha-hunting-high-and-low",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/5TGFb2Im7lYvW5QTqbtqHCsdFtOYx5XPSqAbRGH4iko/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjIy/Ni0xMzExMzE0MjQ0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alphaville",
+      "title": "Forever Young",
+      "year": 1984,
+      "country": "de",
+      "blurb": "Inni sintetici da guerra fredda: l'Europa continentale risponde.",
+      "startHere": false,
+      "id": "alphaville-forever-young",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/yysP0G8jRKuc29D1KYnPlDwM1i5SyoLSU28F2VSf9sM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzYy/Mi0xNDEwNDMyNTU1/LTMxOTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Chvrches",
+      "title": "The Bones of What You Believe",
+      "year": 2013,
+      "country": "gb",
+      "blurb": "Il revival anni dieci fatto meglio: pugni di melodia digitale.",
+      "startHere": false,
+      "id": "chvrches-the-bones-of-what-you-believe",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/KKj3ZfsgShFe4XEc0zPARBlK4Wet6MEWUU4gAECEfqk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDM4/MzItMTU4MDU2NzYz/NC0zMzI2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Orchestral Manoeuvres in the Dark",
+      "title": "Dazzle Ships",
+      "year": 1983,
+      "country": "gb",
+      "blurb": "Il suicidio commerciale diventato classico: collage e nostalgia radiofonica.",
+      "startHere": false,
+      "id": "orchestral-manoeuvres-in-the-dark-dazzle-ships",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/W49iHzrakZCgth6KyP21vHxkuLo_jxNinlqyZ35DTGA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MzA2/Ni0xNDY0Nzc3MDA0/LTg1NjAuanBlZw.jpeg"
+    }
+  ]
+}

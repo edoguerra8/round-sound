@@ -1,0 +1,319 @@
+{
+  "id": "fado",
+  "title": "Fado",
+  "family": "europe",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Fado: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Amália Rodrigues",
+      "title": "Amália at the Olympia",
+      "year": 1957,
+      "country": "pt",
+      "blurb": "Il concerto parigino che lanciò la Rainha do Fado nel mondo.",
+      "startHere": true,
+      "id": "amalia-rodrigues-amalia-at-the-olympia",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/o0bL8H-szJfAjYxc1imMB6K6t0Gmq1Q3ohuyNOefhFA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODU2/NzItMTQwNTM3MTU0/Ni02NjAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Amália Rodrigues",
+      "title": "Busto",
+      "year": 1962,
+      "country": "pt",
+      "blurb": "Con le musiche di Alain Oulman: 'Estranha forma de vida', vertice del fado castiço.",
+      "startHere": true,
+      "id": "amalia-rodrigues-busto",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/JYgJLVyLJGcvtRJ55fHOPQD3acfxQBsICLrJpeZRfdg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzUx/ODQwLTE1NjYyOTM0/NDQtMjQ0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Amália Rodrigues",
+      "title": "Com que voz",
+      "year": 1970,
+      "country": "pt",
+      "blurb": "Poesie di Camões cantate: il fado si eleva ad alta letteratura.",
+      "startHere": true,
+      "id": "amalia-rodrigues-com-que-voz",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/3GzdjlYfPi_9Yo80Rjvb8G7UuoMfsKEtgyQDCEkz8vg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTA2/NDQtMTMyNjkwMTc1/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carlos do Carmo",
+      "title": "Um Homem na Cidade",
+      "year": 1977,
+      "country": "pt",
+      "blurb": "Fado urbano su testi di José Carlos Ary dos Santos: il fado di Lisbona moderno.",
+      "startHere": true,
+      "id": "carlos-do-carmo-um-homem-na-cidade",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/_MxVK_NzTQEt7r7udQIkDqbbklByuVlxuA51s1tfZuM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjM4/MzctMTU4MjM3OTc2/OS00NjEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mariza",
+      "title": "Fado em Mim",
+      "year": 2001,
+      "country": "pt",
+      "blurb": "L'esordio che rilancia il fado nel nuovo millennio: 'Ó gente da minha terra'.",
+      "startHere": true,
+      "id": "mariza-fado-em-mim",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GHWYsnjUkV-QPGcbRNO_PkGxU2a13T4BRAhzN9zh_YQ/rs:fit/g:sm/q:90/h:500/w:497/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjk4/ODgtMTE4OTgwNDEw/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Amália Rodrigues",
+      "title": "Gostava de ser quem era",
+      "year": 1980,
+      "country": "pt",
+      "blurb": "Album maturo dell'ultima grande Amália: intensità intatta.",
+      "startHere": false,
+      "id": "amalia-rodrigues-gostava-de-ser-quem-era",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/zxAnPaS9jSZhZKPYG9nUOVVoya4WK47hmGVHqSdjsaU/rs:fit/g:sm/q:90/h:280/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjY4/MTktMTM0MjY0MzAy/NS02MTQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carlos do Carmo",
+      "title": "Um Homem no País",
+      "year": 1983,
+      "country": "pt",
+      "blurb": "Ritratto del Portogallo post-rivoluzione: il fado si fa coscienza civile.",
+      "startHere": false,
+      "id": "carlos-do-carmo-um-homem-no-pais",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ZUnifJGZU-4Qo_6z28tYGRMDUUWUv4-uEnl5n6Li1kM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTg0/MTktMTY2MDQ5NTk2/MC05MjM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mariza",
+      "title": "Transparente",
+      "year": 2005,
+      "country": "pt",
+      "blurb": "Arrangiamenti orchestrali di Jaques Morelenbaum: fado sontuoso e globale.",
+      "startHere": false,
+      "id": "mariza-transparente",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/MN51IepYftCgtnNKp_qpI3rr3z3uqre0LP3lc4kh740/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODk3/OTktMTU1ODIzMzc5/OS04MDI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mísia",
+      "title": "Garras dos Sentidos",
+      "year": 1998,
+      "country": "pt",
+      "blurb": "Fado d'autore che dialoga con poeti contemporanei: eleganza e ricerca.",
+      "startHere": false,
+      "id": "misia-garras-dos-sentidos",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/x7ZUTSZHNELJouIGK91zlTN9giTk9YCJQWJzWo1_RSo/rs:fit/g:sm/q:90/h:586/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzY5/MDAtMTQ1NDY5Nzky/Mi00NDMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Camané",
+      "title": "Uma Noite de Fados",
+      "year": 1995,
+      "country": "pt",
+      "blurb": "L'esordio del più grande fadista maschile della sua generazione.",
+      "startHere": false,
+      "id": "camane-uma-noite-de-fados",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/KNQrB0ttFJfw2qn82qSBSsgkzSjyCcr6-FkgtISlsgY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzOTU1/NjAtMTQ3OTgxNzgy/MC0yODI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dulce Pontes",
+      "title": "Lágrimas",
+      "year": 1993,
+      "country": "pt",
+      "blurb": "'Canção do Mar' porta il fado nel mondo con arrangiamenti moderni.",
+      "startHere": false,
+      "id": "dulce-pontes-lagrimas",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/t46sXcwT4Mm-UlDazNu4Z6VHhqJ6S1KYvqHP8BXOZ74/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MjA4/MTgtMTQ0ODEyODE4/Ny03OTE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ana Moura",
+      "title": "Desfado",
+      "year": 2012,
+      "country": "pt",
+      "blurb": "Fado che flirta con pop e soul: il disco di fado più venduto di sempre in Portogallo.",
+      "startHere": false,
+      "id": "ana-moura-desfado",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/DYKmddC5q1o-fCMaOLbAsN91nhjnZV7w-uC-EBdhACc/rs:fit/g:sm/q:90/h:219/w:220/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MDE0/MzAtMTQ0Mjc3ODAx/OC0xOTYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carminho",
+      "title": "Fado",
+      "year": 2009,
+      "country": "pt",
+      "blurb": "L'esordio della giovane fadista più promettente: purezza e sentimento.",
+      "startHere": false,
+      "id": "carminho-fado",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/1vpoK0bCDGt2DM6-kHdgL-WYZsCPZIapXfRyyQDkO2Y/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODYz/MTQtMTI1Njg0OTE4/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Alfredo Marceneiro",
+      "title": "The Fabulous Marceneiro",
+      "year": 1961,
+      "country": "pt",
+      "blurb": "Il patriarca del fado di taberna: stile e fraseggio inimitabili.",
+      "startHere": false,
+      "id": "alfredo-marceneiro-the-fabulous-marceneiro",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/JndP8bEKVOCO8eqtlbg_zHPI5dZ4M8T-UGwVBOTaNF8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzOTQy/MTAtMTcxMjQyMTUy/My00MDgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "António Zambujo",
+      "title": "Outro Sentido",
+      "year": 2007,
+      "country": "pt",
+      "blurb": "Fado che incontra il jazz e la bossa: la voce maschile più innovativa.",
+      "startHere": false,
+      "id": "antonio-zambujo-outro-sentido",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/18y_TD3YDWvtAWPwOH-O2cmnNFxfbK_aWnUVVpkTiLY/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2ODU2/MDQtMTM5OTg5MDg3/Ni0xODY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cristina Branco",
+      "title": "O Descobridor",
+      "year": 2002,
+      "country": "pt",
+      "blurb": "Voce cristallina e repertorio raffinato del nuovo fado femminile.",
+      "startHere": false,
+      "id": "cristina-branco-o-descobridor",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/seQMOr6VFatnwxYIu7244m6T3cRMvQZ8j58KgwKaboQ/rs:fit/g:sm/q:90/h:410/w:461/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTg5/NjUtMTI1NDU2Mjk4/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Katia Guerreiro",
+      "title": "Fado Maior",
+      "year": 2001,
+      "country": "pt",
+      "blurb": "Voce potente e ortodossa: erede diretta della tradizione amaliana.",
+      "startHere": false,
+      "id": "katia-guerreiro-fado-maior",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Pnr3KximZARczWJwRJ2OANdtPmO6xuQ-aVHslYBPYRs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDYw/ODQtMTYwOTE3NTkw/OS02MDQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Amália Rodrigues",
+      "title": "Amália Canta Portugal",
+      "year": 1965,
+      "country": "pt",
+      "blurb": "Amália interpreta il folklore regionale portoghese oltre il fado.",
+      "startHere": false,
+      "id": "amalia-rodrigues-amalia-canta-portugal",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ZEim_CCknAM7GUZ0LaiFBlPoC0HliCIxKMnNxD5RS3Q/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNDIx/NjQtMTQzOTMyODg2/My0yNTQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fernando Maurício",
+      "title": "O Rei do Fado",
+      "year": 1998,
+      "country": "pt",
+      "blurb": "Il 're del fado castiço' del quartiere di Mouraria: purezza tradizionale.",
+      "startHere": false,
+      "id": "fernando-mauricio-o-rei-do-fado",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Aldina Duarte",
+      "title": "Apenas o Amor",
+      "year": 2004,
+      "country": "pt",
+      "blurb": "Fadista rigorosa e purista: il fado nudo, senza compromessi.",
+      "startHere": false,
+      "id": "aldina-duarte-apenas-o-amor",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/0Iunmqe4sTvbEAqvBxo6_BFPNJlDPEzCca_Lz-OYK40/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDEy/NzMtMTQ3Nzc0OTEx/Ny0yNTE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Amália Rodrigues",
+      "title": "Amália / Vinicius",
+      "year": 1970,
+      "country": "pt",
+      "blurb": "Incontro col brasiliano Vinicius de Moraes: fado e saudade lusofona.",
+      "startHere": false,
+      "id": "amalia-rodrigues-amalia-vinicius",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/R5JfXPDz9vlL-WEENX2UrInzuFaXHU7yhPuPs_05UKw/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyODU4/OTctMTQ1ODY1MDk5/Ni03OTMwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gonçalo Salgueiro",
+      "title": "Ser de Ninguém",
+      "year": 2006,
+      "country": "pt",
+      "blurb": "Voce drammatica del fado maschile contemporaneo, erede di Amália.",
+      "startHere": false,
+      "id": "goncalo-salgueiro-ser-de-ninguem",
+      "grid": {
+        "col": 2,
+        "row": 5
+      }
+    }
+  ]
+}

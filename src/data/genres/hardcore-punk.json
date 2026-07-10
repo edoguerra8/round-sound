@@ -1,0 +1,307 @@
+{
+  "id": "hardcore-punk",
+  "title": "Hardcore Punk",
+  "family": "punk",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Hardcore Punk: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Black Flag",
+      "title": "Damaged",
+      "year": 1981,
+      "country": "us",
+      "blurb": "Arriva Rollins e la rabbia diventa metodo: l'album cardine dell'hardcore",
+      "startHere": true,
+      "id": "black-flag-damaged",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/tuP0nWB-DXzINUKh-dqaupL72gx7D-VsnNgAQax4IW8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MTE1/Mi0xNjg4MzAxMjQ0/LTc2MTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Bad Brains",
+      "title": "Bad Brains",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Rastafariani di Washington a velocità impossibile: tecnica e furia mai eguagliate",
+      "startHere": true,
+      "id": "bad-brains-bad-brains",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/yooMgP17qNp3BpKAmIl5mAKmQZsYMo9lNlxFd0DeODw/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzU0/MzItMTM0OTc3NzI5/OC0yMDQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dead Kennedys",
+      "title": "Fresh Fruit for Rotting Vegetables",
+      "year": 1980,
+      "country": "us",
+      "blurb": "Surf avvelenato e satira di Jello Biafra: l'hardcore con il cervello acceso",
+      "startHere": true,
+      "id": "dead-kennedys-fresh-fruit-for-rotting-vegetables",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/qMWJ4rLTV-uKmvycINs5OOZIVwZe9I6SbcLd_9sN83U/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjU2/OC0xMTQxNjcxNzcy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Minor Threat",
+      "title": "Out of Step",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Straight edge e brevità assoluta: l'etica DIY di Washington in 21 minuti",
+      "startHere": true,
+      "id": "minor-threat-out-of-step",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/SgylIAjrfZ4mqRUUwMBr7UTAH74iSm9_NHdLqfbxKyQ/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjc5/NzktMTY2MjA0MDA4/MC04OTU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Circle Jerks",
+      "title": "Group Sex",
+      "year": 1980,
+      "country": "us",
+      "blurb": "Quattordici brani in quindici minuti: il metabolismo dell'hardcore di LA",
+      "startHere": false,
+      "id": "circle-jerks-group-sex",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/RiU3Nm5h7yuaqBy25VFwhn6qKAjYs40PA-oe1RqfI60/rs:fit/g:sm/q:90/h:397/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDQ0/NjUtMTI5ODgxMTc5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Germs",
+      "title": "(GI)",
+      "year": 1979,
+      "country": "us",
+      "blurb": "Darby Crash tra caos e poesia, produce Joan Jett: il primo LP hardcore",
+      "startHere": false,
+      "id": "germs-gi",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/WP8N7ln8-YkOnPVMSRlSS4tCfUUcqS-cElAwFeqZDWc/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDM2/NC0xMTcwMTQ4NDY1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Adolescents",
+      "title": "Adolescents",
+      "year": 1981,
+      "country": "us",
+      "blurb": "Melodia e nichilismo suburbano di Orange County: il blue album",
+      "startHere": false,
+      "id": "adolescents-adolescents",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/D1CibUqqSG9lF4WvGDqR37OipH0e3gb-h_y_V_TLVH8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTY5/NS0xNDQwNjIxNzk4/LTU5NzIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Agnostic Front",
+      "title": "Victim in Pain",
+      "year": 1984,
+      "country": "us",
+      "blurb": "NYHC anno zero: undici schegge che fondano una scena intera",
+      "startHere": false,
+      "id": "agnostic-front-victim-in-pain",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Cske9yIJ-d_kWPvXCXKODtCIHCrHKByx5csROb4jjf0/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDE2/MjYtMTI4MTk3NzE0/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cro-Mags",
+      "title": "The Age of Quarrel",
+      "year": 1986,
+      "country": "us",
+      "blurb": "Krishna e strada: il crossover newyorkese tra hardcore e metal al suo apice",
+      "startHere": false,
+      "id": "cro-mags-the-age-of-quarrel",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/cXhbJjelAiTj9JPyGQRi5SVtJu5_yZ2JQHgnnWTECa0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzIz/MzAtMTQ4MDQzNDQ4/Mi02MjQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bad Religion",
+      "title": "Suffer",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Melodia, armonie vocali e lessico da saggio: la rinascita del punk californiano",
+      "startHere": false,
+      "id": "bad-religion-suffer",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/On7Y7skemb1-1YrwmNlTmao0A_p_8iaRzT96l373p_8/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzI4/MzU4LTE1NzIzMTc0/MTUtMjc3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Black Flag",
+      "title": "My War",
+      "year": 1984,
+      "country": "us",
+      "blurb": "Lato B a tempo dimezzato: eresia sludge che genera grunge e doom",
+      "startHere": false,
+      "id": "black-flag-my-war",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/NBChb0TjLi7qhHgcr1WygixXSZqx5ODQtMzRPHqIW-w/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODky/NjctMTUyMjAyMzQy/NC0zMjMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dead Kennedys",
+      "title": "Plastic Surgery Disasters",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Più ambizioso e cupo del debutto: la satira si fa incubo",
+      "startHere": false,
+      "id": "dead-kennedys-plastic-surgery-disasters",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/GU0CoxSEIEqee4H1jOxAPzWQlJRitmJ7FMpYVtjcR_M/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjEx/MDQtMTI4NTMzODI3/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fear",
+      "title": "The Record",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Provocazione pura e riff tesissimi: odiosi di mestiere, perfetti",
+      "startHere": false,
+      "id": "fear-the-record",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/XPccq4AIBZgdr5FcUr4_fUPQ4pCGupyeCoafgtPQ9eI/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NTcz/MC0xMTc4NTczNzQ0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Suicidal Tendencies",
+      "title": "Suicidal Tendencies",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Institutionalized e paranoia da Venice: il ponte verso lo skate punk",
+      "startHere": false,
+      "id": "suicidal-tendencies-suicidal-tendencies",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YiJxER4gJEJFsB8rF_A-_M28w4LHc-0WjY91JVwn5mk/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzgx/OS0xNDQwNjA2NjM2/LTU3MzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Gorilla Biscuits",
+      "title": "Start Today",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Youth crew ottimista: positività e groove che definiscono un'era",
+      "startHere": false,
+      "id": "gorilla-biscuits-start-today",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/tjD4DyNAe4ZCeqDnDavNsEtPK026EsToCwINo0ydupc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDUx/Ni0xNTQ5ODQwMTky/LTUyMDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "7 Seconds",
+      "title": "The Crew",
+      "year": 1984,
+      "country": "us",
+      "blurb": "Positive hardcore da Reno: velocità e idealismo senza cinismo",
+      "startHere": false,
+      "id": "7-seconds-the-crew",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HDDjhzsXHw6mtPUnugRbF80cSAmJheeMl7tXiMhafJA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTg0/OC0xMzQwMzQ1MDAy/LTM1OTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Negative Approach",
+      "title": "Tied Down",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Detroit più cattiva di tutti: la voce di John Brannon come arma",
+      "startHere": false,
+      "id": "negative-approach-tied-down",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/BarAF4Djle858Xgz1qBBezc1bRQsW2H7bxklnPVKRU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjM5/MTYtMTM0MTMyNTU0/NC00OTk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Poison Idea",
+      "title": "Feel the Darkness",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Portland 1990: potenza e autodistruzione, l'hardcore diventato adulto",
+      "startHere": false,
+      "id": "poison-idea-feel-the-darkness",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/l0-tl_9HBs-PV9ymI5VFzj7_qgK8SU3VGgTfCYA-t4E/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTQ1/Ny0xMTczMTE2MTE2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Zero Boys",
+      "title": "Vicious Circle",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Indianapolis 1982: produzione nitida e hook, riscoperta essenziale",
+      "startHere": false,
+      "id": "zero-boys-vicious-circle",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/FSgqrUuibkRVSzBesodOpujRaVXl3Lnhac1xLb13qtU/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODYw/MDMtMTM3NjQyNjg3/My03NDc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Negazione",
+      "title": "Lo spirito continua",
+      "year": 1986,
+      "country": "it",
+      "blurb": "Torino 1986: l'hardcore italiano che l'Europa ci invidiava",
+      "startHere": false,
+      "id": "negazione-lo-spirito-continua",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/isU_WpBMD43Ba0krQxeuFG5tjhu018cTLc-UqvYonWM/rs:fit/g:sm/q:90/h:384/w:381/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjgz/OTktMTI3NTE4MDg1/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fucked Up",
+      "title": "David Comes to Life",
+      "year": 2011,
+      "country": "ca",
+      "blurb": "Rock opera hardcore: ambizione da concept e chitarre a strati",
+      "startHere": false,
+      "id": "fucked-up-david-comes-to-life",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/jFj5sTQmBjFnOehDDP1L4ACywaSj_8SUqdNWGJI2jsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTEy/OTUtMTUyNzU4OTUy/Ny01Mjk2LmpwZWc.jpeg"
+    }
+  ]
+}

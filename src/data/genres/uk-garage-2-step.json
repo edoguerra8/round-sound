@@ -1,0 +1,221 @@
+{
+  "id": "uk-garage-2-step",
+  "title": "UK Garage & 2-Step",
+  "family": "electronic",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "UK Garage & 2-Step: 15 album essenziali.",
+  "albums": [
+    {
+      "artist": "MJ Cole",
+      "title": "Sincere",
+      "year": 2000,
+      "country": "gb",
+      "blurb": "Il 2-step come alta sartoria: armonie soul e produzione impeccabile",
+      "startHere": true,
+      "id": "mj-cole-sincere",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/F2I95fE4ozjVlThavpSg69F6l8UY59QlyDfBtw-0MQM/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzgt/MTE1MTc0MjAxNy5q/cGVn.jpeg"
+    },
+    {
+      "artist": "Craig David",
+      "title": "Born to Do It",
+      "year": 2000,
+      "country": "gb",
+      "blurb": "La voce del garage: R&B britannico su swing 2-step, successo mondiale",
+      "startHere": true,
+      "id": "craig-david-born-to-do-it",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/JfOC6R6Im96zQmV4siGtNZC8V3xjL3BXGxM2l0S6RiI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTA3/MTIyLTE1MTc1NzQ0/ODItNzc4Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "AAVV",
+      "title": "Pure Garage",
+      "year": 2000,
+      "country": "gb",
+      "blurb": "Mixata da DJ EZ: la summa definitiva dell'era d'oro UKG",
+      "startHere": true,
+      "id": "aavv-pure-garage",
+      "grid": {
+        "col": 3,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Artful Dodger",
+      "title": "It's All About the Stragglers",
+      "year": 2000,
+      "country": "gb",
+      "blurb": "Re-Rewind e il 2-step da classifica: pop garage al punto giusto",
+      "startHere": false,
+      "id": "artful-dodger-it-s-all-about-the-stragglers",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/TD8jgG0fltNbrUpTQvv-3FJkwUFISHsSMQOhR-OJTFI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTU0/My0xNDY0MjYwNDU2/LTgyODcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Wookie",
+      "title": "Wookie",
+      "year": 2000,
+      "country": "gb",
+      "blurb": "Battle e il gospel del 2-step: il produttore più musicale della scena",
+      "startHere": false,
+      "id": "wookie-wookie",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/pFs64AjPhiZIBheqxMVEl7sWbGs08yk4NgA7DH--nDQ/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTg0/MDItMTIzMjQ5NTA2/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Todd Edwards",
+      "title": "Full On Vol. 1",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Il padrino del taglio vocale: da New Jersey la grammatica dell'UKG",
+      "startHere": false,
+      "id": "todd-edwards-full-on-vol-1",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/RkUd86AcqZIz8JYpIe1LpA8lN0DvqfsW3UoyjOjHh_A/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjg1/MC0xNTE1MzIwOTM1/LTE2OTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "So Solid Crew",
+      "title": "They Don't Know",
+      "year": 2001,
+      "country": "gb",
+      "blurb": "21 Seconds: il garage collettivo che anticipa il grime",
+      "startHere": false,
+      "id": "so-solid-crew-they-don-t-know",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/bkS6EdAL-dj70sJL19EGVAHK3hXFj7mwj82ZIyuCFSg/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTIy/OC0xMzI3MjU5MjEz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ms. Dynamite",
+      "title": "A Little Deeper",
+      "year": 2002,
+      "country": "gb",
+      "blurb": "Dal garage al Mercury: coscienza e melodia post-2-step",
+      "startHere": false,
+      "id": "ms-dynamite-a-little-deeper",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/uS9dD7tmbxYaprzr9ABFujTKLyAE4GYYP8d1hxyRjmU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTAw/MTgtMTQ2MDA0MjM5/OC01Mjk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "AAVV",
+      "title": "Sound of the Pirates",
+      "year": 2000,
+      "country": "gb",
+      "blurb": "Zed Bias mappa le radio pirata: il garage oscuro pre-dubstep",
+      "startHere": false,
+      "id": "aavv-sound-of-the-pirates",
+      "grid": {
+        "col": 4,
+        "row": 2
+      }
+    },
+    {
+      "artist": "MJ Cole",
+      "title": "Cut to the Chase",
+      "year": 2003,
+      "country": "gb",
+      "blurb": "Il mestiere di Sincere raffinato: 2-step adulto",
+      "startHere": false,
+      "id": "mj-cole-cut-to-the-chase",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/6TxT4I11rSzZKA5YkBV5gvoJf7IuL82PUjjhkEL0ZfE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTE1/OS0xNDQwMDkxOTE1/LTQ3MzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Katy B",
+      "title": "On a Mission",
+      "year": 2011,
+      "country": "gb",
+      "blurb": "Il revival UKG in formato popstar: scuola Rinse FM",
+      "startHere": false,
+      "id": "katy-b-on-a-mission",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/wfS5hgO6aXjSIFqALkavG5BOk50ibXGw1LsWFrn3hLY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjY5/NDktMTM2OTQ5ODM2/NS04MTE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tuff Jam",
+      "title": "Underground Frequencies Volume 1",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Speed garage documentato alla fonte: bassline e swing",
+      "startHere": false,
+      "id": "tuff-jam-underground-frequencies-volume-1",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YuNfafs6Q0xl2728gAGun9l_JRUT4eekJH9ucDRL6oQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODgy/LTEzMTQzNjUwMDEu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Oxide & Neutrino",
+      "title": "Execute",
+      "year": 2001,
+      "country": "gb",
+      "blurb": "Il lato crew e ruvido dell'UKG: sirene, bassi e attitudine",
+      "startHere": false,
+      "id": "oxide-neutrino-execute",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/eLSF947FTFM2yRexrZmsR9CxwABp8flxjcPaiUGxV_k/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTYy/Ny0xMzk3MTQ2NjIy/LTMxNjUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Mis-Teeq",
+      "title": "Lickin' on Both Sides",
+      "year": 2001,
+      "country": "gb",
+      "blurb": "R&B in swing 2-step: il garage nelle classifiche pop",
+      "startHere": false,
+      "id": "mis-teeq-lickin-on-both-sides",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/nIzSu6fazcJdIyuUvMTZMvUb8BDu5naqjl9QKhx0r54/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODMy/NTgtMTM5ODg3Njg4/OS0xMzAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "DJ Q",
+      "title": "Ineffable",
+      "year": 2014,
+      "country": "gb",
+      "blurb": "Bassline e nostalgia UKG: il revival del nord in formato album",
+      "startHere": false,
+      "id": "dj-q-ineffable",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YFslk9el2rCpd3ileRnILFSUqeJabck29l0g3q1EHL0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2OTI1/ODYtMTQwMDA4Mjc0/OC0xNDQyLmpwZWc.jpeg"
+    }
+  ]
+}

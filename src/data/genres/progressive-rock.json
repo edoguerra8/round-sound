@@ -1,0 +1,335 @@
+{
+  "id": "progressive-rock",
+  "title": "Progressive Rock",
+  "family": "rock",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Progressive Rock: 23 album essenziali.",
+  "albums": [
+    {
+      "artist": "King Crimson",
+      "title": "In the Court of the Crimson King",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Mellotron e apocalisse: l'atto di nascita ufficiale del prog",
+      "startHere": true,
+      "id": "king-crimson-in-the-court-of-the-crimson-king",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/QfxeBejAVmPV0FnND_gRRFw5Wao_4JBZ-tS5y2ZK06E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTY4/MTktMTc1ODQ2NDgz/My03OTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pink Floyd",
+      "title": "The Dark Side of the Moon",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Il concept sulla condizione umana: perfezione sonora senza pari",
+      "startHere": true,
+      "id": "pink-floyd-the-dark-side-of-the-moon",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1fwskTLM6cfxbdNmBDJ8expl6wab0tEgxvuloLIqKh8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyODc4/MDktMTQ3OTc1MzIz/Ni05NjE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Yes",
+      "title": "Close to the Edge",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "La forma-suite portata alla perfezione: il vertice tecnico del prog",
+      "startHere": true,
+      "id": "yes-close-to-the-edge",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/4dBYKyzUQ6aA0VfPHNK06SfjhcAv6RqEYez-WAPGkOg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMTAw/NS0xMzY2NjYzNDk4/LTQyMDkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Genesis",
+      "title": "Selling England by the Pound",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Il prog inglese più lirico: Gabriel e Hackett in stato di grazia",
+      "startHere": true,
+      "id": "genesis-selling-england-by-the-pound",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/aszUquRcOlnwzhH81Lgu7RrVOTVDmo-luEucY2DpY1c/rs:fit/g:sm/q:90/h:628/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDIy/MzAtMTQ3NzY3MTg0/MS02MTk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Premiata Forneria Marconi",
+      "title": "Per un amico",
+      "year": 1972,
+      "country": "it",
+      "blurb": "Il prog italiano al vertice: lirismo mediterraneo e tecnica inglese",
+      "startHere": true,
+      "id": "premiata-forneria-marconi-per-un-amico",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/xQaAAsoPd8YBKP8DadpXmnDpz07E3BZwv42-vT9FNlU/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTAx/OTUtMTUzMzEzMDUz/OS0zMzk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "King Crimson",
+      "title": "Red",
+      "year": 1974,
+      "country": "gb",
+      "blurb": "Densità metallica e improvvisazione: il Crimson più influente oggi",
+      "startHere": false,
+      "id": "king-crimson-red",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/KfyPV_vUXtl3T8Q5cwigrUKAGZ7iOFELGQYoI0cSdjI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDM0/MDktMTM3Mjg2NzQ5/Ni02NTQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pink Floyd",
+      "title": "Wish You Were Here",
+      "year": 1975,
+      "country": "gb",
+      "blurb": "L'elegia per Barrett: il Floyd più caldo e compiuto",
+      "startHere": false,
+      "id": "pink-floyd-wish-you-were-here",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Bzlyu1WYmraz1JnzzjVIbOry90RtVu-S2FoTGl41cmE/rs:fit/g:sm/q:90/h:584/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MzU5/Ny0xNTU1NzAyNzY1/LTQ5NTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Yes",
+      "title": "Fragile",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Roundabout e i cammei solisti: l'equilibrio migliore degli Yes",
+      "startHere": false,
+      "id": "yes-fragile",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/tiWlHeQgDh4OJOnjpyTQFT6ho7CqtgjSPvCsHhXfB08/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Mjk4/Mi0xNTczNTg3ODg3/LTE5MzAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Jethro Tull",
+      "title": "Aqualung",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Flauto, riff e sarcasmo religioso: il Tull che tutti conoscono",
+      "startHere": false,
+      "id": "jethro-tull-aqualung",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/As3b3NfJRIMQ-1jVn95Q3K7A08qfLAQyWnu06HkbY5Q/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwODMx/OC0xNTg2NjI0OTU1/LTU0NzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Van der Graaf Generator",
+      "title": "Pawn Hearts",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Hammill e l'angoscia esistenziale: il prog più estremo e amato in Italia",
+      "startHere": false,
+      "id": "van-der-graaf-generator-pawn-hearts",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/OTyyoq9wnXjlASX6AxcIfYQF7N2PzxUO8CF2Lc5en88/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDIx/MS0xNzU1MDExMDM3/LTgzODIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rush",
+      "title": "Moving Pictures",
+      "year": 1981,
+      "country": "ca",
+      "blurb": "Il prog si fa asciutto e radiofonico: Tom Sawyer e YYZ",
+      "startHere": false,
+      "id": "rush-moving-pictures",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2vKFMe-mV1khfJW9vKEovPgvTVBN-9URU4ffaY6CKm4/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTU4/OS0xMzk2ODA3OTY3/LTUwMDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Banco del Mutuo Soccorso",
+      "title": "Darwin!",
+      "year": 1972,
+      "country": "it",
+      "blurb": "Concept sull'evoluzione: le due tastiere e la voce di Di Giacomo",
+      "startHere": false,
+      "id": "banco-del-mutuo-soccorso-darwin",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/44idWPa8eRFXsnbT35Gsyj_YQKSpCFgNLWCJ3wpo11o/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODc2/MzctMTUyODU2MDEy/My02NTgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "King Crimson",
+      "title": "Larks' Tongues in Aspic",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Percussioni, violino e violenza dinamica: il trio-quintetto radicale",
+      "startHere": false,
+      "id": "king-crimson-larks-tongues-in-aspic",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/_Sj4fOpEAut3XFNn_II8Na6RBztTxGXRoAhPeQ5zzm0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1OTY4/NDQtMTYwMzcxNzg0/OS0zNzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pink Floyd",
+      "title": "Animals",
+      "year": 1977,
+      "country": "gb",
+      "blurb": "Orwell in tre suite: il Floyd più cupo e chitarristico",
+      "startHere": false,
+      "id": "pink-floyd-animals",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/_hYJ-UiHBq0KtuIlz26o-4Ar82o9589HIFIE5XOXuVU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTMy/Mi0xNjkxNTYzMjc4/LTYwODAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Genesis",
+      "title": "Foxtrot",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "Supper's Ready: ventitré minuti di teatro musicale visionario",
+      "startHere": false,
+      "id": "genesis-foxtrot",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/XL7bHz8BuHqpXibLi2kCbG4TMhk7RJRfeWuXsOVUna0/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxNTA1/Ny0xNzY1MDMwNzc5/LTUxNTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Jethro Tull",
+      "title": "Thick as a Brick",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "Un'unica canzone-parodia che supera i parodiati: geniale",
+      "startHere": false,
+      "id": "jethro-tull-thick-as-a-brick",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Wua_ZDiq392ExPMWrKeQG6tzuqyNDZ8fA3a8hPJZJBI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NjE3/Ny0xNDAyMjM2ODgx/LTc1MzIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Caravan",
+      "title": "In the Land of Grey and Pink",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Il lato gentile di Canterbury: humour, organo e melodia",
+      "startHere": false,
+      "id": "caravan-in-the-land-of-grey-and-pink",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/B1RMkcz76ZNYp45QlFsaSREo0ciWj20D9lbxsruzWT8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzYy/MjItMTQ1ODI0NjY1/OS0xOTkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mike Oldfield",
+      "title": "Tubular Bells",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Un diciannovenne suona tutto da solo: il prog strumentale pop",
+      "startHere": false,
+      "id": "mike-oldfield-tubular-bells",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Gc_QJU9FhF2d1MmPRGra5ySIbk6_o_nxVTWwuw54kGU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDA5/MzktMTM3NDEzOTU4/MC01MzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Emerson, Lake & Palmer",
+      "title": "Brain Salad Surgery",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Virtuosismo massimalista: l'eccesso prog nella sua forma più pura",
+      "startHere": false,
+      "id": "emerson-lake-palmer-brain-salad-surgery",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/g_jOcAguJPJWNQiFVNCfuuKRJsqH7mzfOwXmPo0WBjw/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjIy/Nzg4LTE1MTk3NTQw/MjgtNTM3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Magma",
+      "title": "Mekanïk Destruktïw Kommandöh",
+      "year": 1973,
+      "country": "fr",
+      "blurb": "Zeuhl: lingua inventata e ritualità marziale, unici al mondo",
+      "startHere": false,
+      "id": "magma-mekanik-destruktiw-kommandoh",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/c6zUiRdyMsP2b46U29IqYstndjIek5cm4z92j12cbQo/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NzQw/My0xNDI4NDQ2NTIx/LTcxMTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Le Orme",
+      "title": "Felona e Sorona",
+      "year": 1973,
+      "country": "it",
+      "blurb": "Favola cosmica in trio: il prog veneto essenziale e malinconico",
+      "startHere": false,
+      "id": "le-orme-felona-e-sorona",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/m3SnGMwR5QFEReztL7N9-Q7qKb8W5O5e8-8wngN_RdE/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTQ4/MjItMTUzMTY3NDEy/OS0xMTQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Area",
+      "title": "Arbeit macht frei",
+      "year": 1973,
+      "country": "it",
+      "blurb": "Demetrio Stratos e il prog mediterraneo militante: radicale, unico",
+      "startHere": false,
+      "id": "area-arbeit-macht-frei",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/JDCTBqp54ZF8SSsRK3OekIvM7Gx3ZGDkBcqUZrm9Wkw/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDQ2/OTUtMTMwMDgwOTc1/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Museo Rosenbach",
+      "title": "Zarathustra",
+      "year": 1973,
+      "country": "it",
+      "blurb": "Heavy prog nietzschiano: culto assoluto del prog italiano",
+      "startHere": false,
+      "id": "museo-rosenbach-zarathustra",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/5rn5f6mMso1rgxkyRxhlcGQ6SaikMicbGz6nNHBSAmc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTkw/NzUtMTU3MjgyNDAw/NC01OTM5LmpwZWc.jpeg"
+    }
+  ]
+}

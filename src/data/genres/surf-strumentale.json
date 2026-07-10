@@ -1,0 +1,294 @@
+{
+  "id": "surf-strumentale",
+  "title": "Surf & Strumentale",
+  "family": "rock",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Surf & Strumentale: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Dick Dale and His Del-Tones",
+      "title": "Surfers' Choice",
+      "year": 1962,
+      "country": "us",
+      "blurb": "Staccato mediorientale e riverbero Fender: qui nasce la chitarra surf",
+      "startHere": true,
+      "id": "dick-dale-and-his-del-tones-surfers-choice",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/mGE9bJWsSKqFjjGnV1mmKyeVIDhv2ofkEYCrDyCOY78/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjc4/OTMtMTIwMjE1MDYx/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Ventures",
+      "title": "Walk, Don't Run",
+      "year": 1960,
+      "country": "us",
+      "blurb": "La band strumentale più influente d'America: economia e pulizia di riff",
+      "startHere": true,
+      "id": "the-ventures-walk-don-t-run",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/iJYaLOPE1RAnQ-8bIbMS9qqBvu8WHhNOQFZAbh7JnLI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzcw/OTQtMTI5MTgwNjc3/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Shadows",
+      "title": "The Shadows",
+      "year": 1961,
+      "country": "gb",
+      "blurb": "Hank Marvin e l'eco: la scuola strumentale britannica pre-Beatles",
+      "startHere": true,
+      "id": "the-shadows-the-shadows",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/c_cUskxdos1eKxSro26DZbfHO8GBX4ukiQnPpoxmIaE/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDM0/OS0xNDQ5ODM3NDk3/LTgzMTQuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Beach Boys",
+      "title": "Surfin' U.S.A.",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Il surf diventa canzone pop: cori californiani su telai alla Chuck Berry",
+      "startHere": true,
+      "id": "the-beach-boys-surfin-u-s-a",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/NSs4NHR9AGHJYLCrVp0ELfuRvPx2bvUoZ78F4hjjq0s/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Mjcz/NDUtMTczNDIzMzg4/MS05OTU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Link Wray and His Ray Men",
+      "title": "Link Wray and the Wraymen",
+      "year": 1960,
+      "country": "us",
+      "blurb": "Distorsione primordiale e power chord: il padre sporco del rock chitarristico",
+      "startHere": false,
+      "id": "link-wray-and-his-ray-men-link-wray-and-the-wraymen",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/IHaZHDVV4DpKXXTSn7Sw7EP99Rfb9HOtR7qqEdKX_Qk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzY2/NzQtMTQ0ODIyNjQ3/OC0yMzI3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Duane Eddy",
+      "title": "Have 'Twangy' Guitar Will Travel",
+      "year": 1958,
+      "country": "us",
+      "blurb": "Il twang baritonale che insegna al rock a camminare",
+      "startHere": false,
+      "id": "duane-eddy-have-twangy-guitar-will-travel",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/6GqWP38ZF_p7ZHwlXp5Us4vLhrMrywcs652Z6gWqXJg/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDk3/NTUtMTMyMTgzNDI4/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Booker T. & the M.G.'s",
+      "title": "Green Onions",
+      "year": 1962,
+      "country": "us",
+      "blurb": "Strumentale Stax: l'organo Hammond più imitato di sempre",
+      "startHere": false,
+      "id": "booker-t-the-m-g-s-green-onions",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/80/1f/25/801f2544-c688-6024-05a8-5340ab6f5849/mzi.ffuwcujj.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/green-onions/159363079"
+    },
+    {
+      "artist": "The Beach Boys",
+      "title": "Surfer Girl",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Prime prove della scrittura di Brian Wilson dentro il formato surf",
+      "startHere": false,
+      "id": "the-beach-boys-surfer-girl",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/iBy0e83G83rPTJbVaBq2p1u7a3-i0CZU_zP0Ks1I7bY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDg3/Ny0xMzIxMTcxOTU1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick Dale and His Del-Tones",
+      "title": "King of the Surf Guitar",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Il re raddoppia: tecnica abrasiva e repertorio più ampio",
+      "startHere": false,
+      "id": "dick-dale-and-his-del-tones-king-of-the-surf-guitar",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/H2z_LXaWFou5Rh_JhHZLdC9Nc3XcS9IwLlF3XGIM5Oo/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjY0/OTgtMTU2NzQ3MDgw/OC04OTUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Surfaris",
+      "title": "Wipe Out",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Il rullante più celebre del surf e l'adolescenza fatta strumentale",
+      "startHere": false,
+      "id": "the-surfaris-wipe-out",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_5bpvmzR-FMrev641MOkPJG17wd5hNHUwU6pOBXGxOA/rs:fit/g:sm/q:90/h:259/w:259/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzM1/NTQtMTM0NjE5MDY3/Ni00MjY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Chantays",
+      "title": "Pipeline",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Il tema liquido per eccellenza: minimalismo da spiaggia notturna",
+      "startHere": false,
+      "id": "the-chantays-pipeline",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/q21PTok1PpqeKeiZnj-0rC2BghOJIhARQYhQI2RWN1U/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDc5/NDQtMTMxNzIwNzUz/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jan and Dean",
+      "title": "Surf City and Other Swingin' Cities",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Il versante vocale e scanzonato dell'onda californiana",
+      "startHere": false,
+      "id": "jan-and-dean-surf-city-and-other-swingin-cities",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/7RSfPu_JZLmic2r2MKo7_nXVpgSud6XGedwDQQaH5u8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNDc2/MC0xMzczMTA0MzY1/LTI3NzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Trashmen",
+      "title": "Surfin' Bird",
+      "year": 1964,
+      "country": "us",
+      "blurb": "Demenza garage-surf: proto-punk involontario adorato dai Cramps",
+      "startHere": false,
+      "id": "the-trashmen-surfin-bird",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/qP6tN1AoROYhnXcq4WzBMWceFInRf6xMKQoiuT3Jxfg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjY5/MC0xMzM5NzI0MTc4/LTUzNDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Santo & Johnny",
+      "title": "Santo & Johnny",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Sleep Walk e la steel guitar sognante: lo slow strumentale per antonomasia",
+      "startHere": false,
+      "id": "santo-johnny-santo-johnny",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/rWN1OH9eeNtoLr7liZ0dySu4T-cx9AJ12OL_yFpgOoc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NTQw/MC0xNDU0ODY3Mjcw/LTk2MDkuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Tornados",
+      "title": "The Original Telstar",
+      "year": 1962,
+      "country": "gb",
+      "blurb": "La produzione visionaria di Joe Meek: spazio e melodia prima dei Beatles",
+      "startHere": false,
+      "id": "the-tornados-the-original-telstar",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/t3tv5Z1XBm_yXQH8V2HpqeTVJa4OSIEnaqZjiQeFb9Y/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MDAw/NjgtMTQ4NTg4NTk2/NS01NjcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Lively Ones",
+      "title": "Surf Rider!",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Surf strumentale da manuale: riscoperto grazie a Tarantino",
+      "startHere": false,
+      "id": "the-lively-ones-surf-rider",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HEoV-DZW-Eu2lNVBhRnWz9Er8bOcUiKl6V-QzvoOs9k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTM5/NzQtMTUwNjc1NzIy/OS05NDgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Astronauts",
+      "title": "Surfin' with the Astronauts",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Riverbero da manuale dal Colorado: culto enorme in Giappone",
+      "startHere": false,
+      "id": "the-astronauts-surfin-with-the-astronauts",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/6cBwhm8ynwWMrI-opuNs1qMow5rM7PyJnXP6l7WEsZ0/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODU2/MDItMTIzNjg0MTM2/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Atlantics",
+      "title": "Bombora",
+      "year": 1963,
+      "country": "au",
+      "blurb": "Il surf australiano più feroce: batteria tribale e tremolo tempestoso",
+      "startHere": false,
+      "id": "the-atlantics-bombora",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/JgqP-SQ-mmdtEjXXPdxEkZNG4EfCihTGWO-keNjCJsk/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDc0/NzUtMTMzMzE5OTkw/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Davie Allan and the Arrows",
+      "title": "Blues Theme",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Fuzz motociclistico da B-movie: anello tra surf e psichedelia",
+      "startHere": false,
+      "id": "davie-allan-and-the-arrows-blues-theme",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/EZLfJALo0YBuQVOv7Z3fJs0DUQtUK2R6UY6zqymaDCE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDYw/ODMtMTU1NDU5MzE1/My04NDI2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Ventures",
+      "title": "The Ventures in Space",
+      "year": 1964,
+      "country": "us",
+      "blurb": "Effetti spaziali pionieristici: il lato cosmico dello strumentale",
+      "startHere": false,
+      "id": "the-ventures-the-ventures-in-space",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/CSgqmlyYUlOfoZGXEj8ylFlx8JvbT7Ea4rkAQSU4eKA/rs:fit/g:sm/q:90/h:534/w:541/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NjA0/MTktMTM3ODgxODI1/OC0zNzk2LmpwZWc.jpeg"
+    }
+  ]
+}

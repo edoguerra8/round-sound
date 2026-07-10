@@ -1,0 +1,292 @@
+{
+  "id": "bebop",
+  "title": "Bebop",
+  "family": "jazz",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Bebop: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Charlie Parker",
+      "title": "The Complete Savoy and Dial Master Takes",
+      "year": 1948,
+      "country": "us",
+      "blurb": "Il codice sorgente del bebop: Ko-Ko e Parker's Mood, la rivoluzione in 78 giri",
+      "startHere": true,
+      "id": "charlie-parker-the-complete-savoy-and-dial-master-takes",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/k0Yetis2TBjBjFzrZ4bfLWmJufkofpZQNNdr11VKNPU/rs:fit/g:sm/q:90/h:427/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTE4/NDgtMTQxNDgyMTM0/OS02OTU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Quintet",
+      "title": "Jazz at Massey Hall",
+      "year": 1953,
+      "country": "us",
+      "blurb": "Parker, Gillespie, Powell, Mingus, Roach: l'unico summit dei cinque fondatori",
+      "startHere": true,
+      "id": "the-quintet-jazz-at-massey-hall",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/dUT9VL56tUcVI7bPEcxT8QcampQhB1TOm4EqTUaqQ6s/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjUz/NTUtMTU3ODU2NjQ3/Ni05NDM3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bud Powell",
+      "title": "The Amazing Bud Powell Vol. 1",
+      "year": 1952,
+      "country": "us",
+      "blurb": "Il pianoforte tradotto in lingua bop: velocità, blues e squilibrio geniale",
+      "startHere": true,
+      "id": "bud-powell-the-amazing-bud-powell-vol-1",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Hq5uoRHzdYNuT-36emI5Um8f7BYgnVFtGLHrTvWXh00/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTQ5/NDQwLTE3MDg2MzUx/MjAtMTE5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Thelonious Monk",
+      "title": "Genius of Modern Music Vol. 1",
+      "year": 1952,
+      "country": "us",
+      "blurb": "I primi 78 giri Blue Note: Monk già completo, angoli e silenzi compresi",
+      "startHere": true,
+      "id": "thelonious-monk-genius-of-modern-music-vol-1",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/uw-mizj2EpTaUvBF0d-oeVtWIWT0r1hWPI_sP4O0azo/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMDYw/NS0xNDcwNTE3OTY3/LTI4MDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Charlie Parker",
+      "title": "Bird and Diz",
+      "year": 1952,
+      "country": "us",
+      "blurb": "Ultima seduta in studio della coppia, con Monk: bop maturo ad altissima quota",
+      "startHere": false,
+      "id": "charlie-parker-bird-and-diz",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/unnUVpu4Ofu972mNLEH4_Kkjk1yNECW54Z1LBtfFMO0/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODM3/NzctMTc3ODM2NTAx/Ni05MzM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Charlie Parker",
+      "title": "Charlie Parker with Strings",
+      "year": 1950,
+      "country": "us",
+      "blurb": "Bird con gli archi: kitsch solo in apparenza, fraseggio più lirico che mai",
+      "startHere": false,
+      "id": "charlie-parker-charlie-parker-with-strings",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/kyllAHo1hLTu2CGBRLCLtoJenXqkXQVxVZvfK9jEJAY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDI3/MTMtMTM4NTY1MTk1/MC03NjgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fats Navarro",
+      "title": "The Fabulous Fats Navarro",
+      "year": 1948,
+      "country": "us",
+      "blurb": "La tromba più rotonda del bop: morto a 26 anni, qui il suo lascito Blue Note",
+      "startHere": false,
+      "id": "fats-navarro-the-fabulous-fats-navarro",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/PIXOdfV2zXV-v0MFYfkQ5dPeKtzc8826T2s7fH_d4wk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTIz/NTE2LTE2ODc3MjA0/NTktNzU4MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie",
+      "title": "Groovin' High",
+      "year": 1945,
+      "country": "us",
+      "blurb": "Le sedute Savoy e Guild del 1945: il bebop diventa musica pubblica",
+      "startHere": false,
+      "id": "dizzy-gillespie-groovin-high",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/BKVp61NvqdmeR8dSqbTHEFry3LIJwTCWoVNDR7E_DT8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzMzk5/MTItMTQ3ODg4NTIz/OS02NjQ0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tadd Dameron",
+      "title": "Fontainebleau",
+      "year": 1956,
+      "country": "us",
+      "blurb": "L'arrangiatore poeta del bop: scrittura orchestrale senza un assolo di troppo",
+      "startHere": false,
+      "id": "tadd-dameron-fontainebleau",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/RmYpBsHzM_HrsCSjMF2G1sogCTP4nTQ5FYNovx9k6u0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODIx/NjItMTQ0NjgyNTM0/NC04OTQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie, Sonny Stitt, Sonny Rollins",
+      "title": "Sonny Side Up",
+      "year": 1958,
+      "country": "us",
+      "blurb": "Blowing session al vertice: The Eternal Triangle è un duello da manuale",
+      "startHere": false,
+      "id": "dizzy-gillespie-sonny-stitt-sonny-rollins-sonny-side-up",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/mYAtYvAOVAhhjZRAmNw0FVoGv-2TYeqYIH1WkX9hZ7E/rs:fit/g:sm/q:90/h:483/w:489/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MjQz/MjYtMTQyNzM5NDUz/MS00Mjg1LnBuZw.jpeg"
+    },
+    {
+      "artist": "J.J. Johnson",
+      "title": "The Eminent Jay Jay Johnson Vol. 1",
+      "year": 1953,
+      "country": "us",
+      "blurb": "Il trombone reso credibile alla velocità del bop: pulizia impensabile",
+      "startHere": false,
+      "id": "j-j-johnson-the-eminent-jay-jay-johnson-vol-1",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/fpBKLPAEHX6mDUpzaPiUTQuh1-F0mtfhNAuX6M5gTu4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTA0/NDQ0LTE3MzcwODcw/OTUtMTEwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt, Bud Powell, J.J. Johnson",
+      "title": "Sonny Stitt/Bud Powell/J.J. Johnson",
+      "year": 1950,
+      "country": "us",
+      "blurb": "Stitt al tenore per sfuggire all'ombra di Bird: sedute Prestige infallibili",
+      "startHere": false,
+      "id": "sonny-stitt-bud-powell-j-j-johnson-sonny-stitt-bud-powell-j-j-johnson",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/qjYcUIBV2EmVBjW_Lee0agjAP-SdYwhgQAk3YUKfYSY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTY2/NDUtMTcwMzkzMzg4/OS02NDc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Barry Harris",
+      "title": "At the Jazz Workshop",
+      "year": 1960,
+      "country": "us",
+      "blurb": "Il custode dell'ortodossia bop: Detroit piano, lezione ancora attuale",
+      "startHere": false,
+      "id": "barry-harris-at-the-jazz-workshop",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/h_VKsuJnZhZubtM_2wqoET-GSFe-EBegnFSNbbC7HYI/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjY2/MzEtMTYzNTEwNTI2/Ni00MTMwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Serge Chaloff",
+      "title": "Blue Serge",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Baritono bop in punto di morte: intensità che il Penguin premiò con la corona",
+      "startHere": false,
+      "id": "serge-chaloff-blue-serge",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/PE43BnxnPXX66JwxOPOWVak0AyxoCY6L9cPtBkiK6mY/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDg4/OTg2LTE3Nzg4ODM3/MzctNzA3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dexter Gordon",
+      "title": "Dexter Rides Again",
+      "year": 1947,
+      "country": "us",
+      "blurb": "Il tenore lungo e rilassato: i lati Savoy che portano Lester dentro il bop",
+      "startHere": false,
+      "id": "dexter-gordon-dexter-rides-again",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/hsRBpGPxJu2eDEQcBNUKApzSwdMio_qnLXpGjEi98yU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzE2/NzE4LTE2MzE0MjMz/NDUtNTkyNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Charlie Christian",
+      "title": "The Genius of the Electric Guitar",
+      "year": 1941,
+      "country": "us",
+      "blurb": "La chitarra elettrica come voce solista: da Minton's parte tutto",
+      "startHere": false,
+      "id": "charlie-christian-the-genius-of-the-electric-guitar",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/_wQT8fG4j206TtMx8MhTZGejdnyUzY0FuLahKmq5z1I/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjk1/MjItMTQ5NDQ2NTIw/Ny03MDkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wardell Gray",
+      "title": "Memorial Album",
+      "year": 1955,
+      "country": "us",
+      "blurb": "Tenore fluido tra swing e bop: riscoperta doverosa di una carriera spezzata",
+      "startHere": false,
+      "id": "wardell-gray-memorial-album",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/dniYY1ovXTl7tnt-7tTju3XiJYW8PAU46lK5oZWxYP8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMDA4/NTAtMTczNjA0MDMx/MC05ODA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bud Powell",
+      "title": "The Scene Changes",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Ultimo lampo Blue Note: Cleopatra's Dream, ossessione ritmica intatta",
+      "startHere": false,
+      "id": "bud-powell-the-scene-changes",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/6-LXap6A21KGbQqZPNs3n3NSl1qx1NTI_N21nsCizeE/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwOTM0/NC0xMTcxNzc1NDUx/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tadd Dameron & John Coltrane",
+      "title": "Mating Call",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Coltrane pre-Blue Train su strutture di Dameron: eleganza che anticipa",
+      "startHere": false,
+      "id": "tadd-dameron-john-coltrane-mating-call",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/OPRp7G8e-tQZBEBCLVAO9EybfZAsmvxM-J7zUZDMM-s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjIw/MTQtMTUyNjg2MzI1/Ny03NDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Charlie Parker",
+      "title": "Bird in L.A.",
+      "year": 2021,
+      "country": "us",
+      "blurb": "Live californiani 1945-52 riemersi dagli archivi: Bird fuori dallo studio",
+      "startHere": false,
+      "id": "charlie-parker-bird-in-l-a",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    }
+  ]
+}

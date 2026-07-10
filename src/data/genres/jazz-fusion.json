@@ -1,0 +1,224 @@
+{
+  "id": "jazz-fusion",
+  "title": "Jazz Fusion",
+  "family": "jazz",
+  "palette": {
+    "bg": "#7fb6c9",
+    "accent": "#2b5c8a",
+    "fg": "#0d1b26"
+  },
+  "intro": "The moment jazz plugged in. From Miles Davis' electric séances to the virtuoso engine rooms of Weather Report, Mahavishnu and Casiopea — complexity played with rock's voltage and funk's pulse.",
+  "albums": [
+    {
+      "id": "bitches-brew",
+      "artist": "Miles Davis",
+      "title": "Bitches Brew",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Ambitious beyond any stretch of the imagination. Davis runs it back with players from In a Silent Way and excessive post-production techniques like double tracking. A truly masterful piece of challenging music.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/bitches-brew/168376392",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/e1/63/9be1630c-486d-760c-76cf-04282174700a/074646577424.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "in-a-silent-way",
+      "artist": "Miles Davis",
+      "title": "In a Silent Way",
+      "year": 1969,
+      "country": "us",
+      "blurb": "An exploration into the realm of electric, subtle and rock motifs. Davis' two pieces here redefine the barriers of what jazz can be.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/in-a-silent-way/193603857",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/6c/db/4a6cdbee-444e-9416-93da-c448f5ad5ea1/696998655621.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "return-to-forever",
+      "artist": "Chick Corea",
+      "title": "Return to Forever",
+      "year": 1972,
+      "country": "us",
+      "blurb": "An electric jazz album whose playfulness is a change of pace from the chaotic energy of Miles' work. A singular vision and a welcoming entry point into the world of jazz fusion.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/return-to-forever/1445876621",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/32/f7/2e/32f72eab-d932-8ff0-e81b-d3c46e513976/00602537765348.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "hot-rats",
+      "artist": "Frank Zappa",
+      "title": "Hot Rats",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Zappa came up with his own idea of jazz fusion and turned it upside down, focusing on dynamics more than sound. A creative genius.",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/hot-rats/1562897106",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cf/ff/cc/cfffcc53-3c98-9cff-079d-262fdede78e9/12UMGIM15567.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "inner-mounting-flame",
+      "artist": "The Mahavishnu Orchestra",
+      "title": "The Inner Mounting Flame",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Billy Cobham on drums, John McLaughlin on guitar: complex and exciting jazz-rock devised at maximum intensity.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/the-inner-mounting-flame-with-john-mclaughlin/511075517",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/d9/32/c1/d932c164-9f19-b3e9-c1cb-b017783b74a4/dj.blxgjyql.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "head-hunters",
+      "artist": "Herbie Hancock",
+      "title": "Head Hunters",
+      "year": 1973,
+      "country": "us",
+      "blurb": "With its definitive cover and the first notes of 'Chameleon', it is resilient restraint, exquisite taste, and the tightest rhythms known to mankind. A funk-rock masterpiece.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/head-hunters/158571524",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/e5/f5/4fe5f511-462e-e87b-0711-d4e42809fb17/dj.goshfswo.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "hymn-of-the-seventh-galaxy",
+      "artist": "Return to Forever",
+      "title": "Hymn of the Seventh Galaxy",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Full of witty melodies and energetic improvisation — an album that goes all in on showcasing the craft of virtuosos.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/return-to-the-seventh-galaxy/1452874470",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/30/d1/ea30d174-cb39-063b-fbaf-7bc4e7a6fadf/00731453310827.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "zawinul",
+      "artist": "Joe Zawinul",
+      "title": "Zawinul",
+      "year": 1971,
+      "country": "at",
+      "blurb": "The creative engine of Weather Report solo: elements of hard bop, soul, and the uncanny tones of early fusion.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/zawinul/298800308",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/cf/7a/51cf7a64-289a-3905-10b2-f94d23f2f988/mzi.ctsxixge.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "black-market",
+      "artist": "Weather Report",
+      "title": "Black Market",
+      "year": 1976,
+      "country": "us",
+      "blurb": "When people think jazz fusion, they think of Weather Report: ground zero for electric piano, staccato horns, whirling melodies and bass.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/black-market/186245098",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/62/17/mzi.clfkxpry.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "jaco-pastorius",
+      "artist": "Jaco Pastorius",
+      "title": "Jaco Pastorius",
+      "year": 1976,
+      "country": "us",
+      "blurb": "A musician touched by the gods who had a tragic experience on planet Earth. 'Portrait of Tracy' alone defines Jaco as one of the great jazz musicians of the post-fusion era.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/jaco-pastorius/263187191",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/d7/2a/9bd72a7f-5f17-1a39-1492-e957185a4c73/886971276121.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "still-life-talking",
+      "artist": "Pat Metheny Group",
+      "title": "Still Life (Talking)",
+      "year": 1987,
+      "country": "us",
+      "blurb": "Influenced by Brazilian harmonies and the tones of jazz, folk and fusion — the group's most popular album, released at the height of the 1980s. Grammy-winning and definitive.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/still-life-talking/1849573932",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/bb/13/2dbb1308-84ad-49a9-3c7b-8a4adfd7ed9d/075597994865_Cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "cosmic-messenger",
+      "artist": "Jean-Luc Ponty",
+      "title": "Cosmic Messenger",
+      "year": 1978,
+      "country": "fr",
+      "blurb": "A psych and worldly endeavor by the French jazz titan — once lead violinist for both Mahavishnu and Zappa — containing multitudes of progressive rock, fusion, and high-energy funk.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/cosmic-messenger/301006805",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/34/45/3f/34453fe4-d7b2-8b64-b0bc-5f769ecaa4f1/mzi.yynatsee.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "lanquidity",
+      "artist": "Sun Ra",
+      "title": "Lanquidity",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Like being stoned on a spaceship to an unknown planet: Sun Ra's aggressive tension filtered through tasteful R&B, funk, and fusion.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/lanquidity-definitive-edition/1551784168",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/2a/5f/b32a5f91-5551-1ac0-17c6-e6dd4dcc0292/4062548021820_3000.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "alleycat",
+      "artist": "Nucleus",
+      "title": "Alleycat",
+      "year": 1975,
+      "country": "gb",
+      "blurb": "Led by Ian Carr (who also wrote biographies of Keith Jarrett and Miles Davis), Alleycat is full of energy and incredible chemistry. A YouTube-rec classic.",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/alleycat/1459126287",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/59/db/63/59db6310-6fd5-0dae-7e55-2fd00c0a72d1/00602577651793.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "casiopea",
+      "artist": "Casiopea",
+      "title": "Casiopea",
+      "year": 1979,
+      "country": "jp",
+      "blurb": "Casiopea blends the then-blooming city pop with a progressive jazz fusion philosophy. World-class talent, known in Japan as masterful hired guns.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/casiopea/1535034715",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/3b/f9/223bf969-6836-e8f1-b1a6-8d785be61a16/4582290414218.jpg/600x600bb.jpg"
+    }
+  ]
+}

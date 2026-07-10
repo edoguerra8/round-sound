@@ -1,0 +1,76 @@
+[
+  {
+    "albumId": "soul:hot-buttered-soul",
+    "samples": [
+      { "direction": "sampled_in", "trackTitle": "Walk On By", "byArtist": "The Notorious B.I.G.", "inTrack": "Warning", "whoSampledUrl": "https://www.whosampled.com/sample/388/The-Notorious-B.I.G.-Warning-Isaac-Hayes-Walk-on-By/" },
+      { "direction": "sampled_in", "trackTitle": "Walk On By", "byArtist": "Hooverphonic", "inTrack": "2Wicky", "whoSampledUrl": "https://www.whosampled.com/sample/1084/Hooverphonic-2Wicky-Isaac-Hayes-Walk-on-By/" },
+      { "direction": "sampled_in", "trackTitle": "Hyperbolicsyllabicsesquedalymistic", "byArtist": "Public Enemy", "inTrack": "Black Steel in the Hour of Chaos", "whoSampledUrl": "https://www.whosampled.com/sample/1503/Public-Enemy-Black-Steel-in-the-Hour-of-Chaos-Isaac-Hayes-Hyperbolicsyllabicsesquedalymistic/" }
+    ]
+  },
+  {
+    "albumId": "soul:super-fly",
+    "samples": [
+      { "direction": "sampled_in", "trackTitle": "Pusherman", "byArtist": "Ice-T", "inTrack": "I'm Your Pusher", "whoSampledUrl": "https://www.whosampled.com/sample/947/Ice-T-I%27m-Your-Pusher-Curtis-Mayfield-Pusherman/" },
+      { "direction": "sampled_in", "trackTitle": "Superfly", "byArtist": "Beastie Boys", "inTrack": "Egg Man", "whoSampledUrl": "https://www.whosampled.com/Curtis-Mayfield/Superfly/sampled/" }
+    ]
+  },
+  {
+    "albumId": "soul:donny-hathaway-live",
+    "samples": [
+      { "direction": "sampled_in", "trackTitle": "Little Ghetto Boy", "byArtist": "Dr. Dre feat. Snoop Dogg & Dat Nigga Daz", "inTrack": "Lil' Ghetto Boy", "whoSampledUrl": "https://www.whosampled.com/sample/1275/Dr.-Dre-Snoop-Doggy-Dogg-Dat-Nigga-Daz-Lil%27-Ghetto-Boy-Donny-Hathaway-Little-Ghetto-Boy-(Live)/" }
+    ]
+  },
+  {
+    "albumId": "soul:back-stabbers",
+    "samples": [
+      { "direction": "sampled_in", "trackTitle": "Back Stabbers", "byArtist": "Angie Stone", "inTrack": "Wish I Didn't Miss You", "whoSampledUrl": "https://www.whosampled.com/O%27Jays/Back-Stabbers/sampled/" }
+    ]
+  },
+  {
+    "albumId": "ethio-jazz:ethiopiques-4",
+    "samples": [
+      { "direction": "sampled_in", "trackTitle": "Yègellé Tezeta", "byArtist": "Nas & Damian Marley", "inTrack": "As We Enter", "whoSampledUrl": "https://www.whosampled.com/sample/50702/Damian-Marley-Nas-As-We-Enter-Mulatu-Astatke-Y%C3%A8gell%C3%A9-Tezeta/" }
+    ]
+  },
+  {
+    "albumId": "boom-bap:illmatic",
+    "samples": [
+      { "direction": "contains_sample", "trackTitle": "The World Is Yours", "byArtist": "Ahmad Jamal", "inTrack": "I Love Music", "whoSampledUrl": "https://www.whosampled.com/sample/619/Nas-The-World-Is-Yours-Ahmad-Jamal-I-Love-Music/" },
+      { "direction": "contains_sample", "trackTitle": "N.Y. State of Mind", "byArtist": "Joe Chambers", "inTrack": "Mind Rain", "whoSampledUrl": "https://www.whosampled.com/Nas/N.Y.-State-of-Mind/" }
+    ]
+  },
+  {
+    "albumId": "boom-bap:ready-to-die",
+    "samples": [
+      { "direction": "contains_sample", "trackTitle": "Warning", "byArtist": "Isaac Hayes", "inTrack": "Walk On By", "whoSampledUrl": "https://www.whosampled.com/sample/388/The-Notorious-B.I.G.-Warning-Isaac-Hayes-Walk-on-By/" },
+      { "direction": "contains_sample", "trackTitle": "Juicy", "byArtist": "Mtume", "inTrack": "Juicy Fruit", "whoSampledUrl": "https://www.whosampled.com/sample/107/The-Notorious-B.I.G.-Juicy-Mtume-Juicy-Fruit/" }
+    ]
+  },
+  {
+    "albumId": "boom-bap:36-chambers",
+    "samples": [
+      { "direction": "contains_sample", "trackTitle": "C.R.E.A.M.", "byArtist": "The Charmels", "inTrack": "As Long as I've Got You", "whoSampledUrl": "https://www.whosampled.com/sample/566/Wu-Tang-Clan-C.R.E.A.M.-The-Charmels-As-Long-as-I%27ve-Got-You/" }
+    ]
+  },
+  {
+    "albumId": "boom-bap:the-score",
+    "samples": [
+      { "direction": "contains_sample", "trackTitle": "Ready or Not", "byArtist": "Enya", "inTrack": "Boadicea", "whoSampledUrl": "https://www.whosampled.com/sample/1157/Fugees-Ready-or-Not-Enya-Boadicea/" },
+      { "direction": "contains_sample", "trackTitle": "Killing Me Softly With His Song", "byArtist": "A Tribe Called Quest", "inTrack": "Bonita Applebum", "whoSampledUrl": "https://www.whosampled.com/sample/1503/Fugees-Killing-Me-Softly-With-His-Song-A-Tribe-Called-Quest-Bonita-Applebum/" }
+    ]
+  },
+  {
+    "albumId": "ambient:chill-out",
+    "samples": [
+      { "direction": "contains_sample", "trackTitle": "3 A.M. Somewhere Out of Beaumont", "byArtist": "Elvis Presley", "inTrack": "In the Ghetto", "whoSampledUrl": "https://www.whosampled.com/The-KLF/Chill-Out/" },
+      { "direction": "contains_sample", "trackTitle": "Six Hours to Louisiana, Black Coffee Going Cold", "byArtist": "Fleetwood Mac", "inTrack": "Albatross", "whoSampledUrl": "https://www.whosampled.com/The-KLF/Chill-Out/" }
+    ]
+  },
+  {
+    "albumId": "jazz-fusion:head-hunters",
+    "samples": [
+      { "direction": "sampled_in", "trackTitle": "Watermelon Man", "byArtist": "Superlove", "inTrack": "Yes", "whoSampledUrl": "https://www.whosampled.com/Herbie-Hancock/Watermelon-Man/sampled/" },
+      { "direction": "sampled_in", "trackTitle": "Sly", "byArtist": "Various (dig deeper)", "inTrack": "Explore the full sample tree", "whoSampledUrl": "https://www.whosampled.com/Herbie-Hancock/" }
+    ]
+  }
+]

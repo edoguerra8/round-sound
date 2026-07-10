@@ -1,0 +1,420 @@
+{
+  "id": "boom-bap",
+  "title": "Boom Bap",
+  "family": "hiphop",
+  "tier": "A-",
+  "palette": {
+    "bg": "#f0a832",
+    "accent": "#c62f04",
+    "fg": "#291503"
+  },
+  "intro": "East Coast hip-hop's golden architecture: the kick and the snare that named a genre. Two charts merged into one hall — the '92–'95 hardcore canon and the conscious wave that followed it into the 2000s.",
+  "albums": [
+    {
+      "id": "midnight-marauders",
+      "artist": "A Tribe Called Quest",
+      "title": "Midnight Marauders",
+      "year": 1993,
+      "country": "us",
+      "blurb": "While NYC produced ice-cold beats for most rappers, ATCQ used jazz and funk. The godfathers of abstract and alternative hip-hop, with lyrical gravitas on social issues and daily life.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/7edbc81197483e75798028a31078391f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "illmatic",
+      "artist": "Nas",
+      "title": "Illmatic",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Iconic on all fronts: the album that brought NYC back to hip-hop's center stage. Highly influential rhymes and production that serve as the catalyst for future generations of East Coast rappers.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/illmatic/856131729",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/eb/cc/b9ebccbc-5ba4-2cdb-5332-b065739abd9a/886444567619.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "36-chambers",
+      "artist": "Wu-Tang Clan",
+      "title": "Enter the Wu-Tang (36 Chambers)",
+      "year": 1993,
+      "country": "us",
+      "blurb": "A standalone hit: cold production seeping through with insane energy, martial-arts samples, and nine hungry voices. Prepare for revealing re-listens.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/enter-the-wu-tang-36-chambers/1746566237",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/20/1f/8c201f03-7617-2d8b-3d8d-e0ba2d55041b/196872123784.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "lifestylez",
+      "artist": "Big L",
+      "title": "Lifestylez ov da Poor & Dangerous",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Big L's debut — the only album released during his lifetime. Credited with helping create horrorcore through its aggressively dark sound.",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/965a643dca764b347c112b9f4e1e1d07/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "the-infamous",
+      "artist": "Mobb Deep",
+      "title": "The Infamous",
+      "year": 1995,
+      "country": "us",
+      "blurb": "A cornerstone of the decade and a masterpiece of hardcore hip-hop: no-frills production and full paranoia. Hard to believe Prodigy and Havoc met at a Manhattan art school.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/d6e9c1a3ce072c0ecfe60abff98f06b9/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "ready-to-die",
+      "artist": "The Notorious B.I.G.",
+      "title": "Ready to Die",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Is there a more revered superstar on the East Coast? The album that cemented Biggie as one of the best storytellers in the genre.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/ready-to-die-the-remaster/204669415",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/6a/3d/f86a3db0-d518-cd49-c0c9-25e767ae0a6d/075679456861.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "liquid-swords",
+      "artist": "GZA",
+      "title": "Liquid Swords",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Probably the most acclaimed Wu solo: GZA's lyrical genius over RZA's frozen, cinematic beatscapes.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/9c467dd368c77978dcd600291ba27491/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "moment-of-truth",
+      "artist": "Gang Starr",
+      "title": "Moment of Truth",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Captures the unique sound of jazz rap, gangsta rap, and the essential boom bap East Coast sound DJ Premier is renowned for. The album is full of steez.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/948a4770e3066d7020edf0fc13b7e4ca/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "stress-extinction-agenda",
+      "artist": "Organized Konfusion",
+      "title": "Stress: The Extinction Agenda",
+      "year": 1994,
+      "country": "us",
+      "blurb": "An overlooked album in the East Coast conversation — production verging on wacky, with immense overdubbing and a dark jazz tone. Monch & Prince Po are lyrical contortionists.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/stress-the-extinction-agenda-instrumentals/1591903482",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/84/f6/f784f61e-8946-a81c-2684-5753dc85dcc1/7027.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "supreme-clientele",
+      "artist": "Ghostface Killah",
+      "title": "Supreme Clientele",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Breaking into the 21st century with a solo grand slam: sleek, distinct flow over bombastic beats. Fluid and near perfect — RZA's production shows how deep Wu-Tang really is.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/supreme-clientele/193017131",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/fa/2a/mzi.kylfgjuv.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "cuban-linx",
+      "artist": "Raekwon",
+      "title": "Only Built 4 Cuban Linx…",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Rivaling Liquid Swords as the best solo Wu-Tang release: a dark and grizzly underworld built from an impenetrable sonic jungle.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/only-built-4-cuban-linx-pt-2/716706036",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/8e/fb/f2/8efbf20d-84d2-5b34-f617-6a026e1bacee/05099996879351.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "mecca-and-the-soul-brother",
+      "artist": "Pete Rock & C.L. Smooth",
+      "title": "Mecca and the Soul Brother",
+      "year": 1992,
+      "country": "us",
+      "blurb": "A massive undertaking following a highly acclaimed EP: golden-age chemistry, horn loops and jazz-soaked soul on a monumental double LP.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/70710ff6f6be35d8d47c666ab8861209/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "internal-affairs",
+      "artist": "Pharoahe Monch",
+      "title": "Internal Affairs",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Monch tackles his frustration with more successful contemporaries and pushes his limits — masterful lyricism over wild, confusing beats and a hostile atmosphere.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/3567cb74eb2eb082e8828c06127e8ecf/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "whut-thee-album",
+      "artist": "Redman",
+      "title": "Whut? Thee Album",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Featured on countless albums in the 90s, Redman drops a love letter to partying: big beats, steady flow, upbeat hooks. Surreal, outlandish, and full of funk.",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/778c3a3fa1daed985407038d6acba31f/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "return-to-the-36-chambers",
+      "artist": "Ol' Dirty Bastard",
+      "title": "Return to the 36 Chambers: The Dirty Version",
+      "year": 1995,
+      "country": "us",
+      "blurb": "It's ODB — what do you expect us to say? A near five-minute intro of psychotic ramblings and heartbreak leads into classic bangers and absurd goofing off. For the real ones.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/786388d368900f66f05bd3831bda4ff8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "return-of-the-boom-bap",
+      "artist": "KRS-One",
+      "title": "Return of the Boom Bap",
+      "year": 1993,
+      "country": "us",
+      "blurb": "You probably have a KRS-One track somewhere in your brain without any reference. Raw lyricism, blunt and relentless — the album that popularized the term 'Boom Bap'.",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/return-of-the-boombap-single/1718329039",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/98/37/7a/98377a29-07dc-4f14-40d3-1f6d2fd35cd9/5063413288606_cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "things-fall-apart",
+      "artist": "The Roots",
+      "title": "Things Fall Apart",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Recorded at the legendary Electric Lady Studios, The Roots relay their live sound into a cohesive, progressive hip-hop album. Don't skip this one!",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/things-fall-apart/1479929235",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/93/71/d3/9371d36d-3498-2534-fc78-ea209f944c23/06UMGIM02261.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "black-on-both-sides",
+      "artist": "Mos Def",
+      "title": "Black on Both Sides",
+      "year": 1999,
+      "country": "us",
+      "blurb": "An array of socially conscious lyricism: Mos Def expands from Black Star into a career-defining album. Guest production, live instrumentation, and excellent rapping make it a rewarding, essential listen.",
+      "grid": {
+        "col": 4,
+        "row": 5
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/89e28a0a93eff9dc574476710b5c09e2/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "here-come-the-lords",
+      "artist": "Lords of the Underground",
+      "title": "Here Come the Lords",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Sparse production with bone-chilling basslines: the New Jersey trio verges on constant yelling with addictive hooks. Vigorous, energetic, in-your-face — not a second wasted.",
+      "grid": {
+        "col": 1,
+        "row": 6
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/d873881277f72b3dc206af6a3d89c208/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "the-score",
+      "artist": "Fugees",
+      "title": "The Score",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Lauryn Hill, Wyclef Jean & Pras drop an album that went six times platinum — full of hip-hop anthems and classics, with deep lyrics on the Black experience in America.",
+      "grid": {
+        "col": 2,
+        "row": 6
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/the-score/1054461239",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/d1/5b/0ed15b14-271c-35d5-5909-49f18fbfb32b/886445600605.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "reasonable-doubt",
+      "artist": "Jay-Z",
+      "title": "Reasonable Doubt",
+      "year": 1996,
+      "country": "us",
+      "blurb": "The debut by a future household name, with a massive credit list of the era's top names. Smooth production lays the groundwork for Jay-Z's distinct mafioso vibe — in contention for his best album front to back.",
+      "grid": {
+        "col": 3,
+        "row": 6
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/reasonable-doubt-fireworks-supermix-single/6784039654",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/d6/d6/bbd6d6f4-4a42-8878-0b2b-c745ef18d0c8/1809.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "black-star",
+      "artist": "Black Star",
+      "title": "Mos Def & Talib Kweli Are Black Star",
+      "year": 1998,
+      "country": "us",
+      "blurb": "One of the densest albums on the East Coast: two masters at their peak going back and forth in one of the genre's greatest displays of chemistry.",
+      "grid": {
+        "col": 4,
+        "row": 6
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/f32a21edd39a376c6d52fa8491096698/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "the-sun-rises-in-the-east",
+      "artist": "Jeru the Damaja",
+      "title": "The Sun Rises in the East",
+      "year": 1994,
+      "country": "us",
+      "blurb": "DJ Premier produces this oddball, dangerous record — Jeru's natural flow floats perfectly over off-kilter beats and tight grooves.",
+      "grid": {
+        "col": 1,
+        "row": 7
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/the-sun-rises-in-the-east-ep/957254426",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/34/27/2e/34272ecf-6828-1ef9-5490-c545df1a59bc/9339718125103.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "blowout-comb",
+      "artist": "Digable Planets",
+      "title": "Blowout Comb",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Spacey in quality: psychedelic samples used in a way never heard on prior rap albums.",
+      "grid": {
+        "col": 2,
+        "row": 7
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/blowout-comb/724050563",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/51/d6/9b51d651-b814-5d3e-684f-6e456f498aaf/13ULAIM49390.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "doe-or-die",
+      "artist": "AZ",
+      "title": "Doe or Die",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Generally slept on now, this album stood beside Illmatic as one of the top rap records of the decade.",
+      "grid": {
+        "col": 3,
+        "row": 7
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/doe-or-die-ii-deluxe-edition/1608613113",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6f/b0/1a/6fb01a22-1bfe-b947-c3b6-606b7c6bf9d1/2893.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "train-of-thought",
+      "artist": "Reflection Eternal",
+      "title": "Train of Thought",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Talib Kweli and Hi-Tek carry the Black Star chemistry forward: quick flow, warm soul loops and strong lyrical technique.",
+      "grid": {
+        "col": 4,
+        "row": 7
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/43a00b38c863cdaf736151e132a21daa/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "enta-da-stage",
+      "artist": "Black Moon",
+      "title": "Enta da Stage",
+      "year": 1993,
+      "country": "us",
+      "blurb": "From the first notes, this brooding record takes no shit: a controlled menace with intoxicating, hardcore crew hooks. Sadly overshadowed by Wu-Tang's and ATCQ's releases the same year.",
+      "grid": {
+        "col": 1,
+        "row": 8
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/fb78d736c08268038dc41bd6f5214634/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "456",
+      "artist": "Kool G Rap",
+      "title": "4,5,6",
+      "year": 1995,
+      "country": "us",
+      "blurb": "After departing from DJ Polo, Kool G Rap released a chilling album full of controversy: an extravagant mafioso, explicit beyond his time, sampling countless popular motifs.",
+      "grid": {
+        "col": 2,
+        "row": 8
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/4-5-6/169715139",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/97/35/c0/9735c035-4fd5-70d4-42fa-abaef7873c4e/dj.bjlwqkxx.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "resurrection",
+      "artist": "Common",
+      "title": "Resurrection",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Brighter in sound and tone than other East Coast releases of the time — Common's vision is steeped in spoken word, smooth delivery and old-school stylings.",
+      "grid": {
+        "col": 3,
+        "row": 8
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/a84c12ba58c39965cf91c60e99d081a1/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "capital-punishment",
+      "artist": "Big Pun",
+      "title": "Capital Punishment",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Influenced by contemporaries like Biggie and Fat Joe, Big Pun's debut is a deep record of quick flow and strong lyrical technique — with tinges of Latin hip-hop and straight horror rap.",
+      "grid": {
+        "col": 4,
+        "row": 8
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/b314d2ddc5fba003b504475adbe8f8d8/1000x1000-000000-80-0-0.jpg"
+    }
+  ]
+}

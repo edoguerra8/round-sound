@@ -1,0 +1,305 @@
+{
+  "id": "zamrock-afro-rock",
+  "title": "Zamrock & Afro-Rock",
+  "family": "africa",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Zamrock & Afro-Rock: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "WITCH",
+      "title": "Lazy Bones!!",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Il vertice dello zamrock: garage psichedelico e fuzz dalla Lusaka anni '70.",
+      "startHere": true,
+      "id": "witch-lazy-bones",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/MN943PpBVJnkumDEqJZQcuMul80Vx9ORDlvC8oM3v0k/rs:fit/g:sm/q:90/h:225/w:224/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTU3/MDYtMTM2Mzc0Njg1/My03NDEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "WITCH",
+      "title": "Introduction",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Il debutto della band capofila dello zamrock: rock crudo e ipnotico.",
+      "startHere": true,
+      "id": "witch-introduction",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DlXV9eQ5-2xv_H6fQ1aqJuPQRmUTz7Af46DA9hNJMp0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMzA3/NjktMTUwMDY2ODMw/MS0yNDY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Amanaz",
+      "title": "Africa",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Il santo graal dello zamrock: psichedelia lisergica e chitarre riverberate.",
+      "startHere": true,
+      "id": "amanaz-africa",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/PWaPz0z4FMGQ4V5P-YyNWbHqx1oB9MaXFdcV7zS1lRg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTI1/NDUtMTQyOTkxMTM1/MS00OTUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ngozi Family",
+      "title": "45,000 Volts",
+      "year": 1977,
+      "country": "xx",
+      "blurb": "Il chitarrista Paul Ngozi scarica hard-rock ad alto voltaggio dalla Zambia.",
+      "startHere": true,
+      "id": "ngozi-family-45000-volts",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/aT1ZRex_UUqbQbBBuudZ9N9gH7pNTiPVfI1ScZsTxgE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzU4/MTMzLTE2MTMwMDY3/NDItMTA3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "BLO",
+      "title": "Chapter One",
+      "year": 1973,
+      "country": "ng",
+      "blurb": "Afro-rock nigeriano da ex Ginger Baker's Airforce: fusione funk-psichedelica.",
+      "startHere": true,
+      "id": "blo-chapter-one",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/j5lT3Wyu3DX4cHl8IijxwOfGLQoPgIdydSOrc0evM-8/rs:fit/g:sm/q:90/h:500/w:483/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTg5/ODgtMTQ0OTc2MjYz/Ni01NDA2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Welcome to Zamrock! Vol. 1",
+      "year": 2017,
+      "country": "xx",
+      "blurb": "L'antologia Now-Again che definì il canone dello zamrock 1972-77.",
+      "startHere": true,
+      "id": "various-artists-welcome-to-zamrock-vol-1",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/spn5r8SzoPfZ1Zovayv3BIW8vwMBEtOFNgM4vj-ii7A/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjg1/MzYxLTE0OTQ2NzM2/MjAtODE3NC5wbmc.jpeg"
+    },
+    {
+      "artist": "Rikki Ililonga & Musi-O-Tunya",
+      "title": "Dark Sunrise",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "Antologia del pioniere dello zamrock: fuzz, funk e psichedelia zambiana.",
+      "startHere": false,
+      "id": "rikki-ililonga-musi-o-tunya-dark-sunrise",
+      "grid": {
+        "col": 2,
+        "row": 2
+      }
+    },
+    {
+      "artist": "WITCH",
+      "title": "Lukombo Vibes",
+      "year": 1976,
+      "country": "xx",
+      "blurb": "WITCH più funk e ballabile: il groove dello zamrock in evoluzione.",
+      "startHere": false,
+      "id": "witch-lukombo-vibes",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/sO8EbcsKEPAI1lWE8Dck5pfcngY9wIUhuRZey_n9SQg/rs:fit/g:sm/q:90/h:170/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MDE0/NDYtMTM2MzkwMjE0/MC00NDM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ofege",
+      "title": "Try and Love",
+      "year": 1973,
+      "country": "ng",
+      "blurb": "Studenti liceali di Lagos: pop-rock psichedelico di sorprendente freschezza.",
+      "startHere": false,
+      "id": "ofege-try-and-love",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_GfAwfOIHx3ng21gOmC4B37vOqqA52PP2XJ1antD-oA/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTI3/MzMtMTI0NjU1OTkw/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Wake Up You! Vol. 1",
+      "year": 2016,
+      "country": "ng",
+      "blurb": "Antologia Now-Again dell'afro-rock nigeriano post-guerra civile.",
+      "startHere": false,
+      "id": "various-artists-wake-up-you-vol-1",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/9b/d3/ed9bd33c-42aa-54d9-8cb9-fede7fc1a252/cover.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/pure-synthwave-vol-1/1370100632"
+    },
+    {
+      "artist": "The Peace",
+      "title": "Black Power",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Afro-rock zambiano militante: chitarre fuzz e coscienza panafricana.",
+      "startHere": false,
+      "id": "the-peace-black-power",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/dYAviidVZaxEN2Mhv7_bAGYHSIqTC-63rGhZ9EUaxMs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTkz/MjctMTQ3MTI2OTM5/My03NzU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chrissy Zebby Tembo & Ngozi Family",
+      "title": "My Ancestors",
+      "year": 1976,
+      "country": "xx",
+      "blurb": "Il batterista della Ngozi Family in versione oscura e visionaria.",
+      "startHere": false,
+      "id": "chrissy-zebby-tembo-ngozi-family-my-ancestors",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/7DwzRvY5ot1fLh0_R6Khs77yhBAORT8qexRRZBNsPsk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NDA2/MjEtMTY2MjM4Njc3/Mi05NDIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ofo & The Black Company",
+      "title": "Allah Wakbarr",
+      "year": 2009,
+      "country": "ng",
+      "blurb": "Il singolo-culto dell'afro-rock nigeriano: garage pesante e ipnotico.",
+      "startHere": false,
+      "id": "ofo-the-black-company-allah-wakbarr",
+      "grid": {
+        "col": 3,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Welcome to Zamrock! Vol. 2",
+      "year": 2017,
+      "country": "xx",
+      "blurb": "Il secondo volume Now-Again: altre gemme fuzz della Lusaka anni '70.",
+      "startHere": false,
+      "id": "various-artists-welcome-to-zamrock-vol-2",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/spn5r8SzoPfZ1Zovayv3BIW8vwMBEtOFNgM4vj-ii7A/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjg1/MzYxLTE0OTQ2NzM2/MjAtODE3NC5wbmc.jpeg"
+    },
+    {
+      "artist": "The Funkees",
+      "title": "Point of No Return",
+      "year": 1974,
+      "country": "ng",
+      "blurb": "Afro-funk-rock nigeriano post-Biafra: groove serrato e organo caldo.",
+      "startHere": false,
+      "id": "the-funkees-point-of-no-return",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/aNF3a6ehDXHqFQzNpTUCfwxkB0-8OirCnYqJAmfpv60/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MTg3/MjYtMTM5MjA0MDEx/Ni03NzIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mono Mono",
+      "title": "Give the Beggar a Chance",
+      "year": 1973,
+      "country": "ng",
+      "blurb": "Joni Haastrup e il suo afro-rock psichedelico yoruba di forte intensità.",
+      "startHere": false,
+      "id": "mono-mono-give-the-beggar-a-chance",
+      "grid": {
+        "col": 1,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Assagai",
+      "title": "Assagai",
+      "year": 1971,
+      "country": "xx",
+      "blurb": "Esuli sudafricani a Londra: afro-rock fiatistico ed esplosivo.",
+      "startHere": false,
+      "id": "assagai-assagai",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/AXsEV_tVTsNxnY71A-_fLfixar4Z8w7q79Zk9Ri9saw/rs:fit/g:sm/q:90/h:553/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk5/NzgtMTM4Mzk5OTQ5/NC01NDg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paul Ngozi",
+      "title": "In the Ghetto",
+      "year": 1976,
+      "country": "xx",
+      "blurb": "Il 're dello zamrock' in solitaria: rabbia proletaria e chitarra distorta.",
+      "startHere": false,
+      "id": "paul-ngozi-in-the-ghetto",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/jQBHI0JCUaUlgxrc_mAkGy7JPaClb10SuyfC_yy1YS4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzk4/OTEtMTc4MzA3NjA2/Ni02NjIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blk Sonshine",
+      "title": "Blk Sonshine",
+      "year": 2000,
+      "country": "xx",
+      "blurb": "Afro-acustico più recente: chitarre intrecciate e groove folk sudafricano.",
+      "startHere": false,
+      "id": "blk-sonshine-blk-sonshine",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/UmUY9RSv8Atxwo8EKJBGnQULJnNWncFeaJidkNC_NVc/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjA3/NDgwLTE1MTE4NzQw/ODQtNTMxMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Salt",
+      "title": "Salt",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Zamrock più raro: hard-rock ruvido inciso a Lusaka.",
+      "startHere": false,
+      "id": "salt-salt",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Hbzm5kM9CVTB_Fb6sMXS_aO2zegymZOM5sCuBP6KRRY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTg4/OTctMTU5NDM1Mjc3/MS0xMTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "WITCH",
+      "title": "Zango",
+      "year": 2023,
+      "country": "xx",
+      "blurb": "Reunion di Emanyeo Jagari Chanda: lo zamrock rinasce mezzo secolo dopo.",
+      "startHere": false,
+      "id": "witch-zango",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/UuVosyJj37hpEYpm_c7G7JR8HWjBz6tvY0r-Gf6K_ZE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mjcy/MzEwLTE2ODU3NzY5/NDgtNjEyMy5qcGVn.jpeg"
+    }
+  ]
+}

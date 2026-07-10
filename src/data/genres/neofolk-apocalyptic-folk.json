@@ -1,0 +1,319 @@
+{
+  "id": "neofolk-apocalyptic-folk",
+  "title": "Neofolk & Apocalyptic Folk",
+  "family": "experimental",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Neofolk & Apocalyptic Folk: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Current 93",
+      "title": "Thunder Perfect Mind",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Apocalyptic folk visionario di David Tibet, tra gnosticismo e infanzia perduta.",
+      "startHere": true,
+      "id": "current-93-thunder-perfect-mind",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/jRIV6bEu_qQ7SjSP7Sn4NyVkZVVUj7G4Wjt75LIRQT0/rs:fit/g:sm/q:90/h:461/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MzU2/MS0xMTE1NjMzMTA2/LmdpZg.jpeg"
+    },
+    {
+      "artist": "Death in June",
+      "title": "But, What Ends When the Symbols Shatter?",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Douglas P. definisce il neofolk: chitarra acustica, malinconia e simbolismo.",
+      "startHere": true,
+      "id": "death-in-june-but-what-ends-when-the-symbols-shatter",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/9gRUuebLJgmcZ7D47wOyaox43ay1wKbp36L2IrCOVuk/rs:fit/g:sm/q:90/h:350/w:351/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDI0/NC0xMDgzNTg2NDU1/LmpwZw.jpeg"
+    },
+    {
+      "artist": "Current 93",
+      "title": "All the Pretty Little Horses",
+      "year": 1996,
+      "country": "xx",
+      "blurb": "Ninnananna della morte con Nick Cave e Shirley Collins ospiti.",
+      "startHere": true,
+      "id": "current-93-all-the-pretty-little-horses",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/J6FtN-qALsNQHDspLcZpqTC-HhLbjiqUGGbZkV_YjZs/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjMx/Ny0xMDc0MzUxMzg4/LmpwZw.jpeg"
+    },
+    {
+      "artist": "Sol Invictus",
+      "title": "The Blade",
+      "year": 1997,
+      "country": "xx",
+      "blurb": "Tony Wakeford e il folk apocalittico europeo tra archi e presagi.",
+      "startHere": false,
+      "id": "sol-invictus-the-blade",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ygSH76DosLSvflgnnWW7f_MKZZNirBhfnD_OvM3i_rA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTMz/OC0xMDk5NDA1Mjk5/LmpwZw.jpeg"
+    },
+    {
+      "artist": "Death in June",
+      "title": "Nada!",
+      "year": 1985,
+      "country": "xx",
+      "blurb": "La svolta acustica che pose le basi dell'intero movimento neofolk.",
+      "startHere": false,
+      "id": "death-in-june-nada",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ssDcAlJYcPargtbMDS7L4otCM-iB_lXJhtD-rAkoN-c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNTcz/LTE1Mzc3OTYyMDQt/ODAyMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sol Invictus",
+      "title": "Trees in Winter",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Uno dei documenti fondativi del neofolk inglese, cupo e pastorale.",
+      "startHere": false,
+      "id": "sol-invictus-trees-in-winter",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/q9d5r36QjMIbvG-dZiN0RpdhS85eAXBrHs17bLET81c/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjMw/OS0xNzQ5NTQ0NzAz/LTY1ODYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Nature and Organisation",
+      "title": "Beauty Reaps the Blood of Solitude",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Michael Cashmore firma uno dei vertici più orchestrali e struggenti del genere.",
+      "startHere": false,
+      "id": "nature-and-organisation-beauty-reaps-the-blood-of-solitude",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/4aTWFO2G9Vi3D3-VH0qvWzMrS8DDQkuS8X2OHsxJsJg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzE3/Ni0xMzg0NzQzMzYw/LTM3MDYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rome",
+      "title": "Flowers from Exile",
+      "year": 2009,
+      "country": "xx",
+      "blurb": "Jerome Reuter rilegge la guerra civile spagnola in un neofolk cinematografico.",
+      "startHere": false,
+      "id": "rome-flowers-from-exile",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/y8zEH745nAyPhNmPsaCG6Jp0kfULoskpV0sp-Mk7T-Y/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjY4/MDMtMTI1MjY1Mjc3/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Current 93",
+      "title": "Sleep Has His House",
+      "year": 2000,
+      "country": "xx",
+      "blurb": "Elegia spoglia per la morte del padre di Tibet: solo voce e harmonium.",
+      "startHere": false,
+      "id": "current-93-sleep-has-his-house",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Clo6Y0egPeyNKyvr8WIANYbqPS0gJ6x_rGtdiCW2XX4/rs:fit/g:sm/q:90/h:410/w:459/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzIy/OTUtMTIyNjUxNjcz/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fire + Ice",
+      "title": "Gilded by the Sun",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Ian Read tra runa e romanticismo guerriero: neofolk di prima generazione.",
+      "startHere": false,
+      "id": "fire-ice-gilded-by-the-sun",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_DlTP-73y0GUax9AoFTGt8ndE-y3TV62nkBjsN9Mnhk/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjI2/OC0xMTc3ODEzMTA4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blood Axis",
+      "title": "The Gospel of Inhumanity",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Michael Moynihan intreccia neoclassica, folk e citazioni pagane.",
+      "startHere": false,
+      "id": "blood-axis-the-gospel-of-inhumanity",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/767G5QFQKUPutpnNsEehfo50LSl3_T2yiSyjldVIOdQ/rs:fit/g:sm/q:90/h:367/w:408/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODE1/MS0wMDEuanBn.jpeg"
+    },
+    {
+      "artist": "Sol Invictus",
+      "title": "In the Rain",
+      "year": 1995,
+      "country": "xx",
+      "blurb": "Uno dei dischi più accessibili di Wakeford, tra melodia e presagio.",
+      "startHere": false,
+      "id": "sol-invictus-in-the-rain",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/uiSlV0Z1Qgpp_D46RY90us53lGC-8ZMdu7xARzZS1vk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjMw/Mi0xMDk5MzIwNTkx/LmpwZw.jpeg"
+    },
+    {
+      "artist": "In Gowan Ring",
+      "title": "Love Charms",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Neofolk psichedelico e bucolico di B'ee, più luminoso della norma.",
+      "startHere": false,
+      "id": "in-gowan-ring-love-charms",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/g4i3eUXJvHSaLsQYBc6T4pY8kNFOb97z8OERSCcjRuI/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODky/NjMzLTE1NDQwMzQ0/MDMtNjE4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Of the Wand & the Moon",
+      "title": "Emptiness:Emptiness:Emptiness",
+      "year": 2001,
+      "country": "dk",
+      "blurb": "Neofolk nordico e nichilista, chitarra e malinconia scandinava.",
+      "startHere": false,
+      "id": "of-the-wand-the-moon-emptiness-emptiness-emptiness",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ad8npSQShKeMK-049aJMEqrw5f79hkduZr6kybKaG2g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjQ2/NjQ1LTE2MDY5NDkw/MzQtNjU4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Forseti",
+      "title": "Windzeit",
+      "year": 2002,
+      "country": "de",
+      "blurb": "Neofolk tedesco delicato e nostalgico, tra i più amati della scena.",
+      "startHere": false,
+      "id": "forseti-windzeit",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3JM_TAbU75RZnCKIWAFDRB6h9HzawK4wJAiNJKAzukI/rs:fit/g:sm/q:90/h:522/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTE3/NS0xMzI0ODkzNzIz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Empyrium",
+      "title": "Weiland",
+      "year": 2002,
+      "country": "de",
+      "blurb": "Dal metal al folk oscuro tedesco: paesaggi romantici e boschivi.",
+      "startHere": false,
+      "id": "empyrium-weiland",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HSKlJgojXjmzT38RfGH6GNrikvOhvY8QIr6OGejkUqw/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NDM3/Ni0xNzQyNjU2NzAx/LTc2OTQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Tenhi",
+      "title": "Kauan",
+      "year": 1999,
+      "country": "fi",
+      "blurb": "Folk oscuro finlandese, pianoforte e malinconia nordica al posto delle rune.",
+      "startHere": false,
+      "id": "tenhi-kauan",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/7GO-ZRCc9SO9WSuEQMVjTg__n0oTPr2oxwnnv_xoSHI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjY3/OS0xMTM4NDE0Nzk4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ostara",
+      "title": "Secret Homeland",
+      "year": 2000,
+      "country": "au",
+      "blurb": "Neofolk melodico ed europeista dai reduci di Strength Through Joy.",
+      "startHere": false,
+      "id": "ostara-secret-homeland",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/_iU5lfdvK7qVv6d8_7_sfw5JQ6r50gxO7rnJqRKLBMo/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODYy/OC0xNDE1NDQ2ODMw/LTIwMjUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Sonne Hagal",
+      "title": "Nachtscha​tten",
+      "year": 2003,
+      "country": "de",
+      "blurb": "Ballate acustiche e temi runici della scuola neofolk tedesca.",
+      "startHere": false,
+      "id": "sonne-hagal-nachtscha-tten",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Douglas P. & David Tibet",
+      "title": "Nature Bites Back / vari",
+      "year": 2005,
+      "country": "xx",
+      "blurb": "Incroci tra i due padri del genere, testimonianza della loro amicizia sonora.",
+      "startHere": false,
+      "id": "douglas-p-david-tibet-nature-bites-back-vari",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Darkwood",
+      "title": "Notwendfeuer",
+      "year": 2003,
+      "country": "de",
+      "blurb": "Neofolk tedesco spartano e severo, chitarra e cori marziali.",
+      "startHere": false,
+      "id": "darkwood-notwendfeuer",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/UnAIWqzVlyBP7QMB5XVMlsGXsAzcAb8PdIxu6CET9So/rs:fit/g:sm/q:90/h:542/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1OTU0/Mi0xNzU4MDQyNTQy/LTM5ODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Sieben",
+      "title": "High Broad Field",
+      "year": 2005,
+      "country": "xx",
+      "blurb": "Matt Howden costruisce neofolk interamente con violino in loop dal vivo.",
+      "startHere": false,
+      "id": "sieben-high-broad-field",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/pTcbaWgfdoTUXF1nQzJ9nho6nDdJW9aYqDZhnexRyqQ/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1OTQz/OS0xMTk4MTA2MTQ5/LmpwZWc.jpeg"
+    }
+  ]
+}

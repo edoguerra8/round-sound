@@ -1,0 +1,321 @@
+{
+  "id": "techno",
+  "title": "Techno",
+  "family": "electronic",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Techno: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Derrick May",
+      "title": "Innovator",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Strings of Life e l'intera visione di Rhythim Is Rhythim: Detroit come utopia",
+      "startHere": true,
+      "id": "derrick-may-innovator",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/z30IP_YvpyKMMgsp05y0cMrv_FYGQQnXTEwXqbB6d6A/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjY3/LTE1NDI4ODQwNzQt/MjE4OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeff Mills",
+      "title": "Waveform Transmission Vol. 1",
+      "year": 1992,
+      "country": "us",
+      "blurb": "La techno come assalto minimalista: Berlino e Detroit saldate per sempre",
+      "startHere": true,
+      "id": "jeff-mills-waveform-transmission-vol-1",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/azCw27OEJo7oyv1pwTdrbNbJ2o7UHWpbGgRxX4jTjPM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTE4/LTExODY5MTM0NTMu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Underworld",
+      "title": "dubnobasswithmyheadman",
+      "year": 1994,
+      "country": "gb",
+      "blurb": "La techno impara a cantare: flusso di coscienza su groove impeccabili",
+      "startHere": true,
+      "id": "underworld-dubnobasswithmyheadman",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Bupt-a59wsb5xNw1iQZEDKVrOvC0bscKS_Un8dw3o_E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTU0/MTEtMTY0MTY0NDg4/My00NTgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Orbital",
+      "title": "Orbital 2",
+      "year": 1993,
+      "country": "gb",
+      "blurb": "Il Brown Album: melodia, malinconia e casse dritte da headphone e da rave",
+      "startHere": true,
+      "id": "orbital-orbital-2",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GvcmBFh46V9CxgmYHeVIyY2NXA5qsKBOG-_dFKSpCoI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTQ3/LTEzNjU0NTM2MjIt/MTUwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Basic Channel",
+      "title": "BCD",
+      "year": 1995,
+      "country": "de",
+      "blurb": "Dub techno inventato in nove tracce: profondità e riduzione, scuola infinita",
+      "startHere": false,
+      "id": "basic-channel-bcd",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/mGxq8R-QrRXL8Oisj5SwBHmVM0HyId8iC40nLyDx_OQ/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzcx/MjAtMTMzNjMyMzA0/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Model 500",
+      "title": "Deep Space",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Juan Atkins in orbita: l'origine di Detroit in formato album maturo",
+      "startHere": false,
+      "id": "model-500-deep-space",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/WTpS_fuWeNTfSF6oCFkK5X2QJTyhgYvkykX4hIDkEF8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTUz/LTE1NDMxODEyNjct/NDQ1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Underground Resistance",
+      "title": "Interstellar Fugitives",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Militanza e macchine: il collettivo UR al massimo della compattezza",
+      "startHere": false,
+      "id": "underground-resistance-interstellar-fugitives",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/i_wXSME4flLoxyReRKX6aC8jrQok_nmJMq00Ds28FYM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTgt/MTQ1OTgwMTIzMy05/MjYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carl Craig",
+      "title": "More Songs About Food and Revolutionary Art",
+      "year": 1997,
+      "country": "us",
+      "blurb": "La seconda ondata di Detroit si fa sinfonica: techno come composizione",
+      "startHere": false,
+      "id": "carl-craig-more-songs-about-food-and-revolutionary-art",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/KeZvGK2ylnfcnopGvlEFaL3SrO8IgIwqKJlfkA-mnXQ/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODgz/LTE0Mjc4NjExODUt/NDg2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "LFO",
+      "title": "Frequencies",
+      "year": 1991,
+      "country": "gb",
+      "blurb": "Bleep e bassi sismici da Sheffield: il primo classico di casa Warp",
+      "startHere": false,
+      "id": "lfo-frequencies",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/EltNX_2UbneCmc7NXBA7RuGCLmJaVfTftZmI4TDi8Lc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MzY2/LTE0Njc5NjgyNTUt/MTMwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Porter Ricks",
+      "title": "Biokinetics",
+      "year": 1996,
+      "country": "de",
+      "blurb": "Dub techno subacquea: pressione idrostatica in dieci tracce",
+      "startHere": false,
+      "id": "porter-ricks-biokinetics",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/QqqYolnBabHZAijI6j2KVQ3GBg1dxirX4SyCGwCAGNc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDg2/NjgtMTMyNzE0ODU0/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Surgeon",
+      "title": "Force + Form",
+      "year": 1999,
+      "country": "gb",
+      "blurb": "Birmingham d'acciaio: la techno britannica più fisica e astratta",
+      "startHere": false,
+      "id": "surgeon-force-form",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/c74-SMGLpZLWEnRjGNAmTSFaXZV0RDib6VNY-z8A0MM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTA0/LTEzNTAwNTA4MzAt/MTY1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sandwell District",
+      "title": "Feed-Forward",
+      "year": 2010,
+      "country": "gb",
+      "blurb": "La techno del nuovo secolo: grigio industriale, dettaglio maniacale",
+      "startHere": false,
+      "id": "sandwell-district-feed-forward",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/M0QvlG461k69c-lQza18oKTS2yVRvVhHwaDYGnAZUGc/rs:fit/g:sm/q:90/h:395/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTkx/NTEtMTI5NTAyNTcy/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Robert Hood",
+      "title": "Internal Empire",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Riduzione come dottrina: il fratello austero di Minimal Nation",
+      "startHere": false,
+      "id": "robert-hood-internal-empire",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/h5oIZ31qCxRahln5lEp8yaSd0fRqY1YMFg5Rl8EIfUI/rs:fit/g:sm/q:90/h:343/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTQy/LTEwOTU4NDIzOTQu/anBn.jpeg"
+    },
+    {
+      "artist": "69",
+      "title": "The Sound of Music",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Carl Craig sotto pseudonimo: techno jazz astratta e irripetibile",
+      "startHere": false,
+      "id": "69-the-sound-of-music",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/1VBX0j6jBNZ4lmo4eGn07BwpJPh3vqE51fqhL3OVK20/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDI0/LTE1MDA4MjQ2NzIt/NzYwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Clarke",
+      "title": "Archive One",
+      "year": 1996,
+      "country": "gb",
+      "blurb": "Red e dintorni: la techno inglese più dura con groove da DJ vero",
+      "startHere": false,
+      "id": "dave-clarke-archive-one",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/4jNoTpGm4gUcH9_86hSwS_hWNcy-bsu4sExjdjAK2gI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM0/LTE3NDU5MzE2MDQt/NDc2MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Speedy J",
+      "title": "Ginger",
+      "year": 1993,
+      "country": "xx",
+      "blurb": "Techno ambientale olandese: la serie Artificial Intelligence al meglio",
+      "startHere": false,
+      "id": "speedy-j-ginger",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/cT44r_zrQJPx9ng2IWmwNc9bmA3qx_Flcw96upxn-Zo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODk0/LTE0NTA3NjU5OTkt/NjYzMC5wbmc.jpeg"
+    },
+    {
+      "artist": "Kenny Larkin",
+      "title": "Azimuth",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Seconda scuola di Detroit: eleganza melodica e funk siderale",
+      "startHere": false,
+      "id": "kenny-larkin-azimuth",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/p4U29ziozq0owrdwKBmVhKNzDwHU033RKlZrt0HczzU/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Njgz/LTAwMi5qcGc.jpeg"
+    },
+    {
+      "artist": "Ben Klock",
+      "title": "One",
+      "year": 2009,
+      "country": "de",
+      "blurb": "Il suono del Berghain in formato album: peso e pazienza",
+      "startHere": false,
+      "id": "ben-klock-one",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/bcvpUAimjI69E-A1EikaZ4WLUSFe1ABi38cSc4qLbmM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTU0/NDQtMTY3NDI1MDY0/Ni05OTI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Objekt",
+      "title": "Flatland",
+      "year": 2014,
+      "country": "de",
+      "blurb": "Techno da laboratorio: precisione balistica tra IDM e club",
+      "startHere": false,
+      "id": "objekt-flatland",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/LS1txha5-uU0au2i-f1hj5WhcMd_aPAl7eLyWGzNMzc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTg3/MTQtMTQxNDMyMjEz/Ni0xOTc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Voices from the Lake",
+      "title": "Voices from the Lake",
+      "year": 2012,
+      "country": "it",
+      "blurb": "Donato Dozzy e Neel: techno idrofila e ipnotica, orgoglio italiano",
+      "startHere": false,
+      "id": "voices-from-the-lake-voices-from-the-lake",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/usBG70tedscXZB7au33EPrcwthMoLfSO3hBVh0jMzAw/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjQy/MTUtMTM1NDAzNjMw/Ny0xNzY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Orbital",
+      "title": "In Sides",
+      "year": 1996,
+      "country": "gb",
+      "blurb": "Il momento più cinematico del duo: techno emotiva su lunga distanza",
+      "startHere": false,
+      "id": "orbital-in-sides",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/1h8tLnyVflhoLD0XpOKxufWW7wvNUGs9oOVNLQ-zIes/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NjQ0/LTEyOTk1MzA1NTMu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Regis",
+      "title": "Gymnastics",
+      "year": 1994,
+      "country": "gb",
+      "blurb": "Downwards e la scuola di Birmingham: brutalismo ritmico fondativo",
+      "startHere": false,
+      "id": "regis-gymnastics",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/r_Vn__2HyXErzyUj-abgCCiJtx9D4G3ijPcQ7D0fG1I/rs:fit/g:sm/q:90/h:502/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODIy/LTEzNTg0MjE4Njkt/MzExNi5qcGVn.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "gospel",
+  "title": "Gospel",
+  "family": "soul-rnb",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Gospel: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Aretha Franklin",
+      "title": "Amazing Grace",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Il live gospel più venduto di sempre: Aretha torna in chiesa e sposta l'asse del soul.",
+      "startHere": true,
+      "id": "aretha-franklin-amazing-grace",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/QwIedbXiquj5UbeEMLtObwqGtIimjeymjfZQYuzM2go/rs:fit/g:sm/q:90/h:340/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzY4/Mzc5LTE2NTM2MjY2/NDItNTk3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sam Cooke with the Soul Stirrers",
+      "title": "Sam Cooke with the Soul Stirrers",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Antologia Specialty: il quartet gospel da cui nasce la voce del soul moderno.",
+      "startHere": true,
+      "id": "sam-cooke-with-the-soul-stirrers-sam-cooke-with-the-soul-stirrers",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/xajxvuvS_vyV4IRlatgm-n2aHGgzjDH7ZzP21-834E4/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzA2/MDktMTY3OTIzOTAy/MC00NzEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mahalia Jackson",
+      "title": "Newport 1958",
+      "year": 1958,
+      "country": "us",
+      "blurb": "La regina del gospel dal vivo a Newport: potenza vocale senza equivalenti.",
+      "startHere": true,
+      "id": "mahalia-jackson-newport-1958",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/47snrgTpYkRzzraL4186S-QXbYzEG7hiKa-VbAjuWRI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjIz/MTctMTM2ODYzOTkx/Ny00NDI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Cleveland with the Angelic Choir",
+      "title": "Peace Be Still",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Il modello del gospel corale moderno: mezzo secolo di chiese ne discende.",
+      "startHere": true,
+      "id": "james-cleveland-with-the-angelic-choir-peace-be-still",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0zy0pJA5dCd4V9YVH2SxQn1cYxa8htnnDBY2E2CFqcA/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzgy/MjUtMTU0MTkzNzgy/Mi04NjI1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Staple Singers",
+      "title": "Uncloudy Day",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Tremolo di chitarra e voci di famiglia: gospel cupo e ipnotico, unico nel suo genere.",
+      "startHere": true,
+      "id": "the-staple-singers-uncloudy-day",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/o-TL7eZc8zgWj1zzpSTjdTNs7Yu6EQsvRGaEEaVR86U/rs:fit/g:sm/q:90/h:299/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTQ2/NjMtMTQwMjg1ODk1/Ny0yNzU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sister Rosetta Tharpe",
+      "title": "Gospel Train",
+      "year": 1956,
+      "country": "us",
+      "blurb": "La madrina della chitarra elettrica applica lo swing al sacro.",
+      "startHere": false,
+      "id": "sister-rosetta-tharpe-gospel-train",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/zcREgoOVDXxlzGa50rnIXIjq1sdIXbyK0Yl7f_D6QdY/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzQ0/NDQ3LTE1Njg3NzU4/NDktOTEyOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Edwin Hawkins Singers",
+      "title": "Let Us Go Into the House of the Lord",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Contiene Oh Happy Day: il gospel entra in classifica pop e non ne esce più.",
+      "startHere": false,
+      "id": "edwin-hawkins-singers-let-us-go-into-the-house-of-the-lord",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/V4EG3OE7GnjogMTm77yEhZom4lY9wX-G9S2o6rSTO6g/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MDQ3/NTgtMTQ0MDc5MjQz/NC05NDI2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Swan Silvertones",
+      "title": "My Rock/Love Lifted Me",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Antologia del quartetto di Claude Jeter: il falsetto che ispirò Bridge Over Troubled Water.",
+      "startHere": false,
+      "id": "the-swan-silvertones-my-rock-love-lifted-me",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/oLqSYTPRrENdwamdCr5nsXsj9bg4TLeqI9FFpwrHqG0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTEx/MzctMTQyMzg5MjY4/Ny0yNDgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Dixie Hummingbirds",
+      "title": "The Best of the Dixie Hummingbirds",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Hard gospel dei quartetti: Ira Tucker insegna la grinta a tutto il soul sudista.",
+      "startHere": false,
+      "id": "the-dixie-hummingbirds-the-best-of-the-dixie-hummingbirds",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/RaqVcQWNKFtuIfGK8vOpnXakc8ldivfD7odh4XSu2hg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMzc5/NDgtMTU4MTUwMzAz/Ni0xOTE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Andraé Crouch & the Disciples",
+      "title": "Live at Carnegie Hall",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Il gospel contemporaneo nasce qui: arrangiamenti pop e fervore intatto.",
+      "startHere": false,
+      "id": "andrae-crouch-the-disciples-live-at-carnegie-hall",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/0THry5AAETBMn2vWHNYt4bGf7uy-8uAQFh591ZoBNy4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODA1/NzAtMTIzNjQ5NzU4/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Clara Ward & the Ward Singers",
+      "title": "Meetin' Tonight",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Antologia della dinastia Ward: l'istrionismo che formò la giovane Aretha.",
+      "startHere": false,
+      "id": "clara-ward-the-ward-singers-meetin-tonight",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/n8B51iGhpOHh2embBpT81QEzdMGqkGNdZWK0BY6GOjs/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjU5/NjUyLTE1NTA5MDg3/OTItMTUxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dorothy Love Coates",
+      "title": "The Best of Dorothy Love Coates & the Original Gospel Harmonettes",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Hard gospel femminile al calor bianco, scrittura militante.",
+      "startHere": false,
+      "id": "dorothy-love-coates-the-best-of-dorothy-love-coates-the-original-gospel-harmonettes",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/QgCZI5uv3tP7HbvwYAOPUzBLGFu4DYbwRBXzGUvDOVI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMTgx/OTEtMTQxMTY0MzA0/NC0yMTU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Golden Gate Quartet",
+      "title": "Travelin' Shoes",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Jubilee style anni '30-40: armonie swing che anticipano doo-wop e R&B.",
+      "startHere": false,
+      "id": "golden-gate-quartet-travelin-shoes",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/R4x1FhnmE69mYv6fQmWevCSBattv1n7KycX6aBxrLbk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzEy/NTEtMTM2ODcxODAz/NC03Nzc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Marion Williams",
+      "title": "My Soul Looks Back",
+      "year": 1994,
+      "country": "us",
+      "blurb": "La voce che Little Richard copiò: acuti leggendari, antologia definitiva.",
+      "startHere": false,
+      "id": "marion-williams-my-soul-looks-back",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/qzAH1H9GvFUVrhPqhYDIjrscBRfZd3yLSV8ID_1FHZ8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODM1/NDAtMTI5MTY1NTUw/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Caravans",
+      "title": "The Best of the Caravans",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Vivaio di soliste immense: Caesar, Andrews, Walker nello stesso gruppo.",
+      "startHere": false,
+      "id": "the-caravans-the-best-of-the-caravans",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3UxuRh9KFhYOBWshwxtWdwhQeqmtKliTFIgzybwLKm0/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTYw/MTAtMTM1MDYwNDg0/Mi0xNzU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shirley Caesar",
+      "title": "First Lady",
+      "year": 1977,
+      "country": "us",
+      "blurb": "La first lady del gospel tra predicazione e groove anni '70.",
+      "startHere": false,
+      "id": "shirley-caesar-first-lady",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/e1R59Rd2Aq7BVPi9xUw6OER9E4Mtq-8xQj1x5KoOXW0/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Nzg4/MDYtMTQ2NTA3MzUw/MC01MjAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Soul Stirrers featuring R.H. Harris",
+      "title": "Shine on Me",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Il quartetto prima di Cooke: Harris inventa il fraseggio del soul.",
+      "startHere": false,
+      "id": "the-soul-stirrers-featuring-r-h-harris-shine-on-me",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/FziwJM_9AJqpWcZN0jnbIAeLvasvWSUz8fICEFdzy2Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDQz/MTItMTYzNjYzOTkw/My04MzQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blind Boys of Alabama",
+      "title": "Spirit of the Century",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Rinascita tarda e felice: gospel di quartetto incontra blues e Tom Waits.",
+      "startHere": false,
+      "id": "blind-boys-of-alabama-spirit-of-the-century",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/JyXSaN1s5yZYqWsyDxD0X94ryscOh_vdxDg0QAbjP6U/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzYw/MjMtMTQ3ODc2OTIx/OS0zOTEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kirk Franklin",
+      "title": "The Nu Nation Project",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Gospel e hip hop finalmente nella stessa stanza: svolta commerciale epocale.",
+      "startHere": false,
+      "id": "kirk-franklin-the-nu-nation-project",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/LSBwxR6HtmGEq6zXgnBiKu3g38Zpqsli8dbYDffjq-g/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDQz/Ni0xNjcyNjA1Mzk5/LTQxMjcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Pastor T.L. Barrett & the Youth for Christ Choir",
+      "title": "Like a Ship... (Without a Sail)",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Riscoperta chiave: gospel-soul di Chicago saccheggiato dai campionatori.",
+      "startHere": false,
+      "id": "pastor-t-l-barrett-the-youth-for-christ-choir-like-a-ship-without-a-sail",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/pkDlKoC-PMRdP8qMby-LdPHsLJF8MIaatoX6yzslbKk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDIy/OTAyLTE1MzYzNTYx/MzItOTIzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Washington Phillips",
+      "title": "Washington Phillips and His Manzarene Dreams",
+      "year": 2016,
+      "country": "us",
+      "blurb": "Incisioni 1927-29 su strumento misterioso: sacro fragile e ultraterreno.",
+      "startHere": false,
+      "id": "washington-phillips-washington-phillips-and-his-manzarene-dreams",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/EIYOLe0yDahXjmWTYgJSr-kfOJgLNsS6EijL5EP7lrM/rs:fit/g:sm/q:90/h:478/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTM1/OTMtMTY3MjYwOTg3/NS0xODExLmpwZWc.jpeg"
+    }
+  ]
+}

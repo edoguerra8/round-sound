@@ -1,0 +1,321 @@
+{
+  "id": "punk-77",
+  "title": "Punk '77",
+  "family": "punk",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Punk '77: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Ramones",
+      "title": "Ramones",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Quattordici brani in ventinove minuti: il manuale definitivo, ancora insuperato",
+      "startHere": true,
+      "id": "ramones-ramones",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/7ps2ZirII9fRAdBTX8RN_gwJTWYfkEX6MUoBPPRYsAw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQx/OC0xMTYzNjQxODEx/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sex Pistols",
+      "title": "Never Mind the Bollocks Here's the Sex Pistols",
+      "year": 1977,
+      "country": "gb",
+      "blurb": "Un solo album, un incendio nazionale: nichilismo pop di precisione chirurgica",
+      "startHere": true,
+      "id": "sex-pistols-never-mind-the-bollocks-here-s-the-sex-pistols",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/6Rpky0lc5XfRJiZMR7Lnnh3FyL7TAsw54sw2YXd_DdE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTk5/NzktMTU1NjgyMDgx/OS0yMjE0LnBuZw.jpeg"
+    },
+    {
+      "artist": "The Clash",
+      "title": "London Calling",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Doppio onnivoro tra ska, rockabilly e soul: il punk che diventa mondo",
+      "startHere": true,
+      "id": "the-clash-london-calling",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/vKxXel-d8v2rK-XYAVEaEi6d-2SgwXHxsVF8D17_-lI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDkx/Mi0xNjA3NzYxMTgy/LTU4MjQuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Clash",
+      "title": "The Clash",
+      "year": 1977,
+      "country": "gb",
+      "blurb": "Rabbia di Notting Hill e reggae in nuce: il debutto politico per eccellenza",
+      "startHere": true,
+      "id": "the-clash-the-clash",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/vANOtQLFk6527ix0vvtaJrW8svFQZmr3LSfZOA2ZPbc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzI2/NS0xNDc0MDc5NzA0/LTQwNTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Television",
+      "title": "Marquee Moon",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Chitarre intrecciate in cavalcate da dieci minuti: il lato cerebrale del CBGB",
+      "startHere": true,
+      "id": "television-marquee-moon",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ewwJnvHAYUccDeIfOwf9rxxKLrVku75bP2IqL8pKqeY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjU4/OTMtMTYzOTc2Mjg5/OC04MzE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ramones",
+      "title": "Rocket to Russia",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Il songwriting bubblegum al massimo grado: il loro disco più rifinito",
+      "startHere": false,
+      "id": "ramones-rocket-to-russia",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ML4qcEEaM2aIvSk4yldPkG3Ysh3J1O65vZl772xff0w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQx/My0xMzU5MDQ3MDI0/LTI2NjYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Wire",
+      "title": "Pink Flag",
+      "year": 1977,
+      "country": "gb",
+      "blurb": "Ventuno frammenti art-punk: rigore concettuale che prepara già il post-punk",
+      "startHere": false,
+      "id": "wire-pink-flag",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/6o88Fu_T6Elfg_O83GFGdZla0sc21WoBMIULV6vLe5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTcy/NzU2LTE3MTUzMTgy/ODMtOTEzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Damned",
+      "title": "Damned Damned Damned",
+      "year": 1977,
+      "country": "gb",
+      "blurb": "Il primo LP del punk inglese: velocità da Stooges e produzione di Nick Lowe",
+      "startHere": false,
+      "id": "the-damned-damned-damned-damned",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/8Kgdz_leSJjK8t7IEhyAsPoProiaFalx5BH6hr7Ze_4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjUx/MjAtMTUzNzc5NTA2/MS04NzE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Buzzcocks",
+      "title": "Singles Going Steady",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Raccolta di singoli perfetti: il pop-punk nasce qui, cuore incluso",
+      "startHere": false,
+      "id": "buzzcocks-singles-going-steady",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/T2zlmBFw6dojPViD1IwJ_5WZz_0i6XwlTWlWB3D9MPU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTY2/Mi0xMzgwNzc1MTc3/LTk3NzMuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Saints",
+      "title": "(I'm) Stranded",
+      "year": 1977,
+      "country": "au",
+      "blurb": "Brisbane brucia prima di Londra: title track tra le più feroci di sempre",
+      "startHere": false,
+      "id": "the-saints-i-m-stranded",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/-W1PlfRIlYNN82B1yV1nL4JOO2mLNlHMMyxS14W4Cbo/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTUz/MjUtMTIwODk4ODU0/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Richard Hell and The Voidoids",
+      "title": "Blank Generation",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Hell inventa look e slogan del punk: le chitarre spigolose sono di Quine",
+      "startHere": false,
+      "id": "richard-hell-and-the-voidoids-blank-generation",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/N5RjPAl57yY6FD5VtbAJzuiST8x57PKBHTmmiK6uJ7M/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTc2/MzQtMTI4NTM3Mjk5/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "X-Ray Spex",
+      "title": "Germfree Adolescents",
+      "year": 1978,
+      "country": "gb",
+      "blurb": "Sax e voce di Poly Styrene contro consumismo e plastica: unico e visionario",
+      "startHere": false,
+      "id": "x-ray-spex-germfree-adolescents",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/I9KfJzjA7Cg9wgjMrr9F6ty2Q_LdHmoN8J9wB5mn9SI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MzE0/NC0xMzY5MjUwMjA0/LTM2MTUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Stiff Little Fingers",
+      "title": "Inflammable Material",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Belfast sotto i Troubles: il punk come cronaca di guerra civile",
+      "startHere": false,
+      "id": "stiff-little-fingers-inflammable-material",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/wh-vD0-hgdbwaQJj_fiMdkZfL2RVC2j0y06u8aq5tUU/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODQw/MS0xNTE0NTUwOTI5/LTQyMTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "X",
+      "title": "Los Angeles",
+      "year": 1980,
+      "country": "us",
+      "blurb": "Poesia beat e rockabilly nel punk di LA, con Ray Manzarek in regia",
+      "startHere": false,
+      "id": "x-los-angeles",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/j5CZ9G7AIR1CAo22qIgxbUtVQ0Sl2uMKRZoF7_oHiq4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODUw/NS0xMzgxOTUwMzQ3/LTEwMDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dead Boys",
+      "title": "Young Loud and Snotty",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Cleveland trapiantata al CBGB: il punk americano più sporco e vero",
+      "startHere": false,
+      "id": "dead-boys-young-loud-and-snotty",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/U5nWPnuv0K41A-lQQwbsnGjHymEKHEj2OIdI1u93NCM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjA1/MDAtMTM3OTk4NjE5/NC04NTY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jam",
+      "title": "In the City",
+      "year": 1977,
+      "country": "gb",
+      "blurb": "Mod revival a cento all'ora: Weller diciottenne tra Who e punk",
+      "startHere": false,
+      "id": "the-jam-in-the-city",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/sEqbIi8blS0T365N2eYH8FPOUWhqkssxUIOnfwslkC0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2NzY5/NC0xNTU0MDQ1ODA4/LTU4NzYuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Adverts",
+      "title": "Crossing the Red Sea with The Adverts",
+      "year": 1978,
+      "country": "gb",
+      "blurb": "Un accordo, poi altri due: cronache dal punk inglese con intelligenza rara",
+      "startHere": false,
+      "id": "the-adverts-crossing-the-red-sea-with-the-adverts",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/a6y4noO10BKsNtm1eQc3DWOxmbUqPsDcqsNkzBNK_i4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODQ2/OC0xNTkwNTA1Nzg5/LTk5NjIuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Heartbreakers",
+      "title": "L.A.M.F.",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Thunders dopo i Dolls: riff fondamentali malgrado il missaggio guasto",
+      "startHere": false,
+      "id": "the-heartbreakers-l-a-m-f",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/V6Ho4MXPqg6VSpDFffgudhf-b5x44d5uhFfWw4dufOE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjEx/MTQtMTYwNTQ2OTk0/OS00MTUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Undertones",
+      "title": "The Undertones",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Derry, adolescenza e singoli perfetti: Teenage Kicks vale una carriera",
+      "startHere": false,
+      "id": "the-undertones-the-undertones",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/lrws4Tdi8X5GIBWJlsbl5tyS0nrI1VDyuHYuEWFUfkU/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTIw/My0xNDk0NTgwNTk4/LTc1NDcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Misfits",
+      "title": "Walk Among Us",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Horror-punk con melodie da girl group: il culto di Danzig al suo vertice",
+      "startHere": false,
+      "id": "misfits-walk-among-us",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Yax5Xp-IlGWwwDC5Jjy-3U-PUMK3fW-cXPMJ8JMXEGI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MzY1/NTQtMTc3NDU0MzEz/Mi0yMDc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wipers",
+      "title": "Is This Real?",
+      "year": 1980,
+      "country": "us",
+      "blurb": "Portland 1980: cupezza e melodia che il grunge saccheggerà per intero",
+      "startHere": false,
+      "id": "wipers-is-this-real",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/YJVL2ut8XqXK7hqDSam7nSzc_8Z8Gg8NN3iA7R-h-7M/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjc1/MDQtMTUwMDA4Nzgy/OS0yMjQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Amyl and The Sniffers",
+      "title": "Comfort to Me",
+      "year": 2021,
+      "country": "au",
+      "blurb": "Pub-punk di Melbourne: la prova che la formula '77 morde ancora",
+      "startHere": false,
+      "id": "amyl-and-the-sniffers-comfort-to-me",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/J1xjU2Kj8hay4YgwdCZiKTW-3vZS8tvj4jSDlcnegi0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTcy/MDcwLTE2MzEyMDE1/ODktMjMyMy5qcGVn.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "id": "klezmer",
+  "title": "Klezmer",
+  "family": "europe",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Klezmer: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "The Klezmatics",
+      "title": "Rhythm + Jews",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Il revival klezmer newyorkese al culmine: tradizione e sperimentazione.",
+      "startHere": true,
+      "id": "the-klezmatics-rhythm-jews",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/tc7gLs_FPd1ccrACEqUbgrbvnjsawczoyr5z92ZIQEA/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzcx/NjEtMTI2MDA0MDQ4/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kroke",
+      "title": "Trio",
+      "year": 1996,
+      "country": "pl",
+      "blurb": "Il trio di Cracovia: klezmer meditativo e cameristico dall'anima balcanica.",
+      "startHere": true,
+      "id": "kroke-trio",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/REJfdPrC5PLuHou5_o11l9ZUby-MaAvij-ZoDf7C3LQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NTk2/MTAtMTUwMDQ4MDgy/Ni00MDc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Andy Statman",
+      "title": "Jewish Klezmer Music",
+      "year": 1979,
+      "country": "xx",
+      "blurb": "Con Zev Feldman: il disco che riaccese la fiamma del klezmer strumentale.",
+      "startHere": true,
+      "id": "andy-statman-jewish-klezmer-music",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/gV7JIyJGuBrfGTFiQyOTC7AlK63kZQzyKxw-DNNrrio/rs:fit/g:sm/q:90/h:410/w:417/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjg4/NjMtMTM1NzUyMjk3/Mi0zNzE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Tarras",
+      "title": "Yiddish-American Klezmer Music 1925-1956",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Il grande clarinettista ucraino-americano: la fonte del klezmer classico.",
+      "startHere": true,
+      "id": "dave-tarras-yiddish-american-klezmer-music-1925-1956",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/2t7pZMNOXW0CRYEmGns063Fq8EuQipx2tqRTB7KZB-4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTIw/MjMtMTYxNTk4MDE5/MC05NTAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Klezmer Conservatory Band",
+      "title": "Yiddishe Renaissance",
+      "year": 1981,
+      "country": "xx",
+      "blurb": "Uno degli album fondativi del revival klezmer americano di Hankus Netsky.",
+      "startHere": true,
+      "id": "the-klezmer-conservatory-band-yiddishe-renaissance",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/5GjpSqMozwTqUiSKeWrQlD1-rtmyY9j5l19X4XUEpQI/rs:fit/g:sm/q:90/h:498/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjU4/OTMtMTM0OTQ2MDkz/OS03OTAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Klezmatics",
+      "title": "Jews with Horns",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Klezmer urbano e ironico: la band che rese il genere cool di nuovo.",
+      "startHere": false,
+      "id": "the-klezmatics-jews-with-horns",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/bFDu_iw8iem6brTCHwgo_4S345L6-qCn93aQuHcfLOQ/rs:fit/g:sm/q:90/h:623/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTE1/NjEtMTQxNDgwNDE4/Ny04MzgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kroke",
+      "title": "Eden",
+      "year": 1997,
+      "country": "pl",
+      "blurb": "Viola, contrabbasso e fisarmonica: profondità e ipnosi klezmer polacca.",
+      "startHere": false,
+      "id": "kroke-eden",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/hzF6xj89t-RAaW_pnp3Gzd74UVAaJpQSRePITI_JppY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyOTQ5/NjMtMTUwMDQ4MDkw/MS03MTYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kroke",
+      "title": "Ten Pieces to Save the World",
+      "year": 2003,
+      "country": "pl",
+      "blurb": "La maturità del trio: klezmer che sconfina in world e classica contemporanea.",
+      "startHere": false,
+      "id": "kroke-ten-pieces-to-save-the-world",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/zidtntsIja2uzQ_bU2NlxUdgFWZTWFPXwl4tRpC8kvc/rs:fit/g:sm/q:90/h:242/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODA2/MzctMTMwMDcyNTY1/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Frank London",
+      "title": "The Debt",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "Il trombettista dei Klezmatics tra jazz, radical Jewish culture e klezmer.",
+      "startHere": false,
+      "id": "frank-london-the-debt",
+      "grid": {
+        "col": 4,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Naftule Brandwein",
+      "title": "King of the Klezmer Clarinet",
+      "year": 1997,
+      "country": "xx",
+      "blurb": "Antologia del leggendario clarinettista galiziano degli anni '20.",
+      "startHere": false,
+      "id": "naftule-brandwein-king-of-the-klezmer-clarinet",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/pRnfCB2MTivX3IJqKAT1whn6ObdIQZc3eJq5Lkf1KXg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNjM2/OTUtMTU0NzcyNTQ4/NS05NjAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Brave Old World",
+      "title": "Beyond the Pale",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Klezmer da camera colto e sofisticato: uno dei gruppi chiave del revival.",
+      "startHere": false,
+      "id": "brave-old-world-beyond-the-pale",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0po9kBpq8PtDjr24-13S0LhYR_0tnfO7FyUieoBWzaE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0ODk4/MjQtMTQ5NzI3NTgz/Mi03NDUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Giora Feidman",
+      "title": "The Magic of the Klezmer",
+      "year": 1990,
+      "country": "il",
+      "blurb": "Il clarinettista che portò il klezmer nelle sale da concerto del mondo.",
+      "startHere": false,
+      "id": "giora-feidman-the-magic-of-the-klezmer",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/au39lUmi5covUwYB0zLlD50csiV0MGMzXG83iN7CtZM/rs:fit/g:sm/q:90/h:535/w:530/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTk4/NTUtMTQwNzc4MzU3/Ny01NTQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "David Krakauer",
+      "title": "Klezmer Madness!",
+      "year": 1995,
+      "country": "xx",
+      "blurb": "Clarinetto klezmer che incontra il rock e l'avanguardia downtown di NY.",
+      "startHere": false,
+      "id": "david-krakauer-klezmer-madness",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/M15dv02NTdkSb8SYk7dAERtYa-QvG89oQM6qzJCyTno/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODEx/NTYtMTYwMzU1NjQ1/MC02MDY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Klezmorim",
+      "title": "Metropolis",
+      "year": 1981,
+      "country": "xx",
+      "blurb": "La band californiana pioniera del revival: klezmer da cabaret e circo.",
+      "startHere": false,
+      "id": "the-klezmorim-metropolis",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/uR0XlLm3ktk0DyFIzDRVLLDV6RPCgiIcS-Ag2tKFUVc/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzIy/MTgtMTM2Mzc5NDAw/Ni03NTU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Zorn",
+      "title": "Masada: Alef",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Il progetto radical Jewish culture: scale ebraiche e free jazz ornettiano.",
+      "startHere": false,
+      "id": "john-zorn-masada-alef",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/G0ZmRLnZfO-rtYh4_RtdSVeUGDKdiKO0Hf10mZ0a4yU/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTI1/Mi0xNjM1MDYwNzUy/LTc0NjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Klezmer Pioneers 1905-1952",
+      "year": 1993,
+      "country": "xx",
+      "blurb": "Le registrazioni originali dei fondatori: la porta d'ingresso storica al genere.",
+      "startHere": false,
+      "id": "various-artists-klezmer-pioneers-1905-1952",
+      "grid": {
+        "col": 1,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Muzsikás",
+      "title": "Máramaros: The Lost Jewish Music of Transylvania",
+      "year": 1993,
+      "country": "hu",
+      "blurb": "La musica ebraica perduta della Transilvania ricostruita dai maestri ungheresi.",
+      "startHere": false,
+      "id": "muzsikas-maramaros-the-lost-jewish-music-of-transylvania",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/UIRVIDAZvmnnduNdhgrdw2uz7ndKTH00Da-VvapotgY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjA1/MTktMTcyMjI5ODk5/Ni04MzcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Budowitz",
+      "title": "Mother Tongue",
+      "year": 1997,
+      "country": "xx",
+      "blurb": "Riscoperta filologica del klezmer ottocentesco con strumenti d'epoca.",
+      "startHere": false,
+      "id": "budowitz-mother-tongue",
+      "grid": {
+        "col": 3,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Klezmatics",
+      "title": "Wonder Wheel",
+      "year": 2006,
+      "country": "xx",
+      "blurb": "Testi inediti di Woody Guthrie in yiddish: Grammy per il miglior album world.",
+      "startHere": false,
+      "id": "klezmatics-wonder-wheel",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ce/eb/ed/ceebed24-0f31-aed9-cd97-3e45268d302a/888002667939.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/wonder-wheel/665687371"
+    },
+    {
+      "artist": "Di Naye Kapelye",
+      "title": "Di Naye Kapelye",
+      "year": 1998,
+      "country": "hu",
+      "blurb": "Klezmer dell'Europa orientale ricostruito sul campo dai villaggi carpatici.",
+      "startHere": false,
+      "id": "di-naye-kapelye-di-naye-kapelye",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/t_N3G99PG02Ly5h36a11U86athnyvOEDTTOoirFP5cQ/rs:fit/g:sm/q:90/h:295/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNjUw/NjgtMTUwODc4NDE2/MS01MDMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alicia Svigals",
+      "title": "Fidl",
+      "year": 1997,
+      "country": "xx",
+      "blurb": "La violinista dei Klezmatics riscopre il fiddle come re dello strumentale klezmer.",
+      "startHere": false,
+      "id": "alicia-svigals-fidl",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/7Kil3QGe6tMLQ-2L2dNcC_JJL6TDJJ9JaoMTWEzmItM/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODc2/NjEtMTU5NTY5NDg2/NS0xODI0LmpwZWc.jpeg"
+    }
+  ]
+}

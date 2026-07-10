@@ -1,0 +1,319 @@
+{
+  "id": "lovers-rock-uk-reggae",
+  "title": "Lovers Rock & UK Reggae",
+  "family": "jamaica",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Lovers Rock & UK Reggae: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Janet Kay",
+      "title": "Silly Games",
+      "year": 1979,
+      "country": "xx",
+      "blurb": "Prodotto da Dennis Bovell: il falsetto acutissimo che rese il lovers rock un fenomeno di classifica.",
+      "startHere": true,
+      "id": "janet-kay-silly-games",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/o8S2Nc3jfY4F0Nd27ejPVf3nAdaCw68TLnnoCEYXTpU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMjAw/OC0xNDMzMDc3NTc0/LTM1OTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Steel Pulse",
+      "title": "Handsworth Revolution",
+      "year": 1978,
+      "country": "xx",
+      "blurb": "Da Birmingham: roots politico britannico, colonna sonora antirazzista di Rock Against Racism.",
+      "startHere": true,
+      "id": "steel-pulse-handsworth-revolution",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/KCfS7CTq3nx123b__NXPos1aR1gw5qJN2wKRrxX9WP4/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNTIw/Ny0xNDI2NjgyODYz/LTc0NzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Linton Kwesi Johnson",
+      "title": "Dread Beat an' Blood",
+      "year": 1978,
+      "country": "xx",
+      "blurb": "Dub poetry: i versi di LKJ sulla Brixton nera su musiche di Dennis Bovell.",
+      "startHere": true,
+      "id": "linton-kwesi-johnson-dread-beat-an-blood",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/WEJe2hF9KoUCEnHGURTy4oef9D0VekoisTur6u1qPKs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjI0/My0xNDQ5OTU4NzYx/LTQ3NzEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Carroll Thompson",
+      "title": "Hopelessly in Love",
+      "year": 1981,
+      "country": "xx",
+      "blurb": "La 'regina del lovers rock': un intero album di soul reggae femminile, autoprodotto e classico.",
+      "startHere": true,
+      "id": "carroll-thompson-hopelessly-in-love",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/P6BBRBvFp6slsBELwYeTSNa2gzNf-kNrJ1JMwF5LfXs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjI2/OTgtMTQyOTI4MTY0/MC02NjA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Aswad",
+      "title": "Aswad",
+      "year": 1976,
+      "country": "xx",
+      "blurb": "Esordio della band di Ladbroke Grove: roots londinese con 'Back to Africa'.",
+      "startHere": false,
+      "id": "aswad-aswad",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/M_9Hl13aPaEAMODUhwCkZOyHxwMEWmVOrOW3JWdTtME/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzU1/OTUtMTQ0OTIzNTU4/OS0yNzQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Linton Kwesi Johnson",
+      "title": "Bass Culture",
+      "year": 1980,
+      "country": "xx",
+      "blurb": "'Inglan Is a Bitch': il vertice della dub poetry militante contro il razzismo britannico.",
+      "startHere": false,
+      "id": "linton-kwesi-johnson-bass-culture",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/OUCwpzLw_hT-P04Fv_2S6JQK9Tb82eTM6XjKJc4lEig/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODU5/NS0xNTgxODgyNzI0/LTYyNzIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dennis Bovell",
+      "title": "Brain Damage",
+      "year": 1981,
+      "country": "xx",
+      "blurb": "L'architetto del suono lovers rock e dub UK in veste d'autore: sperimentale e groovy.",
+      "startHere": false,
+      "id": "dennis-bovell-brain-damage",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/TJ5-0LNuMxDbt8ywSf80QpCwZECIgL_W-qx6BOoxsWU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTEx/NDctMTMzMjg0MzU4/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Matumbi",
+      "title": "Seven Seals",
+      "year": 1978,
+      "country": "xx",
+      "blurb": "La band di Dennis Bovell: roots e lovers rock made in London, pietra angolare della scena.",
+      "startHere": false,
+      "id": "matumbi-seven-seals",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/shSXDrAKmgNXI50Tm5PmvsEXw5uYodpqxEP-J9E62tc/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzQw/MDUtMTQ3OTg2Nzc0/OC03MjkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Misty in Roots",
+      "title": "Live at the Counter Eurovision 79",
+      "year": 1979,
+      "country": "xx",
+      "blurb": "Collettivo roots di Southall: live incendiario amato da John Peel, comunitario e militante.",
+      "startHere": false,
+      "id": "misty-in-roots-live-at-the-counter-eurovision-79",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/mAwHeuOnAnUFbztH_egAf6-yYzNtSO4fHfsymvgIaLE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzkw/Ny0xMzk5ODI4MzAx/LTc2MjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Aswad",
+      "title": "Live and Direct",
+      "year": 1983,
+      "country": "xx",
+      "blurb": "Registrato al Notting Hill Carnival: roots UK dal vivo al culmine della sua forza.",
+      "startHere": false,
+      "id": "aswad-live-and-direct",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/0JmNVPiBMKlHUud51gzLYSDeSwREU7HhseK972fjN9M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NjYy/NS0xNjc1MDM1NTkx/LTIyNjYuanBlZw.jpeg"
+    },
+    {
+      "artist": "UB40",
+      "title": "Signing Off",
+      "year": 1980,
+      "country": "xx",
+      "blurb": "Esordio della band multirazziale di Birmingham: reggae e disoccupazione Thatcher, 'Food for Thought'.",
+      "startHere": false,
+      "id": "ub40-signing-off",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/OA7na1aKcVe1HTizbzM_VOiPjoRarFngKByJjNv3jG0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTc3/My0xNjA2MDk2MjA2/LTk2MjQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Steel Pulse",
+      "title": "True Democracy",
+      "year": 1982,
+      "country": "xx",
+      "blurb": "'Your House' e 'Ravers': roots UK più levigato ma sempre politicamente affilato.",
+      "startHere": false,
+      "id": "steel-pulse-true-democracy",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ogZNO3nK9UFuHt-GdZTtYcQpyqARbfO53gqndk4RzVQ/rs:fit/g:sm/q:90/h:564/w:564/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzY2/NTMtMTI2MjYzNjg1/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Louisa Mark",
+      "title": "Breakout",
+      "year": 1981,
+      "country": "xx",
+      "blurb": "Pioniera adolescente del lovers rock: 'Caught You in a Lie' ne fondò di fatto il genere.",
+      "startHere": false,
+      "id": "louisa-mark-breakout",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/AShim33Nn1biW9flgkyeVPAEva6VWsA0rBdpyZezExg/rs:fit/g:sm/q:90/h:369/w:379/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTgx/NTEtMTQyNzY3MTY2/Ni0yNDUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Brown Sugar",
+      "title": "I'm in Love with a Dreadlocks",
+      "year": 1977,
+      "country": "xx",
+      "blurb": "Trio femminile (con Caron Wheeler dei Soul II Soul): lovers rock delle origini.",
+      "startHere": false,
+      "id": "brown-sugar-i-m-in-love-with-a-dreadlocks",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/_nTNCEMMROX0EW1EYflzJ9jYQV5Bl0i7c-OXyFu0-f0/rs:fit/g:sm/q:90/h:356/w:358/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDU2/MDAtMTM3OTkyMzA0/Ny00NDIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sugar Minott",
+      "title": "Black Roots",
+      "year": 1979,
+      "country": "xx",
+      "blurb": "Il giamaicano ponte con la scena UK: fondatore della cultura del 'sing over' su riddim.",
+      "startHere": false,
+      "id": "sugar-minott-black-roots",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2dxg2mmWO0XorJURpigc8KoX45WSjbPsSvDHQrwL0e8/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzA0/MjAtMTUwMzE1NDIw/MC0zODE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Lovers Rock: Serious Selection Vol. 1",
+      "year": 1993,
+      "country": "xx",
+      "blurb": "Antologia che raccoglie i classici da balera del genere: mappa d'ingresso al lovers rock.",
+      "startHere": false,
+      "id": "various-artists-lovers-rock-serious-selection-vol-1",
+      "grid": {
+        "col": 1,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Maxi Priest",
+      "title": "Intentions",
+      "year": 1986,
+      "country": "xx",
+      "blurb": "La voce che portò il lovers rock nel pop: reggae soul levigato per il grande pubblico.",
+      "startHere": false,
+      "id": "maxi-priest-intentions",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Cbas5zwrLx4BcPcXyHZio_MEtsc1DU-icTNjsb4uo0I/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTc0/MjAtMTUxMDc3OTMw/NC02NDAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Black Slate",
+      "title": "Amigo",
+      "year": 1980,
+      "country": "xx",
+      "blurb": "La title track fu una hit UK: reggae londinese multirazziale a cavallo tra roots e pop.",
+      "startHere": false,
+      "id": "black-slate-amigo",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/jjJYDLr_JZbamCdwpyTlDa-xvvZSUiKR8O1D6CyFvDg/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MjE5/MS0xNjAwNDM2NDY1/LTY1NDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dennis Bovell",
+      "title": "I Wah Dub",
+      "year": 1980,
+      "country": "xx",
+      "blurb": "Il dub britannico d'autore: Bovell reinventa il suono giamaicano negli studi londinesi.",
+      "startHere": false,
+      "id": "dennis-bovell-i-wah-dub",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/vOYX1r331uezWKFYKKvWlgEVA21K_o4En6Ap4mrjdeE/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzgx/NzM0LTE1MTUzMDc3/MTktODk2MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Reggae Got Soul: The Story of Lovers Rock",
+      "year": 2011,
+      "country": "xx",
+      "blurb": "Compilation-documentario che ricostruisce la nascita del lovers rock nella Londra nera.",
+      "startHere": false,
+      "id": "various-artists-reggae-got-soul-the-story-of-lovers-rock",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    },
+    {
+      "artist": "The Cimarons",
+      "title": "On the Rock",
+      "year": 1976,
+      "country": "xx",
+      "blurb": "Prima reggae band britannica: veterani che spianarono la strada ad Aswad e Steel Pulse.",
+      "startHere": false,
+      "id": "the-cimarons-on-the-rock",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/_2_5m11geLSSGLSC50TTWM-6pLsPWMjm1m69_kEM-F0/rs:fit/g:sm/q:90/h:496/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODkz/MzktMTMyOTIzNjUx/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Janet Kay",
+      "title": "Capricorn Woman",
+      "year": 1982,
+      "country": "xx",
+      "blurb": "Il seguito di 'Silly Games': lovers rock femminile prodotto ancora da Dennis Bovell.",
+      "startHere": false,
+      "id": "janet-kay-capricorn-woman",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/lBPuIemWz0AIZTpA_rwkbcjmfC2_49ZR3R9zNgyCDCs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDgw/Mi0xMTkxMjM0NjY1/LmpwZWc.jpeg"
+    }
+  ]
+}

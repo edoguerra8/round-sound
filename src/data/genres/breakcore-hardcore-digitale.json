@@ -1,0 +1,292 @@
+{
+  "id": "breakcore-hardcore-digitale",
+  "title": "Breakcore & Hardcore digitale",
+  "family": "electronic",
+  "palette": {
+    "bg": "#f4ecf7",
+    "accent": "#8e44ad",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Breakcore & Hardcore digitale: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Venetian Snares",
+      "title": "Rossz Csillag Alatt Született",
+      "year": 2005,
+      "country": "ca",
+      "blurb": "Archi ungheresi su breakcore: il capolavoro emotivo del genere",
+      "startHere": true,
+      "id": "venetian-snares-rossz-csillag-alatt-szuletett",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/vj_d-YgNcHrhoAwkBhc1pwb4h8-_krRkNy6dh4Idv2Q/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTg3/MS0xMzMyNDgyOTQw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Christoph de Babalon",
+      "title": "If You're Into It, I'm Out of It",
+      "year": 1997,
+      "country": "de",
+      "blurb": "Ambient nero e giungla terroristica: culto assoluto, benedetto da Thom Yorke",
+      "startHere": true,
+      "id": "christoph-de-babalon-if-you-re-into-it-i-m-out-of-it",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/LFtneTD2iEaTCUa8F6woIVH8_TABRFIvKxPYUYFFi8Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjQz/LTEyNDI3MjM1Mjcu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Atari Teenage Riot",
+      "title": "Delete Yourself!",
+      "year": 1995,
+      "country": "de",
+      "blurb": "Punk su breakbeat a 200 BPM: il manifesto del digital hardcore",
+      "startHere": true,
+      "id": "atari-teenage-riot-delete-yourself",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/25BtBAublGgRFPIlt1y1Nf9qs9kpslQU8SozuxQhjI0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTky/MjYtMTYwMTEwMjk0/MS0yMzI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Machine Girl",
+      "title": "WLFGRL",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Il breakcore incontra l'internet: furia rave per una nuova generazione",
+      "startHere": true,
+      "id": "machine-girl-wlfgrl",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/UF0Z1LGDN8qb-U0smeXEYopAmqi7t4fC1h4mF8rAHco/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODA0/MTU5LTE2Mjk4Nzgw/MDItNzM0OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Alec Empire",
+      "title": "The Destroyer",
+      "year": 1996,
+      "country": "de",
+      "blurb": "Digital hardcore in purezza: giungla distorta come arma politica",
+      "startHere": false,
+      "id": "alec-empire-the-destroyer",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/VXFlUF-vEE4XNzw8q6of5-x7-j5Cs-02j7WMEYZ5YU0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODU4/LTE3MDkzODA3MzEt/NzE0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Igorrr",
+      "title": "Savage Sinusoid",
+      "year": 2017,
+      "country": "fr",
+      "blurb": "Barocco, metal e breakcore senza campioni: massimalismo francese",
+      "startHere": false,
+      "id": "igorrr-savage-sinusoid",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/EJGjQtsdYqbF1WPUIafHqu9el43dCRJ6lix72LHZckE/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDM4/MDg3LTE1NjEwMTQ1/ODAtOTc3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kid606",
+      "title": "Down with the Scene",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Laptop punk: il caos come dichiarazione di poetica",
+      "startHere": false,
+      "id": "kid606-down-with-the-scene",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/23mqmL7o5PqS9vI0ID1Uf8yJQ62LLNRAlLsDZlsmhBM/rs:fit/g:sm/q:90/h:559/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzAt/MTI0MDczMDMxOC5q/cGVn.jpeg"
+    },
+    {
+      "artist": "Venetian Snares",
+      "title": "Doll Doll Doll",
+      "year": 2001,
+      "country": "ca",
+      "blurb": "Il lato horror di Funk: breakcore chirurgico e disturbante",
+      "startHere": false,
+      "id": "venetian-snares-doll-doll-doll",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/NruGbPRvBSNKtL3jfvZ9KjgEruCKw7dFP3frwKJ0MX0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzI1/LTE1ODQ3ODY5NjIt/NDYwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Shitmat",
+      "title": "Full English Breakfest",
+      "year": 2004,
+      "country": "gb",
+      "blurb": "Gabba e giungla in salsa UK: l'umorismo Planet Mu",
+      "startHere": false,
+      "id": "shitmat-full-english-breakfest",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Buq1ZvvjVmZfPp7BLEiUQ-PrkIWcdvzdl5rFJO20QqM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMDgw/Ny0xNTc0NTYxMzU0/LTcwMzUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Drumcorps",
+      "title": "Grist",
+      "year": 2006,
+      "country": "us",
+      "blurb": "Grindcore tagliato a breakcore: chitarre e Amen break in mattatoio",
+      "startHere": false,
+      "id": "drumcorps-grist",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/aQmqRVZQZtlF1u3ptPSxXJm8ONEZZky1A7RdJekV8sU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Njk2/Ny0xMTc5OTM2NTky/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Flashbulb",
+      "title": "Soundtrack to a Vacant Life",
+      "year": 2008,
+      "country": "us",
+      "blurb": "Breakcore melodico e cinematico: il lato compositore della scena",
+      "startHere": false,
+      "id": "the-flashbulb-soundtrack-to-a-vacant-life",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/gul-tcvEJ9GUQjdOmuhTpapCpLXG8dJoeaS4NcoB94g/rs:fit/g:sm/q:90/h:435/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Mzk3/MjQtMTQ4MTE0NTMy/OC0yMzQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "AAVV",
+      "title": "Thunderdome I",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Rotterdam gabber: la serie che ha portato l'hardcore nelle case",
+      "startHere": false,
+      "id": "aavv-thunderdome-i",
+      "grid": {
+        "col": 2,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Nasenbluten",
+      "title": "100% No Soul Guaranteed",
+      "year": 1995,
+      "country": "au",
+      "blurb": "Hardcore lo-fi australiano: sputo in faccia al rave commerciale",
+      "startHere": false,
+      "id": "nasenbluten-100-no-soul-guaranteed",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/KFA63eAlmNnqbt6phFBbAHAEji8-1H8qnAHR1ppxsBM/rs:fit/g:sm/q:90/h:452/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjA3/LTEyNDY0NDc5ODQu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Angerfist",
+      "title": "Pissin' Razorbladez",
+      "year": 2006,
+      "country": "xx",
+      "blurb": "Il mainstream hardcore del nuovo secolo: kick come martello",
+      "startHere": false,
+      "id": "angerfist-pissin-razorbladez",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/wWZcFHJhiYlh_fvF2RToeZsaOnEZB2dENAYyENdq-v4/rs:fit/g:sm/q:90/h:469/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDc2/MC0xNDM3MDcxMTU2/LTQ0OTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Sewerslvt",
+      "title": "Draining Love Story",
+      "year": 2020,
+      "country": "au",
+      "blurb": "Breakcore malinconico dell'era internet: giungla e depressione",
+      "startHere": false,
+      "id": "sewerslvt-draining-love-story",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YOarC6DKu9hVumTiBuVsON3hX3_4qiJpGqrYu414nQI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTg2/NTc4LTE2MDQ5Mjg1/MTgtNTM4OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bogdan Raczynski",
+      "title": "Boku Mo Wakaran",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Rephlex in delirio: braindance presa a calci con affetto",
+      "startHere": false,
+      "id": "bogdan-raczynski-boku-mo-wakaran",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/bB4O1kMmQBPuMuszZuvD-k4Gq7ycmsYV2Z6P8in4Wsw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjk2/LTE1MzQ5MjU0NzMt/OTQxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Panacea",
+      "title": "Low Profile Darkness",
+      "year": 1997,
+      "country": "de",
+      "blurb": "Drum'n'bass industriale tedesco: il ponte verso il breakcore",
+      "startHere": false,
+      "id": "panacea-low-profile-darkness",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/j-EL6U8TK7lc3_goeKrlC32HAyCQDtTLjF1-QUfR85A/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzOS0x/NzQwNDAxMTU1LTkw/NTEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Igorrr",
+      "title": "Hallelujah",
+      "year": 2012,
+      "country": "fr",
+      "blurb": "Clavicembali e Amen break: il barocco frantumato di Gautier Serre",
+      "startHere": false,
+      "id": "igorrr-hallelujah",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/O-lX3f-bWWI-4jnPcNZsw9OyxYMSbnAm61T-aFoAs-w/rs:fit/g:sm/q:90/h:599/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDkw/MTYtMTM1NTU0OTU2/NC01OTU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ruby My Dear",
+      "title": "Brame",
+      "year": 2013,
+      "country": "fr",
+      "blurb": "Breakcore raffinato e musicale: la scuola francese matura",
+      "startHere": false,
+      "id": "ruby-my-dear-brame",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ukkmtmkGJaFaAFvHSio3r777Oy4BgzrP31pg7qKCk1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDcy/NjI3LTE1MTY5NDc3/NTAtODkzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Xanopticon",
+      "title": "Liminal Space",
+      "year": 2004,
+      "country": "us",
+      "blurb": "Velocità disumana e dettaglio frattale: breakcore astratto USA",
+      "startHere": false,
+      "id": "xanopticon-liminal-space",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/LrZ90bJb6M8WbYZ1GS1UqEJKaawQROVtvBEXd4nn378/rs:fit/g:sm/q:90/h:300/w:341/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODcw/OS0wMDEuanBn.jpeg"
+    }
+  ]
+}

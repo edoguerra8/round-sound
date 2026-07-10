@@ -1,0 +1,348 @@
+{
+  "id": "hip-hop-internazionale",
+  "title": "Hip-Hop internazionale",
+  "family": "hiphop",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Hip-Hop internazionale: 24 album essenziali.",
+  "albums": [
+    {
+      "artist": "IAM",
+      "title": "L'école du micro d'argent",
+      "year": 1997,
+      "country": "fr",
+      "blurb": "Marsiglia epicentro: il disco rap francese per eccellenza",
+      "startHere": true,
+      "id": "iam-l-ecole-du-micro-d-argent",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/j3QPWMLpKZDbYD7MDA-yqGvcYDy8RLT6XDZiXf4T4pY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MzIx/MjItMTQ1MzM5MzQ3/OS0yMjE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sangue Misto",
+      "title": "SXM",
+      "year": 1994,
+      "country": "it",
+      "blurb": "Neffa, Deda e Gruff: il fondamento intoccabile del rap italiano",
+      "startHere": true,
+      "id": "sangue-misto-sxm",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/W4klPXhd1B6Z7ZJOmd7bSEIH4HCCTq42GTafR3zsmE4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTM0/MTYwLTE1MjUxNzk3/MTktNjk0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Racionais MC's",
+      "title": "Sobrevivendo no Inferno",
+      "year": 1997,
+      "country": "br",
+      "blurb": "San Paolo, favela e fede: capolavoro assoluto del rap mondiale",
+      "startHere": true,
+      "id": "racionais-mc-s-sobrevivendo-no-inferno",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/I7BtpAfPlC9lSVShYJ1WkiKpB05BNaheA9wzmGMSc38/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MDQw/MDktMTM5Nzc2MDIz/My0yMjI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Suprême NTM",
+      "title": "Suprême NTM",
+      "year": 1998,
+      "country": "fr",
+      "blurb": "Parigi incendiaria: JoeyStarr e Kool Shen al massimo equilibrio",
+      "startHere": true,
+      "id": "supreme-ntm-supreme-ntm",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/6tpoyKIe3U0agDDCK1IN0nIsyx8kGZtrkustXgQgV0M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MjY2/NzgtMTM5OTAyMDI4/Ny04NTk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "PNL",
+      "title": "Dans la légende",
+      "year": 2016,
+      "country": "fr",
+      "blurb": "Cloud rap dalle banlieue: malinconia e autotune senza featuring",
+      "startHere": true,
+      "id": "pnl-dans-la-legende",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/6huc8-RoHZqRChrw9IWxRBpPqjBIcH4qUIs18etOqC8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDg2/NDYzLTE1NzU5MDgw/MzgtNjA3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Neffa",
+      "title": "Neffa & i messaggeri della dopa",
+      "year": 1996,
+      "country": "it",
+      "blurb": "Il suono di Bologna: funk, posse e una penna irripetibile",
+      "startHere": true,
+      "id": "neffa-neffa-i-messaggeri-della-dopa",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/fVR-QQ-zovHuO8kphyipJBEI53AQ2jzHYq-GULjhl-U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MDQ1/OTctMTUyNTE4MDA1/Mi0xODcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "MC Solaar",
+      "title": "Qui sème le vent récolte le tempo",
+      "year": 1991,
+      "country": "fr",
+      "blurb": "Eleganza letteraria: il rap francese conquista credibilità",
+      "startHere": false,
+      "id": "mc-solaar-qui-seme-le-vent-recolte-le-tempo",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/hwfQlBMCv8Y8SEAzLBHJBqANL1jQX1sh8rnlhjsKkNM/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDE5/MDU4LTE3MzM1ODU4/NTktNjA0My5wbmc.jpeg"
+    },
+    {
+      "artist": "Lunatic",
+      "title": "Mauvais œil",
+      "year": 2000,
+      "country": "fr",
+      "blurb": "Booba e Ali: il classico oscuro dell'hardcore francese",
+      "startHere": false,
+      "id": "lunatic-mauvais-oeil",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/3251RDqdDKfPyhMjxA82YqCA5DqQlfq9VKDcI7VA640/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDM0/ODYyLTE2NTQxMTMx/NzgtMjk0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Colle der Fomento",
+      "title": "Scienza doppia H",
+      "year": 1999,
+      "country": "it",
+      "blurb": "Roma e il boom bap italiano più puro: Danno al vertice",
+      "startHere": false,
+      "id": "colle-der-fomento-scienza-doppia-h",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/rOcoIfdF4tqq5gIdGSSUtmgn6YClvANQIWsNvejhRaI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjEw/NDcwLTE1NTc0Nzk4/MTAtODQxNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "NTM",
+      "title": "Paris sous les bombes",
+      "year": 1995,
+      "country": "fr",
+      "blurb": "Graffiti e rabbia: il capitolo che prepara il capolavoro",
+      "startHere": false,
+      "id": "ntm-paris-sous-les-bombes",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/MbCxRmcmLMRXcuNkeuQlWpwhN4wE8BKSQ3pXr4kiiNw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTk5/ODktMTM5OTAyMDE0/MC03Mzc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "PNL",
+      "title": "Deux frères",
+      "year": 2019,
+      "country": "fr",
+      "blurb": "Au DD e la Torre Eiffel: la consacrazione commerciale del duo",
+      "startHere": false,
+      "id": "pnl-deux-freres",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/F-XeA1ydskLfzwMDNFPN32DGm5EnVT8pAb-JUNtmQbU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDg2/NDg4LTE1NzU5MDgw/NjktOTg0NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Booba",
+      "title": "Temps mort",
+      "year": 2002,
+      "country": "fr",
+      "blurb": "Il solista che ridefinisce lo stile francese per vent'anni",
+      "startHere": false,
+      "id": "booba-temps-mort",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/OAAQHYYfNBy9iLASJqRw5r3Vena2RFEtCK_U5CMIKn0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzOTEz/My0xNjQyOTQ0MzM0/LTY3OTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Oxmo Puccino",
+      "title": "Opéra Puccino",
+      "year": 1998,
+      "country": "fr",
+      "blurb": "Il poeta noir di Parigi: metafore da romanzo criminale",
+      "startHere": false,
+      "id": "oxmo-puccino-opera-puccino",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Y1SSGrAdryJWu10FX_MR-iFxvnDliF-VPvyZxSqerCI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTIz/Mzc5LTE1MjQ4MzEz/NTEtODc2OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fonky Family",
+      "title": "Si Dieu veut...",
+      "year": 1997,
+      "country": "fr",
+      "blurb": "L'altra faccia di Marsiglia: coralità popolare e cuore",
+      "startHere": false,
+      "id": "fonky-family-si-dieu-veut",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/e__IDcly2wilJOYbjXnBYVGbY_N_lCnTuzmHVw8NbAc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTA2/Ny0xMTk1OTQ1NDM0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Frankie hi-nrg mc",
+      "title": "Verba manent",
+      "year": 1993,
+      "country": "it",
+      "blurb": "Fight da faida: il rap italiano civile trova la sua voce",
+      "startHere": false,
+      "id": "frankie-hi-nrg-mc-verba-manent",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/hQSujuiNNReocALh_oE24MEovW9WwwqTf-1tLG8P968/rs:fit/g:sm/q:90/h:340/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDg0/NDMwLTE1NTUwODgw/NjItOTcyMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kaos",
+      "title": "Fastidio",
+      "year": 1996,
+      "country": "it",
+      "blurb": "Tecnica e rigore: il purista per eccellenza della scena italiana",
+      "startHere": false,
+      "id": "kaos-fastidio",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/51k41uCUfxLbiq1jXItJjfXq7T_PHiIf0_c_M0RtT0g/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwODE4/ODItMTQxMTAyNTg5/MC05Mjk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fabri Fibra",
+      "title": "Mr. Simpatia",
+      "year": 2004,
+      "country": "it",
+      "blurb": "Cattiveria e autoanalisi: l'ultimo Fibra underground",
+      "startHere": false,
+      "id": "fabri-fibra-mr-simpatia",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-bFTmv6rTPfbaaKPuUJvKKSU__YITNxNMUyHvudNO6Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODMz/MjA5LTE2MDY3NjMw/MjMtMzgwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Club Dogo",
+      "title": "Mi Fist",
+      "year": 2003,
+      "country": "it",
+      "blurb": "Milano cruda: Guè, Jake e Don Joe fondano la nuova scuola",
+      "startHere": false,
+      "id": "club-dogo-mi-fist",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/CgqOzEDqCTOUDdOn73wcpHmSsidXyheSQJZf0O-Aw28/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTc0/MDk5LTE2MjAwNTU5/ODktODMxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Absolute Beginner",
+      "title": "Bambule",
+      "year": 1998,
+      "country": "de",
+      "blurb": "Amburgo e boom bap tedesco: il classico della Deutschrap",
+      "startHere": false,
+      "id": "absolute-beginner-bambule",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/wMskJ4j2_rrau0114W8tyjyI-vdHh2WwXgRKkNpyujw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTE5/NS0xMzEyMTQ0MzI4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Haftbefehl",
+      "title": "Russisch Roulette",
+      "year": 2014,
+      "country": "de",
+      "blurb": "Slang di Offenbach e beat cupi: il rap tedesco fatto canone",
+      "startHere": false,
+      "id": "haftbefehl-russisch-roulette",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/vejOLMfpx6sfJmFjE7gfsdE4usEviecOaa8jnuOpLuk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNDcx/OTEtMTQxNzAyMTIz/OC0zMjU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "King Giddra",
+      "title": "Sora kara no chikara",
+      "year": 1995,
+      "country": "jp",
+      "blurb": "Il rap giapponese trova coscienza politica e forma matura",
+      "startHere": false,
+      "id": "king-giddra-sora-kara-no-chikara",
+      "grid": {
+        "col": 1,
+        "row": 5
+      }
+    },
+    {
+      "artist": "Violadores del Verso",
+      "title": "Vivir para contarlo",
+      "year": 2006,
+      "country": "es",
+      "blurb": "Saragozza capitale: il vertice tecnico del rap spagnolo",
+      "startHere": false,
+      "id": "violadores-del-verso-vivir-para-contarlo",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/4qE62B0JwYcMJgpD7jJP1KLfJHK1iuZ58SYpy-GQi6o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDk2/NzMzLTE2MTU1NTU4/NjMtMjI3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Prophets of da City",
+      "title": "Age of Truth",
+      "year": 1993,
+      "country": "xx",
+      "blurb": "Città del Capo contro l'apartheid: hip-hop africano pionieristico",
+      "startHere": false,
+      "id": "prophets-of-da-city-age-of-truth",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/_-LyNAvU_qMzAxKd4Vsm0DZdbIwZ3oqnEJZm173MR9s/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDI3/NDEtMTU2NDQyOTA4/MC0xODIzLnBuZw.jpeg"
+    },
+    {
+      "artist": "Control Machete",
+      "title": "Mucho barato",
+      "year": 1996,
+      "country": "mx",
+      "blurb": "Monterrey e bassi minacciosi: il rap latinoamericano si impone",
+      "startHere": false,
+      "id": "control-machete-mucho-barato",
+      "grid": {
+        "col": 4,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/42G9SodVdZdAViUsLy5UiNrwus0DjbtEpG8Gf-2xdXM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjc1/MzUtMTY1MDQwNzUx/MS04MDY5LmpwZWc.jpeg"
+    }
+  ]
+}

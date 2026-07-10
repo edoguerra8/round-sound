@@ -1,0 +1,321 @@
+{
+  "id": "progressive-metal",
+  "title": "Progressive Metal",
+  "family": "metal",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Progressive Metal: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Dream Theater",
+      "title": "Images and Words",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Il prog metal codificato: virtuosismo e melodia in equilibrio irripetibile",
+      "startHere": true,
+      "id": "dream-theater-images-and-words",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/TuWnZDILCIffevn6YCBhdtw_7Eb87ywt-8ajAFakdHc/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDIw/MC0xMjI3NDQ2MzQy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Opeth",
+      "title": "Blackwater Park",
+      "year": 2001,
+      "country": "se",
+      "blurb": "Death progressivo come letteratura: il loro capolavoro riconosciuto",
+      "startHere": true,
+      "id": "opeth-blackwater-park",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/7TzDXNzcFT7Jtk7G_IAFp_JaW4IV76ns56tB4jcdYJ0/rs:fit/g:sm/q:90/h:507/w:505/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTM4/NzctMTM0NTQ0OTI2/My04OTk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Queensrÿche",
+      "title": "Operation: Mindcrime",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Concept distopico perfetto: il prog metal impara a raccontare",
+      "startHere": true,
+      "id": "queensryche-operation-mindcrime",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/J1umbb61S9zzA3Sf7OWghoRN21AhQyt03SNrP_mZTE8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTQ4/MC0xNzc3ODI0MzM4/LTkxMzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Tool",
+      "title": "Ænima",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Rabbia, sarcasmo e geometrie: l'alt-prog che conquista il mondo",
+      "startHere": true,
+      "id": "tool-aenima",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/n72sPdmr5qv9osyPKm7dJtcWB-IDoBhMtMub5GPP3YE/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDk0/MC0xNDkzNjI3MjQ1/LTk3MjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dream Theater",
+      "title": "Metropolis Pt. 2: Scenes from a Memory",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Concept-labirinto: la loro opera più completa e amata",
+      "startHere": false,
+      "id": "dream-theater-metropolis-pt-2-scenes-from-a-memory",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/__3zrcBjoX5Bzei8AFBaHcjSfhLFUbsf2FPyQB1HS2I/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTU5/MDQtMTE4ODU5MTY5/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Voivod",
+      "title": "Dimension Hatröss",
+      "year": 1988,
+      "country": "ca",
+      "blurb": "Fantascienza e accordi alieni: il prog thrash dei canadesi visionari",
+      "startHere": false,
+      "id": "voivod-dimension-hatross",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/i_9XuEe4JJXmQkUXHFtjA6jsbo2KWOEvEOfRiCQTCqw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTA5/NS0xNTAzOTQyNTQ5/LTIxMjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dream Theater",
+      "title": "Awake",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Il capitolo più scuro e denso: tecnica al servizio del peso",
+      "startHere": false,
+      "id": "dream-theater-awake",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/2PcAvWbdSSjVzaTvniQc3smxCSJmerxNEPlpzQm8vRI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTY0/MS0xNTA3NDM3MjE5/LTcyNTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Cynic",
+      "title": "Focus",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Death, jazz e spiritualità: un disco arrivato da un altro pianeta",
+      "startHere": false,
+      "id": "cynic-focus",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/M7ti81w_ZFhTEjg4y5JVeQI5A50YhZzrTzZlzjBZJ4c/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTA3/MTEtMTQ4NjM3MjE1/Ni0yNDAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Meshuggah",
+      "title": "Destroy Erase Improve",
+      "year": 1995,
+      "country": "se",
+      "blurb": "Poliritmie da macchina utensile: il futuro del metal con 15 anni d'anticipo",
+      "startHere": false,
+      "id": "meshuggah-destroy-erase-improve",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9Gq1TOqf42zJXvBNdHgDBHGF1_f5qzXKtBqB2MzgQ20/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMzY2/NDQtMTQ4MTc3MDU0/MS00NzA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Opeth",
+      "title": "Still Life",
+      "year": 1999,
+      "country": "se",
+      "blurb": "Concept gotico tra death e folk: la scrittura di Åkerfeldt matura",
+      "startHere": false,
+      "id": "opeth-still-life",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Yh0FIlUiqkCSNCekLCNEEv0ZAZdIflZTpOd67mpoJGI/rs:fit/g:sm/q:90/h:553/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzg1/OTQtMTM1MTY5OTYw/Ni0xMzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tool",
+      "title": "Lateralus",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Fibonacci e trascendenza: il prog cerimoniale dei Tool al culmine",
+      "startHere": false,
+      "id": "tool-lateralus",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/4r3CDKkXduv9zBfx9wkQtmVyIO-cduRIGzJSQWwE48I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzU5/NC0xNjQwNzE0MDM4/LTY3NzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Pain of Salvation",
+      "title": "Remedy Lane",
+      "year": 2002,
+      "country": "se",
+      "blurb": "Concept autobiografico: il prog emotivo più maturo d'Europa",
+      "startHere": false,
+      "id": "pain-of-salvation-remedy-lane",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/r38uUujjXl-wRO8L6b2rHzGBqL0k9KpV8_PkcRSdEww/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1OTE4/NS0xNDc5MTk1OTIz/LTY0NTUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Gojira",
+      "title": "From Mars to Sirius",
+      "year": 2005,
+      "country": "fr",
+      "blurb": "Groove tellurico ed ecologia: il death progressivo francese che sfonda",
+      "startHere": false,
+      "id": "gojira-from-mars-to-sirius",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/CUcL7xCfP6weP12wrIBLmuQTZ7GL5c0bGqHZS6IE0FE/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTgx/MzMwLTE2ODEzNjY2/NjUtNjE5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Between the Buried and Me",
+      "title": "Colors",
+      "year": 2007,
+      "country": "us",
+      "blurb": "Suite ininterrotta tra core e prog: la nuova generazione alza l'asticella",
+      "startHere": false,
+      "id": "between-the-buried-and-me-colors",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/fgXH4c2VGLLcDeBj0z1k4DRGe_v6q3xmS6cgLXWtpxM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODg1/MzIyLTE1MDU5MzUw/NjgtOTk3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fates Warning",
+      "title": "Awaken the Guardian",
+      "year": 1986,
+      "country": "us",
+      "blurb": "Prog metal prima del nome: liriche oblique e la voce eterea di Arch",
+      "startHere": false,
+      "id": "fates-warning-awaken-the-guardian",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/qPeVZPvOExPo-QJSZcA_drg6qGFszDYHZErU_PNk8A4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODYx/NDItMTY0ODc3NzIx/OC0yODQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Watchtower",
+      "title": "Control and Resistance",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Tecnica vertiginosa ante litteram: il seme del prog estremo",
+      "startHere": false,
+      "id": "watchtower-control-and-resistance",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/lbf55iMhmjXUWfOIbsPADNXhXxiqjcOZ0ZzjxzA8vwA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjQ3/NzktMTQ2ODA3MzQy/Ny05NDk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fates Warning",
+      "title": "Parallels",
+      "year": 1991,
+      "country": "us",
+      "blurb": "La svolta accessibile: prog metal emotivo e misurato",
+      "startHere": false,
+      "id": "fates-warning-parallels",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/jaSSuiXBKvb_hQGcHpj4Xl5gE0MGcpe0G_u5WTAVOg4/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDQ3/MzYtMTY3NjQ5Nzgx/Ni03NTExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Meshuggah",
+      "title": "ObZen",
+      "year": 2008,
+      "country": "se",
+      "blurb": "Bleed e il groove impossibile reso perfetto: il djent parte da qui",
+      "startHere": false,
+      "id": "meshuggah-obzen",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/7rukxz_VyAmR9dY5bi98r1ZFu7RF_L1GIq2MjV2EwbI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDgx/OTItMTI5Mjk1MDA1/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Opeth",
+      "title": "Ghost Reveries",
+      "year": 2005,
+      "country": "se",
+      "blurb": "L'ultimo grande capitolo estremo prima della svolta vintage",
+      "startHere": false,
+      "id": "opeth-ghost-reveries",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/gxD_RaHWhmUhZRwMpMtEfWrSooJmEkjQqKNdcQFgyXc/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTM0/NDA2LTE2MDQxMzY0/MDYtNjYwNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Devin Townsend",
+      "title": "Ocean Machine: Biomech",
+      "year": 1997,
+      "country": "ca",
+      "blurb": "Muri di suono ed emotività: il progetto più umano di Townsend",
+      "startHere": false,
+      "id": "devin-townsend-ocean-machine-biomech",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/r6I69sKvOwYHNMxL2qfI5EpZMXR5dgsTxXbuS11EQ6g/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MDc3/Ny0xMzc4MTY1OTQ5/LTcyMTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Symphony X",
+      "title": "The Divine Wings of Tragedy",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Prog-power neoclassico: barocco americano ad alto tasso tecnico",
+      "startHere": false,
+      "id": "symphony-x-the-divine-wings-of-tragedy",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/oTow4mJk81OhzyclcnC8dV8t-WPtKWlAiOLlIWcc5oM/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTI2/OC0xNDg1NTYxMjIz/LTE2NTEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Haken",
+      "title": "The Mountain",
+      "year": 2013,
+      "country": "gb",
+      "blurb": "Il prog moderno inglese: i Gentle Giant incontrano il djent",
+      "startHere": false,
+      "id": "haken-the-mountain",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/ZGnihEvkdLnZBU-uda-09MukK_2Pib1cQQMTBvi100M/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzOTYx/NDItMTM5ODM4NDgx/Ni02NjA2LmpwZWc.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "neoclassica-moderna-piano",
+  "title": "Neoclassica moderna & Piano",
+  "family": "classical",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Neoclassica moderna & Piano: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Max Richter",
+      "title": "The Blue Notebooks",
+      "year": 2004,
+      "country": "xx",
+      "blurb": "Il manifesto post-classico: On the Nature of Daylight è già canone.",
+      "startHere": true,
+      "id": "max-richter-the-blue-notebooks",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/9fXaKmNRUxMF7G6Vc1xsrUMlrx5-Yf29J9dsEauIZ00/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2OTA0/MzctMTQ5MjE2MjMw/NC04MTg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ólafur Arnalds",
+      "title": "re:member",
+      "year": 2018,
+      "country": "is",
+      "blurb": "I pianoforti-fantasma Stratus: l'islandese più inventivo del giro.",
+      "startHere": true,
+      "id": "olafur-arnalds-re-member",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/iQv3aJqDRIyB7SEs7hjgybHfHt5pjpMRKj0__h5-7_I/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDMw/NjE4LTE1OTM4MDcx/MjAtODU3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nils Frahm",
+      "title": "All Melody",
+      "year": 2018,
+      "country": "de",
+      "blurb": "Studio come strumento: il vertice della sua discografia.",
+      "startHere": true,
+      "id": "nils-frahm-all-melody",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/uZ1FwmtMPipoHcTiGOaoF2y5PW2lWhra0KBCFkGBXsk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDY0/ODY2LTE2MzQzMzUx/ODctOTkwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ludovico Einaudi",
+      "title": "Le Onde",
+      "year": 1996,
+      "country": "it",
+      "blurb": "Divisivo ma centrale: il disco che ha aperto il piano moderno al grande pubblico.",
+      "startHere": true,
+      "id": "ludovico-einaudi-le-onde",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/MCyxmsgCvEayt1rZX2GDtwCW_9OIooNpPQ8d3o8aJwM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzUx/NTAtMTQzNjIwMjU0/OS0zNDI2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ryuichi Sakamoto",
+      "title": "async",
+      "year": 2017,
+      "country": "jp",
+      "blurb": "Inciso dopo la malattia: suono, silenzio e mortalità. Capolavoro tardo.",
+      "startHere": false,
+      "id": "ryuichi-sakamoto-async",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/6FIDcSBgjXtbj5MSzplSULapho8APA9o4N0oAX7xnAc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzgy/NDExLTE1MDQyMzQ0/ODEtNTk0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Max Richter",
+      "title": "Memoryhouse",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "Il debutto che ha inventato un genere: documentario in musica.",
+      "startHere": false,
+      "id": "max-richter-memoryhouse",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/wFJmCoUUlBJvAsgcUnpoUu5Ihhon7WnENqNyT_YuZbc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTY3/ODAtMTI4ODMwOTY1/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Max Richter",
+      "title": "Sleep",
+      "year": 2015,
+      "country": "xx",
+      "blurb": "Otto ore per dormire: concept radicale, ninna nanna infinita.",
+      "startHere": false,
+      "id": "max-richter-sleep",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/AGMFeVPlA5-_zxPAWfRwlI0dwcdf64--cCMlwLnxCkY/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NDUx/MDAtMTc1MTA1NDgz/Ni01NTc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Max Richter",
+      "title": "Recomposed: Vivaldi, The Four Seasons",
+      "year": 2012,
+      "country": "xx",
+      "blurb": "Vivaldi riscritto, non arrangiato: operazione riuscita.",
+      "startHere": false,
+      "id": "max-richter-recomposed-vivaldi-the-four-seasons",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Tviyca3_9hkSsTaFd72Nep-SCZnZ-k0QMn6afqacDjg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTI4/MzAwLTE2NTY4OTYy/MzQtNTA4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jóhann Jóhannsson",
+      "title": "IBM 1401, A User's Manual",
+      "year": 2006,
+      "country": "is",
+      "blurb": "Elegia per un computer: archi e nastri, commozione inattesa.",
+      "startHere": false,
+      "id": "johann-johannsson-ibm-1401-a-user-s-manual",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/NGRrzqxRowETyF1dm01aPwFPy77b6nP5ZmeaDZPQIV0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTk5/NDgxLTE1MTE3OTI5/MjItMjY3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jóhann Jóhannsson",
+      "title": "Orphée",
+      "year": 2016,
+      "country": "is",
+      "blurb": "L'ultimo disco solista: il mito di Orfeo in chiaroscuro digitale.",
+      "startHere": false,
+      "id": "johann-johannsson-orphee",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/MKfmuWcUUapvLmUJB_CE-FbsyCqaC4_VCUkKyJB7qi0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNTI3/MjktMTcxODc4NTAy/My00NTMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ólafur Arnalds",
+      "title": "some kind of peace",
+      "year": 2020,
+      "country": "is",
+      "blurb": "Intimità pandemica: il suo disco più diretto.",
+      "startHere": false,
+      "id": "olafur-arnalds-some-kind-of-peace",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/nbr9-eZfk3iJffIOExbraYAWjRnIflI0b4yHrv6AYPE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTY2/MTg2LTE2MDg2ODAw/ODktODM3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nils Frahm",
+      "title": "Spaces",
+      "year": 2013,
+      "country": "de",
+      "blurb": "Live assemblato: il Frahm performer, tra pianoforte e synth.",
+      "startHere": false,
+      "id": "nils-frahm-spaces",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/lxviYhWC1UUcrmTx3esxT7Ld9UQI9TdRpQ-7dlJFFnM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwODAx/MzQtMTM4Mzk0NTE3/MS05MDY0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nils Frahm",
+      "title": "Felt",
+      "year": 2011,
+      "country": "de",
+      "blurb": "Feltro sulle corde, microfoni dentro il piano: estetica lo-fi fondativa.",
+      "startHere": false,
+      "id": "nils-frahm-felt",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/qZw6iMiLjGlr2du4zJhV9fCwVK52cB9mclzig2Ap018/rs:fit/g:sm/q:90/h:333/w:333/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTEx/NDUtMTMyMDY2MzUw/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jóhann Jóhannsson",
+      "title": "Englabörn",
+      "year": 2002,
+      "country": "is",
+      "blurb": "Il debutto: quartetto, elettronica e voce sintetica che prega.",
+      "startHere": false,
+      "id": "johann-johannsson-englaborn",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/oBMMmkZ2u-1oYCJEd5mMFam2VsR6mAvp6pmE_7fn2z4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTk0/MzgtMTI0NDExMjQy/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "A Winged Victory for the Sullen",
+      "title": "A Winged Victory for the Sullen",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Archi e drone tra Stars of the Lid e il pianoforte: lentezza sontuosa.",
+      "startHere": false,
+      "id": "a-winged-victory-for-the-sullen-a-winged-victory-for-the-sullen",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Kw9TQxLGkJA8GLGSPZGO8XXvWb6VtzLqG85QNMZSvLk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDI4/ODEtMTY5NDI2Mjc4/OS00MTcyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Yann Tiersen",
+      "title": "Le fabuleux destin d'Amélie Poulain",
+      "year": 2001,
+      "country": "fr",
+      "blurb": "Fisarmonica e piano-giocattolo: la Parigi immaginaria che ha fatto scuola.",
+      "startHere": false,
+      "id": "yann-tiersen-le-fabuleux-destin-d-amelie-poulain",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/LT2LmMAOCDjMHfLd2IxbJnGryajWv1CjIMVt6ZOg8G0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTQ4/MTAtMTUwNzkyMjQ1/NS00NDk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chilly Gonzales",
+      "title": "Solo Piano",
+      "year": 2004,
+      "country": "ca",
+      "blurb": "Satie in accappatoio: il piano intimo con ironia.",
+      "startHere": false,
+      "id": "chilly-gonzales-solo-piano",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/tRG3tbwSjDJtBBRyFLtT60YlIlStaQLrFQI-E6hNTsc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTY2/NTctMTY5Mjg1NjU2/NC04MjM3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dustin O'Halloran",
+      "title": "Lumiere",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Camerismo crepuscolare su FatCat: scrittura elegante.",
+      "startHere": false,
+      "id": "dustin-o-halloran-lumiere",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/W3AIfZe_PlPEqPJiBWZ7F-8K3oZc6UefxtXWsp161fg/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTIz/NzctMTI5OTQzODI3/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hania Rani",
+      "title": "Esja",
+      "year": 2019,
+      "country": "pl",
+      "blurb": "Il piano solo della nuova generazione: tattile, ritmico, personale.",
+      "startHere": false,
+      "id": "hania-rani-esja",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/i6SKwcVseI4OK_O-dLyG2gBNFyvck7dxN02MGqQm_eU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDQ1/NjU3LTE3MTEyOTM4/MjUtODg5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joep Beving",
+      "title": "Solipsism",
+      "year": 2015,
+      "country": "xx",
+      "blurb": "Il gigante gentile di Spotify: semplicità che non è banalità.",
+      "startHere": false,
+      "id": "joep-beving-solipsism",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/nxt7Je8w5duJJ6N3-j-PhuSmz2rkiqTgZdkL9fdPyV0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODE4/MjA3LTE1MDQ4MTI4/MTAtNTYwMS5qcGVn.jpeg"
+    }
+  ]
+}

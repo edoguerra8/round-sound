@@ -1,0 +1,265 @@
+{
+  "id": "rock-n-roll-rockabilly",
+  "title": "Rock'n'Roll & Rockabilly",
+  "family": "rock",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Rock'n'Roll & Rockabilly: 18 album essenziali.",
+  "albums": [
+    {
+      "artist": "Elvis Presley",
+      "title": "Elvis Presley",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Il big bang del rock: rockabilly, blues e country fusi in un debutto epocale",
+      "startHere": true,
+      "id": "elvis-presley-elvis-presley",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/envBfFX6M9V8N3WB6ieHn1ZvbM3a7_LqfuiNhyzrQ1A/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjI5/NjctMTUxMjIyOTE3/OC03MTExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chuck Berry",
+      "title": "The Great Twenty-Eight",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Il songbook che scrive la grammatica del rock. Antologia definitiva",
+      "startHere": true,
+      "id": "chuck-berry-the-great-twenty-eight",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GjDVBFXah0_nb2RK0JDE635tPw4US6vblcoJXb9a2fU/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTI1/NTctMTI5NzA5MDk5/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Little Richard",
+      "title": "Here's Little Richard",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Furia vocale e piano indiavolato: l'energia allo stato puro del primo rock",
+      "startHere": true,
+      "id": "little-richard-here-s-little-richard",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/2jJqtV48c3NQSB5FY0hHNRkHArlAIIdD4_AkR8yMxAE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDU1/ODktMTQxMzYyNjkz/MS0xODk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Crickets",
+      "title": "The \"Chirping\" Crickets",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Holly inventa il formato band a quattro: modello diretto per i Beatles",
+      "startHere": true,
+      "id": "the-crickets-the-chirping-crickets",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/bPVt1MHsi_0TPAoTq4WoBL5iY5yYLX9DcAZ8wK68sJw/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTI4/MDktMTM0NTY1Mzky/Ni04NDE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Elvis Presley",
+      "title": "The Sun Sessions",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Le incisioni Sun 1954-55: la scintilla originaria, cruda e irripetibile",
+      "startHere": false,
+      "id": "elvis-presley-the-sun-sessions",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Pn9KRpzOVKpKLmfmVcq10to9jBABQaOvrsEI18aHfrM/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjk5/NDQtMTM0NTMzMTcx/NS0yMzExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Buddy Holly",
+      "title": "Buddy Holly",
+      "year": 1958,
+      "country": "us",
+      "blurb": "Melodie limpide e singhiozzo vocale: il primo autore moderno del rock",
+      "startHere": false,
+      "id": "buddy-holly-buddy-holly",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/v_ULaEExjlkUEFqXb0mejw02HzD3iUL5iJ6DzKxy1iQ/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTc1/ODMtMTM2NTUwNzUw/Ni00ODQ0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jerry Lee Lewis",
+      "title": "Live at the Star Club, Hamburg",
+      "year": 1964,
+      "country": "us",
+      "blurb": "Forse il live più feroce mai inciso: il Killer incendia Amburgo",
+      "startHere": false,
+      "id": "jerry-lee-lewis-live-at-the-star-club-hamburg",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/wM4DvQSlh1q-Yni0wOjVbKtaM_PRWa8kfL5luTzu1b8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODQz/NzktMTQ2NTU1NzY5/Ni0yNTUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carl Perkins",
+      "title": "Dance Album of Carl Perkins",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Blue Suede Shoes e il rockabilly Sun nella sua forma più pura",
+      "startHere": false,
+      "id": "carl-perkins-dance-album-of-carl-perkins",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/OHU7F-Z-EJyijSDhPVc5N_g0lOj2qZ4Lit716kDWRfY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODUz/NjctMTM4OTU5ODYx/My01MjMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Elvis Presley",
+      "title": "From Elvis in Memphis",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Il ritorno del Re: soul, country e maturità in un disco senza cali",
+      "startHere": false,
+      "id": "elvis-presley-from-elvis-in-memphis",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/tiW7eiTp_olGvHJcQAq1RdgEA9KsavABS348mKmd3tA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjM2/NjctMTcwNTYwNzIy/Ny03NzMwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fats Domino",
+      "title": "This Is Fats",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Il rhythm and blues di New Orleans che diventa rock con un sorriso",
+      "startHere": false,
+      "id": "fats-domino-this-is-fats",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/OhfNyqm_c5jmDIpg0wmaVpOMA5rS4n4JK7jAy9O-Avo/rs:fit/g:sm/q:90/h:557/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTUx/NDctMTM0NDcyODM2/Mi03NTgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Cochran",
+      "title": "Singin' to My Baby",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Riff e attitudine da teenager: eredità enorme in una carriera breve",
+      "startHere": false,
+      "id": "eddie-cochran-singin-to-my-baby",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3uJft2IH35gvzvY-v7CZA-cSY3Slm-XNhn6kBjKfgW8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjI4/NTgtMTcxNjA1NDU4/NS00NzkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gene Vincent and His Blue Caps",
+      "title": "Bluejean Bop!",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Rockabilly sussurrato e selvaggio: il mito del ribelle in giacca di pelle",
+      "startHere": false,
+      "id": "gene-vincent-and-his-blue-caps-bluejean-bop",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/OhyRhNNoWG3gEMgxgt6dR7AB2MCOrgKYmmKytJOxe04/rs:fit/g:sm/q:90/h:599/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Nzg2/Mi0xMTgxMTg1NDI2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Everly Brothers",
+      "title": "The Everly Brothers",
+      "year": 1958,
+      "country": "us",
+      "blurb": "Armonie fraterne perfette: il ponte tra Appalachi e beat britannico",
+      "startHere": false,
+      "id": "the-everly-brothers-the-everly-brothers",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/9phqCKzPF1kGfqV-eL0oIrujGKoHxQJNybzSvvY-pcI/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTEw/NzYtMTUwNTc4OTMy/NC0zODI3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ritchie Valens",
+      "title": "Ritchie Valens",
+      "year": 1959,
+      "country": "us",
+      "blurb": "La Bamba e la nascita del rock chicano: talento stroncato a 17 anni",
+      "startHere": false,
+      "id": "ritchie-valens-ritchie-valens",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/l4aSbHKSAx9tXXLmYamIYvRsCh5qCQzYAgXpxA-72Oo/rs:fit/g:sm/q:90/h:597/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTk4/MTktMTQwMzM3MTQ5/MC02MjM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bill Haley and His Comets",
+      "title": "Rock Around the Clock",
+      "year": 1955,
+      "country": "us",
+      "blurb": "Il primo boato commerciale del rock'n'roll: datato ma fondativo",
+      "startHere": false,
+      "id": "bill-haley-and-his-comets-rock-around-the-clock",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5F3dx8_n0dtuWBU-iQlm19FixTkKUzVKaSknCkV3PT0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzE2/NTctMTUwMzg2NzM4/OS02MzgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wanda Jackson",
+      "title": "Rockin' with Wanda",
+      "year": 1960,
+      "country": "us",
+      "blurb": "La regina del rockabilly: voce graffiante, riscoperta doverosa",
+      "startHere": false,
+      "id": "wanda-jackson-rockin-with-wanda",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/F921TGgm9Ge4E97e8szZByq7YkLO7xy0S1PTiz8_yGk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjMy/OTgtMTU1NTA4MDMz/Ny03Njc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Johnny Burnette Trio",
+      "title": "Johnny Burnette and the Rock 'n Roll Trio",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Chitarre già distorte nel 1956: rockabilly ferale caro ai revivalisti",
+      "startHere": false,
+      "id": "the-johnny-burnette-trio-johnny-burnette-and-the-rock-n-roll-trio",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/CUW9UoWAEvcytX1dqV9RrlOHJTfn51-oLhMV--XJlMM/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDIw/NDEtMTM2MTc5MTk2/OC02OTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Roy Orbison",
+      "title": "Lonely and Blue",
+      "year": 1961,
+      "country": "us",
+      "blurb": "La voce operistica che porta il melodramma dentro il rock'n'roll",
+      "startHere": false,
+      "id": "roy-orbison-lonely-and-blue",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/9IVoxgvqXnwCLOWGABdlIG5otUKTWRT6gqnGVWtIEWA/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2ODU5/NzAtMTY2NDMxNTMz/My0xNzMxLmpwZWc.jpeg"
+    }
+  ]
+}

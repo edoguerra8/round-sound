@@ -1,0 +1,336 @@
+{
+  "id": "garage-rock",
+  "title": "Garage Rock",
+  "family": "rock",
+  "palette": {
+    "bg": "#fef5e7",
+    "accent": "#d68910",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Garage Rock: 23 album essenziali.",
+  "albums": [
+    {
+      "artist": "The Sonics",
+      "title": "Here Are the Sonics",
+      "year": 1965,
+      "country": "us",
+      "blurb": "Urla, sassofoni e saturazione: il disco più selvaggio del 1965",
+      "startHere": true,
+      "id": "the-sonics-here-are-the-sonics",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/lKnzMlzajO7NRy1MXYW0LgmYNurA9hXWNWjp7Z7jFJA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjcw/Ni0xNDg2MzMyNTcw/LTQzMjcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Nuggets: Original Artyfacts from the First Psychedelic Era",
+      "year": 1972,
+      "country": "us",
+      "blurb": "La compilation di Kaye che inventa il canone garage: fondamentale",
+      "startHere": true,
+      "id": "various-artists-nuggets-original-artyfacts-from-the-first-psychedelic-era",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/04/fc/8804fcff-ff95-21f8-137d-4b011f5e960f/823375023630_Cover.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/nuggets-original-artyfacts-from-the-first-psychedelic/1879506110"
+    },
+    {
+      "artist": "The Stooges",
+      "title": "Fun House",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Il disco più bestiale mai inciso: garage, free jazz e nichilismo",
+      "startHere": true,
+      "id": "the-stooges-fun-house",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/vU5KlORJeO-8A1yPTdtV6iItc_2L24ltDAlSPm9bMgM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDYx/NTctMTQwNzE1OTI2/MS02MzE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "13th Floor Elevators",
+      "title": "The Psychedelic Sounds of the 13th Floor Elevators",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Garage acido texano: la prima psichedelia dichiarata, jug compreso",
+      "startHere": true,
+      "id": "13th-floor-elevators-the-psychedelic-sounds-of-the-13th-floor-elevators",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/HzK0DeoQp5Y7uJ7hSP-dxkJrs-G5tzeItNne67JqsG4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjEy/MDk0LTE2NDUyMTQ3/MTgtNjIzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Seeds",
+      "title": "The Seeds",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Due accordi e sfrontatezza: Pushin' Too Hard come manifesto",
+      "startHere": false,
+      "id": "the-seeds-the-seeds",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/c6r3grgbN97xd821Sy6QJS1cgQgcZRpQX_-IHEO_w6o/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzA5/NC0xNDM0OTI1ODY1/LTkyMjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Standells",
+      "title": "Dirty Water",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Sporcizia da Sunset Strip: l'inno di Boston scritto a Los Angeles",
+      "startHere": false,
+      "id": "the-standells-dirty-water",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/rBzDJ3Wx-n5VcMd847DG6eWxlHD_8TQL_HiuYfzj6x8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTk1/NC0xNDU2NDM1MTA0/LTQyMjguanBlZw.jpeg"
+    },
+    {
+      "artist": "The Monks",
+      "title": "Black Monk Time",
+      "year": 1966,
+      "country": "de",
+      "blurb": "GI americani con la tonsura: banjo elettrico e minimalismo brutale",
+      "startHere": false,
+      "id": "the-monks-black-monk-time",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/de-8I2sU418RSDIYO_QzwR_8pMBzbuutKhzWcBpeuEI/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTA5/NTktMTUwMzI1MTM0/Mi03MjQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Troggs",
+      "title": "From Nowhere",
+      "year": 1966,
+      "country": "gb",
+      "blurb": "Wild Thing e il primitivismo inglese: tre accordi che fanno scuola",
+      "startHere": false,
+      "id": "the-troggs-from-nowhere",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/PpjUN3OuISW0k1zBsOP533_QnsAIPT4e-syE6iHM8fI/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzAx/MzctMTM5NjU0NzM2/Ni05NjY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Stooges",
+      "title": "The Stooges",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Noia adolescenziale e wah-wah: il futuro del punk in embrione",
+      "startHere": false,
+      "id": "the-stooges-the-stooges",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/hRW-4jmVhjFQuVho57v55Vmoib-G9PBt2kAjRXM87Lo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwOTMy/MzQtMTUwMjEwOTE4/MS0yMzUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Stooges",
+      "title": "Raw Power",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Mix lancinante e chitarra di Williamson: la bibbia del punk 77",
+      "startHere": false,
+      "id": "the-stooges-raw-power",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/7Pkdar2Io4axVlYF1K-j_qxlBAEsnjp9s8X2pdTuqps/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNDE4/NDctMTM3NDE3MDMy/My0xNjgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "MC5",
+      "title": "Kick Out the Jams",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Live a Detroit: rock ad alta energia come programma politico",
+      "startHere": false,
+      "id": "mc5-kick-out-the-jams",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/semyu_nZ7zH6tRTavbo09Bz8giNRywXYK1h0lHONwYE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMDQy/MzEtMTYzNjU3NDgx/My02MTkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Sonics",
+      "title": "Boom",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Il secondo assalto di Tacoma: stessa ferocia, meno sorpresa",
+      "startHere": false,
+      "id": "the-sonics-boom",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/E--JnnGWmP54Y6m0DCBUzAIy3PKjTALAgVUVLOZen64/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjc2/Mi0xNDg2MzIzMzc3/LTM3NjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "? and the Mysterians",
+      "title": "96 Tears",
+      "year": 1966,
+      "country": "us",
+      "blurb": "L'organo Vox più famoso del garage: punk chicano ante litteram",
+      "startHere": false,
+      "id": "and-the-mysterians-96-tears",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/kxNcYBwgfqSMlS_J1991IPGwY4zv9G5HFD_Oa3rx1nU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzYz/Mi0xMzQxMDI5Njkw/LTY5NDguanBlZw.jpeg"
+    },
+    {
+      "artist": "Count Five",
+      "title": "Psychotic Reaction",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Fuzz alla Yardbirds e mantelli da vampiro: gloria di un colpo solo",
+      "startHere": false,
+      "id": "count-five-psychotic-reaction",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/_4_b3cv1xwPiTyiN05kWxQeBvyZNqC3P5MPkBH5LrGk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTgy/NjItMTMwMDUzMDA0/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Shadows of Knight",
+      "title": "Gloria",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Chicago copia Them e alza il volume: garage blues del Midwest",
+      "startHere": false,
+      "id": "the-shadows-of-knight-gloria",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/XJKooJfP5PvuslH_HdEJ5p8wHeINNb2GThn0R4Ad2n0/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTQ5/ODAtMTQ1NzE2MTQ1/My05MDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Remains",
+      "title": "The Remains",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Aprivano per i Beatles nel 1966: il grande gruppo che non sfondò",
+      "startHere": false,
+      "id": "the-remains-the-remains",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/8pC60dSh2Vg-jsg6mQTPdC4aJPslNgDNT8otjbwhpFg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDky/MTktMTQ4NTE4NDg0/NS04Mjk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Music Machine",
+      "title": "(Turn On) The Music Machine",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Guanto nero e fuzz cupissimo: il garage più moderno della sua era",
+      "startHere": false,
+      "id": "the-music-machine-turn-on-the-music-machine",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/IUqL2kvW0Phiy5Ls9i7ngEs2Be5GMxrz0IlXaNU9Q4Y/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTcy/MTUtMTQ0OTY2MTI3/MC03MzE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Love",
+      "title": "Love",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Il debutto garage-folk di Arthur Lee prima della trasfigurazione",
+      "startHere": false,
+      "id": "love-love",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/vhndXpXrduhAQctsv3nZJl0Da06SP1BcoE76o2spLD8/rs:fit/g:sm/q:90/h:480/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjAw/NDItMTI5NDI1MjUz/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Litter",
+      "title": "Distortions",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Fuzz del Minnesota: riscoperta obbligata per feticisti del genere",
+      "startHere": false,
+      "id": "the-litter-distortions",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/cvDgUP47WnLnLn0ncAHIfLkEJDo1zD3UWjuwN6U6j0U/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDE0/NDUtMTQ4NTA2NzM5/Mi00NTM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Los Saicos",
+      "title": "¡Demolición!",
+      "year": 1965,
+      "country": "pe",
+      "blurb": "Lima 1965: proto-punk sudamericano che anticipa tutti di dieci anni",
+      "startHere": false,
+      "id": "los-saicos-demolicion",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/eK-O2f2T0Wwa_Hrb9eZkqnDnka0EtR6085_2QqCMTbo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Nzc5/ODA3LTE2MTUzOTQ1/MjEtODY5OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Electric Prunes",
+      "title": "I Had Too Much to Dream (Last Night)",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Oscillazioni e tremolo: il garage che sogna la psichedelia",
+      "startHere": false,
+      "id": "the-electric-prunes-i-had-too-much-to-dream-last-night",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/BwPo0DkbPkK1IX5qm-uRcRoK-iRnvBJ13URf38Gq45s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMDI0/Ni0xMzIyOTU5MTY5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Chocolate Watchband",
+      "title": "No Way Out",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Jagger in salsa californiana: garage psichedelico di San Jose",
+      "startHere": false,
+      "id": "the-chocolate-watchband-no-way-out",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/oLneThL6epohJjl4AZLOaikUSQdrmUe3fN-V7wL6hrg/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzgz/NTItMTYyMDg5OTE1/Mi03MzE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Kingsmen",
+      "title": "The Kingsmen in Person",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Louie Louie: il singolo più sgangherato e influente del garage",
+      "startHere": false,
+      "id": "the-kingsmen-the-kingsmen-in-person",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/sD6IYN2aO4ioCbEAp0T0UDCyWw6n4_7oG_DCKqQ-aYw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Nzkw/Mi0xMzY1NzA3MTk4/LTkwMjMuanBlZw.jpeg"
+    }
+  ]
+}

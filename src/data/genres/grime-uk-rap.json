@@ -1,0 +1,321 @@
+{
+  "id": "grime-uk-rap",
+  "title": "Grime & UK Rap",
+  "family": "hiphop",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Grime & UK Rap: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Dizzee Rascal",
+      "title": "Boy in da Corner",
+      "year": 2003,
+      "country": "gb",
+      "blurb": "Il grime nasce adulto: Mercury Prize a un diciannovenne di Bow",
+      "startHere": true,
+      "id": "dizzee-rascal-boy-in-da-corner",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ZwKw4A2XGRjhKYAHQEwpyqn-h3V9pNfFVipCOVLPwmo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODM0/MS0xNzUxMjk3NDE4/LTgzNTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Streets",
+      "title": "Original Pirate Material",
+      "year": 2002,
+      "country": "gb",
+      "blurb": "Mike Skinner racconta la provincia inglese: garage-rap epocale",
+      "startHere": true,
+      "id": "the-streets-original-pirate-material",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/NCGNLu1edA7QtrM5D5EUJenLnfU0PaJfCtwW4uIGtvQ/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTU1/LTExNzU5MzQ1NzEu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Skepta",
+      "title": "Konnichiwa",
+      "year": 2016,
+      "country": "gb",
+      "blurb": "La rinascita del grime: Shutdown e il Mercury che certifica",
+      "startHere": true,
+      "id": "skepta-konnichiwa",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/cs_X-zgs16D23gZM_ZY8OSZTVPd935w-GfXh39LoQZE/rs:fit/g:sm/q:90/h:370/w:370/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzA1/Nzk2LTE0OTUwMjIw/NzAtNjA5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave",
+      "title": "Psychodrama",
+      "year": 2019,
+      "country": "gb",
+      "blurb": "Seduta di terapia in forma di disco: il rap UK al suo vertice",
+      "startHere": true,
+      "id": "dave-psychodrama",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/dUF-QXjUAPVma80aDRld6_z_-RjWG5ycCdQUtH5jCa0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTk0/MDk0LTE3MjYyMjcy/NjMtMTQ5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Little Simz",
+      "title": "Sometimes I Might Be Introvert",
+      "year": 2021,
+      "country": "gb",
+      "blurb": "Orchestrale e intimo: ambizione da grande romanzo britannico",
+      "startHere": true,
+      "id": "little-simz-sometimes-i-might-be-introvert",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0SRVBvcx_63Td-IR9dHpVcEpTO_GHlFDzwZi_eTVNIQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDk1/NTkxLTE2MzI0MTMz/NzItNzA3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Roots Manuva",
+      "title": "Run Come Save Me",
+      "year": 2001,
+      "country": "gb",
+      "blurb": "Witness e basso dub: la voce fondativa del rap britannico",
+      "startHere": false,
+      "id": "roots-manuva-run-come-save-me",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/YSlDTJAHMB0NNHmUnfsveT1h-8IgawuVycuboW_jQrg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDkx/LTE1MzA0MzM2NjMt/MjI5OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wiley",
+      "title": "Treddin' on Thin Ice",
+      "year": 2004,
+      "country": "gb",
+      "blurb": "Il padrino del grime e il suono eskibeat: architetto del genere",
+      "startHere": false,
+      "id": "wiley-treddin-on-thin-ice",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/cIoFWKO9MFXYxZ2eFH3QVv6S15dfhIvSdSRjB_8bJx8/rs:fit/g:sm/q:90/h:526/w:526/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTY5/NC0xNDI3MDUzNjk0/LTIzNzEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Little Simz",
+      "title": "Grey Area",
+      "year": 2019,
+      "country": "gb",
+      "blurb": "Concisione e nervi scoperti: la svolta della rapper di Islington",
+      "startHere": false,
+      "id": "little-simz-grey-area",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/N2mPedOiujWW1lCrWhbWLhe1OBj6ASfBNCaMWzEJluY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjc1/OTQxLTE2OTE0MTI5/MzktODg0NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Streets",
+      "title": "A Grand Don't Come for Free",
+      "year": 2004,
+      "country": "gb",
+      "blurb": "Concept su mille sterline perdute: narrativa da kitchen sink",
+      "startHere": false,
+      "id": "the-streets-a-grand-don-t-come-for-free",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/4vajxre8fq-eidijs8Bngkct6QT9faADT6EJM6CN0Yc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTYw/NS0xMTcwMzE4MDk3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kano",
+      "title": "Made in the Manor",
+      "year": 2016,
+      "country": "gb",
+      "blurb": "Memoria e East London: il disco della maturità del grime",
+      "startHere": false,
+      "id": "kano-made-in-the-manor",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/IPBSaKHAc_46FiGome7d0EhaxKnviyPwQMzF4blNnuw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MDEw/OTUtMTQ2MTAwNTE2/Ny0zOTE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ghetts",
+      "title": "Conflict of Interest",
+      "year": 2021,
+      "country": "gb",
+      "blurb": "Il veterano al capolavoro: tecnica e cinema in tre atti",
+      "startHere": false,
+      "id": "ghetts-conflict-of-interest",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5N_2qheLl3A5cYmV80qjRX73gRM6zjqXrDKX8O6HlQU/rs:fit/g:sm/q:90/h:625/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTYy/Mjg4LTE2MzY4MDY3/MzUtMTEwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Slowthai",
+      "title": "Nothing Great About Britain",
+      "year": 2019,
+      "country": "gb",
+      "blurb": "Punk e Brexit: il ritratto feroce dell'Inghilterra profonda",
+      "startHere": false,
+      "id": "slowthai-nothing-great-about-britain",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/U27tIFZcWO2A9gUar-m_s6juoik5ZqzlcbKluEr-9hQ/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzkz/MjQxLTE1NzM2MTc4/MDUtMTIwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kano",
+      "title": "Home Sweet Home",
+      "year": 2005,
+      "country": "gb",
+      "blurb": "P's and Q's: il talento più elegante della prima ondata grime",
+      "startHere": false,
+      "id": "kano-home-sweet-home",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/iSs13mi_Mtc4BWFXU0dsBzlnqrRToKijvGzC2K_KLt0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzI2/MS0xMTg0Njk3NzEz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dizzee Rascal",
+      "title": "Showtime",
+      "year": 2004,
+      "country": "gb",
+      "blurb": "Il seguito nervoso e sottovalutato di Boy in da Corner",
+      "startHere": false,
+      "id": "dizzee-rascal-showtime",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/7W6UMtAM6MKN53_MLrvvM2B05wyyFRL3uCpWuLICxBI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTQy/MC0xNjM1MzM1OTIx/LTM3NTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Stormzy",
+      "title": "Gang Signs & Prayer",
+      "year": 2017,
+      "country": "gb",
+      "blurb": "Il grime al numero uno: gospel e strada per il grande pubblico",
+      "startHere": false,
+      "id": "stormzy-gang-signs-prayer",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/GkiyP4wpWbz3VqqEeerZ6UwK45yPaFwO3Y20ZB3MM44/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTk2/MzEzLTE1MDgwNjAw/NjYtMjU2Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Roots Manuva",
+      "title": "Brand New Second Hand",
+      "year": 1999,
+      "country": "gb",
+      "blurb": "L'esordio che dà al rap inglese un accento tutto suo",
+      "startHere": false,
+      "id": "roots-manuva-brand-new-second-hand",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/zn2e4LphkheSdv6UDEV7ALKpM-hrYv_I817uEskeh7A/rs:fit/g:sm/q:90/h:585/w:578/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjAw/LTEzNjc3NTQxMDgt/NjU5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "JME",
+      "title": "Integrity>",
+      "year": 2015,
+      "country": "gb",
+      "blurb": "Grime indipendente e senza etichetta: etica Boy Better Know",
+      "startHere": false,
+      "id": "jme-integrity",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/OCNHTEZohQCzRjbIqWK_z1AlhYEoAEPGe0XtBReXHao/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5ODcy/MTEtMTQ2OTQ5NjU0/Mi0yODgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Giggs",
+      "title": "Walk in da Park",
+      "year": 2008,
+      "country": "gb",
+      "blurb": "Il padrino del road rap: lentezza minacciosa da Peckham",
+      "startHere": false,
+      "id": "giggs-walk-in-da-park",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/qCvQLZ1yZ1BUQqYIMwjKxw5Q7GIkIxOECRiJWbG6TNA/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjA0/MjEtMTc0Mzk1ODYz/OC01NzMwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Skinnyman",
+      "title": "Council Estate of Mind",
+      "year": 2004,
+      "country": "gb",
+      "blurb": "Cronaca delle case popolari: culto assoluto del rap UK",
+      "startHere": false,
+      "id": "skinnyman-council-estate-of-mind",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/5k_pZG2HuQNrgFc2-gpreeY2A1x4kaIS9JI-Gx9E3ZQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODgw/Ni0xNTU3NzQ1MDEx/LTM4NTEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Loyle Carner",
+      "title": "Yesterday's Gone",
+      "year": 2017,
+      "country": "gb",
+      "blurb": "Jazz rap gentile e domestico: il lato tenero della scena",
+      "startHere": false,
+      "id": "loyle-carner-yesterday-s-gone",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/pdEdzdHoz-GRzWkS23AUicb4B2lczOrTC006LpsK4-s/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2ODk5/NjUtMTQ4NDgxNjU4/NC03MDUwLnBuZw.jpeg"
+    },
+    {
+      "artist": "Jehst",
+      "title": "The Return of the Drifter",
+      "year": 2002,
+      "country": "gb",
+      "blurb": "Il miglior paroliere dell'underground hip-hop britannico",
+      "startHere": false,
+      "id": "jehst-the-return-of-the-drifter",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/9KfZI6ahAKvpXxviLJQqyzhhpUyrZGxIkpiW6926lHU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjQy/Ni0xMzIyNDgyNDA1/LnBuZw.jpeg"
+    },
+    {
+      "artist": "London Posse",
+      "title": "Gangster Chronicle",
+      "year": 1990,
+      "country": "gb",
+      "blurb": "Il primo rap orgogliosamente londinese: patois e attitudine",
+      "startHere": false,
+      "id": "london-posse-gangster-chronicle",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/sNKTOmfSdkjMPiSOBkwBt4FluMR3-FwvWH430Vm-U4I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzc5/OC0xNDcyNTk0MDYx/LTU3MjMuanBlZw.jpeg"
+    }
+  ]
+}

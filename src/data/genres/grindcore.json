@@ -1,0 +1,307 @@
+{
+  "id": "grindcore",
+  "title": "Grindcore",
+  "family": "metal",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Grindcore: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Napalm Death",
+      "title": "Scum",
+      "year": 1987,
+      "country": "gb",
+      "blurb": "Il grindcore fondato in 28 brani: You Suffer come manifesto di un secondo",
+      "startHere": true,
+      "id": "napalm-death-scum",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0M7BnNUtOrxeE7GGku_xJIIz4vfUcrwKf4RK6Xmpd94/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzM2/NS0xNDE3Mjk2MzY5/LTgzOTQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Terrorizer",
+      "title": "World Downfall",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Grind e death in equilibrio perfetto: la batteria di Sandoval devasta",
+      "startHere": true,
+      "id": "terrorizer-world-downfall",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/hMnJQoYbBosxPIvOEMqvMUAO0QoHOAfeZD_Wghv4BfE/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjQ2/MC0xNjg1MDkwNjQ2/LTU3NTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Repulsion",
+      "title": "Horrified",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Registrato nel 1986: il prototipo del grind, velocità mai udita prima",
+      "startHere": true,
+      "id": "repulsion-horrified",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/UT2vVoVcmdctViAE_BvZWu6H87yIBgdYUnnDYar6pEQ/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTA4/ODYyLTE2NzQ4NzQ5/MTUtOTkyOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pig Destroyer",
+      "title": "Prowler in the Yard",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Grind letterario e ossessivo: violenza con racconto d'autore",
+      "startHere": true,
+      "id": "pig-destroyer-prowler-in-the-yard",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/JvdeyupVGe28wl0Hiw72HbJbLaK55C6w09qTMPRPhdA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTY1/Mjk0LTE2Nzc2MTY5/NjMtNDU5OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Napalm Death",
+      "title": "From Enslavement to Obliteration",
+      "year": 1988,
+      "country": "gb",
+      "blurb": "La formazione classica: politica e blast senza tregua",
+      "startHere": false,
+      "id": "napalm-death-from-enslavement-to-obliteration",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/g-CnSpZefboKTRrLwhqITDyK_o7aOxMWn_ofzRS9s3s/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzM1/Ny0xNDAwNjY3NjA2/LTM5NDcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Carcass",
+      "title": "Symphonies of Sickness",
+      "year": 1989,
+      "country": "gb",
+      "blurb": "Il gore si fa musica: produzione piena e riff da patologia",
+      "startHere": false,
+      "id": "carcass-symphonies-of-sickness",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/z8yli7mQge0LGM-qYKyjRZFGSU6IFxAjPnsZ75wjTX8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjM4/NC0xMjExNDU3NjM4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carcass",
+      "title": "Necroticism - Descanting the Insalubrious",
+      "year": 1991,
+      "country": "gb",
+      "blurb": "Death-grind chirurgico: tecnica e humour nero al vertice",
+      "startHere": false,
+      "id": "carcass-necroticism-descanting-the-insalubrious",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/CljCsZFOAzbh3-Zcf_aS5QFIHloYiO1D3X_T8Xpz_uA/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjMw/Ny0xNDYxMDA1NjMy/LTgxMTEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Brutal Truth",
+      "title": "Extreme Conditions Demand Extreme Responses",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Grind americano espanso: sperimentazione e furia insieme",
+      "startHere": false,
+      "id": "brutal-truth-extreme-conditions-demand-extreme-responses",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/dBuxs61kji0AZhYv7vQUV9HZzTWLljQqgkIh8WN187w/rs:fit/g:sm/q:90/h:487/w:491/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTgy/NzctMTYxMDk2NDQz/OC05MDU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Discordance Axis",
+      "title": "The Inalienable Dreamless",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Grind astratto e straziante: 23 minuti di avanguardia pura",
+      "startHere": false,
+      "id": "discordance-axis-the-inalienable-dreamless",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ru76bkkw8iE-1Wzp2u9sOUaEX2dnntBrLabNBy7QPDo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTM1/OTEtMTYzMDM1MDg4/OC03MDcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carcass",
+      "title": "Reek of Putrefaction",
+      "year": 1988,
+      "country": "gb",
+      "blurb": "Goregrind da referto medico: lo-fi ripugnante e fondativo",
+      "startHere": false,
+      "id": "carcass-reek-of-putrefaction",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/2-dTPt4iU81uc0SIekDo8V_GGBCCJSLLw0TQ3R7HUZI/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzM4/NS0xMjI5MDQwNDQ3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Extreme Noise Terror",
+      "title": "A Holocaust in Your Head",
+      "year": 1989,
+      "country": "gb",
+      "blurb": "Crust-grind a due voci: la via inglese più politica",
+      "startHere": false,
+      "id": "extreme-noise-terror-a-holocaust-in-your-head",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/CSVRuN747DnrVMpg27aI-Usy7FeMGQciwyWAae6xYNk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQ0/NS0xNzQ3NzYxNzM4/LTY4NzMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Assück",
+      "title": "Anticapital",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Grind anarchico e compatto: nessuna nota sprecata",
+      "startHere": false,
+      "id": "assuck-anticapital",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/IaMFdIWGEjQJFfJVVVZfvGu1vqKNvaGoV7mQsBm4USE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MzE4/Ni0xMzQzMDE1MjI5/LTk0MDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Nasum",
+      "title": "Human 2.0",
+      "year": 2000,
+      "country": "se",
+      "blurb": "Il grind svedese moderno: produzione potente, scrittura vera",
+      "startHere": false,
+      "id": "nasum-human-2-0",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/p920K0p8uy9UDqORIUk7WqDrCyfZRKaRu1_ImJe5kGY/rs:fit/g:sm/q:90/h:500/w:491/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDMw/MjItMTQyMDc0Nzk0/NS03MTg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pig Destroyer",
+      "title": "Terrifyer",
+      "year": 2004,
+      "country": "us",
+      "blurb": "Più denso e curato: la conferma dei virginiani",
+      "startHere": false,
+      "id": "pig-destroyer-terrifyer",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/hZNBphI8iWo4iDhxb3ki476Ej6atYg0L5pAZVilGuC0/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODIz/ODkxLTE2NzQwNjU0/NTgtNTc2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Anaal Nathrakh",
+      "title": "The Codex Necro",
+      "year": 2001,
+      "country": "gb",
+      "blurb": "Black-grind industriale: il puro suono della fine del mondo",
+      "startHere": false,
+      "id": "anaal-nathrakh-the-codex-necro",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/tQBaY9-Ugr_bI1EhSOCBvARzGVWt_7bafBzzJ2jRYuA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODY5/Ni0xMzUxMTcyMzc1/LTcyNzMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rotten Sound",
+      "title": "Murderworks",
+      "year": 2002,
+      "country": "fi",
+      "blurb": "Grind finlandese a motosega: efficienza brutale",
+      "startHere": false,
+      "id": "rotten-sound-murderworks",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/5tfNIbowTYvss_fVllEdyiYYaEZGBEFpET49fJx2doc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTMy/MTUtMTMyNjcxOTM2/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Agoraphobic Nosebleed",
+      "title": "Altered States of America",
+      "year": 2003,
+      "country": "us",
+      "blurb": "100 tracce con drum machine: il grind portato al limite fisico",
+      "startHere": false,
+      "id": "agoraphobic-nosebleed-altered-states-of-america",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/9ElvJw0je84aX_nK7bZRF5A_-hAIWsL6r84rRoNFxP4/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTkw/Ni0xMjM4MzM3NzE0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Insect Warfare",
+      "title": "World Extermination",
+      "year": 2007,
+      "country": "us",
+      "blurb": "Ortodossia grind perfetta: culto immediato di Houston",
+      "startHere": false,
+      "id": "insect-warfare-world-extermination",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-pZfv1YWmWSjXsvzoWfL_mvaJQoKfuZDNU40NEZWdTA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDQ2/NDktMTUzMDE1MDAx/OS05NDc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cattle Decapitation",
+      "title": "Monolith of Inhumanity",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Deathgrind ecologista: la voce tra pulito e mostruoso",
+      "startHere": false,
+      "id": "cattle-decapitation-monolith-of-inhumanity",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/gQ7NS9Mevg_mt3MbFsL_DYnA7eFtBnOxks0uxzUwuy8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDQ5/ODQtMTM5Nzg0MjU3/OS03MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gridlink",
+      "title": "Longhena",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Grind iperveloce e stranamente melodico: un congedo splendido",
+      "startHere": false,
+      "id": "gridlink-longhena",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HNaAuiyQSQ3YroywjtculMcsvtzfhZ4VcfgIJiBLtAo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MjU0/NDgtMTM5NzMwNTU4/MS02NDE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wormrot",
+      "title": "Voices",
+      "year": 2016,
+      "country": "sg",
+      "blurb": "Da Singapore il grind più creativo della sua generazione",
+      "startHere": false,
+      "id": "wormrot-voices",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/lbjexvTdDjE90OuWaRZ_UJ1huprodI-8GD4tmWrA5Rw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNDM2/MzEtMTQ3NTUyMzY5/My02ODkwLmpwZWc.jpeg"
+    }
+  ]
+}

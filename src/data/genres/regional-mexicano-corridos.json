@@ -1,0 +1,323 @@
+{
+  "id": "regional-mexicano-corridos",
+  "title": "Regional Mexicano & Corridos",
+  "family": "latin",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Regional Mexicano & Corridos: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Los Tigres del Norte",
+      "title": "Corridos Prohibidos",
+      "year": 1989,
+      "country": "mx",
+      "blurb": "I re del narcocorrido norteño: cronache di frontiera, migrazione e contrabbando.",
+      "startHere": true,
+      "id": "los-tigres-del-norte-corridos-prohibidos",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ViSJTlqp3fkbvnTDXml9aU9YPyu4eiDpi4_Vy99Aad4/rs:fit/g:sm/q:90/h:499/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODY1/OTEzLTE1MDU2MDA2/ODgtNzAxNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chalino Sánchez",
+      "title": "Nieves de Enero",
+      "year": 1992,
+      "country": "mx",
+      "blurb": "Il martire del corrido sinaloense, voce ruvida che divenne mito dopo l'omicidio.",
+      "startHere": true,
+      "id": "chalino-sanchez-nieves-de-enero",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/b0isa9HmyKERKcyjcU-KYcfE5ZvPTcCKN-1g97mK-Bg/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTE4/MTc0LTE2NjMyMTc0/NTgtNDY5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Vicente Fernández",
+      "title": "El Rey",
+      "year": 1973,
+      "country": "mx",
+      "blurb": "'Chente' e la ranchera con mariachi: la voce che incarna l'orgoglio messicano.",
+      "startHere": true,
+      "id": "vicente-fernandez-el-rey",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Yt_h7WVLA0jYCI7chtg_-k5urUYzgISJnX6QjeBionQ/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTQ0/ODEtMTQ3MTM2ODA1/Mi0yODg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Los Tigres del Norte",
+      "title": "Contrabando y Traición",
+      "year": 1974,
+      "country": "mx",
+      "blurb": "La title track 'Camelia la Tejana' fondò il genere del narcocorrido moderno.",
+      "startHere": true,
+      "id": "los-tigres-del-norte-contrabando-y-traicion",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/x61Z6mOWD_F4jyFRMVafk-UFvc6Tbo3301TyqJeIXxA/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MTE0/MTMtMTQ4NTE2MTE1/NC02MjU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ariel Camacho y Los Plebes del Rancho",
+      "title": "El Karma",
+      "year": 2014,
+      "country": "mx",
+      "blurb": "Il pioniere dei corridos tumbados con requinto e tuba, morto giovanissimo e mitizzato.",
+      "startHere": true,
+      "id": "ariel-camacho-y-los-plebes-del-rancho-el-karma",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/AeQDLe6ya95FTYFTXNyzprz37l0VDnqp_nvhZ00XLM0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTM3/MzAtMTQ3ODEwMTg5/NC0zNDg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Peso Pluma",
+      "title": "Génesis",
+      "year": 2023,
+      "country": "mx",
+      "blurb": "Il fenomeno globale dei corridos tumbados: trap e narcocorrido si fondono in classifica.",
+      "startHere": true,
+      "id": "peso-pluma-genesis",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/srKaL_vn1O_8fBWi3vXu223ZemaIcQBC3Rfbmf8efc8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTQ0/MDgwLTE3NzE3MDg4/NTktMjQyOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Los Tigres del Norte",
+      "title": "Jefe de Jefes",
+      "year": 1997,
+      "country": "mx",
+      "blurb": "Doppio album epico, apice del corrido narrativo e sociale della band leggendaria.",
+      "startHere": false,
+      "id": "los-tigres-del-norte-jefe-de-jefes",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/YjGtC9QVFA4RtoBdKgbFP_QXko6RKBeILHnH2IaF3nI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA5/MzY1LTE1Nzg3NzY0/MjAtNjY2Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ramón Ayala",
+      "title": "Un Rinconcito en el Cielo",
+      "year": 1990,
+      "country": "mx",
+      "blurb": "Il 'Rey del Acordeón', maestro assoluto della fisarmonica norteña e del corrido.",
+      "startHere": false,
+      "id": "ramon-ayala-un-rinconcito-en-el-cielo",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/14/dc/9614dcf9-4585-e3a4-c972-ddff41916372/artwork.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/un-rinconcito-en-el-cielo-single/1566307507"
+    },
+    {
+      "artist": "Antonio Aguilar",
+      "title": "Con Banda",
+      "year": 1985,
+      "country": "mx",
+      "blurb": "'El Charro de México', pioniere della ranchera con banda sinaloense e corrido rurale.",
+      "startHere": false,
+      "id": "antonio-aguilar-con-banda",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9jMa1IVx2ALkWs-h5jktMhA8sNnV8HcPQQD049hA7_Q/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTA2/Nzg2LTE2MzUxMTQy/MjgtNDY3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Banda El Recodo",
+      "title": "Lo Mejor de Mi Vida",
+      "year": 1998,
+      "country": "mx",
+      "blurb": "'La Madre de Todas las Bandas': fiati e tamburi che definirono la banda sinaloense.",
+      "startHere": false,
+      "id": "banda-el-recodo-lo-mejor-de-mi-vida",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/45pTK-SiEnhpT9e8-s3T81hpdvdPvjE30tCv1ZTywkw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODkz/OTE1LTE2MzYzNDY1/NTgtMTc3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Los Tucanes de Tijuana",
+      "title": "14 Tucanazos Bien Pesados",
+      "year": 1995,
+      "country": "mx",
+      "blurb": "Narcocorridi e cumbie di frontiera, rivali dei Tigres nella scena norteña.",
+      "startHere": false,
+      "id": "los-tucanes-de-tijuana-14-tucanazos-bien-pesados",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Qo--U6oYCT4L4H4R7Y4m1wllPNUN3TqxTu_ungAPQic/rs:fit/g:sm/q:90/h:511/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTQ5/MDExLTE2OTE4MTEw/MzgtNDY2MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Natanael Cano",
+      "title": "Corridos Tumbados",
+      "year": 2019,
+      "country": "mx",
+      "blurb": "L'album che battezzò il genere: il ragazzo di Hermosillo unisce corrido e trap.",
+      "startHere": false,
+      "id": "natanael-cano-corridos-tumbados",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/lCs42hiaJNO7rCV5b1bQeBxSMaVTqxWoIAkZn0jXEcI/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjMw/ODExLTE3MzQ4MTU5/NDktMzIxMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Los Bukis",
+      "title": "Me Volví a Acordar de Ti",
+      "year": 1987,
+      "country": "mx",
+      "blurb": "Marco Antonio Solís e il grupero romantico che conquistò i cuori del Messico.",
+      "startHere": false,
+      "id": "los-bukis-me-volvi-a-acordar-de-ti",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/t9oqRsxuUJHuo5U_hQg_6adNWc5ImrU5CcIv-fKSlt0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTg5/NTktMTQ3NjMwMzk1/MS0zNjE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chalino Sánchez",
+      "title": "Con Los Amables del Norte",
+      "year": 1993,
+      "country": "mx",
+      "blurb": "Corridi valientes e amore rurale, la leggenda sinaloense in versione norteña.",
+      "startHere": false,
+      "id": "chalino-sanchez-con-los-amables-del-norte",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/eQJdOF6kgLjUkGRaSUBHynPPfVikF5kuMxXBcI65qrk/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDg1/NzExLTE2NjI5MzAx/OTktMTQxNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Peso Pluma",
+      "title": "Éxodo",
+      "year": 2024,
+      "country": "mx",
+      "blurb": "Doppio album che espande i corridos tumbados verso reggaeton e collaborazioni globali.",
+      "startHere": false,
+      "id": "peso-pluma-exodo",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/cZa4CEJE7C5lodRRyzNxkSmbzh7_LtbK4xyuz3iXXeA/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTcw/MTY1LTE3NTI3OTg3/ODUtMTkwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pepe Aguilar",
+      "title": "Por Mujeres Como Tú",
+      "year": 1998,
+      "country": "mx",
+      "blurb": "Figlio di Antonio, rinnova la ranchera con mariachi e voce moderna.",
+      "startHere": false,
+      "id": "pepe-aguilar-por-mujeres-como-tu",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ZgLr2ZoHfWQVm1wwyLqgNr3IvzY5BlO5_r_pVJ00azA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQz/NDktMTY5NDk5MzA4/MS02ODQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Julión Álvarez",
+      "title": "El Aferrado",
+      "year": 2015,
+      "country": "mx",
+      "blurb": "Banda romantica di grande successo, voce popolarissima del regional mexicano.",
+      "startHere": false,
+      "id": "julion-alvarez-el-aferrado",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/xzu7DU8N3QeyYHCxBUdgMZanfJX-UQ8KFzciSST5HdU/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjkx/NjgtMTQzMjA0MTQ2/MC00NzA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Junior H",
+      "title": "$ad Boyz 4 Life",
+      "year": 2021,
+      "country": "mx",
+      "blurb": "'Sad corridos' malinconici, nuova generazione emotiva dei corridos tumbados.",
+      "startHere": false,
+      "id": "junior-h-ad-boyz-4-life",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/LfLeRbjcAu6mzw5nEgcm-a61EAcHcId9gfyWuoeXFZ0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTQ4/OTY0LTE3MTgyNzc5/ODQtNTc3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fuerza Regida",
+      "title": "Del Barrio Hasta Aquí",
+      "year": 2020,
+      "country": "us",
+      "blurb": "Corridos tumbados di San Bernardino, la scena mexica-americana in ascesa.",
+      "startHere": false,
+      "id": "fuerza-regida-del-barrio-hasta-aqui",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/13/1e/6d/131e6d26-1798-9d6d-c988-2142a5832faa/050742365615_cover.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/del-barrio-single/1481512909"
+    },
+    {
+      "artist": "Grupo Frontera",
+      "title": "El Comienzo",
+      "year": 2023,
+      "country": "us",
+      "blurb": "Cumbia norteña texana virale, il regional mexicano moderno che conquista TikTok.",
+      "startHere": false,
+      "id": "grupo-frontera-el-comienzo",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Vjx02iLyJH8Tbwsg3P0NG_71Ykrdc0l0_FBkxnHet2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTYz/OTkxLTE3MDIyMjI5/NTUtMjMxOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Los Alegres de Terán",
+      "title": "Los Alegres de Terán",
+      "year": 1995,
+      "country": "mx",
+      "blurb": "Pionieri storici del conjunto norteño, fondamenta del corrido con fisarmonica.",
+      "startHere": false,
+      "id": "los-alegres-de-teran-los-alegres-de-teran",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/XzkEpbdJf8jh-Z3junEpLysON6_KCQK3weIz97x6xaA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTI4/ODkwLTE1ODQyNTI3/MDUtODI3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Intocable",
+      "title": "Contigo",
+      "year": 2003,
+      "country": "us",
+      "blurb": "Norteño-pop del Texas, fusione di romanticismo e conjunto per il pubblico Tex-Mex.",
+      "startHere": false,
+      "id": "intocable-contigo",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/ruap-2ugMtQavZqJZwpntsvoiCoeiOvzP5BkCBmzOik/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTgy/MzYyLTE3NDAwMTc1/NzgtNTI5Ni5qcGVn.jpeg"
+    }
+  ]
+}

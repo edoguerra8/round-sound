@@ -1,0 +1,364 @@
+{
+  "id": "southern-deep-soul",
+  "title": "Southern & Deep Soul",
+  "family": "soul-rnb",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Southern & Deep Soul: 25 album essenziali.",
+  "albums": [
+    {
+      "artist": "Otis Redding",
+      "title": "Otis Blue",
+      "year": 1965,
+      "country": "us",
+      "blurb": "Registrato in 24 ore agli Stax: il disco definitivo del soul sudista.",
+      "startHere": true,
+      "id": "otis-redding-otis-blue",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/zBRn8nQTbM-cKmYHsUwO9C-PNhVuP8VbmjzRCmt4G0I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNTE4/OTItMTQxNzAyMTg1/OC02OTIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Aretha Franklin",
+      "title": "I Never Loved a Man the Way I Love You",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Muscle Shoals libera Aretha: Respect e la nascita della Queen of Soul.",
+      "startHere": true,
+      "id": "aretha-franklin-i-never-loved-a-man-the-way-i-love-you",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/INExta7HzUJ-8aUjtLXE2eR_micRcsFc6yp-yco8LM0/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTA5/MzAzLTE1Nzc3NzE5/NDctNzk0OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Brown",
+      "title": "Live at the Apollo",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Il live che inventa il disco dal vivo: sudore, controllo, isteria pilotata.",
+      "startHere": true,
+      "id": "james-brown-live-at-the-apollo",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/TgJAcMj_DplGG6VasOQ4Rk5q8wqTAVALJOclWkFmRKg/rs:fit/g:sm/q:90/h:388/w:388/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMDA3/MTYtMTQ0NjYzOTQ0/OC05NDQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Green",
+      "title": "Call Me",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Il vertice del suono Hi di Willie Mitchell: sensualità e chiesa in equilibrio.",
+      "startHere": true,
+      "id": "al-green-call-me",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/9axaOBjUHNgLE8KDpMAfyUHpKe0_KWf5B9gQeTisW3M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTAw/Mi0xNTA4MzgxNDU2/LTY1MjEucG5n.jpeg"
+    },
+    {
+      "artist": "Aretha Franklin",
+      "title": "Lady Soul",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Chain of Fools e Natural Woman: la conferma senza cali di tensione.",
+      "startHere": false,
+      "id": "aretha-franklin-lady-soul",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/01WmiFNCXVQBWrAwZCbO_nEzhXO6CokOlxIiPKEgG9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjA4/MjItMTUzNDMwOTk0/My0xNTAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Otis Redding",
+      "title": "Complete & Unbelievable: The Otis Redding Dictionary of Soul",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Try a Little Tenderness: l'arte di Otis al massimo grado di maturità.",
+      "startHere": false,
+      "id": "otis-redding-complete-unbelievable-the-otis-redding-dictionary-of-soul",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/VHqhR-57GRfpE-8YgydNo7aADCjuYTtkV_ihHOjEoA8/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mzc1/OTYtMTU2MjQxNzk4/My0yMDQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sam Cooke",
+      "title": "Live at the Harlem Square Club, 1963",
+      "year": 1985,
+      "country": "us",
+      "blurb": "Il Cooke ruvido nascosto per vent'anni: l'altro grande live del soul.",
+      "startHere": false,
+      "id": "sam-cooke-live-at-the-harlem-square-club-1963",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/SbZ2CNQgQzJ2Ztl7bwN0nF_lF2LM01dyHcLVfoqOdxw/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTQ0/NDUtMTM0NzIxMDAy/OC0xNjUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Green",
+      "title": "I'm Still in Love with You",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Groove sospeso e falsetto: Memphis soul in stato di grazia.",
+      "startHere": false,
+      "id": "al-green-i-m-still-in-love-with-you",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/wWDAeBWSdsmTmGfE9DG-_lniBb7TPPU0UV04Nx_omcA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTAx/MC0xMjk1NTYwMTM1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Carr",
+      "title": "You Got My Mind Messed Up",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Dark End of the Street: il disco sacro del deep soul, voce insuperata.",
+      "startHere": false,
+      "id": "james-carr-you-got-my-mind-messed-up",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Lr1Wi0CUEsMcEu7ZJXXFkciKacfPk3cLolXKcthZqW0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIz/MzMtMTY4MDg2MTQ0/Ny00MjI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ann Peebles",
+      "title": "I Can't Stand the Rain",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Hi Records al femminile: asciutto, minaccioso, campionato per decenni.",
+      "startHere": false,
+      "id": "ann-peebles-i-can-t-stand-the-rain",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_ZvWQX_eflfCncn4VT7cZJn4u_pli5uyoc3rgYM0qhA/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTc5/MjQtMTI5NTMxNTU0/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donny Hathaway",
+      "title": "Live",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Il live più amato del soul: pubblico come secondo coro.",
+      "startHere": false,
+      "id": "donny-hathaway-live",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/vPTwTkhoYPlx_cCZNVJtnZOaLl_hgp5PRVJsmw4-orA/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njk4/MjItMTU5MzU0NDk4/Mi01MDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Charles",
+      "title": "Modern Sounds in Country and Western Music",
+      "year": 1962,
+      "country": "us",
+      "blurb": "Il Genius annette il country: operazione che ridisegna la musica americana.",
+      "startHere": false,
+      "id": "ray-charles-modern-sounds-in-country-and-western-music",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/NwJZSjpo95aRsV9XXd3gZ1Lcd8iKJTScrvzUP02zdno/rs:fit/g:sm/q:90/h:511/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDI5/MjMtMTI2MTY5OTAz/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Green",
+      "title": "Let's Stay Together",
+      "year": 1972,
+      "country": "us",
+      "blurb": "La title track basta a giustificare il posto nel canone.",
+      "startHere": false,
+      "id": "al-green-let-s-stay-together",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/24ZtmnFXiAZJVkSzPgJA6BQ0q9T45RRUsEDhR_jrlZo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzI5/ODYtMTQzODA5Mjk1/OS03MjMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Staple Singers",
+      "title": "Be Altitude: Respect Yourself",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Il gospel di famiglia diventa soul da classifica alla Stax.",
+      "startHere": false,
+      "id": "the-staple-singers-be-altitude-respect-yourself",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Ig9chUKAIfG4PPEjt21cq8Z2l4ljxPeLouDACjU5lKQ/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTYx/MC0xMzM3NDEzOTg0/LTUzMDguanBlZw.jpeg"
+    },
+    {
+      "artist": "Sam Cooke",
+      "title": "Night Beat",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Sessione notturna in punta di voce: il Cooke da camera, blues e perfetto.",
+      "startHere": false,
+      "id": "sam-cooke-night-beat",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/fGWmcitqxNtFypSDZOrLai6ivQcUJC6FfOZOvlo_qVE/rs:fit/g:sm/q:90/h:598/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDA2/NTctMTM0MTIxMDcw/MC01MzE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wilson Pickett",
+      "title": "The Exciting Wilson Pickett",
+      "year": 1966,
+      "country": "us",
+      "blurb": "In the Midnight Hour e Land of 1000 Dances: energia pura di Memphis.",
+      "startHere": false,
+      "id": "wilson-pickett-the-exciting-wilson-pickett",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/hrk8ZDs7fOVoLJ2-mmw-JbrqLbq6tjokdHIzp0CIdig/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODEz/ODMtMTY3NjI0Njg5/My02NzI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Percy Sledge",
+      "title": "When a Man Loves a Woman",
+      "year": 1966,
+      "country": "us",
+      "blurb": "La ballata deep soul per antonomasia e il suo contorno di lacrime.",
+      "startHere": false,
+      "id": "percy-sledge-when-a-man-loves-a-woman",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/le-0QV0_9yxP4rYmsGWvEbM8_tYD1dG2R-TTkqfLZJ4/rs:fit/g:sm/q:90/h:409/w:407/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODEz/OTEtMTQzNjIxMjky/Ni00Mjg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Solomon Burke",
+      "title": "Rock 'n Soul",
+      "year": 1964,
+      "country": "us",
+      "blurb": "Il re incoronato del soul Atlantic: predicatore prestato al giradischi.",
+      "startHere": false,
+      "id": "solomon-burke-rock-n-soul",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/joc5jOfStAKJeFit4vA4Kx9N97Af898upE_7c9VQHY0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTkw/MjE5LTE1MTE1OTcy/ODgtNTM3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sam & Dave",
+      "title": "Hold On, I'm Comin'",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Il duo dinamite di Stax su scrittura Hayes-Porter.",
+      "startHere": false,
+      "id": "sam-dave-hold-on-i-m-comin",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/62/eb/4562eb8e-9912-f488-37ed-80519bb52a96/s06.gfvgsbgq.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/hold-on-im-comin/59412372"
+    },
+    {
+      "artist": "Etta James",
+      "title": "Tell Mama",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Etta a Muscle Shoals: grinta sudista e I'd Rather Go Blind.",
+      "startHere": false,
+      "id": "etta-james-tell-mama",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/I4zoArdlFSITciIN848UbLZOADKQCIccrSu_S6_ndjE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMzIy/MDktMTQxNjY3Njg1/Ni03OTM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bobby Bland",
+      "title": "Two Steps from the Blues",
+      "year": 1961,
+      "country": "us",
+      "blurb": "Il ponte perfetto tra blues urbano e soul: fraseggio da predicatore.",
+      "startHere": false,
+      "id": "bobby-bland-two-steps-from-the-blues",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/aREqXCaX-7YMHczx-5MGHr47H5pFPhRaxN2whSKBzO4/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjg2/NzQtMTU5MDI2NjI0/Ny0xMTUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Candi Staton",
+      "title": "I'm Just a Prisoner",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Riscoperta Fame: la first lady del southern soul prima della disco.",
+      "startHere": false,
+      "id": "candi-staton-i-m-just-a-prisoner",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/i_GW7kY-Iu2BMSWbYwsAG19SswXdvUrgDN4ZE43KD48/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTky/MDgtMTU5ODYzMTc5/Mi04MDg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "O.V. Wright",
+      "title": "A Nickel and a Nail and Ace of Spades",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Deep soul terminale su Back Beat: culto assoluto tra i collezionisti.",
+      "startHere": false,
+      "id": "o-v-wright-a-nickel-and-a-nail-and-ace-of-spades",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/IlHitB_EgNfMrUs2Q6119F_TLrazhZBJ_I-GIiVSZdM/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNTE3/NzQtMTM4NTkwNTUw/NC0zODA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Charles Bradley",
+      "title": "No Time for Dreaming",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Daptone e una vita di ritardo: revival sudista con cicatrici vere.",
+      "startHere": false,
+      "id": "charles-bradley-no-time-for-dreaming",
+      "grid": {
+        "col": 4,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/V3_pJwE7Wg4s9Y3DVUEsQz3lDBZ4Asdb4M6n9_0Y1kU/rs:fit/g:sm/q:90/h:400/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzM0/ODktMTI5OTcxOTQz/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lee Fields",
+      "title": "Faithful Man",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Il mestiere del deep soul sopravvive intatto nel nuovo secolo.",
+      "startHere": false,
+      "id": "lee-fields-faithful-man",
+      "grid": {
+        "col": 5,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/G8s00isi-oUiuyW8RgXywIqRfhfQypPvySTnkU4nK2M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODcy/NjAtMTMzMjMzMTg2/MC5qcGVn.jpeg"
+    }
+  ]
+}

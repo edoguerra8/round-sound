@@ -1,0 +1,293 @@
+{
+  "id": "nu-metal",
+  "title": "Nu Metal",
+  "family": "metal",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Nu Metal: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Korn",
+      "title": "Korn",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Bassi a sette corde e trauma: il nu metal inventato in un solo disco",
+      "startHere": true,
+      "id": "korn-korn",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/olvqYXwC6BcDRmStnUBxzZYXEbpSOZISaA46qAWt7r0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzMz/OTItMTY0ODA1NTk5/OS00NDEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Iowa",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Odio puro in alta fedeltà: il vertice di brutalità dell'era nu",
+      "startHere": true,
+      "id": "slipknot-iowa",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/-G2cabczh-_GAswYzZJFZPAPIpxhSlNWZ0J0sJWt0c8/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTE2/OTczLTE2Nzc2NDMx/NjYtNzI0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "System of a Down",
+      "title": "Toxicity",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Melodia, politica e schizofrenia ritmica: il capolavoro dell'era nu",
+      "startHere": true,
+      "id": "system-of-a-down-toxicity",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/m6SoQlmfroOIPh-b5x_NGIOBeS9UmTSYVGZ7SJTxRI4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQy/Njc4LTE1Mzk5OTk3/ODEtMzE1My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Slipknot",
+      "title": "Slipknot",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Nove maschere e percussioni: il nu metal più estremo esplode",
+      "startHere": true,
+      "id": "slipknot-slipknot",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/KbtMRwcjAKUw_aCSlP9lw7Lfk33j_Pdi7p8TMQXBC7s/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjE2/NDQ0LTE2NDgwNTA3/MTItODAyNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Hybrid Theory",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Il crossover perfetto: rap, elettronica e ritornelli inevitabili",
+      "startHere": true,
+      "id": "linkin-park-hybrid-theory",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/IxtYuVyECCK6SaPyv0WolhIQbhDoDFps5SnF7gqF3Cs/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODIw/MzEzLTE1OTA4NTM0/NjMtODQ3OS5wbmc.jpeg"
+    },
+    {
+      "artist": "Korn",
+      "title": "Follow the Leader",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Il nu metal conquista le classifiche: hip hop e ganci enormi",
+      "startHere": false,
+      "id": "korn-follow-the-leader",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/-0ojaK3PDJLKWw_xLvfWNs8QRm_5Q8eUMBvY9HVzaqU/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTE4/OC0xNTAwNTk1NDIw/LTMyMDkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Deftones",
+      "title": "Around the Fur",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Aggressività e sensualità: il nu metal più raffinato del lotto",
+      "startHere": false,
+      "id": "deftones-around-the-fur",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/3JuO3Yd7A48HMDG15TgXSXoT1T8DlkGjtY5Vvorfr8M/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzMw/NzktMTY0MDg4MTI2/NS03OTc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "System of a Down",
+      "title": "System of a Down",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Follia armena e hardcore: nessuno suonava così",
+      "startHere": false,
+      "id": "system-of-a-down-system-of-a-down",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/J9LJVreW-ZJdKS-EXQ8bbxiZ0mIO2bJEjwoxU9nCDSk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjQy/NjU4LTE3NTk4ODM2/NDItMzkwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sepultura",
+      "title": "Roots",
+      "year": 1996,
+      "country": "br",
+      "blurb": "Percussioni indigene e accordature abissali: il ponte tra groove e nu",
+      "startHere": false,
+      "id": "sepultura-roots",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/MgeMe0tWEbWjVPyLHt76xCoeYUJJ1AgVrz8c1jbTJA0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDg4/Mzk5LTE2MTMwMjM2/NDctNTkyMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Korn",
+      "title": "Life Is Peachy",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Più crudo e nervoso: la conferma immediata",
+      "startHere": false,
+      "id": "korn-life-is-peachy",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ZNmxmuC672JaE7X1S6e-krUfQMLO3dM43IOJUX2Ns84/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODM4/NjktMTQwNzE4MDMw/OC05MDE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Deftones",
+      "title": "Adrenaline",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Il debutto: groove nu e già una sensibilità diversa",
+      "startHere": false,
+      "id": "deftones-adrenaline",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YV0Fh4ZIzZWGBuQ2PIraN7gdLDjiJ29Y0cJ9M_tG8jg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzMw/NjMtMTYxMDY4MDcx/My05Nzc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Limp Bizkit",
+      "title": "Significant Other",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Rap metal da stadio: si ama o si odia, ma definisce un'epoca",
+      "startHere": false,
+      "id": "limp-bizkit-significant-other",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/CmQD99nr1bqxp9SH8mrhvrQzO9GC1-j_cjRjgOt3QAA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODIx/NTMzLTE1MDQ4NzEw/MzYtMzU3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Meteora",
+      "year": 2003,
+      "country": "us",
+      "blurb": "La formula replicata con mestiere: hit a ripetizione",
+      "startHere": false,
+      "id": "linkin-park-meteora",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/4cYMdcAYi_LO-CaD1jl9najQcvbVdnnQ0C6Q-XueDQQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzEx/MTM4LTE3Nzk1MjUx/NDMtNjcxMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Papa Roach",
+      "title": "Infest",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Last Resort e disagio suburbano: nu metal da manuale",
+      "startHere": false,
+      "id": "papa-roach-infest",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/CqESSDSs6bxQ63uuBcfLt_xcv-Qy-AlgfeymQ9PmZ6Y/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzY3/MS0xMjMzNTQzODIw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mudvayne",
+      "title": "L.D. 50",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Il nu metal più tecnico: basso prodigioso e ambizione math",
+      "startHere": false,
+      "id": "mudvayne-l-d-50",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Kir0LwI8jE7ykiHUM0tETD3MqRDyU7NxiaWQITYMf28/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDU3/Mi0xNTgyMjM5NDc1/LTE1MTcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Incubus",
+      "title": "S.C.I.E.N.C.E.",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Funk, elettronica e nu metal: la band prima della svolta pop",
+      "startHere": false,
+      "id": "incubus-s-c-i-e-n-c-e",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/qOlsdKwfhy62M1Pjmg5y1QS-v2f4vQJafp8Ho0vmAjk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMjgw/MjAtMTM1OTEyNTg0/Ni02MzU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Disturbed",
+      "title": "The Sickness",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Ritmi marziali e voce sillabata: il nu metal da arena",
+      "startHere": false,
+      "id": "disturbed-the-sickness",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/E0aHmxlGK42Wb9xyovId5xzXn1a1nnrmiKUc4NMwBM0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTk2/NTMyLTE2NDI0NTg5/MjgtNjg4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "P.O.D.",
+      "title": "Satellite",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Il lato positivo del nu metal: reggae, fede e groove",
+      "startHere": false,
+      "id": "p-o-d-satellite",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/QaGuzaKqryFn3rFIOQEGtZn6RqZ9bcMOgNfysWpzlX4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzQ1/MDk1LTE3NTcyNzU5/NzItNjk1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chevelle",
+      "title": "Wonder What's Next",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Il nu-alt più solido: riff cupi in formato radiofonico",
+      "startHere": false,
+      "id": "chevelle-wonder-what-s-next",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/A5iqsX7NQtBJdvH0u6fgOR_kLd5spemd9bc-cN5rQtE/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTc4/OTc2LTE2MjgxMDQ4/MDMtMzcwNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Evanescence",
+      "title": "Fallen",
+      "year": 2003,
+      "country": "us",
+      "blurb": "Voce lirica su chitarre nu: il fenomeno globale del dopo-ondata",
+      "startHere": false,
+      "id": "evanescence-fallen",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/VwKBTW5DxU6EvFoSHxFBiUXH-1AmcwJUwo4XjRCoeXc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjQy/NTk2LTE2MzkwNzUw/MTItMjU3NC5qcGVn.jpeg"
+    }
+  ]
+}

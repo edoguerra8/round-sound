@@ -1,0 +1,293 @@
+{
+  "id": "krautrock",
+  "title": "Krautrock",
+  "family": "rock",
+  "palette": {
+    "bg": "#f5eef8",
+    "accent": "#9b59b6",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Krautrock: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Can",
+      "title": "Tago Mago",
+      "year": 1971,
+      "country": "de",
+      "blurb": "Ritmo circolare e montaggio in studio: il vertice sperimentale tedesco",
+      "startHere": true,
+      "id": "can-tago-mago",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GTJLK3Vw0NjHdmffNoRfce-jK-IFp9Cnf6Zgcw1alO0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjEz/Mi0xNDM4MjAxODM5/LTI4NzYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Neu!",
+      "title": "Neu!",
+      "year": 1972,
+      "country": "de",
+      "blurb": "Il motorik: un ritmo che genera punk, post-punk ed elettronica",
+      "startHere": true,
+      "id": "neu-neu",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/CF-Xi1ACfwI3tspz0uMKaoLQMVg8yJWHGuqvsiNcpUw/rs:fit/g:sm/q:90/h:577/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDU3/NDUyLTE1MzQ3MDY0/MzgtMzQyMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Can",
+      "title": "Ege Bamyasi",
+      "year": 1972,
+      "country": "de",
+      "blurb": "Il lato accessibile dei Can: groove ipnotico e Damo Suzuki in forma",
+      "startHere": true,
+      "id": "can-ege-bamyasi",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/qXo7ZEhUbcEE4prf6fEnTkGJ3kqaVPzidnHL_sPBN-0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTA4/NjUtMTYyMTI4MjIz/MS05NzI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kraftwerk",
+      "title": "Autobahn",
+      "year": 1974,
+      "country": "de",
+      "blurb": "L'autostrada come sinfonia elettronica: il futuro parte da qui",
+      "startHere": true,
+      "id": "kraftwerk-autobahn",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/y5N0vrYWgKccXEPYMnNJLKjVzwDalY7wwPEGwIx-iCE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTU5/LTE0MzgwMzU0OTQt/MTYxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Can",
+      "title": "Future Days",
+      "year": 1973,
+      "country": "de",
+      "blurb": "Ambient prima dell'ambient: flusso acquatico e leggerezza assoluta",
+      "startHere": false,
+      "id": "can-future-days",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Q_FyiioXof7EYuSA1EeQeHFH13sHT48Rn9tTiQt1CrE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxOTA3/OTgtMTQxNjg5NTA1/MC03MjQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Neu!",
+      "title": "Neu! 75",
+      "year": 1975,
+      "country": "de",
+      "blurb": "Metà quiete, metà proto-punk: Hero anticipa il 1977 di due anni",
+      "startHere": false,
+      "id": "neu-neu-75",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/eK1c5akfSg6Vwkz1hL2LYil8V5WbgKC97gox-HJqomE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzY0/MjAtMTU5MzA2ODEz/MC0yNjM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Faust",
+      "title": "Faust IV",
+      "year": 1973,
+      "country": "de",
+      "blurb": "Collage, ironia e Krautrock autocosciente: il loro disco più diretto",
+      "startHere": false,
+      "id": "faust-faust-iv",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/26NIpZ_74UzkOyGe-gtFTZX7sGz5oa2UiPNYWFUoIGQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzgw/Mi0xNjMxMzE3MDc0/LTU3MzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Amon Düül II",
+      "title": "Yeti",
+      "year": 1970,
+      "country": "de",
+      "blurb": "Psichedelia comunarda e improvvisazione oscura: doppio fondativo",
+      "startHere": false,
+      "id": "amon-duul-ii-yeti",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Nel4aI78V2Ooz_xXeN35sj6mPxQu-YbhEGXmWTw6FYs/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwODkw/Ny0xNjE4NzA1MDMx/LTI2NjUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Tangerine Dream",
+      "title": "Phaedra",
+      "year": 1974,
+      "country": "de",
+      "blurb": "Sequencer e nebbia: la scuola di Berlino al suo apice",
+      "startHere": false,
+      "id": "tangerine-dream-phaedra",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/RYXOJ4HrzSEJs_fIz61si2lflyr08hVrF3xpwmhC-SQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDE3/MzAtMTU5OTE3MTAy/Ni0xNjM3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Harmonia",
+      "title": "Musik von Harmonia",
+      "year": 1974,
+      "country": "de",
+      "blurb": "Neu! più Cluster: il supergruppo che Eno definì il più importante",
+      "startHere": false,
+      "id": "harmonia-musik-von-harmonia",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ain1R188MNFopYkGbbaZHaI8zKzMvdgXqxMjSBhySXA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2OTM5/NDktMTQ0Njg4OTgy/NS00ODQ0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Can",
+      "title": "Monster Movie",
+      "year": 1969,
+      "country": "de",
+      "blurb": "Il debutto con Mooney: garage teutonico ossessivo e primitivo",
+      "startHere": false,
+      "id": "can-monster-movie",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5qdrPGc4TcxDs6HPDwJGIKi32ldO-cNAfGt6oqlYMsc/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwMzMw/Mi0xNDYzNzI5MDg3/LTkzNjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Faust",
+      "title": "Faust",
+      "year": 1971,
+      "country": "de",
+      "blurb": "Il vinile trasparente: dadaismo sonoro senza compromessi",
+      "startHere": false,
+      "id": "faust-faust",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/XQzWesWdQhZmwIOTB2HZ_k3DQ1vY2NJempn7TZVmDj4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2OTU0/MDAtMTQyNDk3MzI0/Ny01OTMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Amon Düül II",
+      "title": "Tanz der Lemminge",
+      "year": 1971,
+      "country": "de",
+      "blurb": "Il seguito più strutturato: acido, folk e spazio in quattro facciate",
+      "startHere": false,
+      "id": "amon-duul-ii-tanz-der-lemminge",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/LmaLZer1K7KjqapqwnWyusIT0rk0lxEH-3WjK0Vw_pY/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3ODc4/Mi0xNDY0MjE2Mzc5/LTM0NzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Ash Ra Tempel",
+      "title": "Ash Ra Tempel",
+      "year": 1971,
+      "country": "de",
+      "blurb": "Göttsching e Schulze: la faccia cosmica e chitarristica del kraut",
+      "startHere": false,
+      "id": "ash-ra-tempel-ash-ra-tempel",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/mrgX6F2HyXfCPUJbETfVfRncq19AanX8lrXkjfGjelo/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NTIw/NS0xNTYwODU3NjMy/LTQwOTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Popol Vuh",
+      "title": "Hosianna Mantra",
+      "year": 1972,
+      "country": "de",
+      "blurb": "Misticismo, piano e voce: la quiete sacra della kosmische musik",
+      "startHere": false,
+      "id": "popol-vuh-hosianna-mantra",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/qD_ehQeg3m2gHmEhQVNmUxuhns5BQbjwakATZ1btDp8/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODE5/NjYtMTIzNTMzNjkz/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tangerine Dream",
+      "title": "Rubycon",
+      "year": 1975,
+      "country": "de",
+      "blurb": "Il perfezionamento della formula Phaedra: oceano elettronico",
+      "startHere": false,
+      "id": "tangerine-dream-rubycon",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/kPopMNjJ7zLze5kwEiBH6WW3vo6cCcBp6QwmS1lkhmU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzc1/NDktMTU5OTE3MTA5/My03NTM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cluster",
+      "title": "Zuckerzeit",
+      "year": 1974,
+      "country": "de",
+      "blurb": "Elettronica giocosa e artigianale: la via pop di Moebius e Roedelius",
+      "startHere": false,
+      "id": "cluster-zuckerzeit",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/zL-ZBJqrgpOFNcz10LKICxcbPvZDTT26ZPNLZMzoIv0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzgz/Mi0xMzE4OTcxNTkz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cluster",
+      "title": "Cluster II",
+      "year": 1972,
+      "country": "de",
+      "blurb": "Droni e astrazione: il Cluster più oscuro, prima della melodia",
+      "startHere": false,
+      "id": "cluster-cluster-ii",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/cIKgborLHnQfAUybxYBdtxxoMTqJZMviYL9h9cEv-Cw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTkx/NS0xNDM4MTc3Mjk1/LTk1MDguanBlZw.jpeg"
+    },
+    {
+      "artist": "La Düsseldorf",
+      "title": "La Düsseldorf",
+      "year": 1976,
+      "country": "de",
+      "blurb": "Il motorik glamour di Klaus Dinger: gioia meccanica contagiosa",
+      "startHere": false,
+      "id": "la-dusseldorf-la-dusseldorf",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/lkHa28XUOYCHAd5FdHKQrtkn9LxzP5aVlhWJ6Julric/rs:fit/g:sm/q:90/h:600/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTA0/Ny0xMTY2MzY4ODcx/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Guru Guru",
+      "title": "UFO",
+      "year": 1970,
+      "country": "de",
+      "blurb": "Free rock acidissimo: il lato più selvaggio della scena tedesca",
+      "startHere": false,
+      "id": "guru-guru-ufo",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/nrYVmh5UchABLo_oQuIeTQvjptZnvSfQgo_arz00t9Y/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDM4/ODktMTc1MjcyOTE4/MS03NjMyLmpwZWc.jpeg"
+    }
+  ]
+}

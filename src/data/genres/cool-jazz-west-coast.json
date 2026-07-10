@@ -1,0 +1,293 @@
+{
+  "id": "cool-jazz-west-coast",
+  "title": "Cool Jazz & West Coast",
+  "family": "jazz",
+  "palette": {
+    "bg": "#f4ecf7",
+    "accent": "#8e44ad",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Cool Jazz & West Coast: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Miles Davis",
+      "title": "Birth of the Cool",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Il nonetto con Gil Evans: il jazz abbassa la temperatura e alza la scrittura",
+      "startHere": true,
+      "id": "miles-davis-birth-of-the-cool",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/5PjN3ERLk-bhldEaikIIpDjGOOCOhhSp5SqIYoNrERM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTY4/NTctMTQ0ODQzNTQ4/My04ODEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Time Out",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Metri dispari resi pop: Take Five e Blue Rondo, milioni di copie meritate",
+      "startHere": true,
+      "id": "the-dave-brubeck-quartet-time-out",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1z4PhqwE5-FjnHNY7_TaLMsQhJcC-EJHsCeALzO0EW4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjgw/NzctMTM5MzE3NTM2/OC0zODI2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bill Evans Trio",
+      "title": "Sunday at the Village Vanguard",
+      "year": 1961,
+      "country": "us",
+      "blurb": "Il trio con LaFaro dieci giorni prima della tragedia: interplay mai eguagliato",
+      "startHere": true,
+      "id": "bill-evans-trio-sunday-at-the-village-vanguard",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/UxpyXER1vYHCWWP1EizoAadA6FAnEPN5PgrqeVIOVCU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjY2/MTctMTQwMDYyMjUz/Ny01MjI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chet Baker",
+      "title": "Chet Baker Sings",
+      "year": 1954,
+      "country": "us",
+      "blurb": "Voce e tromba allo stesso volume emotivo: il cool come confessione sottovoce",
+      "startHere": true,
+      "id": "chet-baker-chet-baker-sings",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/JTfdkbpvYDsFvswEOtsfsYBafowkU1XinZV81OVuTOs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjMx/NzktMTU5NjU2MTI3/OC01MzMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gerry Mulligan Quartet",
+      "title": "Gerry Mulligan Quartet with Chet Baker",
+      "year": 1952,
+      "country": "us",
+      "blurb": "Il quartetto senza pianoforte: contrappunto leggero, invenzione a due voci",
+      "startHere": true,
+      "id": "gerry-mulligan-quartet-gerry-mulligan-quartet-with-chet-baker",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/oGpXYuLN4fs07ABtLCMhw8Zt_rFSRcccppQExfuXgc0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTMw/NTYtMTYxODUxMjc5/MS05ODU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "Focus",
+      "year": 1961,
+      "country": "us",
+      "blurb": "Getz improvvisa sugli archi di Eddie Sauter: il suo disco più ambizioso",
+      "startHere": false,
+      "id": "stan-getz-focus",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/b2YQEgv5a9qtLzh--TGW7__wkbMbXvyVNh8YxkXxJ34/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTk3/NTAtMTcxMDc3Nzkw/Mi02MDYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lee Konitz",
+      "title": "Subconscious-Lee",
+      "year": 1950,
+      "country": "us",
+      "blurb": "La scuola Tristano in azione: linee lunghe, zero retorica, pura astrazione",
+      "startHere": false,
+      "id": "lee-konitz-subconscious-lee",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/0l23XUTC9I4aWWc-OlkDEB4KWIRs1UMKi02LAs4AV6A/rs:fit/g:sm/q:90/h:469/w:469/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjA1/NC0xMTcyMzI4NTk2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Art Pepper",
+      "title": "Art Pepper Meets the Rhythm Section",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Pepper con la ritmica di Miles, quasi senza prove: fragilità che diventa arte",
+      "startHere": false,
+      "id": "art-pepper-art-pepper-meets-the-rhythm-section",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/gY1_klryrWw4kJHB6JW8bMqgzyutVw2iWEAD7SZ1H9A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODg1/MzA0LTE2NTAwNTA1/OTQtNzY2My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Modern Jazz Quartet",
+      "title": "Django",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Bach e blues in giacca da concerto: Lewis e Jackson in equilibrio perfetto",
+      "startHere": false,
+      "id": "the-modern-jazz-quartet-django",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/uKJ_4nGl_eZHiWargL4cX-xf14NTIyFImDkDHf4hrzY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODY5/MjgtMTM4MTgxMTY0/OC0xNTYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ahmad Jamal",
+      "title": "At the Pershing: But Not for Me",
+      "year": 1958,
+      "country": "us",
+      "blurb": "Lo spazio come strumento: il trio che Miles ascoltava per imparare a togliere",
+      "startHere": false,
+      "id": "ahmad-jamal-at-the-pershing-but-not-for-me",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Du5w_r2fnXAEA7yNWFQ-i3K521oBv6PBxAm_YlchbGw/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDU1/MTAtMTQwMDQzNjYz/My02OTQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lennie Tristano",
+      "title": "Lennie Tristano",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Sovraincisioni e linee impossibili: l'avanguardia fredda prima dell'avanguardia",
+      "startHere": false,
+      "id": "lennie-tristano-lennie-tristano",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0za_HHbZ3vlhZCbXwDPaGhPGWahAA4O1HLmegvYURUA/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzE1/OTYtMTUwODg5ODU2/NC0xMjU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chet Baker",
+      "title": "Chet",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Solo ballad, con Bill Evans in organico: malinconia senza un grammo di posa",
+      "startHere": false,
+      "id": "chet-baker-chet",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/I9eVq5Td0_iv79IE3pZvj2Ba-qPVKgJvWy9nj67iWu4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzA1/OTExLTE3NDQ0MTkz/MjYtNjY0My5wbmc.jpeg"
+    },
+    {
+      "artist": "The Jimmy Giuffre 3",
+      "title": "The Jimmy Giuffre 3",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Folk-jazz da camera: The Train and the River, swing senza batteria",
+      "startHere": false,
+      "id": "the-jimmy-giuffre-3-the-jimmy-giuffre-3",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/cSIf7UVjEZ9Z2uloCr8Sya3KKMv7D2kPd6FE7A7Ah3I/rs:fit/g:sm/q:90/h:455/w:454/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjA4/MDMtMTMyNTY0NzMz/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Shelly Manne & His Friends",
+      "title": "My Fair Lady",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Il musical tradotto in trio: il best seller che definì la formula West Coast",
+      "startHere": false,
+      "id": "shelly-manne-his-friends-my-fair-lady",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2oBDHQuNFHfqwiXj6q1oOjjMKTFUFhTQ1_i7EGRZ6uo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzE0/MDYtMTc2MDkxNjE1/Mi02NTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hampton Hawes",
+      "title": "Hampton Hawes Trio Vol. 1",
+      "year": 1955,
+      "country": "us",
+      "blurb": "Bop californiano con radici gospel: mano destra tra le più veloci dell'epoca",
+      "startHere": false,
+      "id": "hampton-hawes-hampton-hawes-trio-vol-1",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/-R9l86XeFMklH2fHJaJqWCJ8CEH1l5SU2s7xVkYxF_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTQx/NzktMTYzMDY5NTUw/NC00MTgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bill Evans Trio",
+      "title": "Portrait in Jazz",
+      "year": 1960,
+      "country": "us",
+      "blurb": "Il primo trio con LaFaro e Motian: la democrazia del trio comincia qui",
+      "startHere": false,
+      "id": "bill-evans-trio-portrait-in-jazz",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/APCk9m2wKmvqi8nkpvVuq2PvENs8m9IWTU119hpJedg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQy/NTQtMTc4MTQ2MTA0/My0xMDY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lee Konitz",
+      "title": "Lee Konitz with Warne Marsh",
+      "year": 1955,
+      "country": "us",
+      "blurb": "I due allievi di Tristano a ruota libera: contrappunto istintivo, zero cliché",
+      "startHere": false,
+      "id": "lee-konitz-lee-konitz-with-warne-marsh",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/JqvBPswhNitFNLzG0mxxZuiXrHt8huClLHjPbpWKxfk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDEw/OTEtMTY4OTIzMTE4/My0zNTI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paul Desmond",
+      "title": "Take Ten",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Il suono di un dry martini, con Jim Hall: eleganza che non invecchia",
+      "startHere": false,
+      "id": "paul-desmond-take-ten",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/rPnACr-Axt-pVmy8nqXaibBJ9lqdZtghSXpnwZ8MiMw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjQ2/MTctMTU2MTgxNDI0/MC05MTU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Jazz at Oberlin",
+      "year": 1953,
+      "country": "us",
+      "blurb": "Il live universitario che lanciò il quartetto: Desmond in serata di grazia",
+      "startHere": false,
+      "id": "the-dave-brubeck-quartet-jazz-at-oberlin",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/iWErltamHCGUumJshm77TRESRsj63i8gN1LJn9PzBRM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODAx/NjUxLTE2OTkxMjEw/OTgtNTc0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gerry Mulligan",
+      "title": "What Is There to Say?",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Il quartetto con Art Farmer: l'ultima, perfetta parola del formato pianoless",
+      "startHere": false,
+      "id": "gerry-mulligan-what-is-there-to-say",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Ck7FmMkud1VV9KM2MApi6EYKL8S31V6fEAqy2R1kktE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTgw/Mi0xMTQxOTg3Mzg1/LmpwZWc.jpeg"
+    }
+  ]
+}

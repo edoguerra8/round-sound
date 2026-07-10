@@ -1,0 +1,322 @@
+{
+  "id": "philly-soul",
+  "title": "Philly Soul",
+  "family": "soul-rnb",
+  "palette": {
+    "bg": "#f5eef8",
+    "accent": "#9b59b6",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Philly Soul: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "The O'Jays",
+      "title": "Back Stabbers",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Il manifesto Philadelphia International: paranoia sociale su archi di seta.",
+      "startHere": true,
+      "id": "the-o-jays-back-stabbers",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/YT_9a3ITcaw8MLXLm9vhyb8nYNzbN58DQ_hPPaCJWag/rs:fit/g:sm/q:90/h:619/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTEz/NjEtMTU3NzkyMzk2/OC01MTU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Stylistics",
+      "title": "The Stylistics",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Thom Bell e il falsetto di Russell Thompkins: la ballata soul perfetta.",
+      "startHere": true,
+      "id": "the-stylistics-the-stylistics",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/b2sF_5FftfGybtIv0V7QaV_0wIdQfgzhMENyH5LlKCs/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjUw/MjgtMTU2Mzc2MTUx/MC0xNTk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Spinners",
+      "title": "Spinners",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Scartati dalla Motown, consacrati da Thom Bell: hit a raffica.",
+      "startHere": true,
+      "id": "spinners-spinners",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GwvVnhcFvvp0RBoAZ6WU_hTsvrfQeBQiXCmuxreiBcc/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU2/MTgtMTI0NzAzNjA1/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "MFSB",
+      "title": "Love Is the Message",
+      "year": 1973,
+      "country": "us",
+      "blurb": "La house band TSOP: la title track è la stele di Rosetta della disco.",
+      "startHere": true,
+      "id": "mfsb-love-is-the-message",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/5kVnWaSDxOGL4bencSSv5dSGMQeHzrpNSe3fE3wmm6I/rs:fit/g:sm/q:90/h:590/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTgz/OC0xNDI0NjIxNjEw/LTQ5MDkuanBlZw.jpeg"
+    },
+    {
+      "artist": "The O'Jays",
+      "title": "Ship Ahoy",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Il concept sulla nave negriera: Gamble e Huff al massimo dell'ambizione.",
+      "startHere": false,
+      "id": "the-o-jays-ship-ahoy",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/An8komz_MAu4nSpQEHRl4-Wpjq64MRXyQjyreTPGbeE/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNjky/OS0xNDcxODczODM2/LTUwNTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Harold Melvin & the Blue Notes",
+      "title": "Harold Melvin & the Blue Notes",
+      "year": 1972,
+      "country": "us",
+      "blurb": "If You Don't Know Me by Now: Teddy Pendergrass si annuncia al mondo.",
+      "startHere": false,
+      "id": "harold-melvin-the-blue-notes-harold-melvin-the-blue-notes",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/V8yikKdhOI_vgIihtjnkB55s7PVVN9PXfz5Edcb2mUg/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTg0/NTctMTczMDQ3NDUw/MS0xODY4LnBuZw.jpeg"
+    },
+    {
+      "artist": "Harold Melvin & the Blue Notes",
+      "title": "Wake Up Everybody",
+      "year": 1975,
+      "country": "us",
+      "blurb": "Ultimo atto con Teddy: la title track è un sermone civile definitivo.",
+      "startHere": false,
+      "id": "harold-melvin-the-blue-notes-wake-up-everybody",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/oFpVWNEeOYjt2CMlhduuc0L-rJ_u4cEIww5QZz1kOWs/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njg3/NTg3LTE1Nzk2Mzk1/MDctODYxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Delfonics",
+      "title": "La La Means I Love You",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Il prototipo del Philly sound: Thom Bell inventa la dolcezza orchestrale.",
+      "startHere": false,
+      "id": "the-delfonics-la-la-means-i-love-you",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Q73aNKFw2zW3Wli9gwSa-O-fHhmOVJpRsPNRyvampes/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNDIw/OTctMTQ1OTcxNjAx/MS01NDM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Delfonics",
+      "title": "The Delfonics",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Didn't I Blow Your Mind This Time: falsetto e archi in equilibrio perfetto.",
+      "startHere": false,
+      "id": "the-delfonics-the-delfonics",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/p9CfNYII1CxvCNLXsyB6OChJvfDNoOajuJ5KUW7TFk0/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDY5/OTEtMTUxOTk3NTUx/OC05NjMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Paul",
+      "title": "360 Degrees of Billy Paul",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Me and Mrs. Jones e un cantante jazz prestato al soul adulto.",
+      "startHere": false,
+      "id": "billy-paul-360-degrees-of-billy-paul",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/wnfhlsYHz2KfPBqYSOyxfA5bnI-o3g5I2d9nxG6hCNQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDQ2/Ny0xMjU3NTYyNjQy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jerry Butler",
+      "title": "The Ice Man Cometh",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Gamble e Huff fanno le prove generali del suono di Filadelfia.",
+      "startHere": false,
+      "id": "jerry-butler-the-ice-man-cometh",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/RSt1VU7PiQF8_BW_KMoKZzQnLdTjwxVozieRGMvb43Y/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTEz/OTAtMTM0NjkxMDUx/Ni00MzY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Stylistics",
+      "title": "Round 2",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Break Up to Make Up: la formula Bell-Creed ancora infallibile.",
+      "startHere": false,
+      "id": "the-stylistics-round-2",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Nh97uzl8whItqYN5qlrhFlI21O4KhEaoJ6Qu2GePyqQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzAx/MS0xNjI0NDczNjE1/LTMyNDMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Spinners",
+      "title": "Mighty Love",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Il seguito che non cala: mestiere altissimo e voci intrecciate.",
+      "startHere": false,
+      "id": "spinners-mighty-love",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0uO4Se1aa65lJNau_xwAAz4zUI63W-hqxr9Nt6YUxe4/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjE4/MjYtMTUxNjgxMTEx/Ny0zNDM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Spinners",
+      "title": "Pick of the Litter",
+      "year": 1975,
+      "country": "us",
+      "blurb": "Games People Play: il Philly sound maturo di metà decennio.",
+      "startHere": false,
+      "id": "spinners-pick-of-the-litter",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/AQA1LjbrIKNlu1w55h-0L0_mOyoM9CNt1ngefqj15h0/rs:fit/g:sm/q:90/h:430/w:433/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODcz/Ni0xMzcwNTExMDky/LTEzMjQuanBlZw.jpeg"
+    },
+    {
+      "artist": "The O'Jays",
+      "title": "Family Reunion",
+      "year": 1975,
+      "country": "us",
+      "blurb": "I Love Music e la title track: dal dancefloor al pranzo di famiglia.",
+      "startHere": false,
+      "id": "the-o-jays-family-reunion",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/QoW7sPU3a8B72PeuAy-VOB2XZNHrOp0qetXX_o3AXBk/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDAw/Mi0xNDc0NTc1NTY3/LTQ4ODQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Harold Melvin & the Blue Notes",
+      "title": "To Be True",
+      "year": 1975,
+      "country": "us",
+      "blurb": "Bad Luck: il Philly sound al confine con la disco militante.",
+      "startHere": false,
+      "id": "harold-melvin-the-blue-notes-to-be-true",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3a/2d/f7/3a2df73d-79a7-0cd4-1319-7afb95892671/886446424187.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/to-be-true-expanded-edition-feat-teddy-pendergrass/1226778420"
+    },
+    {
+      "artist": "The Intruders",
+      "title": "Cowboys to Girls",
+      "year": 1968,
+      "country": "us",
+      "blurb": "I primi figli di Gamble e Huff: grezzo ma già riconoscibile.",
+      "startHere": false,
+      "id": "the-intruders-cowboys-to-girls",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/iap7SwGS3W0jzXAxiAKN4pKdlKBFg1bPmsmTvdOmh_I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDc5/OTUtMTI5OTI1MTkw/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Blue Magic",
+      "title": "Blue Magic",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Sideshow: l'ultima grande fioritura del falsetto di Filadelfia.",
+      "startHere": false,
+      "id": "blue-magic-blue-magic",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/kN2a3ezcQO3ATUD5-aqINzcFLEfxIpyv0Otvp_ZPyfM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzMx/OS0xNDI5NjMxODg3/LTI1MTkucG5n.jpeg"
+    },
+    {
+      "artist": "The Three Degrees",
+      "title": "The Three Degrees",
+      "year": 1973,
+      "country": "us",
+      "blurb": "When Will I See You Again: il volto femminile della PIR.",
+      "startHere": false,
+      "id": "the-three-degrees-the-three-degrees",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/yjAglghtk4MviBvBrlYEvgvhGr8xIuHphUhk70ihxM0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MTA2/My0xNjk1ODkyNjc0/LTgxMzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Lou Rawls",
+      "title": "All Things in Time",
+      "year": 1976,
+      "country": "us",
+      "blurb": "You'll Never Find: baritono jazz rilanciato dalla macchina PIR.",
+      "startHere": false,
+      "id": "lou-rawls-all-things-in-time",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/nFgEe6TPB7HfTp2FbgD66TfdnmI1eFkbfBEBpRSGzgg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNjQ0/MC0xNDkzMjA5ODYw/LTMwOTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dexter Wansel",
+      "title": "Life on Mars",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Il lato cosmico e strumentale della PIR: riscoperta da crate digger.",
+      "startHere": false,
+      "id": "dexter-wansel-life-on-mars",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/DmqnM2luKfZKuie-lO-snfoG-7pDrN7HhO37cyWSu-k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTE1/Ni0xNTQ4NzczNDM1/LTc2NTcuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Jones Girls",
+      "title": "The Jones Girls",
+      "year": 1979,
+      "country": "us",
+      "blurb": "You Gonna Make Me Love Somebody Else: tardo Philly amatissimo dai DJ.",
+      "startHere": false,
+      "id": "the-jones-girls-the-jones-girls",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/diwGOm-8FKkEL_5xgYJ1W_A9J45AsqLCMHqsBPsowjo/rs:fit/g:sm/q:90/h:433/w:429/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTA3/Ni0xMTk2NzE3NzU1/LmpwZWc.jpeg"
+    }
+  ]
+}

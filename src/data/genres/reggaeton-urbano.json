@@ -1,0 +1,320 @@
+{
+  "id": "reggaeton-urbano",
+  "title": "Reggaeton & Urbano",
+  "family": "latin",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Reggaeton & Urbano: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Daddy Yankee",
+      "title": "Barrio Fino",
+      "year": 2004,
+      "country": "xx",
+      "blurb": "'Gasolina': il disco che portò il reggaeton nel mondo intero e definì il genere.",
+      "startHere": true,
+      "id": "daddy-yankee-barrio-fino",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/H26QtYgWTHXlTlOLb3XfM0Pr3-u8-7hPu-6BKfXtZvI/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTE0/NTY4LTE3MzAxNDAw/MzctMjc5OC5wbmc.jpeg"
+    },
+    {
+      "artist": "Tego Calderón",
+      "title": "El Abayarde",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "Il debutto che diede profondità e coscienza nera al reggaeton delle origini.",
+      "startHere": true,
+      "id": "tego-calderon-el-abayarde",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/AyINyUMaVR3YJoGg2N05q9j8b9CXLRABtjmPGS6c-3Y/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjQx/NTUtMTM0NjAyMDMy/My02NjI1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bad Bunny",
+      "title": "YHLQMDLG",
+      "year": 2020,
+      "country": "xx",
+      "blurb": "'Yo hago lo que me da la gana': il trap latino diventa fenomeno globale e trap-perreo.",
+      "startHere": true,
+      "id": "bad-bunny-yhlqmdlg",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/aU6bi8O3Zm2R3CHan2FdwOmTn1JEzteYdG2CdQf1UGU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTU5/ODU3LTE2ODcyOTUy/NDctNzc3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bad Bunny",
+      "title": "Un Verano Sin Ti",
+      "year": 2022,
+      "country": "xx",
+      "blurb": "L'album più ascoltato dell'anno su Spotify: reggaeton, dembow e mambo caraibico.",
+      "startHere": true,
+      "id": "bad-bunny-un-verano-sin-ti",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/m7npxBImqAZulmmjlpw6q2Lz-pel6u3hMC5Sexvgn6U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDMz/NjgyLTE2NjMyNDYw/NjktNTk0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Calle 13",
+      "title": "Los de Atrás Vienen Conmigo",
+      "year": 2008,
+      "country": "xx",
+      "blurb": "Residente e Visitante spingono l'urbano verso poesia, satira e panlatinismo.",
+      "startHere": false,
+      "id": "calle-13-los-de-atras-vienen-conmigo",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/SNVZmC2ikfMPEeSllOi3wJMuKpWfpogmg83vUFOfbZo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjkx/NTMyLTE1NTE1MDc2/MTYtNzUxOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bad Bunny",
+      "title": "DeBÍ TiRAR MáS FOToS",
+      "year": 2025,
+      "country": "xx",
+      "blurb": "Reggaeton e ritmi tradizionali portoricani in un'ode identitaria all'isola.",
+      "startHere": false,
+      "id": "bad-bunny-debi-tirar-mas-fotos",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/PuLLXikDRYykqBmnVnKjAOYnZRHcrPi-eZK49Z9PeWw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzODYx/NTQzLTE3NjAzOTMy/MDktODEzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "The Noise 5",
+      "year": 1993,
+      "country": "xx",
+      "blurb": "Serie underground di San Juan che documenta la nascita del dembow reggaeton.",
+      "startHere": false,
+      "id": "various-artists-the-noise-5",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/uxbh1Xae2peOn10svaoWqaUhjWo_SwPd6NrauUeb4IA/rs:fit/g:sm/q:90/h:485/w:487/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDAz/ODUtMTQzMzYwNDQ3/OS0xMTY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ivy Queen",
+      "title": "Diva",
+      "year": 2003,
+      "country": "xx",
+      "blurb": "La 'Reina del Reggaetón' impone una voce femminile in un genere maschile.",
+      "startHere": false,
+      "id": "ivy-queen-diva",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/e5U5GmcZt3ChaGKQd9NZM0399qL-ttUItYx26F3xNF0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzgz/MzQzLTE0OTYzODYz/NDMtNDc1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wisin & Yandel",
+      "title": "Pa'l Mundo",
+      "year": 2005,
+      "country": "xx",
+      "blurb": "Il duo dinamico consolida il reggaeton mainstream nell'epoca d'oro del genere.",
+      "startHere": false,
+      "id": "wisin-yandel-pa-l-mundo",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/AFUnnWhgCOdtzf19kO1dV0Kw5fc01KacLaQrv4CElgI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMjcw/NTMtMTQzODk3NDAz/Ni00MTU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Don Omar",
+      "title": "The Last Don",
+      "year": 2003,
+      "country": "xx",
+      "blurb": "'Dile': voce potente e melodica, uno dei pilastri del reggaeton classico.",
+      "startHere": false,
+      "id": "don-omar-the-last-don",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/NUyDZcLND662Gw6XJWl_izl33QDYzbmBi0Ov9MZaHIM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjk0/MzYzLTE1MDI1NTAw/MjctMTY3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Calle 13",
+      "title": "Entren Los Que Quieran",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "'Latinoamérica': l'urbano più ambizioso, folklore continentale e denuncia politica.",
+      "startHere": false,
+      "id": "calle-13-entren-los-que-quieran",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/9l5BnIvx_ga2ILbjVjVdOid8PVWy1zVluH9u1J-TA0U/rs:fit/g:sm/q:90/h:392/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzI5/NTktMTQyODQ0MjE3/Mi0zNDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "J Balvin",
+      "title": "Vibras",
+      "year": 2018,
+      "country": "co",
+      "blurb": "Il reggaeton colombiano luminoso e pop che conquistò le classifiche globali.",
+      "startHere": false,
+      "id": "j-balvin-vibras",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/m3IIj3rV-ZTwcOHikmKgasXEDUCxPm0fzYoBJqwoJUc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE1/NTQyLTE3Mjg3NDA1/NzEtODE0MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bad Bunny",
+      "title": "X 100PRE",
+      "year": 2018,
+      "country": "xx",
+      "blurb": "Il debutto che ridefinì l'estetica dell'urbano tra trap, pop-punk e vulnerabilità.",
+      "startHere": false,
+      "id": "bad-bunny-x-100pre",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Z_TnVtTR5ZhTBWrEeTUjHAfyVI1PNaTNxhLOROTydug/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjcx/NTc2LTE1ODk2NTQ2/MDItMzY0OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Arca",
+      "title": "KiCk i",
+      "year": 2020,
+      "country": "xx",
+      "blurb": "Reggaeton deconstruito e neoperreo d'avanguardia, con 'Nonbinary' come manifesto.",
+      "startHere": false,
+      "id": "arca-kick-i",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/IyPeEYceeY0aZg1AYfTz8Wb1jmVdquxyOdH70r6-Io0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjI1/NjY0LTE1OTQ3Nzc3/MzgtNjY0MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Karol G",
+      "title": "Mañana Será Bonito",
+      "year": 2023,
+      "country": "co",
+      "blurb": "Primo album interamente in spagnolo n.1 in USA: la regina dell'urbano femminile.",
+      "startHere": false,
+      "id": "karol-g-manana-sera-bonito",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/MNDn-MumyVSyZBsVzkPu1FwmSLIn1ahxtjXaLT6R_Rc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTc3/MjQ1LTE2ODkyMDUw/MDEtNDI4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rosalía",
+      "title": "Motomami",
+      "year": 2022,
+      "country": "es",
+      "blurb": "Reggaeton sperimentale e flamenco d'avanguardia: l'urbano latino diventa arte.",
+      "startHere": false,
+      "id": "rosalia-motomami",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-dLh-hA2ssXYeeDcixkvUFXFb6aDTg4yg5dhOKTIcts/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTQ1/NDgyLTE3NzM2ODc3/MjItNjQwMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ozuna",
+      "title": "Odisea",
+      "year": 2017,
+      "country": "xx",
+      "blurb": "Trap e reggaeton melodico, uno dei debutti latini più streammati di sempre.",
+      "startHere": false,
+      "id": "ozuna-odisea",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/WThsnAki2qxGlhvWu7nBInm3qz1UEn8SkvH5lNOSEAg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjI1/MzM0LTE1MTIyMzg2/OTEtOTk5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tokischa",
+      "title": "Popola",
+      "year": 2021,
+      "country": "xx",
+      "blurb": "Dembow e neoperreo provocatorio, voce queer e trasgressiva della scena urbana.",
+      "startHere": false,
+      "id": "tokischa-popola",
+      "grid": {
+        "col": 3,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Rauw Alejandro",
+      "title": "Saturno",
+      "year": 2022,
+      "country": "xx",
+      "blurb": "Reggaeton retrofuturista con synth anni '90 e nostalgia dell'epoca d'oro del perreo.",
+      "startHere": false,
+      "id": "rauw-alejandro-saturno",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ll581pmXt5-3lBETNBJ22QSodNHz4q-z5oL7duSmKYM/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDAy/NTIyLTE2NzA0ODg5/NzctNzIxOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Feid",
+      "title": "Feliz Cumpleaños Ferxxo",
+      "year": 2022,
+      "country": "co",
+      "blurb": "Reggaeton atmosferico di Medellín, il 'Ferxxo' porta un'estetica verde e intima.",
+      "startHere": false,
+      "id": "feid-feliz-cumpleanos-ferxxo",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/NPnZUPyOeSYm6DokeZCN8W0UMutWyYuiP4Dyq9t_GfQ/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzA4/Nzg0LTE3Mjk4MDYx/NDItNzI1OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Anuel AA",
+      "title": "Real Hasta la Muerte",
+      "year": 2018,
+      "country": "xx",
+      "blurb": "Trap latino crudo e melodico, uno degli album più influenti della nuova ondata.",
+      "startHere": false,
+      "id": "anuel-aa-real-hasta-la-muerte",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/IzI91Jq0DazVF8fADuEUI4Ha5lJQLvRl2TtVtZbVruQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzU2/NjkyLTE1MzM1OTQ3/NTQtMTg4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Villano Antillano",
+      "title": "La Sustancia X",
+      "year": 2022,
+      "country": "xx",
+      "blurb": "Rap e perreo queer, voce trans dell'avanguardia urbana portoricana.",
+      "startHere": false,
+      "id": "villano-antillano-la-sustancia-x",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/-WZCSaVDGvI8BfdjDia_p1sfzDF9G7DqK11WBU8J7CQ/rs:fit/g:sm/q:90/h:402/w:402/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTI0/Njc0LTE2NzY1Nzcz/OTUtMzUzMy5qcGVn.jpeg"
+    }
+  ]
+}

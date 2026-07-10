@@ -1,0 +1,293 @@
+{
+  "id": "dance-pop-teen-pop",
+  "title": "Dance-Pop & Teen Pop",
+  "family": "pop",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Dance-Pop & Teen Pop: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Madonna",
+      "title": "Like a Prayer",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Sacro, profano e songwriting maturo: il capolavoro di Madonna.",
+      "startHere": true,
+      "id": "madonna-like-a-prayer",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/aB4LeOcyO015bCbFJ02ap3qrE71aHY0n6vX5ghNI-KE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjIz/Ny0xNzI3OTUxMTY3/LTcwMTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Kylie Minogue",
+      "title": "Fever",
+      "year": 2001,
+      "country": "au",
+      "blurb": "Can't Get You Out of My Head: il dance-pop europeo al suo apice.",
+      "startHere": true,
+      "id": "kylie-minogue-fever",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/uLlwaYvGVj27JvtWoAw_pu7p7G3v_KppG_6c1WDaau8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDM5/MS0xMzAyNTIyNjU4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Britney Spears",
+      "title": "...Baby One More Time",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Max Martin definisce il teen pop moderno: la fabbrica svedese al lavoro.",
+      "startHere": true,
+      "id": "britney-spears-baby-one-more-time",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/zHOlUmpKhBDzr7w9mtNHErf-tpBJAIO6nYfCtR7ki0E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTM3/NjIzLTE1NDQ5MDc2/MjktMTUzOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Taylor Swift",
+      "title": "1989",
+      "year": 2014,
+      "country": "us",
+      "blurb": "L'addio al country riuscito: synth-pop da manuale con Max Martin.",
+      "startHere": true,
+      "id": "taylor-swift-1989",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/5uvL4lkM6gdMC45FLubIB58NWhRaZLpBWVG8UTR5aY4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzOTIw/NjAtMTQzMDU4MzM4/OC05NjQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Madonna",
+      "title": "Ray of Light",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Con William Orbit l'elettronica europea entra nel mainstream americano.",
+      "startHere": false,
+      "id": "madonna-ray-of-light",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/H6YXjfg-IR6Xp1Iy8oq6hegsIPJFJlogdRQQIOmTQYg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MDI3/LTE3MzU3NjQ4NzUt/OTU4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Britney Spears",
+      "title": "Blackout",
+      "year": 2007,
+      "country": "us",
+      "blurb": "Nel caos personale il suo disco più avanti: elettronica abrasiva e pop.",
+      "startHere": false,
+      "id": "britney-spears-blackout",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/tzNo0kbTbA9RtC6jjgSgasbrFVeggfnZudzDiqNzDrk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDc0/NDQ4LTE2MTAwNjcy/ODAtMTQyMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "ABBA",
+      "title": "Arrival",
+      "year": 1976,
+      "country": "se",
+      "blurb": "Dancing Queen: l'ingegneria melodica svedese che fonda tutto il dopo.",
+      "startHere": false,
+      "id": "abba-arrival",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/HbVLld3bdJl171NknKOC0ViXdwOE44NuBK2KNINNpUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTE2/NS0xNDc5NzUzODY1/LTE4MDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dua Lipa",
+      "title": "Future Nostalgia",
+      "year": 2020,
+      "country": "gb",
+      "blurb": "Disco revival senza un grammo di grasso: il dance-pop anni venti.",
+      "startHere": false,
+      "id": "dua-lipa-future-nostalgia",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/EfJ5HzCstwqy-3WJRmpC_x6qMfYtsJOcUk9xA_w2Uv0/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDUz/MjY2LTE2MTU1ODEz/ODQtODg3Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "George Michael",
+      "title": "Faith",
+      "year": 1987,
+      "country": "gb",
+      "blurb": "Da teen idol ad autore totale in un solo passo.",
+      "startHere": false,
+      "id": "george-michael-faith",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/sWzkNllW20g7VfSqgQrlvCTKBqt-jUoGGoUs2uNHb3M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzMx/NS0xNzM2NTEzODQ4/LTcxNTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Madonna",
+      "title": "True Blue",
+      "year": 1986,
+      "country": "us",
+      "blurb": "La consacrazione: tre numeri uno e mestiere pop assoluto.",
+      "startHere": false,
+      "id": "madonna-true-blue",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/4GXYloisz-NbfnOggkSSp8ZyobywJwDRfCdFhkf0BoQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjY4/Mi0xNzI3OTUzMjc5/LTI2NDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Cyndi Lauper",
+      "title": "She's So Unusual",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Voce irripetibile e singoli perfetti: l'alternativa eccentrica a Madonna.",
+      "startHere": false,
+      "id": "cyndi-lauper-she-s-so-unusual",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/lKrUoizw-ca8JiN0KF0ImFVRbgUYyEsT4E0YB0wM4Kw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDY1/NTAtMTc1MTM0Njk0/MC00MjI2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Whitney Houston",
+      "title": "Whitney Houston",
+      "year": 1985,
+      "country": "us",
+      "blurb": "Il debutto che impone la più grande voce pop del decennio.",
+      "startHere": false,
+      "id": "whitney-houston-whitney-houston",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/6TB3Ff2kwHzGR5V9_SXIkPUicM1iEmfmy3D3QXFmeUA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NTY4/NjEtMTQwNDYxOTQ2/Mi02NjkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wham!",
+      "title": "Make It Big",
+      "year": 1984,
+      "country": "gb",
+      "blurb": "Esuberanza anni ottanta in purezza: George Michael impara facendo hit.",
+      "startHere": false,
+      "id": "wham-make-it-big",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/hRNw8lDHzlYOYdcIz48nb799L5Q5juBJ9IAA-V6VuHs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjcx/OC0xMzg1MjMwMTky/LTMwMjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Spice Girls",
+      "title": "Spice",
+      "year": 1996,
+      "country": "gb",
+      "blurb": "Girl power e cinque hit: il teen pop britannico come fenomeno mondiale.",
+      "startHere": false,
+      "id": "spice-girls-spice",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/6FuqV-Wf2G1eKKihkCH4f5e8VALzb-qCkBPU7OCO8mQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxOTYz/MTgtMTUyNzkyNTYy/Mi02NDUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Backstreet Boys",
+      "title": "Millennium",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Il vertice commerciale delle boy band: Cheiron Studios a pieno regime.",
+      "startHere": false,
+      "id": "backstreet-boys-millennium",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/wBCPqAuek15XGHaKHNHIuuLzXx-XZB8T10D_BFLG3Cw/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDAw/ODc4LTE1NjYzMDcx/MzgtMTA2My5qcGVn.jpeg"
+    },
+    {
+      "artist": "NSYNC",
+      "title": "No Strings Attached",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Record di vendite in una settimana: il teen pop al suo picco storico.",
+      "startHere": false,
+      "id": "nsync-no-strings-attached",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/afSWbOzHNf36F9tXHekYDvQe2rfEj0TwQyvNNS4Prrc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjM0/NDk4LTE2MTczMTUy/NDUtMTIwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Christina Aguilera",
+      "title": "Stripped",
+      "year": 2002,
+      "country": "us",
+      "blurb": "La voce più grande della sua generazione cerca ed esige libertà.",
+      "startHere": false,
+      "id": "christina-aguilera-stripped",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/DTrO5Pq4je1geXdk1MDM-9J5EpyZWwogGtUJkMC-UDk/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NjIz/MzEtMTQ2NDM4Mjk2/OC0yNzE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Justin Timberlake",
+      "title": "FutureSex/LoveSounds",
+      "year": 2006,
+      "country": "us",
+      "blurb": "Con Timbaland il teen idol diventa autore di pop futurista.",
+      "startHere": false,
+      "id": "justin-timberlake-futuresex-lovesounds",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/TC-uyaWeLvNNDNKD9WYwlwhRZkB_KrtqYsb-hIykFxs/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTI0/NzI4LTE3MDg0MzQ4/ODgtMzQwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ace of Base",
+      "title": "The Sign",
+      "year": 1993,
+      "country": "se",
+      "blurb": "Reggae-pop sintetico svedese: onnipresente e più solido della sua fama.",
+      "startHere": false,
+      "id": "ace-of-base-the-sign",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/rmGMTOoyLxvZldi48N0vHj0wtnGXt5VC6EN3VR7tiQc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMTA2/NTktMTQ0NjE3OTY0/OS00ODQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "ABBA",
+      "title": "The Visitors",
+      "year": 1981,
+      "country": "se",
+      "blurb": "Il commiato freddo e adulto: divorzi e guerra fredda in formato pop.",
+      "startHere": false,
+      "id": "abba-the-visitors",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/4SekY0b6MLLSGtkJ1BtZL6jFWZYcQXMMi7LT0T1nsCo/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDgx/NDYtMTMzNjM5OTMz/Ny5qcGVn.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+.omni {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-omni);
+  background: color-mix(in srgb, var(--bg-sunken) 60%, transparent);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12vh var(--space-3) 0;
+}
+
+.omni__panel {
+  width: min(620px, 100%);
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sleeve);
+  overflow: hidden;
+}
+
+.omni__input {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background: transparent;
+  border: none;
+  color: var(--fg);
+  font-size: var(--text-md);
+}
+
+.omni__input:focus {
+  outline: none;
+}
+
+.omni__results {
+  list-style: none;
+  margin: 0;
+  padding: var(--space-1);
+  max-height: 52vh;
+  overflow-y: auto;
+  border-top: 1px solid var(--line);
+}
+
+.omni__result {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  text-align: left;
+  padding: var(--space-2);
+  border-radius: var(--radius-sm);
+}
+
+.omni__result--active {
+  background: var(--surface);
+}
+
+.omni__thumb {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 3px;
+  overflow: hidden;
+  font-size: 12px;
+}
+
+.omni__thumb--room {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  color: var(--gold);
+  font-size: var(--text-md);
+}
+
+.omni__text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.omni__label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.omni__empty {
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--line);
+}

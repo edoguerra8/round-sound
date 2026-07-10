@@ -1,0 +1,321 @@
+{
+  "id": "anarcho-crust-punk",
+  "title": "Anarcho & Crust Punk",
+  "family": "punk",
+  "palette": {
+    "bg": "#f4ecf7",
+    "accent": "#8e44ad",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Anarcho & Crust Punk: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Crass",
+      "title": "The Feeding of the 5000",
+      "year": 1978,
+      "country": "gb",
+      "blurb": "L'anarchia come pratica quotidiana: il DIY diventa movimento",
+      "startHere": true,
+      "id": "crass-the-feeding-of-the-5000",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/4brl_SOQNuDwg-tT8LBf8u83TNmgBpS3OSw_jO8IoTA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDY0/MC0xMjA2MDMxOTU1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Discharge",
+      "title": "Hear Nothing See Nothing Say Nothing",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "Il d-beat codificato per sempre: riff a martello, guerra e rovine",
+      "startHere": true,
+      "id": "discharge-hear-nothing-see-nothing-say-nothing",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Ka_UY0xALfbPxhp6YUxEW1WLvlYF_ul1jGFQriB4mpA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTc1/Ni0xMzQyMDM3OTcx/LTE1OTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Amebix",
+      "title": "Arise!",
+      "year": 1985,
+      "country": "gb",
+      "blurb": "Motörhead incontra Killing Joke nelle tenebre: il crust nasce qui",
+      "startHere": true,
+      "id": "amebix-arise",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/MDZ6sXJ_YoJCVbv41sqUEmLJnRh6dSaSNo555f1LeSQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODUw/My0xMzQyMDY3NTM4/LTg2ODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Subhumans",
+      "title": "The Day the Country Died",
+      "year": 1983,
+      "country": "gb",
+      "blurb": "Sarcasmo e tempi serrati: l'anarcho-punk nella forma più diretta",
+      "startHere": true,
+      "id": "subhumans-the-day-the-country-died",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1Py6mhsRINo3U8o2xdSwpy3uHnmfMg5LT1AOsg6wey0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTkw/Ny0xMzQxMTkyOTU5/LTMyMDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Crass",
+      "title": "Penis Envy",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Le voci di Eve Libertine: il femminismo anarchico su vinile",
+      "startHere": false,
+      "id": "crass-penis-envy",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/iSnpUFi0HayN08bXkJcAcRb0wuzCBXNoY7C-uuJTsGc/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjQ4/NC0xMzYwMzUxOTkx/LTM2MjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Antisect",
+      "title": "In Darkness There Is No Choice",
+      "year": 1983,
+      "country": "gb",
+      "blurb": "Buio anarcho totale: il gradino tra Crass e il crust",
+      "startHere": false,
+      "id": "antisect-in-darkness-there-is-no-choice",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/s_F536VG1hppIRr19kCP02LOOjmE-YL8qvVo98ic3zc/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODU1/Ny0xNDM4MTgxNDU0/LTY0ODAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Conflict",
+      "title": "The Ungovernable Force",
+      "year": 1986,
+      "country": "gb",
+      "blurb": "L'anarcho-punk più militante: rabbia organizzata del 1986",
+      "startHere": false,
+      "id": "conflict-the-ungovernable-force",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/CeF3VTml9O3OXQHdC2ujm04duT2ctDIdi-F2JktyWZc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTc1/ODctMTM0MTQ0NDc5/Mi0zMDE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Flux of Pink Indians",
+      "title": "Strive to Survive Causing Least Suffering Possible",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "Melodia e furia pacifista: il vertice accessibile della scena Crass",
+      "startHere": false,
+      "id": "flux-of-pink-indians-strive-to-survive-causing-least-suffering-possible",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/hJZj-iCgpWsfrT99gzvVwFw4bMhvFp8u9g9xUiVGxEk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTkx/Mi0xMzQxNzU0OTU2/LTk5NDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rudimentary Peni",
+      "title": "Death Church",
+      "year": 1983,
+      "country": "gb",
+      "blurb": "Il gotico dell'anarcho-punk: la mente inquieta di Nick Blinko",
+      "startHere": false,
+      "id": "rudimentary-peni-death-church",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/uJVUYEE8o7qPv7gDgwdqyxLuy8EOKfVYr7f3BPswilE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDgy/OS0xNDQwNTM1Mzg0/LTI3NDYuanBlZw.jpeg"
+    },
+    {
+      "artist": "His Hero Is Gone",
+      "title": "Monuments to Thieves",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Il neocrust nasce a Memphis: melodia tragica e muro di suono",
+      "startHere": false,
+      "id": "his-hero-is-gone-monuments-to-thieves",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/AM1kwqGxHoZI10oyxzwceoOi22hLHfgOB0lJXO-g9Zo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDEw/Ny0xNTI1MTkzNDgw/LTc0MzEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Tragedy",
+      "title": "Tragedy",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Cupezza melodica e potenza: il disco che ridefinisce il crust nel 2000",
+      "startHere": false,
+      "id": "tragedy-tragedy",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/HVyrWdkYUcENTsZ4dCvLqtGMCFAMqM5TT7_Ne_JByx8/rs:fit/g:sm/q:90/h:500/w:504/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDQ0/ODgtMTIyMDIwMzk5/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Crass",
+      "title": "Stations of the Crass",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Doppio abrasivo e situazionista: l'attacco al punk venduto",
+      "startHere": false,
+      "id": "crass-stations-of-the-crass",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/lP4n_BFoAqlPNfMrgG48M7hDFdgjGiwe9tss1WYgfwY/rs:fit/g:sm/q:90/h:362/w:360/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzQx/MDgtMTMzMDE5MTc3/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Amebix",
+      "title": "Monolith",
+      "year": 1987,
+      "country": "gb",
+      "blurb": "Più metallico e apocalittico: il testamento del culto Amebix",
+      "startHere": false,
+      "id": "amebix-monolith",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/X0Tu7T4xXD3lb6fWN2VREWK_2r8y5OnqrPt94-BpzKU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDM1/MC0xMzQyMDY3NjMy/LTg2MjcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Poison Girls",
+      "title": "Hex",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Cabaret anarchico e post-punk: le Poison Girls oltre ogni etichetta",
+      "startHere": false,
+      "id": "poison-girls-hex",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/uUTW7i5xMboO4ixzS2HxY7JhJ3pc-HBpgd3MSpXM6r4/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTYw/Mi0xMTQ2NTE0NTQ2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Zounds",
+      "title": "The Curse of Zounds",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "Canzoni vere dentro l'anarcho-punk: melodia e paranoia",
+      "startHere": false,
+      "id": "zounds-the-curse-of-zounds",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Wl7uMOKW0UNb8gBY3PAIzCx1LRAfoxTJoTmZSLI-clo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0ODMy/Ny0xMzQxMTY4MjIx/LTQ4MTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Mob",
+      "title": "Let the Tribe Increase",
+      "year": 1983,
+      "country": "gb",
+      "blurb": "Malinconia anarchica: il lato emotivo della scena Crass",
+      "startHere": false,
+      "id": "the-mob-let-the-tribe-increase",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/yn14PqG-3VXm9l1rSsQAbizkTScAUowddG-SCijFEyY/rs:fit/g:sm/q:90/h:400/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDcy/OTItMTIzOTE2OTc3/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Doom",
+      "title": "War Crimes (Inhuman Beings)",
+      "year": 1988,
+      "country": "gb",
+      "blurb": "Crust-grind di Birmingham: la saldatura con il metal estremo",
+      "startHere": false,
+      "id": "doom-war-crimes-inhuman-beings",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/N4myWVa3yWeUzPKNpREYr77-0JHIrrC_cp7998WH_Os/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDc4/OC0xMzQxNTAwMTUw/LTg4OTcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Nausea",
+      "title": "Extinction",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Crust newyorkese a doppia voce: la scena ABC No Rio al vertice",
+      "startHere": false,
+      "id": "nausea-extinction",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/5VYkzaZcX-_ROkVo5cDPa47O8T-VdUqxoZxIFxaWULU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODEw/MzktMTM0MTMyNjY4/OC02Njk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Anti Cimex",
+      "title": "Absolut Country of Sweden",
+      "year": 1986,
+      "country": "se",
+      "blurb": "Il raw punk scandinavo al suo apice: culto assoluto",
+      "startHere": false,
+      "id": "anti-cimex-absolut-country-of-sweden",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/tHvEplvvTReH21PTmJcOA5uElQuIBq5pZaeRpjePuP0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTYz/MzQtMTUzNTExMTc5/MS0zMTUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "From Ashes Rise",
+      "title": "Nightmares",
+      "year": 2003,
+      "country": "us",
+      "blurb": "Epica d-beat da Portland: la seconda ondata neocrust",
+      "startHere": false,
+      "id": "from-ashes-rise-nightmares",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/gON9tUHPxbpj6YxaTirzG3fhI68xbvlFNaTQxw_j7Ng/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDc2/Ni0xNTk3NjIxMTY5/LTY4OTQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Wolfbrigade",
+      "title": "Run with the Hunted",
+      "year": 2017,
+      "country": "se",
+      "blurb": "D-beat svedese senza cedimenti: la tradizione che non invecchia",
+      "startHere": false,
+      "id": "wolfbrigade-run-with-the-hunted",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/0PCn7C6fgiiGxU7N4FPXOOJpdtUZAiD7gMa-JZhdbdk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTcz/ODIxLTE0OTI4NzEw/NjMtMjQwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chumbawamba",
+      "title": "Pictures of Starving Children Sell Records",
+      "year": 1986,
+      "country": "gb",
+      "blurb": "Prima di Tubthumping: attacco frontale alla carità-spettacolo",
+      "startHere": false,
+      "id": "chumbawamba-pictures-of-starving-children-sell-records",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/w5zBGt5kzGHFdLuYxhbIJABXqA4PKSVdTftV3g2nW00/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDgz/OTQ2LTE2Njc4MTkx/MDEtMjQ2Ny5qcGVn.jpeg"
+    }
+  ]
+}

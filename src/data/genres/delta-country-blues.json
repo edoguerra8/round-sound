@@ -1,0 +1,323 @@
+{
+  "id": "delta-country-blues",
+  "title": "Delta & Country Blues",
+  "family": "blues",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Delta & Country Blues: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Robert Johnson",
+      "title": "King of the Delta Blues Singers",
+      "year": 1961,
+      "country": "us",
+      "blurb": "L'antologia che ha fondato il mito del Delta: da qui parte tutto il canone moderno.",
+      "startHere": true,
+      "id": "robert-johnson-king-of-the-delta-blues-singers",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/XyKf7XjYcV1zBW9ghM7_JBYJ4hnseE4Dskt7fw1No7g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NTg2/OC0xNTgzMzUzMzIy/LTg4MjYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Charley Patton",
+      "title": "Founder of the Delta Blues",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Il padre riconosciuto del Delta: voce ruvida e ritmo che anticipa tutto il genere.",
+      "startHere": true,
+      "id": "charley-patton-founder-of-the-delta-blues",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/o55LmwWvjnHCB2zizCfcBKcOX1Lf3lVX1OOdGD-ZEHM/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NjEz/MS0xNTczMzkzNDY4/LTEyNjUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Son House",
+      "title": "Father of Folk Blues",
+      "year": 1965,
+      "country": "us",
+      "blurb": "Il ritorno del 1965: slide feroce e intensità da predicatore, riscoperta epocale.",
+      "startHere": true,
+      "id": "son-house-father-of-folk-blues",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/5MmXoetqt9iRIIpf5tZoJbFOE4pvcwCq8KjD_wGvC14/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDQ0/MzUtMTUzNTExNjgx/Ni03MDc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mississippi John Hurt",
+      "title": "Avalon Blues: The Complete 1928 Okeh Recordings",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Fingerpicking gentile e voce calda: il volto più accessibile del country blues.",
+      "startHere": true,
+      "id": "mississippi-john-hurt-avalon-blues-the-complete-1928-okeh-recordings",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/WXUeZwjFCQCQik78wyJD7O_TpovIGTi58b-GUJgJzYs/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNDA2/My0xNzYyMzc2MzQw/LTYwODQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Mississippi Fred McDowell",
+      "title": "I Do Not Play No Rock 'n' Roll",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Hill country ipnotico in versione elettrica: il ponte tra Delta e groove moderno.",
+      "startHere": true,
+      "id": "mississippi-fred-mcdowell-i-do-not-play-no-rock-n-roll",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/6qsVzsw8g9b6sZe6NYRnESMEUocGsNYHCSaOUNAshYc/rs:fit/g:sm/q:90/h:613/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODk4/MTMtMTMyNDE2OTY5/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Robert Johnson",
+      "title": "The Complete Recordings",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Le 29 canzoni complete con alternate take: il documento filologico definitivo.",
+      "startHere": false,
+      "id": "robert-johnson-the-complete-recordings",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Xz9_zZTlqcRXZ7Sx9k0E11jwPcY5rY6F1EE-EpZk5FQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNDQz/My0xMzc4NzExNTky/LTI2MjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Skip James",
+      "title": "The Complete Early Recordings",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Le sedute Paramount 1931: falsetto spettrale e accordatura aperta, unico nel Delta.",
+      "startHere": false,
+      "id": "skip-james-the-complete-early-recordings",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/oR5QFPvI9P8PnqSarybHKCT-f_yshpYpwiq4gpRBWoc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTYy/ODAtMTMxNTU5MTUy/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Blind Lemon Jefferson",
+      "title": "King of the Country Blues",
+      "year": 1985,
+      "country": "us",
+      "blurb": "Il primo divo del blues rurale su disco: fraseggio chitarristico ancora studiato oggi.",
+      "startHere": false,
+      "id": "blind-lemon-jefferson-king-of-the-country-blues",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/-TGHNfpHoBCYKrvb1FihBIAKcfjCsEvuKXPDvLfwma0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTE3/MjktMTYyMjI5ODUz/OC0zNzAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blind Willie McTell",
+      "title": "The Definitive Blind Willie McTell",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Dodici corde di Atlanta, eleganza ragtime e narrazione superiore: canone assoluto.",
+      "startHere": false,
+      "id": "blind-willie-mctell-the-definitive-blind-willie-mctell",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/u-dQtLfZJLWEq9TP9zxb-Y625JM3WZx6PEKC00hw-CY/rs:fit/g:sm/q:90/h:477/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODg4/MjAtMTc1MTQ3ODIw/OS0zODIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blind Willie Johnson",
+      "title": "The Complete Blind Willie Johnson",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Gospel blues con slide ultraterreno: Dark Was the Night è un vertice della musica USA.",
+      "startHere": false,
+      "id": "blind-willie-johnson-the-complete-blind-willie-johnson",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/2-hpnkH3QQP1FEocXAtONaxb1WskOn6xvA1N1Unp3qg/rs:fit/g:sm/q:90/h:514/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzYz/NjctMTQ5NDQ0ODYw/MC04NTY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lead Belly",
+      "title": "King of the Twelve-String Guitar",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Il songster totale: repertorio sterminato e dodici corde che fece scuola nel folk revival.",
+      "startHere": false,
+      "id": "lead-belly-king-of-the-twelve-string-guitar",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/2d/99/dd/mzi.ojvusdxw.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/king-of-the-12-string-guitar/192790548"
+    },
+    {
+      "artist": "Skip James",
+      "title": "Today!",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Il ritorno anni 60 su Vanguard: la voce spettrale intatta, suono finalmente pulito.",
+      "startHere": false,
+      "id": "skip-james-today",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/mTlhUczkKjP32kndjS2VoUOadLFbi77tg8Vmx2079G4/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzEy/NzU4LTE3NDg5ODk3/OTAtNDIwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mississippi John Hurt",
+      "title": "Today!",
+      "year": 1966,
+      "country": "us",
+      "blurb": "La riscoperta in studio: dolcezza immutata dopo quarant'anni, produzione Vanguard.",
+      "startHere": false,
+      "id": "mississippi-john-hurt-today",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/_E2wr1_HCnMWGO1S4bhhTULjs8jH7QlXatrVKjRb2xg/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzY0/MzMtMTI1MjUyNzI5/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bukka White",
+      "title": "The Complete Bukka White",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Le sedute 1937-40: ritmo martellante da lavoro forzato, Parchman Farm in presa diretta.",
+      "startHere": false,
+      "id": "bukka-white-the-complete-bukka-white",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/C75Vq1k1CtSMWm8147O_dZVlxnFkBxCob5faGt-l934/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjc2/MjgtMTIyNDgwNzcx/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tommy Johnson",
+      "title": "Complete Recorded Works 1928-1929",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Poche incisioni, influenza enorme: Canned Heat e il falsetto che diede nome a una band.",
+      "startHere": false,
+      "id": "tommy-johnson-complete-recorded-works-1928-1929",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Yitofzi8bg7vFeZrzwB0Asjkrv3Fi0bY45cXOHOJKT4/rs:fit/g:sm/q:90/h:392/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MjIx/MzMtMTM5Mjk1Mzg4/MC0zNjkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blind Blake",
+      "title": "Ragtime Guitar's Foremost Fingerpicker",
+      "year": 1984,
+      "country": "us",
+      "blurb": "Il virtuoso ragtime della East Coast: pollice che fa da orchestra, tecnica insuperata.",
+      "startHere": false,
+      "id": "blind-blake-ragtime-guitar-s-foremost-fingerpicker",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/nGDsjSiUwG3sS1hN2eJur35rGF-Ay5JtrkRaojtaAeI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTMz/NTAtMTQ0NDI0ODEx/MS0zNzI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Reverend Gary Davis",
+      "title": "Harlem Street Singer",
+      "year": 1960,
+      "country": "us",
+      "blurb": "Gospel blues da strada con tecnica mostruosa: maestro diretto del folk revival.",
+      "startHere": false,
+      "id": "reverend-gary-davis-harlem-street-singer",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1c/f8/57/1cf85703-c780-2212-fa93-6c112cbd087a/00025218054720.rgb.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/harlem-street-singer-remastered/1444024930"
+    },
+    {
+      "artist": "Big Bill Broonzy",
+      "title": "Big Bill Broonzy Sings Folk Songs",
+      "year": 1962,
+      "country": "us",
+      "blurb": "Il testamento del grande mediatore tra country blues e pubblico urbano.",
+      "startHere": false,
+      "id": "big-bill-broonzy-big-bill-broonzy-sings-folk-songs",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/0AV8xJNAXsPazeK0MbQeO2Lwbnok77-Kb29DBIluVOk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjcz/NTctMTQ1NTU0NzQ2/OC01NTE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Memphis Minnie",
+      "title": "Hoodoo Lady (1933-1937)",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Riscoperta doverosa: chitarrista e autrice alla pari dei colleghi uomini, spesso sopra.",
+      "startHere": false,
+      "id": "memphis-minnie-hoodoo-lady-1933-1937",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/rcvZLWO3GrR8COy8QStWMDFSIeaoxKRRap4dck_8H6Q/rs:fit/g:sm/q:90/h:589/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzEw/MTMtMTI4OTU0MDQw/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sleepy John Estes",
+      "title": "I Ain't Gonna Be Worried No More",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Voce piangente e cronache di paese: il blues come giornalismo rurale, riscoperta Yazoo.",
+      "startHere": false,
+      "id": "sleepy-john-estes-i-ain-t-gonna-be-worried-no-more",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/XU70orxa3bkmtWg1quB_9sOf_AemNk2urKW6NwRJ0EA/rs:fit/g:sm/q:90/h:227/w:222/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjAz/NDEtMTI4NTI4NTU1/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Robert Wilkins",
+      "title": "The Original Rolling Stone",
+      "year": 1980,
+      "country": "us",
+      "blurb": "Riscoperta: l'autore di Prodigal Son coperto dagli Stones, tra blues e sacro.",
+      "startHere": false,
+      "id": "robert-wilkins-the-original-rolling-stone",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/Us6IbasAXTHrhu_67cGPgTkFGLBGgNL-qUMVTzqnQd4/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzU0/MjQtMTQ0OTU4MTcz/OS0yNjUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mance Lipscomb",
+      "title": "Texas Sharecropper and Songster",
+      "year": 1960,
+      "country": "us",
+      "blurb": "Il debutto Arhoolie a 65 anni: repertorio da songster texano intatto dal primo Novecento.",
+      "startHere": false,
+      "id": "mance-lipscomb-texas-sharecropper-and-songster",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/dMxli360Mu6iH5Tnf-vBUCJg0abqKI1dQg89sdCilHc/rs:fit/g:sm/q:90/h:596/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzgz/NzYtMTI5NzA5NDQw/MS5qcGVn.jpeg"
+    }
+  ]
+}

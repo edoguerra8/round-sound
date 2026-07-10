@@ -1,0 +1,321 @@
+{
+  "id": "africa-occidentale-griot-mbalax",
+  "title": "Africa occidentale: griot & mbalax",
+  "family": "africa",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Africa occidentale: griot & mbalax: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Salif Keita",
+      "title": "Soro",
+      "year": 1987,
+      "country": "xx",
+      "blurb": "La 'voce d'oro' del Mali: canto mandingo e produzione moderna, un manifesto.",
+      "startHere": true,
+      "id": "salif-keita-soro",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/yiYEb5ZGspMPLJJzZmhR6IKBYjVG4UjX_B7RY-DBKGk/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjU3/MDEtMTY4MTA0OTg0/OS00NDkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Youssou N'Dour",
+      "title": "Set",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Il mbalax al suo apice: tama, sabar e la voce più celebre del Senegal.",
+      "startHere": true,
+      "id": "youssou-n-dour-set",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Qhk5jgE7m83EzoBTpphUjNDYKw2ezeYag2SnMjzaZuc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzQ1/OTYtMTMwNTc1MDQz/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Toumani Diabaté",
+      "title": "Kaira",
+      "year": 1988,
+      "country": "xx",
+      "blurb": "Il primo album di kora solista della storia: il griot reinventa il suo strumento.",
+      "startHere": true,
+      "id": "toumani-diabate-kaira",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/iGCp_jISss3RH-PQVIBMwTvdvVi_c1CI5JlC6XkGaRY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjgz/NzItMTU4NzIyMjM5/Ny01MTAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Orchestra Baobab",
+      "title": "Pirates Choice",
+      "year": 1989,
+      "country": "xx",
+      "blurb": "L'incontro di Cuba e Senegal: rumba afro-latina prima del mbalax elettrico.",
+      "startHere": true,
+      "id": "orchestra-baobab-pirates-choice",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/NOpn5gAezdMXoM7xtDoK8aq1GaQkx5qvrOxnJ2Ct8gA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODU1/NzgtMTUwNTY3MjIw/MS00ODQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Youssou N'Dour",
+      "title": "Immigrés",
+      "year": 1984,
+      "country": "xx",
+      "blurb": "L'album che portò il mbalax in Europa: l'emigrazione senegalese cantata.",
+      "startHere": true,
+      "id": "youssou-n-dour-immigres",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/MiO8iUORK6O4KaPAeqkbEnF0HxwhMgCKBuG6KGYxYec/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzc0/NDAtMTY4NzA4MTI2/MC00NzcyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ali Farka Touré & Toumani Diabaté",
+      "title": "Ali and Toumani",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "Secondo e ultimo duetto: kora e chitarra in dialogo postumo e sublime.",
+      "startHere": false,
+      "id": "ali-farka-toure-toumani-diabate-ali-and-toumani",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/auw65XtFDmawqdDJzO9f89aZw3RBSoR2Q1C1j0Lu4JE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTQx/MzYtMTQwNTc2ODgz/Mi0xNzU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Salif Keita",
+      "title": "Moffou",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "Ritorno all'acustico dopo anni di elettronica: il canto mandingo si spoglia.",
+      "startHere": false,
+      "id": "salif-keita-moffou",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/En2RmgaI-Bat-na0ndLM393lrPp2dEVrnz8p_C8GXqA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjA0/MzQ5LTE3MzMyMzg5/NTgtNTE2NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Toumani Diabaté & Ballaké Sissoko",
+      "title": "New Ancient Strings",
+      "year": 1999,
+      "country": "xx",
+      "blurb": "Due kora dialoganti: figli di maestri rifanno il classico dei loro padri.",
+      "startHere": false,
+      "id": "toumani-diabate-ballake-sissoko-new-ancient-strings",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/4LiLqlSvyDUman2nLHhVRIHsyKwHeUmzdytSemnMljg/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTA1/NjU2LTE3MTA1MjAz/MTUtMzM1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Baaba Maal",
+      "title": "Lam Toro",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "La voce alta del popolo fulani: griot pulaar tra tradizione e modernità.",
+      "startHere": false,
+      "id": "baaba-maal-lam-toro",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/7q_g3OiJirU31XEYT7ss2ONevMWKzVoDbBuVTb0pXzM/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTU2/NzEtMTQzNjMxOTk4/MS0yNzgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Baaba Maal & Mansour Seck",
+      "title": "Djam Leelii",
+      "year": 1989,
+      "country": "xx",
+      "blurb": "Acustico e intimo: due amici e la tradizione haalpulaar del nord Senegal.",
+      "startHere": false,
+      "id": "baaba-maal-mansour-seck-djam-leelii",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/zxD3cKwNkO6CSxScGpOG0EYoRWPxhxrKm7E6FzNBspY/rs:fit/g:sm/q:90/h:280/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjc4/MzUtMTMzOTY5NDc4/OC02MDEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Oumou Sangaré",
+      "title": "Moussolou",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "La voce del Wassoulou: canto femminile e diritti delle donne maliane.",
+      "startHere": false,
+      "id": "oumou-sangare-moussolou",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/oFqFxHpan37emRB4-Zk_5BxYP-srtl-d61gRZkxJMSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzOTU4/ODUtMTQ2MjUzNzYz/OC00MTYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bembeya Jazz National",
+      "title": "The Syliphone Years",
+      "year": 2004,
+      "country": "xx",
+      "blurb": "L'orchestra nazionale guineana: griot elettrificato dell'era di Sékou Touré.",
+      "startHere": false,
+      "id": "bembeya-jazz-national-the-syliphone-years",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/68f1OZSwto5ddNLQGkirObwNN-HJwUEAXldlw-i9qUY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTEy/NDgtMTYwMjQ0NDE3/Ny01MTcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Étoile de Dakar",
+      "title": "Once Upon a Time in Senegal",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "Il giovane Youssou N'Dour agli esordi: nascita del mbalax moderno.",
+      "startHere": false,
+      "id": "etoile-de-dakar-once-upon-a-time-in-senegal",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/KiAygeDq_QKlfqMeyIL2qxNK2ea0eC-e4l4F5DTjB68/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzE1/NzMtMTQ1MDM5NTAx/MC01MjUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ali Farka Touré",
+      "title": "Niafunké",
+      "year": 1999,
+      "country": "xx",
+      "blurb": "Registrato nel villaggio natale: blues songhai radicato nella terra.",
+      "startHere": false,
+      "id": "ali-farka-toure-niafunke",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/NnMmN3P4g635YJ8y1ixhUsOn5mllhH2WFY0Ox-bbKc8/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzk2/Mi0xNTg3MDE5NTAy/LTUxNzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rokia Traoré",
+      "title": "Bowmboï",
+      "year": 2003,
+      "country": "xx",
+      "blurb": "Voce raffinata e chitarra: il Mali che dialoga col Kronos Quartet.",
+      "startHere": false,
+      "id": "rokia-traore-bowmboi",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/MaTGYn36mGUC8A7_rUt7T4nBo_NbOOkXazH8bsvDE0U/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjUy/MDktMTY5MDA0Mzk2/MS02MDE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Toumani Diabaté & Sidiki Diabaté",
+      "title": "Toumani & Sidiki",
+      "year": 2014,
+      "country": "xx",
+      "blurb": "Padre e figlio, due kora: 71 generazioni di griot in un duetto.",
+      "startHere": false,
+      "id": "toumani-diabate-sidiki-diabate-toumani-sidiki",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/TR9ktk9bH9YRyM66IgcTknVZDqQlsXsFg_Hw7vshshI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NTMx/NTgtMTQwNTc2ODkx/MS0xMTM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Youssou N'Dour",
+      "title": "Egypt",
+      "year": 2004,
+      "country": "xx",
+      "blurb": "Omaggio ai santi sufi con orchestra egiziana: Grammy per il world music.",
+      "startHere": false,
+      "id": "youssou-n-dour-egypt",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/B_bk-TVBYT3v47HzvjeKcL7vdlEqA2Q0i20-j45EdKc/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mzc4/NTAtMTY5MDIyNjM2/OC01NDkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Salif Keita",
+      "title": "Amen",
+      "year": 1991,
+      "country": "xx",
+      "blurb": "Con Joe Zawinul e Wayne Shorter: il mandingo incontra il jazz fusion.",
+      "startHere": false,
+      "id": "salif-keita-amen",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/6AcBiarE2OY9Xw9MdFHrlVL9NuHE1qqhlRpPdPhEyj8/rs:fit/g:sm/q:90/h:261/w:264/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzY0/MzgtMTMzMDA4ODgw/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cheikh Lô",
+      "title": "Né La Thiass",
+      "year": 1996,
+      "country": "xx",
+      "blurb": "Mbalax bayefall dolce e sincopato, prodotto da Youssou N'Dour.",
+      "startHere": false,
+      "id": "cheikh-lo-ne-la-thiass",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-WRRA7P6YpIBr1AqnRl1nHBMiJDHctX8uaP0jBxbs7U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODU0/MjQ5LTE3MDk1ODYx/NjctNDA1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bassekou Kouyaté & Ngoni Ba",
+      "title": "Segu Blue",
+      "year": 2007,
+      "country": "xx",
+      "blurb": "Il ngoni, antenato del banjo, elevato a strumento solista bamana.",
+      "startHere": false,
+      "id": "bassekou-kouyate-ngoni-ba-segu-blue",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/6kW71XMhhAlA3znpzstkKGhXAH6-vV8wPuFUq15moyg/rs:fit/g:sm/q:90/h:497/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjc0/NDctMTI1MjE5MTI4/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ballaké Sissoko & Vincent Segal",
+      "title": "Chamber Music",
+      "year": 2009,
+      "country": "xx",
+      "blurb": "Kora e violoncello in conversazione da camera: intimità transculturale.",
+      "startHere": false,
+      "id": "ballake-sissoko-vincent-segal-chamber-music",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/LleA5eXRuxl9EeD2OZUroKbfD7rpciZWe28Njvyczh0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTUx/MTMtMTUwMDIxNjM5/OS04MzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kandia Kouyaté",
+      "title": "Kita Kan",
+      "year": 1999,
+      "country": "xx",
+      "blurb": "La grande griotte 'ngara': voce potente della tradizione mandinga femminile.",
+      "startHere": false,
+      "id": "kandia-kouyate-kita-kan",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/Ou8AVYmxEf98BDGkA4Q2blFu9wi38cJct6UaS8Jsn2w/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NDYz/OTEtMTY2NjIwODkx/OC05MDY1LmpwZWc.jpeg"
+    }
+  ]
+}

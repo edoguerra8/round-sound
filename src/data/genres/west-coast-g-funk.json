@@ -1,0 +1,321 @@
+{
+  "id": "west-coast-g-funk",
+  "title": "West Coast & G-Funk",
+  "family": "hiphop",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "West Coast & G-Funk: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Dr. Dre",
+      "title": "The Chronic",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Il G-funk come architettura: synth, Parliament e Snoop debuttante",
+      "startHere": true,
+      "id": "dr-dre-the-chronic",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Txma3EDX1rUx5WS9R4EL-8rGrGFkDwQcI5szoEZ-9MY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTI0/Ni0xNDAzNDM5OTIz/LTEzMTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "N.W.A",
+      "title": "Straight Outta Compton",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Il reality rap che spaventa l'America: Compton entra nella storia",
+      "startHere": true,
+      "id": "n-w-a-straight-outta-compton",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ZgTTXLi35oQJzIdZyLtgbW9nOHpwsAOv9GytSSR9gM4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzY0/OC0xNjQyNDEyODMy/LTU0ODAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Snoop Doggy Dogg",
+      "title": "Doggystyle",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Il flow più naturale mai registrato sopra il funk liquido di Dre",
+      "startHere": true,
+      "id": "snoop-doggy-dogg-doggystyle",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/i7q0EA2ldSQbZS5zJmMWqpI65rHVQTXeJ1UyWRTNGhU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MjY3/NC0xNDMyNTUzMjQx/LTI1OTcuanBlZw.jpeg"
+    },
+    {
+      "artist": "2Pac",
+      "title": "All Eyez on Me",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Doppio album monumentale: l'apice commerciale e vitale di Pac",
+      "startHere": true,
+      "id": "2pac-all-eyez-on-me",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/PnszeAPOw97Cd3RmJvIo3zKNOPFMx01DhJXqBiusDco/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTg2/MDUtMTYzOTA0MjY5/Ni01NDIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "2Pac",
+      "title": "Me Against the World",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Il Pac più introspettivo: Dear Mama e la vulnerabilità come forza",
+      "startHere": false,
+      "id": "2pac-me-against-the-world",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DF_wNKNNQ0rmut5tSJZL20afXTKDyAQqqG4Tk5cTTYc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODU1/MTQxLTE2Mjc5MjAw/ODctNTYzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ice Cube",
+      "title": "AmeriKKKa's Most Wanted",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Cube con la Bomb Squad: rabbia losangelina su beat newyorkesi",
+      "startHere": false,
+      "id": "ice-cube-amerikkka-s-most-wanted",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ukKYqxz-LPzo4RXmvyOeRu4LtMzqtxzpCmwJ8chV1SQ/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTE1/Ny0xMTk1MzgyNDYz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ice Cube",
+      "title": "Death Certificate",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Diagnosi e cura dell'America nera: il Cube più feroce e lucido",
+      "startHere": false,
+      "id": "ice-cube-death-certificate",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/4sBPq5_1SYX3SsALpwzr1I5kSxYxFXKj7S3eya_JfKc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mzc5/Ny0xMTI5Mjc4NjMw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Warren G",
+      "title": "Regulate... G Funk Era",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Il G-funk in versione melodica: Regulate è il singolo perfetto",
+      "startHere": false,
+      "id": "warren-g-regulate-g-funk-era",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/IfLljHjb1Bo9E3vaqs9VHwIzBxhAM8k6sAWRY1ljt5I/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MjQy/NzAtMTYyNzM3NTI2/Ni02OTUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dr. Dre",
+      "title": "2001",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Il ritorno del maestro: produzione chirurgica, eredità infinita",
+      "startHere": false,
+      "id": "dr-dre-2001",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/GHNTAXK6FFH4cKhKsEabncQOnoOUy2aN0npMMnfh034/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMDE5/MDUtMTY1MDU1NTYw/Mi05MDk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cypress Hill",
+      "title": "Cypress Hill",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Muggs inventa un suono storto e fumoso: latino rap che fa scuola",
+      "startHere": false,
+      "id": "cypress-hill-cypress-hill",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/RVHQciSh36Z4ui8uo7Dln2lV9qvxdfcFeR7m_7qCL3c/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU5/MTA4LTE1Mzg2NTQy/NTUtMzIzNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ice-T",
+      "title": "O.G. Original Gangster",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Il veterano codifica il termine stesso: gangsta rap con tesi",
+      "startHere": false,
+      "id": "ice-t-o-g-original-gangster",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/vT8MNzPqQrJp2gnGsW2yhJyZNy-D7zU3VLLhoro5Hf8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjM1/Ni0xNDA4Mjk3Nzk0/LTUyMjQuanBlZw.jpeg"
+    },
+    {
+      "artist": "DJ Quik",
+      "title": "Quik Is the Name",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Funk suonato e autoprodotto: il tocco di Compton più musicale",
+      "startHere": false,
+      "id": "dj-quik-quik-is-the-name",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/AyzNE73wQ0ALJK2AU1kaO3EacijOJNPN1wW_HQoegRA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTk4/NjYwLTE1MDgwNzkz/NTAtNjA4MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tha Dogg Pound",
+      "title": "Dogg Food",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Daz e Kurupt: l'ultima grande fiammata della Death Row classica",
+      "startHere": false,
+      "id": "tha-dogg-pound-dogg-food",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Rykk-sVUsWdyRK3LqNjeRWLwRPKCB02eMPT5ggVitxg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM2/OC0xNjUwMTgzMjIz/LTEyNzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Compton's Most Wanted",
+      "title": "Music to Driveby",
+      "year": 1992,
+      "country": "us",
+      "blurb": "MC Eiht e il lato noir di Compton: sottovalutato, essenziale",
+      "startHere": false,
+      "id": "compton-s-most-wanted-music-to-driveby",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/6JFnLUzHJxo-__W-LpDXcaHoKTdzwpqttTN7rJFrJno/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODg5/NDQ1LTE1MzA5NjY0/NTctODYxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Above the Law",
+      "title": "Black Mafia Life",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Cold 187um rivendica il G-funk prima di tutti: groove criminale",
+      "startHere": false,
+      "id": "above-the-law-black-mafia-life",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ckNbJlJOCTDocKQP3YGi76_bBit3s19ETkgBH68wQ7c/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTg1/My0xNzM2OTQ3NzI3/LTQ2OTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "E-40",
+      "title": "In a Major Way",
+      "year": 1995,
+      "country": "us",
+      "blurb": "La Bay Area ha il suo lessico: slang e mobb music di Vallejo",
+      "startHere": false,
+      "id": "e-40-in-a-major-way",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/GOfT_EmDipH5gDPd-XBLp0tLS5Lf-ujYiDaXEGPMYU0/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTg5/MDExLTE3Mjc1MjEz/OTktNTM3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Too Short",
+      "title": "Life Is... Too Short",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Oakland, bassi lenti e pimp talk: un'istituzione indipendente",
+      "startHere": false,
+      "id": "too-short-life-is-too-short",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/9RoCEk2S19hiuPfLEKCzciXf57MNCKtfdf9cpL_0SLQ/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTgx/Ni0xNTQ1NTcyNTUx/LTQ4OTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Makaveli",
+      "title": "The Don Killuminati: The 7 Day Theory",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Registrato in una settimana: il Pac più cupo e paranoico",
+      "startHere": false,
+      "id": "makaveli-the-don-killuminati-the-7-day-theory",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/CDFFfqZmk2rzVGtxBb_-oRD41yNbHQ6BWkZEmYxGgqU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTk4/NS0xNjQ5MjM4OTQy/LTk4MzguanBlZw.jpeg"
+    },
+    {
+      "artist": "Eazy-E",
+      "title": "Eazy-Duz-It",
+      "year": 1988,
+      "country": "us",
+      "blurb": "La voce acida di Compton con le penne di Cube e MC Ren dietro",
+      "startHere": false,
+      "id": "eazy-e-eazy-duz-it",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/kMevj2e84xfrIa3GQ_nM1BHqaW2eHhIcYnbvhRkhjHw/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODk2/MC0xMzk3NDQ0MDQ4/LTk3NTcuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Game",
+      "title": "The Documentary",
+      "year": 2005,
+      "country": "us",
+      "blurb": "Il revival della West con Dre e 50: nostalgia che funziona",
+      "startHere": false,
+      "id": "the-game-the-documentary",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/JCY0vLb6B1VsR-zOPTAuEY9I5y-I1Lb9GVjG0tqEyPk/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDc2/MTg2LTE2OTI1NjE4/NzUtMzUxNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "YG",
+      "title": "My Krazy Life",
+      "year": 2014,
+      "country": "us",
+      "blurb": "DJ Mustard e ratchet music: il gangsta rap di Compton aggiornato",
+      "startHere": false,
+      "id": "yg-my-krazy-life",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/bBowOUX3mdkvCSPEbPj0vmSfQIwUl1HcgdKIzetY8RI/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzUx/NjA4LTE1NTMxMzEw/MjYtNzA0NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Suga Free",
+      "title": "Street Gospel",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Pimp rap in falsetto su beat di Quik: culto assoluto della West",
+      "startHere": false,
+      "id": "suga-free-street-gospel",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/ZE_ZyBmjOuGzLVwaXFNYZGSZ8SoKop96M-JVuqnwGig/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MjAw/OTYtMTc0Njg4NDk4/OS0zMjA1LmpwZWc.jpeg"
+    }
+  ]
+}

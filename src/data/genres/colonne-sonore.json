@@ -1,0 +1,332 @@
+{
+  "id": "colonne-sonore",
+  "title": "Colonne sonore",
+  "family": "classical",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Colonne sonore: 23 album essenziali.",
+  "albums": [
+    {
+      "artist": "Ennio Morricone",
+      "title": "C'era una volta il West",
+      "year": 1968,
+      "country": "it",
+      "blurb": "L'armonica, il tema di Jill: la colonna sonora come opera epica.",
+      "startHere": true,
+      "id": "ennio-morricone-c-era-una-volta-il-west",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/vbBn664XHiSu6ASdnGLXfE0xgB_MgqKjl0OAHrJ4b2c/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NzE2/NS0xNTcyODc4NDk3/LTY5OTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Ennio Morricone",
+      "title": "Il buono, il brutto, il cattivo",
+      "year": 1966,
+      "country": "it",
+      "blurb": "Urla di coyote e trombe mariachi: rivoluzione del suono per film.",
+      "startHere": true,
+      "id": "ennio-morricone-il-buono-il-brutto-il-cattivo",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GRdk3EYwm7BUjcqIbzS2DWAkb0yaUKVFu7cHWL-useI/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODU5/MDYtMTQ5Nzk4NTM3/NC0zODAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Williams",
+      "title": "Star Wars",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Il ritorno dell'orchestra sinfonica al cinema: leitmotiv per tutti.",
+      "startHere": true,
+      "id": "john-williams-star-wars",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/TUcHzsJen5BKc4O9u2jkPukzA-0mKU3R5vTyyyOhQOY/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTM3/NDItMTQ1MzY0Njg3/NC0xMjUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ennio Morricone",
+      "title": "The Mission",
+      "year": 1986,
+      "country": "it",
+      "blurb": "Gabriel's Oboe: il Morricone sacro che conquistò il mondo.",
+      "startHere": true,
+      "id": "ennio-morricone-the-mission",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Gi-lNJDdngHw4pTLo8ysKTEQee7HcWhzF-kxozoNE6c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTky/MTUtMTQ3ODI2OTUx/OS0yNzIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nino Rota",
+      "title": "Il padrino",
+      "year": 1972,
+      "country": "it",
+      "blurb": "Il valzer e il tema d'amore: melodramma italiano a Hollywood.",
+      "startHere": true,
+      "id": "nino-rota-il-padrino",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Af-TIfuQnSmXzck1US0-ZDpHMU4hOSYP-YIgNfhDkoM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODQz/NDQtMTM3ODY2OTkz/Mi0yNzk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ennio Morricone",
+      "title": "C'era una volta in America",
+      "year": 1984,
+      "country": "it",
+      "blurb": "Il tema di Deborah: nostalgia pura, l'ultimo Leone.",
+      "startHere": false,
+      "id": "ennio-morricone-c-era-una-volta-in-america",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/fYAUC6mCFDJQLbYdEmIRvseXBik-8BG2oVndOvARJX8/rs:fit/g:sm/q:90/h:591/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI0/MTgtMTY3MTIyNzAz/MC02Nzk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Williams",
+      "title": "Schindler's List",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Il violino di Perlman: il Williams più sobrio e devastante.",
+      "startHere": false,
+      "id": "john-williams-schindler-s-list",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/xkqruDKt_Wj9hHsVtkRmPQ7ST1XjIQm_mz4rWi1r8IA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODE3/NDgzLTE1NjcyMDI0/NjEtMjAxNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bernard Herrmann",
+      "title": "Psycho",
+      "year": 1960,
+      "country": "us",
+      "blurb": "Solo archi, coltellate comprese: la partitura horror per antonomasia.",
+      "startHere": false,
+      "id": "bernard-herrmann-psycho",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/JLFG9Eo4FQIu88J5fOUosiEKnzaGz7Atuolj8g3WREE/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTIz/MTctMTMyMzcwNDI3/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bernard Herrmann",
+      "title": "Vertigo",
+      "year": 1958,
+      "country": "us",
+      "blurb": "Wagner a Hollywood: ossessione in forma di spirale.",
+      "startHere": false,
+      "id": "bernard-herrmann-vertigo",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ne-9sOxm-9piy1NF3CchJ5SitrQnLdXmWVivTVZsRDg/rs:fit/g:sm/q:90/h:564/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNDk4/NDUtMTM0NDA5MTE5/OC02Mzk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hans Zimmer",
+      "title": "Interstellar",
+      "year": 2014,
+      "country": "de",
+      "blurb": "L'organo come infinito: lo Zimmer più personale.",
+      "startHere": false,
+      "id": "hans-zimmer-interstellar",
+      "grid": {
+        "col": 5,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Ryuichi Sakamoto",
+      "title": "Merry Christmas Mr. Lawrence",
+      "year": 1983,
+      "country": "jp",
+      "blurb": "Il tema che vale una carriera: elettronica e struggimento.",
+      "startHere": false,
+      "id": "ryuichi-sakamoto-merry-christmas-mr-lawrence",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ojrZDSqMVckEcJthzv-eQVSywbHJDYXYOBOJm-NQalU/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDYx/OS0xNTY4NjIwMzE4/LTcxNjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Jóhann Jóhannsson",
+      "title": "Arrival",
+      "year": 2016,
+      "country": "is",
+      "blurb": "Voci e droni come lingua aliena: sound design che è composizione.",
+      "startHere": false,
+      "id": "johann-johannsson-arrival",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5mfCS6WP3BYCkYg0Set5o-l5XEWzvR0KdvrO3eMa_1w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0Mzk0/NTQtMTQ4MDYxMzUz/Mi00OTMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Philip Glass",
+      "title": "Koyaanisqatsi",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Immagine e musica alla pari: il film-partitura minimalista.",
+      "startHere": false,
+      "id": "philip-glass-koyaanisqatsi",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/1LtSXvqm8-Ku1WNT0MtDnuHlMPyXVt-lkT-AHDpxgjw/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTY1/MDktMTI1ODczNjIw/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nino Rota",
+      "title": "Otto e mezzo",
+      "year": 1963,
+      "country": "it",
+      "blurb": "Circo e malinconia felliniana: Rota è metà del film.",
+      "startHere": false,
+      "id": "nino-rota-otto-e-mezzo",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/BLTElYVgnLc8DK6V610E5rrmk0r1FSOgx8uGSAiJUM0/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzEx/NDgtMTMyMzI4NzU0/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bernard Herrmann",
+      "title": "Taxi Driver",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Il sax notturno di Travis: l'ultimo lavoro di Herrmann.",
+      "startHere": false,
+      "id": "bernard-herrmann-taxi-driver",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/snIsDr0jjxZ_B5b8AhXvuvztcKWihFp5b8Dk26JgxVU/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg4/NjItMTY4MjcyMjk0/NC05MjMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jerry Goldsmith",
+      "title": "Chinatown",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Tromba solitaria e pianoforte: noir scritto in dieci giorni.",
+      "startHere": false,
+      "id": "jerry-goldsmith-chinatown",
+      "grid": {
+        "col": 1,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Jerry Goldsmith",
+      "title": "Planet of the Apes",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Avanguardia in sala grande: percussioni e serialismo pop.",
+      "startHere": false,
+      "id": "jerry-goldsmith-planet-of-the-apes",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/UvontodwDVnspHWrBcMl0MoXg3iHgrf3ZEJez4K538E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODI3/NTItMTQ3MjczNDY3/OC04ODQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ryuichi Sakamoto",
+      "title": "The Last Emperor",
+      "year": 1987,
+      "country": "jp",
+      "blurb": "Oscar meritato: Oriente e orchestra senza esotismo di maniera.",
+      "startHere": false,
+      "id": "ryuichi-sakamoto-the-last-emperor",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-88t8M1qQvft7I4w_QtRvwWiEqCZwiYQtrV1uYj3uMA/rs:fit/g:sm/q:90/h:429/w:419/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjA5/NDMtMTQ4NTU5NjM2/OS0zOTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Erich Wolfgang Korngold",
+      "title": "The Adventures of Robin Hood",
+      "year": 1938,
+      "country": "xx",
+      "blurb": "Il padre viennese del sinfonismo hollywoodiano.",
+      "startHere": false,
+      "id": "erich-wolfgang-korngold-the-adventures-of-robin-hood",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Wt_yO1yLyoJ1QXCRKyLdODH5TVB6I6DqVyWciUvK-8M/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MDEx/MTUtMTQ2NjkwMDkw/MS05ODEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sergej Prokof'ev",
+      "title": "Alexander Nevsky",
+      "year": 1938,
+      "country": "ru",
+      "blurb": "Il modello di ogni colonna sonora epica: Ejzenštejn più Prokof'ev.",
+      "startHere": false,
+      "id": "sergej-prokof-ev-alexander-nevsky",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Zbigniew Preisner",
+      "title": "Trois couleurs: Bleu",
+      "year": 1993,
+      "country": "pl",
+      "blurb": "Il lutto e il concerto per l'Europa: Kieślowski in musica.",
+      "startHere": false,
+      "id": "zbigniew-preisner-trois-couleurs-bleu",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/A_xXzgC4N9xj-zTiAL5QsjnKhHVjxhyKu5H2VZXsZVs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMDY3/OC0xMjA0OTE1ODY0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Angelo Badalamenti",
+      "title": "Twin Peaks",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Jazz spettrale e synth: l'inquietudine di Lynch fatta tema.",
+      "startHere": false,
+      "id": "angelo-badalamenti-twin-peaks",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/kSb-ELOINA2XzCQZA01RJ3E-4U-HymFjndGTSB00WCM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODg4/OTItMTYyNjc4ODEw/Ni03NTQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Howard Shore",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "country": "ca",
+      "blurb": "Leitmotiv wagneriani per la Terra di Mezzo: artigianato enorme.",
+      "startHere": false,
+      "id": "howard-shore-the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/Igpo9Y_wCDsa3k8lhuD1Dwnohf0cbTIbVa4Woofzju8/rs:fit/g:sm/q:90/h:627/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjIy/MzExLTE3NDEyNDk1/NjgtOTkwNC5qcGVn.jpeg"
+    }
+  ]
+}

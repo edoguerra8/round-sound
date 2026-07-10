@@ -1,0 +1,237 @@
+{
+  "id": "berlin-school-kosmische",
+  "title": "Berlin School & Kosmische",
+  "family": "electronic",
+  "palette": {
+    "bg": "#fef5e7",
+    "accent": "#d68910",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Berlin School & Kosmische: 16 album essenziali.",
+  "albums": [
+    {
+      "artist": "Klaus Schulze",
+      "title": "Timewind",
+      "year": 1975,
+      "country": "de",
+      "blurb": "Wagner al sintetizzatore: mezz'ore ipnotiche che definiscono il genere",
+      "startHere": true,
+      "id": "klaus-schulze-timewind",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/CPZhVNt1OaIUcoG53OvxnWVfK1biPLfuj_ZjKbQ0oZI/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MTIw/LTE2MzAxNzM2MTYt/MjE3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Manuel Göttsching",
+      "title": "E2-E4",
+      "year": 1984,
+      "country": "de",
+      "blurb": "Un'ora di chitarra e sequencer: il ponte diretto verso house e techno",
+      "startHere": true,
+      "id": "manuel-gottsching-e2-e4",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ye324BN1QlOjkKPZKDcMaQbvT2TYTZUCWpE7V671K_g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5ODk0/NzMtMTQ3NjM0NTg2/MC0xOTI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jean-Michel Jarre",
+      "title": "Oxygène",
+      "year": 1976,
+      "country": "fr",
+      "blurb": "La kosmische diventa pop planetario: melodia sintetica per milioni",
+      "startHere": true,
+      "id": "jean-michel-jarre-oxygene",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/tS7LGQGUODXMWgaWqdDDZHD59cbWvK5nA-RvlVujaTU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDM2/OS0xMTcxMzg1NDU4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Klaus Schulze",
+      "title": "Moondawn",
+      "year": 1976,
+      "country": "de",
+      "blurb": "Il Big Moog come una cattedrale: Schulze al vertice espressivo",
+      "startHere": false,
+      "id": "klaus-schulze-moondawn",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Gb2EV6BMSXjrcadUDhz80YwYoA5Y9tp9eIhqv8XoYVs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNTc0/LTE1MzIyOTE0Mzct/NTU3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ashra",
+      "title": "New Age of Earth",
+      "year": 1976,
+      "country": "de",
+      "blurb": "Göttsching in modalità liquida: kosmische luminosa e melodica",
+      "startHere": false,
+      "id": "ashra-new-age-of-earth",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/XYMN53RFmEKCm8FYAiDTLou9GqJz99GoI4NlK6R76jE/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDI0/NTctMTM3Mjc0Nzg1/Ny04MDMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Vangelis",
+      "title": "Blade Runner",
+      "year": 1994,
+      "country": "gr",
+      "blurb": "CS-80 e neon: il futuro malinconico per antonomasia, inciso nel 1982",
+      "startHere": false,
+      "id": "vangelis-blade-runner",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/l9cJ3yBjZATxgJQILd0GjzMPvlup_BEPuwaql9ZGpLs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwOTc4/MjgtMTU2Mjg5MDc4/NC04Nzk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tangerine Dream",
+      "title": "Zeit",
+      "year": 1972,
+      "country": "de",
+      "blurb": "Largo cosmico senza ritmo: il momento più radicale e astratto del gruppo",
+      "startHere": false,
+      "id": "tangerine-dream-zeit",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/v92K9jCc4RMi_QpKd26Vxq-Fo65pmBKttB-UGTzd3I8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDAy/NC0xMjc1ODk0MTY5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tangerine Dream",
+      "title": "Ricochet",
+      "year": 1975,
+      "country": "de",
+      "blurb": "Live rielaborato in studio: la macchina berlinese al massimo slancio",
+      "startHere": false,
+      "id": "tangerine-dream-ricochet",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/u8T5Bes1TcDehjCXXOBJvfE380Rf4KN1N8yuVUiw8aE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzk3/MzAtMTU5OTE3MTE2/Ny0yMDA2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Edgar Froese",
+      "title": "Epsilon in Malaysian Pale",
+      "year": 1975,
+      "country": "de",
+      "blurb": "Il capolavoro solista di Froese: mellotron tropicale e quiete siderale",
+      "startHere": false,
+      "id": "edgar-froese-epsilon-in-malaysian-pale",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/wkqoKRlOORZgSxK0m6luu0TAkBf9m9WOkZ-dhLSFk_w/rs:fit/g:sm/q:90/h:552/w:553/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMTI5/LTEyNTM0NzkwMjEu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Klaus Schulze",
+      "title": "Irrlicht",
+      "year": 1972,
+      "country": "de",
+      "blurb": "Organo e orchestra filtrata: proto-ambient gotico e visionario",
+      "startHere": false,
+      "id": "klaus-schulze-irrlicht",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9iB6mxvjyQLwGfNRVycL2E_Hb5fa7XGSn1Xz0G5ACpc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTgz/Ny0xNDkzNTQ1OTE2/LTcyNzYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Popol Vuh",
+      "title": "In den Gärten Pharaos",
+      "year": 1971,
+      "country": "de",
+      "blurb": "Moog e percussioni sacre: misticismo elettronico pre-ambient",
+      "startHere": false,
+      "id": "popol-vuh-in-den-garten-pharaos",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/F2coGYc_5QyCRcDFcBB7r1GpJobro035CLx7xS0A0VY/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTI3/Mi0xMjQyNzI0MDUz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Conrad Schnitzler",
+      "title": "Rot",
+      "year": 1973,
+      "country": "de",
+      "blurb": "Elettronica astratta e ostinata: l'anima più radicale di Berlino",
+      "startHere": false,
+      "id": "conrad-schnitzler-rot",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/JiR43mpEjOP0KprJIIxYA2LHC6691WwPSSoiI6EWoHY/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODcw/NTUtMTQ4ODAzMTY3/MC03NzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tomita",
+      "title": "Snowflakes Are Dancing",
+      "year": 1974,
+      "country": "jp",
+      "blurb": "Debussy rifatto al Moog: virtuosismo timbrico giapponese",
+      "startHere": false,
+      "id": "tomita-snowflakes-are-dancing",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/MWyVjrinGtwD9VN3QozDB9RuBUlMHvl9NG6E1JQ41N0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDE1/LTE0NDUxMjAzMTEt/NDk3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Heldon",
+      "title": "Interface",
+      "year": 1977,
+      "country": "fr",
+      "blurb": "Fripp incontra le macchine: la risposta francese, cupa e abrasiva",
+      "startHere": false,
+      "id": "heldon-interface",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/vX4DrOWdUsSQBKcNw6I0HeRQ3vlhJ4Vh1cTL0d11i6k/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzY3/NTIwLTE1ODE0MTY0/MTEtMjkwMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Emeralds",
+      "title": "Does It Look Like I'm Here?",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Revival kosmische americano: arpeggi in fibra ottica",
+      "startHere": false,
+      "id": "emeralds-does-it-look-like-i-m-here",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/J1J7GIkHsz390u1sGZ0m_dywz3hPL-ykl6S5FykmuFQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTYy/MzktMTc3NDkzMTE5/Mi0xODk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Oneohtrix Point Never",
+      "title": "Rifts",
+      "year": 2009,
+      "country": "us",
+      "blurb": "Juno-60 e memoria: la Berlin School riletta dall'era digitale",
+      "startHere": false,
+      "id": "oneohtrix-point-never-rifts",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/9groGx4VelIT89b-Yf2xDp4eMXBxctq8XDM7ohFDfkw/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMTg4/MzEtMTM1NTkxNzkz/Ni01NjA4LmpwZWc.jpeg"
+    }
+  ]
+}

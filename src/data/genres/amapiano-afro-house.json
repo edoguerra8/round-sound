@@ -1,0 +1,289 @@
+{
+  "id": "amapiano-afro-house",
+  "title": "Amapiano & Afro-House",
+  "family": "africa",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Amapiano & Afro-House: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Kabza De Small",
+      "title": "Scorpion Kings",
+      "year": 2019,
+      "country": "xx",
+      "blurb": "Con DJ Maphorisa: il duo che portò l'amapiano nel mainstream sudafricano.",
+      "startHere": true,
+      "id": "kabza-de-small-scorpion-kings",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/nmRWgvIe5LaD1lhAWEX-cLE3VZjdtQ5EM8MSuGfk_h4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTk1/MzYwLTE2NTIzMTQ5/NDQtNjQ1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Black Coffee",
+      "title": "Pieces of Me",
+      "year": 2015,
+      "country": "xx",
+      "blurb": "L'ambasciatore globale dell'afro-house: deep house elegante da Johannesburg.",
+      "startHere": true,
+      "id": "black-coffee-pieces-of-me",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/IkmdgFyB2CQS3l1AlR5A2Bm6KzHuuLumzlVQLsKzbPo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NzQ4/OTEtMTQ4Nzg2ODAy/Mi00MDQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "DJ Maphorisa & Kabza De Small",
+      "title": "Scorpion Kings Live",
+      "year": 2020,
+      "country": "xx",
+      "blurb": "Gli Scorpion Kings dal vivo: l'amapiano come rito collettivo di massa.",
+      "startHere": false,
+      "id": "dj-maphorisa-kabza-de-small-scorpion-kings-live",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f7/45/15/f74515e0-1540-f78e-b3dc-982f543ebb31/6009710462492.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/scorpion-kings-live/1680559135"
+    },
+    {
+      "artist": "Black Coffee",
+      "title": "Subconsciously",
+      "year": 2021,
+      "country": "xx",
+      "blurb": "Afro-house patinato con ospiti pop: Grammy per il miglior album dance.",
+      "startHere": false,
+      "id": "black-coffee-subconsciously",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Aj9jEfCAVmTmTvM71yGTjljyvrrYlnrphGdqqsqqM04/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjcy/Nzg2LTE2MTI1NDk5/NDQtMzk3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Culoe De Song",
+      "title": "Elevation",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "Deep house africano d'autore: il tribal-house sudafricano prima dell'amapiano.",
+      "startHere": false,
+      "id": "culoe-de-song-elevation",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/QUkaRATgnLZnvprj7Ct6-8PjvcyUUNO4PuThDQoPvwQ/rs:fit/g:sm/q:90/h:499/w:496/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDcw/MjktMTMxNjA4OTMy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sun-El Musician",
+      "title": "Africa to the World",
+      "year": 2018,
+      "country": "xx",
+      "blurb": "Afro-house melodico con 'Akanamali': hit che unì il continente.",
+      "startHere": false,
+      "id": "sun-el-musician-africa-to-the-world",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e7/bc/9f/e7bc9f0b-bcf2-0a43-6215-4663f0da8fc1/5060450065399.png/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/africa-to-the-world/1370992131"
+    },
+    {
+      "artist": "Kabza De Small & DJ Maphorisa",
+      "title": "Once Upon a Time in Lockdown",
+      "year": 2020,
+      "country": "xx",
+      "blurb": "Amapiano nato durante la pandemia: log-drum ipnotici per la quarantena.",
+      "startHere": false,
+      "id": "kabza-de-small-dj-maphorisa-once-upon-a-time-in-lockdown",
+      "grid": {
+        "col": 2,
+        "row": 2
+      }
+    },
+    {
+      "artist": "DJ Stokie",
+      "title": "Ghetto",
+      "year": 2020,
+      "country": "xx",
+      "blurb": "Amapiano dal cuore di Soweto: groove profondo e private-school raffinato.",
+      "startHere": false,
+      "id": "dj-stokie-ghetto",
+      "grid": {
+        "col": 3,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Vigro Deep",
+      "title": "Rise of a Baby Boy",
+      "year": 2019,
+      "country": "xx",
+      "blurb": "Il prodigio del 'baby boy' dell'amapiano: log-drum precoci e virtuosi.",
+      "startHere": false,
+      "id": "vigro-deep-rise-of-a-baby-boy",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/R3bofIMGYqnCNQRAyFIM4y80y_pLMkL4-siFebQcZKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDc3/MzI3LTE3NzYyODcy/NTAtMTEyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Focalistic",
+      "title": "President Ya Straata",
+      "year": 2021,
+      "country": "xx",
+      "blurb": "Amapiano rappato in pretoriano: 'Ke Star' fu l'inno pan-continentale.",
+      "startHere": false,
+      "id": "focalistic-president-ya-straata",
+      "grid": {
+        "col": 5,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Major League DJz",
+      "title": "Piano City",
+      "year": 2021,
+      "country": "xx",
+      "blurb": "I gemelli dell'amapiano esportano il 'Piano City' in tutta l'Africa.",
+      "startHere": false,
+      "id": "major-league-djz-piano-city",
+      "grid": {
+        "col": 1,
+        "row": 3
+      }
+    },
+    {
+      "artist": "De Mthuda",
+      "title": "The Landlord",
+      "year": 2020,
+      "country": "xx",
+      "blurb": "Amapiano soulful e melodico: il tocco del 'padrone di casa'.",
+      "startHere": false,
+      "id": "de-mthuda-the-landlord",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/hgqVgw-w4yPsNKsrgB69s-nEJPOR6foYAII325IlvQY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzEy/NzU0LTE3NjM2MzM1/MTQtMjU4MS5wbmc.jpeg"
+    },
+    {
+      "artist": "Black Motion",
+      "title": "Fortune Teller",
+      "year": 2014,
+      "country": "xx",
+      "blurb": "Afro-house percussivo e live: il ponte tra house e ritmi tradizionali.",
+      "startHere": false,
+      "id": "black-motion-fortune-teller",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/7XMvRVNSeWFyec_3YLG7xqwM1aTH3ucCNgCAZIOe-FA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDUx/MzE5LTE2MTY5NDg4/NDQtOTAwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kabza De Small & DJ Maphorisa",
+      "title": "Rumble in the Jungle",
+      "year": 2021,
+      "country": "xx",
+      "blurb": "Scorpion Kings ancora: amapiano espansivo e produzione stratificata.",
+      "startHere": false,
+      "id": "kabza-de-small-dj-maphorisa-rumble-in-the-jungle",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d8/96/5d/d8965d83-3628-ff16-89aa-ba76efcf1356/5059449004730.png/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/rumble-in-the-jungle/1543467412"
+    },
+    {
+      "artist": "Kelvin Momo",
+      "title": "Kurhula",
+      "year": 2022,
+      "country": "xx",
+      "blurb": "Il re del 'private school amapiano': jazz, gospel e log-drum sottili.",
+      "startHere": false,
+      "id": "kelvin-momo-kurhula",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/40/9f/65409fba-c3cd-e36f-19db-65d33d524ff2/766214660460.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/kurhula/1817504149"
+    },
+    {
+      "artist": "Uncle Waffles",
+      "title": "Asylum",
+      "year": 2022,
+      "country": "xx",
+      "blurb": "La DJ che portò l'amapiano sui social globali: energia da club irresistibile.",
+      "startHere": false,
+      "id": "uncle-waffles-asylum",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/iRs73NRjG2s8CDp_fxnSTbWLvARBhOOtV_Nazgppbz8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDUx/MzA4LTE2ODczNzE5/ODEtMTAyMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tyler ICU",
+      "title": "Tyler ICU's Playlist",
+      "year": 2024,
+      "country": "xx",
+      "blurb": "Il produttore di 'Mnike': l'amapiano più virale del post-pandemia.",
+      "startHere": false,
+      "id": "tyler-icu-tyler-icu-s-playlist",
+      "grid": {
+        "col": 2,
+        "row": 4
+      }
+    },
+    {
+      "artist": "MFR Souls",
+      "title": "Family Values",
+      "year": 2020,
+      "country": "xx",
+      "blurb": "Tra i pionieri del 'private school piano': suono più maturo e jazzato.",
+      "startHere": false,
+      "id": "mfr-souls-family-values",
+      "grid": {
+        "col": 3,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Mas Musiq",
+      "title": "Ama Roto",
+      "year": 2020,
+      "country": "xx",
+      "blurb": "Amapiano vocale e melodico dalla scuderia degli Scorpion Kings.",
+      "startHere": false,
+      "id": "mas-musiq-ama-roto",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Musa Keys",
+      "title": "Msaki Wemali",
+      "year": 2022,
+      "country": "xx",
+      "blurb": "Amapiano vocale e romantico: nuova generazione dai groove morbidi.",
+      "startHere": false,
+      "id": "musa-keys-msaki-wemali",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    }
+  ]
+}

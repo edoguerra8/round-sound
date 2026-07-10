@@ -1,0 +1,221 @@
+{
+  "id": "chamber-folk",
+  "title": "Chamber Folk",
+  "family": "folk",
+  "palette": {
+    "bg": "#f2c48d",
+    "accent": "#3a6ea5",
+    "fg": "#231506"
+  },
+  "intro": "Folk dressed in strings and shadow: Nick Drake's orchestral hush, Newsom's harp epics, De André's ballads. A quiet room where every arrangement is load-bearing.",
+  "albums": [
+    {
+      "id": "bryter-layter",
+      "artist": "Nick Drake",
+      "title": "Bryter Layter",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "More than just an iconic cover: it pushed Drake further into the singular sound he envisioned with a band. Magical, dark, weirdly spiritual — a single man carving out his legacy long before being rewarded for it.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/bryter-layter/1704061160",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/94/72/f59472e7-54ff-9b04-6dcd-88055bdebf29/23UMGIM85119.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "five-leaves-left",
+      "artist": "Nick Drake",
+      "title": "Five Leaves Left",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "A wondrous artist who did not get the respect he deserved upon release. A splendid debut that encapsulates everything great about chamber folk.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/five-leaves-left-remastered/1440656068",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/be/97/b3/be97b362-d4aa-c0d5-368f-e3a154a94671/00042284291521.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "ys",
+      "artist": "Joanna Newsom",
+      "title": "Ys",
+      "year": 2006,
+      "country": "us",
+      "blurb": "One word for Newsom: unique. A slow burn using momentum through long segments to capture perhaps a single melody — five 'tracks' by a harpist devoted to an immersive musical fairy tale.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/ys/204051949",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/85/a1/a2/85a1a29f-7a03-0c8a-ce4c-3a57e0213413/781484030324.png/600x600bb.jpg"
+    },
+    {
+      "id": "astral-weeks",
+      "artist": "Van Morrison",
+      "title": "Astral Weeks",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "Wide-eyed, with metaphors of sunsets and dragonflies: simple songs led into a grandeur statement of growing up. Glorious melodies balancing jazz, blues and folk.",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/astral-weeks/1031002336",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/91/1b/88911b7b-a63f-4624-3fb1-2976b628c59a/603497886340.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "just-another-diamond-day",
+      "artist": "Vashti Bunyan",
+      "title": "Just Another Diamond Day",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "A peaceful collection of folk tunes carrying innocent, sentimental lullabies. A vinyl copy goes for over 3 grand CAD. Nice.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/just-another-diamond-day/269891646",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/7b/87/d17b87d1-43ea-af5e-4d93-d69eef0e99bb/mzi.dsfjdvyu.tif/600x600bb.jpg"
+    },
+    {
+      "id": "michigan",
+      "artist": "Sufjan Stevens",
+      "title": "Michigan",
+      "year": 2003,
+      "country": "us",
+      "blurb": "The first album in the long-forgotten attempt to write one for every US state: a bleak love-letter to a state ridden with poverty, suburban depression, and a traumatic childhood. Maximalism likened to Philip Glass and Steve Reich.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/b2a5da74fc4eea57517685bc67990bd5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "fleet-foxes",
+      "artist": "Fleet Foxes",
+      "title": "Fleet Foxes",
+      "year": 2008,
+      "country": "us",
+      "blurb": "At the peak of the folk revival, the Seattle group dominated the blogosphere with baroque folk and a voice by none other than Robin Pecknold. A cohesive experience of group melodies and pastoral arrangements.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/fleet-foxes/281086394",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/13/5d/b5135d6b-97e1-19cb-4234-5f711b77972e/098787077766.png/600x600bb.jpg"
+    },
+    {
+      "id": "chelsea-girl",
+      "artist": "Nico",
+      "title": "Chelsea Girl",
+      "year": 1967,
+      "country": "de",
+      "blurb": "Following a short stint with The Velvet Underground, Nico branched off to explore folk with her seductive and tragic voice.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/chelsea-girl/1469551646",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4a/c2/bf/4ac2bff7-e9e6-faec-37e0-1ec13e3778bf/06UMGIM07204.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "a-boy",
+      "artist": "Morita Doji",
+      "title": "A Boy",
+      "year": 1977,
+      "country": "jp",
+      "blurb": "A darker, more mellow folk output from the mysterious Japanese artist. Hints of psychedelia and prog — this record will leave you heartbroken. Music made from the frustration and sadness of the relatively young.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/GgZM1mtrbMXh4M0pD6wVRWkMVn_qbRYWdnsVvHSG4ek/rs:fit/g:sm/q:90/h:457/w:468/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0MjAz/NDctMTUwMzYyMDg0/MC05MjE1LmpwZWc.jpeg"
+    },
+    {
+      "id": "white-chalk",
+      "artist": "PJ Harvey",
+      "title": "White Chalk",
+      "year": 2007,
+      "country": "gb",
+      "blurb": "More dark, depressive folk stuff: PJ, the chameleon of rock, uses her crude poetry and enlacing voice to seduce you into her dark side.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/white-chalk/1443639741",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e5/06/90/e506909e-6225-a13f-8ee3-d250834526c3/00602517403260.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "kagayaki",
+      "artist": "Masakatsu Takagi",
+      "title": "Kagayaki",
+      "year": 2014,
+      "country": "jp",
+      "blurb": "A dense collage of melancholic visions of home: pure, unadulterated passion for nature, love, and internal healing. A personal fav.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/ad692a3f92350a6d4f009b58556a7880/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "judee-sill",
+      "artist": "Judee Sill",
+      "title": "Judee Sill",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Influences of country and gospel are a perfect match for Sill's poetic themes and masterful voice — another example of someone lost in the woods of more prominent acts.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/judee-sill/121050588",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/9c/a9/86/mzi.amvljfov.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "non-al-denaro",
+      "artist": "Fabrizio De André",
+      "title": "Non al denaro non all'amore né al cielo",
+      "year": 1971,
+      "country": "it",
+      "blurb": "Stellar orchestral arrangements from the acclaimed Italian singer-songwriter: a passionate album full of folk ballads, and one of the most praised Italian records ever.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/non-al-denaro-non-allamore-n%C3%A9-al-cielo/254286968",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/62/e5/75/mzi.mwobeimd.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "you-want-it-darker",
+      "artist": "Leonard Cohen",
+      "title": "You Want It Darker",
+      "year": 2016,
+      "country": "ca",
+      "blurb": "An imposing, almost mythical figure. Cohen's last album before his passing is a reflection on death and what awaits on the other side — Blackstar's folky twin.",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/you-want-it-darker/1154297137",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/5f/54/1f/5f541fad-83ea-ffaa-3979-4cf528496764/886446019253.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "windswept-adan",
+      "artist": "Ichiko Aoba",
+      "title": "Windswept Adan",
+      "year": 2020,
+      "country": "jp",
+      "blurb": "Soothing, calming, lush, ethereal. Aoba crafts a floaty, spellbinding record straight from the depths of the Sea of Japan.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/windswept-adan/1714304663",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fa/fa/0d/fafa0dd1-dda3-0b1d-077e-8ed879031092/143997.jpg/600x600bb.jpg"
+    }
+  ]
+}

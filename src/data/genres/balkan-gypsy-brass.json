@@ -1,0 +1,303 @@
+{
+  "id": "balkan-gypsy-brass",
+  "title": "Balkan & Gypsy Brass",
+  "family": "europe",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Balkan & Gypsy Brass: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Goran Bregović",
+      "title": "Underground",
+      "year": 1995,
+      "country": "xx",
+      "blurb": "La colonna sonora del film di Kusturica: brass balcanico allo stato puro.",
+      "startHere": true,
+      "id": "goran-bregovic-underground",
+      "grid": {
+        "col": 1,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Goran Bregović",
+      "title": "Ederlezi",
+      "year": 1998,
+      "country": "xx",
+      "blurb": "Antologia con la celebre 'Ederlezi': l'inno rom più famoso del mondo.",
+      "startHere": true,
+      "id": "goran-bregovic-ederlezi",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/uDhDpdLPesbpFJb6o40B336Qw1R0U9XuyNAuVofVRIo/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MjA3/Ny0xMTkyNjU2MDU1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fanfare Ciocărlia",
+      "title": "Radio Pașcani",
+      "year": 1998,
+      "country": "xx",
+      "blurb": "L'esordio della fanfara più veloce del mondo: brass rom rumeno turbinante.",
+      "startHere": true,
+      "id": "fanfare-ciocarlia-radio-pascani",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Z7bKIrpYL5ZscSOyvas1bSITj0Wb6se-TEbpdkl5Ng8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDUx/NzItMTU4MjM4NzY1/OC0xODk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Taraf de Haïdouks",
+      "title": "Band of Gypsies",
+      "year": 2001,
+      "country": "xx",
+      "blurb": "I 'briganti' violinisti rumeni: lăutari virtuosi celebrati in tutto il mondo.",
+      "startHere": true,
+      "id": "taraf-de-haidouks-band-of-gypsies",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/J_-w0zlsc8pWPBWF35L5ISi3cCY84OoioBrItqX-mlQ/rs:fit/g:sm/q:90/h:596/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzIy/NTgtMTI3MzY2NDc5/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Esma Redžepova",
+      "title": "Queen of the Gypsies",
+      "year": 2000,
+      "country": "xx",
+      "blurb": "La 'regina dei gitani' macedone: voce potentissima della tradizione rom.",
+      "startHere": true,
+      "id": "esma-redzepova-queen-of-the-gypsies",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/4MOzQNTwH19Dh4QicAU9hDqUaQ9y4h3h1wx4Bsz5qXM/rs:fit/g:sm/q:90/h:490/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTg2/ODYtMTI1Njk4ODk1/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Goran Bregović",
+      "title": "Time of the Gypsies",
+      "year": 1989,
+      "country": "xx",
+      "blurb": "La colonna sonora di Kusturica che rivelò il suono balcanico all'Occidente.",
+      "startHere": false,
+      "id": "goran-bregovic-time-of-the-gypsies",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/gSj8tZl1h6F9ArBR1RaAl5S45KZ1zalSVwHL-77djrA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODMz/NDE0LTE1NDI4MzA0/NzMtMTU0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fanfare Ciocărlia",
+      "title": "Iag Bari",
+      "year": 2001,
+      "country": "xx",
+      "blurb": "Ospiti internazionali e virtuosismo estremo dei fiati di Zece Prăjini.",
+      "startHere": false,
+      "id": "fanfare-ciocarlia-iag-bari",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/dLz8ECmi9o_AcsI85QjhEZWPzY69gk-OCK0Ug3AJaIc/rs:fit/g:sm/q:90/h:492/w:496/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mzk4/ODUtMTI1NDE2NTU4/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fanfare Ciocărlia",
+      "title": "Queens and Kings",
+      "year": 2007,
+      "country": "xx",
+      "blurb": "Duetti con Esma Redžepova e le grandi voci rom: manifesto del genere.",
+      "startHere": false,
+      "id": "fanfare-ciocarlia-queens-and-kings",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/D0FsJdvaH8CzviJi7b_hw0RE7yq-rAxhOFsOvRKbDr4/rs:fit/g:sm/q:90/h:550/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjAw/MDEtMTIwNDQ2MzE2/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Boban Marković Orkestar",
+      "title": "Live in Belgrade",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "La più celebre orchestra di ottoni serba, dominatrice di Guča.",
+      "startHere": false,
+      "id": "boban-markovic-orkestar-live-in-belgrade",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/xWPaNUDxlCIArqnyi6BCijLi8udxxUfY5i11mdMEGJ4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMDkw/MjItMTQzNjIwNDk1/Ny05MjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kočani Orkestar",
+      "title": "L'Orient est Rouge",
+      "year": 1997,
+      "country": "xx",
+      "blurb": "Il brass macedone con la tuba ipnotica: groove orientale e tzigano.",
+      "startHere": false,
+      "id": "kocani-orkestar-l-orient-est-rouge",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/jlQgExFXltWZO3QtHFA_Z8tdHm6QxXnPsuBvnOvKndg/rs:fit/g:sm/q:90/h:545/w:571/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNjg2/My0xMTc0OTEzNjU3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Taraf de Haïdouks",
+      "title": "Dumbala Dumba",
+      "year": 1998,
+      "country": "xx",
+      "blurb": "Il taraf di Clejani al culmine: fiddle, cimbalom e ballate epiche.",
+      "startHere": false,
+      "id": "taraf-de-haidouks-dumbala-dumba",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/mBqZ8lyvzZkyz-7E8nwGxmrvu8TN_ZUQfCEgzN4OC9I/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTY3/NzktMTYzMTkxMTI4/Ni0xMDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Šaban Bajramović",
+      "title": "A Gypsy Legend",
+      "year": 2001,
+      "country": "xx",
+      "blurb": "Il 're della musica rom', voce jazzata della leggenda balcanica.",
+      "startHere": false,
+      "id": "saban-bajramovic-a-gypsy-legend",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/A070jZuIdq4LZrBZ8VTSvIUcVdgk89vXFM7vuljx-A0/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5OTg4/MDQtMTQzNjIzOTAx/Ny02MTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Boban i Marko Marković Orkestar",
+      "title": "Go Marko Go!",
+      "year": 2012,
+      "country": "xx",
+      "blurb": "Padre e figlio alla guida del brass serbo: energia da festival.",
+      "startHere": false,
+      "id": "boban-i-marko-markovic-orkestar-go-marko-go",
+      "grid": {
+        "col": 3,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Goran Bregović",
+      "title": "Silence of the Balkans",
+      "year": 2000,
+      "country": "xx",
+      "blurb": "Il progetto Weddings and Funerals: brass, coro e archi in chiave sinfonica.",
+      "startHere": false,
+      "id": "goran-bregovic-silence-of-the-balkans",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/snPU0fd_ssLy-yeyPpIb-vtbvbg-vBXLQ7OuOBKZbEE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzY4/MzYtMTIxMDc3MjQ2/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mahala Raï Banda",
+      "title": "Mahala Raï Banda",
+      "year": 2004,
+      "country": "xx",
+      "blurb": "Ottoni e archi dai quartieri rom di Bucarest: gypsy brass elettrizzante.",
+      "startHere": false,
+      "id": "mahala-rai-banda-mahala-rai-banda",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/sadweGUplY66N-ziro_vGM0TysBqGLFwp4qQpLcn5So/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODA5/MjYtMTU2MjQzMDc2/Ny01OTI3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fanfare Ciocărlia",
+      "title": "Baro Biao",
+      "year": 1999,
+      "country": "xx",
+      "blurb": "Secondo album della fanfara: repertorio da matrimoni a rotta di collo.",
+      "startHere": false,
+      "id": "fanfare-ciocarlia-baro-biao",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/909S6_xCtBTSlszMhWfTBibyBOTNMZIR6roHZy2StYo/rs:fit/g:sm/q:90/h:199/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTM1/MDYtMTE5MzA2NDgz/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ferus Mustafov",
+      "title": "King Ferus",
+      "year": 1995,
+      "country": "xx",
+      "blurb": "Il maestro del sax e clarinetto macedone: čalgija e groove tzigano.",
+      "startHere": false,
+      "id": "ferus-mustafov-king-ferus",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/FC9-Dk237g8eqGdp1yKx5kWNLXYo1S3_dnokLG6sEtA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDQw/NTk1LTE0OTc0ODA2/NjUtMzMwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Gypsy Queens",
+      "year": 2003,
+      "country": "xx",
+      "blurb": "Antologia delle grandi voci femminili rom dei Balcani.",
+      "startHere": false,
+      "id": "various-artists-gypsy-queens",
+      "grid": {
+        "col": 3,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Goran Bregović",
+      "title": "Champagne for Gypsies",
+      "year": 2012,
+      "country": "xx",
+      "blurb": "Bregović con ospiti pop-rock celebra la cultura rom con ironia.",
+      "startHere": false,
+      "id": "goran-bregovic-champagne-for-gypsies",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/qNtfkBawz6-dqxGrSCpa-LmdNFP2m0SgpJKmRVqX6pA/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTc5/NjgtMTQ3NjExODIw/OC0xNjM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Guča: A Balkan Brass Band Extravaganza",
+      "year": 2007,
+      "country": "xx",
+      "blurb": "Dal festival di Guča: la mecca mondiale del brass balcanico dal vivo.",
+      "startHere": false,
+      "id": "various-artists-guca-a-balkan-brass-band-extravaganza",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Slavic Soul Party",
+      "title": "Taketron",
+      "year": 2007,
+      "country": "xx",
+      "blurb": "Il brass balcanico reinventato a Brooklyn tra funk e jazz.",
+      "startHere": false,
+      "id": "slavic-soul-party-taketron",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/ofpNpYRhrivdtNs9F8fAWaK1QeQMj7WT2uORR9hko60/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MzQ5/NTEtMTQwNDAyMjEz/MC04MDk3LmpwZWc.jpeg"
+    }
+  ]
+}

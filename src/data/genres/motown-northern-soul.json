@@ -1,0 +1,310 @@
+{
+  "id": "motown-northern-soul",
+  "title": "Motown & Northern Soul",
+  "family": "soul-rnb",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Motown & Northern Soul: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Marvin Gaye",
+      "title": "What's Going On",
+      "year": 1971,
+      "country": "us",
+      "blurb": "La suite che emancipa la Motown: coscienza sociale e arrangiamenti liquidi.",
+      "startHere": true,
+      "id": "marvin-gaye-what-s-going-on",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/fBe31DlFBl5CiCi80gHcbEFHHVxam_qA4pT30_23PeM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTkw/NDAtMTMxMTA0Mjg2/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stevie Wonder",
+      "title": "Innervisions",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Visione politica e sintetizzatori: il picco della trilogia classica.",
+      "startHere": true,
+      "id": "stevie-wonder-innervisions",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/QheRjIVbKLUXQevjMJx1qzckmLgtpjGHCtWbD1_Ty3Y/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzQx/OS0xNjY3MjU3OTcz/LTMyNzQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Stevie Wonder",
+      "title": "Songs in the Key of Life",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Doppio album enciclopedico: l'ambizione massima del soul anni '70.",
+      "startHere": true,
+      "id": "stevie-wonder-songs-in-the-key-of-life",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/cmalBxXo_YdO90ufVWF7sBjqvA6H4dkbTagkhkMbSZk/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjY1/MC0xNDkxMDEwNTM4/LTcyNzUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Smokey Robinson & the Miracles",
+      "title": "Going to a Go-Go",
+      "year": 1965,
+      "country": "us",
+      "blurb": "Il miglior LP Motown anni '60: Smokey poeta laureato del pop.",
+      "startHere": true,
+      "id": "smokey-robinson-the-miracles-going-to-a-go-go",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b9/e3/58/b9e35838-8084-06f7-8ae4-fb76e1160bcb/13UAAIM44691.rgb.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/going-to-a-go-go/1469577666"
+    },
+    {
+      "artist": "Stevie Wonder",
+      "title": "Talking Book",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Superstition e Sunshine: il clavinet diventa linguaggio universale.",
+      "startHere": false,
+      "id": "stevie-wonder-talking-book",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/IZJ_l9yMMJiEd8Cpkp47VmK4pkfBVg8elR5nXvbl-PE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDQ3/Ny0xMzE0NDgwMzA1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stevie Wonder",
+      "title": "Music of My Mind",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Il primo album da adulto libero: quasi tutto suonato da solo.",
+      "startHere": false,
+      "id": "stevie-wonder-music-of-my-mind",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/QQJh4ZOKVM0-NE-m2e7tTZ0aq_PttLpRdhDpSehinX4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzODg4/NS0xMjYxMjI0NDMy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stevie Wonder",
+      "title": "Fulfillingness' First Finale",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Il capitolo più intimo e ombroso del periodo d'oro.",
+      "startHere": false,
+      "id": "stevie-wonder-fulfillingness-first-finale",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/6DEaOTbMd74hlZ_3Tv2fslBu_KKCLv_x0myOWKcfhYE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzQy/MC0xNjU1NTA0NTE3/LTU0MjIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Marvin Gaye",
+      "title": "Here, My Dear",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Il divorzio messo su disco: amaro, prolisso, rivalutato come capolavoro.",
+      "startHere": false,
+      "id": "marvin-gaye-here-my-dear",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/1zrW_JGFSL3bYALirzoSQMF9OF0Rx48U-pYxYZ0EHN4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjcx/MC0xNDUzMzkwOTg4/LTIxNjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Temptations",
+      "title": "The Temptations Sing Smokey",
+      "year": 1965,
+      "country": "us",
+      "blurb": "My Girl e il songbook di Robinson: la macchina Motown al suo meglio.",
+      "startHere": false,
+      "id": "the-temptations-the-temptations-sing-smokey",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/E2jZ05woKrlQ6HkYvP6aSibFCKNeg3EXH1OfAdONBsk/rs:fit/g:sm/q:90/h:403/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwODEw/Ny0xMTUyMTQ5MTkx/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Four Tops",
+      "title": "Reach Out",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Levi Stubbs e Holland-Dozier-Holland: dramma pop in tre minuti.",
+      "startHere": false,
+      "id": "four-tops-reach-out",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/u7_pffO1fGfIu82nLC5zZ0HAMIF3AYir1zYbHqhfeBM/rs:fit/g:sm/q:90/h:449/w:445/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjky/MC0xMjE5MjcyNzk4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Supremes",
+      "title": "Where Did Our Love Go",
+      "year": 1964,
+      "country": "us",
+      "blurb": "La fabbrica dei numeri uno parte da qui: tre hit da manuale.",
+      "startHere": false,
+      "id": "the-supremes-where-did-our-love-go",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Oy_ZUqoRO9T4t4Cu3Hh-R1wNAqZ0VPQ7u-pfUi-8-Y8/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjQ3/MzktMTMxNDI5MTY5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Marvin Gaye",
+      "title": "Trouble Man",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Colonna sonora quasi strumentale: il Marvin più sottovalutato.",
+      "startHere": false,
+      "id": "marvin-gaye-trouble-man",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/VIYJh_fs-_JwBmSaPBxAA4C3ZDW_ocsB9v0N2IuyfFg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNjQ0/My0xMzg2NjAxMDE2/LTYwODAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Marvin Gaye & Tammi Terrell",
+      "title": "United",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Il duo definitivo della Motown: Ain't No Mountain High Enough.",
+      "startHere": false,
+      "id": "marvin-gaye-tammi-terrell-united",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3QGXWM836inqh8d2fPCB3r3bO1NgRb0Ps7bkDL_UQIA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODgz/MTQtMTM3NTU1NDIx/MC02MjU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Martha and the Vandellas",
+      "title": "Greatest Hits",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Dancing in the Street e Heat Wave: il lato più fisico di Hitsville.",
+      "startHere": false,
+      "id": "martha-and-the-vandellas-greatest-hits",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/bExV5z_WHPPcbW5jPd74UKb5n1H_Jz6iAwHRG1B9MR8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjg0/NjAtMTUyODU4NDY5/MC01NjE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jr. Walker & the All Stars",
+      "title": "Shotgun",
+      "year": 1965,
+      "country": "us",
+      "blurb": "Sax ruvido dentro la fabbrica pop: la Motown più sudista che c'è.",
+      "startHere": false,
+      "id": "jr-walker-the-all-stars-shotgun",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/be/ba/99bebad3-1244-ccc0-4862-093e5df148dc/13UAAIM07323.rgb.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/shotgun/1611669231"
+    },
+    {
+      "artist": "The Marvelettes",
+      "title": "Please Mr. Postman",
+      "year": 1961,
+      "country": "us",
+      "blurb": "Il primo numero uno Motown: girl group ancora acerbo, già storico.",
+      "startHere": false,
+      "id": "the-marvelettes-please-mr-postman",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/nR63KQtH4uwk6oMSitOeeVRKw-5Z-z0tBvUIbSOrJ1I/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjMy/MTQtMTM0MzIzMjU2/Ni0xNjUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jackson 5",
+      "title": "ABC",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Bubblegum soul perfetto e un bambino prodigio che cambierà tutto.",
+      "startHere": false,
+      "id": "the-jackson-5-abc",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HkeiXDEwf8TmGsCvTAKE-4yiS2-0ALsHgZ88IEU3i3g/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDQ2/NzAtMTY1Mjk5MDI5/Mi02MTg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Four Tops",
+      "title": "Still Waters Run Deep",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Concept sommesso che anticipa What's Going On di un anno.",
+      "startHere": false,
+      "id": "four-tops-still-waters-run-deep",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/wp_wDn3yQrR6_qwd91F23tre9wFMvPBtos-9653PCAo/rs:fit/g:sm/q:90/h:503/w:503/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5ODM2/NS0xMjYwNjMyNzg0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Edwin Starr",
+      "title": "War & Peace",
+      "year": 1970,
+      "country": "us",
+      "blurb": "War: il ruggito politico della Motown, amato dalle piste northern.",
+      "startHere": false,
+      "id": "edwin-starr-war-peace",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-SHAPENQs5EbbVzGgyT2T_gyXkXeFrEuofNvKUTy2To/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjA5/MjktMTU4MDY0NTY2/OS05NTY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Major Lance",
+      "title": "The Very Best of Major Lance",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Chicago soul di Curtis Mayfield: divinità assoluta della scena northern.",
+      "startHere": false,
+      "id": "major-lance-the-very-best-of-major-lance",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Ooce_mr3bT8NZnOP0B2OsRgWtpdJfaN8CTpS48gQ32A/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDY3/MDktMTQ3MTIwNzAw/Mi01MDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "The Northern Soul Story Vol. 1: Twisted Wheel",
+      "year": 2007,
+      "country": "gb",
+      "blurb": "Antologia del culto britannico: rarità americane elette a religione da ballo.",
+      "startHere": false,
+      "id": "various-artists-the-northern-soul-story-vol-1-twisted-wheel",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/9b/97/dc/9b97dc98-6324-f394-2983-700d645d94e9/888880751997.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/the-northern-soul-story-vol-1-the-twisted-wheel/298046056"
+    }
+  ]
+}

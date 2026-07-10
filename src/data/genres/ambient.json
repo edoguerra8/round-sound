@@ -1,0 +1,335 @@
+{
+  "id": "ambient",
+  "title": "Ambient",
+  "family": "electronic",
+  "palette": {
+    "bg": "#fef5e7",
+    "accent": "#d68910",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Ambient: 23 album essenziali.",
+  "albums": [
+    {
+      "artist": "Brian Eno",
+      "title": "Ambient 1: Music for Airports",
+      "year": 1978,
+      "country": "gb",
+      "blurb": "Manifesto e battesimo dell'ambient: musica come luogo, non come evento",
+      "startHere": true,
+      "id": "brian-eno-ambient-1-music-for-airports",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/d41_s27jGX2hLNZvSlsMvpJgDf4nUBOemHgcWasA6Pk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODAw/NjgzLTE1NDIyODAy/MDktNjE4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Aphex Twin",
+      "title": "Selected Ambient Works Volume II",
+      "year": 1994,
+      "country": "gb",
+      "blurb": "Ambient come sogno lucido: 160 minuti sospesi, il capolavoro notturno di James",
+      "startHere": true,
+      "id": "aphex-twin-selected-ambient-works-volume-ii",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/kyuzMCchvpiODmAk1cp9ngUJdcWC5FdN4D60Ew2pbv8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/MTE1LTE3MjY2OTEy/OTktNzY0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Biosphere",
+      "title": "Substrata",
+      "year": 1997,
+      "country": "no",
+      "blurb": "Artico interiore: per il consenso critico la vetta dell'ambient isolazionista",
+      "startHere": true,
+      "id": "biosphere-substrata",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/QagPT8RJkNnKn8pTwW99y59mjoSJeGDhP8xvToMkBM0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDc5/MTgtMTc0ODI4ODEx/Ni04NDI1LnBuZw.jpeg"
+    },
+    {
+      "artist": "The Orb",
+      "title": "The Orb's Adventures Beyond the Ultraworld",
+      "year": 1991,
+      "country": "gb",
+      "blurb": "Ambient house definitivo: dub, campioni e umorismo cosmico da chill-out room",
+      "startHere": true,
+      "id": "the-orb-the-orb-s-adventures-beyond-the-ultraworld",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/g1p4otqxiPlZpCXL_dghnm9hUElsO7vB83lsgo11exo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDQ5/OTM3LTE1MDkyMDU5/ODItMTU5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Global Communication",
+      "title": "76:14",
+      "year": 1994,
+      "country": "gb",
+      "blurb": "Ambient techno inglese al suo apice: caldo, malinconico, perfettamente dosato",
+      "startHere": true,
+      "id": "global-communication-76-14",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/2cTV6eS4rvch-0yV3_Fb-QjZs0RgLrfjW0NW6z3VZSU/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNTUy/OS0xNDU3OTY0MTQ4/LTg0MzAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Brian Eno",
+      "title": "Discreet Music",
+      "year": 1975,
+      "country": "gb",
+      "blurb": "Sistemi generativi ante litteram: l'album che inventa il metodo ambient",
+      "startHere": false,
+      "id": "brian-eno-discreet-music",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/jwbvELBALF1CzHDUmR3z6bdFFMixA8t5unTUgcp5ouw/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzMz/OS0xMjcwMTQ5ODcx/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The KLF",
+      "title": "Chill Out",
+      "year": 1990,
+      "country": "gb",
+      "blurb": "Viaggio notturno immaginario nel Sud americano: ambient house come radiodramma",
+      "startHere": false,
+      "id": "the-klf-chill-out",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/bKvgXaPsSnp3H-YzgQgjfVaPUvYJbPum7hfdyp96ZvE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MzI0/LTE3NzI1MzY2MzEt/MTM0NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stars of the Lid",
+      "title": "The Tired Sounds of Stars of the Lid",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Droni orchestrali al rallentatore: quiete monumentale texana",
+      "startHere": false,
+      "id": "stars-of-the-lid-the-tired-sounds-of-stars-of-the-lid",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/-KtDH5gHu3Nabzz5yii7-ha-Bm3AGbPKgepisB_tA1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxOTA2/MDgtMTQ0NTAxMTQ4/NC05ODM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "William Basinski",
+      "title": "The Disintegration Loops",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Nastri che muoiono in loop: elegia accidentale divenuta monumento",
+      "startHere": false,
+      "id": "william-basinski-the-disintegration-loops",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/gSWDtwQKSzathh_tRsA2mUe7dYF_g3i386fyI3BjGbQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODAz/ODYtMTM1NDU0NzA2/MS0zOTg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gas",
+      "title": "Pop",
+      "year": 2000,
+      "country": "de",
+      "blurb": "Foresta e cassa dritta sepolta: il culmine del progetto ambient di Voigt",
+      "startHere": false,
+      "id": "gas-pop",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/bYoXZg0AxJncBf-ERBHjuOdSdvImF4GOYubFTEhr0UA/rs:fit/g:sm/q:90/h:250/w:252/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjIw/LTAwMS5qcGc.jpeg"
+    },
+    {
+      "artist": "Hiroshi Yoshimura",
+      "title": "Green",
+      "year": 1986,
+      "country": "jp",
+      "blurb": "Kankyo ongaku cristallina: il minimalismo ambientale giapponese riscoperto",
+      "startHere": false,
+      "id": "hiroshi-yoshimura-green",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/fNF_dS2yWnQa04dYjpQj64R1qjgPla8fjxX4Yn0zhMw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1OTYz/Mi0xNzYzMjg4ODAx/LTU4MTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Midori Takada",
+      "title": "Through the Looking Glass",
+      "year": 1983,
+      "country": "jp",
+      "blurb": "Percussioni e respiro: ambient organico giapponese, oggi culto assoluto",
+      "startHere": false,
+      "id": "midori-takada-through-the-looking-glass",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/b9_4DjTVwKM63KWJDC1n1PTFFMKqA0QCHSMO6WlbnNA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NzUz/NjQtMTQ4OTUxNjQ3/My01ODg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Caretaker",
+      "title": "Everywhere at the End of Time",
+      "year": 2019,
+      "country": "gb",
+      "blurb": "Sei stadi di demenza in musica: ballroom spettrale, concept estremo e amato",
+      "startHere": false,
+      "id": "the-caretaker-everywhere-at-the-end-of-time",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/VqRTdv81ZGiLcgQAnGTRXr18g2VlUfVpWM7zj0gAvsA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwODg1/NzYtMTQ3NDU3MTEx/Ny0yODUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Brian Eno",
+      "title": "Ambient 4: On Land",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "Paesaggi memoriali più che musica: l'ambient si fa geografia oscura",
+      "startHere": false,
+      "id": "brian-eno-ambient-4-on-land",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/j7KZgePVXpyCs8typa6pEb_7VFtyQL8aaaPzACoUsB8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzEy/LTEzNDUwMDAxMTct/OTYyOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Harold Budd & Brian Eno",
+      "title": "Ambient 2: The Plateaux of Mirror",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Piano sospeso nel riverbero: la via lirica e impressionista all'ambient",
+      "startHere": false,
+      "id": "harold-budd-brian-eno-ambient-2-the-plateaux-of-mirror",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Z9nKuADLeuUa9HTn1_-z5e26ropvTuxSKDLpy4_CvNs/rs:fit/g:sm/q:90/h:388/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjc2/MzUtMTI5Mzk3MzE5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Future Sound of London",
+      "title": "Lifeforms",
+      "year": 1994,
+      "country": "gb",
+      "blurb": "Ecosistema sintetico lussureggiante: l'ambient come biologia immaginaria",
+      "startHere": false,
+      "id": "the-future-sound-of-london-lifeforms",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/N7RbDe4TT1GUFgQjTBuRTL40Ex-Bn2hbPzJzz8ktJhw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNjct/MTI2NjM2Mzc5NC5q/cGVn.jpeg"
+    },
+    {
+      "artist": "Stars of the Lid",
+      "title": "And Their Refinement of the Decline",
+      "year": 2007,
+      "country": "us",
+      "blurb": "Il gemello crepuscolare di Tired Sounds: dissolvenza infinita",
+      "startHere": false,
+      "id": "stars-of-the-lid-and-their-refinement-of-the-decline",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/lv_vCZQ1mWXC0crpujhsy1691IkYJjtZ2CASt6_CgfQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1Mzgw/MC0xMzUzMjk0MDcy/LTY0NTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Susumu Yokota",
+      "title": "Sakura",
+      "year": 2000,
+      "country": "jp",
+      "blurb": "Loop delicati tra ambient e folklore: il giardino segreto di Yokota",
+      "startHere": false,
+      "id": "susumu-yokota-sakura",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/9GN3ZDIJZhXqCJ0GJFyTglAOWYkr7YoNYu4VhyBZBgo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTIz/LTE3Nzk4NTQxODct/OTQ3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Steve Roach",
+      "title": "Structures from Silence",
+      "year": 1984,
+      "country": "us",
+      "blurb": "Respiro sintetico lentissimo: pietra angolare dell'ambient americano",
+      "startHere": false,
+      "id": "steve-roach-structures-from-silence",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/6pFY9bD7zXgzc1E6pbBlSBNmzOobfPEAlbkLP8ClLoc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODg0/NTMtMTU2MjQzMTMz/NS02MDk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Laraaji",
+      "title": "Ambient 3: Day of Radiance",
+      "year": 1980,
+      "country": "us",
+      "blurb": "Zither trattata da Eno: l'unico capitolo luminoso e ritmico della serie",
+      "startHere": false,
+      "id": "laraaji-ambient-3-day-of-radiance",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/cNRY79X-eCI1vJVyN-s4aooWfsQgRgWp3ao9R_eujE4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNTc4/NDItMTczODA3MjEy/Ny02NzcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Éliane Radigue",
+      "title": "Trilogie de la Mort",
+      "year": 1998,
+      "country": "fr",
+      "blurb": "Tre ore di ARP 2500: il drone come pratica spirituale, severità totale",
+      "startHere": false,
+      "id": "eliane-radigue-trilogie-de-la-mort",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/ZWgixQ-AtHkQYHBtKp6krCkbmCUEnw0emHG9X-Kzq3I/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTcz/MS0xMjM0NzAwMDYx/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pauline Oliveros",
+      "title": "Deep Listening",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Registrato in una cisterna: l'ascolto profondo fatto disciplina",
+      "startHere": false,
+      "id": "pauline-oliveros-deep-listening",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/Z2MqMNhU98HEK_9VdZEZg3vRDV01rEGVBAp4LkYNpls/rs:fit/g:sm/q:90/h:463/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDQ2/NjgwLTE2MDI0OTAy/NjktNTQ5OC5wbmc.jpeg"
+    },
+    {
+      "artist": "Tim Hecker",
+      "title": "Harmony in Ultraviolet",
+      "year": 2006,
+      "country": "ca",
+      "blurb": "Drone digitale corroso: l'ambient dell'era del laptop al massimo peso",
+      "startHere": false,
+      "id": "tim-hecker-harmony-in-ultraviolet",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/Y8XNPJQoY_U6T6K-5pnc2xQFeH-OmOfx6LpjkaQd0kE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTg5/NjktMTQyNzA0OTEy/OC0xODQwLmpwZWc.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "electro",
+  "title": "Electro",
+  "family": "electronic",
+  "palette": {
+    "bg": "#f4ecf7",
+    "accent": "#8e44ad",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Electro: 15 album essenziali.",
+  "albums": [
+    {
+      "artist": "Kraftwerk",
+      "title": "Trans-Europe Express",
+      "year": 1977,
+      "country": "de",
+      "blurb": "L'Europa in movimento: l'album che fonda electro, techno e hip-hop macchinico",
+      "startHere": true,
+      "id": "kraftwerk-trans-europe-express",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/06z4YSKmOhod6o_BWaIlZGESNJ7mcyrs1HtlM9jz0Bw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTI2/LTEzNTMxNTU0NTkt/NzcxNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kraftwerk",
+      "title": "The Man-Machine",
+      "year": 1978,
+      "country": "de",
+      "blurb": "Il robot-pop perfetto: ogni traccia un archetipo dell'elettronica a venire",
+      "startHere": true,
+      "id": "kraftwerk-the-man-machine",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ivDqktuYnTeUTz_pyaW8F8aSnhWP3PZJOhcghy0iXnQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTgz/MzQtMTM3MzgwOTY5/My02MDYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kraftwerk",
+      "title": "Computer World",
+      "year": 1981,
+      "country": "de",
+      "blurb": "Preveggenza assoluta: il mondo digitale descritto prima che esistesse",
+      "startHere": true,
+      "id": "kraftwerk-computer-world",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DSyoPJcUZLEQPR8-mSio96Czq06iXFH9bxAEI7JYQQI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzAw/LTEyMjExNDI4NjAu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Cybotron",
+      "title": "Enter",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Atkins e Davis: Clear è la pietra di fondazione di Detroit",
+      "startHere": true,
+      "id": "cybotron-enter",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/9RrL7Qy-svWWn8QDrmYw9uZv-izDgqs61qcHswLwfBA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDc2/MjgtMTI5NjY2Nzcy/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Drexciya",
+      "title": "Neptune's Lair",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Mitologia sottomarina e funk macchinico: l'electro come mondo segreto",
+      "startHere": false,
+      "id": "drexciya-neptune-s-lair",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/3r9oawa7UvEN3gRqME_r-v5McdedJ8rbyyEYzoJWxLo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODY2/LTE1NDE0MzA3ODct/NzM3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Other People Place",
+      "title": "Lifestyles of the Laptop Café",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Stinson in modalità intima: l'electro più caldo e malinconico mai inciso",
+      "startHere": false,
+      "id": "the-other-people-place-lifestyles-of-the-laptop-cafe",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/wb_vMaRYORFbCDfaU40Sm4ajN9jXZ7Jo5CD3xZbOjJE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3OTcy/NTItMTQ4ODkzNjA4/NC0xMDc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dopplereffekt",
+      "title": "Gesamtkunstwerk",
+      "year": 1999,
+      "country": "de",
+      "blurb": "Scienza fredda e demografia: minimalismo electro di culto assoluto",
+      "startHere": false,
+      "id": "dopplereffekt-gesamtkunstwerk",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/SeSUtyHcxM44soiM2Ld4b6qe6-crcI4r1S3EIKbNzU8/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NS0x/MzY4OTE0NzcyLTY3/NzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Yellow Magic Orchestra",
+      "title": "Solid State Survivor",
+      "year": 1979,
+      "country": "jp",
+      "blurb": "Il technopop giapponese al vertice: Behind the Mask e oltre",
+      "startHere": false,
+      "id": "yellow-magic-orchestra-solid-state-survivor",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/yVUURxu2qtLrC3UxAmRbkjlOduooSj_4FnUGKEKieZw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTEz/ODEtMTU1NzQyOTc1/Mi00OTI1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Drexciya",
+      "title": "Harnessed the Storm",
+      "year": 2002,
+      "country": "us",
+      "blurb": "L'ultimo grande atto drexciyano: tempeste elettroniche in purezza",
+      "startHere": false,
+      "id": "drexciya-harnessed-the-storm",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/dy1_I5p2bNgRDsIMSjph4VNtvc9JK2nDKucw490CmWY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODEy/LTE0MTMxNDgxNTUt/MjUzOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Yellow Magic Orchestra",
+      "title": "BGM",
+      "year": 1981,
+      "country": "jp",
+      "blurb": "La svolta cupa e sperimentale: la TR-808 debutta su disco",
+      "startHere": false,
+      "id": "yellow-magic-orchestra-bgm",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/s8SoN0wui4Lv7GJf9KgB2fBir3DnFoXnVP-s5VWNbjs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDcx/NzUtMTQwMDA2MDkw/NC01MTYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ryuichi Sakamoto",
+      "title": "B-2 Unit",
+      "year": 1980,
+      "country": "jp",
+      "blurb": "Riot in Lagos anticipa l'electro di anni: laboratorio solista radicale",
+      "startHere": false,
+      "id": "ryuichi-sakamoto-b-2-unit",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/mfvJKV74k6SqFqXdyC7WgDqlU983QV3le8yjjwS8FmY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTMy/MS0xMjAyNTY1Mzcw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Anthony Rother",
+      "title": "Sex with the Machines",
+      "year": 1997,
+      "country": "de",
+      "blurb": "La rinascita europea dell'electro: vocoder e paranoia digitale",
+      "startHere": false,
+      "id": "anthony-rother-sex-with-the-machines",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5QfvG7nRr2MYk2YyHuV0iZgS3JPCg3isMphMuHDUkY4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NDct/MTEyNzkwNjE2NC5q/cGVn.jpeg"
+    },
+    {
+      "artist": "Jonzun Crew",
+      "title": "Lost in Space",
+      "year": 1983,
+      "country": "us",
+      "blurb": "P-funk trasferito nello spazio: vocoder e casse dritte da block party",
+      "startHere": false,
+      "id": "jonzun-crew-lost-in-space",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/J8pe8Mvd_7J8aJRE-A2vYJL08tFAbY6e8hjxl1cvSE0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTc4/LTE1NTIzNDk4ODIt/OTgyMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Aux 88",
+      "title": "Xeo-Genetic",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Detroit techno-bass: la seconda generazione electro della Motor City",
+      "startHere": false,
+      "id": "aux-88-xeo-genetic",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3JjZCo1-2lBqGP8Hz0JC7ZXgPO9e-GinI1INhULPwBA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDk2/LTE1ODU0ODcyNDIt/NTY5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "AAVV",
+      "title": "Street Sounds Crucial Electro",
+      "year": 1984,
+      "country": "gb",
+      "blurb": "La compilation che ha insegnato l'electro all'Inghilterra",
+      "startHere": false,
+      "id": "aavv-street-sounds-crucial-electro",
+      "grid": {
+        "col": 5,
+        "row": 3
+      }
+    }
+  ]
+}

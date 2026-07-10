@@ -1,0 +1,291 @@
+{
+  "id": "outlaw-country",
+  "title": "Outlaw Country",
+  "family": "folk",
+  "palette": {
+    "bg": "#eafaf1",
+    "accent": "#27ae60",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Outlaw Country: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Various Artists",
+      "title": "Wanted! The Outlaws",
+      "year": 1976,
+      "country": "xx",
+      "blurb": "La compilation manifesto: primo album country di platino",
+      "startHere": true,
+      "id": "various-artists-wanted-the-outlaws",
+      "grid": {
+        "col": 1,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Kris Kristofferson",
+      "title": "Kristofferson",
+      "year": 1970,
+      "country": "xx",
+      "blurb": "Il songbook che cambia la scrittura country: Bobby McGee e Sunday Mornin'",
+      "startHere": true,
+      "id": "kris-kristofferson-kristofferson",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/UvlWU5SGCZg1phSX5-WrNAM4H0MFIhIdPeQdldB0QPo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NzU5/MzktMTU4ODA3OTY2/Ny0xNDEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sturgill Simpson",
+      "title": "Metamodern Sounds in Country Music",
+      "year": 2014,
+      "country": "xx",
+      "blurb": "L'outlaw revival psichedelico: Waylon incontra la DMT",
+      "startHere": true,
+      "id": "sturgill-simpson-metamodern-sounds-in-country-music",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/zjR4eo7KHee50U5Ysw6DIc_Cd7qRd1aiJBhc-7LH4sA/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Nzcz/ODUtMTQwMDA4MTY1/OS03NTUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Willie Nelson",
+      "title": "Shotgun Willie",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Willie molla Nashville per Austin: la libertà comincia qui",
+      "startHere": false,
+      "id": "willie-nelson-shotgun-willie",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/fn6Q5zj6BE3l49aqJKcDC6BbLICBhrDk0ep4ekhIN6U/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjQw/MTQ1LTE2MTg5NDM3/NzYtNDcyOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Willie Nelson",
+      "title": "Phases and Stages",
+      "year": 1974,
+      "country": "xx",
+      "blurb": "Concept sul divorzio raccontato da entrambe le parti: scrittura sopraffina",
+      "startHere": false,
+      "id": "willie-nelson-phases-and-stages",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1EuoRruWbHo9ByDuXwlwodV5ihEid8xjO1lKmGswYtk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDQ5/MzkzLTE3MTM3MTg3/NjMtMjA1OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Waylon Jennings",
+      "title": "Dreaming My Dreams",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Il Waylon più profondo, tra mito di Hank e disincanto",
+      "startHere": false,
+      "id": "waylon-jennings-dreaming-my-dreams",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/yzZX-Fl4tfnS9tp9aLNLuySV4TBPC7xWOgOveHrWpdg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjU2/NzM4LTE2MzAyNjk3/ODEtNjY1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Billy Joe Shaver",
+      "title": "Old Five and Dimers Like Me",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Il poeta texano grezzo che ha scritto il vocabolario outlaw",
+      "startHere": false,
+      "id": "billy-joe-shaver-old-five-and-dimers-like-me",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/XRO6_XHA10EuAy5cNjHb8R3HYxgjXgra9m0DTQTjRAM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NjMy/MjctMTU0MzUxMDU4/Ny00NDQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Guy Clark",
+      "title": "Old No. 1",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Artigianato texano perfetto: ogni canzone una piccola sceneggiatura",
+      "startHere": false,
+      "id": "guy-clark-old-no-1",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/o6v5cdJatsLcKNkdnZWCxnPC3sAeMZ1qqi53axqRsLs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5ODEz/NzgtMTYzMzUxNjgz/NS0yODU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jerry Jeff Walker",
+      "title": "Viva Terlingua",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Il live-in-studio che cattura lo spirito gonzo di Austin",
+      "startHere": false,
+      "id": "jerry-jeff-walker-viva-terlingua",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/60tyH3kKSisrWsJCxvPOsKAMehzntMj-Ut_w_U8i1IY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MTY1/MjYtMTQ0NTM4Njk5/OC01NTk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Waylon Jennings",
+      "title": "Lonesome On'ry and Mean",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Il primo Waylon a briglie sciolte fuori dal controllo RCA",
+      "startHere": false,
+      "id": "waylon-jennings-lonesome-on-ry-and-mean",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/vsFxbNwkntVgRjSrxbdH5tI3ik0BMA1s-9y2bJNfpcc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDM5/NDAtMTQ5NTUyMTQ2/NS0zNzkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Willie Nelson",
+      "title": "Stardust",
+      "year": 1978,
+      "country": "xx",
+      "blurb": "Standard americani cantati da Willie: azzardo diventato classico",
+      "startHere": false,
+      "id": "willie-nelson-stardust",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/9K_Rsgvu2r8W7hdvdDSxCKu7ngmiOB58wJuYinwaMH0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNjM2/Ny0xNjIzMjgwNDQ1/LTY5ODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Kris Kristofferson",
+      "title": "The Silver Tongued Devil and I",
+      "year": 1971,
+      "country": "xx",
+      "blurb": "Il secondo capitolo del songwriter, più teatrale e notturno",
+      "startHere": false,
+      "id": "kris-kristofferson-the-silver-tongued-devil-and-i",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/faEaFp80Ozy9YDcLmC7EOVGuKkDa55NzlcQyJ8acb7A/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjY2/NTAtMTcyOTUyMDg2/NS03NDI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Terry Allen",
+      "title": "Lubbock (on Everything)",
+      "year": 1979,
+      "country": "xx",
+      "blurb": "Concept beffardo sul Texas: culto assoluto della scena di Lubbock",
+      "startHere": false,
+      "id": "terry-allen-lubbock-on-everything",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/k3_-Xmn4Oab78RAz-hVTwQ7ZqfS7H5St1jOYpfT59EI/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxODYx/NTktMTQ3NjI5Mzgx/Ny02MTEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "David Allan Coe",
+      "title": "Once Upon a Rhyme",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Il più imprevedibile degli outlaw nel suo disco più a fuoco",
+      "startHere": false,
+      "id": "david-allan-coe-once-upon-a-rhyme",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/EyTt2BGLBKABgdSt4e5cBMTaXjSgusXH8ZRGFCdgoz8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTgw/NjE2LTE0OTM0ODQw/NjItMzM1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Johnny Paycheck",
+      "title": "Take This Job and Shove It",
+      "year": 1977,
+      "country": "xx",
+      "blurb": "L'inno operaio dell'outlaw più autenticamente criminale",
+      "startHere": false,
+      "id": "johnny-paycheck-take-this-job-and-shove-it",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/AxCdBZWKIcBS7XBJXsm5WtNh6_P9gGmeZJpW8-SwWro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjM3/MTQtMTQ1Mzg1MTk1/Ni0yNDEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bobby Bare",
+      "title": "Lullabys Legends and Lies",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Le storie di Shel Silverstein: l'outlaw dal lato narrativo e ironico",
+      "startHere": false,
+      "id": "bobby-bare-lullabys-legends-and-lies",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/sc2OAKRpiu86zBm-6l-_OhM9YQ0RAJwL0GnMTLlm9Mk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTQ5/OTAtMTMyNjM3NzY4/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jessi Colter",
+      "title": "I'm Jessi Colter",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "La voce femminile del movimento: I'm Not Lisa",
+      "startHere": false,
+      "id": "jessi-colter-i-m-jessi-colter",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/5GWybnmthXpz3zJbJMBsYWlRGrHCuio1E7MDhuQmRco/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5MzQz/MC0xNDA2MjYwNzc4/LTg5NjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Hank Williams Jr.",
+      "title": "Whiskey Bent and Hell Bound",
+      "year": 1979,
+      "country": "xx",
+      "blurb": "Il figlio di Hank trova la sua via tra outlaw e southern rock",
+      "startHere": false,
+      "id": "hank-williams-jr-whiskey-bent-and-hell-bound",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/mRarx1buk8onfcoVNCCUja-IXAU2qTisNaljC-NtuhY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjcx/MjEtMTQ1NTQyNjg0/MS0xNzAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Flatlanders",
+      "title": "More a Legend Than a Band",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Inciso nel 1972: Gilmore, Ely e Hancock inventano l'Austin sound",
+      "startHere": false,
+      "id": "the-flatlanders-more-a-legend-than-a-band",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Chris Stapleton",
+      "title": "Traveller",
+      "year": 2015,
+      "country": "xx",
+      "blurb": "Voce soul e scrittura solida riportano l'outlaw in classifica",
+      "startHere": false,
+      "id": "chris-stapleton-traveller",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Zy5maS7zfsB30DpDLbpkWKaaRUiOB7zqaV9go1VrwDQ/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTg3/MDQtMTUzNTExNjY2/NC01NjIyLmpwZWc.jpeg"
+    }
+  ]
+}

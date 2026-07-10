@@ -1,0 +1,275 @@
+{
+  "id": "classicismo",
+  "title": "Classicismo",
+  "family": "classical",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Classicismo: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Sinfonie n.5 e 7 (Carlos Kleiber, Wiener Philharmoniker)",
+      "year": 1974,
+      "country": "xx",
+      "blurb": "Forse il disco d'orchestra più celebrato di sempre: elettricità pura.",
+      "startHere": true,
+      "id": "ludwig-van-beethoven-sinfonie-n-5-e-7-carlos-kleiber-wiener-philharmoniker",
+      "grid": {
+        "col": 1,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Sinfonia n.9 (Furtwängler, Bayreuth 1951)",
+      "year": 1951,
+      "country": "de",
+      "blurb": "La Nona come rito: imperfetta, immensa, mai eguagliata.",
+      "startHere": true,
+      "id": "ludwig-van-beethoven-sinfonia-n-9-furtwangler-bayreuth-1951",
+      "grid": {
+        "col": 2,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Wolfgang Amadeus Mozart",
+      "title": "Sinfonie n.40 e 41 (Karl Böhm, Berliner Philharmoniker)",
+      "year": 1962,
+      "country": "xx",
+      "blurb": "Il Mozart sinfonico classico per eccellenza: proporzione e gravità.",
+      "startHere": true,
+      "id": "wolfgang-amadeus-mozart-sinfonie-n-40-e-41-karl-bohm-berliner-philharmoniker",
+      "grid": {
+        "col": 3,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Sonate Patetica, Chiaro di luna, Appassionata (Wilhelm Kempff)",
+      "year": 1965,
+      "country": "de",
+      "blurb": "Il punto d'ingresso ideale: Kempff umano, cantabile, saggio.",
+      "startHere": true,
+      "id": "ludwig-van-beethoven-sonate-patetica-chiaro-di-luna-appassionata-wilhelm-kempff",
+      "grid": {
+        "col": 4,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Le ultime Sonate op.101-111 (Maurizio Pollini)",
+      "year": 1977,
+      "country": "it",
+      "blurb": "Rigore assoluto sul Beethoven estremo: incisione epocale DG.",
+      "startHere": false,
+      "id": "ludwig-van-beethoven-le-ultime-sonate-op-101-111-maurizio-pollini",
+      "grid": {
+        "col": 5,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Wolfgang Amadeus Mozart",
+      "title": "Concerti per pianoforte n.20 e 27 (Clifford Curzon, Britten)",
+      "year": 1970,
+      "country": "xx",
+      "blurb": "Curzon e Britten: il Mozart pianistico più poetico su disco.",
+      "startHere": false,
+      "id": "wolfgang-amadeus-mozart-concerti-per-pianoforte-n-20-e-27-clifford-curzon-britten",
+      "grid": {
+        "col": 1,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Franz Joseph Haydn",
+      "title": "Sinfonie Londinesi (Colin Davis, Concertgebouw)",
+      "year": 1981,
+      "country": "xx",
+      "blurb": "Arguzia e grandezza in equilibrio: il ciclo londinese di riferimento.",
+      "startHere": false,
+      "id": "franz-joseph-haydn-sinfonie-londinesi-colin-davis-concertgebouw",
+      "grid": {
+        "col": 2,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Franz Joseph Haydn",
+      "title": "Quartetti op.76 (Quatuor Mosaïques)",
+      "year": 1999,
+      "country": "xx",
+      "blurb": "Su strumenti d'epoca: il quartetto haydniano come pura civiltà.",
+      "startHere": false,
+      "id": "franz-joseph-haydn-quartetti-op-76-quatuor-mosaiques",
+      "grid": {
+        "col": 3,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Sinfonia n.3 Eroica (Otto Klemperer, Philharmonia)",
+      "year": 1959,
+      "country": "de",
+      "blurb": "Granito e architettura: l'Eroica come monumento morale.",
+      "startHere": false,
+      "id": "ludwig-van-beethoven-sinfonia-n-3-eroica-otto-klemperer-philharmonia",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/AG5dtbOtg9Ss0OQFWPLF542j1H_qG9KqkoCjwWpr7lI/rs:fit/g:sm/q:90/h:462/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMDIy/NDMtMTY2NjM4NjQy/Mi01MTY1LnBuZw.jpeg"
+    },
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Concerto per pianoforte n.5 Imperatore (Fleisher, Szell)",
+      "year": 1961,
+      "country": "us",
+      "blurb": "Fleisher e Szell: precisione americana e fuoco autentico.",
+      "startHere": false,
+      "id": "ludwig-van-beethoven-concerto-per-pianoforte-n-5-imperatore-fleisher-szell",
+      "grid": {
+        "col": 5,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Quartetti tardi (Quartetto Italiano)",
+      "year": 1969,
+      "country": "it",
+      "blurb": "Gli ultimi quartetti con bellezza di suono ineguagliata.",
+      "startHere": false,
+      "id": "ludwig-van-beethoven-quartetti-tardi-quartetto-italiano",
+      "grid": {
+        "col": 1,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Wolfgang Amadeus Mozart",
+      "title": "Sonate per pianoforte (Mitsuko Uchida)",
+      "year": 1987,
+      "country": "jp",
+      "blurb": "Integrale di riferimento moderna: tocco perlaceo, intelligenza teatrale.",
+      "startHere": false,
+      "id": "wolfgang-amadeus-mozart-sonate-per-pianoforte-mitsuko-uchida",
+      "grid": {
+        "col": 2,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Wolfgang Amadeus Mozart",
+      "title": "Concerto per clarinetto (Martin Fröst)",
+      "year": 2003,
+      "country": "se",
+      "blurb": "Il canto autunnale K622 in una lettura moderna di rara morbidezza.",
+      "startHere": false,
+      "id": "wolfgang-amadeus-mozart-concerto-per-clarinetto-martin-frost",
+      "grid": {
+        "col": 3,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Wolfgang Amadeus Mozart",
+      "title": "Serenata Gran Partita (Orpheus Chamber Orchestra)",
+      "year": 1986,
+      "country": "us",
+      "blurb": "I fiati mozartiani senza direttore: conversazione perfetta.",
+      "startHere": false,
+      "id": "wolfgang-amadeus-mozart-serenata-gran-partita-orpheus-chamber-orchestra",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2gpdzF9gmF96WGvKX5jESUEYld2ZhJoxTE4BEro5b20/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDQw/Mzg2LTE2MjI5OTg3/OTYtOTg3Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wolfgang Amadeus Mozart",
+      "title": "Quartetti dedicati a Haydn (Quartetto Italiano)",
+      "year": 1970,
+      "country": "it",
+      "blurb": "Il dialogo tra i due padri del quartetto, in suono levigato.",
+      "startHere": false,
+      "id": "wolfgang-amadeus-mozart-quartetti-dedicati-a-haydn-quartetto-italiano",
+      "grid": {
+        "col": 5,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Franz Joseph Haydn",
+      "title": "Concerti per violoncello (Rostropovich, ASMF)",
+      "year": 1975,
+      "country": "ru",
+      "blurb": "Slancio e canto: i due concerti in versione irresistibile.",
+      "startHere": false,
+      "id": "franz-joseph-haydn-concerti-per-violoncello-rostropovich-asmf",
+      "grid": {
+        "col": 1,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Concerto per violino (Jascha Heifetz, Munch)",
+      "year": 1955,
+      "country": "us",
+      "blurb": "Tecnica sovrumana al servizio della classicità.",
+      "startHere": false,
+      "id": "ludwig-van-beethoven-concerto-per-violino-jascha-heifetz-munch",
+      "grid": {
+        "col": 2,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Ludwig van Beethoven",
+      "title": "Trio Arciduca (Beaux Arts Trio)",
+      "year": 1965,
+      "country": "us",
+      "blurb": "Equilibrio cameristico esemplare sul trio più nobile.",
+      "startHere": false,
+      "id": "ludwig-van-beethoven-trio-arciduca-beaux-arts-trio",
+      "grid": {
+        "col": 3,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Luigi Boccherini",
+      "title": "Musica notturna delle strade di Madrid (Savall)",
+      "year": 2005,
+      "country": "es",
+      "blurb": "Il Boccherini pittorico e notturno: Savall lo rende cinema.",
+      "startHere": false,
+      "id": "luigi-boccherini-musica-notturna-delle-strade-di-madrid-savall",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Carl Philipp Emanuel Bach",
+      "title": "Sinfonie (Akademie für Alte Musik Berlin)",
+      "year": 1995,
+      "country": "de",
+      "blurb": "Lo Sturm und Drang del figlio ribelle: scarti armonici sorprendenti.",
+      "startHere": false,
+      "id": "carl-philipp-emanuel-bach-sinfonie-akademie-fur-alte-musik-berlin",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "vaporwave-chillwave",
+  "title": "Vaporwave & Chillwave",
+  "family": "electronic",
+  "palette": {
+    "bg": "#f5eef8",
+    "accent": "#9b59b6",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Vaporwave & Chillwave: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Macintosh Plus",
+      "title": "Floral Shoppe",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Diana Ross rallentata e plazas virtuali: l'icona assoluta della vaporwave",
+      "startHere": true,
+      "id": "macintosh-plus-floral-shoppe",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/8B1SWQWeuTuzBEPkWbFIGxvf5zo0qJ2J5uRdo7LOPXw/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDY1/MzEtMTQ4NzI3OTUx/MS00Nzg2LnBuZw.jpeg"
+    },
+    {
+      "artist": "Chuck Person",
+      "title": "Chuck Person's Eccojams Vol. 1",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Lopatin inventa l'eccojam: il loop nostalgico come teoria del pop",
+      "startHere": true,
+      "id": "chuck-person-chuck-person-s-eccojams-vol-1",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/CpXzrzASHZmC25I687fRRG1Ai3PKOFiwOfw7-19Qi68/rs:fit/g:sm/q:90/h:353/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTc1/NzItMTUxMzc3Njk3/Mi0yNjU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Toro y Moi",
+      "title": "Causers of This",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Il chillwave in forma d'autore: funk sfocato e memoria estiva",
+      "startHere": true,
+      "id": "toro-y-moi-causers-of-this",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/FrtgEIC4FApzxzw1A1bTTqGNC8a8-Dn76ewuxnFE0dk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzU5/NjQtMTI2NjMxNjY3/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Washed Out",
+      "title": "Within and Without",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Il chillwave in alta definizione: languore estivo da copertina",
+      "startHere": true,
+      "id": "washed-out-within-and-without",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/QLqYpfvI-lXLwc3BcPKGY9eZ5V1Ah1fDmNboGXkD4Ik/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODUy/MjctMTQ5ODA1ODEx/MS05NDE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Ferraro",
+      "title": "Far Side Virtual",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Suonerie e capitalismo Muzak: l'album concettuale che divise The Wire",
+      "startHere": false,
+      "id": "james-ferraro-far-side-virtual",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0te90O2C7UueHjEO5mgKl1mGsU7ddyrdHQjPpCKzF3Y/rs:fit/g:sm/q:90/h:499/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTI2/NjItMTM0ODU2NTU3/MS0yNjAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Saint Pepsi",
+      "title": "Hit Vibes",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Future funk al massimo splendore: la disco giapponese rimessa in pista",
+      "startHere": false,
+      "id": "saint-pepsi-hit-vibes",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/7Jnc6RXe_7f0LkABUJM2cFItMcOMo3tAqLk-rCu8Mok/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3Mzcz/MjUtMTQ0MDU1NjE1/OC02NTc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blank Banshee",
+      "title": "Blank Banshee 0",
+      "year": 2012,
+      "country": "ca",
+      "blurb": "Vaportrap: la vaporwave incontra la 808, svolta fondamentale",
+      "startHere": false,
+      "id": "blank-banshee-blank-banshee-0",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/40sV_1xCGcxityJ8fP_ln93kRotutIByLsBq1-zDVUI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjI2/NzQzLTE1MzExNzM2/NDItNTI0OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "2814",
+      "title": "Birth of a New Day",
+      "year": 2015,
+      "country": "gb",
+      "blurb": "Dreampunk: la città notturna e piovosa come stato d'animo",
+      "startHere": false,
+      "id": "2814-birth-of-a-new-day",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/nc5hL0EVakJyJBg86jIB3AEeib1ZHfhCVYqdhQUuQbM/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzQ4/NjgzLTE1NzI3OTUw/OTQtMjEwMC5wbmc.jpeg"
+    },
+    {
+      "artist": "death's dynamic shroud.wmv",
+      "title": "I'll Try Living Like This",
+      "year": 2015,
+      "country": "us",
+      "blurb": "K-pop frantumato e sentimentale: la seconda ondata al vertice",
+      "startHere": false,
+      "id": "death-s-dynamic-shroud-wmv-i-ll-try-living-like-this",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Fst1IVyfDwY75tH1NsYSHbih4z_sDOXQUodlaMEANtA/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MTk4/MjgtMTQ3MTQ3NTg1/MC05MzgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Clanton",
+      "title": "Slide",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Dalla vaporwave al pop d'autore: la scena esce dall'anonimato",
+      "startHere": false,
+      "id": "george-clanton-slide",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/7yjnUoSzbE-et9-YQyz46bKdxGXaJ4qsoz49n3n4IoQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDg0/MDc5LTE1MzYxOTA1/NzAtNDM0MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Neon Indian",
+      "title": "Psychic Chasms",
+      "year": 2009,
+      "country": "us",
+      "blurb": "Synth sbrindellati e hook pop: l'estate 2009 dell'hypnagogia",
+      "startHere": false,
+      "id": "neon-indian-psychic-chasms",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3cbsRvnr91w8Ta53Y0xo8h0p4BZ1M58ldlHyymQkWf8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTgy/MDgtMTI2NzY2NTky/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nmesh",
+      "title": "Dream Sequins",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Collage vaporwave massimalista: il lato plunderfonico e onirico",
+      "startHere": false,
+      "id": "nmesh-dream-sequins",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/g13xK_sypF2YI0qY720oxo_5OW9_hH1z0rM_FM6-gtw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTU4/Mzk0LTE2MTkxMjYz/MjItMjgzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Memory Tapes",
+      "title": "Seek Magic",
+      "year": 2009,
+      "country": "us",
+      "blurb": "Chillwave della prima ora: dream pop in cassetta",
+      "startHere": false,
+      "id": "memory-tapes-seek-magic",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2_G1xD1cSNe2EylKLqZ0TPdGhQ2mEBNmo3Ex2d8MGDs/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTYz/ODYtMTY0NzU5MDEx/NS01ODY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tycho",
+      "title": "Dive",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Il ramo pulito e strumentale: ambient-chill da tramonto",
+      "startHere": false,
+      "id": "tycho-dive",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/m5xNX9GbyOcWpYsrWCSWnPCJZ_TjndqClvLdVqNDMq4/rs:fit/g:sm/q:90/h:540/w:540/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTIw/NzAtMTMxOTg2NDYz/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Blank Banshee",
+      "title": "Blank Banshee 1",
+      "year": 2013,
+      "country": "ca",
+      "blurb": "La conferma vaportrap: più nitido, più freddo",
+      "startHere": false,
+      "id": "blank-banshee-blank-banshee-1",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/EDQKBLlZE_9YAuVu8OjnX5nmMasdvWmqFICbduRKpGw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjM4/OTkwLTE1MzExNzM4/NTctMzIxNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Windows96",
+      "title": "One Hundred Mornings",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Vaporwave tarda e melodica: nostalgia senza citazionismo",
+      "startHere": false,
+      "id": "windows96-one-hundred-mornings",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/J9NXwxKOKptuQCDfJ54S3JusvDwxpZ7IYN_mnmi9nBo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDgx/NjY0LTE1NjExNDcy/MTgtMjAzNC5wbmc.jpeg"
+    },
+    {
+      "artist": "MACROSS 82-99",
+      "title": "SAILORWAVE",
+      "year": 2013,
+      "country": "mx",
+      "blurb": "Future funk otaku: city pop e anime in pista",
+      "startHere": false,
+      "id": "macross-82-99-sailorwave",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/AAzCxM2qYYr7j8YIgMIWcMXRLcCLBmbHnaOJleIMtUA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzE0/NTc1LTE1MTA5NTE2/NTEtNzgzMi5wbmc.jpeg"
+    },
+    {
+      "artist": "Yung Bae",
+      "title": "Bae",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Disco giapponese loopata: il future funk più festoso",
+      "startHere": false,
+      "id": "yung-bae-bae",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/3loYzEGfU9BeTxnTtYev3GT3FoSMoZhjbU3Kzr93TP8/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzM4/NjQzLTE3Mzk4Njg5/NDYtNDg2My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Internet Club",
+      "title": "Redefining the Workplace",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Vaporwave da ufficio: Vektroid e l'estetica corporate pura",
+      "startHere": false,
+      "id": "internet-club-redefining-the-workplace",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/PEjTuGABjFxIT039voCFqElAAc2HJJFDZSxF4DTCN7k/rs:fit/g:sm/q:90/h:417/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDM2/MDMzLTE2MDMyNjY5/MzEtMjA4Ny5wbmc.jpeg"
+    },
+    {
+      "artist": "Infinity Frequencies",
+      "title": "Computer Death",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Broken transmission: la vaporwave come lutto digitale",
+      "startHere": false,
+      "id": "infinity-frequencies-computer-death",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ezL_F2NS58RZBcUQEDNwiPdFKs41oFo4L5qvTL9m0sU/rs:fit/g:sm/q:90/h:370/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODM3/MzMtMTM3NTM5MDUy/Ny0xMDg4LmpwZWc.jpeg"
+    }
+  ]
+}

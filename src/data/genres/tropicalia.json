@@ -1,0 +1,183 @@
+{
+  "id": "tropicalia",
+  "title": "Tropicália",
+  "family": "latin",
+  "tier": "B+",
+  "palette": {
+    "bg": "#e5d94f",
+    "accent": "#348c46",
+    "fg": "#22240a"
+  },
+  "intro": "1968, Brazil under dictatorship: a handful of artists swallowed rock, samba, psychedelia and kitsch whole and spat out a revolution. Cannibalism as aesthetics — and some of the most joyous subversive music ever made.",
+  "albums": [
+    {
+      "id": "gal-costa-st",
+      "artist": "Gal Costa",
+      "title": "Gal Costa",
+      "year": 1969,
+      "country": "br",
+      "blurb": "Psychedelic pop/rock from a founding member of the movement. Her first album was a collaborative bossa nova record with Caetano Veloso.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/gal-costa/1443858288",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b3/df/37/b3df3787-905d-9065-3f83-eb5f9fa433a6/00731451499326.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "panis-et-circensis",
+      "artist": "Various Artists",
+      "title": "Tropicália ou Panis et Circensis",
+      "year": 1968,
+      "country": "br",
+      "blurb": "The movement's manifesto pressed to vinyl: Veloso, Gil, Gal, Mutantes and Tom Zé together, bread and circuses for a country on fire.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/tropic%C3%A1lia-ou-panis-et-circensis/1549688567",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/e7/a5/32e7a57f-5f5e-8a55-02a2-b230b8d34c3d/21UMGIM03521.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "transa",
+      "artist": "Caetano Veloso",
+      "title": "Transa",
+      "year": 1972,
+      "country": "br",
+      "blurb": "A leading member of the Tropicália movement in London exile. Also considered a classic of MPB — passionate and melancholic.",
+      "startHere": true,
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/transa-2012-remaster/1443511751",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/12/b2/2712b23f-21d2-7e27-6896-8af0d216509d/00602537065974.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "os-mutantes",
+      "artist": "Os Mutantes",
+      "title": "Os Mutantes",
+      "year": 1968,
+      "country": "br",
+      "blurb": "Inventive music with a one-of-a-kind sound — probably because they built their own instruments. A playful and humorous album from one of the best psychedelic rock bands of all time.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/os-mutantes/1443152697",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/fd/d1/d7fdd1ea-9025-6346-0834-48ed931dd62f/00602537449460.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "gilberto-gil-st",
+      "artist": "Gilberto Gil",
+      "title": "Gilberto Gil",
+      "year": 1968,
+      "country": "br",
+      "blurb": "Gil's sophomore album, mixing elements of Afoxé, Baião and Frevo. A psychedelic Brazilian classic.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/gilberto-gil-1968/1576811183",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/11/a7/5811a72c-4064-5c51-cc7c-ea1855604748/00191018262471_Cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "caetano-veloso-st",
+      "artist": "Caetano Veloso",
+      "title": "Caetano Veloso",
+      "year": 1968,
+      "country": "br",
+      "blurb": "The seismic influence: Brazilian music would never again be the same as it had been before this album's arrival.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/caetano-veloso/455753983",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/15/62/db/mzi.rrvmccsc.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "gal",
+      "artist": "Gal Costa",
+      "title": "Gal",
+      "year": 1969,
+      "country": "br",
+      "blurb": "A more surreal, manic and sexual album succeeding her self-titled — one of the most psychedelic records of the 60s.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/gal-costa/1443858288",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b3/df/37/b3df3787-905d-9065-3f83-eb5f9fa433a6/00731451499326.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "a-divina-comedia",
+      "artist": "Mutantes",
+      "title": "A Divina Comédia ou Ando Meio Desligado",
+      "year": 1970,
+      "country": "br",
+      "blurb": "Mutantes tackling more serious themes without leaving out their satirical flair. One of a kind.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/a-divina-com%C3%A9dia-ou-ando-meio-desligado/1443643367",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/01/d1/7d/01d17db8-f5f2-4b4f-25d5-cb881023852c/06UMGIM58735.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "expresso-2222",
+      "artist": "Gilberto Gil",
+      "title": "Expresso 2222",
+      "year": 1972,
+      "country": "br",
+      "blurb": "More joyful and intricate music from Gil, marchinha-influenced: simple, joyful melodies from Portuguese street marches — with occasionally malicious lyrics.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/expresso-2222/1576817696",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/c2/a9/d4c2a9cf-76d7-2da6-f537-8f7d9bfa4683/00191018263201_Cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "tom-ze-st",
+      "artist": "Tom Zé",
+      "title": "Tom Zé",
+      "year": 1970,
+      "country": "br",
+      "blurb": "A pretty straightforward album with subtle experimentation. Zé's most popular music is more rooted in samba — but the seeds of the mad scientist are here.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/tom-z%C3%A9/955410366",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/10/60/bc/1060bcfb-db1a-b960-cf24-761b0f4f3a0e/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "grande-liquidacao",
+      "artist": "Tom Zé",
+      "title": "Grande Liquidação",
+      "year": 1968,
+      "country": "br",
+      "blurb": "Zé's debut, another milestone of the Tropicália expedition toward a new Brazilian pop music. He found his true voice later, but his early albums are great Tropicália efforts.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/grande-liquida%C3%A7%C3%A3o-deluxe-version/1360297744",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/d2/5c/03d25ccc-afa6-c48e-12d1-56f081d10f39/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "recital-na-boite-barroco",
+      "artist": "Maria Bethânia",
+      "title": "Recital na Boite Barroco",
+      "year": 1968,
+      "country": "br",
+      "blurb": "Live album from Caetano Veloso's sister: a distinctive theatrical voice with a flair for the dramatic.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/e020b22909a5062ec3e982cd227d806b/1000x1000-000000-80-0-0.jpg"
+    }
+  ]
+}

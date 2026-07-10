@@ -1,0 +1,305 @@
+{
+  "id": "dark-ambient",
+  "title": "Dark Ambient",
+  "family": "experimental",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Dark Ambient: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Lustmord",
+      "title": "Heresy",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Rombi subsonici e cavernosi: la pietra di paragone del dark ambient.",
+      "startHere": true,
+      "id": "lustmord-heresy",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/AG5l2s7hQhcJtDqJJcqdQnv2FpymOCatHkSK15v0H-w/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTUy/OC0xNTQ0ODg0NjU1/LTI4ODYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Lustmord",
+      "title": "The Place Where the Black Stars Hang",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Abissi cosmici e vuoto sonoro: dark ambient come spazio profondo.",
+      "startHere": true,
+      "id": "lustmord-the-place-where-the-black-stars-hang",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DyIs2j7wIfASDI8KSd-d2gWRgO_suXtCCTtOnI303Hc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjgz/LTExNzc0NTg4MDgu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Raison d'être",
+      "title": "Prospectus I",
+      "year": 1993,
+      "country": "se",
+      "blurb": "Cori sacri e droni rituali: il dark ambient si fa liturgia decadente.",
+      "startHere": true,
+      "id": "raison-d-etre-prospectus-i",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/53n5wdIeEBP2xxVfr74GsUDIIyRUy-441WFVdR5HDIg/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Mzg3/LTEzMTc0NjI4MDIu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Brian Williams (Lustmord) & vari",
+      "title": "Stalker",
+      "year": 1995,
+      "country": "xx",
+      "blurb": "Con Robert Rich: la Zona di Tarkovskij resa in un incubo sonoro immersivo.",
+      "startHere": false,
+      "id": "brian-williams-lustmord-vari-stalker",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/74/d5/9e74d5e2-df67-1768-fa67-abf71908adb9/dj.bequbmsq.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/stalker/170815742"
+    },
+    {
+      "artist": "Nurse With Wound",
+      "title": "Soliloquy for Lilith",
+      "year": 1988,
+      "country": "xx",
+      "blurb": "Droni generati dal feedback dei circuiti: silenzio inquieto e vibrante.",
+      "startHere": false,
+      "id": "nurse-with-wound-soliloquy-for-lilith",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/gu2kufnjIWA6ECAJz9Rbxw3b6RUY91LxdZFzQewUOhE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyOTgx/MS0xNjM3NDYzNDY5/LTU4NTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Atrium Carceri",
+      "title": "Cellblock",
+      "year": 2003,
+      "country": "se",
+      "blurb": "Il debutto cinematografico di Simon Heath: dark ambient come colonna sonora immaginaria.",
+      "startHere": false,
+      "id": "atrium-carceri-cellblock",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ns3CIXr-PJgnGxN6DxcbY5wjGTtmm_KWDtBx9JUXlow/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDIy/Ni0xMjU3MDc3Mzky/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kammarheit",
+      "title": "The Starwheel",
+      "year": 2005,
+      "country": "se",
+      "blurb": "Dark ambient introspettivo e profondo, tra i più eleganti della scuola svedese.",
+      "startHere": false,
+      "id": "kammarheit-the-starwheel",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/GmtJyktvsnxwfPVEoaYQnUG5tF5JyuedxEQlN448Ud0/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NTYy/My0xMTU4NjIzNTkx/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Deutsch Nepal",
+      "title": "Deflagration of Hell",
+      "year": 1993,
+      "country": "se",
+      "blurb": "Loop marziali e voce sepolcrale, tra industrial e trance ipnotica.",
+      "startHere": false,
+      "id": "deutsch-nepal-deflagration-of-hell",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/sJg6gImx6NMkVuF6KmtelvL7YNxw7JXRyVlxBqcK2RE/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTcw/MS0xMjI0MDk3MzA4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Robert Rich & B. Lustmord",
+      "title": "Somnium",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Disco di sette ore pensato per accompagnare l'intera notte di sonno.",
+      "startHere": false,
+      "id": "robert-rich-b-lustmord-somnium",
+      "grid": {
+        "col": 4,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Aghast",
+      "title": "Hexerei im Zwielicht der Finsternis",
+      "year": 1995,
+      "country": "no",
+      "blurb": "Rituale nero e stregonesco dal cuore della scena black metal norvegese.",
+      "startHere": false,
+      "id": "aghast-hexerei-im-zwielicht-der-finsternis",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/CI5Macmw6l1kAjzj13iBFkiiSRVoKQjvKh1GacdcHqA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyODI1/LTE3MTExODM4ODgt/MjYxOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Inade",
+      "title": "Burning Flesh",
+      "year": 1997,
+      "country": "de",
+      "blurb": "Droni cosmici e minacciosi, tra i pilastri del dark ambient tedesco.",
+      "startHere": false,
+      "id": "inade-burning-flesh",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ob6BNti3TpAi-76t9mdC1uHj0gKnybZK3rAK-bHJzJc/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjY5/OS0xMzUwMzIzODIx/LTkyODEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Desiderii Marginis",
+      "title": "Songs Over Ruins",
+      "year": 1997,
+      "country": "se",
+      "blurb": "Malinconia rovinosa e loop marziali dalla scuderia Cold Meat Industry.",
+      "startHere": false,
+      "id": "desiderii-marginis-songs-over-ruins",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/fO8NYtmWUvcnJPDek3i19HSw9YjuF-x4551H4P2ToV0/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzE1/My0xMzI5NjAxOTAy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sabled Sun",
+      "title": "2145",
+      "year": 2012,
+      "country": "se",
+      "blurb": "Fantascienza post-apocalittica in suono: la Terra deserta dopo l'uomo.",
+      "startHere": false,
+      "id": "sabled-sun-2145",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/KFnL4VzZ00rp71qSNWWp2ZHNn40FWFQYfiPfFY8NCis/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDEw/MzAtMTQ0NDA2NDk0/OC0xODg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Svartsinn",
+      "title": "Devouring Consciousness",
+      "year": 2003,
+      "country": "no",
+      "blurb": "Cello e droni glaciali: il dark ambient nordico più freddo e denso.",
+      "startHere": false,
+      "id": "svartsinn-devouring-consciousness",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5676WZ6CRXxj8YXVxAIoKk8gY2Ed0UagJvjzfMPxBBA/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzQx/MS0xMzQ5NDMxNjY5/LTk5MzYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Northaunt",
+      "title": "Horizons",
+      "year": 2005,
+      "country": "no",
+      "blurb": "Distese ghiacciate e solitarie: dark ambient contemplativo e polare.",
+      "startHere": false,
+      "id": "northaunt-horizons",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/fAlnl4lZ8JNyEkaPkoeq9FBCM4xrpQ4_mQj5AwauNdU/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NDg1/My0xMTU4NzA0OTQ1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Yen Pox",
+      "title": "Blood Music",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Muri oppressivi e apocalittici, capisaldo del dark ambient americano.",
+      "startHere": false,
+      "id": "yen-pox-blood-music",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/dgbgpJQzWhJ-_OlE74HP-7HHwWJq_OqHJsW_Qhgsh3k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTk3/MC0xNTM3OTkwNTAz/LTQ4MjUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Lustmord",
+      "title": "Carbon/Core",
+      "year": 2004,
+      "country": "xx",
+      "blurb": "Frequenze abissali e minimalismo estremo: il vuoto reso materia.",
+      "startHere": false,
+      "id": "lustmord-carbon-core",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/00X_ePbMv8HYGnnF76HZ_fxg12_JijL4IQLi7TeQ9GY/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDcw/Ni0xMjA1NDc5Nzk0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Herbst9",
+      "title": "Buried Under Time and Sand",
+      "year": 2004,
+      "country": "de",
+      "blurb": "Voci e riti mesopotamici tradotti in droni archeologici e polverosi.",
+      "startHere": false,
+      "id": "herbst9-buried-under-time-and-sand",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/mAf08IzC2cgEQbNRcV_pGSMdkNv5kanMPmvQul1x-s0/rs:fit/g:sm/q:90/h:351/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTYx/MC0xMTUwNjEyMTE4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cern",
+      "title": "Titan",
+      "year": 2011,
+      "country": "fi",
+      "blurb": "Ronzii industriali e spazi vuoti: dark ambient a tema aerospaziale.",
+      "startHere": false,
+      "id": "cern-titan",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Halgrath / Trepaneringsritualen",
+      "title": "Deathward, to the Womb",
+      "year": 2015,
+      "country": "se",
+      "blurb": "Death industrial rituale e sciamanico, cerimonie di trance oscura.",
+      "startHere": false,
+      "id": "halgrath-trepaneringsritualen-deathward-to-the-womb",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Bad Sector",
+      "title": "Kosmodrom",
+      "year": 2003,
+      "country": "it",
+      "blurb": "Archivi sonori del programma spaziale sovietico trasformati in dark ambient.",
+      "startHere": false,
+      "id": "bad-sector-kosmodrom",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/fQUzQ8_dv0jHBrtMuATe-AKCSUvDlg9w9tz1GOTHYcE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Nzc2/Mi0xMTI3NTg0MTI2/LmpwZWc.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "neo-psychedelia",
+  "title": "Neo-Psychedelia",
+  "family": "rock",
+  "tier": "A-",
+  "palette": {
+    "bg": "#a8d4f0",
+    "accent": "#2f6fb3",
+    "fg": "#0e2338"
+  },
+  "intro": "Psychedelia reborn every decade since the 80s: jangle pop on acid, studio maximalism, Korean folktronica and Australian one-man-bands. The kaleidoscope never stopped turning.",
+  "albums": [
+    {
+      "id": "crumbling",
+      "artist": "Mid-Air Thief",
+      "title": "Crumbling",
+      "year": 2018,
+      "country": "kr",
+      "blurb": "The instrumentation is otherworldly. A mesmerizing Korean folktronica masterpiece.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/crumbling/1468597994",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/77/6c/be776c86-9d26-3a98-7fde-c6dda30913f2/634457840911.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "lonerism",
+      "artist": "Tame Impala",
+      "title": "Lonerism",
+      "year": 2012,
+      "country": "au",
+      "blurb": "Kevin Parker's bedroom psychedelia at maximum saturation — the modern gateway drug to the whole kaleidoscope.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/lonerism/1440825369",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/40/9b/b7409bc6-24fa-b956-5613-4be8dc62be06/12UMGIM64219.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "melodys-echo-chamber",
+      "artist": "Melody's Echo Chamber",
+      "title": "Melody's Echo Chamber",
+      "year": 2012,
+      "country": "fr",
+      "blurb": "An anachronistic daydream of loops and live instruments, produced by Kevin Parker of Tame Impala.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/melodys-echo-chamber/1194793478",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/8e/6a/048e6ae8-8777-a19a-e743-792680a3e7d6/886446283968.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "vision-creation-newsun",
+      "artist": "Boredoms",
+      "title": "Vision Creation Newsun",
+      "year": 1999,
+      "country": "jp",
+      "blurb": "A Japanese sonic behemoth of experimental and lush tribal soundscapes. You could tell me this is a CAN album and I would've believed you.",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/VgXojSyxSNpzo0fKapfhy40Z6bdok1Hw5ItIe530wUU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTQw/MS0xNjQxMTY4Nzk3/LTQ3OTQuanBlZw.jpeg"
+    },
+    {
+      "id": "congratulations",
+      "artist": "MGMT",
+      "title": "Congratulations",
+      "year": 2010,
+      "country": "us",
+      "blurb": "More tame, less dense, but an incredibly enjoyable sophomore album — mixed by Mercury Rev's Dave Fridmann. Keep the pop-centric stuff and add surf rock vibes: Lady Dada's Nightmare.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/congratulations/363353526",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/e1/d6/0ce1d612-34eb-07bd-58a1-3ed6d4c9e097/mzi.jtsjyyvb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "the-soft-bulletin",
+      "artist": "The Flaming Lips",
+      "title": "The Soft Bulletin",
+      "year": 1999,
+      "country": "us",
+      "blurb": "The band's departure from guitar-heavy alternative rock into a layered, intricately arranged work. Emotionally potent — like a big warm hug. Dave Fridmann produced.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/the-soft-bulletin/1247942375",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/da/cc/ca/dacccae4-4f00-f451-6051-46d04a7d5099/093624911791.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "yerself-is-steam",
+      "artist": "Mercury Rev",
+      "title": "Yerself Is Steam",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Often seen as the Flaming Lips' sister band, swapping members for live shows. Less refined and noisier — crank up the fuzziness for a noise-pop/shoegaze psychedelic trip.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/yerself-is-steam/155700083",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/58/22/c0/mzi.hasvxcld.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "halcyon-digest",
+      "artist": "Deerhunter",
+      "title": "Halcyon Digest",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Indie rock oriented with lush electronic elements. A joy of an album.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/halcyon-digest/1544226562",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c8/93/80/c8938060-b785-3f40-5cc5-6464265f10d6/652637303865.png/600x600bb.jpg"
+    },
+    {
+      "id": "satanic-panic-in-the-attic",
+      "artist": "Of Montreal",
+      "title": "Satanic Panic in the Attic",
+      "year": 2004,
+      "country": "us",
+      "blurb": "Is Of Montreal from Montreal? Not even — we all got baited. Feels like the Beach Boys on LSD.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/satanic-panic-in-the-attic/1651338948",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/da/a8/1adaa8c1-dbd1-3c9c-15e7-4443ff09dc99/644110006967.png/600x600bb.jpg"
+    },
+    {
+      "id": "black-foliage",
+      "artist": "The Olivia Tremor Control",
+      "title": "Black Foliage: Animation Music Volume One",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Part of the Elephant 6 collective (with Neutral Milk Hotel, notably): the psychedelic pop aesthetic blended with sound collage and field recordings. More cryptic and abstract.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/black-foliage-animation-music-remastered/375347157",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/f6/2a/75f62af2-b0d4-c91b-5323-e35c06510483/mzi.vkxwdvlt.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "skylarking",
+      "artist": "XTC",
+      "title": "Skylarking",
+      "year": 1986,
+      "country": "gb",
+      "blurb": "Produced by legend Todd Rundgren: catchy pop hooks with a McCartney-esque feel. Less rowdy, with stellar arrangements and progressions.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/skylarking-remastered/1440889477",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/60/36/686036d4-baf9-ac17-e70a-54589a5ab24b/00602557412673.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "logos",
+      "artist": "Atlas Sound",
+      "title": "Logos",
+      "year": 2009,
+      "country": "us",
+      "blurb": "Deerhunter frontman Bradford Cox's solo project. One of my personal favourites on this graph.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/logos/327300080",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/b3/7a/58b37aa1-14fd-ac19-87e1-cd9f94b1461e/mzi.mdscfhqa.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "underwater-moonlight",
+      "artist": "The Soft Boys",
+      "title": "Underwater Moonlight",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "One of the first albums to be considered neo-psych — where the sound started taking its shape. A mix of upbeat psychedelic jangle pop & post-punk.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/underwater-moonlight/390659172",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/b9/08/40b90843-28bc-aafb-060b-4e86b751a46a/mzi.igylzqhb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "starfish",
+      "artist": "The Church",
+      "title": "Starfish",
+      "year": 1988,
+      "country": "au",
+      "blurb": "A more ethereal take on jangle pop — 'Under the Milky Way' still glows in the dark.",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/starfish/303081979",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a4/87/86/a48786f3-5c92-30d6-be13-de7b030d6d7e/dj.mhnucynb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "screamadelica",
+      "artist": "Primal Scream",
+      "title": "Screamadelica",
+      "year": 1991,
+      "country": "gb",
+      "blurb": "Dance-inflected alternative rock inspired by the Baggy/Madchester scene — the rave and the church congregation in one room.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/screamadelica/302077857",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/42/b2/ac/42b2ac20-430c-9099-0704-5d50cfd6bb00/mzi.yjfmvrdv.jpg/600x600bb.jpg"
+    }
+  ]
+}

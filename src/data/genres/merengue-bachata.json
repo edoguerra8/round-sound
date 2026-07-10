@@ -1,0 +1,320 @@
+{
+  "id": "merengue-bachata",
+  "title": "Merengue & Bachata",
+  "family": "latin",
+  "palette": {
+    "bg": "#eafaf1",
+    "accent": "#27ae60",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Merengue & Bachata: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Juan Luis Guerra 4.40",
+      "title": "Bachata Rosa",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Il disco che nobilitò la bachata e conquistò il mondo: poesia e merengue raffinato.",
+      "startHere": true,
+      "id": "juan-luis-guerra-4-40-bachata-rosa",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/g9EUVfpyr7M7WKs5E5Gu6avbEA7P-4pqjBLUzDIo7r4/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjE2/OTItMTU3OTU1MDA4/MS05ODUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Juan Luis Guerra 4.40",
+      "title": "Ojalá Que Llueva Café",
+      "year": 1989,
+      "country": "xx",
+      "blurb": "La title track è un inno continentale: merengue d'autore e coscienza sociale.",
+      "startHere": true,
+      "id": "juan-luis-guerra-4-40-ojala-que-llueva-cafe",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/YWVUALXYnE68Swas2eeYjSvFtPBy8H-w9dYJ_XuKPhY/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzY3/MjkyLTE1MjIwMTk0/OTgtMTk2My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Romeo Santos",
+      "title": "Formula, Vol. 1",
+      "year": 2011,
+      "country": "us",
+      "blurb": "L'ex Aventura da solista: la bachata urbana diventa fenomeno pop mondiale.",
+      "startHere": true,
+      "id": "romeo-santos-formula-vol-1",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/kAWlVW18XCDP7MAaQX8qGOsVBnexQ-_t9VR9Bf5Z7Zk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjgy/Mjc4LTE2MzE5OTMy/MzYtMjM3Mi5wbmc.jpeg"
+    },
+    {
+      "artist": "Aventura",
+      "title": "We Broke the Rules",
+      "year": 2002,
+      "country": "us",
+      "blurb": "'Obsesión': la bachata del Bronx conquista una generazione con R&B e romanticismo.",
+      "startHere": true,
+      "id": "aventura-we-broke-the-rules",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/BOWPEzUWayJGNeruo1cGEIXxcKQlw4pzJxDs15LBDCM/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTc2/MTMtMTI0MzIwNzMx/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Juan Luis Guerra 4.40",
+      "title": "Areíto",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "'El Costo de la Vida': merengue impegnato e ritmi taino di identità caraibica.",
+      "startHere": false,
+      "id": "juan-luis-guerra-4-40-areito",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GpcSagojv9j_FIniR9zOhjWYUylD_rXBz3QbDFfKsnE/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njcw/MTYtMTMzNjU5MzA3/NC0zNTY0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wilfrido Vargas",
+      "title": "El Africano",
+      "year": 1984,
+      "country": "xx",
+      "blurb": "Il rinnovatore del merengue: fiati esplosivi che portarono il genere alla pista globale.",
+      "startHere": false,
+      "id": "wilfrido-vargas-el-africano",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/dI-ZWmUxvM_LspIeC0O5UAuMAPjaVmVediNWULECgAg/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2OTgx/NzEtMTQ0Njk2ODcw/OC05OTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Johnny Ventura",
+      "title": "El Rey del Merengue",
+      "year": 1995,
+      "country": "xx",
+      "blurb": "'El Caballo Mayor', showman che modernizzò il merengue tra swing e spettacolo.",
+      "startHere": false,
+      "id": "johnny-ventura-el-rey-del-merengue",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/j5wZx3jeSftdOOT38reNbBCImYjIj2zRMX0klzp8Oak/rs:fit/g:sm/q:90/h:700/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTE1/OTg2LTE1MzY3OTIw/NTktMzA2NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Elvis Crespo",
+      "title": "Suavemente",
+      "year": 1998,
+      "country": "xx",
+      "blurb": "La title track è il merengue più famoso al mondo: hit planetaria da discoteca.",
+      "startHere": false,
+      "id": "elvis-crespo-suavemente",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/PUN816JRBqoJyA8jhIyS5-XyktQZVs319Vr66XWqfSQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzAw/NDA2LTE2Nzg2MzYx/OTgtMTQ1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antony Santos",
+      "title": "La Chupadera",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "'El Mayimbe' della bachata moderna, guitarra amargue e stile che definì il genere.",
+      "startHere": false,
+      "id": "antony-santos-la-chupadera",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/TDw3-qql_hiTVO-j9fqdp7Pn0U8S2ESpgIbcwyxzX9Y/rs:fit/g:sm/q:90/h:597/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTY1/Njc2LTE1NjkwNzg5/NjctMzc5OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Aventura",
+      "title": "God's Project",
+      "year": 2005,
+      "country": "us",
+      "blurb": "'La Boda': Romeo Santos consacra la bachata urbana come fenomeno di massa.",
+      "startHere": false,
+      "id": "aventura-god-s-project",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/iY4DQ5rlBzw-JTPbREVy7lAGLIHD9E3fFSpeCx1om1s/rs:fit/g:sm/q:90/h:492/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNjM5/OTEtMTQ3MDI2OTYx/NC0xMTc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Romeo Santos",
+      "title": "Fórmula, Vol. 2",
+      "year": 2014,
+      "country": "us",
+      "blurb": "'Propuesta Indecente': il 'Rey de la Bachata' consolida il suo dominio globale.",
+      "startHere": false,
+      "id": "romeo-santos-formula-vol-2",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Qd4rOrHE36GG6u7KVxp-m7myZDB6DVZlefpfIlhKgEs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjYy/MjY1LTE3MDMxMzQw/MTAtNDQ2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Juan Luis Guerra 4.40",
+      "title": "Fogaraté",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Merengue, bachata e perico ripiao con influenze africane e soukous congolese.",
+      "startHere": false,
+      "id": "juan-luis-guerra-4-40-fogarate",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/7l226W2jejZ5iuCAKXyQZPAP_EfRezAZGnwf2lVxKi8/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NzY2/MzUtMTM3MTkxODI2/NC0yNTQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fernando Villalona",
+      "title": "Feliz Cumpleaños",
+      "year": 1987,
+      "country": "xx",
+      "blurb": "'El Mayimbe', voce potente e romantica del merengue dominicano classico.",
+      "startHere": false,
+      "id": "fernando-villalona-feliz-cumpleanos",
+      "grid": {
+        "col": 3,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Wilfrido Vargas",
+      "title": "Punto y Aparte",
+      "year": 1988,
+      "country": "xx",
+      "blurb": "Merengue frenetico e sperimentale, il maestro dei fiati al culmine creativo.",
+      "startHere": false,
+      "id": "wilfrido-vargas-punto-y-aparte",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/tc0puK-3QQf3BHZtfSebZdzLaus-KKVWvzpTkrBmBfQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MjQy/ODMzLTE3NzUzMzMx/NzAtOTA0OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Los Hermanos Rosario",
+      "title": "Otra Vez",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Merengue di famiglia festoso e ballabile, hit da carnevale dominicano.",
+      "startHere": false,
+      "id": "los-hermanos-rosario-otra-vez",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0tMnVEBPOwKzwosPnBmdnYAbOVupc_pVYvFrcIppDfE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczOTk2/NTAtMTUxNzk0OTg4/Ni03NTE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Luis Vargas",
+      "title": "Volvió el Dolor",
+      "year": 1991,
+      "country": "xx",
+      "blurb": "Pioniere della bachata elettrica anni '90, rivale storico di Antony Santos.",
+      "startHere": false,
+      "id": "luis-vargas-volvio-el-dolor",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/7js6oj7pmBd9NLakRfkw7YIfbcmk7RE1tCUjY6BKT-Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDA5/NzA3LTE1ODU0NTky/MjAtODU5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Frank Reyes",
+      "title": "Nada de Nada",
+      "year": 2003,
+      "country": "xx",
+      "blurb": "'El Príncipe de la Bachata', voce romantica della tradizione dominicana pura.",
+      "startHere": false,
+      "id": "frank-reyes-nada-de-nada",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/cUkqBztTg_aGd7xc47oUlTpGjHqs4u8V7CCJMna0YnE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODEz/MDMyLTE2MTEyNDI0/MTktNzUyMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Monchy y Alexandra",
+      "title": "Confesiones",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "Il duo che portò la bachata romantica in coppia al successo continentale.",
+      "startHere": false,
+      "id": "monchy-y-alexandra-confesiones",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/2auz7382AHaSWpOVZlzWSJUKg-1G4k9zKw_ycK-y0lo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTMy/NzItMTU3NzIwMjAw/Mi04MjE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sergio Vargas",
+      "title": "Sergio Vargas",
+      "year": 1989,
+      "country": "xx",
+      "blurb": "Voce elegante del merengue orchestrale dominicano dell'epoca d'oro anni '80.",
+      "startHere": false,
+      "id": "sergio-vargas-sergio-vargas",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/2586bbHJgAIke3DS3pYaLNi3HFAPco6zjF2Ihf6jEFw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzY0/MDkxLTE1MDM4OTI2/MzMtMTM4Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Prince Royce",
+      "title": "Prince Royce",
+      "year": 2010,
+      "country": "us",
+      "blurb": "'Stand by Me' in bachata: nuova generazione bilingue del genere urbano del Bronx.",
+      "startHere": false,
+      "id": "prince-royce-prince-royce",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-sGqy3cKdvjB3uzWl-4JLkOKVR4GB4DScznoH2umtGU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NzUy/MTExLTE2MDk2MTYy/MjEtMzY4MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Juan Luis Guerra 4.40",
+      "title": "Ni Es Lo Mismo Ni Es Igual",
+      "year": 1998,
+      "country": "xx",
+      "blurb": "Vincitore di due Grammy, sintesi matura di merengue, bachata e sperimentazione.",
+      "startHere": false,
+      "id": "juan-luis-guerra-4-40-ni-es-lo-mismo-ni-es-igual",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/-OHwdWEtEnX7C9_mi9skOpz8C8F0q5xPN6NjUbzGu8o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxODUw/NDgtMTQ1NjcyODI4/Ny05Mjk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kinito Méndez",
+      "title": "El Hombre Merengue",
+      "year": 1996,
+      "country": "xx",
+      "blurb": "Merengue festivo e da ballo, hit come 'A Caballo' dell'epoca d'oro anni '90.",
+      "startHere": false,
+      "id": "kinito-mendez-el-hombre-merengue",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/DZwPHpC7DZnpdIcboPVcPudpEVovEGzvzBcMchmIFbk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMTkx/MTgtMTM4NzgyNTYw/NS0yODgyLmpwZWc.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+import { useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { AnimatePresence } from "framer-motion";
+import { genreById, yearRange } from "../../data";
+import RoomShelf from "./RoomShelf";
+import RoomFilters, { albumMatches, EMPTY_FILTERS, filtersActive, type Filters } from "./RoomFilters";
+import ListeningBooth from "../album/ListeningBooth";
+import "../../styles/room.css";
+
+export default function Room() {
+  const { genreId, albumId } = useParams();
+  const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
+  const genre = genreId ? genreById(genreId) : undefined;
+
+  if (!genre) {
+    return (
+      <main className="page room room--missing">
+        <p className="wall-text">This room doesn&rsquo;t exist (yet).</p>
+        <Link to="/" className="header-btn">
+          Back to the lobby
+        </Link>
+      </main>
+    );
+  }
+
+  const [from, to] = yearRange(genre);
+  const album = albumId ? genre.albums.find((a) => a.id === albumId) : undefined;
+
+  return (
+    <main
+      className="page room"
+      style={
+        {
+          "--room-accent": genre.palette.accent,
+          "--room-bg": genre.palette.bg,
+        } as React.CSSProperties
+      }
+    >
+      <div className="room__wash" aria-hidden="true" />
+
+      <header className="room__header">
+        <div className="room__heading">
+          <nav className="mono-label room__breadcrumb">
+            <Link to="/">lobby</Link> / {genre.family.replace("-", " & ")} wing
+          </nav>
+          <h1 className="room__title">{genre.title}</h1>
+          <p className="mono-label room__meta">
+            {genre.albums.length} records · {from}–{to}
+            {genre.tier && <span className="room__tier"> · tier {genre.tier}</span>}
+          </p>
+          <p className="wall-text room__intro">{genre.intro}</p>
+        </div>
+        <RoomFilters genre={genre} filters={filters} onChange={setFilters} />
+      </header>
+
+      <RoomShelf genre={genre} matches={(a) => albumMatches(filters, a)} filtersActive={filtersActive(filters)} />
+
+      <AnimatePresence>
+        {album && <ListeningBooth key={album.id} genre={genre} album={album} />}
+      </AnimatePresence>
+    </main>
+  );
+}

@@ -1,0 +1,293 @@
+{
+  "id": "psychedelic-soul",
+  "title": "Psychedelic Soul",
+  "family": "soul-rnb",
+  "palette": {
+    "bg": "#f4ecf7",
+    "accent": "#8e44ad",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Psychedelic Soul: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Sly & the Family Stone",
+      "title": "Stand!",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Utopia interrazziale al massimo del groove: il manifesto psichedelico del soul.",
+      "startHere": true,
+      "id": "sly-the-family-stone-stand",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/2e/c3/ba2ec374-39ac-1bf7-f64e-63c8b215484b/828767591223.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/stand-deluxe-edition/216551517"
+    },
+    {
+      "artist": "Sly & the Family Stone",
+      "title": "There's a Riot Goin' On",
+      "year": 1971,
+      "country": "us",
+      "blurb": "L'utopia si sgretola: murky, drogato, il disco più influente del decennio.",
+      "startHere": true,
+      "id": "sly-the-family-stone-there-s-a-riot-goin-on",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/RBoEE2v7WXn-zpAkyFmlZFDbDh_8q5MQppHL-aCySEo/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MzEx/MDYtMTM5MzE4MDEw/OC00MzAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Isaac Hayes",
+      "title": "Hot Buttered Soul",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Quattro tracce dilatate: nasce il soul orchestrale adulto e il sampling futuro.",
+      "startHere": true,
+      "id": "isaac-hayes-hot-buttered-soul",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ieoKZjr7Q46-Qq6BOQgWJKMSj7p2GZc8HejbKpCFho8/rs:fit/g:sm/q:90/h:548/w:552/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTQ0/MTMtMTQ2MzkzNzQw/NC04MjcyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Curtis Mayfield",
+      "title": "Curtis",
+      "year": 1970,
+      "country": "us",
+      "blurb": "L'esordio solista: falsetto profetico, orchestrazioni ardite, coscienza nera.",
+      "startHere": true,
+      "id": "curtis-mayfield-curtis",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/J_p45TMuJv4MH6bxK3cQUSbtZWFtLFFzGED-Kj-2dvo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2ODE0/MDQtMTM3MjUxMjQ0/MS0zNDQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Temptations",
+      "title": "Cloud Nine",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Whitfield porta la psichedelia dentro la Motown: svolta epocale.",
+      "startHere": false,
+      "id": "the-temptations-cloud-nine",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0DI9dsSGg2NUOsmTTPLWyOgsKDBlpicNruAm_D5gX2Y/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTIy/NjMtMTMzOTk5MDIy/MS02NDI3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Temptations",
+      "title": "All Directions",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Papa Was a Rollin' Stone: dodici minuti di tensione perfetta.",
+      "startHere": false,
+      "id": "the-temptations-all-directions",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/xDFfYKtTNOclkOuaz2O2OidYrFmiDuBndAO2O90YDJ0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTcy/Mi0xMjM5NTU5Mzc4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shuggie Otis",
+      "title": "Inspiration Information",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Drum machine e languore: riscoperta anni '90 diventata canone.",
+      "startHere": false,
+      "id": "shuggie-otis-inspiration-information",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_P9TKYSavUZ8cdMpYeD4mVL1heqP_3k9f1X4wVG2R_8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTY0/MS0xNTk5MzkzNTk1/LTg4NTguanBlZw.jpeg"
+    },
+    {
+      "artist": "Minnie Riperton",
+      "title": "Come to My Garden",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Charles Stepney orchestra cinque ottave: soul da camera psichedelico.",
+      "startHere": false,
+      "id": "minnie-riperton-come-to-my-garden",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Q4DhjOhBGrjWl_tKgKw_h0xkN5Jy_zhBcb_6-bT4IYU/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDUw/MjYtMTIzNzQ0Mzg2/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Curtis Mayfield",
+      "title": "Roots",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Tra Curtis e Superfly: il songwriting politico più caldo del periodo.",
+      "startHere": false,
+      "id": "curtis-mayfield-roots",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/xglpa6Su0ueGlCKBx_2KgAY0EQuw7VUy74lMeIpsRrk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzgy/My0xMjU2NDkxODQy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Temptations",
+      "title": "Puzzle People",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Whitfield consolida la formula psych: I Can't Get Next to You.",
+      "startHere": false,
+      "id": "the-temptations-puzzle-people",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ZVPfqJe3PbzRp6Z78o5VG7xqoJv-unu-bFF3JPbUcoY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MjA2/NTQtMTMyOTczNDk1/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Temptations",
+      "title": "Psychedelic Shack",
+      "year": 1970,
+      "country": "us",
+      "blurb": "La fase acida spinta al massimo: wah-wah e paranoia da fine decennio.",
+      "startHere": false,
+      "id": "the-temptations-psychedelic-shack",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/L8nwQnoec4kV8uB8o_NkPjRf_qfe5kZIa6Q-xN8uajc/rs:fit/g:sm/q:90/h:575/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NjIz/OC0xNDE1MjkxNzkx/LTcxODMuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Temptations",
+      "title": "Masterpiece",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Cinematic soul quasi strumentale: Whitfield oltre il gruppo stesso.",
+      "startHere": false,
+      "id": "the-temptations-masterpiece",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/jdB3PhpP51HU4k6G6xmn34DUYHMH1fQlW42n9Y4V_A0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNjc5/NS0xNTkzNDU2MDM4/LTMxNzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Undisputed Truth",
+      "title": "The Undisputed Truth",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Smiling Faces Sometimes: il laboratorio parallelo di Whitfield.",
+      "startHere": false,
+      "id": "the-undisputed-truth-the-undisputed-truth",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/x7FSwRnEl8DferttgcBWqklnnydb-MWCJD70scUFJ9o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODU2/Ni0xNTc0NDQ3MDcy/LTEwNTkucG5n.jpeg"
+    },
+    {
+      "artist": "Sly & the Family Stone",
+      "title": "Life",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Il gradino prima di Stand!: pop psichedelico nero già formato.",
+      "startHere": false,
+      "id": "sly-the-family-stone-life",
+      "grid": {
+        "col": 4,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Rotary Connection",
+      "title": "Rotary Connection",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Chess in acido: Stepney e Riperton reinventano la canzone soul.",
+      "startHere": false,
+      "id": "rotary-connection-rotary-connection",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/CroScxGhP3GBLoOdFlqBU9mxBenHD70VJ0x_lXZojOc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTg5/Ni0xNTkxNTg2NDg5/LTMyNjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Chambers Brothers",
+      "title": "The Time Has Come",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Time Has Come Today: gospel di famiglia elettrificato in undici minuti.",
+      "startHere": false,
+      "id": "the-chambers-brothers-the-time-has-come",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/wL068qVyymPXLAZmE49Iw4U-OXhiKhuFmefaZfKOTIc/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NTEy/OC0xNTc5Mzg0NDI2/LTQ1MjUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Baby Huey",
+      "title": "The Baby Huey Story: The Living Legend",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Postumo, prodotto da Mayfield, saccheggiato dall'hip hop: culto meritato.",
+      "startHere": false,
+      "id": "baby-huey-the-baby-huey-story-the-living-legend",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/elsT7uc87k4kEBP62axUMalDCmjeUMNaFvFjFoKP548/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzY3/MTAtMTM5NjY0MzUy/NS0zODY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eugene McDaniels",
+      "title": "Headless Heroes of the Apocalypse",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Così radicale che la Casa Bianca ne chiese il ritiro: jazz-soul insurrezionale.",
+      "startHere": false,
+      "id": "eugene-mcdaniels-headless-heroes-of-the-apocalypse",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/fy0WMmYGE2gWn2od7ieHntoZo_K-ljFUU7viO23LEe0/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDQ5/NDMtMTI2MDU0NTQx/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Swamp Dogg",
+      "title": "Total Destruction to Your Mind",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Southern soul deviato e satirico: outsider assoluto, riscoperto tardi.",
+      "startHere": false,
+      "id": "swamp-dogg-total-destruction-to-your-mind",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/maK8ioe-anSMVnv_Hkw6Bpsfs7Es_Mf6O4SgEvSQLks/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MTU5/NzQtMTI4Mjg1MDQ3/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Isaac Hayes",
+      "title": "Black Moses",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Doppio monumentale: il crooner-faraone al massimo dell'iconografia.",
+      "startHere": false,
+      "id": "isaac-hayes-black-moses",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/RQICfUf_2xRHotkQgYT6dLR_10m9C3xZlgIGl1aT1IM/rs:fit/g:sm/q:90/h:396/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MzEz/OS0xMTg1NDc1OTk3/LmpwZWc.jpeg"
+    }
+  ]
+}

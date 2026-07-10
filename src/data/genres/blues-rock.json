@@ -1,0 +1,307 @@
+{
+  "id": "blues-rock",
+  "title": "Blues Rock",
+  "family": "rock",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Blues Rock: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "John Mayall with Eric Clapton",
+      "title": "Blues Breakers with Eric Clapton",
+      "year": 1966,
+      "country": "gb",
+      "blurb": "Il Beano album: Les Paul più Marshall, nasce il tono del blues rock",
+      "startHere": true,
+      "id": "john-mayall-with-eric-clapton-blues-breakers-with-eric-clapton",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/KmySwdE5V6ItY-yDAi5I60Q9wK-Z4yALUz0oJIyfmeU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NTkz/NzEtMTQ2MjAzMzU0/Ny03ODAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Derek and the Dominos",
+      "title": "Layla and Other Assorted Love Songs",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "Clapton e Duane Allman: passione disperata in forma di doppio album",
+      "startHere": true,
+      "id": "derek-and-the-dominos-layla-and-other-assorted-love-songs",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1pSv6AxXfSAqtTku2rmSgC45fscZtfNwXT1hhu48v9o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDY5/OTctMTM3Mzk3MTQz/My04OTgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "ZZ Top",
+      "title": "Tres Hombres",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Boogie texano irresistibile: La Grange e il tono perfetto di Gibbons",
+      "startHere": true,
+      "id": "zz-top-tres-hombres",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/BKUfXbZZ9EU-RkzC5klWNsxI5lnLzAeAMQZCfvlrmls/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0MDE1/OC0xNDY1MjczOTIw/LTcxNDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Stevie Ray Vaughan and Double Trouble",
+      "title": "Texas Flood",
+      "year": 1983,
+      "country": "us",
+      "blurb": "La rinascita del blues elettrico negli anni ottanta: tecnica e cuore",
+      "startHere": true,
+      "id": "stevie-ray-vaughan-and-double-trouble-texas-flood",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/45iMo65l_-34mhbSKfhS44i_ghAI0E56zOzeK72VGV0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTkw/NjctMTc0ODc4NDUy/Ny01MzQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cream",
+      "title": "Wheels of Fire",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "Studio e live: il power trio tra blues, psichedelia e virtuosismo",
+      "startHere": false,
+      "id": "cream-wheels-of-fire",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/bh-6cM-oBUkykrm5SzijFnidtOUlde68j86e7zuO4Go/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDM2/ODYtMTMxMTcyOTg5/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeff Beck Group",
+      "title": "Truth",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "Beck e Rod Stewart inventano il blues pesante prima di Zeppelin",
+      "startHere": false,
+      "id": "jeff-beck-group-truth",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/EObXBQlnkz_WmL_nmp_tUXYS8gv4gG6LrCnauruYWKI/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTE4/NDQ1LTE2Mjg5ODcx/NTAtMTAyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Paul Butterfield Blues Band",
+      "title": "East-West",
+      "year": 1966,
+      "country": "us",
+      "blurb": "Il raga-blues di Bloomfield: tredici minuti che aprono la psichedelia",
+      "startHere": false,
+      "id": "the-paul-butterfield-blues-band-east-west",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/vZQ0fzZUxnNF6ruCEOEYLxbEQzq0Lc87JvRt9uv-mcY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzI4/MjMtMTQ0OTI3NzA3/Ni0xNzY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Big Brother and the Holding Company",
+      "title": "Cheap Thrills",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Janis su Ball and Chain: la voce blues bianca più grande di sempre",
+      "startHere": false,
+      "id": "big-brother-and-the-holding-company-cheap-thrills",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/xlygcdCs4Zr1RPUNNlSL9IumtFCCZwkrwnpG2w6FLc0/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1OTU2/MC0xNDQxNzc5NDcx/LTI4MjMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Janis Joplin",
+      "title": "Pearl",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Il congedo postumo: controllo e strazio in equilibrio perfetto",
+      "startHere": false,
+      "id": "janis-joplin-pearl",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/28hdnSSH750w93OUwFJfAmXpHNfQjQfDRPlHYDXEa58/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2OTA3/Ny0xNzE0MzY1OTE5/LTU1ODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Doors",
+      "title": "L.A. Woman",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Morrison torna al blues: il congedo più maturo e visionario dei Doors",
+      "startHere": false,
+      "id": "the-doors-l-a-woman",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/1ApHUKBAMel2EdmfvHu-jO-uTdOJouos_fHuq81UtgM/rs:fit/g:sm/q:90/h:316/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDg0/MDgtMTM0NTIyODE4/NC0xMjU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Free",
+      "title": "Fire and Water",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "All Right Now e l'essenzialità: groove e spazio come lezione eterna",
+      "startHere": false,
+      "id": "free-fire-and-water",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/OSyx-sJ_xa04Cmry7etRYMUXImYPaIOgtdN82uDXCDA/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0Nzk1/Ny0xNTgyNTg0Mjc5/LTQxMTUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rory Gallagher",
+      "title": "Rory Gallagher",
+      "year": 1971,
+      "country": "ie",
+      "blurb": "Il debutto solista: blues rock senza fronzoli dal più onesto chitarrista d'Europa.",
+      "startHere": false,
+      "id": "rory-gallagher-rory-gallagher",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/e9qwWtYKhndDdRvzV5w96jqi2yVASse7UHI5MW_8FDA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTUz/ODktMTczMDIxNjkz/OS0yOTA2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Robin Trower",
+      "title": "Bridge of Sighs",
+      "year": 1974,
+      "country": "gb",
+      "blurb": "Hendrix reincarnato in salsa britannica: tono liquido leggendario.",
+      "startHere": false,
+      "id": "robin-trower-bridge-of-sighs",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Vi6AfvRMLcoSF0kywgI0eDkZHgsAT1dw6z9ECsgHQNs/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTQ4/OTEtMTI3NTYyMzIw/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The White Stripes",
+      "title": "De Stijl",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Il disco più blues dei White Stripes: minimalismo Delta in rosso e bianco.",
+      "startHere": false,
+      "id": "the-white-stripes-de-stijl",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/FZMM9eyBu3kJmul2vWj2zm2oKOZAiUAL1vcTF4XD_xk/rs:fit/g:sm/q:90/h:498/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODU3/NTQtMTI5MTc3MzM5/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimi Hendrix",
+      "title": "Band of Gypsys",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Machine Gun: il funk-blues livido dell'ultimo Hendrix dal vivo",
+      "startHere": false,
+      "id": "jimi-hendrix-band-of-gypsys",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/jg18Bbbkj9vuogWsncQa3jnsULaBMAIDgQXjj5CMsUY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjI2/MzgtMTM4NjYxNjQz/OC05ODYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dr. Feelgood",
+      "title": "Down by the Jetty",
+      "year": 1975,
+      "country": "gb",
+      "blurb": "R&B in bianco e nero da Canvey Island: il pub rock che prepara il punk",
+      "startHere": false,
+      "id": "dr-feelgood-down-by-the-jetty",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/mJOCBs6EhFkTDa44Gtz9OuQfBbxp96m9WKVeic6IBHQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODgz/MTctMTc4MTYyMDAz/MC05MjcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Groundhogs",
+      "title": "Thank Christ for the Bomb",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "Power trio obliquo e testi acidi: culto britannico da riscoprire",
+      "startHere": false,
+      "id": "the-groundhogs-thank-christ-for-the-bomb",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/uLAFY2LCz8xasYUQu0cTNu0F6HOUtdEGa784Lxbq_VQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzU5/MDEtMTQxOTM2NTcz/OS00MjYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Captain Beefheart and His Magic Band",
+      "title": "Safe as Milk",
+      "year": 1967,
+      "country": "us",
+      "blurb": "Delta blues deragliato con Ry Cooder: il Capitano ancora leggibile",
+      "startHere": false,
+      "id": "captain-beefheart-and-his-magic-band-safe-as-milk",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/XStHCxkP81Sde2yCajw7a1uOjAoa3rrSLC8jEhU51AM/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI1/OC0xMTQzODg2NjQ1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Taste",
+      "title": "On the Boards",
+      "year": 1970,
+      "country": "ie",
+      "blurb": "Il power trio di Gallagher prima della carriera solista: grezzo e già maturo.",
+      "startHere": false,
+      "id": "taste-on-the-boards",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/MT_-KDniphUKTc8kEBI4bR1--UwQUF4trnTM4_rVS1w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjA5/NDMtMTI3ODM1Njc0/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Humble Pie",
+      "title": "Performance: Rockin' the Fillmore",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Boogie e blues dal vivo con Marriott e Frampton al massimo.",
+      "startHere": false,
+      "id": "humble-pie-performance-rockin-the-fillmore",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/2Gm27zoXTo9k09UZXqZ2oSrA-cs4w9ZktZWLr-nSMpQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Mjgx/MS0xMjc4MjM3Mzk0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jon Spencer Blues Explosion",
+      "title": "Orange",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Blues decostruito e sudato: punk attitude sul dodici battute.",
+      "startHere": false,
+      "id": "the-jon-spencer-blues-explosion-orange",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/dItKVzKUiM0dFcroSKKexUUhxF14gS8t5-uw2u6pX0E/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNDE2/ODgtMTQ4MjM1MTYx/NC05NTAzLmpwZWc.jpeg"
+    }
+  ]
+}

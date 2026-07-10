@@ -1,0 +1,279 @@
+{
+  "id": "riot-grrrl-queercore",
+  "title": "Riot Grrrl & Queercore",
+  "family": "punk",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Riot Grrrl & Queercore: 19 album essenziali.",
+  "albums": [
+    {
+      "artist": "Bikini Kill",
+      "title": "Pussy Whipped",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Rebel Girl e la teoria messa in pratica: il cuore del movimento riot grrrl",
+      "startHere": true,
+      "id": "bikini-kill-pussy-whipped",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/L2ize-T2arwJDuEfn0PxUk40j6-JfMGfgif-LkAYmsg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTYy/NjgwLTE2MDIyODA2/NDEtOTI0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Team Dresch",
+      "title": "Personal Best",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Chitarre intrecciate e vite lesbiche raccontate: il classico del queercore",
+      "startHere": true,
+      "id": "team-dresch-personal-best",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ogoLktuenLrAN5J2ALloXdwp19T5IgL_x3AHRFePuh8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MjE3/NjYtMTY5MDQwOTcy/MS02MjYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bratmobile",
+      "title": "Pottymouth",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Minimalismo giocoso e slogan: l'altro pilastro di Olympia",
+      "startHere": true,
+      "id": "bratmobile-pottymouth",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/t2hZLp0DO0XLZj8ysJJfGhiZKl00kSq1Eg9zNTnZJQs/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NzQ0/MzItMTU5MTg0MjM0/Mi00MTM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sleater-Kinney",
+      "title": "Call the Doctor",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Urgenza e desiderio: il primo vertice di Tucker e Brownstein",
+      "startHere": false,
+      "id": "sleater-kinney-call-the-doctor",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/LqhtDcxh0gv1HM8tp6LS_-3TmUxlDUcnOWOqJ7Km4Kc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTY0/ODEtMTQxMzk0Mzcz/MC05MTEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sleater-Kinney",
+      "title": "The Woods",
+      "year": 2005,
+      "country": "us",
+      "blurb": "Svolta classic rock su Sub Pop: volume e ambizione massimi",
+      "startHere": false,
+      "id": "sleater-kinney-the-woods",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/xXaOvO6J_CQEagUDE-EuZD69myptY7EokWEq-ugUiAY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTY1/MjEtMTU2OTY4ODg1/NC01OTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Babes in Toyland",
+      "title": "Fontanelle",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Kat Bjelland ferocissima: il noise femminista che anticipa tutto",
+      "startHere": false,
+      "id": "babes-in-toyland-fontanelle",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/TCKX-0mCbstTcYmiREeUw3ug5e1jlZ_43MBJF9IuonI/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjY3/MjctMTc0MzQxNjA0/NC00NDE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Le Tigre",
+      "title": "Le Tigre",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Elettro-punk femminista da ballare: slogan e campionatori",
+      "startHere": false,
+      "id": "le-tigre-le-tigre",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/8Fdp2oxGUl1U75QOHZy4Spbpd0FqScgHxEX1616ccqA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDQ4/NTEtMTQzNTkxMzM5/Ni0xMzUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bikini Kill",
+      "title": "Reject All American",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Il congedo più melodico: la rabbia trova la forma canzone",
+      "startHere": false,
+      "id": "bikini-kill-reject-all-american",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/vGAh3h1hK4rPkiaB2c0ez3hNNt4jFQhlKWHiD69UMo8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NzUy/Ny0xNDA4Nzk0NTU4/LTQyMjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Heavens to Betsy",
+      "title": "Calculated",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Corin Tucker prima delle Sleater-Kinney: la furia più cruda della scena",
+      "startHere": false,
+      "id": "heavens-to-betsy-calculated",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/65paCISVIS5uJkjiO1w8xyR1wchwYNYza-dqtmNDAqg/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTIy/NTktMTQxNjA4OTAx/My04MTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Huggy Bear",
+      "title": "Weaponry Listens to Love",
+      "year": 1994,
+      "country": "gb",
+      "blurb": "La risposta inglese: arte, caos e teoria della boy-girl revolution",
+      "startHere": false,
+      "id": "huggy-bear-weaponry-listens-to-love",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/3Vqswv5ilmu9dPa8KDWuSXX8wGx6TcH4OMMClNxnjdU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNzM1/NDYtMTYwMzQ5NDI4/Mi03MTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Team Dresch",
+      "title": "Captain My Captain",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Più cupo e personale: la conferma del progetto Team Dresch",
+      "startHere": false,
+      "id": "team-dresch-captain-my-captain",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/kxmqlLpAVyXPOr02qtNf3WJcUyjXHolMp6PlqtvxaIg/rs:fit/g:sm/q:90/h:337/w:337/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTk2/NDktMTIyNDMxMjE0/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pansy Division",
+      "title": "Undressed",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Pop punk apertamente gay nel 1993: coraggio e ironia",
+      "startHere": false,
+      "id": "pansy-division-undressed",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/i2_UOlBdIezaErViSjnSQCJ15KZ8FyFp8kV_LzRR-AA/rs:fit/g:sm/q:90/h:216/w:216/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Mjg2/NDAtMTI1MTE4MjE2/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "G.L.O.S.S.",
+      "title": "Trans Day of Revenge",
+      "year": 2016,
+      "country": "us",
+      "blurb": "Sette minuti di hardcore trans: l'EP che ha segnato il 2016",
+      "startHere": false,
+      "id": "g-l-o-s-s-trans-day-of-revenge",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/irDEnoz4CsV4rDI8YFOB9T1wz7UMm37ZA_AF65bZVQU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NTc3/OTYtMTQ2ODEyMjc3/OC01NDUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "7 Year Bitch",
+      "title": "¡Viva Zapata!",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Seattle in lutto e in lotta: hardcore femminista viscerale",
+      "startHere": false,
+      "id": "7-year-bitch-viva-zapata",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/xXGfZg4R8fz5yqa7TjHBIknELm6liX0ogfiFFSPG_kQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NjA3/MzEtMTMwNDQwNzA4/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Julie Ruin",
+      "title": "Julie Ruin",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Kathleen Hanna in cameretta con drum machine: il prototipo di Le Tigre",
+      "startHere": false,
+      "id": "julie-ruin-julie-ruin",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ML7n5Buvon-dEgbnxhqSAeF26ifqaBdBkbrLWUlO8UI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjQy/OTMtMTUzNDE3ODQy/MS0zMTMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Slant 6",
+      "title": "Soda Pop Rip Off",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Trio Dischord post-riot: angoli e stile, riscoperta di culto",
+      "startHere": false,
+      "id": "slant-6-soda-pop-rip-off",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/9NkvT2CVCCKOG26NcldFMrAHyMmRuhJvxcIcoz8otqM/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDEw/MDQtMTM4NzgwNzI3/My02MDM3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tribe 8",
+      "title": "Fist City",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Dyke-core senza compromessi da San Francisco",
+      "startHere": false,
+      "id": "tribe-8-fist-city",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/TRV1Q2P6qXyN6WwjLTzsVQtREpVVyuHBEfOb4p-Tj-A/rs:fit/g:sm/q:90/h:170/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODAx/NDItMTMwMDAwNjk0/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Big Joanie",
+      "title": "Sistahs",
+      "year": 2018,
+      "country": "gb",
+      "blurb": "Punk nero femminista da Londra: la scena si allarga nel 2018",
+      "startHere": false,
+      "id": "big-joanie-sistahs",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/og6QrWpxFxBx7TsJ3LBg_KP_Q0NKjOM_S_mftBAageI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODkx/MjMxLTE1NDM5NTMw/NTYtMTQ5OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mannequin Pussy",
+      "title": "Patience",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Filadelfia 2019: furia e vulnerabilità, l'eredità riot grrrl oggi",
+      "startHere": false,
+      "id": "mannequin-pussy-patience",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/_0L7LG0Qq5FW7KT1hfCGKfeubMr8Iqn6D-HIACBvxQ8/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzky/NjQxLTE1NjIxNjUx/OTItOTcyNy5qcGVn.jpeg"
+    }
+  ]
+}

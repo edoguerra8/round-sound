@@ -1,0 +1,70 @@
+export type Family =
+  | "rock"
+  | "metal"
+  | "punk"
+  | "pop"
+  | "hiphop"
+  | "electronic"
+  | "jazz"
+  | "blues"
+  | "soul-rnb"
+  | "folk"
+  | "classical"
+  | "jamaica"
+  | "latin"
+  | "africa"
+  | "asia"
+  | "europe"
+  | "experimental";
+
+export interface Palette {
+  bg: string;
+  accent: string;
+  fg: string;
+}
+
+export interface Album {
+  id: string;
+  artist: string;
+  title: string;
+  year: number;
+  /** ISO 3166-1 alpha-2, lowercase (e.g. "jp", "br") */
+  country?: string;
+  /** curatorial note transcribed (and lightly edited) from the source chart */
+  blurb: string;
+  startHere?: boolean;
+  /** position in the original chart, seeds the force layout */
+  grid: { col: number; row: number };
+  /** filled in by scripts/enrich-itunes.mjs */
+  appleMusicUrl?: string;
+  artworkUrl?: string;
+}
+
+export interface GenreMap {
+  id: string;
+  title: string;
+  family: Family;
+  /** curatorial quality tier, when set */
+  tier?: string;
+  palette: Palette;
+  /** 2–3 sentence museum wall-text for the room entrance */
+  intro: string;
+  albums: Album[];
+}
+
+export type SampleDirection = "contains_sample" | "sampled_in";
+
+export interface SampleLink {
+  direction: SampleDirection;
+  /** track on THIS album involved in the sample relationship */
+  trackTitle: string;
+  /** the other party */
+  byArtist: string;
+  inTrack: string;
+  whoSampledUrl?: string;
+}
+
+export interface AlbumSamples {
+  albumId: string;
+  samples: SampleLink[];
+}

@@ -1,0 +1,307 @@
+{
+  "id": "trance-progressive",
+  "title": "Trance & Progressive",
+  "family": "electronic",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Trance & Progressive: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Leftfield",
+      "title": "Leftism",
+      "year": 1995,
+      "country": "gb",
+      "blurb": "Progressive house come album totale: dub, tribale e cassa dritta d'autore",
+      "startHere": true,
+      "id": "leftfield-leftism",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/a3jT6oj-tktuyHH8DySA3OEhDI_qJwsNzl7PC1mCDuE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMDEt/MTE2MTc5OTIzNy5q/cGVn.jpeg"
+    },
+    {
+      "artist": "Robert Miles",
+      "title": "Dreamland",
+      "year": 1996,
+      "country": "it",
+      "blurb": "Children e la dream trance: il pianoforte che ha fermato le stragi del sabato",
+      "startHere": true,
+      "id": "robert-miles-dreamland",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/pskdib2GYyiyLdWzQz-OZe8Seq7LMrzITLOcotj-8I8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MDUx/NTAtMTUwMDYzNjA5/NS0xMTMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sasha & John Digweed",
+      "title": "Northern Exposure",
+      "year": 1996,
+      "country": "gb",
+      "blurb": "Il DJ mix progressive per antonomasia: viaggio in due atti, scuola per tutti",
+      "startHere": true,
+      "id": "sasha-john-digweed-northern-exposure",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/zSUXCQOyg8XMOX4unTxccTLe1Bh5MsQdACMJuvi6K_M/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NDE0/LTExODk2NzgzMTAu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Tiësto",
+      "title": "In My Memory",
+      "year": 2001,
+      "country": "xx",
+      "blurb": "L'uplifting olandese al apice commerciale e creativo: stadi in vista",
+      "startHere": true,
+      "id": "tiesto-in-my-memory",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/piEDtoy5GfRxoUw69m6krvZORNamn06ThV9TPIBUEHY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTUx/Ny0xMjI4NTYwMTc2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sven Väth",
+      "title": "Accident in Paradise",
+      "year": 1992,
+      "country": "de",
+      "blurb": "La trance di Francoforte al suo battesimo d'arte: visionaria e ancora umana",
+      "startHere": false,
+      "id": "sven-vath-accident-in-paradise",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/t_ZoRtXY93QRQik0sofkAmFPguA8_l33tx2B-gLIPxA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTE0/LTEyMDIxNjQ0OTQu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Jam & Spoon",
+      "title": "Tripomatic Fairytales 2001",
+      "year": 1993,
+      "country": "de",
+      "blurb": "Stella e le fiabe sintetiche: trance tedesca con cuore pop",
+      "startHere": false,
+      "id": "jam-spoon-tripomatic-fairytales-2001",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/8bx7SZ8yZUPU_2w495KckGJBv5dt6XhGOor2TRQ_-b0/rs:fit/g:sm/q:90/h:396/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjM1/Ny0xMjE1NTk1NDYy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paul van Dyk",
+      "title": "Seven Ways",
+      "year": 1996,
+      "country": "de",
+      "blurb": "La trance berlinese trova il suo melodista: For an Angel e oltre",
+      "startHere": false,
+      "id": "paul-van-dyk-seven-ways",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/KoI4Ffo6NpldxJTQsLA2nWiDBp2lhJv1TgYM3GYrXkQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNDU5/LTE3NTg2MjA2Mjkt/NDYxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "BT",
+      "title": "Ima",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Epica progressive americana: stratificazioni infinite, influenza enorme",
+      "startHere": false,
+      "id": "bt-ima",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/GsXWRQo968HHXJc1Ir6gpJ-HGm0bl0wVaKHE4Mwf2r8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDY0/LTExOTg1NDE5Mzku/anBlZw.jpeg"
+    },
+    {
+      "artist": "Paul Oakenfold",
+      "title": "Tranceport",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Il mix che ha esportato la trance in America: manuale del genere",
+      "startHere": false,
+      "id": "paul-oakenfold-tranceport",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Q120b_lm-YB8kJYEzFrck0ZnUqwqUCCB9ysWFsrizaw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mjgt/MTI0MTU5ODg5NS5q/cGVn.jpeg"
+    },
+    {
+      "artist": "Hallucinogen",
+      "title": "Twisted",
+      "year": 1995,
+      "country": "gb",
+      "blurb": "La Goa trance in laboratorio: LSD in forma di sequencer, pietra miliare psy",
+      "startHere": false,
+      "id": "hallucinogen-twisted",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/qgJFZW-DtnAb8CcBRTh3B5iYxZUSrJrtN13-AixW2As/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNDAw/LTE0NDQwNTkzMzYt/Mzk1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Prydz",
+      "title": "Opus",
+      "year": 2016,
+      "country": "se",
+      "blurb": "Progressive contemporanea: costruzioni maestose senza scorciatoie",
+      "startHere": false,
+      "id": "eric-prydz-opus",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/HJSrIqu4F1f80lL8f85I0K-Rx2R5eWLiDMFhim-ZZW4/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTcx/ODgtMTQ2MTI0NDAw/Mi0yMjE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cosmic Baby",
+      "title": "Thinkin' About Myself",
+      "year": 1994,
+      "country": "de",
+      "blurb": "Il lato colto della trance tedesca: romanticismo orchestrale",
+      "startHere": false,
+      "id": "cosmic-baby-thinkin-about-myself",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2vTm3dBG1zLd7-koV5cubhKgJy0cX9jJzMoo7_vZFVY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjE1/OC0xNTY5MTczNjYw/LTE3NjUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Armin van Buuren",
+      "title": "76",
+      "year": 2003,
+      "country": "xx",
+      "blurb": "Il futuro volto globale della trance al debutto: mestiere olandese",
+      "startHere": false,
+      "id": "armin-van-buuren-76",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5M6rgESJ0lZ3A4OxUTXBMgUYx6Pl5j8gpm-ObcPCNDM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTI3/ODYzLTE2MTc2MzAw/NTktNjgzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "System F",
+      "title": "Out of the Blue",
+      "year": 2001,
+      "country": "xx",
+      "blurb": "Ferry Corsten e l'anthem trance: euforia senza vergogna",
+      "startHere": false,
+      "id": "system-f-out-of-the-blue",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/SwEN3keyV1MzKog8Jq2ppFeXtGmAovMKwova3e6hRNc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NzQt/MTE4NjQwNzE3NC5q/cGVn.jpeg"
+    },
+    {
+      "artist": "Above & Beyond",
+      "title": "Group Therapy",
+      "year": 2011,
+      "country": "gb",
+      "blurb": "Trance emotiva del nuovo secolo: comunità prima del drop",
+      "startHere": false,
+      "id": "above-beyond-group-therapy",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/wTUD_Edw2WFjXBPj3iSJf1fjFwDYTnptThfODVeWDM4/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzIw/MDY4LTE1MjEyMzEw/NDYtOTc2NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chicane",
+      "title": "Behind the Sun",
+      "year": 2000,
+      "country": "gb",
+      "blurb": "Balearic trance: tramonti di Ibiza in formato canzone",
+      "startHere": false,
+      "id": "chicane-behind-the-sun",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/F8ROUsjCfanUUvsA3wsTKNeKyE8gBkHZuWyg0K5IT1A/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTc3/My0xMzY1MzQ0Nzgy/LTY2MjIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Juno Reactor",
+      "title": "Transmissions",
+      "year": 1993,
+      "country": "gb",
+      "blurb": "Goa cinematica e tribale: il ponte tra dancefloor e colonna sonora",
+      "startHere": false,
+      "id": "juno-reactor-transmissions",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/OuY_eZg86VK8siwNJRtZlG7uxTdfffHnllGvKqR0QwU/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzI0/Ni0xNjA2OTMyMTA1/LTUwODAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Astral Projection",
+      "title": "Trust in Trance",
+      "year": 1996,
+      "country": "il",
+      "blurb": "La scuola israeliana di Goa: melodie serpentine e kick marziale",
+      "startHere": false,
+      "id": "astral-projection-trust-in-trance",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/oCH3nJC9-6Mrw6CYiXfLN0u0sAP7_2wvrnDPGw_Xye0/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzAy/Ny0xMjAxMzQ0NTM0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Infected Mushroom",
+      "title": "Classical Mushroom",
+      "year": 2000,
+      "country": "il",
+      "blurb": "Psytrance barocca e virtuosa: il duo israeliano al meglio",
+      "startHere": false,
+      "id": "infected-mushroom-classical-mushroom",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/IUMO1_T6tdWDIQxh_K6KVYgqQEtol-pnPZsbHu1iMu8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDQ0/LTE2MjA5MDM1NDkt/NjI1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Shpongle",
+      "title": "Are You Shpongled?",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Psichedelia downtempo di Posford e Raja Ram: il lato lisergico da divano",
+      "startHere": false,
+      "id": "shpongle-are-you-shpongled",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/uru_AUIBEr8uk9mlHJbaOQDRtGe8YbKnY_5nj6eu3lU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTk1/LTEyMDIyMjIzMTAu/anBlZw.jpeg"
+    },
+    {
+      "artist": "deadmau5",
+      "title": "Random Album Title",
+      "year": 2008,
+      "country": "ca",
+      "blurb": "Progressive house dell'era blog: architetture pulite, influenza EDM",
+      "startHere": false,
+      "id": "deadmau5-random-album-title",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/6ZRVi70EfhWjJxT0sVbE-cUVNvad37kE1SvqW1mJCi8/rs:fit/g:sm/q:90/h:613/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTAz/Nzg1LTE3MTY4OTAw/MTAtNTc5MC5qcGVn.jpeg"
+    }
+  ]
+}

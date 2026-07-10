@@ -1,0 +1,321 @@
+{
+  "id": "soft-rock-yacht-rock",
+  "title": "Soft Rock & Yacht Rock",
+  "family": "rock",
+  "palette": {
+    "bg": "#fef9e7",
+    "accent": "#f39c12",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Soft Rock & Yacht Rock: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Fleetwood Mac",
+      "title": "Rumours",
+      "year": 1977,
+      "country": "gb",
+      "blurb": "Divorzi incrociati e melodie perfette: il soft rock come dramma",
+      "startHere": true,
+      "id": "fleetwood-mac-rumours",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/X2kgbJ7rhk0HNH39Nep8tTD_Fly6pmHk2KR_Lptjk88/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjM1/MS0xMjkyMjkzNjg1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Steely Dan",
+      "title": "Aja",
+      "year": 1977,
+      "country": "us",
+      "blurb": "Perfezionismo jazz-rock da studio: il vertice del suono West Coast",
+      "startHere": true,
+      "id": "steely-dan-aja",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/3Pxzvua2yABfdbcOVeiTdXiLvIYxULvquQzSG6Cj-ak/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDIz/MzQtMTMxOTU5NTc4/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carole King",
+      "title": "Tapestry",
+      "year": 1971,
+      "country": "us",
+      "blurb": "L'autrice del Brill Building in prima persona: pietra miliare",
+      "startHere": true,
+      "id": "carole-king-tapestry",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/re5JdP_ATjuHxGgAp0-wylQCAgbqBsERjCdxO5bwWyU/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTU1/MzAtMTM4OTk0Mzc1/NS01NjAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eagles",
+      "title": "Hotel California",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Il lato oscuro del sogno californiano: soft rock miliardario e cupo",
+      "startHere": true,
+      "id": "eagles-hotel-california",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/2JRfmUxxKRn1L1g5bJQ3Z7urblnqF2K17zg2SrBzON0/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzQz/NjctMTM4MzkwODQz/OC00MTc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Steely Dan",
+      "title": "Can't Buy a Thrill",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Il debutto già cinico e levigato: hit radiofoniche con doppio fondo",
+      "startHere": false,
+      "id": "steely-dan-can-t-buy-a-thrill",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/7j892fVFur6TdRFYv0bKwf15Ex1Z06zBqxlZ1sE_ZJc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODA0/OTMtMTM2MTUyMDU0/Mi0yMzgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Steely Dan",
+      "title": "Pretzel Logic",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Forma-canzone compressa e ironia: la scrittura Dan al suo meglio",
+      "startHere": false,
+      "id": "steely-dan-pretzel-logic",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/CfLE-iIgGuGH7JmNzzJdRFN7hn_hTrZ4Bd-CmFdb2Vs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjM2/Ni0xMzU2OTcwNzkz/LTg0MDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "James Taylor",
+      "title": "Sweet Baby James",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Fire and Rain: il prototipo gentile del cantautorato anni settanta",
+      "startHere": false,
+      "id": "james-taylor-sweet-baby-james",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/n-pcHEF4PBqZ-qnunjZKKO0mc2-x0I5ryPsrLirnl-o/rs:fit/g:sm/q:90/h:599/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDg3/NjEtMTQxMzgwMzEz/My0xNDkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Boz Scaggs",
+      "title": "Silk Degrees",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Lowdown: soul bianco elegantissimo con la futura Toto in studio",
+      "startHere": false,
+      "id": "boz-scaggs-silk-degrees",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/TORORM9ZEIjXT9COLj2ZVpVkExNFwMGV6MNaosJB9jw/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzUx/OS0xNDM2MjgzMDY1/LTcxNzAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Jackson Browne",
+      "title": "Late for the Sky",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Il cantautore di Laurel Canyon al vertice: lucidità e malinconia",
+      "startHere": false,
+      "id": "jackson-browne-late-for-the-sky",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/EgSa6Z4E9CKBwT8ww_N6bCzwinJ_H5NBhg3BLxmVj2U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTAw/OTgtMTI0NTY1Njg1/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cat Stevens",
+      "title": "Tea for the Tillerman",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "Father and Son: folk pop spirituale dal tocco infallibile",
+      "startHere": false,
+      "id": "cat-stevens-tea-for-the-tillerman",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/6KSuCG-YHrJ023zoh7sXrU0aNVEHFrmvZTWHu5SVlSc/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1NTI1/OC0xMTk2MTk0MDA0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joni Mitchell",
+      "title": "Court and Spark",
+      "year": 1974,
+      "country": "ca",
+      "blurb": "Il pop-jazz radiofonico di Joni: successo e sofisticazione insieme",
+      "startHere": false,
+      "id": "joni-mitchell-court-and-spark",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Ss48s_hGw2i5XyrVDtIHNz-FeXE7yMyMmqUuASvoQhE/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjQx/Ny0xNTE5OTU1ODc2/LTg2MzEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "title": "Tusk",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Il seguito anticommerciale e geniale: Buckingham in libertà",
+      "startHere": false,
+      "id": "fleetwood-mac-tusk",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/7cCaeBXFp63DNW_J-Hr7-8ocMdKEaZMafoCbdNXEUmo/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjMz/NTI4LTE2NDQxNDk5/MDctNjY1Ny5wbmc.jpeg"
+    },
+    {
+      "artist": "The Doobie Brothers",
+      "title": "Minute by Minute",
+      "year": 1978,
+      "country": "us",
+      "blurb": "L'era McDonald: blue-eyed soul levigato, yacht rock per definizione",
+      "startHere": false,
+      "id": "the-doobie-brothers-minute-by-minute",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/mvGINrc71r1ZvhDUYHLp4zCreS6F6j3eeRtYdsRSJo4/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTgz/OC0xMzMxODU0NDgw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Toto",
+      "title": "Toto IV",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Africa e Rosanna: i sessionmen di Los Angeles al trionfo",
+      "startHere": false,
+      "id": "toto-toto-iv",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/tjxBSFRFH-xAw85Ni87QdMo3YD73TjVf7MyBnTDJgm8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjAw/NS0xNjEwODczMTY0/LTkxNTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Christopher Cross",
+      "title": "Christopher Cross",
+      "year": 1979,
+      "country": "us",
+      "blurb": "Sailing: l'essenza chimicamente pura dello yacht rock",
+      "startHere": false,
+      "id": "christopher-cross-christopher-cross",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/N0vSFclPtIFtHKWoJxoEvFk99cv1UuHf-PqJks2O14s/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDYx/OS0xNDA3Njc0MjQw/LTQ1MTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Hall & Oates",
+      "title": "Abandoned Luncheonette",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Blue-eyed soul di Filadelfia: She's Gone e classe da vendere",
+      "startHere": false,
+      "id": "hall-oates-abandoned-luncheonette",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/TccD2bVU9CCq-SJvRIKPALxzGh3hv-jvRRn3RWu38y0/rs:fit/g:sm/q:90/h:494/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk5/NDQtMTM0OTM3MTA0/MC0zMzQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "America",
+      "title": "America",
+      "year": 1972,
+      "country": "us",
+      "blurb": "A Horse with No Name: armonie post-CSN da classifica",
+      "startHere": false,
+      "id": "america-america",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/CVQp2H-cP9TNogAV1TkOv6fhxxLMW08NocqCclMVDtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NzUw/NDYtMTU4ODQ1NzY4/NS03MzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carpenters",
+      "title": "Close to You",
+      "year": 1970,
+      "country": "us",
+      "blurb": "La voce di Karen: il soft pop più malinconico sotto la superficie",
+      "startHere": false,
+      "id": "carpenters-close-to-you",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/JyYlSfgYQ6mO4__DYH-sIgBkVS5eWQgLyP8Oh-8kDsM/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzM2/MTQtMTQ1NzAzMDM2/My03Mzk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "10cc",
+      "title": "The Original Soundtrack",
+      "year": 1975,
+      "country": "gb",
+      "blurb": "I'm Not in Love: studio-craft britannico al servizio del sospiro",
+      "startHere": false,
+      "id": "10cc-the-original-soundtrack",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/6OHvrS8O5n8UokX3EwVT4CvLTx-toZn_OX4635oSpJY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3ODc2/Mi0xNDEzMTQ5MjEy/LTg3NTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Gerry Rafferty",
+      "title": "City to City",
+      "year": 1978,
+      "country": "gb",
+      "blurb": "Baker Street e quel sax: songwriting scozzese sottovalutato",
+      "startHere": false,
+      "id": "gerry-rafferty-city-to-city",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/vVeJGu4fHwxBxVnKtKYzaSRZUB_rMi96YBSXnQu8cxY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNDYw/Ni0xNDExNzYxNzg1/LTU5OTEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Ned Doheny",
+      "title": "Hard Candy",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Il segreto meglio custodito dello yacht rock: culto giapponese",
+      "startHere": false,
+      "id": "ned-doheny-hard-candy",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/NQ7Jn3IzHguTJ460dlkuBonmmoxSDZPWSWJS1S1PrZ4/rs:fit/g:sm/q:90/h:508/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjM2/NjctMTI3NzQyOTMw/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Supertramp",
+      "title": "Breakfast in America",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Pop-prog da classifica: ironia e Wurlitzer, hit a raffica",
+      "startHere": false,
+      "id": "supertramp-breakfast-in-america",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/dAnSPILkX9pc1_zH0iWdoPIfT7fo16z21f-Q7qRMrGw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzQ4/Ni0xNDU5MDM1Mjc2/LTg5MTUuanBlZw.jpeg"
+    }
+  ]
+}

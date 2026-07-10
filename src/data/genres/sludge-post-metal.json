@@ -1,0 +1,279 @@
+{
+  "id": "sludge-post-metal",
+  "title": "Sludge & Post-Metal",
+  "family": "metal",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Sludge & Post-Metal: 19 album essenziali.",
+  "albums": [
+    {
+      "artist": "Neurosis",
+      "title": "Through Silver in Blood",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Il monolite: pesantezza spirituale che fonda il post-metal intero",
+      "startHere": true,
+      "id": "neurosis-through-silver-in-blood",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/phbi2PRTcL5Y7pNE6Sdn5xvooX2f6UW8v88oH7Ea3MQ/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTcx/NzctMTU5MDU5MDA2/OS0zMzU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Isis",
+      "title": "Oceanic",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Quiete e deflagrazione: il post-metal trova la sua forma classica",
+      "startHere": true,
+      "id": "isis-oceanic",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/m-5NTuHCjPFbw5mqe7EyXK5oPimzQcH-oG-F8Fqx_es/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQ3/My0xNTcxODQzNDg5/LTE1MjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Eyehategod",
+      "title": "Take as Needed for Pain",
+      "year": 1993,
+      "country": "us",
+      "blurb": "New Orleans, feedback e blues tossico: lo sludge nella sua forma pura",
+      "startHere": true,
+      "id": "eyehategod-take-as-needed-for-pain",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/UzDvDXDfR111ckiPaur0cH3N1QmQiXt6An1CoCRMKRs/rs:fit/g:sm/q:90/h:297/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjEy/NDMtMTIyMTQ1OTY4/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mastodon",
+      "title": "Leviathan",
+      "year": 2004,
+      "country": "us",
+      "blurb": "Moby Dick in chiave sludge-prog: il metal americano anni 2000 al vertice",
+      "startHere": true,
+      "id": "mastodon-leviathan",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/D6NgfRVAja9PAGJ4-VsTCz_1Smg7ljazVHU7bcHgu58/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjQ2/ODE3LTE2NDQ4NTk1/MzktNjk5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Acid Bath",
+      "title": "When the Kite String Pops",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Sludge psichedelico e poesia malata: culto assoluto della Louisiana",
+      "startHere": false,
+      "id": "acid-bath-when-the-kite-string-pops",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/aIzRcTBjg-wmhEqg1VIANLa8oBJreCoNaazY3vqNiew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDc1/NjYtMTMxMDUxMjQ5/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Neurosis",
+      "title": "Souls at Zero",
+      "year": 1992,
+      "country": "us",
+      "blurb": "L'hardcore diventa rituale: tribalismi e apocalisse interiore",
+      "startHere": false,
+      "id": "neurosis-souls-at-zero",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/PJfdsdufnX8BfYlkjwRv1wzHk1DKyWmQLk4vR8NRGC4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTU5/MzYtMTQzMTQ5ODY0/Ni0yNjU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Isis",
+      "title": "Panopticon",
+      "year": 2004,
+      "country": "us",
+      "blurb": "Foucault in forma di crescendo: cerebrale e maestoso",
+      "startHere": false,
+      "id": "isis-panopticon",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/JCDrJjfQpXLpIqYkqk9-vhueVAKCT-t04yWaMvYQSMA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzYw/NS0xMzY1NDk3NDk5/LTM0NjYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Cult of Luna",
+      "title": "Somewhere Along the Highway",
+      "year": 2006,
+      "country": "se",
+      "blurb": "Post-metal rurale e malinconico: gli svedesi al loro apice",
+      "startHere": false,
+      "id": "cult-of-luna-somewhere-along-the-highway",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/i_q4XTUp6phMyUkCqd_DFuLIBBCzJKeRmnd5pTgqGcg/rs:fit/g:sm/q:90/h:313/w:316/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NDI0/Ny0xMjc5ODY3MTk0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Crowbar",
+      "title": "Crowbar",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Riff enormi e autocommiserazione: il lato melodico del fango",
+      "startHere": false,
+      "id": "crowbar-crowbar",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/rWvQS1se70ggjk0-Pr_7ZHp7ZNAK1HiXiMVfMM_f3X0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTY3/NzYtMTU5ODE2ODUy/MC0xODQ0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Down",
+      "title": "NOLA",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Supergruppo sudista: Sabbath filtrati dall'umidità di New Orleans",
+      "startHere": false,
+      "id": "down-nola",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/8O9Xya73IPJRDK3QIAZSHo89f1z7JZZOYsV0s1gPZt8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1OTgx/MTItMTY0NzI2NzI2/MC0zNDQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mastodon",
+      "title": "Remission",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Debutto incendiario: sludge tecnico con batteria fuori scala",
+      "startHere": false,
+      "id": "mastodon-remission",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0Cf093ygVn_3FBOxqgOL4xa7DKYqpVz5IsycCYLVrR0/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTcw/OC0xNjcyNDg2MzY1/LTIxNjQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Pelican",
+      "title": "Australasia",
+      "year": 2003,
+      "country": "us",
+      "blurb": "Post-metal strumentale: riff come paesaggi",
+      "startHere": false,
+      "id": "pelican-australasia",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/9niVG5Q0-OmE5VQ-yjR8SDQkHewloo4Chps2hEZpAk8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMDc5/MS0xNDM4MjIzOTcz/LTM3NzEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Russian Circles",
+      "title": "Station",
+      "year": 2008,
+      "country": "us",
+      "blurb": "Loop e dinamica in trio: strumentale di precisione",
+      "startHere": false,
+      "id": "russian-circles-station",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2vNt9TL1jlveSkqavX7NR8jG2m_mGG43Whwcf4E_RtQ/rs:fit/g:sm/q:90/h:616/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNTk2/NTYtMTU5OTg0OTY2/Ny0zMzI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Ocean",
+      "title": "Precambrian",
+      "year": 2007,
+      "country": "de",
+      "blurb": "Geologia in doppio album: il post-metal più ambizioso d'Europa",
+      "startHere": false,
+      "id": "the-ocean-precambrian",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/kExG4u-2HAP-8xtPMkjT_mztlVUX0SXm3j6fcfrm1FQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDI2/NzE4LTE1NzgwNDY2/MTgtOTc3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Baroness",
+      "title": "Blue Record",
+      "year": 2009,
+      "country": "us",
+      "blurb": "Sludge melodico e chitarre intrecciate: accessibile senza svendersi",
+      "startHere": false,
+      "id": "baroness-blue-record",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/-yIdx2QqO6n8GFnSJWuLYh5FfldcxVUfebl9Zyz50VQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjU1/MDMtMTY2MDM2NjEy/NS03MzAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "High on Fire",
+      "title": "Blessed Black Wings",
+      "year": 2005,
+      "country": "us",
+      "blurb": "Il Motörhead dello sludge: Matt Pike a testa bassa",
+      "startHere": false,
+      "id": "high-on-fire-blessed-black-wings",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/BUS5ehNx2-X6tD8-ckncPjSOxJpbguECKy_RbIf1Rh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODcz/NDAtMTQyMzMzMDYw/Mi0zNTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Yob",
+      "title": "Clearing the Path to Ascend",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Doom-sludge spirituale: Marrow tra i brani più commoventi del decennio",
+      "startHere": false,
+      "id": "yob-clearing-the-path-to-ascend",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/PP9jEEWgew8IHCO5p4rklJn-BPkzKqRia-lmYKHPFGQ/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTQw/MjAtMTY3NTk4MDQ1/OS00MzU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Thou",
+      "title": "Heathen",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Sludge intellettuale di Baton Rouge: pesantezza ed elegia",
+      "startHere": false,
+      "id": "thou-heathen",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/_9WCC0JOsQNVkWjAhBUvp8Z8BILxsBVKzvGn41yizm4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MjYw/MTUtMTU5MzYyMjM1/Ny0xNTAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Amenra",
+      "title": "Mass VI",
+      "year": 2017,
+      "country": "be",
+      "blurb": "Rito fiammingo di dolore e catarsi: il post-metal come liturgia",
+      "startHere": false,
+      "id": "amenra-mass-vi",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/21lIoVNaTtbWqE42Nj3VTV2BWFEQku9sFDQeOKPysc8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDYz/NjI4LTE1MDkxODU0/NzMtNjAxMS5qcGVn.jpeg"
+    }
+  ]
+}

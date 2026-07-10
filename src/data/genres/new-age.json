@@ -1,0 +1,250 @@
+{
+  "id": "new-age",
+  "title": "New Age",
+  "family": "experimental",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "New Age: 17 album essenziali.",
+  "albums": [
+    {
+      "artist": "Iasos",
+      "title": "Inter-Dimensional Music",
+      "year": 1975,
+      "country": "us",
+      "blurb": "Tra i primissimi dischi new age in assoluto: paradisi sonori 'celestiali'.",
+      "startHere": true,
+      "id": "iasos-inter-dimensional-music",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/XXVnlfIU8KyqmCsjRMnOyC48B1ZjVFAN0UoJmGcQB8s/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MzIy/NC0xMzM3OTkyNDk0/LTExNDMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Hiroshi Yoshimura",
+      "title": "Music for Nine Post Cards",
+      "year": 1982,
+      "country": "jp",
+      "blurb": "Ambient minimale giapponese riscoperto, delicatezza allo stato puro.",
+      "startHere": true,
+      "id": "hiroshi-yoshimura-music-for-nine-post-cards",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/G7RlxkmgLMWZFSupfAZyaMn4JZazlmEYw5FT1YTkpls/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTc0/NzktMTQ5NjIxNzY0/Ny01NTA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Constance Demby",
+      "title": "Novus Magnificat: Through the Stargate",
+      "year": 1986,
+      "country": "us",
+      "blurb": "Sinfonia elettronica sacra e monumentale, vertice del new age spirituale.",
+      "startHere": false,
+      "id": "constance-demby-novus-magnificat-through-the-stargate",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/81LrxB96OgGEM7rwE9caFN5JLHV6HUa6opXQm8tbwZ8/rs:fit/g:sm/q:90/h:592/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NDEy/Mi0xMTc4ODAwODM2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Vangelis",
+      "title": "Soil Festivities",
+      "year": 1984,
+      "country": "gr",
+      "blurb": "Cinque movimenti sulla vita del suolo: il new age sinfonico del maestro greco.",
+      "startHere": false,
+      "id": "vangelis-soil-festivities",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/7nX9c9SghkdWjueoge74m-kwvKHH0S8XGtM20ZPxEdM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTI2/NDEtMTM0ODUyMzYz/OC02MjUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kitarō",
+      "title": "Silk Road",
+      "year": 1980,
+      "country": "jp",
+      "blurb": "Colonna sonora televisiva che portò il new age giapponese nel mondo.",
+      "startHere": false,
+      "id": "kitaro-silk-road",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ImyvkfZUhnh1Ro42AQnBJjgYTug4vK3ICMdrv2MvxWQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDk3/OC0xNTc3MzYxMDQ1/LTIxMDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Deuter",
+      "title": "Aum",
+      "year": 1972,
+      "country": "de",
+      "blurb": "Pioniere tedesco della meditazione sonora: flauto, sitar e natura.",
+      "startHere": false,
+      "id": "deuter-aum",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/psqlFvzTRBE03kcRL_IPHw0ZCrVqpF0SFkQmvlvCjkM/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTk3/MTgtMTI4MzAxNzU0/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Suzanne Ciani",
+      "title": "Seven Waves",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Onde di sintetizzatore e melodie oceaniche dalla pioniera del Buchla.",
+      "startHere": false,
+      "id": "suzanne-ciani-seven-waves",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/PepQKN-navNenPFnFQ6MK9zz8GJRkScfeTFEOBuPkp4/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjMy/NDEtMTU5NzM2NjQz/OC0xNzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michael Stearns",
+      "title": "Planetary Unfolding",
+      "year": 1981,
+      "country": "us",
+      "blurb": "Cosmi sintetici e spaziali generati con il gigantesco sintetizzatore 'The Beast'.",
+      "startHere": false,
+      "id": "michael-stearns-planetary-unfolding",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/dxogZhwERof2WwU_pLUjZhiZWtw6-M8DvMO4ZoFaNyU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjY5/Mi0xMzQxODAyNTM1/LTE2MTAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Georgia Kelly",
+      "title": "Seapeace",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Arpa solista rilassante, disco di riferimento per la terapia sonora.",
+      "startHere": false,
+      "id": "georgia-kelly-seapeace",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/IMdIRbzn5rXP83YB-cyEAfzFxoZEeY-09DunDmT5368/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTA4/NzgtMTI5Njc0MjE1/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andreas Vollenweider",
+      "title": "Behind the Gardens - Behind the Wall",
+      "year": 1981,
+      "country": "xx",
+      "blurb": "Arpa elettroacustica fiabesca: il new age che scalò le classifiche pop.",
+      "startHere": false,
+      "id": "andreas-vollenweider-behind-the-gardens-behind-the-wall",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/g4WiOLFILFYwzayYD4yk4ELuHy3uREXRkdUY10kTzdI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjIy/OC0xNjI3NjQ0NDk0/LTE3NDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "J.D. Emmanuel",
+      "title": "Wizards",
+      "year": 1982,
+      "country": "us",
+      "blurb": "Organi minimalisti ipnotici alla Terry Riley: new age fatto in casa in Texas.",
+      "startHere": false,
+      "id": "j-d-emmanuel-wizards",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/DUvEAZ8v_Jc-F4QMrR0dnsO1sSsOmegLFkgrtjSm2Es/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzQ0/ODktMTM2MTY4NzQ0/OS02MjYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jonn Serrie",
+      "title": "And the Stars Go with You",
+      "year": 1987,
+      "country": "us",
+      "blurb": "Space music per planetari: derive cosmiche lente e avvolgenti.",
+      "startHere": false,
+      "id": "jonn-serrie-and-the-stars-go-with-you",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/jhfcDPaqvIlKVR73CiX9uKJkjeVt65MvyHRwbILXn6M/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzY5/MS0xMTk2NTQwMjkw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Laraaji",
+      "title": "Essence/Universe",
+      "year": 1987,
+      "country": "us",
+      "blurb": "Cetra e voce in meditazione estatica, uno dei suoi lavori più sereni.",
+      "startHere": false,
+      "id": "laraaji-essence-universe",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/N0hNLPanPP8DNM6ZA7b69P3hK9asN1AywNgYgEumlxY/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMzk4/NTAtMTM4Mjg3MjIy/OS03MDEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Environments",
+      "title": "The Psychologically Ultimate Seashore",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Solo onde del mare in loop: antenato commerciale del relax sonoro.",
+      "startHere": false,
+      "id": "environments-the-psychologically-ultimate-seashore",
+      "grid": {
+        "col": 4,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Larkin",
+      "title": "O'Cean",
+      "year": 1980,
+      "country": "us",
+      "blurb": "Flauto e sintetizzatori marini, dolce classico da meditazione.",
+      "startHere": false,
+      "id": "larkin-o-cean",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/eZnZrZeYfqkhrUowrw3pNT3UcSLWCrh1nReyG58eb7M/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDM3/ODAtMTM0MjY3MzAw/Ni0yNDAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Emerald Web",
+      "title": "Dragon Wings and Wizard Tales",
+      "year": 1979,
+      "country": "us",
+      "blurb": "Flauto Lyricon e sintetizzatori fantasy: new age fiabesco e sognante.",
+      "startHere": false,
+      "id": "emerald-web-dragon-wings-and-wizard-tales",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Oq1XpD351Czpn6s8UUbUOR6BImasH2PqYGzmMjpUpa8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NDMw/Ny0xNDQzODQyNjk2/LTgxODQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Aeoliah",
+      "title": "Angel Love",
+      "year": 1984,
+      "country": "us",
+      "blurb": "Pastel synth e guarigione: uno dei dischi new age più venduti dell'epoca.",
+      "startHere": false,
+      "id": "aeoliah-angel-love",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/lU4iAqx5aOtTY48dT89HL_60Vk_lZgWrdwu_um-u_eE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2MTgz/Ny0xMzUyNTc3Njk3/LTk3MTIuanBlZw.jpeg"
+    }
+  ]
+}

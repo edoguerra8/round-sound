@@ -1,0 +1,322 @@
+{
+  "id": "british-blues",
+  "title": "British Blues",
+  "family": "blues",
+  "palette": {
+    "bg": "#eafaf1",
+    "accent": "#27ae60",
+    "fg": "#1a1a1a"
+  },
+  "intro": "British Blues: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "John Mayall with Eric Clapton",
+      "title": "Blues Breakers",
+      "year": 1966,
+      "country": "gb",
+      "blurb": "Il Beano album: il tono Les Paul più Marshall che ridefinisce la chitarra blues.",
+      "startHere": true,
+      "id": "john-mayall-with-eric-clapton-blues-breakers",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Bo9oy7QQle3NMp-DbNttpq78HzZtKJFfiq8IDvwb_as/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjU4/MTQtMTQ3NzM0MzIx/MC0xODEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "title": "Fleetwood Mac",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "Peter Green al debutto: il blues britannico più credibile mai inciso, feeling vero.",
+      "startHere": true,
+      "id": "fleetwood-mac-fleetwood-mac",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Qfcezbbsfee4cBggi5IBlRCICjyPAhDt7bebSaLZYKo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTUy/ODM2LTE3ODA5NDQ4/MTMtOTU3NC5wbmc.jpeg"
+    },
+    {
+      "artist": "Cream",
+      "title": "Fresh Cream",
+      "year": 1966,
+      "country": "gb",
+      "blurb": "Il power trio applica il virtuosismo al songbook blues: nasce il blues rock.",
+      "startHere": true,
+      "id": "cream-fresh-cream",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/cvMJ4X0B2AKXkFZ0UfQ0EnZQRjlEBvKgQLlN6K_uw1Q/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5OTM3/MTQtMTU0MTk5MzIx/My0zNTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff Beck",
+      "title": "Truth",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "Con Rod Stewart alla voce: il progetto per il blues rock pesante, prima di Zeppelin.",
+      "startHere": true,
+      "id": "jeff-beck-truth",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/q_I6yZqV3KX-YNAKX1Kt3Uuvp6W1GFsHZK5_Yqfqq1s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjA2/MDEtMTUwOTc1MTM3/Ni03MDgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rory Gallagher",
+      "title": "Irish Tour '74",
+      "year": 1974,
+      "country": "ie",
+      "blurb": "Il live definitivo: blues irlandese suonato con dedizione totale, zero divismo.",
+      "startHere": true,
+      "id": "rory-gallagher-irish-tour-74",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/HqUwp70eHOgdPZ1y7WF1nvUJNFFeA3kwBZczj8aqeFw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzM3/NzYtMTY3ODUyMzAy/NC01MDAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Yardbirds",
+      "title": "Five Live Yardbirds",
+      "year": 1964,
+      "country": "gb",
+      "blurb": "Il rave-up dal Marquee con Clapton: energia R&B che il rock inglese non aveva ancora.",
+      "startHere": false,
+      "id": "the-yardbirds-five-live-yardbirds",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/l_edFFjQZj2EqWfm6zT5R2izZJZ7tBFBFLU4L9KMAyU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjk3/NjktMTU4NzYzODE5/MS03NjU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Mayall",
+      "title": "A Hard Road",
+      "year": 1967,
+      "country": "gb",
+      "blurb": "Il capitolo con Peter Green: The Supernatural annuncia un tono irripetibile.",
+      "startHere": false,
+      "id": "john-mayall-a-hard-road",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/qmx6Mh9AW-Eq79qylQ_gDrDkW1vPh0cZ4fuJWfKO4eE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1OTgw/NjAtMTcwMjEzNjQ5/MC03NDA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blues Incorporated",
+      "title": "R&B from the Marquee",
+      "year": 1962,
+      "country": "gb",
+      "blurb": "Alexis Korner fonda tutto: il primo disco della scena, incubatrice di Stones e Cream.",
+      "startHere": false,
+      "id": "blues-incorporated-r-b-from-the-marquee",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ghmpglCCPSifKxYkgSs9Z9g5a3Pb7mtQumFBalBAi0s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDA0/OTEtMTYxMDg5NDE0/NC00MTg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Animals",
+      "title": "The Animals",
+      "year": 1964,
+      "country": "gb",
+      "blurb": "Eric Burdon porta il R&B nero a Newcastle: la voce più nera dell'invasione inglese.",
+      "startHere": false,
+      "id": "the-animals-the-animals",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/xH3ajzlHbMMnNfuf3eOa8Pfafn6SzTsAaTvYGslf-Ho/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTI2/MDUtMTM0NjM1NzY2/NS03ODYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "title": "Then Play On",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Green oltre il blues: Oh Well e le trame oscure, il capolavoro d'autore della band.",
+      "startHere": false,
+      "id": "fleetwood-mac-then-play-on",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Yr8LE2h_yE3UzEkMEySY6rsHeRhXeWR0rlcZAV4FZ58/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjIx/NDUtMTc4MzMyMzE1/Ny02MjU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "title": "Mr. Wonderful",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "Il secondo disco più ortodosso: fiati, Elmore James e la slide di Jeremy Spencer.",
+      "startHere": false,
+      "id": "fleetwood-mac-mr-wonderful",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/48f4TAFxy7kVib01pfsUHDy2ki2Ixa_Xuvxu3MfSsaw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTg0/ODAtMTU0OTYxNDUy/MS0xNDk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Mayall",
+      "title": "The Turning Point",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Svolta acustica senza batteria: Room to Move e un live di sola sostanza.",
+      "startHere": false,
+      "id": "john-mayall-the-turning-point",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/8RrF82DzvFZxJi6cacU5izXaS2ZO7qZgxT1et4ttoOE/rs:fit/g:sm/q:90/h:598/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDU0/OTMtMTM5MzI1MjAz/Ny03NjE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Mayall",
+      "title": "Crusade",
+      "year": 1967,
+      "country": "gb",
+      "blurb": "Il debutto del giovanissimo Mick Taylor: la terza chitarra d'oro dei Bluesbreakers.",
+      "startHere": false,
+      "id": "john-mayall-crusade",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/MvIkZhnJ7JpBdHweVAoJtP_kvgnd8Ro_lzt4_tXVCr0/rs:fit/g:sm/q:90/h:586/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNDAz/MDktMTQzNjk1NDU2/Ni0zNjYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ten Years After",
+      "title": "Undead",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "I'm Going Home dal club: la velocità di Alvin Lee prima di Woodstock.",
+      "startHere": false,
+      "id": "ten-years-after-undead",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/d2/b6/08d2b6fc-ad9e-c643-32c0-c51e0d5978d0/00042282053329.rgb.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/undead-live/1443149571"
+    },
+    {
+      "artist": "Savoy Brown",
+      "title": "Blue Matter",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Boogie blues operaio londinese: Train to Nowhere, il mestiere della seconda fila nobile.",
+      "startHere": false,
+      "id": "savoy-brown-blue-matter",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Yjm4hJJdqMSUE8XEIsT3GdugVDvENjSgL0nimy1uwPE/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTkx/MDctMTQ2NjA4MDk4/OC00OTU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chicken Shack",
+      "title": "40 Blue Fingers, Freshly Packed and Ready to Serve",
+      "year": 1968,
+      "country": "gb",
+      "blurb": "Riscoperta: Stan Webb e Christine Perfect, il purismo blues della scia Mayall.",
+      "startHere": false,
+      "id": "chicken-shack-40-blue-fingers-freshly-packed-and-ready-to-serve",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HYOCJKOI1RPmauKqLnFdMYIcyIby1xG4ENqFJx20ruU/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDE3/MjktMTM5NjA0NjY1/MC0xMjk1LnBuZw.jpeg"
+    },
+    {
+      "artist": "Free",
+      "title": "Tons of Sobs",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Debutto adolescente: Kossoff e Rodgers, blues rock asciutto già pienamente formato.",
+      "startHere": false,
+      "id": "free-tons-of-sobs",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Q035Sdz6GOYljsHnmPdkJjoO-QiaZTL1-SOTLkOEj3M/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzM3/OTMtMTY1MjcyNTQ4/Ni03MzEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Graham Bond Organisation",
+      "title": "The Sound of 65",
+      "year": 1965,
+      "country": "gb",
+      "blurb": "Riscoperta: R&B jazzato con Bruce e Baker, laboratorio segreto della scena inglese.",
+      "startHere": false,
+      "id": "the-graham-bond-organisation-the-sound-of-65",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/jF66gQxsKdFu6Gy-qw8VrwUWDQkE_7QxLvJGPrOkQ2s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDIz/NTEtMTM4MTMwNjUz/MC0zOTMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Groundhogs",
+      "title": "Blues Obituary",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Il blues dichiarato morto e rilanciato: Tony McPhee tra ortodossia e sperimentazione.",
+      "startHere": false,
+      "id": "the-groundhogs-blues-obituary",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/P7FClbKkzkJQCHz6N00XRm2Sml8sMlbYL9roFvhSmyc/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MDMy/NTQtMTQ2NDc5NTA3/OS05OTk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Them",
+      "title": "The Angry Young Them",
+      "year": 1965,
+      "country": "gb",
+      "blurb": "Van Morrison a Belfast: R&B rabbioso, Mystic Eyes e la furia prima dell'arte.",
+      "startHere": false,
+      "id": "them-the-angry-young-them",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/z-PgpVVK7LO6T9O7URCAdEDLUYjR2O3lhTUqrnORu50/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjYy/NDgtMTI0NTk2MjIw/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Rolling Stones",
+      "title": "The Rolling Stones",
+      "year": 1964,
+      "country": "gb",
+      "blurb": "Il debutto quasi tutto covers: il blues di Chicago restituito all'America dai ragazzini.",
+      "startHere": false,
+      "id": "the-rolling-stones-the-rolling-stones",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/JwB9Hy2n_8Xj4S7Iz2zA7IOlShWWCdAiw5YBwk-djJA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDE5/MTYtMTcxMjUyMDg0/Ny0yNzczLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Taste",
+      "title": "Taste",
+      "year": 1969,
+      "country": "ie",
+      "blurb": "Il trio di Gallagher prima della carriera solista: grezzo, diretto, già maestro.",
+      "startHere": false,
+      "id": "taste-taste",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/5ozpYy23Ma6fs9a_D2FFszGidw14nvjAuRKk45ra1Ho/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MDk0/NS0xNzY4NjU5NjEz/LTQzNDEuanBlZw.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": "big-beat-breakbeat",
+  "title": "Big Beat & Breakbeat",
+  "family": "electronic",
+  "palette": {
+    "bg": "#f4ecf7",
+    "accent": "#8e44ad",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Big Beat & Breakbeat: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "The Chemical Brothers",
+      "title": "Dig Your Own Hole",
+      "year": 1997,
+      "country": "gb",
+      "blurb": "Il big beat al suo apice: psichedelia da stadio e block party chimico",
+      "startHere": true,
+      "id": "the-chemical-brothers-dig-your-own-hole",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/7_mkxjN0Qz5Gxf7Za_uOzGJM0SAnV2f2GdCV9rAiN3w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzEt/MTMwNjU5ODAwMS5q/cGVn.jpeg"
+    },
+    {
+      "artist": "The Prodigy",
+      "title": "The Fat of the Land",
+      "year": 1997,
+      "country": "gb",
+      "blurb": "Firestarter e Breathe: l'elettronica come band punk, numero uno mondiale",
+      "startHere": true,
+      "id": "the-prodigy-the-fat-of-the-land",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/mKruZsKIJ2rM3z7S-EPDeGeGi37SAAm1vNgc98p46Ek/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTk0/LTE1OTI0MzA3Njct/NTQyOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fatboy Slim",
+      "title": "You've Come a Long Way, Baby",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Campioni giganti e ritornelli da curva: il big beat come festa totale",
+      "startHere": true,
+      "id": "fatboy-slim-you-ve-come-a-long-way-baby",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/sYElFOteUNw6te-WliUxBcZOx35NyLqMsb_TSWc_DNg/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzAz/MzExLTE1MjA5NDUx/NTQtMjE2OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Chemical Brothers",
+      "title": "Exit Planet Dust",
+      "year": 1995,
+      "country": "gb",
+      "blurb": "Il debutto che fonda il genere: breakbeat acido e chitarre",
+      "startHere": true,
+      "id": "the-chemical-brothers-exit-planet-dust",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/oYPm7jUYtyyNUzhNqYgr2OAQOcbg0uQ7Cz65JDhMLA0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzAt/MTY3NDQ3OTYxNi02/NjA2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Chemical Brothers",
+      "title": "Surrender",
+      "year": 1999,
+      "country": "gb",
+      "blurb": "La maturità psichedelica: Hey Boy Hey Girl e Sunshine Underground",
+      "startHere": false,
+      "id": "the-chemical-brothers-surrender",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/x_86S4Y2RAb9GOcCdO7WmLiuoS0lAiq9NAzahjQADxo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjQ1/Mi0xMTQ4NTQyMDI1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Crystal Method",
+      "title": "Vegas",
+      "year": 1997,
+      "country": "us",
+      "blurb": "La risposta americana: big beat da deserto e neon",
+      "startHere": false,
+      "id": "the-crystal-method-vegas",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/C-zdHqaAJy7YC-mg1eDSjm8uKt8tKtuL98HJ9oNbXsw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDIt/MTY5NjY5NTk2Ni04/MDIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Propellerheads",
+      "title": "Decksandrumsandrockandroll",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Spybreak e swing da casinò: il big beat più cinematografico",
+      "startHere": false,
+      "id": "propellerheads-decksandrumsandrockandroll",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Jo2xjtI9b2XOqKuEwhgK_eq6Xz0S6g0BkVQGL4m7WGs/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDM3/LTEyNTIxNTc4NzAu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Hybrid",
+      "title": "Wide Angle",
+      "year": 1999,
+      "country": "gb",
+      "blurb": "Breaks orchestrali e malinconia: il ramo nobile del breakbeat",
+      "startHere": false,
+      "id": "hybrid-wide-angle",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/21zcqFcP9BYWKKKpUUYyJJkPIR3gdU1Wf56WRZOjNqo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTMx/MC0xMzg0MDM4NjY0/LTkwMTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Fatboy Slim",
+      "title": "Better Living Through Chemistry",
+      "year": 1996,
+      "country": "gb",
+      "blurb": "La formula Skint in rodaggio: già irresistibile",
+      "startHere": false,
+      "id": "fatboy-slim-better-living-through-chemistry",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/J0SqJ9mNmu2oqyOB_ptnbylNivwHwFp7duDIZUaduhE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjc3/LTEzNzg0MTg3MDIt/MzM3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bentley Rhythm Ace",
+      "title": "Bentley Rhythm Ace",
+      "year": 1997,
+      "country": "gb",
+      "blurb": "Big beat da mercatino dell'usato: demenza e groove",
+      "startHere": false,
+      "id": "bentley-rhythm-ace-bentley-rhythm-ace",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/p3WNBF5gDA6T5zPMNK6FbbHAtT1lOO65ooiuZ1YB3F8/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTQt/MTIwNDQ4NjE1OS5q/cGVn.jpeg"
+    },
+    {
+      "artist": "Lo Fidelity Allstars",
+      "title": "How to Operate with a Blown Mind",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Big beat lisergico e cantato: la variante da club notturno",
+      "startHere": false,
+      "id": "lo-fidelity-allstars-how-to-operate-with-a-blown-mind",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/BYuYmXcm_Zy2NUeVoBu3WixG_iV1Z6dbXxAGLzBfCP8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODYx/LTE1MzQzMjgzMjkt/MTAzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Death in Vegas",
+      "title": "The Contino Sessions",
+      "year": 1999,
+      "country": "gb",
+      "blurb": "Psichedelia narcotica con ospiti: oltre il big beat, verso il rock",
+      "startHere": false,
+      "id": "death-in-vegas-the-contino-sessions",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/xEGllI6ogqrFUIXKGEIEzd3bv6zXksAAXOWdA21mGX4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNjkt/MTQ3NzE1MTYwMC03/Nzc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Apollo 440",
+      "title": "Electro Glide in Blue",
+      "year": 1997,
+      "country": "gb",
+      "blurb": "Breakbeat da blockbuster: chitarre campionate e cinismo pop",
+      "startHere": false,
+      "id": "apollo-440-electro-glide-in-blue",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/gESfKFZ3NhiXPC61pG9CRfocWRZdoyJnJ7IN4XqFk8k/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzcw/NC0xNzQ1MTk0Nzgz/LTk1NTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Freestylers",
+      "title": "We Rock Hard",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Electro e breakbeat da soundsystem: festa senza teoria",
+      "startHere": false,
+      "id": "freestylers-we-rock-hard",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/D5YAiqygiSfo4lRscW4bWYQsppxgzwwsmcvEBBH7JHM/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTE3/MS0xNjUxNjc1NTIx/LTM5MzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Plump DJs",
+      "title": "A Plump Night Out",
+      "year": 2000,
+      "country": "gb",
+      "blurb": "Nu skool breaks: il breakbeat sopravvive al big beat",
+      "startHere": false,
+      "id": "plump-djs-a-plump-night-out",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ZHoX90eEmDjljh6ovcgbxU-D-E3Rt8j6Io3CDvbz4fA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjM3/LTEyNDY4MDA3NTMu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Stanton Warriors",
+      "title": "The Stanton Session",
+      "year": 2001,
+      "country": "gb",
+      "blurb": "Breaks e garage in collisione: il mix che definisce la scena",
+      "startHere": false,
+      "id": "stanton-warriors-the-stanton-session",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/d1cRB5Tx2g-OLN0aB3l_MO45oiPzzzp532YFwUTOVIY/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzY4/LTE1MTg5NDU3MzMt/MzYwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Leftfield",
+      "title": "Rhythm and Stealth",
+      "year": 1999,
+      "country": "gb",
+      "blurb": "Bassi da soundsystem e Afrika Bambaataa: il secondo atto del duo",
+      "startHere": false,
+      "id": "leftfield-rhythm-and-stealth",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/YR24c3AnPOxV0WZngpb4oDL_xZgEX3UDqq-nBJFemyw/rs:fit/g:sm/q:90/h:300/w:298/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMjY1/LTAwMS5qcGc.jpeg"
+    },
+    {
+      "artist": "AAVV",
+      "title": "Brassic Beats Volume 1",
+      "year": 1997,
+      "country": "gb",
+      "blurb": "Il catalogo Skint in vetrina: manifesto del big beat di Brighton",
+      "startHere": false,
+      "id": "aavv-brassic-beats-volume-1",
+      "grid": {
+        "col": 3,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Bomb the Bass",
+      "title": "Into the Dragon",
+      "year": 1988,
+      "country": "gb",
+      "blurb": "Sampledelia pre-big beat: Beat Dis e la cultura del giradischi",
+      "startHere": false,
+      "id": "bomb-the-bass-into-the-dragon",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/mZZetu2W_2bvDaENdLfHlL65WLhdoWCpb6BWQkAeeQg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODMz/LTEyNzg0MjgzMjAu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Coldcut",
+      "title": "Let Us Play",
+      "year": 1997,
+      "country": "gb",
+      "blurb": "I fondatori di Ninja Tune giocano: collage, politica e humour",
+      "startHere": false,
+      "id": "coldcut-let-us-play",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/xjJTGcoaNQIswRO2DaaVXAyXAj7_EzR4iWNCO7m6KlU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NTg0/LTE1NjM5OTUyMTYt/NjY3NC5qcGVn.jpeg"
+    }
+  ]
+}

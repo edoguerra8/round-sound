@@ -1,0 +1,203 @@
+.room {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.room--missing {
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+}
+
+/* colored museum-light wash from the room's palette */
+.room__wash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 60% at 50% -10%, color-mix(in srgb, var(--room-bg) 26%, transparent), transparent 70%);
+}
+
+.room__header {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-4) var(--space-3);
+}
+
+.room__breadcrumb a:hover {
+  color: var(--room-accent);
+}
+
+.room__title {
+  font-size: clamp(2rem, 6vw, 4rem);
+  text-transform: uppercase;
+  font-stretch: 115%;
+  color: var(--fg);
+}
+
+.room__meta {
+  margin-top: 4px;
+}
+
+.room__tier {
+  color: var(--gold);
+}
+
+.room__intro {
+  margin-top: var(--space-2);
+  max-width: 68ch;
+  font-size: var(--text-sm);
+}
+
+/* ——— filters ——— */
+.room-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.room-filters__search,
+.room-filters__select {
+  background: var(--surface);
+  color: var(--fg);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: var(--text-sm);
+  font-family: var(--font-body);
+}
+
+.room-filters__search {
+  min-width: 180px;
+}
+
+.room-filters__search:focus,
+.room-filters__select:focus {
+  outline: none;
+  border-color: var(--room-accent, var(--accent));
+}
+
+.room-filters__clear {
+  color: var(--room-accent, var(--accent));
+  padding: 8px 4px;
+}
+
+/* ——— the shelf (simple organized grid, chronological) ——— */
+.room-shelf {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-2) var(--space-4) var(--space-6);
+}
+
+.room-shelf__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: var(--space-4) var(--space-3);
+}
+
+.shelf-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+  transition: opacity var(--dur-med) ease, filter var(--dur-med) ease;
+}
+
+.shelf-item__sleeve {
+  position: relative;
+  display: block;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sleeve);
+  transition: transform var(--dur-med) var(--ease-spring), box-shadow var(--dur-med) ease, border-color var(--dur-fast) ease;
+  font-size: 42px; /* scales the fallback typography */
+}
+
+.shelf-item:hover .shelf-item__sleeve {
+  transform: scale(1.04) rotate(-1deg);
+  border-color: var(--room-accent, var(--accent));
+}
+
+.shelf-item--dimmed {
+  opacity: 0.22;
+  filter: grayscale(0.8) brightness(0.75);
+}
+
+.shelf-item--start .shelf-item__sleeve {
+  border: 2px solid var(--room-accent, var(--accent));
+  animation: spotlight-pulse 2.6s ease-in-out infinite;
+}
+
+.shelf-item__start-tag {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--room-accent, var(--accent));
+  color: var(--accent-ink);
+  padding: 3px 10px;
+  border-radius: 999px;
+  z-index: 5;
+  white-space: nowrap;
+  letter-spacing: 0.18em;
+}
+
+.shelf-item__crate-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--bg) 60%, transparent);
+}
+
+.shelf-item__caption {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.shelf-item__artist {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--fg-muted);
+}
+
+.shelf-item__title {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.shelf-item__year {
+  color: var(--fg-faint);
+  font-weight: 400;
+}
+
+@media (max-width: 700px) {
+  .room__header {
+    padding-top: var(--space-3);
+  }
+
+  .room__intro {
+    display: none;
+  }
+
+  .room-shelf__grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+}

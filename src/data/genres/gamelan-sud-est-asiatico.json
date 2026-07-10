@@ -1,0 +1,307 @@
+{
+  "id": "gamelan-sud-est-asiatico",
+  "title": "Gamelan & Sud-est asiatico",
+  "family": "asia",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Gamelan & Sud-est asiatico: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "AA.VV.",
+      "title": "Music of Indonesia (Nonesuch Explorer)",
+      "year": 1971,
+      "country": "id",
+      "blurb": "L'incisione Nonesuch Explorer che rivelò il gamelan giavanese e balinese all'Occidente.",
+      "startHere": true,
+      "id": "aa-vv-music-of-indonesia-nonesuch-explorer",
+      "grid": {
+        "col": 1,
+        "row": 1
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Golden Rain: Balinese Gamelan Music",
+      "year": 1969,
+      "country": "id",
+      "blurb": "Nonesuch Explorer: il kebyar balinese scintillante e il celebre monkey chant 'Ketjak'.",
+      "startHere": true,
+      "id": "aa-vv-golden-rain-balinese-gamelan-music",
+      "grid": {
+        "col": 2,
+        "row": 1
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Music from the Morning of the World",
+      "year": 1966,
+      "country": "id",
+      "blurb": "Il primo grande disco di David Lewiston: Bali con gamelan e Kecak, pietra miliare della world music.",
+      "startHere": true,
+      "id": "aa-vv-music-from-the-morning-of-the-world",
+      "grid": {
+        "col": 3,
+        "row": 1
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Cambodia Rocks",
+      "year": 1996,
+      "country": "xx",
+      "blurb": "Il psych-pop khmer degli anni '60-'70 prima del genocidio: garage e surf di Phnom Penh, cult assoluto.",
+      "startHere": true,
+      "id": "aa-vv-cambodia-rocks",
+      "grid": {
+        "col": 4,
+        "row": 1
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Java: Court Gamelan",
+      "year": 1971,
+      "country": "id",
+      "blurb": "Il gamelan di corte di Yogyakarta inciso per Nonesuch: metallofoni ipnotici e maestosa lentezza giavanese.",
+      "startHere": false,
+      "id": "aa-vv-java-court-gamelan",
+      "grid": {
+        "col": 5,
+        "row": 1
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Music for the Gods (David Lewiston)",
+      "year": 1994,
+      "country": "id",
+      "blurb": "Le storiche registrazioni Fahnestock del 1941 in Bali e Giava: gamelan d'anteguerra riscoperto.",
+      "startHere": false,
+      "id": "aa-vv-music-for-the-gods-david-lewiston",
+      "grid": {
+        "col": 1,
+        "row": 2
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "The Jasmine Isle: Javanese Gamelan Music",
+      "year": 1969,
+      "country": "id",
+      "blurb": "Nonesuch Explorer: il gamelan giavanese più raffinato e sereno, con la voce delle pesindhen.",
+      "startHere": false,
+      "id": "aa-vv-the-jasmine-isle-javanese-gamelan-music",
+      "grid": {
+        "col": 2,
+        "row": 2
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "The Sound of Sunshine: Molam & Luk Thung",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "Antologia del molam e luk thung: il khaen dell'Isan e il country thai psichedelico degli anni '70.",
+      "startHere": false,
+      "id": "aa-vv-the-sound-of-sunshine-molam-luk-thung",
+      "grid": {
+        "col": 3,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Angkanang Kunchai",
+      "title": "Isan Lam Plearn",
+      "year": 2015,
+      "country": "xx",
+      "blurb": "La regina del molam funk anni '70 ristampata da Zudrangma: canto dell'Isan su groove elettrici.",
+      "startHere": false,
+      "id": "angkanang-kunchai-isan-lam-plearn",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/zm0PKTEdmQ6V0OYEyiOA2MZ5JcjtvGmMWvDQAB1KIo0/rs:fit/g:sm/q:90/h:501/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDc5/NDgtMTQ0NzE0NTIz/My04ODQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ros Serey Sothea",
+      "title": "Best of Ros Serey Sothea",
+      "year": 2005,
+      "country": "xx",
+      "blurb": "La 'voce d'oro' del pop khmer, uccisa dai Khmer Rossi: fragilità e psichedelia della Phnom Penh perduta.",
+      "startHere": false,
+      "id": "ros-serey-sothea-best-of-ros-serey-sothea",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/2c/bf/d32cbfb9-1a98-2e8b-30d4-8879739eb76b/5059950474282.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/ros-serey-sothea/1612359094"
+    },
+    {
+      "artist": "Sinn Sisamouth",
+      "title": "The Best of Sinn Sisamouth",
+      "year": 2005,
+      "country": "xx",
+      "blurb": "Il re del pop cambogiano anni '60: crooning tra bolero, twist e melodie khmer, scomparso nel genocidio.",
+      "startHere": false,
+      "id": "sinn-sisamouth-the-best-of-sinn-sisamouth",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/46/58/1d46584a-fc0c-aee5-daed-08548ced5e51/991043608820.png/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/the-best-of-sinn-sisamouth-vol-4-%E1%9E%8A%E1%9E%84%E1%9E%9F-%E1%9E%91-%E1%9E%84%E1%9E%9F%E1%9E%84-%E1%9E%80/1895673704"
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "The Sound of Siam: Leftfield Luk Thung, Jazz & Molam",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "L'antologia Soundway che consacrò il molam e luk thung anni '60-'70 tra i crate diggers globali.",
+      "startHere": false,
+      "id": "aa-vv-the-sound-of-siam-leftfield-luk-thung-jazz-molam",
+      "grid": {
+        "col": 2,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Dengue Fever",
+      "title": "Escape from Dragon House",
+      "year": 2005,
+      "country": "xx",
+      "blurb": "Californiani che resuscitano il psych-pop khmer con voce cambogiana: il revival che riaprì il genere.",
+      "startHere": false,
+      "id": "dengue-fever-escape-from-dragon-house",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/mAnEKhb8W76Ea_r6BbeM0QOf-jrEjG3E5BuZmVuOk7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjk4/MTI0LTE2NTYyNDg4/NDMtNjk5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Thai Beat A Go-Go",
+      "year": 2004,
+      "country": "xx",
+      "blurb": "Garage, surf e twist thailandese degli anni '60: la Bangkok che ballava al ritmo dei Ventures.",
+      "startHere": false,
+      "id": "aa-vv-thai-beat-a-go-go",
+      "grid": {
+        "col": 4,
+        "row": 3
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Longing for the Past: The 78 rpm Era in Southeast Asia",
+      "year": 2013,
+      "country": "id",
+      "blurb": "Cofanetto Dust-to-Digital: le prime incisioni a 78 giri di tutto il Sud-est asiatico, tesoro d'archivio.",
+      "startHere": false,
+      "id": "aa-vv-longing-for-the-past-the-78-rpm-era-in-southeast-asia",
+      "grid": {
+        "col": 5,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Waldjinah",
+      "title": "Keroncong Asli",
+      "year": 1995,
+      "country": "id",
+      "blurb": "La regina del keroncong: la ballata portoghese-giavanese con ukulele, dolce ibrido coloniale.",
+      "startHere": false,
+      "id": "waldjinah-keroncong-asli",
+      "grid": {
+        "col": 1,
+        "row": 4
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Bali: Gamelan & Kecak (Nonesuch)",
+      "year": 1990,
+      "country": "id",
+      "blurb": "Nonesuch Explorer: il gamelan gong kebyar e il coro trance del Kecak, la 'danza delle scimmie'.",
+      "startHere": false,
+      "id": "aa-vv-bali-gamelan-kecak-nonesuch",
+      "grid": {
+        "col": 2,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Molam Lao",
+      "title": "Molam: Thai Country Groove from Isan",
+      "year": 2013,
+      "country": "xx",
+      "blurb": "Antologia Soundway del molam elettrico dell'Isan: khaen, phin e groove ipnotico da villaggio.",
+      "startHere": false,
+      "id": "molam-lao-molam-thai-country-groove-from-isan",
+      "grid": {
+        "col": 3,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Pen Ran",
+      "title": "Best of Pen Ran",
+      "year": 2011,
+      "country": "xx",
+      "blurb": "La ribelle del pop khmer: voce sfrontata e ritmi a-go-go, controcanto grintoso a Ros Serey Sothea.",
+      "startHere": false,
+      "id": "pen-ran-best-of-pen-ran",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/38/c5/d238c588-6f6d-2aab-5c0c-ae3f7dca3c52/055855708618.png/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/the-best-of-pen-ran-vol-1/1770412014"
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Music of Indonesia, Vol. 20: Indonesian Guitars",
+      "year": 1999,
+      "country": "id",
+      "blurb": "La serie Smithsonian Folkways di Philip Yampolsky: la chitarra popolare nell'arcipelago.",
+      "startHere": false,
+      "id": "aa-vv-music-of-indonesia-vol-20-indonesian-guitars",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Onuma Singsiri",
+      "title": "Diauw",
+      "year": 2016,
+      "country": "xx",
+      "blurb": "Grande voce molam ristampata da Zudrangma: canto dell'Isan tra tradizione e funk anni '70.",
+      "startHere": false,
+      "id": "onuma-singsiri-diauw",
+      "grid": {
+        "col": 1,
+        "row": 5
+      }
+    },
+    {
+      "artist": "AA.VV.",
+      "title": "Java: Sundanese Folk Music",
+      "year": 1994,
+      "country": "id",
+      "blurb": "Il degung e il kacapi-suling della Giava occidentale: la delicatezza sundanese del flauto e della cetra.",
+      "startHere": false,
+      "id": "aa-vv-java-sundanese-folk-music",
+      "grid": {
+        "col": 2,
+        "row": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "alternative-rnb",
+  "title": "Alternative R&B",
+  "family": "soul-rnb",
+  "tier": "A-",
+  "palette": {
+    "bg": "#d9c3e0",
+    "accent": "#7b3fa0",
+    "fg": "#1d1026"
+  },
+  "intro": "R&B after the internet: production-heavy, sensual, cold and confessional at once. Blonde needs no introduction — everything else in the room orbits it.",
+  "albums": [
+    {
+      "id": "house-of-balloons",
+      "artist": "The Weeknd",
+      "title": "House of Balloons",
+      "year": 2011,
+      "country": "ca",
+      "blurb": "The album that defined the shift of R&B toward a progressive, production-heavy concept: sensual music with a druggy/goth aesthetic.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/912594cc88625ecbeeb6fce8ee178a74/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "blonde",
+      "artist": "Frank Ocean",
+      "title": "Blonde",
+      "year": 2016,
+      "country": "us",
+      "blurb": "This album needs no introduction.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/aa7e6de00b0810f5051aa60b489f58d8/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "lp1",
+      "artist": "FKA twigs",
+      "title": "LP1",
+      "year": 2014,
+      "country": "gb",
+      "blurb": "Futuristic art pop with production from Arca, Clams Casino & Sampha. Definitely check out her whole discog — she doesn't miss.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/c600c9333fec238b7ac9ee691817f7cc/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "process",
+      "artist": "Sampha",
+      "title": "Process",
+      "year": 2017,
+      "country": "gb",
+      "blurb": "A weighty, powerful album with an identity entirely of its own. Sampha worries, he regrets, he aches. He's human. '(No One Knows Me) Like the Piano' is such a cathartic song.",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/60d3c764e8925c0eb855b605b09a7434/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "ctrl",
+      "artist": "SZA",
+      "title": "Ctrl",
+      "year": 2017,
+      "country": "us",
+      "blurb": "Languid and soulful: an immersive dreamscape of raw emotions. These melodies are extremely catchy — def sing them in the shower.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/ctrl/1239977075",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a2/bc/ad/a2bcad46-b389-4be1-8bac-5a0959b0b8e4/886446548449.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "james-blake",
+      "artist": "James Blake",
+      "title": "James Blake",
+      "year": 2011,
+      "country": "gb",
+      "blurb": "An art pop and electronic blend of sparse, minimalistic soundscapes. Cold and melancholic, with dubstep-style drums.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/james-blake/1440797243",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/6b/7c/c46b7cd6-8514-2098-7efa-83790c3d4879/00602527614854.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "take-me-apart",
+      "artist": "Kelela",
+      "title": "Take Me Apart",
+      "year": 2017,
+      "country": "us",
+      "blurb": "Kelela navigates from the abstract fringes of club music toward the pop center — entirely on her own terms.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/take-me-apart/1263130527",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/6d/37/296d37c9-0df3-985f-ff15-eadb68e42eaa/0801061028732.png/600x600bb.jpg"
+    },
+    {
+      "id": "negro-swan",
+      "artist": "Blood Orange",
+      "title": "Negro Swan",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Industrial pop and ethereal R&B: a crucial album for its queerness and purity of heart. A rich and rewarding experience — a powerful statement for marginalized communities and the desire to be loved.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/fa5abb6f1cfd800592e740d71988d4d5/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "the-archandroid",
+      "artist": "Janelle Monáe",
+      "title": "The ArchAndroid",
+      "year": 2010,
+      "country": "us",
+      "blurb": "A kaleidoscope of styles that Monáe manages to bridge in a seamless fashion. Essential to the evolution of the R&B sound: futuristic, eclectic science fiction.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/the-archandroid/370918921",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/d7/e7/a9d7e78d-545f-55b3-5991-d51e8ab18970/mzi.xhtuvgtj.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "kaleidoscope-dream",
+      "artist": "Miguel",
+      "title": "Kaleidoscope Dream",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Deeply polished, impressive and ambitious R&B. A classic of the 2010s — and Miguel's vocal range is seriously impressive.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/kaleidoscope-dream/561525301",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/3d/ee/f73dee61-0973-35ee-181b-aa02b5452d03/886443632950.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "a-seat-at-the-table",
+      "artist": "Solange",
+      "title": "A Seat at the Table",
+      "year": 2016,
+      "country": "us",
+      "blurb": "Introspective and personal — hard not to be mesmerized by her rich and gracious voice. The beauty of this album relies on the message it conveys: a celebration of Black culture.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/36b361c2c916b333a0b7c6f949c32099/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "soil",
+      "artist": "Serpentwithfeet",
+      "title": "Soil",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Gospel-rooted experimentalism, tender and strange — devotion sung from the inside out.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/soil/1352429003",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/ad/a4/daada480-e8a3-e782-974f-10e263314f53/656605036663.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "sci-fi-1",
+      "artist": "Dijon",
+      "title": "Sci Fi 1",
+      "year": 2019,
+      "country": "us",
+      "blurb": "A sweet collection of cute tunes with Dijon's raspy and perfectly unperfect voice.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/3f9cb375ad6b286dc4398573ad098cb7/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "the-ghost-pop-tape",
+      "artist": "Devon Hendryx",
+      "title": "The Ghost Pop Tape",
+      "year": 2013,
+      "country": "us",
+      "blurb": "An amalgam of dark cloud rap, vaporwave, ambient pop and R&B: Peggy unravels his arsenal of styles, a product of his deeply tangled mind. A glimpse inside a beautiful and tortured psyche.",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/the-ghost-pop-tape-remastered-original/1896405722",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/b3/47/b5b34733-7b1c-cd8e-538d-e7216121e73e/198091964599.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "devotion",
+      "artist": "Jessie Ware",
+      "title": "Devotion",
+      "year": 2012,
+      "country": "gb",
+      "blurb": "Subtle, textural and groove-focused beats with youthful and warm energy.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/devotion/1443130097",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/60/84/ac608436-5e86-c921-f990-9153e1de3ea9/00602537327577.rgb.jpg/600x600bb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "id": "abstract-experimental",
+  "title": "Abstract & Experimental",
+  "family": "hiphop",
+  "palette": {
+    "bg": "#fef5e7",
+    "accent": "#d68910",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Abstract & Experimental: 25 album essenziali.",
+  "albums": [
+    {
+      "artist": "Company Flow",
+      "title": "Funcrusher Plus",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Indipendenza come dogma: El-P apre l'era Rawkus e Def Jux",
+      "startHere": true,
+      "id": "company-flow-funcrusher-plus",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/AdBYq7BdJlcK2di5Xatl0gv6Q4epnlWbxiCpuZ_a9AY/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NjQ3/LTE2NjIyMDk1OTEt/OTA5MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Madvillain",
+      "title": "Madvillainy",
+      "year": 2004,
+      "country": "us",
+      "blurb": "DOOM e Madlib: il disco underground più venerato di sempre",
+      "startHere": true,
+      "id": "madvillain-madvillainy",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Cn06D8KfvxmymBBnrZIjguTPc1_vgpINwGGiyj7K9fY/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjQ4/NTMzLTE2MzcyNzgz/MjEtNjM1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Death Grips",
+      "title": "The Money Store",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Punk, noise e rap: il gruppo più influente degli anni Dieci",
+      "startHere": true,
+      "id": "death-grips-the-money-store",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Kt8YtYoud2bKdlxIT-nuC10j6xVCYz31BrODde-yvDk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTU3/ODQtMTQyNzM4Mjg2/My05OTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cannibal Ox",
+      "title": "The Cold Vein",
+      "year": 2001,
+      "country": "us",
+      "blurb": "El-P produce il poema cyberpunk di Harlem: freddo siderale",
+      "startHere": true,
+      "id": "cannibal-ox-the-cold-vein",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/vhDUYnCNYWTlMINx2MY43Ss7b-4YFctZwZuhFnAXfEM/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMDk2/LTE3ODA0OTc5MDAt/NTU1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "MF DOOM",
+      "title": "Operation: Doomsday",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Il supercattivo rinasce: campioni di cartoni e rime a incastro",
+      "startHere": false,
+      "id": "mf-doom-operation-doomsday",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Hw156XUHn5Zc4Neuxq4ba0UZP1y4ckluNnkBfs_zXfI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNjky/NDMtMTYyODIzMjk1/Ny05NjY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dr. Octagon",
+      "title": "Dr. Octagonecologyst",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Kool Keith e Automator: fantascienza chirurgica e oscena",
+      "startHere": false,
+      "id": "dr-octagon-dr-octagonecologyst",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/4lg-mGg2aSAa6duimGDKqE6fvoVQW0HeaeNf9YZ8NKc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxODQ4/MjEtMTU2NTIyMjUz/Mi02MjM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "El-P",
+      "title": "Fantastic Damage",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Paranoia post 11 settembre in forma di beat corrosivi",
+      "startHere": false,
+      "id": "el-p-fantastic-damage",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/NikxsJjWXmUCDHpLNU6yi2YDQjjJmdEeWoG9Bb5ODqQ/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzM4/NC0xNTk2ODgwMzky/LTc4MDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "JPEGMAFIA",
+      "title": "Veteran",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Glitch, provocazione e internet: l'avanguardia dell'era streaming",
+      "startHere": false,
+      "id": "jpegmafia-veteran",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/OTHvLvZxDb_1PdNlDlW-BHMrxt_9fXE3KMzrHUqPkhY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDQy/ODI1LTE3NDcxMDY3/NTEtODEyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Danny Brown",
+      "title": "Atrocity Exhibition",
+      "year": 2016,
+      "country": "us",
+      "blurb": "Post-punk e dipendenza: il disco più coraggioso di Detroit",
+      "startHere": false,
+      "id": "danny-brown-atrocity-exhibition",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/xq4iyA7wPct2c5KWH_jRVL6IoWo6LU7rH6izXqSQdMQ/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNDgx/MzYtMTYyMzI3MTQw/OS05Mzk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Aesop Rock",
+      "title": "Labor Days",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Densità lessicale record: il lavoro come epica quotidiana",
+      "startHere": false,
+      "id": "aesop-rock-labor-days",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/FnVeezeQUX7JK6WmRcRFDZLZEU4tbQV2UkFdagKP7J0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Mjg4/MjYtMTM4NzY3MzMx/Mi03Mzg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "billy woods & Kenny Segal",
+      "title": "Hiding Places",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Claustrofobia e ironia nera: il nuovo canone underground",
+      "startHere": false,
+      "id": "billy-woods-kenny-segal-hiding-places",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/tbsUzypdPtSot-f4G25p0Dhnj_Z2aXbjD3HL62W3lEI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDIy/NDgzLTE1ODU2MzA5/MTItOTE4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Injury Reserve",
+      "title": "By the Time I Get to Phoenix",
+      "year": 2021,
+      "country": "us",
+      "blurb": "Elaborazione del lutto in forma sperimentale: devastante",
+      "startHere": false,
+      "id": "injury-reserve-by-the-time-i-get-to-phoenix",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/96nAQULythTBYyqvH-yZea0720TaOGbD3rQ7QOZaS_c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTY1/ODU0LTE2NTU0MDcx/MzktMjkyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kanye West",
+      "title": "My Beautiful Dark Twisted Fantasy",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Massimalismo art rap: l'ego come opera totale",
+      "startHere": false,
+      "id": "kanye-west-my-beautiful-dark-twisted-fantasy",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/hFrpXP9sZ-LwVY-onr8HleH6Hg5GRzwm9KfSO0ZbmWA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDY5/NTItMTUyMTQ2ODE4/MC04NjMwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antipop Consortium",
+      "title": "Arrhythmia",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Elettronica IDM e rap astratto: laboratorio newyorkese",
+      "startHere": false,
+      "id": "antipop-consortium-arrhythmia",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/mRV1qNG3JOT0rpxws9Mu_UM7Sprf04AzVlKYbfRI-FU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTA5/LTE0NTA0MDEzNzMt/ODExNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "cLOUDDEAD",
+      "title": "cLOUDDEAD",
+      "year": 2001,
+      "country": "us",
+      "blurb": "Anticon al confine col dream pop: rap che evapora",
+      "startHere": false,
+      "id": "clouddead-clouddead",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Eqrvp7Gk4S8Q2AnWjOkYLcuOaed-5-CVZlldqoXJvOA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTYx/LTExODU0NDcyNTYu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Death Grips",
+      "title": "Exmilitary",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Il mixtape d'esordio: ferocia primitiva già completamente formata",
+      "startHere": false,
+      "id": "death-grips-exmilitary",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-UbqjJgITprU86P0_qbHGgX54fxdgkTD3pNl_IF7iG4/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjcz/ODMtMTY2MjU1MDc3/Ny02OTI2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "MF DOOM",
+      "title": "Mm..Food",
+      "year": 2004,
+      "country": "us",
+      "blurb": "Il villain a tavola: campioni e metafore culinarie",
+      "startHere": false,
+      "id": "mf-doom-mm-food",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/IZ_duZiWeqpXB0kHH71LNodDec-aQFlj6BvViHWAWgM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzI0/NTk4LTE2MjgyMzI3/NjAtOTIzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "clipping.",
+      "title": "CLPPNG",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Noise harsh e precisione di Daveed Diggs: rap da laboratorio",
+      "startHere": false,
+      "id": "clipping-clppng",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/qYQLyDJnv4OhAX3JXKwL9i5OoTXg3X2ao5qeqEWUgSY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NjIz/MTQtMTQxODY1MDU1/Ni02Nzk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dälek",
+      "title": "From Filthy Tongue of Gods and Griots",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Shoegaze industriale e rap: muri di suono dal New Jersey",
+      "startHere": false,
+      "id": "dalek-from-filthy-tongue-of-gods-and-griots",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ZMWUzcUlonvtyJ5Scwfoy0xdD0566fL0nf9l10i8gfA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDAy/LTEzMTA1NDE4Mzku/anBlZw.jpeg"
+    },
+    {
+      "artist": "Armand Hammer",
+      "title": "Paraffin",
+      "year": 2018,
+      "country": "us",
+      "blurb": "woods ed ELUCID: astrazione politica a bassa fedeltà",
+      "startHere": false,
+      "id": "armand-hammer-paraffin",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/zEw__KyI9haA6-YgDfL8HR4YIINKTSPMB0sH9eURCP4/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTc0/NzMwLTE2MjMyNzEz/NjgtMTIzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Deltron 3030",
+      "title": "Deltron 3030",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Opera spaziale di Del e Automator: rap di fantascienza",
+      "startHere": false,
+      "id": "deltron-3030-deltron-3030",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/kuPg2rCoIxuutK3ldT1neWJUpuMTyWMV9KowETVYyWE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDAw/MzMtMTMwNjMyMDg5/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Shabazz Palaces",
+      "title": "Black Up",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Ishmael Butler oltre i Digable: afrofuturismo liquido su Sub Pop",
+      "startHere": false,
+      "id": "shabazz-palaces-black-up",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/-W0YD8Y3yqUBJVE9muvOdV0klqAD3N_7PR8TBbqJXGs/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NjAx/NDYtMTQ5Nzk3OTc3/Ny00ODY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Danny Brown",
+      "title": "XXX",
+      "year": 2011,
+      "country": "us",
+      "blurb": "Doppia anima: festa tossica e disperazione a trent'anni",
+      "startHere": false,
+      "id": "danny-brown-xxx",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/xXWiMDzwUJO3NRx-G2rpzBHBChiXqWO_-P20vsKxFxA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mzkz/NTAtMTM4MTMzNjIz/NS03MzEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kanye West",
+      "title": "Yeezus",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Industrial e acid house: la sterzata più abrasiva del pop rap",
+      "startHere": false,
+      "id": "kanye-west-yeezus",
+      "grid": {
+        "col": 4,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/u3QFQD66pcbeSu1T93CuA6i6PixIaT3tUBWh0w2jaU4/rs:fit/g:sm/q:90/h:484/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NDI2/OTItMTM4ODg0Mjkw/OC0xNDI3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Quasimoto",
+      "title": "The Unseen",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Madlib in falsetto elio: psichedelia polverosa da cameretta",
+      "startHere": false,
+      "id": "quasimoto-the-unseen",
+      "grid": {
+        "col": 5,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/2xUVL-csx7F3LKjyi9gMNdVgDfklXONn3dS_DOdqhes/rs:fit/g:sm/q:90/h:611/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NzE3/NTgtMTMyODgyMDQ4/NS5qcGVn.jpeg"
+    }
+  ]
+}

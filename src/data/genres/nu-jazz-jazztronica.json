@@ -1,0 +1,293 @@
+{
+  "id": "nu-jazz-jazztronica",
+  "title": "Nu Jazz & Jazztronica",
+  "family": "jazz",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Nu Jazz & Jazztronica: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Nils Petter Molvær",
+      "title": "Khmer",
+      "year": 1997,
+      "country": "no",
+      "blurb": "Tromba, breakbeat e ambient: il disco che aprì la via elettronica nordica",
+      "startHere": true,
+      "id": "nils-petter-molvaer-khmer",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/cx6Ksv3e_Nc5ch7lOl4ZKYuPrOJ1HO5SfzwI9XmxC7g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzMz/OTY3LTE1NjAwMjM3/MDktNjE4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "St Germain",
+      "title": "Tourist",
+      "year": 2000,
+      "country": "fr",
+      "blurb": "House e campioni blue note: il nu jazz nei bar di tutto il pianeta",
+      "startHere": true,
+      "id": "st-germain-tourist",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/mODoOiBx6P4qZrINefK9oNA23l7OjhNBmLf2nMcPBe0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mjg3/NDktMTYxMzA1ODAy/Ny02Mzk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Cinematic Orchestra",
+      "title": "Every Day",
+      "year": 2002,
+      "country": "gb",
+      "blurb": "All That You Give con Fontella Bass: malinconia orchestrale su beat lenti",
+      "startHere": true,
+      "id": "the-cinematic-orchestra-every-day",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0qaE4vb_HkswfRNgk2ap6e1TnnCJgM0d_Lc2h4IWYrc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDM3/LTE0MjE3ODcyMDMt/MjAwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Robert Glasper",
+      "title": "Black Radio",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Jazz, neo-soul e hip hop senza cuciture: il crossover della sua generazione",
+      "startHere": true,
+      "id": "robert-glasper-black-radio",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/LZD0hFC8b0TYztLy6U0YNniz0q1lJTXmUBmyxhvzkQU/rs:fit/g:sm/q:90/h:563/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODY4/NTAtMTQ0NTY5NTYw/OS01NzMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jaga Jazzist",
+      "title": "A Livingroom Hush",
+      "year": 2001,
+      "country": "no",
+      "blurb": "Ottetto tra post-rock ed elettronica: scrittura fitta, suono da collettivo",
+      "startHere": false,
+      "id": "jaga-jazzist-a-livingroom-hush",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/mr8lRbEez6XcXMW4vNZYFjZt0KF-znWggI1_NjmbHaU/rs:fit/g:sm/q:90/h:430/w:421/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDA4/MC0xMTIxNTE1MjMz/LmpwZw.jpeg"
+    },
+    {
+      "artist": "Bugge Wesseltoft",
+      "title": "New Conception of Jazz",
+      "year": 1996,
+      "country": "no",
+      "blurb": "Il manifesto del future jazz norvegese: groove elettronici, piano paziente",
+      "startHere": false,
+      "id": "bugge-wesseltoft-new-conception-of-jazz",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/iNxs25QKt3XtcO7Enwdz1gfdA_JssM_6gzp3YQa4-po/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NTE2/NjYtMTY2Mjc1NDA4/OC05OTQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Flying Lotus",
+      "title": "Cosmogramma",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Beat music e ascendenze Coltrane: l'astrazione jazz nell'era del laptop",
+      "startHere": false,
+      "id": "flying-lotus-cosmogramma",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/mXob5jiLYTDcd14j1oCxpIij75OV-3E_XuZMqsvOnkE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTM4/NzctMTM0MzgwNDk3/MS0xMzg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Makaya McCraven",
+      "title": "Universal Beings",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Jam ricucite in studio: il beat scientist che ricompone il jazz dal vivo",
+      "startHere": false,
+      "id": "makaya-mccraven-universal-beings",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/07wLLVB2HDpKbpYHrAeCQlaoV6v2gurBdrsCgceJJ3Q/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzE2/MTg3LTE1NDYxOTU1/MzQtMjk4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jazzanova",
+      "title": "In Between",
+      "year": 2002,
+      "country": "de",
+      "blurb": "Il collettivo berlinese al debutto: broken beat e songwriting raffinato",
+      "startHere": false,
+      "id": "jazzanova-in-between",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/T-8iwUuSDTJI3qA7Ojlm-bOBl3lJ8oblVfEn8393eBI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjA0/LTExNzk3MDI1ODgu/anBlZw.jpeg"
+    },
+    {
+      "artist": "Koop",
+      "title": "Waltz for Koop",
+      "year": 2001,
+      "country": "se",
+      "blurb": "Swing campionato e voci d'epoca: il nu jazz nella sua veste più elegante",
+      "startHere": false,
+      "id": "koop-waltz-for-koop",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/k3NCgETUHMcjvn5HdXxhTxbfwxlpCUw34y3IQGr8sJk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNzUz/LTEzMzM3OTc3MzMu/anBlZw.jpeg"
+    },
+    {
+      "artist": "4hero",
+      "title": "Two Pages",
+      "year": 1998,
+      "country": "gb",
+      "blurb": "Drum'n'bass orchestrale e futurismo soul: doppio ambizioso e riuscito",
+      "startHere": false,
+      "id": "4hero-two-pages",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0sVQ5bcDFKDf_jr3V11nuOuejPmvKwfWS8Ib05BDjKg/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mzgt/MTI1MTY3MDAyMi5q/cGVn.jpeg"
+    },
+    {
+      "artist": "The Matthew Herbert Big Band",
+      "title": "Goodbye Swingtime",
+      "year": 2003,
+      "country": "gb",
+      "blurb": "Big band vera e sabotaggi elettronici: politica e swing nello stesso mix",
+      "startHere": false,
+      "id": "the-matthew-herbert-big-band-goodbye-swingtime",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/APtpXrsreGL0VokTu1EXbK8NxTQmzfb9fK3VftWFy0M/rs:fit/g:sm/q:90/h:516/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDMx/OC0xMzY5OTM3OTMx/LTExNjcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Erik Truffaz",
+      "title": "Bending New Corners",
+      "year": 1999,
+      "country": "xx",
+      "blurb": "La tromba post-Miles su drum'n'bass morbido: formula europea vincente",
+      "startHere": false,
+      "id": "erik-truffaz-bending-new-corners",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/iAH02wDDb-IZueGRiZTu78wDRd58f-DOB_oRbxFEtoo/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTcy/Mzg1LTE2NDQ3MzM4/MTYtOTIxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Portico Quartet",
+      "title": "Isla",
+      "year": 2009,
+      "country": "gb",
+      "blurb": "Hang e minimalismo: il quartetto londinese tra jazz e Steve Reich",
+      "startHere": false,
+      "id": "portico-quartet-isla",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/6wSbJjks90QaC73ewIQ8-Uty-q3XSZyVfIWP8n7-I6g/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDY1/ODItMTU4MjI3NzIy/OS03ODM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "GoGo Penguin",
+      "title": "v2.0",
+      "year": 2014,
+      "country": "gb",
+      "blurb": "Trio acustico con riflessi da musica elettronica: piano come sequencer",
+      "startHere": false,
+      "id": "gogo-penguin-v2-0",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ZuW6pmTNqQDXs7bScuax6paQcy7kZHINJKT3fhqG4ek/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDcy/NzUtMTQ5MDI4NjE3/MS00Nzk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nicola Conte",
+      "title": "Jet Sounds",
+      "year": 2000,
+      "country": "it",
+      "blurb": "Bossa, colonne sonore e club culture: il tocco italiano sul nu jazz",
+      "startHere": false,
+      "id": "nicola-conte-jet-sounds",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/27xWRe7dNitphbyJNbkxPzwmkHTF0dRzQIoWu6c0Zm0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjM3/MS0xNDUwNDI3OTY4/LTI2MjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Guru",
+      "title": "Jazzmatazz Vol. 1",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Rapper e jazzisti veri in studio: il ponte hip hop-jazz fatto disco",
+      "startHere": false,
+      "id": "guru-jazzmatazz-vol-1",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/4ZDN1VFKMWzKgsgZRfgzpBQbUr2k1S4xAicTy93PY2I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MjY3/MTEtMTQwMjIxNjI1/MC0xNjgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mammal Hands",
+      "title": "Shadow Work",
+      "year": 2017,
+      "country": "gb",
+      "blurb": "Sax, piano e batteria in circolo ipnotico: spiritualità minimalista inglese",
+      "startHere": false,
+      "id": "mammal-hands-shadow-work",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Jrv9Om73S0PK1z0N8y-Trt51g7k2dHmDthzjdkrz2Lg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTMz/NTUwLTE1MTgwMzA5/ODctOTA1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Skalpel",
+      "title": "Skalpel",
+      "year": 2004,
+      "country": "pl",
+      "blurb": "Campioni dal jazz polacco anni '60 su Ninja Tune: crate digging d'autore",
+      "startHere": false,
+      "id": "skalpel-skalpel",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ym3DGdi11quzwMJIhQYTgTDyXaMtuhkUCKsmAhfpTRo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MzI0/NjctMTM5MzYwNjQ5/OS0xMDEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eivind Aarset",
+      "title": "Électronique Noire",
+      "year": 1998,
+      "country": "no",
+      "blurb": "La chitarra come laboratorio timbrico: il ramo oscuro del nu jazz nordico",
+      "startHere": false,
+      "id": "eivind-aarset-electronique-noire",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/V8aRnHmzZ4ezzrkNx8qJKe5haEIOeCGBLS808UuMnhY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MDI3/NzctMTQ2OTA4OTI1/NS0xMDEyLmpwZWc.jpeg"
+    }
+  ]
+}

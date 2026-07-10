@@ -1,0 +1,320 @@
+{
+  "id": "cumbia",
+  "title": "Cumbia",
+  "family": "latin",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Cumbia: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Los Mirlos",
+      "title": "Los Mirlos",
+      "year": 1974,
+      "country": "pe",
+      "blurb": "'La Danza de los Mirlos': il vertice della cumbia amazzonica psichedelica peruviana.",
+      "startHere": true,
+      "id": "los-mirlos-los-mirlos",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/b-SXQdJJBPaBWCzPaWBy7Doc16Zt3TO-u6X6dZjv28s/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTMx/MzktMTUwMjk4NjY0/Ni05MDU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Los Destellos",
+      "title": "Constelación",
+      "year": 1971,
+      "country": "pe",
+      "blurb": "Enrique Delgado inventa la chicha: cumbia elettrica con anima andina e criolla.",
+      "startHere": true,
+      "id": "los-destellos-constelacion",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/M3-TLLkeEBAZzfLwp5tzPNI32OL_r2lekAvzouwyDRk/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTg3/MDktMTUzMzE2MTIy/My05NTA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "The Roots of Chicha",
+      "year": 2007,
+      "country": "pe",
+      "blurb": "La compilation che rivelò al mondo la cumbia peruviana psichedelica anni '70.",
+      "startHere": true,
+      "id": "various-artists-the-roots-of-chicha",
+      "grid": {
+        "col": 3,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Juaneco y Su Combo",
+      "title": "El Gran Cacique",
+      "year": 1972,
+      "country": "pe",
+      "blurb": "Chicha selvatica dalla giungla di Pucallpa, chitarre surf e ritmi amazzonici.",
+      "startHere": false,
+      "id": "juaneco-y-su-combo-el-gran-cacique",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/awDAlufru0_tK_pCmKAkxAjrR0vCw53SDs92V6CJU3Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzM0/ODAtMTcyNzMwMjMx/OC01NTczLnBuZw.jpeg"
+    },
+    {
+      "artist": "Los Ángeles Azules",
+      "title": "Cómo Te Voy a Olvidar",
+      "year": 1996,
+      "country": "mx",
+      "blurb": "La cumbia sonidera messicana per eccellenza: title track inno intergenerazionale.",
+      "startHere": false,
+      "id": "los-angeles-azules-como-te-voy-a-olvidar",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/vLrij0_xHyNSPjQFeFAzvFSYstKCJGHZqvD66N2FRWU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjA3/MTI3LTE1Njk4NjAz/OTUtNjQ3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lisandro Meza",
+      "title": "Lisandro Meza y Su Conjunto",
+      "year": 1978,
+      "country": "co",
+      "blurb": "Il fisarmonicista sabanero, ponte tra cumbia, vallenato e porro colombiano.",
+      "startHere": false,
+      "id": "lisandro-meza-lisandro-meza-y-su-conjunto",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/SlOXfhLZ4QWxBbObDzWSVmBfpSPfOfMBf0Fd4b3womM/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjI3/MDY3LTE3NTAwNzU1/OTMtNTM0NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Los Wembler's de Iquitos",
+      "title": "Cumbia Amazónica",
+      "year": 1973,
+      "country": "pe",
+      "blurb": "Famiglia Sanchez dall'Amazzonia, chicha ipnotica riscoperta a livello mondiale.",
+      "startHere": false,
+      "id": "los-wembler-s-de-iquitos-cumbia-amazonica",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/wF-h8O-doXyU4XVFQnULdzZglfTNE6MXu0E2NytyvBg/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjAy/OTQ2LTE1MTkyNDQz/NjItMzI3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Celso Piña",
+      "title": "Barrio Bravo",
+      "year": 2001,
+      "country": "mx",
+      "blurb": "'Cumbia Sobre el Río': il 'rebelde del acordeón' di Monterrey fonde cumbia e rock.",
+      "startHere": false,
+      "id": "celso-pina-barrio-bravo",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/iQUPZsRQlqU4wXoOc2am-2Qe7L4rE_DXr-5Dbg34ndo/rs:fit/g:sm/q:90/h:281/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMjcx/NzItMTM5MTExOTYz/OC04OTk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Los Corraleros de Majagual",
+      "title": "14 Cañonazos Bailables",
+      "year": 1972,
+      "country": "co",
+      "blurb": "Supergruppo Discos Fuentes, fucina della cumbia e del porro tropicale.",
+      "startHere": false,
+      "id": "los-corraleros-de-majagual-14-canonazos-bailables",
+      "grid": {
+        "col": 4,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Meridian Brothers",
+      "title": "Salvadora Robot",
+      "year": 2014,
+      "country": "co",
+      "blurb": "Eblis Álvarez decostruisce la cumbia in chiave art-pop straniante e geniale.",
+      "startHere": false,
+      "id": "meridian-brothers-salvadora-robot",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/kJdT_8bFUliMMtQbymbWMxKgFG-VmhAvl_R34jH918k/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MTQ4/ODAtMTc3ODYzMjg5/My02ODA2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Damas Gratis",
+      "title": "Para los Pibes",
+      "year": 2000,
+      "country": "ar",
+      "blurb": "Il re della cumbia villera argentina: cronaca cruda della periferia di Buenos Aires.",
+      "startHere": false,
+      "id": "damas-gratis-para-los-pibes",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/nC82bWB00PsBmci3b-sR_Jr0AH7uTs5Ynft_S41SZuE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDIw/ODYzLTE2MDc2MzQ1/MTgtNDU5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Aniceto Molina",
+      "title": "La Cumbia Sampuesana",
+      "year": 1977,
+      "country": "co",
+      "blurb": "Fisarmonica migrata in Messico, ambasciatore della cumbia colombiana classica.",
+      "startHere": false,
+      "id": "aniceto-molina-la-cumbia-sampuesana",
+      "grid": {
+        "col": 2,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Rodolfo Aicardi",
+      "title": "Rodolfo y Su Típica RA7",
+      "year": 1976,
+      "country": "co",
+      "blurb": "Voce delle cumbie natalizie colombiane, hit da baile popolare a raffica.",
+      "startHere": false,
+      "id": "rodolfo-aicardi-rodolfo-y-su-tipica-ra7",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/31/77/823177ea-a41f-2dd3-d52e-77b822bcd53c/15789.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/show-bailable-de-rodolfo-y-su-t%C3%ADpica-ra7/1822576638"
+    },
+    {
+      "artist": "La Sonora Dinamita",
+      "title": "La Sonora Dinamita",
+      "year": 1980,
+      "country": "co",
+      "blurb": "Ambasciatori della cumbia in tutta l'America Latina con hit ballabili senza fine.",
+      "startHere": false,
+      "id": "la-sonora-dinamita-la-sonora-dinamita",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5i4ctbpkYn7oIZs0rprN9XfP_iZFUdyRx5YeMgm6-zE/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MTIy/MjYtMTQyMjU4OTMx/My02MjA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chicha Libre",
+      "title": "Sonido Amazónico",
+      "year": 2008,
+      "country": "us",
+      "blurb": "Band di Brooklyn che rilancia la chicha peruviana in chiave cosmopolita.",
+      "startHere": false,
+      "id": "chicha-libre-sonido-amazonico",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/wS8b6VRMKIw02kkijp11iP3hCLJTLBsK7dyPpUakmXU/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDUz/MjkwLTE1NTQ4ODY1/OTYtNzA2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cumbia All Stars",
+      "title": "Tigres en Fuga",
+      "year": 2011,
+      "country": "pe",
+      "blurb": "Veterani della chicha riuniti, la tradizione amazzonica torna sul palco.",
+      "startHere": false,
+      "id": "cumbia-all-stars-tigres-en-fuga",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/000Rxs-59jhZtbkiS7azUH5rm6Bm9Vbi6ZjuhI01I-8/rs:fit/g:sm/q:90/h:450/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNzk3/MDMtMTQxMDUzMzMx/MC0xOTEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sonido Gallo Negro",
+      "title": "Cumbia Salvaje",
+      "year": 2011,
+      "country": "mx",
+      "blurb": "Cumbia psichedelica strumentale di Città del Messico, tributo alla chicha.",
+      "startHere": false,
+      "id": "sonido-gallo-negro-cumbia-salvaje",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-e2BZEC3L2Z920wGQlQAf5aM9UFsVaV_o-A5zWpg_5k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4MTE1/MTktMTQyNzEyODQx/MC02Mzc1LnBuZw.jpeg"
+    },
+    {
+      "artist": "El Gran Silencio",
+      "title": "Chuntaros Radio Poder",
+      "year": 2001,
+      "country": "mx",
+      "blurb": "Cumbia-rap-rock di Monterrey, fusione urbana e barriale del nord Messico.",
+      "startHere": false,
+      "id": "el-gran-silencio-chuntaros-radio-poder",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/RNWy-hvmxSyb8AsS4CaXy3y9emnGVO6TH-0aFg-_Ndo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTUy/NzUyLTE3MDU4MTMz/ODItOTI4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Los Mirlos",
+      "title": "Cumbia Amazónica",
+      "year": 2015,
+      "country": "pe",
+      "blurb": "Antologia che raccoglie i classici della più famosa band di chicha selvatica.",
+      "startHere": false,
+      "id": "los-mirlos-cumbia-amazonica",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/9Ts2EkgyNqu2o2oCp9mWxQqRKqADAccPNiFFVNtOHrs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1NTY3/MzEtMTQ2Mzk4OTMy/OS0yNjY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Frente Cumbiero",
+      "title": "Meets Mad Professor",
+      "year": 2011,
+      "country": "co",
+      "blurb": "La cumbia digitale colombiana incontra il dub jamaicano del Mad Professor.",
+      "startHere": false,
+      "id": "frente-cumbiero-meets-mad-professor",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/YChCdkGGNTl8ktEtOHcuGNYv8cvdLSGMENbgshWMD3M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjk5/NjktMTU2MjUyOTYx/Ny0zMTY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ranil",
+      "title": "Ranil y Su Conjunto Tropical",
+      "year": 2019,
+      "country": "pe",
+      "blurb": "Antologia del misterioso re della cumbia amazzonica autoprodotta di Iquitos.",
+      "startHere": false,
+      "id": "ranil-ranil-y-su-conjunto-tropical",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1b/92/6b/1b926ba4-b1c7-8ed3-cb6f-5dee70a3c848/3616554329633.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/ranil-y-su-conjunto-tropical-analog-africa-dance-edition/1560227681"
+    },
+    {
+      "artist": "Los Ángeles Negros",
+      "title": "Y Volveré",
+      "year": 1970,
+      "country": "cl",
+      "blurb": "Balada romantica cilena con groove tropicale, riscoperta dai crate-digger.",
+      "startHere": false,
+      "id": "los-angeles-negros-y-volvere",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/sl569f4AjcJ2ky3BV0G8cgioS-fquH5WQq6LbvgH7IU/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjA4/NTMtMTUyMTU5MTc1/Ni0xOTg5LmpwZWc.jpeg"
+    }
+  ]
+}

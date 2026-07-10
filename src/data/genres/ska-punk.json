@@ -1,0 +1,293 @@
+{
+  "id": "ska-punk",
+  "title": "Ska Punk",
+  "family": "punk",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Ska Punk: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "The Specials",
+      "title": "The Specials",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "2 Tone anno zero: ska giamaicano e rabbia thatcheriana, produce Costello",
+      "startHere": true,
+      "id": "the-specials-the-specials",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/50jYMtu6-ek4f7vU_dw9bPDwj3rwMTeEMkC7emswXRg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNTA2/OC0xMzI3NjUxMTI5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Operation Ivy",
+      "title": "Energy",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Un solo album e leggenda eterna: da qui nascono Rancid e il terzo revival",
+      "startHere": true,
+      "id": "operation-ivy-energy",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/u6Okbe6Ikvz1UEUJ8LKc04iGr2uwwkxrLYgrXImS8tY/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDg2/NS0xNDc1MDg0MzEx/LTc4OTcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Madness",
+      "title": "One Step Beyond...",
+      "year": 1979,
+      "country": "gb",
+      "blurb": "Il nutty sound di Camden: lo ska come festa operaia",
+      "startHere": true,
+      "id": "madness-one-step-beyond",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/aI9SzjYCiRN2CqelV1osOvvwnPDCSGUvLz87twXUijk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTMy/OS0xNDM4OTgzMDY2/LTIzODIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rancid",
+      "title": "...And Out Come the Wolves",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Il basso di Matt Freeman e hit a raffica: l'eredità Op Ivy compiuta",
+      "startHere": true,
+      "id": "rancid-and-out-come-the-wolves",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/CASOjxFQPzo2cLHQ8pxT9aI201QXBN23axGf3AgNXqA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Mjgw/Ny0xMjU5NjkzMzEz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Beat",
+      "title": "I Just Can't Stop It",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Il ritmo più nervoso del 2 Tone: Mirror in the Bathroom",
+      "startHere": false,
+      "id": "the-beat-i-just-can-t-stop-it",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ukHZDrhyX-kMe57y01nA_TAT2sjMrISRjd4mwQvpVcs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTM5/MS0xMTk4Njg1Mzc2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Selecter",
+      "title": "Too Much Pressure",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Pauline Black in prima linea: il 2 Tone più soul",
+      "startHere": false,
+      "id": "the-selecter-too-much-pressure",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/DsCOuQqJ-ULNkst5tnj76HXl5Y9bFO6Mjr3aQvsOrnw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjUz/NC0xNTQzMDY4NzQ0/LTg2MDguanBlZw.jpeg"
+    },
+    {
+      "artist": "Fishbone",
+      "title": "Truth and Soul",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Funk, ska e metal senza cuciture: i Fishbone al vertice",
+      "startHere": false,
+      "id": "fishbone-truth-and-soul",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/hZYIkZv8LkI4xYT9zCSGgpUnbCEDnTWu72bF5S6eNC4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjE5/Ni0xMTYyNTA3MzY4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sublime",
+      "title": "40oz. to Freedom",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Dub, punk e Long Beach: l'eclettismo di Bradley Nowell al debutto",
+      "startHere": false,
+      "id": "sublime-40oz-to-freedom",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/4tZ1P9y-FxgEpKSvXqR0R7dBEU_HkhSC_lLz_Wrfef4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODc3/NzgtMTQ3MTcxMTA4/Mi01OTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Streetlight Manifesto",
+      "title": "Everything Goes Numb",
+      "year": 2003,
+      "country": "us",
+      "blurb": "Arrangiamenti da big band punk: Kalnoky alza l'asticella per tutti",
+      "startHere": false,
+      "id": "streetlight-manifesto-everything-goes-numb",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/VNtgiPkbgt1U_LR64LSJwrbFz9r8rkN-UvXasPmRbTo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTg3/MjktMTM3OTM3NDcz/Ny0zMTk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Catch 22",
+      "title": "Keasbey Nights",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Il culto di Kalnoky prima maniera: energia e fiati senza tregua",
+      "startHere": false,
+      "id": "catch-22-keasbey-nights",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/YkudnMRSbNxyQKkS6VqOm7W24xVAmob5bn0VnPoUw0E/rs:fit/g:sm/q:90/h:402/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTM1/OTgwLTE1OTMxOTk4/NjctNTI3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Specials",
+      "title": "More Specials",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Lounge, dub e paranoia: il seguito stranissimo e lungimirante",
+      "startHere": false,
+      "id": "the-specials-more-specials",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/HRf0fx3qls4avEGyUS7QHeN_Y1ZyMnX1Og9HXvDlBYc/rs:fit/g:sm/q:90/h:450/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjYw/NzctMTI5Njc2MjM4/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Mighty Mighty Bosstones",
+      "title": "Let's Face It",
+      "year": 1997,
+      "country": "us",
+      "blurb": "Plaid e fiati in classifica: il momento mainstream del genere",
+      "startHere": false,
+      "id": "the-mighty-mighty-bosstones-let-s-face-it",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Yt8Kr7FU8npsWBvjE0e7CCqXpbpRQ5DQQ16fGUc3oAQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTU4/NzgtMTUwNDYzMzMz/Ny02Njk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sublime",
+      "title": "Sublime",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Postumo e onnipresente: lo ska-punk nelle radio di tutto il mondo",
+      "startHere": false,
+      "id": "sublime-sublime",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/93Diu2AHBj5-9mPHyPqQZz-GyereEbtpLwmqrIjR1rU/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODc4/MDQtMTQ3MjIwNDUz/OS05NzI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Reel Big Fish",
+      "title": "Turn the Radio Off",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Ironia da sala prove e fiati: il terzo revival al suo picco pop",
+      "startHere": false,
+      "id": "reel-big-fish-turn-the-radio-off",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YbTIyyW2Lq4Zg8Zs-40aR3VTOacp9pvA5AGG_YVCI4U/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzM5/MzYtMTI4NDk0MzAz/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Less Than Jake",
+      "title": "Losing Streak",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Gainesville a tutta velocità: fiati e malinconia da cameretta",
+      "startHere": false,
+      "id": "less-than-jake-losing-streak",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/lKa8gRgM0L3eiR6OSUi3rTMHj5D7ur58EEmH4Aj0_vQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDUw/NS0xNDExMzU2ODkx/LTk1NDMuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Suicide Machines",
+      "title": "Destruction by Definition",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Ska-core di Detroit: rabbia operaia e ritmo in levare",
+      "startHere": false,
+      "id": "the-suicide-machines-destruction-by-definition",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/aeDSsSvwuU0x6j3KEgmP4ngXPTYQ5TqbUIMXudZyPFA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTMz/MS0xMzEzMzA5MDc3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Choking Victim",
+      "title": "No Gods No Managers",
+      "year": 1999,
+      "country": "us",
+      "blurb": "Crack rock steady: ska e anarchia dal Lower East Side",
+      "startHere": false,
+      "id": "choking-victim-no-gods-no-managers",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Tl_0PD7AMcKJzNAlQYFDi20iUika8OdDOGP22LppH4A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjMw/OTM3LTE2NDgxNDk5/NjctNzMwMS5wbmc.jpeg"
+    },
+    {
+      "artist": "No Doubt",
+      "title": "Tragic Kingdom",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Da Anaheim alle classifiche mondiali: lo ska-pop di Gwen Stefani",
+      "startHere": false,
+      "id": "no-doubt-tragic-kingdom",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/aoqbx6DsF_uKm-49YpQi_9QxFfYusSG_KStyqFI-t7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1OTU3/NTktMTQyMjc2MjM5/Ny0yOTA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Interrupters",
+      "title": "Fight the Good Fight",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Scuola Rancid aggiornata: il revival del revival, riuscito",
+      "startHere": false,
+      "id": "the-interrupters-fight-the-good-fight",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/y5naIZh4HigKEdz3YlTsJzyjf5FvTyvlfDn-Yk1Atos/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjQz/NDMzLTE1NzQ3MDY0/MDUtNTI0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeff Rosenstock",
+      "title": "SKA DREAM",
+      "year": 2021,
+      "country": "us",
+      "blurb": "Rosenstock rifà il proprio album in chiave ska: scherzo serissimo e vitale",
+      "startHere": false,
+      "id": "jeff-rosenstock-ska-dream",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/DPbADVS3DqY9dQw0fJIzg3d4iyOhNUUHe8h3QYSpVZM/rs:fit/g:sm/q:90/h:969/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTY5/MDEyLTE2Mzk2Mjk1/ODUtMjkzNS5qcGVn.jpeg"
+    }
+  ]
+}

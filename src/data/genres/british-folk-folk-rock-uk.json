@@ -1,0 +1,293 @@
+{
+  "id": "british-folk-folk-rock-uk",
+  "title": "British Folk & Folk Rock UK",
+  "family": "folk",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "British Folk & Folk Rock UK: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "John Martyn",
+      "title": "Solid Air",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Folk, jazz ed Echoplex: voce come nebbia, dedicato a Nick Drake",
+      "startHere": true,
+      "id": "john-martyn-solid-air",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/z1I1AArlfEnsMxt_sDBqwjDo5mlt7f_wrVWkGcrI7e4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTQ3/NzgtMTQwMzQ1Nzkw/NS02NjE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richard & Linda Thompson",
+      "title": "I Want to See the Bright Lights Tonight",
+      "year": 1974,
+      "country": "gb",
+      "blurb": "Il folk rock inglese più cupo e perfetto: scrittura senza pietà",
+      "startHere": true,
+      "id": "richard-linda-thompson-i-want-to-see-the-bright-lights-tonight",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/pdW1pdpd37iywQGMHWH5n6P4D2__aZRrWT8lJuRhmuU/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDE2/NTYtMTU5OTE2OTA3/Ni05MTQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bert Jansch",
+      "title": "Bert Jansch",
+      "year": 1965,
+      "country": "gb",
+      "blurb": "Il debutto che rivoluziona la chitarra acustica britannica",
+      "startHere": false,
+      "id": "bert-jansch-bert-jansch",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/BtoA8TuqKynB-0IJdlipoAlufieI4wfkSazGTTmjDJo/rs:fit/g:sm/q:90/h:393/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjYw/OTMtMTI3MTMyOTAz/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Anne Briggs",
+      "title": "Anne Briggs",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "La voce sorgente del revival inglese: tradizione a cappella e chitarra",
+      "startHere": false,
+      "id": "anne-briggs-anne-briggs",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/a9lv8yvIdM07IlCiiBJphvzqDxFbsnmmHW6tNor2vDg/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTQz/NzItMTQ1ODc1NTA4/OS05MDgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nic Jones",
+      "title": "Penguin Eggs",
+      "year": 1980,
+      "country": "gb",
+      "blurb": "Chitarra e canto tradizionale al massimo grado di rifinitura",
+      "startHere": false,
+      "id": "nic-jones-penguin-eggs",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/VhzhaSqBhmXjBrcv1gz4uNxjNqxPZMHeyqQhlHo-60U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDQ5/NDktMTMwMzIwOTU5/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Roy Harper",
+      "title": "Stormcock",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Quattro lunghe suite acustiche: il folk come forma epica",
+      "startHere": false,
+      "id": "roy-harper-stormcock",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/3m90nT_zC35JJFOuqUYH3JylPJOjSJSu343GW5HHXmg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMjg1/My0xNTg2NDMzMzA0/LTM3NDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Shirley Collins & Davy Graham",
+      "title": "Folk Roots New Routes",
+      "year": 1964,
+      "country": "gb",
+      "blurb": "Tradizione e raga-blues: l'incontro che apre tutte le strade",
+      "startHere": false,
+      "id": "shirley-collins-davy-graham-folk-roots-new-routes",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/inlZEBsZLubHUggh_NWEbgU8r_-fpXELHZKheRSmwys/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTcw/MDgtMTU3NTk4Mjg4/OC01MTQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Vashti Bunyan",
+      "title": "Just Another Diamond Day",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "Pastorale sussurrata ignorata all'epoca, poi madrina del freak folk",
+      "startHere": false,
+      "id": "vashti-bunyan-just-another-diamond-day",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/zx3zysMJsEsWncpqgczDHfGhAeRBKaaIIK9meIif-0Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDM5/NC0xNTA0OTczOTE2/LTM2NDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Fairport Convention",
+      "title": "What We Did on Our Holidays",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Il primo Fairport con Denny: tra Dylan e tradizione",
+      "startHere": false,
+      "id": "fairport-convention-what-we-did-on-our-holidays",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/kZbKLhZeiOuv6poDO0mgidWdQML_UJGwFk9noEUvYvw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzQ0/NDQtMTcxNTI1Mjgz/Ni0zNzU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Martyn",
+      "title": "Bless the Weather",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Il primo Martyn maturo, tra folk e improvvisazione",
+      "startHere": false,
+      "id": "john-martyn-bless-the-weather",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/bHypIH7A0lrH9NifAYY2dKqcjm1CqxVklbvKR_qBF9k/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDQ3/MTItMTQ0MDM1OTkw/NS04MjM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richard & Linda Thompson",
+      "title": "Shoot Out the Lights",
+      "year": 1982,
+      "country": "gb",
+      "blurb": "Il divorzio in presa diretta: chiusura bruciante del sodalizio",
+      "startHere": false,
+      "id": "richard-linda-thompson-shoot-out-the-lights",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/CsFR4DQ8oDIPYJo5DGfqCGeLlmuZtC4C4vT9jNutaY8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzEw/NTUtMTM5MzI3NzE2/Ni02NTY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sandy Denny",
+      "title": "Sandy",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "La più grande voce del folk inglese in proprio",
+      "startHere": false,
+      "id": "sandy-denny-sandy",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/hLuWZOQgekB_RMglokKpCSjfFZwBiR2Clc4rF5O2iS8/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTUw/NzQtMTI2MjY5MzM2/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Steeleye Span",
+      "title": "Please to See the King",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Ballate elettriche senza batteria: rigore e stranezza",
+      "startHere": false,
+      "id": "steeleye-span-please-to-see-the-king",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/drkjnLamG_cyCMmipPnF1Q6noBUazQfKJ7uDalBBYh8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTI5/MjktMTM4MDczMzMw/MS0xNDE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shirley Collins & The Albion Country Band",
+      "title": "No Roses",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "La tradizione con la band elettrica: austera e maestosa",
+      "startHere": false,
+      "id": "shirley-collins-the-albion-country-band-no-roses",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/zLP4yVuRjd7d9Ft6iKgtbvpRKJkGjyNaFF14YLCIWNI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDA0/NzktMTU4MDAxNDA2/My04NTc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Davy Graham",
+      "title": "Folk Blues and Beyond",
+      "year": 1965,
+      "country": "gb",
+      "blurb": "Il chitarrista che inventa la world music acustica e il DADGAD",
+      "startHere": false,
+      "id": "davy-graham-folk-blues-and-beyond",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/vbdtXcotaz6Q4mj2xNoxVslExIu5NRaUGsjBbUiYdXA/rs:fit/g:sm/q:90/h:493/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTg3/NzItMTI2MjAxMzk0/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Martin Carthy",
+      "title": "Martin Carthy",
+      "year": 1965,
+      "country": "gb",
+      "blurb": "Il custode della ballata inglese: da qui copiano Dylan e Simon",
+      "startHere": false,
+      "id": "martin-carthy-martin-carthy",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Ht9NeM8-mApMz0mvs7uAawWEKpuqZRH2hIwCoJKV1a8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjQ5/ODYtMTI2NTM4NjEx/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Watersons",
+      "title": "Frost and Fire",
+      "year": 1965,
+      "country": "gb",
+      "blurb": "Canti rituali a cappella dello Yorkshire: il folk come rito stagionale",
+      "startHere": false,
+      "id": "the-watersons-frost-and-fire",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/PWtiJ-z-GiSY6nUk0lxWCDboQX0kyH2GEty_q2dHNH4/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDE0/MjMtMTY3NzEwNjI5/MS01MzI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Trees",
+      "title": "On the Shore",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "Folk rock acido di culto sulla scia di Fairport",
+      "startHere": false,
+      "id": "trees-on-the-shore",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/IAQkvW5mgih6nnXU_LkG5LXlkzJmbsQYamu3n-Q4za0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzIy/OTctMTYxNjc5MzEy/OC05NzM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Comus",
+      "title": "First Utterance",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Folk progressivo ferale e inquietante: culto RYM meritatissimo",
+      "startHere": false,
+      "id": "comus-first-utterance",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/tIPAr2Gp0FWihrgUVtkq4M-4MuZ2InMgeMLNqRsTdJk/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTUz/Ny0xNTgzNTk2Njgz/LTIzMDYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dick Gaughan",
+      "title": "Handful of Earth",
+      "year": 1981,
+      "country": "gb",
+      "blurb": "Il folk scozzese politico: intensità vocale e chitarra magistrale",
+      "startHere": false,
+      "id": "dick-gaughan-handful-of-earth",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/V9Mfzse46fYC0GglMUuBZhWU4RrEAcfwQvgtscYJ1_M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTI1/ODktMTY3MTIwNzA2/NS0zMDQ1LmpwZWc.jpeg"
+    }
+  ]
+}

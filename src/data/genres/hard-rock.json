@@ -1,0 +1,335 @@
+{
+  "id": "hard-rock",
+  "title": "Hard Rock",
+  "family": "rock",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Hard Rock: 23 album essenziali.",
+  "albums": [
+    {
+      "artist": "Led Zeppelin",
+      "title": "Led Zeppelin IV",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Stairway e Levee: il vertice commerciale e artistico dell'hard rock",
+      "startHere": true,
+      "id": "led-zeppelin-led-zeppelin-iv",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/yFq3X0xZMxIVHIFgmbrsPvJHXLJCfVLWs60AL4XS4bs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTU0/NjUtMTM2NjMxMTg2/Ny0yNzg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Black Sabbath",
+      "title": "Paranoid",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "War Pigs, Iron Man: il progetto dell'heavy metal in otto tracce",
+      "startHere": true,
+      "id": "black-sabbath-paranoid",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GYWp6S9JxNIwDuI_ISUi3C-uY4H1NiIFk3e1AcMlX3c/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NjQw/MjktMTQ4OTMyNzk3/Ny05MTA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "AC/DC",
+      "title": "Back in Black",
+      "year": 1980,
+      "country": "au",
+      "blurb": "Il risorgere dopo il lutto: l'album hard rock più venduto di sempre",
+      "startHere": true,
+      "id": "ac-dc-back-in-black",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/LUDXoTT0k0bB3MaODEh9QZ2nrX_Y602vqCqP4lseybE/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDk4/NTctMTQwOTczMDg4/Mi05NDIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Van Halen",
+      "title": "Van Halen",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Eruption: la tecnica chitarristica riscritta, il sorriso incluso",
+      "startHere": true,
+      "id": "van-halen-van-halen",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DlmU3WD0segVxg8NZUexEh3_QRXaz_NuXJCQGAVWsIY/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTYy/NTMtMTQzNzU0OTE0/MS03OTIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Guns N' Roses",
+      "title": "Appetite for Destruction",
+      "year": 1987,
+      "country": "us",
+      "blurb": "L'ultimo grande debutto hard rock: pericolo vero su MTV",
+      "startHere": true,
+      "id": "guns-n-roses-appetite-for-destruction",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Lj0CHYaSCmIOrol0NWFwSGEPDASynGJeaS1B1hQ9uQ0/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0OTIy/MjktMTQ4OTQ3ODcy/NS0yMjI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Led Zeppelin",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Blues elettrificato oltre ogni misura: il debutto che cambia il peso",
+      "startHere": false,
+      "id": "led-zeppelin-led-zeppelin",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Of8HCWVr61BW_PZHMQK6A95VpQ-gqM3skESX5GlTYWQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MzQ0/MTktMTQwOTIxMjIy/MS0yODM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Led Zeppelin II",
+      "year": 1969,
+      "country": "gb",
+      "blurb": "Whole Lotta Love: il riff come architettura, scritto in tour",
+      "startHere": false,
+      "id": "led-zeppelin-led-zeppelin-ii",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/bEuunXSf4FTwyb55du4Q-gjfAXIRHamq-7LNi_1w0Fg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDYy/MjMtMTUxODkwMDEx/NC05MTE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Physical Graffiti",
+      "year": 1975,
+      "country": "gb",
+      "blurb": "Doppio monumentale: Kashmir e tutta l'ampiezza degli Zeppelin",
+      "startHere": false,
+      "id": "led-zeppelin-physical-graffiti",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/x3ZpnVYVFbxLgfbyGkI5YJd8ySOeh9uUaHxOHr9uaZ4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODkz/OS0xNTg4ODgxMTUx/LTE5OTUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Black Sabbath",
+      "title": "Master of Reality",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Accordature ribassate e fango sonoro: il seme di stoner e doom",
+      "startHere": false,
+      "id": "black-sabbath-master-of-reality",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/rR0i5yvI5ticjbJtydcL_xlGku8dFLcZHETE31XPyAw/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDc3/My0xMzMwNTY4MTU2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Deep Purple",
+      "title": "Machine Head",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "Smoke on the Water e Highway Star: il manuale del riff",
+      "startHere": false,
+      "id": "deep-purple-machine-head",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/CTYYJJGd23_zPT4AVwxXinTmllqYm7eTREF4X3CnPec/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDM4/Ni0xNDEyNzk0Nzcx/LTcyOTUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Aerosmith",
+      "title": "Rocks",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Il preferito di Slash e Kurt: gli Aerosmith più sporchi e veri",
+      "startHere": false,
+      "id": "aerosmith-rocks",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/5CwSh2-WOdzPr5Hrfw4HOGD_8C1JlgXX-eoWelw4m_A/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDQ4/NC0xNTU3NjAzMzE3/LTU4MDMuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Who",
+      "title": "Live at Leeds",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "Il live più potente della sua epoca: gli Who come forza della natura",
+      "startHere": false,
+      "id": "the-who-live-at-leeds",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/uXkAGzJlmrAwEnA6LfadtRomEDnyAfdrrDMDE82ujMs/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NjAx/MS0xNjk0Mjc5ODk3/LTYwMzIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Thin Lizzy",
+      "title": "Jailbreak",
+      "year": 1976,
+      "country": "ie",
+      "blurb": "Chitarre gemelle e lirismo di strada: Lynott poeta dell'hard rock",
+      "startHere": false,
+      "id": "thin-lizzy-jailbreak",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/zZgP4L1b7r4mbFXGY0ixS0JboRpNrN2wJodOc96ozno/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODc3/Ni0xNTAxOTc2NjI0/LTgzODcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Deep Purple",
+      "title": "In Rock",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "Velocità e Hammond distorto: i Purple trovano la loro identità",
+      "startHere": false,
+      "id": "deep-purple-in-rock",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/RNPeeMboy3HAKWTlEytiYGGBaz8LzFu3kgIAKQcW-Zk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDky/OTEtMTM0MDg4NzY3/MC02ODQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "AC/DC",
+      "title": "Highway to Hell",
+      "year": 1979,
+      "country": "au",
+      "blurb": "L'ultimo con Bon Scott: rock and roll essenziale e senza grasso",
+      "startHere": false,
+      "id": "ac-dc-highway-to-hell",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/_QmUgeMNOZ6HPKn242RWSoor2bOgoe5Wz4LyRQT-KKo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDk4/MC0xNDM4NDYxMzcy/LTQxNDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Aerosmith",
+      "title": "Toys in the Attic",
+      "year": 1975,
+      "country": "us",
+      "blurb": "Walk This Way e Sweet Emotion: sleaze bostoniano al punto giusto",
+      "startHere": false,
+      "id": "aerosmith-toys-in-the-attic",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/nBeJ69M0Lb9G9Ipw8x51lRzN07IuH9d8i1oFDSBynJQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDYx/OC0xNDU5NDk5MDE2/LTEyNDcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Alice Cooper",
+      "title": "Love It to Death",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Shock rock con canzoni vere: I'm Eighteen e la regia di Ezrin",
+      "startHere": false,
+      "id": "alice-cooper-love-it-to-death",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/qYFK4o4aZOO_Sb0zFJdnmUC0bxGo-zIIJNK6kwkm7Pw/rs:fit/g:sm/q:90/h:595/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNzY3/NS0xMzQ2NDcyNTg5/LTgzNzMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Blue Öyster Cult",
+      "title": "Secret Treaties",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Hard rock colto e sinistro: il culto degli intellettuali del riff",
+      "startHere": false,
+      "id": "blue-oyster-cult-secret-treaties",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/vtdMNyKciB___x-xtVwj67cI4RDtHDLmaCYXtEVVx5s/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODg0/MzctMTUzNjE2MjE1/NC05NTkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kiss",
+      "title": "Alive!",
+      "year": 1975,
+      "country": "us",
+      "blurb": "Il live che inventa il mito Kiss: spettacolo prima di tutto",
+      "startHere": false,
+      "id": "kiss-alive",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/0d2Fd98clmWgt92SBRblWsCu_juJojr0171b5PRMRIc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MzAw/MjMtMTUwMDg1MDIx/OC01NTczLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Montrose",
+      "title": "Montrose",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Il primo hard rock americano moderno: produzione Ted Templeman",
+      "startHere": false,
+      "id": "montrose-montrose",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/zqTeGFzUhUj4WFwJkwGDr9AxaHc72I0WIlME84VTanM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjUz/NjEtMTU4Njk3MzY0/MC04NTYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Budgie",
+      "title": "Never Turn Your Back on a Friend",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Riff gallesi amati dai Metallica: anello mancante verso il metal",
+      "startHere": false,
+      "id": "budgie-never-turn-your-back-on-a-friend",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/wrCTwgtgQ-IBcpzIkQ5mjpCViO3Cimf8R-iEbAzBILs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDIw/MC0xNzU1MjUyODgx/LTIxMzAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Rainbow",
+      "title": "Rising",
+      "year": 1976,
+      "country": "gb",
+      "blurb": "Dio e Blackmore: hard rock epico che prepara il power metal",
+      "startHere": false,
+      "id": "rainbow-rising",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/w4z5gnrCupcbz-y6W5_9QzICAXeoM0BKLikURicIlZ8/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjg2/OTc1LTE1NDAwNTQz/MzctNzE0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Heart",
+      "title": "Dreamboat Annie",
+      "year": 1976,
+      "country": "us",
+      "blurb": "Le sorelle Wilson tra Zeppelin e folk: debutto sicuro di sé",
+      "startHere": false,
+      "id": "heart-dreamboat-annie",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/VEt0o4ULw-GoIAU7igCUub5GbhImQU3K17xDvRDq-N0/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTE0/NTMtMTU0NDUxNTI0/MC02ODg0LmpwZWc.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "glam-rock",
+  "title": "Glam Rock",
+  "family": "rock",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Glam Rock: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "David Bowie",
+      "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "L'alieno rockstar: il concept che definisce il glam e gli anni 70",
+      "startHere": true,
+      "id": "david-bowie-the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/9JCin7Zj5m1DG4de-SnowglKx_nDZm1jUEU78Jqrh7s/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNjIx/ODgtMTQ1NjY3NjQy/MC0xNjU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "T. Rex",
+      "title": "Electric Warrior",
+      "year": 1971,
+      "country": "gb",
+      "blurb": "Bolan trasforma il boogie in incantesimo: il glam nasce qui",
+      "startHere": true,
+      "id": "t-rex-electric-warrior",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/8iA4jqqndyYusehFvdBg3OeXECFd4gkYBbFTFcY98R4/rs:fit/g:sm/q:90/h:636/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzk0/OC0xNjgyMTkyNjk0/LTQ0NjAucG5n.jpeg"
+    },
+    {
+      "artist": "New York Dolls",
+      "title": "New York Dolls",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Rossetto e sciatteria sublime: il ponte diretto verso il punk",
+      "startHere": true,
+      "id": "new-york-dolls-new-york-dolls",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/4qKuQ7hV_PYCkZHB_Xj5CkjDK3dOzT20i1DraVcx5m8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDQw/Ny0xMzMwNzQwOTU2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Reed",
+      "title": "Transformer",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Bowie produce Lou: Walk on the Wild Side e il glam newyorkese",
+      "startHere": true,
+      "id": "lou-reed-transformer",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/cMESLEmHVssCcIDORCGbJ1rG_7NaZLSxXyFaZBodNCU/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNzM2/My0xNDY1MzIzMjYy/LTYzMzAuanBlZw.jpeg"
+    },
+    {
+      "artist": "David Bowie",
+      "title": "Aladdin Sane",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Ziggy in America: il piano impazzito di Garson e più nervosismo",
+      "startHere": false,
+      "id": "david-bowie-aladdin-sane",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/GRCkybUp0qFCQaBOAl_rRomCEzweg2xSJKnJv-CW4Cg/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDkw/Ni0xNDEyNzc1NzU1/LTQwMTIuanBlZw.jpeg"
+    },
+    {
+      "artist": "T. Rex",
+      "title": "The Slider",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "La formula al suo apice: riff pigri e liriche nonsense perfette",
+      "startHere": false,
+      "id": "t-rex-the-slider",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/7q5sDUlvhlJCmr8TE4Tfy3JOS6IdMtfpMrsB4b2KdlE/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NzEx/My0xMzkxODk4MzQ1/LTQ5ODguanBlZw.jpeg"
+    },
+    {
+      "artist": "Mott the Hoople",
+      "title": "All the Young Dudes",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "Salvati da Bowie con un inno generazionale: il glam dei perdenti",
+      "startHere": false,
+      "id": "mott-the-hoople-all-the-young-dudes",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/zFyN25m31wPmvHgwibyQD-4uyPe5yJfIi7LHvCRn390/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTgx/MzAtMTM2MTMwMTQx/OS03NjY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mott the Hoople",
+      "title": "Mott",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "L'autocoscienza del rock and roll: Hunter racconta la disillusione",
+      "startHere": false,
+      "id": "mott-the-hoople-mott",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/g-bSt8mr8tz3or1uhEAGWeO8BN69zDw8bTzvgV4JIOE/rs:fit/g:sm/q:90/h:497/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NDM1/OTQtMTI1NTc5NzIy/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Alice Cooper",
+      "title": "Billion Dollar Babies",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Lo shock rock al vertice commerciale: grand guignol da arena",
+      "startHere": false,
+      "id": "alice-cooper-billion-dollar-babies",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/kaKputR3FfpHrNTPMuTM2XO7NRwR_9HGuF5MtPLFSPw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjI4/ODAtMTUxNDQ5MTMz/OS04MDQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sparks",
+      "title": "Kimono My House",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Falsetto isterico e intelligenza pop: il glam più eccentrico",
+      "startHere": false,
+      "id": "sparks-kimono-my-house",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_IVX4uOYT-1VkcAS2LTtE1QtdoSzWSsidRwFw3AXV0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjU4/NjYtMTYxMDI3MjAw/My0zMDUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "David Bowie",
+      "title": "Diamond Dogs",
+      "year": 1974,
+      "country": "gb",
+      "blurb": "Orwell glam e decadenza: l'ultimo atto della fase paillettes",
+      "startHere": false,
+      "id": "david-bowie-diamond-dogs",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/tJOWnMz03O6csWUhzNPbmCmJb_q4QXZ0RifyCntFL8s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MDU2/ODctMTQwODY0NzMw/Mi05NTAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "David Bowie",
+      "title": "The Man Who Sold the World",
+      "year": 1970,
+      "country": "gb",
+      "blurb": "Hard rock gotico e proto-glam: il Bowie più cupo e chitarristico",
+      "startHere": false,
+      "id": "david-bowie-the-man-who-sold-the-world",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Xj8L7IJK5fbHZ351jWQowP8olsp_a2muGxqx6k81bAU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxNjIx/MzItMTU5NTAzMjQ2/OS0yNTQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Slade",
+      "title": "Slayed?",
+      "year": 1972,
+      "country": "gb",
+      "blurb": "Stivali, urla e inni da stadio: il glam proletario delle Midlands",
+      "startHere": false,
+      "id": "slade-slayed",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/QHl8PkTZvh0zchru6S-lgqdbdQydZr2c9jHWLjZPJoo/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNTM0/MDgtMTM4NzU3MDM1/NS0xNTU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sweet",
+      "title": "Desolation Boulevard",
+      "year": 1974,
+      "country": "gb",
+      "blurb": "Bubblegum e hard rock: il glam da classifica con muscoli veri",
+      "startHere": false,
+      "id": "sweet-desolation-boulevard",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/aWpH-OrgIAD5a7fwYk7rX8SDQClbg28MLWQLH6ec_mg/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTMz/NjUtMTM1NjI1NjYz/MC05ODY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "New York Dolls",
+      "title": "Too Much Too Soon",
+      "year": 1974,
+      "country": "us",
+      "blurb": "Il secondo round: meno leggenda, stessa strafottenza",
+      "startHere": false,
+      "id": "new-york-dolls-too-much-too-soon",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/qhMc7st-OgDix9rzRs2saJVI7J30Sc0Zs3lMtzVldAA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY0/OTg0LTE0OTQzNDY1/ODUtODkxNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Suzi Quatro",
+      "title": "Suzi Quatro",
+      "year": 1973,
+      "country": "us",
+      "blurb": "Bassista in tuta di pelle: modello per ogni rocker donna a venire",
+      "startHere": false,
+      "id": "suzi-quatro-suzi-quatro",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/LYiKsme06jRsE0h-qLrJGXFo_4Z0mnfg4KZ0RRf8wuI/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3OTM1/OS0xNDU4OTg4OTk4/LTM4NjYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Queen",
+      "title": "Queen II",
+      "year": 1974,
+      "country": "gb",
+      "blurb": "Barocco chitarristico bianco e nero: il lato glam dei Queen",
+      "startHere": false,
+      "id": "queen-queen-ii",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Gkdc0zbAQPvBLc69keJ1e4sn-HqpuCUKqtJBIuD5f-o/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMTA5/NTEtMTMyNDI0NjYy/Mi5wbmc.jpeg"
+    },
+    {
+      "artist": "Wizzard",
+      "title": "Wizzard Brew",
+      "year": 1973,
+      "country": "gb",
+      "blurb": "Roy Wood tra Spector e follia: glam orchestrale da riscoprire",
+      "startHere": false,
+      "id": "wizzard-wizzard-brew",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/V_EKA9OlxC4u1PT3oyegxFcw6NGLz40EOCkp96-mJfQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTM0/NzUtMTQ1ODI0OTAy/Ni0xNzAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cockney Rebel",
+      "title": "The Psychomodo",
+      "year": 1974,
+      "country": "gb",
+      "blurb": "Harley dandy teatrale: glam letterario senza chitarre soliste",
+      "startHere": false,
+      "id": "cockney-rebel-the-psychomodo",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/6igHVGDM4-bN5Ypgg-jWFjOu5HcUVJD2DlocCWq8hog/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDI5/OTAtMTY0MzAyOTY5/OC04MzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jobriath",
+      "title": "Jobriath",
+      "year": 1973,
+      "country": "us",
+      "blurb": "La meteora glam americana: flop epocale, riscoperta di culto",
+      "startHere": false,
+      "id": "jobriath-jobriath",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/JgdaRW16lpGkxhLyebDTy9iJPRwnl17ZAn1CwhP2Hdk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjQ5/ODUtMTMzMTQwMzIw/NS5qcGVn.jpeg"
+    }
+  ]
+}

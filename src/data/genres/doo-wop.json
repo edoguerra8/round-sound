@@ -1,0 +1,295 @@
+{
+  "id": "doo-wop",
+  "title": "Doo-Wop",
+  "family": "soul-rnb",
+  "palette": {
+    "bg": "#ebf5fb",
+    "accent": "#2980b9",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Doo-Wop: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Frankie Lymon & the Teenagers",
+      "title": "The Teenagers Featuring Frankie Lymon",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Il primo idolo adolescente nero: falsetto perfetto, modello per Motown e MJ.",
+      "startHere": true,
+      "id": "frankie-lymon-the-teenagers-the-teenagers-featuring-frankie-lymon",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/N2v0tGqWjQfba-jJiE-loKRKxYN_3qRMQhGmtrv5bDk/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MzE0/OTgtMTc2MDc2MzE3/OS0yNDc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Flamingos",
+      "title": "Flamingo Serenade",
+      "year": 1959,
+      "country": "us",
+      "blurb": "I Only Have Eyes for You: il doo-wop come sogno riverberato, mai eguagliato.",
+      "startHere": true,
+      "id": "the-flamingos-flamingo-serenade",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/bp5AsijwWwILPsPrVZH9vghhud-xcF9CRL0ma8udoZU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NDU4/MDItMTU4OTEzNTI5/Ny01Nzk2Lm1wbw.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "The Doo Wop Box",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Il cofanetto Rhino che definisce il canone: 101 gemme d'angolo di strada.",
+      "startHere": true,
+      "id": "various-artists-the-doo-wop-box",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cb/38/c0/cb38c03f-3c21-3b35-f5e3-9cff1c0c46c7/081227804763.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/doo-wop-classics-vol-1/528977422"
+    },
+    {
+      "artist": "The Five Satins",
+      "title": "The Five Satins Sing",
+      "year": 1957,
+      "country": "us",
+      "blurb": "In the Still of the Nite: registrata in un seminterrato, eterna.",
+      "startHere": true,
+      "id": "the-five-satins-the-five-satins-sing",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/55VeTVKuywF9YAjsNYS_rW5x38RUYkGfca6JXNnMTIo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MjQy/MzYtMTQ3NDU4NTU3/NC03NDIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Platters",
+      "title": "The Magic Touch: An Anthology",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Il gruppo vocale più venduto degli anni '50: eleganza pop e Tony Williams.",
+      "startHere": false,
+      "id": "the-platters-the-magic-touch-an-anthology",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/sX95-ALvNx5c5SULYfK8mpVK698IPf4BUInRjrGJ1NI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDE2/NzAtMTQwNjkxODc3/NC01MTM3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Orioles",
+      "title": "Greatest Hits",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Sonny Til e il prototipo stesso della ballata vocale R&B: qui inizia tutto.",
+      "startHere": false,
+      "id": "the-orioles-greatest-hits",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/kSWzRrkj-cKDQUCFrrp-HkpIMlH5sbfu8VC7-QXc94k/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTE0/MzQtMTM2Nzk5ODM4/My0zNDA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Moonglows",
+      "title": "Look! It's the Moonglows",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Il blow harmony di Fuqua: sensualità e tecnica al vertice del genere.",
+      "startHere": false,
+      "id": "the-moonglows-look-it-s-the-moonglows",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/TJcLQA0zgzwjZ6Y-fDBqXKlpNURgYn6gsnHlq2GrXRs/rs:fit/g:sm/q:90/h:592/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTI1/NjItMTE4NDAzODk4/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dion & the Belmonts",
+      "title": "Presenting Dion and the Belmonts",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Il doo-wop italoamericano del Bronx al suo apice melodico.",
+      "startHere": false,
+      "id": "dion-the-belmonts-presenting-dion-and-the-belmonts",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/LV05KSzQBT8ovPMcTLOYKL9bESMLnZyY6b9kPG8LS1Q/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzI5/MS0xNjEwODUwODY0/LTMyMDguanBlZw.jpeg"
+    },
+    {
+      "artist": "The Drifters",
+      "title": "Clyde McPhatter & the Drifters",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Il tenore gospel di McPhatter porta la chiesa nel rhythm and blues.",
+      "startHere": false,
+      "id": "the-drifters-clyde-mcphatter-the-drifters",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_Xfb8BS9IpijHXQ-gRn3D9S07Y8EEPEwbUwWuqw7uyY/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzAx/NDQtMTM1ODk1MjQz/MS00ODYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Coasters",
+      "title": "The Coasters",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Leiber e Stoller trasformano il vocal group in commedia R&B.",
+      "startHere": false,
+      "id": "the-coasters-the-coasters",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/lcxVqgyurNOlUBPOKJYPTf_b_Wh_DVKPByPZmDP7dJ8/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTkz/ODAtMTUyNzE5MjQw/OS00NzE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Little Anthony & the Imperials",
+      "title": "We Are the Imperials",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Tears on My Pillow e un falsetto che arriverà fino ai Jackson 5.",
+      "startHere": false,
+      "id": "little-anthony-the-imperials-we-are-the-imperials",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/I_gm1VcFIBJP11luzrAqVQNlorj7LzNrTFwx_Qm9z7w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjY4/MzgtMTM2NTcwODUw/NC04NzA2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Spaniels",
+      "title": "The Spaniels",
+      "year": 1960,
+      "country": "us",
+      "blurb": "Goodnite Sweetheart: il basso di Gerald Gregory, marchio del genere.",
+      "startHere": false,
+      "id": "the-spaniels-the-spaniels",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3dExyJy4YBZaSJoRY9Zbvl44a1wfgHaz_uIzqv1krKY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDg0/MDgtMTYwMzgyNjIy/MC01ODgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Penguins",
+      "title": "The Best of the Penguins",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Earth Angel da sola vale il posto nel canone: lo-fi e immortale.",
+      "startHere": false,
+      "id": "the-penguins-the-best-of-the-penguins",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/9YLMEgRw5osMnYS0E3Dlwd6nF_4Xh5r5Fnvx4gM-c-Q/rs:fit/g:sm/q:90/h:599/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxODk5/NDQtMTM4Njk2OTY4/My0yMjYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Cadillacs",
+      "title": "The Fabulous Cadillacs",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Speedoo e coreografie: il lato uptempo e spavaldo del doo-wop.",
+      "startHere": false,
+      "id": "the-cadillacs-the-fabulous-cadillacs",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/wC2ehJuA0PLIrSk_f00s5d_g4zJEhISHa-yNmyodv8E/rs:fit/g:sm/q:90/h:599/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3NzY1/NS0xMTgwMTUyNzA5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Skyliners",
+      "title": "The Skyliners",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Since I Don't Have You: archi e disperazione, ponte verso il pop orchestrale.",
+      "startHere": false,
+      "id": "the-skyliners-the-skyliners",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ky-puzyV9T0VfMK6VSof3UW719LS-cWM0zTqsw_lopc/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTg0/MTgtMTMzMjc4OTYx/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Dells",
+      "title": "Oh What a Nite",
+      "year": 1959,
+      "country": "us",
+      "blurb": "Prima vita dei futuri giganti soul: armonie di Chicago già perfette.",
+      "startHere": false,
+      "id": "the-dells-oh-what-a-nite",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/wKgqhV2xxfmXziQg3Isq89tLZeKGjsoUGiYqKTEHESk/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDcy/OTEtMTQ4OTUzMDY3/Mi04MTkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Del-Vikings",
+      "title": "They Sing... They Swing",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Come Go with Me: raro gruppo interrazziale con hit nazionale nel 1957.",
+      "startHere": false,
+      "id": "the-del-vikings-they-sing-they-swing",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/uDPQjPLKpNPZP8Cpof5uoVQWCFZNrN-y-sMDPPfzAas/rs:fit/g:sm/q:90/h:598/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODg2/NzktMTM2MDc4MzU3/My03ODgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Cleftones",
+      "title": "Heart and Soul",
+      "year": 1961,
+      "country": "us",
+      "blurb": "Standard riletti con brio adolescenziale: tardo doo-wop in piena forma.",
+      "startHere": false,
+      "id": "the-cleftones-heart-and-soul",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/A4VQCtiuxsNi7axQ_bKJCvQeSIUqzPRZeNwZuvJ4mjc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MjU0/MTEtMTUzOTk2MTcz/Mi00OTk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "The Best of Doo Wop Ballads",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Antologia Rhino delle ballate: la porta d'ingresso più economica al genere.",
+      "startHere": false,
+      "id": "various-artists-the-best-of-doo-wop-ballads",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/d6/bc/b8/mzi.nkscmemj.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/top-5-doo-wop-ballads-vol-2-ep/367573094"
+    },
+    {
+      "artist": "The Jive Five",
+      "title": "Here We Are",
+      "year": 1965,
+      "country": "us",
+      "blurb": "My True Story e il canto di Eugene Pitt: il doo-wop che sfuma nel soul.",
+      "startHere": false,
+      "id": "the-jive-five-here-we-are",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/bdrP0rwyUQ8WYb8lGXIbrBmuRwN2F7MMiF0byh0JD5M/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDk1/NzYtMTQyNzg1Mzgy/Ny01MDE3LmpwZWc.jpeg"
+    }
+  ]
+}

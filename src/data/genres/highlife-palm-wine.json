@@ -1,0 +1,305 @@
+{
+  "id": "highlife-palm-wine",
+  "title": "Highlife & Palm Wine",
+  "family": "africa",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Highlife & Palm Wine: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "E.T. Mensah & The Tempos",
+      "title": "All for You",
+      "year": 1986,
+      "country": "xx",
+      "blurb": "Raccolta del 're del highlife': l'eleganza dance-band anni '50 di Accra.",
+      "startHere": true,
+      "id": "e-t-mensah-the-tempos-all-for-you",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Ujk7uxCVdPZ76xNg5ai6Vi5EH7xy7EbM6n4z0Ax00D4/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzcy/NTAtMTQ2NjQyNzUy/Mi00MTk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ebo Taylor",
+      "title": "Ebo Taylor",
+      "year": 1976,
+      "country": "xx",
+      "blurb": "Chitarrista e arrangiatore chiave: highlife venato di funk e afrobeat.",
+      "startHere": true,
+      "id": "ebo-taylor-ebo-taylor",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1kv_S82rtIV7UW_trFcnUBN7VQLWNexJfjj7p3f4mPM/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTUx/NDYtMTcyODIyODAy/NS04ODk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Ghana Soundz",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "Compilation Soundway che riportò alla luce l'afro-highlife funk anni '70.",
+      "startHere": true,
+      "id": "various-artists-ghana-soundz",
+      "grid": {
+        "col": 3,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Nigeria Special",
+      "year": 2007,
+      "country": "ng",
+      "blurb": "Doppia antologia Soundway: highlife, afro-funk e disco della Nigeria post-guerra.",
+      "startHere": true,
+      "id": "various-artists-nigeria-special",
+      "grid": {
+        "col": 4,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Sir Victor Uwaifo",
+      "title": "Guitar-Boy Superstar 1970-76",
+      "year": 2008,
+      "country": "ng",
+      "blurb": "Il mago della chitarra edo, tra highlife e melodie psichedeliche.",
+      "startHere": false,
+      "id": "sir-victor-uwaifo-guitar-boy-superstar-1970-76",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/P_nQn-ITAkuDzFQd4ilIFhq--K9dZVpFDz10aI1gMIE/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjg0/MDctMTUwODgxMTQx/NS0zMzgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Prince Nico Mbarga & Rocafil Jazz",
+      "title": "Aki Special",
+      "year": 1976,
+      "country": "ng",
+      "blurb": "Contiene 'Sweet Mother', tra i singoli più venduti di sempre in Africa.",
+      "startHere": false,
+      "id": "prince-nico-mbarga-rocafil-jazz-aki-special",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/HmiGV7elIxU809HAOovCMgLTlz82HJq88FRzR6xx-jw/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczODEy/MjgtMTQ1OTM0NzE2/OC0yNjI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Osibisa",
+      "title": "Osibisa",
+      "year": 1971,
+      "country": "xx",
+      "blurb": "Highlife londinese esplosivo: 'criss-cross rhythms that explode with happiness'.",
+      "startHere": false,
+      "id": "osibisa-osibisa",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/1aBWXM36nIc-sOozTbG5tfEzZCjqjUpOmKk0YkVXmjg/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTU2/NDEtMTI0ODI5NjEz/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "S.E. Rogie",
+      "title": "The Palm Wine Sounds of S.E. Rogie",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Il palm wine più dolce e cullante: chitarra acustica e voce vellutata.",
+      "startHere": false,
+      "id": "s-e-rogie-the-palm-wine-sounds-of-s-e-rogie",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/_9kWb0Zd6IqV4uI3D3KVG5C1RPod_pplFhB7IqHZgow/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTIw/MTU3LTE1MTAyNDE4/NzktOTIzOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Ghana Special",
+      "year": 2009,
+      "country": "xx",
+      "blurb": "Antologia Soundway di highlife modernizzato e afro-sounds ghanesi 1968-81.",
+      "startHere": false,
+      "id": "various-artists-ghana-special",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/fd/81/36fd8146-1b81-6e66-7bc3-32c57764972c/198342529645_cover.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/ghana/1744415319"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Nigeria 70: The Definitive Story",
+      "year": 2001,
+      "country": "ng",
+      "blurb": "Il cofanetto Strut che aprì la riscoperta del funk-highlife nigeriano.",
+      "startHere": false,
+      "id": "various-artists-nigeria-70-the-definitive-story",
+      "grid": {
+        "col": 5,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Dr K. Gyasi & His Noble Kings",
+      "title": "Sikyi Highlife",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Highlife guitar-band ashanti, fiati brillanti e ritmo danzante.",
+      "startHere": false,
+      "id": "dr-k-gyasi-his-noble-kings-sikyi-highlife",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/OTbqx_0w48PtELPSwpgPr7ykAu_gHN8wt9cUam_tuck/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTkw/MjEtMTQwNDQ5MDk4/OS0xNjQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cardinal Rex Lawson",
+      "title": "The Best of Rex Lawson",
+      "year": 2000,
+      "country": "ng",
+      "blurb": "Highlife del Delta con tromba e voce: raccolta del maestro scomparso giovane.",
+      "startHere": false,
+      "id": "cardinal-rex-lawson-the-best-of-rex-lawson",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/89/a8/d8/89a8d803-1282-0201-1409-a34acd1ea9a4/192650220140_cover.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/rex-lawsons-victories/1373205496"
+    },
+    {
+      "artist": "Pat Thomas",
+      "title": "Coming Home",
+      "year": 2015,
+      "country": "xx",
+      "blurb": "Raccolta della 'Golden Voice of Africa': highlife dagli anni '70 agli '80.",
+      "startHere": false,
+      "id": "pat-thomas-coming-home",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/a1/b1/a3/a1b1a369-6282-2424-f1b7-aaccf55422bf/0730003314728_1448.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/coming-home/1139815774"
+    },
+    {
+      "artist": "Ebo Taylor",
+      "title": "Appia Kwa Bridge",
+      "year": 2012,
+      "country": "xx",
+      "blurb": "Il patriarca ottantenne rilancia il proprio highlife funk con freschezza intatta.",
+      "startHere": false,
+      "id": "ebo-taylor-appia-kwa-bridge",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/bx19wBqF_G8Xjs0Oh9U3e1SKXh22ktrDwRjpnV5t_IY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjY3/MTctMTMzNjMzNjk3/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "African Brothers Band",
+      "title": "African Brothers Band International",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "La guitar-band di Nana Ampadu, cantastorie del highlife akan.",
+      "startHere": false,
+      "id": "african-brothers-band-african-brothers-band-international",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3U9D6nNlzvznabyH-GgSTjjG20ZuhofoQ0IedT2AuTU/rs:fit/g:sm/q:90/h:474/w:477/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMDkz/ODUtMTM4MjAyNTE1/MS0yNjE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "C.K. Mann & His Carousel 7",
+      "title": "Funky Highlife",
+      "year": 2010,
+      "country": "xx",
+      "blurb": "Raccolta di osode highlife fanti degli anni '70, tra soul e ritmo di pescatori.",
+      "startHere": false,
+      "id": "c-k-mann-his-carousel-7-funky-highlife",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/4oHvgPAtZmnmUQtOnD4Isr1N7IcRhf4MC3v8B-06qLA/rs:fit/g:sm/q:90/h:628/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Nzk0/OTYtMTM1Mjg5OTc4/Mi0xNTk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gyedu-Blay Ambolley",
+      "title": "Simigwa",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Highlife jazzato con il rap-scat 'simigwado', invenzione tutta ghanese.",
+      "startHere": false,
+      "id": "gyedu-blay-ambolley-simigwa",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/AslgnvWR9bIcy-3K9qPyH8O0GgbfYNza96x_ZyoTRtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTUw/OTgxLTE1MzgxNTU0/NjUtMTAzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kojo Antwi",
+      "title": "Densu",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Highlife morbido e romantico degli anni '90 dal 'Maestro'.",
+      "startHere": false,
+      "id": "kojo-antwi-densu",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/RBN7qidlXrHJzCRprgouGPy39KfeprByEvUUgm_rt7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NzU5/NjgtMTQyODUxNTg4/My02MTgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Highlife Time",
+      "year": 2010,
+      "country": "ng",
+      "blurb": "Compilation di highlife nigeriano e ghanese vintage curata da John Collins.",
+      "startHere": false,
+      "id": "various-artists-highlife-time",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/bPXLjQInHQ0y3BHqdB74zRYcwL3_rEtCrXdCPP9zBgE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjc5/NzA2LTE1MDIyNjU1/NTYtOTM0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "E.K. Nyame",
+      "title": "Sika Sika",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Pioniere della guitar-band akan: il concert-party highlife delle origini.",
+      "startHere": false,
+      "id": "e-k-nyame-sika-sika",
+      "grid": {
+        "col": 5,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Nana Ampadu",
+      "title": "Ebi Te Yie",
+      "year": 1970,
+      "country": "xx",
+      "blurb": "Highlife allegorico con animali che criticano il potere: astuzia e groove.",
+      "startHere": false,
+      "id": "nana-ampadu-ebi-te-yie",
+      "grid": {
+        "col": 1,
+        "row": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "id": "flamenco",
+  "title": "Flamenco",
+  "family": "europe",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Flamenco: 23 album essenziali.",
+  "albums": [
+    {
+      "artist": "Paco de Lucía",
+      "title": "Fuente y Caudal",
+      "year": 1973,
+      "country": "es",
+      "blurb": "Contiene 'Entre dos aguas': la rumba che rivoluzionò la chitarra flamenca.",
+      "startHere": true,
+      "id": "paco-de-lucia-fuente-y-caudal",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/uEglDL215GlNExi3zKZE09t0JdbcKVVndtPiaS3jj14/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTg5/NTItMTU4MDEyMzYz/My0yNjk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paco de Lucía",
+      "title": "Almoraima",
+      "year": 1976,
+      "country": "es",
+      "blurb": "Il vertice virtuosistico della chitarra: intensità e innovazione totali.",
+      "startHere": true,
+      "id": "paco-de-lucia-almoraima",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/uE0jp204YE3_D5A48vZA9vC9gg-jFqMFrM6BxgYUYaY/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTY0/OTgtMTM4ODE2MzIx/OC0yNDk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Camarón de la Isla",
+      "title": "La leyenda del tiempo",
+      "year": 1979,
+      "country": "es",
+      "blurb": "Il disco che fondò il flamenco fusion: rivoluzionario e controverso.",
+      "startHere": true,
+      "id": "camaron-de-la-isla-la-leyenda-del-tiempo",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/77/b4/52/77b45294-b0f8-dbfd-436e-14d369861c50/00602537646227.rgb.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/la-leyenda-del-tiempo-edici%C3%B3n-35%C2%BAaniversario/1444047398"
+    },
+    {
+      "artist": "Paco de Lucía",
+      "title": "Friday Night in San Francisco",
+      "year": 1981,
+      "country": "es",
+      "blurb": "Con Al Di Meola e John McLaughlin: il flamenco incontra il jazz-fusion dal vivo.",
+      "startHere": true,
+      "id": "paco-de-lucia-friday-night-in-san-francisco",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/bHaplnRjRhx13iddUqaDG7dSNk4PRlrCnMJiRQYvjGk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MDQ4/NDYtMTYwMjA5MTI1/MS0zMzI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Enrique Morente",
+      "title": "Omega",
+      "year": 1996,
+      "country": "es",
+      "blurb": "Lorca e Leonard Cohen con la rock band Lagartija Nick: flamenco d'avanguardia.",
+      "startHere": true,
+      "id": "enrique-morente-omega",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/kfYe19MdRuyn8vbGAuPJVeVmR-qsTE1YPWbf8-bqC_o/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTU0/NjAyLTE3MTQ1Njgz/NTMtNjU4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Paco de Lucía",
+      "title": "Siroco",
+      "year": 1987,
+      "country": "es",
+      "blurb": "Chitarra solista alla massima maturità: uno dei suoi dischi più amati.",
+      "startHere": false,
+      "id": "paco-de-lucia-siroco",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/1obsFVw6IzYKycyYglOQpoeU86vokTRj0xA88Ib_S4g/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDQ2/NTMtMTcyMTkxNDc3/OC03OTEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Camarón de la Isla",
+      "title": "Como el agua",
+      "year": 1981,
+      "country": "es",
+      "blurb": "Con Paco de Lucía e Tomatito: cante gitano di potenza sovrumana.",
+      "startHere": false,
+      "id": "camaron-de-la-isla-como-el-agua",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/8Bx1GEEtw32c-ebz9H-5Qe6cxsFxfCRlQocWoICoT1U/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzMx/MzU5LTE1OTAzMzE0/NTktMzU2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Camarón de la Isla",
+      "title": "Soy gitano",
+      "year": 1989,
+      "country": "es",
+      "blurb": "Registrato con la Royal Philharmonic: il cante che diventa leggenda.",
+      "startHere": false,
+      "id": "camaron-de-la-isla-soy-gitano",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/rI5uVh414xpnPL_8WsEf21bUmNM1FUQO0GElTnEuNSw/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTMy/NDItMTM2MTEzNjU5/NC02NTcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paco de Lucía & Camarón de la Isla",
+      "title": "Al verte las flores lloran",
+      "year": 1969,
+      "country": "es",
+      "blurb": "L'inizio della coppia più leggendaria del flamenco moderno.",
+      "startHere": false,
+      "id": "paco-de-lucia-camaron-de-la-isla-al-verte-las-flores-lloran",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/O8znL_8wzNV35oKcgwM7kaMqJk3Ua9tw7wasCcjNETw/rs:fit/g:sm/q:90/h:496/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMDE0/NDEtMTM1ODM4MTM3/OC02NjYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ketama",
+      "title": "Ketama",
+      "year": 1985,
+      "country": "es",
+      "blurb": "L'esordio del nuovo flamenco: rumba, pop e radici gitane di Granada.",
+      "startHere": false,
+      "id": "ketama-ketama",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/RB-vx2s_kAonR-nWqZQC6vf0FwVuELAyqVoUh_mtEAI/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDc0/NDAtMTI4OTkxNzI1/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pata Negra",
+      "title": "Blues de la Frontera",
+      "year": 1987,
+      "country": "es",
+      "blurb": "Blues e flamenco fusi dai fratelli Amador: pietra miliare del nuevo flamenco.",
+      "startHere": false,
+      "id": "pata-negra-blues-de-la-frontera",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/v0CdWHAUkrUGHtiN01hzpGmTBBBbv8h8PILG6VanHag/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDE0/OTUtMTcyMTkxMDQ5/My05MzYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Vicente Amigo",
+      "title": "Vivencias imaginadas",
+      "year": 1995,
+      "country": "es",
+      "blurb": "L'erede di Paco de Lucía: lirismo e tecnica della nuova chitarra flamenca.",
+      "startHere": false,
+      "id": "vicente-amigo-vivencias-imaginadas",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/UIJ21kyxdRsM4L96iZz1RplS54vLUv_-oMGiHPSAja8/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTIz/NjgtMTM1MzI2ODM2/MC05MjYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Enrique Morente",
+      "title": "Negra, si tú supieras",
+      "year": 1992,
+      "country": "es",
+      "blurb": "Il cantaor sperimentatore rilegge la tradizione con libertà assoluta.",
+      "startHere": false,
+      "id": "enrique-morente-negra-si-tu-supieras",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Ad0cT-CFQ_7Ax7f3qC6K7JUVlYEZxM6nx_UiX0ffsnk/rs:fit/g:sm/q:90/h:546/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNjY5/MDgtMTQzMjkzNjEy/OC05NDI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Diego el Cigala",
+      "title": "Lágrimas Negras",
+      "year": 2003,
+      "country": "es",
+      "blurb": "Col pianista cubano Bebo Valdés: flamenco e son in un incontro storico.",
+      "startHere": false,
+      "id": "diego-el-cigala-lagrimas-negras",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/-x6vv_5wiY1VRpmdy5y52Y6iw9_VOV7FbC6XFOTTFz8/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTAz/NDE5LTE2MjU2MDcw/MTUtNDUxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Manolo Sanlúcar",
+      "title": "Tauromagia",
+      "year": 1988,
+      "country": "es",
+      "blurb": "Suite dedicata alla tauromachia: uno dei vertici della chitarra da concerto.",
+      "startHere": false,
+      "id": "manolo-sanlucar-tauromagia",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/uySRjjin8f023i4_2Y1sPz72abYm1RRwItVIuRTjdpI/rs:fit/g:sm/q:90/h:621/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMTUw/MTgtMTQzMTk3ODQ1/MS0xNzMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lole y Manuel",
+      "title": "Nuevo Día",
+      "year": 1975,
+      "country": "es",
+      "blurb": "'Todo es de color': il duo che aprì la porta al nuevo flamenco.",
+      "startHere": false,
+      "id": "lole-y-manuel-nuevo-dia",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ogeg8EZiwKaLYq7j8cLAQRfY8a21CIMagrDN8ZcaJPQ/rs:fit/g:sm/q:90/h:317/w:319/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjU1/MjEtMTM1OTYzMzYx/Ni0xNzIyLnBuZw.jpeg"
+    },
+    {
+      "artist": "Rosalía",
+      "title": "El mal querer",
+      "year": 2018,
+      "country": "es",
+      "blurb": "Flamenco e produzione urban: il disco che porta il cante alla generazione pop.",
+      "startHere": false,
+      "id": "rosalia-el-mal-querer",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/XXuUguRQMMdDGPZZL0BH2cHy7dKifadYtVnwwGn9nOg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzQ2/NTk4LTE3MzUyMzA5/MjItNzc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tomatito",
+      "title": "Aguadulce",
+      "year": 2004,
+      "country": "es",
+      "blurb": "Lo storico chitarrista di Camarón in veste solista raffinata.",
+      "startHere": false,
+      "id": "tomatito-aguadulce",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/WlJG1edRj9lE9YY-iV2M6yajAjKTY-QmYbmfEGP_FCc/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Mzcw/MC0xMTgxODM2NjY1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Estrella Morente",
+      "title": "Mi Cante y un Poema",
+      "year": 2001,
+      "country": "es",
+      "blurb": "L'esordio della figlia di Enrique Morente: nuova voce femminile del cante.",
+      "startHere": false,
+      "id": "estrella-morente-mi-cante-y-un-poema",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/_BydRRRbFxOzLPyVXRCKPekYg6vkkXYRArbNQHZWr7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTMz/NzEtMTMyODQ1MjIy/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Niña Pastori",
+      "title": "Entre dos puertos",
+      "year": 1994,
+      "country": "es",
+      "blurb": "Prodotto da Alejandro Sanz: freschezza pop del flamenco anni '90.",
+      "startHere": false,
+      "id": "nina-pastori-entre-dos-puertos",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/1hiEJVBQeJMoFQpTPDM7TOv0intpxTMxdvj989dKKHI/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDEw/ODMtMTQ3MzIwNDc3/NC0zNzY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "José Mercé",
+      "title": "Del Amanecer",
+      "year": 1998,
+      "country": "es",
+      "blurb": "Con Vicente Amigo: cante jondo di Jerez in chiave contemporanea.",
+      "startHere": false,
+      "id": "jose-merce-del-amanecer",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/KdKCf6nDdl5PqeD4GoMH_17y-aoBfnVSYqtbkgb5Nf8/rs:fit/g:sm/q:90/h:466/w:470/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyODQ0/NzYtMTQxNTU1OTQy/OC0yNjIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Camarón de la Isla",
+      "title": "Autorretrato",
+      "year": 1990,
+      "country": "es",
+      "blurb": "Uno degli ultimi dischi del genio del cante prima della morte.",
+      "startHere": false,
+      "id": "camaron-de-la-isla-autorretrato",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f1/9b/a4/f19ba4ae-830d-a2bd-ada0-627a3932a16b/00042284670623.rgb.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/autorretrato/1442411103"
+    },
+    {
+      "artist": "Paco de Lucía",
+      "title": "La Fabulosa Guitarra de Paco de Lucía",
+      "year": 1967,
+      "country": "es",
+      "blurb": "L'album che rivelò il talento del giovane prodigio di Algeciras.",
+      "startHere": false,
+      "id": "paco-de-lucia-la-fabulosa-guitarra-de-paco-de-lucia",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/44b99slHqbf9FrCSn8rHXbLrLnUWk7wQTmoXx05syiM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5Nzc2/ODMtMTQyNDg2MzY3/MC05NTgwLmpwZWc.jpeg"
+    }
+  ]
+}

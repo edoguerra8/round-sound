@@ -1,0 +1,249 @@
+{
+  "id": "outsider-lo-fi-sperimentale",
+  "title": "Outsider & Lo-fi sperimentale",
+  "family": "experimental",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Outsider & Lo-fi sperimentale: 17 album essenziali.",
+  "albums": [
+    {
+      "artist": "The Shaggs",
+      "title": "Philosophy of the World",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Tre sorelle costrette a suonare dal padre: l'outsider rock allo stato puro.",
+      "startHere": true,
+      "id": "the-shaggs-philosophy-of-the-world",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Ot5xqR1z3TEROmm5WmuKqOZpF9CfVA43H_Wp6qjRuAw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjUz/MDQtMTQ3OTczNDk2/NS0yNTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jandek",
+      "title": "Ready for the House",
+      "year": 1978,
+      "country": "us",
+      "blurb": "Chitarra scordata e voce spettrale del più misterioso outsider americano.",
+      "startHere": true,
+      "id": "jandek-ready-for-the-house",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/94E0bACttbW5RDgw_4hssxw0pZj5Z3Ssk9flZV2lyDI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDYz/NTUtMTM0MjQ5Njgw/OC02MzM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Daniel Johnston",
+      "title": "Yip/Jump Music",
+      "year": 1983,
+      "country": "us",
+      "blurb": "Solo accordi d'organo giocattolo e melodie indimenticabili: 'Speeding Motorcycle'.",
+      "startHere": false,
+      "id": "daniel-johnston-yip-jump-music",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/PcSygQYsmixiBK33F7TUTZwcw-qYHxJ7aeF3wMTqFck/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDkz/MTUtMTU1NjY2MTg0/MS04MjM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Syd Barrett",
+      "title": "The Madcap Laughs",
+      "year": 1970,
+      "country": "xx",
+      "blurb": "L'ex Pink Floyd fragile e nudo: il crollo mentale come canzone.",
+      "startHere": false,
+      "id": "syd-barrett-the-madcap-laughs",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/43y0BEQ9KBWcB8VgbnYOGpz8FSUNwbNgfWu282h2DUI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4NDg0/NTctMTQxNjg2MTgw/NS00MjAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sebadoh",
+      "title": "III",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Lo-fi confessionale e frammentato di Lou Barlow: nervi scoperti su nastro.",
+      "startHere": false,
+      "id": "sebadoh-iii",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/9y-qVZTdJQCcSnXUBbxRgQWwlL-E2MDW5TbK3kix2pk/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjMx/NC0xNTE3NDgwMjg5/LTM4NzkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Half Japanese",
+      "title": "1/2 Gentlemen/Not Beasts",
+      "year": 1980,
+      "country": "us",
+      "blurb": "I fratelli Fair suonano senza saperlo: entusiasmo primitivo e geniale.",
+      "startHere": false,
+      "id": "half-japanese-1-2-gentlemen-not-beasts",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ySGTvdUM-xqw75AIFjamAdAVQT8RuIgiwbOXfzQYsRo/rs:fit/g:sm/q:90/h:336/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTA3/MjQtMTM2NDQ3MTgw/MS0yODMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sixto Rodriguez",
+      "title": "Cold Fact",
+      "year": 1970,
+      "country": "us",
+      "blurb": "Cantautore ignorato in patria e leggenda in Sudafrica: la storia di 'Searching for Sugar Man'.",
+      "startHere": false,
+      "id": "sixto-rodriguez-cold-fact",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/I8FkFlbVHJDJ5oMTRaJkOA493DD0YmLXqrobJVHhqE4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NzQz/NTEtMTc1MDI0ODgy/OC03MzczLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wesley Willis",
+      "title": "Greatest Hits",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Canzoni-tastiera ripetitive di un artista di strada schizofrenico di Chicago.",
+      "startHere": false,
+      "id": "wesley-willis-greatest-hits",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/vRFG4k9q-CIlaRpYKmHZAmoqTKxZKzCRgg6Swl58zTA/rs:fit/g:sm/q:90/h:300/w:298/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MTk3/NzYtMTQwMzU3MDcw/MS02NDE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wild Man Fischer",
+      "title": "An Evening with Wild Man Fischer",
+      "year": 1969,
+      "country": "us",
+      "blurb": "Prodotto da Frank Zappa: canzoni improvvisate da un uomo per strada.",
+      "startHere": false,
+      "id": "wild-man-fischer-an-evening-with-wild-man-fischer",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/eIgCiE7_skQCXuwT0VB2KGdz-o1WMAPjVgzoDkTRf7A/rs:fit/g:sm/q:90/h:608/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDA2/Ni0xNjczOTU1ODMw/LTcyOTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Jad Fair & Daniel Johnston",
+      "title": "It's Spooky",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Incontro tra due outsider: canzoni fatte in casa su fantasmi e amore.",
+      "startHere": false,
+      "id": "jad-fair-daniel-johnston-it-s-spooky",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/kHsC0Fs9Cq-kdJEMvgFJrwuLx0eQzOwEpARpw0XX894/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTAz/MjktMTIxMTg5MjYx/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Space Lady",
+      "title": "The Space Lady's Greatest Hits",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Cover cosmiche di una busker con casco alato e Casio: outsider da marciapiede.",
+      "startHere": false,
+      "id": "the-space-lady-the-space-lady-s-greatest-hits",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/vrEGoWbHfVcVUU9YztMwXtErJ6T5WXfkDb0YwjJu3zY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MjU0/MjktMTQ4NjkyMDMy/MC00NjAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Larry 'Wild Man' Fischer / vari (The Songs of Frankie Jackson)",
+      "title": "Songs in the Key of Z compilation",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Antologia curata da Irwin Chusid: la bibbia dell'outsider music.",
+      "startHere": false,
+      "id": "larry-wild-man-fischer-vari-the-songs-of-frankie-jackson-songs-in-the-key-of-z-compilation",
+      "grid": {
+        "col": 2,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Tiny Tim",
+      "title": "God Bless Tiny Tim",
+      "year": 1968,
+      "country": "us",
+      "blurb": "Falsetto e ukulele: il vaudeville riesumato come stranezza pop assoluta.",
+      "startHere": false,
+      "id": "tiny-tim-god-bless-tiny-tim",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/DWPSJTsejGM0r5zCQ27SbNddvfuazghMhpj_VwQVZ6Q/rs:fit/g:sm/q:90/h:367/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MzUx/Ni0xMTMxOTU0ODIz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Robert Pollard",
+      "title": "Not in My Airforce",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Il primo solo del capo dei GBV: frammenti lo-fi a raffica, senza filtri.",
+      "startHere": false,
+      "id": "robert-pollard-not-in-my-airforce",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/v-ZtdXKrQBl_MVc6RS61KappHKsGPq49ZPzxYN0t0aU/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDIx/NTMtMTUwMjM4NzEy/MC0zMDYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Legendary Stardust Cowboy",
+      "title": "Rock-It to Stardom",
+      "year": 1997,
+      "country": "us",
+      "blurb": "'Paralyzed': il psychobilly incontrollabile che diede il nome a Ziggy Stardust.",
+      "startHere": false,
+      "id": "the-legendary-stardust-cowboy-rock-it-to-stardom",
+      "grid": {
+        "col": 5,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Shooby Taylor",
+      "title": "The Human Horn",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Scat vocale surreale e stonatissimo su basi altrui: outsider assoluto.",
+      "startHere": false,
+      "id": "shooby-taylor-the-human-horn",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/vPww_6zRG5PnZVxi5zhu7UGf5rtclOjcW1c0gTYdHfo/rs:fit/g:sm/q:90/h:224/w:224/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NDYw/ODItMTQwNzA1NjU3/OS0yMjY0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Y Pants",
+      "title": "Y Pants",
+      "year": 1980,
+      "country": "us",
+      "blurb": "Strumenti giocattolo e no-wave newyorkese al femminile, primitivo e arguto.",
+      "startHere": false,
+      "id": "y-pants-y-pants",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/hQsGWo3RgjaT4M-YmEX7zOo0hUze9dU0IxJll5RTcDs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NDI5/NDQtMTUzNDc2MDA0/Ni0yOTQ0LmpwZWc.jpeg"
+    }
+  ]
+}

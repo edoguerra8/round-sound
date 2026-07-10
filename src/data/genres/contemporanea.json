@@ -1,0 +1,284 @@
+{
+  "id": "contemporanea",
+  "title": "Contemporanea",
+  "family": "classical",
+  "palette": {
+    "bg": "#fdf2e9",
+    "accent": "#d35400",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Contemporanea: 20 album essenziali.",
+  "albums": [
+    {
+      "artist": "Arvo Pärt",
+      "title": "Tabula Rasa (Kremer, ECM)",
+      "year": 1984,
+      "country": "xx",
+      "blurb": "Il disco che inaugurò ECM New Series e il tintinnabuli nel mondo.",
+      "startHere": true,
+      "id": "arvo-part-tabula-rasa-kremer-ecm",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0NVImR0l2WPEyNDC15zpigDBR2b8MI5poS_sQnUk6_o/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMjg0/MTUtMTcyMzgxNzE1/OS0zMTc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Henryk Górecki",
+      "title": "Sinfonia n.3 (Dawn Upshaw, Zinman)",
+      "year": 1992,
+      "country": "pl",
+      "blurb": "Un milione di copie: il caso discografico della musica contemporanea.",
+      "startHere": true,
+      "id": "henryk-gorecki-sinfonia-n-3-dawn-upshaw-zinman",
+      "grid": {
+        "col": 2,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Luciano Berio",
+      "title": "Sinfonia (Berio, NY Phil, Swingle Singers)",
+      "year": 1969,
+      "country": "it",
+      "blurb": "Mahler citato e smontato: il collage che definì il postmoderno.",
+      "startHere": true,
+      "id": "luciano-berio-sinfonia-berio-ny-phil-swingle-singers",
+      "grid": {
+        "col": 3,
+        "row": 1
+      }
+    },
+    {
+      "artist": "George Crumb",
+      "title": "Black Angels (Kronos Quartet)",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Il quartetto elettrico sul Vietnam: fondò l'identità dei Kronos.",
+      "startHere": true,
+      "id": "george-crumb-black-angels-kronos-quartet",
+      "grid": {
+        "col": 4,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Witold Lutosławski",
+      "title": "Sinfonia n.3 (Esa-Pekka Salonen, LA Phil)",
+      "year": 1985,
+      "country": "pl",
+      "blurb": "Alea controllata e forma perfetta: il polacco maggiore del dopoguerra.",
+      "startHere": false,
+      "id": "witold-lutoslawski-sinfonia-n-3-esa-pekka-salonen-la-phil",
+      "grid": {
+        "col": 5,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Morton Feldman",
+      "title": "Rothko Chapel (New Albion)",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Musica per la cappella di Houston: quiete che interroga.",
+      "startHere": false,
+      "id": "morton-feldman-rothko-chapel-new-albion",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/lMmt76yZwhC_VjjQgN9yfVumDf96br-3nINzFWjLfkI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5Nzc4/OC0xNjU2ODkzMjgy/LTEyMjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Caroline Shaw",
+      "title": "Partita for 8 Voices (Roomful of Teeth)",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Pulitzer alla voce nuda: il canone del XXI secolo che si forma.",
+      "startHere": false,
+      "id": "caroline-shaw-partita-for-8-voices-roomful-of-teeth",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/5GAciREI4hX3DfLd5UP_At74YWX560-kz2o5LwpnaS0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzOTg1/OTQtMTUwMDk0MDU4/MC00MjEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Arvo Pärt",
+      "title": "Alina (ECM)",
+      "year": 1999,
+      "country": "xx",
+      "blurb": "Spiegel im Spiegel: il silenzio come materiale compositivo.",
+      "startHere": false,
+      "id": "arvo-part-alina-ecm",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/a4yvSJ66Fr9P4cnqaKHYkcUEN3YNQU7tvjmRXDN8qH0/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NjUw/My0xNDA2MjE5MjMw/LTY5MTkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Alfred Schnittke",
+      "title": "Concerto grosso n.1 (Gidon Kremer)",
+      "year": 1988,
+      "country": "ru",
+      "blurb": "Polistilismo come specchio rotto del Novecento sovietico.",
+      "startHere": false,
+      "id": "alfred-schnittke-concerto-grosso-n-1-gidon-kremer",
+      "grid": {
+        "col": 4,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Sofia Gubaidulina",
+      "title": "Offertorium (Kremer, Dutoit)",
+      "year": 1988,
+      "country": "ru",
+      "blurb": "Il concerto-sacrificio: misticismo russo del tardo Novecento.",
+      "startHere": false,
+      "id": "sofia-gubaidulina-offertorium-kremer-dutoit",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/yxNfSF8O-aoHX_Z-ibum5BDVuwMBXfZWhvl78m8dvDU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk5/MzktMTYxNDMzMTQx/OC01OTg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Henri Dutilleux",
+      "title": "Tout un monde lointain (Rostropovich)",
+      "year": 1975,
+      "country": "fr",
+      "blurb": "Raffinatezza francese post-debussiana, scritta per Slava.",
+      "startHere": false,
+      "id": "henri-dutilleux-tout-un-monde-lointain-rostropovich",
+      "grid": {
+        "col": 1,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Luigi Nono",
+      "title": "Il canto sospeso (Abbado, Berliner Philharmoniker)",
+      "year": 1993,
+      "country": "it",
+      "blurb": "Lettere di condannati a morte: Abbado lo riporta al centro.",
+      "startHere": false,
+      "id": "luigi-nono-il-canto-sospeso-abbado-berliner-philharmoniker",
+      "grid": {
+        "col": 2,
+        "row": 3
+      }
+    },
+    {
+      "artist": "George Crumb",
+      "title": "Ancient Voices of Children (Jan DeGaetani)",
+      "year": 1971,
+      "country": "us",
+      "blurb": "Lorca in suoni lunari: l'incisione Nonesuch originale.",
+      "startHere": false,
+      "id": "george-crumb-ancient-voices-of-children-jan-degaetani",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/3uCdD_3Cpnmk13eFi8A2rvnezK5bxuFyUJBh_X47Wrg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjY1/MTAtMTUxMzA5NjMz/MC0zNjg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Toru Takemitsu",
+      "title": "November Steps (Seiji Ozawa, Saito Kinen)",
+      "year": 1990,
+      "country": "jp",
+      "blurb": "Biwa e shakuhachi contro orchestra: Oriente e Occidente sospesi.",
+      "startHere": false,
+      "id": "toru-takemitsu-november-steps-seiji-ozawa-saito-kinen",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/7Ws4WBkvwT_vnC5kExYFNk2oF-5UJ5UwmIWM0b8yAtw/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDM5/ODktMTc1MTA1MTI5/MC03NzcyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Morton Feldman",
+      "title": "Piano and String Quartet (Kronos, Aki Takahashi)",
+      "year": 1993,
+      "country": "us",
+      "blurb": "Ottanta minuti di quasi-nulla: il tardo Feldman ipnotico.",
+      "startHere": false,
+      "id": "morton-feldman-piano-and-string-quartet-kronos-aki-takahashi",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/gwX0zlJ-l_ZfB3xpcADUqWeqFDxRMHL5UAvy2-Vtys0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjUw/OTAtMTM0MDU0MzYw/NC04MjM3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gérard Grisey",
+      "title": "Les espaces acoustiques (Cambreling)",
+      "year": 2005,
+      "country": "fr",
+      "blurb": "Lo spettralismo come viaggio dentro l'armonico.",
+      "startHere": false,
+      "id": "gerard-grisey-les-espaces-acoustiques-cambreling",
+      "grid": {
+        "col": 1,
+        "row": 4
+      }
+    },
+    {
+      "artist": "John Tavener",
+      "title": "The Protecting Veil (Steven Isserlis)",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Il violoncello come icona bizantina: caso discografico anni '90.",
+      "startHere": false,
+      "id": "john-tavener-the-protecting-veil-steven-isserlis",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/qNuGlU5dodku840i4cSePAynTDm3n1SYcoz9mn01iG0/rs:fit/g:sm/q:90/h:476/w:469/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTE1/MzMtMTM5Nzk0OTk5/Ni00MDEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kaija Saariaho",
+      "title": "L'amour de loin (Kent Nagano)",
+      "year": 2009,
+      "country": "fi",
+      "blurb": "La grande opera contemporanea: luce spettrale, Grammy meritato.",
+      "startHere": false,
+      "id": "kaija-saariaho-l-amour-de-loin-kent-nagano",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/M9oRn5BE5hApXedeW_DE71WHi2SY4GzD_fthw3aXdCA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzc1/OTgtMTMyMzYwNjQ1/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Thomas Adès",
+      "title": "Asyla (Simon Rattle, CBSO)",
+      "year": 1999,
+      "country": "xx",
+      "blurb": "Il prodigio inglese: una techno-sinfonia entrata in repertorio.",
+      "startHere": false,
+      "id": "thomas-ades-asyla-simon-rattle-cbso",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "Hans Abrahamsen",
+      "title": "let me tell you (Barbara Hannigan)",
+      "year": 2016,
+      "country": "dk",
+      "blurb": "Ofelia riscritta: Hannigan in stato di grazia, premio Gramophone.",
+      "startHere": false,
+      "id": "hans-abrahamsen-let-me-tell-you-barbara-hannigan",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Om0wiVNV6irEeMx8fL9KgltT41Tw8mJczv87jDFOe3A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MDgy/MTAtMTQ3Njg2NjY1/My04ODY3LmpwZWc.jpeg"
+    }
+  ]
+}

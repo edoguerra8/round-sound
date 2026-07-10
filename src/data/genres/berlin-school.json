@@ -1,0 +1,224 @@
+{
+  "id": "berlin-school",
+  "title": "Berlin School",
+  "family": "electronic",
+  "tier": "C-",
+  "palette": {
+    "bg": "#f2c744",
+    "accent": "#a05c10",
+    "fg": "#241703"
+  },
+  "intro": "West Berlin, mid-70s: sequencers left running like rivers. Tangerine Dream, Klaus Schulze and the Ash Ra axis invented the long-form electronic voyage that techno, ambient and new age all drink from.",
+  "albums": [
+    {
+      "id": "autobahn",
+      "artist": "Kraftwerk",
+      "title": "Autobahn",
+      "year": 1974,
+      "country": "de",
+      "blurb": "Widely considered innovators and pioneers of electronic music — among the first successful acts to popularize the genre. Stop whatever you're doing and get lost in this album.",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/autobahn-remastered/726154713",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/a6/b0/49a6b061-cbd8-ede5-446d-dae8b50e3b32/5099996601457.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "phaedra",
+      "artist": "Tangerine Dream",
+      "title": "Phaedra",
+      "year": 1974,
+      "country": "de",
+      "blurb": "The quintessential Tangerine Dream and Berlin School recording: a spellbinding sequencer ride through the cosmos, and one of the most influential electronic records ever released.",
+      "startHere": true,
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/phaedra/723871803",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/00/3f/04/003f0468-c70b-94b8-0b08-5ea981ecb61d/00724384006259.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "irrlicht",
+      "artist": "Klaus Schulze",
+      "title": "Irrlicht",
+      "year": 1972,
+      "country": "de",
+      "blurb": "A long, spacious, moody album that transmits a cold atmosphere with uncanny effectiveness. One of Klaus's best records.",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/irrlicht/1443338275",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d8/54/0b/d8540b16-f035-d3de-79fa-98d2d083a75b/00042283312722.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "new-age-of-earth",
+      "artist": "Ashra",
+      "title": "New Age of Earth",
+      "year": 1977,
+      "country": "de",
+      "blurb": "Not as serious and avant-garde as other albums in this room: consciously playful and peaceful, but still esoteric.",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/new-age-of-earth/724260783",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/cb/80/82cb8026-99cb-540b-033a-58b7bb1c87ee/00077778708056.tif/600x600bb.jpg"
+    },
+    {
+      "id": "e2-e4",
+      "artist": "Manuel Göttsching",
+      "title": "E2-E4",
+      "year": 1984,
+      "country": "de",
+      "blurb": "Essentially one long track that transfers the kosmische krautrock of the 70s into the clubs of the 80s. Music to play at night, in the dark — a sensory deprivation tank.",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/e2-e4/1585987796",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ab/4d/2b/ab4d2b84-99b1-cfc4-2a52-78fdc456cd1e/4260017594848_3000.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "rubycon",
+      "artist": "Tangerine Dream",
+      "title": "Rubycon",
+      "year": 1975,
+      "country": "de",
+      "blurb": "More melodic than Phaedra: the experimental synths of the previous work reshaped into something resembling a modern symphony. Very hypnotic stuff.",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/rubycon-remastered/724883072",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/bc/af/a7/bcafa799-2616-df0b-7f8a-70f58c3166a7/00724384006358.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "mirage",
+      "artist": "Klaus Schulze",
+      "title": "Mirage",
+      "year": 1977,
+      "country": "de",
+      "blurb": "A masterpiece of minimalistic music. Techno was heavily influenced by these electronic landscapes — this album is proof.",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://cdn-images.dzcdn.net/images/cover/f91b0e118b071d98a9f6f66f78fbed74/1000x1000-000000-80-0-0.jpg"
+    },
+    {
+      "id": "blackouts",
+      "artist": "Ashra",
+      "title": "Blackouts",
+      "year": 1977,
+      "country": "de",
+      "blurb": "Lead member of Ash Ra, Manuel Göttsching was a mastermind of the electronic space. More space-rock influenced.",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/blackouts/714964811",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8f/fd/90/8ffd901a-25ff-bd44-ff32-25a1d079d3c2/05099968879952.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "inventions-for-electric-guitar",
+      "artist": "Manuel Göttsching",
+      "title": "Inventions for Electric Guitar",
+      "year": 1975,
+      "country": "de",
+      "blurb": "An album composed solely of Göttsching's guitar: an ambient record with a futuristic feel. Elegant, moving and sparse.",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/inventions-for-electric-guitar/1664816619",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b7/5f/4b/b75f4b81-9986-6fb2-8cda-687e3e99ece1/4251804154208_3000.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "stratosfear",
+      "artist": "Tangerine Dream",
+      "title": "Stratosfear",
+      "year": 1976,
+      "country": "de",
+      "blurb": "Peak TD ('72–'82): a shorter record of beautiful, dreamy perfection. Accessible but sophisticated, lyrical and self-controlled.",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/stratosfear-remastered/714909209",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c1/ef/2b/c1ef2bfc-500a-a7c9-6558-841165a6adbe/00724384006556.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "timewind",
+      "artist": "Klaus Schulze",
+      "title": "Timewind",
+      "year": 1975,
+      "country": "de",
+      "blurb": "New age that keeps the listener alert instead of relaxed. Essential Berlin School.",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/timewind/714562581",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/53/a6/ae/53a6ae3c-98fe-cbf7-d6ba-89a4268835bd/05099968890353.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "synthesist",
+      "artist": "Harald Grosskopf",
+      "title": "Synthesist",
+      "year": 1980,
+      "country": "de",
+      "blurb": "Solo album from Ashra's drummer, a member of Klaus Schulze's seminal 1976–78 works. Draws a lot of influence from NEU! and Cluster.",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/synthesist/1185047376",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/33/7f/2a/337f2ab3-3d58-9636-74a3-8cf7809b9a58/4050486801420_cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "oxygene",
+      "artist": "Jean-Michel Jarre",
+      "title": "Oxygène",
+      "year": 1976,
+      "country": "fr",
+      "blurb": "One of the original electronic music albums, and an instant worldwide hit — 'Oxygène (Part IV)' topped charts all over the world.",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/oxyg%C3%A8ne/1719812323",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/61/c8/8161c8a9-69c4-8e6a-6932-02e1bba1cac2/0886445417623.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "epsilon-in-malaysian-pale",
+      "artist": "Edgar Froese",
+      "title": "Epsilon in Malaysian Pale",
+      "year": 1975,
+      "country": "de",
+      "blurb": "Solo work from Tangerine Dream's founder — figurehead and pioneer of this movement, and of electronic music in general.",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/epsilon-in-malaysian-pale/1818671795",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/eb/46/33eb46db-477a-e458-23ce-cccbcea12a32/cover.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "departure-from-the-northern-wasteland",
+      "artist": "Michael Hoenig",
+      "title": "Departure from the Northern Wasteland",
+      "year": 1978,
+      "country": "de",
+      "blurb": "An obscure treasure from the Berlin School by a former TD band member. More minimalistic.",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "appleMusicUrl": "https://music.apple.com/us/album/departure-from-the-northern-wasteland/201159717",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/39/12/aa391219-7b50-328b-c063-ea7a830ca9f8/13711107920.jpg/600x600bb.jpg"
+    }
+  ]
+}

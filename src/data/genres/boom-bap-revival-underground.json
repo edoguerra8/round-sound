@@ -1,0 +1,320 @@
+{
+  "id": "boom-bap-revival-underground",
+  "title": "Boom Bap Revival & Underground",
+  "family": "hiphop",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Boom Bap Revival & Underground: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Roc Marciano",
+      "title": "Marcberg",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Beat scarni senza batteria: rifonda l'underground east coast",
+      "startHere": true,
+      "id": "roc-marciano-marcberg",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/FnDw6d9TXmHyp7tzAljDCswPs1ANmZaoDgACSGJZOaw/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3OTY1/MzItMTcwNTc0NDQx/OC03NTE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie Gibbs & Madlib",
+      "title": "Piñata",
+      "year": 2014,
+      "country": "us",
+      "blurb": "Gangsta rap su soul obliquo: l'incontro perfetto tra due mondi",
+      "startHere": true,
+      "id": "freddie-gibbs-madlib-pinata",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/1NtoCx5M3thGb59-OohGG-pfdh9MjQSt8gnDYwzRRd4/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Mjg3/ODUtMTYyNDQxNDI5/MS0zNjUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blu & Exile",
+      "title": "Below the Heavens",
+      "year": 2007,
+      "country": "us",
+      "blurb": "Ottimismo malinconico da Los Angeles: classico di culto istantaneo",
+      "startHere": true,
+      "id": "blu-exile-below-the-heavens",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/u6uDsFg3ujeD1XAF_yYfeSkiTzx5py9Dl_rQuaz4VeE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDI2/MzctMTMyNjg5MzI4/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joey Bada$$",
+      "title": "1999",
+      "year": 2012,
+      "country": "us",
+      "blurb": "Un diciassettenne resuscita il 1994: il revival ha il suo manifesto",
+      "startHere": true,
+      "id": "joey-bada-1999",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/DedUYrL1zkpevRGoRA0GXpFiF-xlpWY70ThdmWkB5KY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2OTM2/MjktMTM3NDI2NjU2/Ny0zOTUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ka",
+      "title": "Honor Killed the Samurai",
+      "year": 2016,
+      "country": "us",
+      "blurb": "Sussurri e codice d'onore: il poeta pompiere di Brownsville",
+      "startHere": false,
+      "id": "ka-honor-killed-the-samurai",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/0q-NSmVq4GM6ahBvwe6_1Gi_IDhxzax8b-TJ1zszEWs/rs:fit/g:sm/q:90/h:622/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDk2/OTktMTQ3MjE1MDk5/Ni03MTI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Benny the Butcher",
+      "title": "Tana Talk 3",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Griselda al vertice: coca rap su beat Alchemist e Daringer",
+      "startHere": false,
+      "id": "benny-the-butcher-tana-talk-3",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Xu5FnULsVKO4FB1tr_0qMmtz_vxId9Q-Eaw398T-7Q0/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjkz/MTM3LTE1ODg2OTM2/NzItMjUwMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Little Brother",
+      "title": "The Listening",
+      "year": 2003,
+      "country": "us",
+      "blurb": "9th Wonder e il soul del North Carolina: eredi dichiarati di Tribe",
+      "startHere": false,
+      "id": "little-brother-the-listening",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Nm9Br_nc0peOA1M12A4zKzvCNmDyX5zyQAL0x0pgg8E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTA0/MC0xNzgwNTIyMjk4/LTk4ODUucG5n.jpeg"
+    },
+    {
+      "artist": "Mach-Hommy",
+      "title": "Pray for Haiti",
+      "year": 2021,
+      "country": "us",
+      "blurb": "Curato da Westside Gunn: mistero, creolo e rime d'élite",
+      "startHere": false,
+      "id": "mach-hommy-pray-for-haiti",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ebI5U81Ph--_NcD3BrLLQnXrJ3_WJ0ypCdmSFWfKbvo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTQ2/NzUxLTE2NDU3ODM4/NjEtNjI5OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Boldy James & The Alchemist",
+      "title": "The Price of Tea in China",
+      "year": 2020,
+      "country": "us",
+      "blurb": "Freddezza da Detroit su loop notturni: coppia infallibile",
+      "startHere": false,
+      "id": "boldy-james-the-alchemist-the-price-of-tea-in-china",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/9bgQs_sN778hwyd3rdEQFAATol0_jHxQhunU4uNhffo/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTM2/NDkwLTE2MzA5NDMy/ODMtMTk3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mos Def",
+      "title": "The Ecstatic",
+      "year": 2009,
+      "country": "us",
+      "blurb": "Beat internazionali e forma libera: il suo disco più avventuroso",
+      "startHere": false,
+      "id": "mos-def-the-ecstatic",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/hXWrhP-5v6nFB91jLs1crPvh4AImLMa7W-EHlMKj-TA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDgz/MTgtMTMxNTMzMTM1/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie Gibbs & Madlib",
+      "title": "Bandana",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Il seguito di Piñata: più rifinito, quasi altrettanto grande",
+      "startHere": false,
+      "id": "freddie-gibbs-madlib-bandana",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/_OTLtAeduxm5rz9Yv8D6fS0d-Zf0_Psomomq1b_esK0/rs:fit/g:sm/q:90/h:640/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk4/MDU4LTE1NjM1ODY2/NTktNTE4OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jurassic 5",
+      "title": "Quality Control",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Armonie da vecchia scuola e Cut Chemist: revival festoso",
+      "startHere": false,
+      "id": "jurassic-5-quality-control",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/0XReECWjKU6TvBAKKlN6X4_h1RzBQSPlCgHzu1VtbJs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MTA2/NDYtMTUzMzQ4NzY3/Ni02MjI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dilated Peoples",
+      "title": "The Platform",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Los Angeles indipendente: Evidence, Rakaa e Babu ai piatti",
+      "startHere": false,
+      "id": "dilated-peoples-the-platform",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/D4_VaPkNgLHsBVBE06xUDs3MzHTs6OvoMUidM8g6MPU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MDEy/NC0xNjAzODMzOTc1/LTY3MDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Atmosphere",
+      "title": "God Loves Ugly",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Slug e l'emo rap prima dell'emo rap: Minneapolis si fa sentire",
+      "startHere": false,
+      "id": "atmosphere-god-loves-ugly",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/C9GwADaBH6rMK3IpyrYoV3ev-K9-Lh1d29DkpqkjLzw/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTkz/NzkxLTE1Njk2MTk5/NTYtNDgzMi5wbmc.jpeg"
+    },
+    {
+      "artist": "Brother Ali",
+      "title": "Shadows on the Sun",
+      "year": 2003,
+      "country": "us",
+      "blurb": "Predicatore albino di Rhymesayers: calore e verità su beat Ant",
+      "startHere": false,
+      "id": "brother-ali-shadows-on-the-sun",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Sp0rd9XtwLSgbUvy6tZhxE2TIak6z-eppD3zmrlmMUQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTM0/MDMyLTE1NDg1ODky/OTEtODEzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "People Under the Stairs",
+      "title": "O.S.T.",
+      "year": 2002,
+      "country": "us",
+      "blurb": "Crate digging e allegria: il lato solare dell'underground",
+      "startHere": false,
+      "id": "people-under-the-stairs-o-s-t",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Hcri0X26V7KTaf4lJcKCL2d0m38dC-zS-bPYdidB3cI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjIx/MDgzLTE2MTIyOTkw/MjEtODQ5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sean Price",
+      "title": "Monkey Barz",
+      "year": 2005,
+      "country": "us",
+      "blurb": "La seconda vita di Ruck: brutalità comica di Brownsville",
+      "startHere": false,
+      "id": "sean-price-monkey-barz",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/MYNJtmX_w0RJQfXc2Ca4fSFyw2NbUtVd3tWSHYzYXo8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MTIw/Mi0xMTQ4NjIxMjg0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Binary Star",
+      "title": "Masters of the Universe",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Culto del Michigan: idealismo indipendente a budget zero",
+      "startHere": false,
+      "id": "binary-star-masters-of-the-universe",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/5e8gUh4WQc8agWIrnxZ34lWK4kmlkfPpsLOIF_WhwNw/rs:fit/g:sm/q:90/h:398/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Nzkw/NC0xMjgyMjQwNDI5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "CunninLynguists",
+      "title": "A Piece of Strange",
+      "year": 2006,
+      "country": "us",
+      "blurb": "Concept sudista di Kno: produzione cinematica sottovalutata",
+      "startHere": false,
+      "id": "cunninlynguists-a-piece-of-strange",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/leucJc4b-6yZqycpr8f4npKLFRR-uBGEj3D8WdtqBX8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MzEy/Ny0xMzQ3OTg2NDQ0/LTQ3MzYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Jaylib",
+      "title": "Champion Sound",
+      "year": 2003,
+      "country": "us",
+      "blurb": "Dilla e Madlib si scambiano i beat: summit dei produttori",
+      "startHere": false,
+      "id": "jaylib-champion-sound",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/NNbOkJBRxjJRRjN2PlP-c9uiDaDASM9O2Yggt-swe6Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDM1/NC0xNzE1OTYxMjMx/LTY2NTEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Westside Gunn",
+      "title": "Supreme Blientele",
+      "year": 2018,
+      "country": "us",
+      "blurb": "Wrestling, arte e adlib: l'estetica Griselda in forma pura",
+      "startHere": false,
+      "id": "westside-gunn-supreme-blientele",
+      "grid": {
+        "col": 1,
+        "row": 5
+      }
+    },
+    {
+      "artist": "Hieroglyphics",
+      "title": "3rd Eye Vision",
+      "year": 1998,
+      "country": "us",
+      "blurb": "Il collettivo di Del in proprio: indipendenza della Bay Area",
+      "startHere": false,
+      "id": "hieroglyphics-3rd-eye-vision",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/ZMMlnCKlp0Tgo-bxecY_kAf6amRWZyKbt8obignNB_w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTQw/NC0xNDU1MjM1NTU5/LTc5MDkuanBlZw.jpeg"
+    }
+  ]
+}

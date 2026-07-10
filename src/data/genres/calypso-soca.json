@@ -1,0 +1,300 @@
+{
+  "id": "calypso-soca",
+  "title": "Calypso & Soca",
+  "family": "jamaica",
+  "palette": {
+    "bg": "#f5eef8",
+    "accent": "#9b59b6",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Calypso & Soca: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Mighty Sparrow",
+      "title": "Sparrow Come Back Home",
+      "year": 1966,
+      "country": "xx",
+      "blurb": "Il 'Calypso King of the World': arguzia sociale e melodie irresistibili di Slinger Francisco.",
+      "startHere": true,
+      "id": "mighty-sparrow-sparrow-come-back-home",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Qvh3HnZg_WXx7PEdlVHZ1b6TpfR7-C1ojKH_AYHmefA/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODYz/MzYxLTE3MDQ0MDUy/NzktMzc3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lord Kitchener",
+      "title": "Kitch",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Il rivale storico di Sparrow: maestro del calypso da Carnevale e della melodia road march.",
+      "startHere": true,
+      "id": "lord-kitchener-kitch",
+      "grid": {
+        "col": 2,
+        "row": 1
+      }
+    },
+    {
+      "artist": "Lord Shorty",
+      "title": "Endless Vibrations",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "L'inventore della soca: calypso fuso a ritmi indiani, il seme di un genere nuovo.",
+      "startHere": true,
+      "id": "lord-shorty-endless-vibrations",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/gmFBkRDEdRsDGTK-cCrHJIHPIaptegNLJMIO2jNhPtE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNTM5/ODgtMTQ4MDEzNzQ4/My0xMzYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Arrow",
+      "title": "Hot Hot Hot",
+      "year": 1982,
+      "country": "xx",
+      "blurb": "Da Montserrat: 'Hot Hot Hot' portò la soca nel mondo, uno dei party anthem più suonati di sempre.",
+      "startHere": true,
+      "id": "arrow-hot-hot-hot",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/VQQ-dpympVEUkPnMiry6tsufxWZbSdKSOzUZnm85f2I/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjQ1/MTUtMTE5Mzk5OTkx/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lord Invader",
+      "title": "Calypso Travels",
+      "year": 1960,
+      "country": "xx",
+      "blurb": "Autore di 'Rum and Coca-Cola': il calypso di denuncia dell'occupazione americana.",
+      "startHere": false,
+      "id": "lord-invader-calypso-travels",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/sY7al55JbqtYbadew_sIlWKTwQxBtAwO2q4-F5VGmbk/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNDk0/MzMtMTQxNzA4MTc4/Ni02OTgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "David Rudder",
+      "title": "The Hammer",
+      "year": 1986,
+      "country": "xx",
+      "blurb": "'Bahia Girl' e 'The Hammer': la soca colta e poetica che rinnovò il genere negli anni '80.",
+      "startHere": false,
+      "id": "david-rudder-the-hammer",
+      "grid": {
+        "col": 1,
+        "row": 2
+      }
+    },
+    {
+      "artist": "The Mighty Shadow",
+      "title": "Bassman",
+      "year": 1974,
+      "country": "xx",
+      "blurb": "La title track sul basso ipnotico: calypso minimale e visionario, unico nel suo genere.",
+      "startHere": false,
+      "id": "the-mighty-shadow-bassman",
+      "grid": {
+        "col": 2,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Calypso Rose",
+      "title": "Fire in Me Wire",
+      "year": 1985,
+      "country": "xx",
+      "blurb": "Prima donna a vincere la Road March e il Calypso Monarch: pioniera assoluta del genere.",
+      "startHere": false,
+      "id": "calypso-rose-fire-in-me-wire",
+      "grid": {
+        "col": 3,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Mighty Sparrow",
+      "title": "Sparrow Sings Calypso",
+      "year": 1963,
+      "country": "xx",
+      "blurb": "Il periodo classico del re del calypso: satira politica e doppi sensi in stato di grazia.",
+      "startHere": false,
+      "id": "mighty-sparrow-sparrow-sings-calypso",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/f46aFtyCFWF2z9cE2eDQ6ef-81TZG6NeP_Bu4ur9vSg/rs:fit/g:sm/q:90/h:577/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTE3/MzItMTQ4NjEyNDg0/My00MTM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Calypso Breakaway 1927-1941",
+      "year": 1990,
+      "country": "xx",
+      "blurb": "Antologia Rounder delle origini: il calypso pre-guerra dei grandi 'Lion' e 'Attila'.",
+      "startHere": false,
+      "id": "various-artists-calypso-breakaway-1927-1941",
+      "grid": {
+        "col": 5,
+        "row": 2
+      }
+    },
+    {
+      "artist": "Various Artists",
+      "title": "London Is the Place for Me: Trinidadian Calypso in London 1950-1956",
+      "year": 2002,
+      "country": "xx",
+      "blurb": "Antologia Honest Jon's: il calypso della Windrush generation nella Londra del dopoguerra.",
+      "startHere": false,
+      "id": "various-artists-london-is-the-place-for-me-trinidadian-calypso-in-london-1950-1956",
+      "grid": {
+        "col": 1,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Lord Melody",
+      "title": "Lord Melody Sings Calypso",
+      "year": 1958,
+      "country": "xx",
+      "blurb": "Rivale comico di Sparrow: 'Mama Look a Boo Boo' poi coverizzato da Harry Belafonte.",
+      "startHere": false,
+      "id": "lord-melody-lord-melody-sings-calypso",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/yxkapXVTdU1_XexAlG_TQWO-zZpMmE7KslYT6sERLRE/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzQy/NDMtMTUxNjI0MzM3/MS04Nzc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Byron Lee & The Dragonaires",
+      "title": "Soca Fever",
+      "year": 1983,
+      "country": "xx",
+      "blurb": "La big band che diffuse la soca nei Caraibi anglofoni oltre Trinidad.",
+      "startHere": false,
+      "id": "byron-lee-the-dragonaires-soca-fever",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/9YSAnhqoCBKfB13b1v3i623zGDhGLa5MH2FKqAQWhmc/rs:fit/g:sm/q:90/h:500/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTIz/MzgtMTQ0Mjc4Mjc2/OS0yMjcyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blue Boy",
+      "title": "Soca Baptist",
+      "year": 1980,
+      "country": "xx",
+      "blurb": "Poi noto come Superblue: la title track fu un Road March-controverso che rivitalizzò la soca.",
+      "startHere": false,
+      "id": "blue-boy-soca-baptist",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/41jqeL245dcIrIjfoopeOuEphVkaVQm9M4GXQFTnBNc/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDg5/NDMtMTIzODM1NjQ4/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Roaring Lion",
+      "title": "Sacred 78s",
+      "year": 2001,
+      "country": "xx",
+      "blurb": "Raccolta del calypsonian che influenzò il jazz americano: eleganza verbale delle origini.",
+      "startHere": false,
+      "id": "the-roaring-lion-sacred-78s",
+      "grid": {
+        "col": 5,
+        "row": 3
+      }
+    },
+    {
+      "artist": "Machel Montano",
+      "title": "Charge",
+      "year": 1998,
+      "country": "xx",
+      "blurb": "Il volto della soca moderna e del 'power soca': energia da fete e Carnevale contemporaneo.",
+      "startHere": false,
+      "id": "machel-montano-charge",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/gH0rE8MvsX_fk1FqPxLIScRX5A_a9RbZeFCXOFk2ysc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTMw/NzEtMTYwODMxMTgy/OS02MjAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mighty Sparrow & Byron Lee",
+      "title": "Only a Fool",
+      "year": 1972,
+      "country": "xx",
+      "blurb": "Sparrow con l'accompagnamento dei Dragonaires: calypso da Carnevale in piena maturità.",
+      "startHere": false,
+      "id": "mighty-sparrow-byron-lee-only-a-fool",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/7xo46Sec_ouyzGXcx90hGo3QwCxpiLOrtDSbJSgAvxs/rs:fit/g:sm/q:90/h:609/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDQ3/MC0xMzI1MDEyMzU1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various Artists",
+      "title": "Soca Gold 1997",
+      "year": 1997,
+      "country": "xx",
+      "blurb": "Serie compilation VP Records: la fotografia annuale della soca da pista e da fete.",
+      "startHere": false,
+      "id": "various-artists-soca-gold-1997",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/54/3e/56/543e5668-8433-887a-1407-f562fb529907/888002021427.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/soca-gold/638584648"
+    },
+    {
+      "artist": "The Mighty Terror",
+      "title": "Calypso War",
+      "year": 1958,
+      "country": "xx",
+      "blurb": "Voce dell'età d'oro del calypso da 'tent': storie di Carnevale e cronaca cantata.",
+      "startHere": false,
+      "id": "the-mighty-terror-calypso-war",
+      "grid": {
+        "col": 4,
+        "row": 4
+      }
+    },
+    {
+      "artist": "The Mighty Duke",
+      "title": "Kelvin Pope: The Mighty Duke",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Quattro volte Calypso Monarch consecutivo: 'What Is Calypso?' ne è il manifesto.",
+      "startHere": false,
+      "id": "the-mighty-duke-kelvin-pope-the-mighty-duke",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/WKPEt6BeWsEAnS2ghzkgWi8wT1MAjMT_0lngdbpZ9w8/rs:fit/g:sm/q:90/h:223/w:226/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NzM5/MTQtMTM5NDI4NTg2/OS01MzQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Growling Tiger",
+      "title": "Knockdown Calypsos",
+      "year": 1979,
+      "country": "xx",
+      "blurb": "Raccolta Rounder del calypsonian degli anni '30: cronaca cantata della Trinidad coloniale.",
+      "startHere": false,
+      "id": "growling-tiger-knockdown-calypsos",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/azBX5ikasAXU2lO624O2wDCEHzIarInd_Y2-EoFFHNs/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTc2/MTctMTcxNjM5MDU0/NC02MjUzLmpwZWc.jpeg"
+    }
+  ]
+}

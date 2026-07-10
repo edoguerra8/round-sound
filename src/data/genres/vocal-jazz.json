@@ -1,0 +1,336 @@
+{
+  "id": "vocal-jazz",
+  "title": "Vocal Jazz",
+  "family": "jazz",
+  "palette": {
+    "bg": "#eaf2f8",
+    "accent": "#3498db",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Vocal Jazz: 23 album essenziali.",
+  "albums": [
+    {
+      "artist": "Ella Fitzgerald",
+      "title": "Sings the Cole Porter Song Book",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Il progetto songbook che fissò il canone: dizione, swing e classe definitive",
+      "startHere": true,
+      "id": "ella-fitzgerald-sings-the-cole-porter-song-book",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/NZO4DrJ7PAau_TFZgTIlGG_XCd6s36u_CeZ6ri2aHuw/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzc4/NDAtMTU1Mjc0MzY0/Ni04NTkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billie Holiday",
+      "title": "Lady in Satin",
+      "year": 1958,
+      "country": "us",
+      "blurb": "La voce consumata sugli archi di Ray Ellis: il dolore come interpretazione",
+      "startHere": true,
+      "id": "billie-holiday-lady-in-satin",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/mNQJLVc7xH_Pvywacy4yxBUQT2NHeRfCB_EP0W2HXqo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTU3/MS0xNzAxNDU5ODQ2/LTIzOTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Frank Sinatra",
+      "title": "In the Wee Small Hours",
+      "year": 1955,
+      "country": "us",
+      "blurb": "Il primo concept album: insonnia orchestrata da Nelson Riddle, malinconia adulta",
+      "startHere": true,
+      "id": "frank-sinatra-in-the-wee-small-hours",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/R8P0xx1q1AGZa9wyxOQgdGP9KKIrtTPCwBMPEg98PEY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNzYw/NDctMTMzNjk1MzM2/Ni0xMjA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sarah Vaughan",
+      "title": "Sarah Vaughan with Clifford Brown",
+      "year": 1954,
+      "country": "us",
+      "blurb": "Lo strumento vocale più ricco del jazz, con Brownie: sessione di grazia",
+      "startHere": true,
+      "id": "sarah-vaughan-sarah-vaughan-with-clifford-brown",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/e4GUKyefoU99gMhwSSua09FuscYTrhbweT5dBbp4mwg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NTc4/MTEtMTQyNDQxNzYx/OS02NzQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ella Fitzgerald & Louis Armstrong",
+      "title": "Ella and Louis",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Velluto e ruggine, con il quartetto di Peterson: il duo definitivo",
+      "startHere": true,
+      "id": "ella-fitzgerald-louis-armstrong-ella-and-louis",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Z9IA6BDguEBUW92Y1G1DUyUU7xWN82mPVu5nzTrze9I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NjM0/MzItMTQ2MjExMzIz/OS01ODIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Coltrane & Johnny Hartman",
+      "title": "John Coltrane and Johnny Hartman",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Baritono e tenore in sei ballad perfette: mezz'ora senza un cedimento",
+      "startHere": true,
+      "id": "john-coltrane-johnny-hartman-john-coltrane-and-johnny-hartman",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/fkAE1wCYMd2h_k2DHZxAj7FSOS1o33-HYGKyruhphFM/rs:fit/g:sm/q:90/h:563/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDU3/MDEyLTE2NTQ4MTQ0/NDYtNjczOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "Pastel Blues",
+      "year": 1965,
+      "country": "us",
+      "blurb": "Da Trouble in Mind a Sinnerman: blues, chiesa e trance in un solo programma",
+      "startHere": false,
+      "id": "nina-simone-pastel-blues",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/DYMwZNIF7ULAszCjz5LOcvWJ6QrJLkEg1bnzMvGURv8/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjA2/OTQxLTE3NTA0Nzc2/MDQtODI0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Frank Sinatra",
+      "title": "Songs for Swingin' Lovers!",
+      "year": 1956,
+      "country": "us",
+      "blurb": "Il lato solare di Riddle e Sinatra: I've Got You Under My Skin, swing esatto",
+      "startHere": false,
+      "id": "frank-sinatra-songs-for-swingin-lovers",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ehfzvR-YDgMFDd6uD0Yed4sFt_0NYHdeNPhcCd3PpXk/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTgy/OTAtMTQ3ODQyNTkx/MC02NTk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Betty Carter",
+      "title": "The Audience with Betty Carter",
+      "year": 1980,
+      "country": "us",
+      "blurb": "La vocalist più radicale in azione live: tempi impossibili, controllo totale",
+      "startHere": false,
+      "id": "betty-carter-the-audience-with-betty-carter",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/SeYLJgpdORwCiBe1LS_GxByLwSAWUxu6ybv08WCXrF0/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTc0/NzYtMTI3ODUyMzEx/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ella Fitzgerald",
+      "title": "Ella in Berlin: Mack the Knife",
+      "year": 1960,
+      "country": "us",
+      "blurb": "Il testo dimenticato e riscritto in scena: lo scat come rete di salvataggio",
+      "startHere": false,
+      "id": "ella-fitzgerald-ella-in-berlin-mack-the-knife",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/R8f9O1B_ls4aX15jhK8cdzpQTeaYEZWYhmBfrAdT_CA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NTkz/OC0xNzIxNTk3Mjkx/LTQyODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Cassandra Wilson",
+      "title": "New Moon Daughter",
+      "year": 1996,
+      "country": "us",
+      "blurb": "Standard, blues e Neil Young con voce di contralto fumoso: canone anni '90",
+      "startHere": false,
+      "id": "cassandra-wilson-new-moon-daughter",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YxLVJmk37nh8eFy7HaZPmjb7x1IFfmObR73XFYfU9sw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxODM1/OS0xMzI4Mzg2NzY4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Anita O'Day",
+      "title": "Anita Sings the Most",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Con il quartetto di Peterson a tempo di sfida: fraseggio da strumentista",
+      "startHere": false,
+      "id": "anita-o-day-anita-sings-the-most",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/JWi6gV4o2b-t0jQri-nvaBx8dYGFAjt7N4tnNlTOrJY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Mjgy/ODUtMTU3ODc1MzQ5/NS02OTAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Abbey Lincoln",
+      "title": "Straight Ahead",
+      "year": 1961,
+      "country": "us",
+      "blurb": "La voce del movimento civile con Roach e Dolphy: gravità e orgoglio",
+      "startHere": false,
+      "id": "abbey-lincoln-straight-ahead",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/YcO06WllzSz6l3Fjy21fi7x3NPQCiKTBweAmxKtljTw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzEz/NzU3LTE2NTYzNzEx/ODUtOTE3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dinah Washington",
+      "title": "Dinah Jams",
+      "year": 1954,
+      "country": "us",
+      "blurb": "La regina del blues in jam con Clifford Brown: potenza senza sbavature",
+      "startHere": false,
+      "id": "dinah-washington-dinah-jams",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/K37kgJ265zmkpEG3XuhNJ_d13VHmwOMnDi8Hge1TLQo/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDE0/NTMtMTcwNTk2Njk4/NC05OTY0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carmen McRae",
+      "title": "The Great American Songbook",
+      "year": 1972,
+      "country": "us",
+      "blurb": "Live con Joe Pass: la lezione definitiva su come si racconta una canzone",
+      "startHere": false,
+      "id": "carmen-mcrae-the-great-american-songbook",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/20JdQnDAWm3_mT2FO90VCxbtkE1toIvP-bSsjFCDcVE/rs:fit/g:sm/q:90/h:622/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjY5/MTgtMTQyNDI4Nzkx/MC0xOTM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mel Tormé",
+      "title": "Mel Tormé with the Marty Paich Dek-tette",
+      "year": 1956,
+      "country": "us",
+      "blurb": "La nebbia vellutata su arrangiamenti West Coast: swing da orologiaio",
+      "startHere": false,
+      "id": "mel-torme-mel-torme-with-the-marty-paich-dek-tette",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/19/a0/4f19a007-8cd9-9a6b-1be4-413c05c95592/689466687613.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/mel-torm%C3%A9-and-the-marty-paich-dek-tette-remastered-2013/785100286"
+    },
+    {
+      "artist": "Shirley Horn",
+      "title": "Here's to Life",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Tempi lentissimi e archi di Mandel: l'arte della pausa portata al limite",
+      "startHere": false,
+      "id": "shirley-horn-here-s-to-life",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/h9F4C0nKzKCR3QxllTT2AdUZioZOwXKa-vuL-Plq4eU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjYx/MDctMTQ0OTg0MzUz/My01MjY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Scott",
+      "title": "Falling in Love Is Wonderful",
+      "year": 1963,
+      "country": "us",
+      "blurb": "Ritirato dal mercato per beghe legali: il contralto maschile più struggente",
+      "startHere": false,
+      "id": "jimmy-scott-falling-in-love-is-wonderful",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/-tDcE_eDfGLQYJSkZ1u6txUbgnZwSqRb9OkSNwaXwts/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjI4/NTMxLTE3MzQ3OTkz/MjItODgyMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Frank Sinatra",
+      "title": "Frank Sinatra Sings for Only the Lonely",
+      "year": 1958,
+      "country": "us",
+      "blurb": "Il preferito di Sinatra stesso: saloon songs come tragedia da camera",
+      "startHere": false,
+      "id": "frank-sinatra-frank-sinatra-sings-for-only-the-lonely",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/ienypZbiLKFu8CFqFsVFctlhHornMVuxtImwkvfU-hY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTkw/MDEtMTY4NzUwNDIy/MS00MDg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Peggy Lee",
+      "title": "Black Coffee",
+      "year": 1953,
+      "country": "us",
+      "blurb": "Dieci pollici di sensualità controllata: la voce come luce bassa",
+      "startHere": false,
+      "id": "peggy-lee-black-coffee",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/IcQ7KZInUVJOLy6nWqkRe2I6MQsW9x-Au4CpjM9ro7A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTY1/ODY2LTE2MTE5NDY0/MDItNzA4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nat King Cole",
+      "title": "After Midnight",
+      "year": 1957,
+      "country": "us",
+      "blurb": "Il ritorno al trio con ospiti solisti: il crooner che non smise mai di swingare",
+      "startHere": false,
+      "id": "nat-king-cole-after-midnight",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/XHoSNazEK4oJAOJEHBvfgVnGrIjkzlF1BT4vvkzRaZA/rs:fit/g:sm/q:90/h:593/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTcx/ODY4LTE2MTQyNDk4/NjYtNTg2MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gregory Porter",
+      "title": "Liquid Spirit",
+      "year": 2013,
+      "country": "us",
+      "blurb": "Baritono gospel-soul nel nuovo secolo: il vocal jazz torna in classifica",
+      "startHere": false,
+      "id": "gregory-porter-liquid-spirit",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/6pa5V_zFReX5GLF6k8K2O_uuLJYHb8VHS64SY7yZK9s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Njcy/NTktMTM3Nzk1MzMz/Ny05MjQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cécile McLorin Salvant",
+      "title": "Ghost Song",
+      "year": 2022,
+      "country": "us",
+      "blurb": "La voce più premiata della sua generazione tra Kate Bush e folklore: repertorio audace",
+      "startHere": false,
+      "id": "cecile-mclorin-salvant-ghost-song",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/IDwCwIKPj4dqX5RXd-YyIK30w4r73I5xN8oYiS8nrm4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzk5/Njk5LTE2NDk0NTMz/ODctMTYzNC5qcGVn.jpeg"
+    }
+  ]
+}

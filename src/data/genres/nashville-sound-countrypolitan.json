@@ -1,0 +1,307 @@
+{
+  "id": "nashville-sound-countrypolitan",
+  "title": "Nashville Sound & Countrypolitan",
+  "family": "folk",
+  "palette": {
+    "bg": "#fdebd0",
+    "accent": "#e74c3c",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Nashville Sound & Countrypolitan: 21 album essenziali.",
+  "albums": [
+    {
+      "artist": "Patsy Cline",
+      "title": "12 Greatest Hits",
+      "year": 1967,
+      "country": "xx",
+      "blurb": "La voce definitiva del Nashville Sound: Crazy e Walkin' After Midnight",
+      "startHere": true,
+      "id": "patsy-cline-12-greatest-hits",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/NL5JIGIAfWgcp56_R71luy53SgcVOXBURZHp4i9six4/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzOTU2/MzQtMTQxMTA3MzYz/OS05OTY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tammy Wynette",
+      "title": "Stand by Your Man",
+      "year": 1969,
+      "country": "xx",
+      "blurb": "Il countrypolitan femminile al vertice, tra melodramma e controversia",
+      "startHere": true,
+      "id": "tammy-wynette-stand-by-your-man",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/l1GEmr-KPuXPNC7lZONYJgt562MoOY961xw5FZo2hQg/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTQ5/ODQtMTMzNTkxMjAz/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Glen Campbell",
+      "title": "Wichita Lineman",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Jimmy Webb più Campbell: il pop orchestrale country al suo apice",
+      "startHere": true,
+      "id": "glen-campbell-wichita-lineman",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/o0HOgIP0AhTF4N6m8z4SvQPVFuk8PK2P1Krf4ANTEEc/rs:fit/g:sm/q:90/h:563/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjc0/MzktMTM0ODM3MzY3/OC0zNTM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bobbie Gentry",
+      "title": "Ode to Billie Joe",
+      "year": 1967,
+      "country": "xx",
+      "blurb": "Southern gothic in tre minuti: mistero e afa del Delta",
+      "startHere": true,
+      "id": "bobbie-gentry-ode-to-billie-joe",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/kKEjVWabusSryBXE-6KVvIOIoBmTNmR2Zxkix-nWoqk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NTA0/NC0xMzY1OTY2ODg5/LTkyMjguanBlZw.jpeg"
+    },
+    {
+      "artist": "Dolly Parton",
+      "title": "Coat of Many Colors",
+      "year": 1971,
+      "country": "xx",
+      "blurb": "La scrittura autobiografica di Dolly al massimo di grazia e verità",
+      "startHere": true,
+      "id": "dolly-parton-coat-of-many-colors",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/zv6VH63r9qmF1OROM4MHuDRCRl0jiQZoC3AhnaKj-Zk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODE4/NjgyLTE2Mjg3MDAw/MjYtOTQ4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "George Jones",
+      "title": "The Grand Tour",
+      "year": 1974,
+      "country": "xx",
+      "blurb": "Sherrill e la voce di Jones: il countrypolitan come tragedia domestica",
+      "startHere": false,
+      "id": "george-jones-the-grand-tour",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/AEV4Zr46CEFtGx5RXFdqDwO1_CdqZ7Zr8gBgrx39EMs/rs:fit/g:sm/q:90/h:500/w:497/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Njkw/MjYtMTQ2NzQ2NzAz/MS01NzM3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Charlie Rich",
+      "title": "Behind Closed Doors",
+      "year": 1973,
+      "country": "xx",
+      "blurb": "Il crooner di Memphis perfeziona la formula Sherrill",
+      "startHere": false,
+      "id": "charlie-rich-behind-closed-doors",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/fVJLW0GcFgwOv1biS4w7OYuUzmMn-EnpP3T17bu7VwE/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTUx/MjMtMTQwMTk1NTYy/OS02NjIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bobbie Gentry",
+      "title": "The Delta Sweete",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Il concept sul Sud rurale rivalutato come capolavoro visionario",
+      "startHere": false,
+      "id": "bobbie-gentry-the-delta-sweete",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/DGW58W2Myo-IcoP-1o4Gn7xIwR1uzeQTlLSJi8YvOdc/rs:fit/g:sm/q:90/h:632/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjIz/Mjk1LTE1OTYxMTU5/NTktOTIwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dolly Parton",
+      "title": "Jolene",
+      "year": 1974,
+      "country": "xx",
+      "blurb": "Due standard eterni in un solo LP: Jolene e I Will Always Love You",
+      "startHere": false,
+      "id": "dolly-parton-jolene",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/uP_k2Vp0PSJNdSdzbcpO9Pd4rhxaVEOWnDmAkuxAjJg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDI5/ODYyLTE1NjY1MjMw/OTMtMzAwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jim Reeves",
+      "title": "The Essential Jim Reeves",
+      "year": 1995,
+      "country": "xx",
+      "blurb": "Il baritono vellutato che definisce il crooning di Nashville",
+      "startHere": false,
+      "id": "jim-reeves-the-essential-jim-reeves",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/5kiyxws8fMzPWby97JzFov-_C2TrJReRm0e1u7Jx_ro/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODEy/MzMtMTU4ODk0OTAz/NC0yNjcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddy Arnold",
+      "title": "The Essential Eddy Arnold",
+      "year": 1996,
+      "country": "xx",
+      "blurb": "Dal country dell'anteguerra al pop da salotto: l'arco del Nashville Sound",
+      "startHere": false,
+      "id": "eddy-arnold-the-essential-eddy-arnold",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/l2RhKL3j1xrekoQ3kHYRD4X-xvRROnhUh04kwGdMsOo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mjg0/NDM1LTE1ODkyMzA1/MDktMTcwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Don Gibson",
+      "title": "Oh Lonesome Me",
+      "year": 1958,
+      "country": "xx",
+      "blurb": "Songwriter chiave agli albori del Nashville Sound di Chet Atkins",
+      "startHere": false,
+      "id": "don-gibson-oh-lonesome-me",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/HLOOMdUlTidciaiXKUq5_w31bfby4zF9DI3YsTWKang/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjU1/MDYtMTcwMDUzOTI0/OC0yOTQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Skeeter Davis",
+      "title": "The End of the World",
+      "year": 1963,
+      "country": "xx",
+      "blurb": "Il crossover pop-country adolescenziale nella sua forma più pura",
+      "startHere": false,
+      "id": "skeeter-davis-the-end-of-the-world",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/OGxZ8RN2dP9RbJ4cW2IvoN1IaD5Yi6rRMNeKB1vVClI/rs:fit/g:sm/q:90/h:601/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjQz/MzItMTI3MTE5NDE4/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Connie Smith",
+      "title": "Connie Smith",
+      "year": 1965,
+      "country": "xx",
+      "blurb": "Debutto folgorante: la voce preferita di Dolly Parton",
+      "startHere": false,
+      "id": "connie-smith-connie-smith",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/j0XYtWWERVwi885njNqViOMJ1pJDvvjRniVl-udr-7M/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTk0/NTMtMTU2MDY0MDk4/OC00ODA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Roger Miller",
+      "title": "The Return of Roger Miller",
+      "year": 1965,
+      "country": "xx",
+      "blurb": "King of the Road: lo spirito più svelto e ironico di Nashville",
+      "startHere": false,
+      "id": "roger-miller-the-return-of-roger-miller",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/D91zG1hQ-B60D0kioqZDYhvAj0ZrhltkZ6CAiGcIEOc/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODY5/NzUtMTQ5NDY0NTQx/My00NDgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Glen Campbell",
+      "title": "By the Time I Get to Phoenix",
+      "year": 1967,
+      "country": "xx",
+      "blurb": "L'altro vertice della coppia Campbell-Webb",
+      "startHere": false,
+      "id": "glen-campbell-by-the-time-i-get-to-phoenix",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/22TgNfNYx79hHSbCBTXN9tLgdQUt9DoumwBJJyhWWCM/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NzA5/NTItMTQwMjE5NTY2/MC01MjIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Conway Twitty",
+      "title": "Hello Darlin'",
+      "year": 1970,
+      "country": "xx",
+      "blurb": "Il seduttore di Nashville nel suo momento migliore",
+      "startHere": false,
+      "id": "conway-twitty-hello-darlin",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/HpHIs_a13QraW4xydgIM__Mebqa69upPuO4sugtKA0w/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDA4/MTEtMTM0MzQyMjY5/Mi03MjA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lynn Anderson",
+      "title": "Rose Garden",
+      "year": 1970,
+      "country": "xx",
+      "blurb": "Il countrypolitan da classifica pop internazionale",
+      "startHere": false,
+      "id": "lynn-anderson-rose-garden",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/y_r8HOWwMhOQs9e47f9Kg-3zhTQtvYhL6HGTqRXPyI8/rs:fit/g:sm/q:90/h:612/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzMy/OTItMTM4MjMxOTA0/Ny00NDEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sammi Smith",
+      "title": "Help Me Make It Through the Night",
+      "year": 1971,
+      "country": "xx",
+      "blurb": "Kristofferson cantato con sensualità inedita per Nashville",
+      "startHere": false,
+      "id": "sammi-smith-help-me-make-it-through-the-night",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/uL2Db3JVtodemJDILgA4RIuPFTrgeX7ZwtvmatspU4w/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODIy/ODctMTcxNDI3MzYz/Ny0xMDc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Country Charley Pride",
+      "title": "Country Charley Pride",
+      "year": 1966,
+      "country": "xx",
+      "blurb": "Il debutto che infrange la barriera razziale del country mainstream",
+      "startHere": false,
+      "id": "country-charley-pride-country-charley-pride",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/4USnZTfnK4YBmF558qFxldlPvZR6yGT0b7BMj-Glue4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NjQ2/ODAtMTQ1NzcxNDY2/OC03NDIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kenny Rogers",
+      "title": "The Gambler",
+      "year": 1978,
+      "country": "xx",
+      "blurb": "Il countrypolitan narrativo al massimo successo commerciale",
+      "startHere": false,
+      "id": "kenny-rogers-the-gambler",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/GOA9lxitECEoiTeJdT_7zKk5cAwpZzC9pZcZo0_kR1I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDkx/Ni0xMzU2NTUxMzUx/LTc4MDIuanBlZw.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "chamber-pop",
+  "title": "Chamber Pop",
+  "family": "pop",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Chamber Pop: 17 album essenziali.",
+  "albums": [
+    {
+      "artist": "Joanna Newsom",
+      "title": "Ys",
+      "year": 2006,
+      "country": "us",
+      "blurb": "Arpa e archi di Van Dyke Parks: cinque suite di ambizione irripetibile.",
+      "startHere": true,
+      "id": "joanna-newsom-ys",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/9vqf78t6_t76D8AqKi73UmMkAkJxYk7rgk4uc2Y1XkU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTI1/My0xMzMxNDQ0MDAw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antony and the Johnsons",
+      "title": "I Am a Bird Now",
+      "year": 2005,
+      "country": "us",
+      "blurb": "Voce tremante su camera essenziale: il Mercury Prize più meritato.",
+      "startHere": true,
+      "id": "antony-and-the-johnsons-i-am-a-bird-now",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/RSyAKXaZCLZ-fen0uZ62YCtTbPUC3i3xfMjJ8h6qCzo/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODA4/MS0xMjQzOTMwODE3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Weyes Blood",
+      "title": "Titanic Rising",
+      "year": 2019,
+      "country": "us",
+      "blurb": "Carpenters in un mondo che affonda: il chamber pop contemporaneo.",
+      "startHere": true,
+      "id": "weyes-blood-titanic-rising",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/6jWP7d6wBq7Bux1my_nbbVDtUSGobIP_Fxw0a0dMbbY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDk0/Mjk4LTE1NTUyNjIz/NDItODc1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cardinal",
+      "title": "Cardinal",
+      "year": 1994,
+      "country": "us",
+      "blurb": "Davies e Matthews riaccendono il baroque pop negli anni del grunge.",
+      "startHere": false,
+      "id": "cardinal-cardinal",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/21PigcvbjEXULmltxNe_F-JNczc2QfuIJsxnkNeJggk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MjA5/MjMtMTM5ODE5NDIx/OC02MzYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tindersticks",
+      "title": "Tindersticks",
+      "year": 1993,
+      "country": "gb",
+      "blurb": "Crooning notturno e archi polverosi: il debutto doppio, già perfetto.",
+      "startHere": false,
+      "id": "tindersticks-tindersticks",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/NVLQALBmBoh2haTZuHohHtWGYw4DqBdp_0iKnN-1LBY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTMy/My0xMjUxNzM3NjE3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rufus Wainwright",
+      "title": "Want One",
+      "year": 2003,
+      "country": "ca",
+      "blurb": "Opera, Broadway e pop: il suo disco più sontuoso.",
+      "startHere": false,
+      "id": "rufus-wainwright-want-one",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/ufUTNxavYdjqEbsYwWKNojdHPeQQDrmi7Mu0Q94AOKo/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTY0/MzQtMTMyOTU2OTU3/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Owen Pallett",
+      "title": "Heartland",
+      "year": 2010,
+      "country": "ca",
+      "blurb": "Violino, loop e orchestra: songwriting cerebrale e commovente.",
+      "startHere": false,
+      "id": "owen-pallett-heartland",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/YTnLVQsGeHiScDJJn9zLuaLOe-zF2HS1Vj7PoL5g9o4/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNTE5/NTctMTI2NjgzMTYw/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Divine Comedy",
+      "title": "Promenade",
+      "year": 1994,
+      "country": "ie",
+      "blurb": "Concept di un giorno al mare: camera pop letterario in miniatura.",
+      "startHere": false,
+      "id": "the-divine-comedy-promenade",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/dyTiR8vobaYzMSeTwtl_9IjwWcfjW7A83sRVcMt6nbE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDI3/OTk0LTE2MDIxNTMx/MTAtNjgxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Matthews",
+      "title": "It's Heavy in Here",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Tromba e crooning sofisticato su Sub Pop: mossa controcorrente.",
+      "startHere": false,
+      "id": "eric-matthews-it-s-heavy-in-here",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Q2U0Wfpviv-KltykZYcDp3q-sTfOcIrcm-gTNvxSHWQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjMz/OTUtMTUxOTcwMzg0/Ny0xNTQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The High Llamas",
+      "title": "Hawaii",
+      "year": 1996,
+      "country": "gb",
+      "blurb": "O'Hagan tra Pet Sounds e esotica: barocco pop postmoderno.",
+      "startHere": false,
+      "id": "the-high-llamas-hawaii",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/KkNUMMUjbBV7hKuZh_WU4Q632t3yjOKOrN9koJha8jk/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTM4/NzktMTIyMDg0ODcy/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andrew Bird",
+      "title": "The Mysterious Production of Eggs",
+      "year": 2005,
+      "country": "us",
+      "blurb": "Violino, fischio e enigmi: artigianato da camera americano.",
+      "startHere": false,
+      "id": "andrew-bird-the-mysterious-production-of-eggs",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/A1dMOW4fGrjKyqeY7EamgVcXPI43FxZQ3yVqv6W5yaw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4OTYw/MDQtMTQ1NzM4MjQ3/NS0zNjQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Beirut",
+      "title": "Gulag Orkestar",
+      "year": 2006,
+      "country": "us",
+      "blurb": "Balcani immaginari da una cameretta del New Mexico.",
+      "startHere": false,
+      "id": "beirut-gulag-orkestar",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/1T0a8Xa4KKafgHNJDqb37WGEelfpz0Yk5I1R_VZGPPs/rs:fit/g:sm/q:90/h:607/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NzA4/NC0xNDYwODIxNzky/LTg4MjAuanBlZw.jpeg"
+    },
+    {
+      "artist": "John Grant",
+      "title": "Queen of Denmark",
+      "year": 2010,
+      "country": "us",
+      "blurb": "Soft rock anni settanta e ferite aperte: debutto solista magistrale.",
+      "startHere": false,
+      "id": "john-grant-queen-of-denmark",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ln3ma6w9FWQNMIdQ3Pf7l4hJ7YEFdV6fpalea_ve35M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjIw/NzEtMTM1ODQwMDEx/Ni0yODU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Father John Misty",
+      "title": "I Love You, Honeybear",
+      "year": 2015,
+      "country": "us",
+      "blurb": "Romanticismo tossico orchestrato: Tillman al suo meglio.",
+      "startHere": false,
+      "id": "father-john-misty-i-love-you-honeybear",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/eWM_-z0UAtUXZAbj_LM3XpywpVbsuqduE4hQb_LCkmM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2MzYy/OTQtMTU2MjYyMzc2/OC05MjQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lambchop",
+      "title": "Nixon",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Countrypolitan e soul da camera: Nashville come non ve la aspettate.",
+      "startHere": false,
+      "id": "lambchop-nixon",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/2CwWAQtjSNAO3bGEb_H2SnJdNM3jXFXqo-wxcl7hfmM/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjUx/ODQtMTE5MDA0Mzgw/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Last Shadow Puppets",
+      "title": "The Age of the Understatement",
+      "year": 2008,
+      "country": "gb",
+      "blurb": "Turner e Kane giocano a Scott Walker con archi veri.",
+      "startHere": false,
+      "id": "the-last-shadow-puppets-the-age-of-the-understatement",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/hsKuavJLXBFNdq7yJgo9EeMJMqlGiR0pk1OYbGeO3_Y/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjg2/OTYtMTYwOTU4OTk5/Mi03NjQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rufus Wainwright",
+      "title": "Rufus Wainwright",
+      "year": 1998,
+      "country": "ca",
+      "blurb": "Van Dyke Parks agli arrangiamenti: un esordio fuori dal tempo.",
+      "startHere": false,
+      "id": "rufus-wainwright-rufus-wainwright",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/02o2ETInDe1YZdVV8NkO5A54f-UehouIFoXFj3SV69I/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzQ4/ODUtMTM1MjU1MzA2/NC0yOTA4LmpwZWc.jpeg"
+    }
+  ]
+}

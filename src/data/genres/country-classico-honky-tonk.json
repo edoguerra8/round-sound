@@ -1,0 +1,322 @@
+{
+  "id": "country-classico-honky-tonk",
+  "title": "Country classico & Honky Tonk",
+  "family": "folk",
+  "palette": {
+    "bg": "#eafaf1",
+    "accent": "#27ae60",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Country classico & Honky Tonk: 22 album essenziali.",
+  "albums": [
+    {
+      "artist": "Hank Williams",
+      "title": "40 Greatest Hits",
+      "year": 1978,
+      "country": "xx",
+      "blurb": "Il canone assoluto del country: ogni songwriter successivo parte da qui",
+      "startHere": true,
+      "id": "hank-williams-40-greatest-hits",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/iKMMSXqy8A4hcHbwlHPo-WmXkCte8gDQtSaPKBTvy_Q/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTgw/MTAtMTUzMDkwMDg3/MC0zNDQ0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Johnny Cash",
+      "title": "At Folsom Prison",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Il live in carcere che ridefinisce Cash e l'idea stessa di autenticità country",
+      "startHere": true,
+      "id": "johnny-cash-at-folsom-prison",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/cFdIDv5zF1USh8tZ76nBFpyPl2p3PQlsuMlXJlQt1lE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODcz/NTQtMTM0NTAwMDk4/Ny02NjYwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Marty Robbins",
+      "title": "Gunfighter Ballads and Trail Songs",
+      "year": 1959,
+      "country": "xx",
+      "blurb": "Ballate western narrative perfette: El Paso vale da sola il canone",
+      "startHere": true,
+      "id": "marty-robbins-gunfighter-ballads-and-trail-songs",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/dtj3lpdQ0AyStZCv72Z6kuk_fU4-iPH-v4xO27gROS0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDU3/OTQtMTM2Mzc5MTQw/Ni0zOTU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Buck Owens",
+      "title": "I've Got a Tiger by the Tail",
+      "year": 1965,
+      "country": "xx",
+      "blurb": "Il Bakersfield sound in purezza: Telecaster pungenti contro Nashville",
+      "startHere": true,
+      "id": "buck-owens-i-ve-got-a-tiger-by-the-tail",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/gPM7PrU-UQ0q5ka_U3mf7iIwiRgYt41Tov9EkkDtq44/rs:fit/g:sm/q:90/h:397/w:394/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjM1/MjMtMTMwNzQ4OTM5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Merle Haggard",
+      "title": "Mama Tried",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Haggard al vertice della scrittura: colpa, madre e prigione in tre minuti",
+      "startHere": true,
+      "id": "merle-haggard-mama-tried",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/PH9GvJH4225EkE4ARcUNpUr8D38CiWcb_aYij9bWXeY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTE4/MzgtMTIyNTIwNzM0/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmie Rodgers",
+      "title": "The Essential Jimmie Rodgers",
+      "year": 1997,
+      "country": "xx",
+      "blurb": "Il padre del country: yodel, blues e ferrovie negli anni '20-'30",
+      "startHere": false,
+      "id": "jimmie-rodgers-the-essential-jimmie-rodgers",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Lhe14qGgAslx4yhXVfaJfAY00TE1ny4iTez5SR_OLmI/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjMx/OTctMTQxMjYzNjM1/Ni04MjkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bob Wills and His Texas Playboys",
+      "title": "The Essential Bob Wills 1935-1947",
+      "year": 1992,
+      "country": "xx",
+      "blurb": "Il western swing al vertice: jazz e fiddle da ballo texano",
+      "startHere": false,
+      "id": "bob-wills-and-his-texas-playboys-the-essential-bob-wills-1935-1947",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/Fy60XH_Co9lXXJtwmF0e7_rraA15IudrLGU1teiKqxY/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTYy/MjEtMTI2OTI2MTc5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lefty Frizzell",
+      "title": "Look What Thoughts Will Do",
+      "year": 1997,
+      "country": "xx",
+      "blurb": "Il fraseggio vocale che ha insegnato a cantare a Haggard e Willie",
+      "startHere": false,
+      "id": "lefty-frizzell-look-what-thoughts-will-do",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/szHBox5VixNP-iN7PkgRhxLBy9Rz5ddaKlQQK70095I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDgy/OTItMTY0OTAxNDMz/Ni02NDMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Price",
+      "title": "Night Life",
+      "year": 1963,
+      "country": "xx",
+      "blurb": "Lo shuffle 4/4 di Price al suo apice notturno, ponte verso il crooning",
+      "startHere": false,
+      "id": "ray-price-night-life",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/n79z2VQfyz-i0n4u1XA9tiIaVoQjHk8T32olGMgFF8k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNjg1/MjQtMTM1OTMxNjI1/Mi0zNzU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Johnny Cash",
+      "title": "At San Quentin",
+      "year": 1969,
+      "country": "xx",
+      "blurb": "Il gemello di Folsom, più feroce e teatrale",
+      "startHere": false,
+      "id": "johnny-cash-at-san-quentin",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/gHMYRm47NTP8aJ8g45AnWTz9yxsTHa5SazhBo9h_mE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU2/NDctMTQzMzgyOTk1/NC04MDMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Merle Haggard",
+      "title": "I'm a Lonesome Fugitive",
+      "year": 1967,
+      "country": "xx",
+      "blurb": "Il fuorilegge prima degli outlaw: galera e rimorso in prima persona",
+      "startHere": false,
+      "id": "merle-haggard-i-m-a-lonesome-fugitive",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/6sgpYMgB-hwx2ViJtT6poJDTy9RPzsVHVEGYLlB_eUI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTA0/NTc0LTE3NjIwOTIw/MDItNjE4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Loretta Lynn",
+      "title": "Don't Come Home A-Drinkin'",
+      "year": 1967,
+      "country": "xx",
+      "blurb": "La voce femminile più diretta del country: orgoglio operaio senza filtri",
+      "startHere": false,
+      "id": "loretta-lynn-don-t-come-home-a-drinkin",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/Ovut9_fWLJx5eMC3uR2sXq3ArcuNVt4Zi8OhoX8xH6k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDA3/MjAtMTQ4MzQxNzIz/Mi00NDIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Louvin Brothers",
+      "title": "Satan Is Real",
+      "year": 1959,
+      "country": "xx",
+      "blurb": "Armonie fraterne e gospel apocalittico: copertina e canzoni leggendarie",
+      "startHere": false,
+      "id": "the-louvin-brothers-satan-is-real",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/MeragllN72D0e3UPi1MSyVZYhprs68pBD-0DOtsKY3o/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzQz/NTAtMTY4MTY5MDYx/MS00NDY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Jones",
+      "title": "The Best of George Jones 1955-1967",
+      "year": 1991,
+      "country": "xx",
+      "blurb": "La più grande voce del country negli anni honky tonk su Mercury e United Artists",
+      "startHere": false,
+      "id": "george-jones-the-best-of-george-jones-1955-1967",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/it-mVUagFLpZeRsK3CTLyig3HvgTcvXG0PMLmyCXY00/rs:fit/g:sm/q:90/h:553/w:570/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDMw/MDYtMTM3MDk3NzAw/Mi05NTc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ernest Tubb",
+      "title": "The Definitive Collection",
+      "year": 2006,
+      "country": "xx",
+      "blurb": "Il pioniere dell'honky tonk elettrico texano da jukebox",
+      "startHere": false,
+      "id": "ernest-tubb-the-definitive-collection",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/-CDDwRpafm0hUQ9P4Xf8hZ4YY94OD6cca1JbuA8OmiQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMjc1/MDgtMTM1NjIwNzk1/OC05ODY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Webb Pierce",
+      "title": "King of the Honky-Tonk",
+      "year": 1994,
+      "country": "xx",
+      "blurb": "Il re dei jukebox anni '50: pedal steel piangente e voce nasale iconica",
+      "startHere": false,
+      "id": "webb-pierce-king-of-the-honky-tonk",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/M32AStQf2LGozJeH1fhDVFS2XXtc_XXQjUvysa7Cax8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDUy/ODQyLTE0OTc3MzMw/NjQtMTQwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kitty Wells",
+      "title": "Country Music Hall of Fame Series",
+      "year": 1991,
+      "country": "xx",
+      "blurb": "La prima regina del country, risposta femminile all'honky tonk maschile",
+      "startHere": false,
+      "id": "kitty-wells-country-music-hall-of-fame-series",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/9f/77/c69f7798-7fef-a175-25d5-e7888f92229a/00602567764144.rgb.jpg/600x600bb.jpg",
+      "appleMusicUrl": "https://music.apple.com/us/album/country-music-hall-of-fame-series-kitty-wells/1434915074"
+    },
+    {
+      "artist": "Buck Owens",
+      "title": "Carnegie Hall Concert",
+      "year": 1966,
+      "country": "xx",
+      "blurb": "Bakersfield conquista New York: live scattante e impeccabile",
+      "startHere": false,
+      "id": "buck-owens-carnegie-hall-concert",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/dqf9QWmHwNVI4qNjQaAGjqTyDsgF2AmQxqdqnfQSB7A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjg5/NDc3LTE2MzkwNzYx/MjItNjIzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jerry Lee Lewis",
+      "title": "Another Place Another Time",
+      "year": 1968,
+      "country": "xx",
+      "blurb": "Il Killer rinasce come cantante country: honky tonk dolente e credibile",
+      "startHere": false,
+      "id": "jerry-lee-lewis-another-place-another-time",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/Ps64C0U26oDqJjLyJxja4xQZhlvEjzmY0eb4YaWobcs/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDc2/NDMtMTM2NDY3Nzc1/MC00NzEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gary Stewart",
+      "title": "Out of Hand",
+      "year": 1975,
+      "country": "xx",
+      "blurb": "Ultimo grande honky tonker: vibrato disperato tra whiskey e rovina",
+      "startHere": false,
+      "id": "gary-stewart-out-of-hand",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/M57slqX6ufXJR8rk6cVK3vwitiTIWbTtaV5pEwlgB1c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTE2/NTItMTcwNDI0NzE0/My00MzMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hank Snow",
+      "title": "The Essential Hank Snow",
+      "year": 1997,
+      "country": "ca",
+      "blurb": "Chitarrista rifinito e voce ferma: il canadese del Grand Ole Opry",
+      "startHere": false,
+      "id": "hank-snow-the-essential-hank-snow",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/LsXnx7EeVK296K7A0rgbDtTVozbezm3ManmHcJXGb0c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTQ4/NDYtMTQwMjg2MjAz/MS0yOTcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Faron Young",
+      "title": "Live Fast Love Hard",
+      "year": 1995,
+      "country": "xx",
+      "blurb": "Gli anni Capitol dello Sceriffo: honky tonk giovane e spavaldo",
+      "startHere": false,
+      "id": "faron-young-live-fast-love-hard",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/iTm0AEX4RN9HIycMsWa_-xLWeRL-Kj44Y16gzrUu330/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MTg3/NDItMTQ0OTQzMjgz/MC02MTAxLmpwZWc.jpeg"
+    }
+  ]
+}

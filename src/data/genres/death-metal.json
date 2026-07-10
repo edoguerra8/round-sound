@@ -1,0 +1,335 @@
+{
+  "id": "death-metal",
+  "title": "Death Metal",
+  "family": "metal",
+  "palette": {
+    "bg": "#e8f8f5",
+    "accent": "#16a085",
+    "fg": "#1a1a1a"
+  },
+  "intro": "Death Metal: 23 album essenziali.",
+  "albums": [
+    {
+      "artist": "Death",
+      "title": "Symbolic",
+      "year": 1995,
+      "country": "us",
+      "blurb": "Melodia, tecnica e scrittura: il testamento più perfetto di Schuldiner",
+      "startHere": true,
+      "id": "death-symbolic",
+      "grid": {
+        "col": 1,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/Y4GTjY9hHe-sAIp1pZPyRGtn86XJB26uaZ2jsPW9b1k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzMjYw/MTEtMTY0NDUyMzIx/Ny0zOTkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Morbid Angel",
+      "title": "Altars of Madness",
+      "year": 1989,
+      "country": "us",
+      "blurb": "Il big bang del death metal: caos controllato e riff luciferini",
+      "startHere": true,
+      "id": "morbid-angel-altars-of-madness",
+      "grid": {
+        "col": 2,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/OkIpoPPEXNEds0ljtJ_RLlQVpyRKYpkwRsn9VbChgDc/rs:fit/g:sm/q:90/h:587/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjM3/Ny0xNTU2NDYzMzIx/LTc0MjMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Entombed",
+      "title": "Left Hand Path",
+      "year": 1990,
+      "country": "se",
+      "blurb": "Il suono motosega del pedale HM-2: nasce la scuola svedese",
+      "startHere": true,
+      "id": "entombed-left-hand-path",
+      "grid": {
+        "col": 3,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/6VtaslSJP91ry66kJUiWVUlSL-8zUwEFqbB5V6Qc5Bg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzI4/NC0xNzYxNzIzMzUz/LTE5ODIuanBlZw.jpeg"
+    },
+    {
+      "artist": "At the Gates",
+      "title": "Slaughter of the Soul",
+      "year": 1995,
+      "country": "se",
+      "blurb": "Göteborg in 34 minuti: genera metalcore e melodeath moderni",
+      "startHere": true,
+      "id": "at-the-gates-slaughter-of-the-soul",
+      "grid": {
+        "col": 4,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/evLYM716bB2TbUxi8oHH_TY7cbEVdpX1Jw_MV-snV74/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTM1/MzEtMTQwOTg2MTUy/NC03Mzc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Death",
+      "title": "Human",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Svolta tecnica con sezione ritmica jazz: il death diventa adulto",
+      "startHere": false,
+      "id": "death-human",
+      "grid": {
+        "col": 5,
+        "row": 1
+      },
+      "artworkUrl": "https://i.discogs.com/ZE6DLY7rJ2FCCBjYe1-s3E-rtwVKkgTIecWsKO_yGAI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3Mzg1/OS0xNDMyNDk3MDA3/LTU5NzcuanBlZw.jpeg"
+    },
+    {
+      "artist": "Morbid Angel",
+      "title": "Blessed Are the Sick",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Più lento e maestoso: il death come liturgia oscura",
+      "startHere": false,
+      "id": "morbid-angel-blessed-are-the-sick",
+      "grid": {
+        "col": 1,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/SKfxK4gXyR77kHcq_KvJ4kDALvVIc19fd6BOEalgEW4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODMy/MS0xNzE5MjYxOTA0/LTUzMzIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Obituary",
+      "title": "Cause of Death",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Groove paludoso della Florida e il ruggito inimitabile di Tardy",
+      "startHere": false,
+      "id": "obituary-cause-of-death",
+      "grid": {
+        "col": 2,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/qD-T5KAnigzxGms_omwCb3sDsjAuhezHkR6kkYggI0s/rs:fit/g:sm/q:90/h:586/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzIy/NC0xNTU2NDY1NTY4/LTMzNDIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Bolt Thrower",
+      "title": "Realm of Chaos",
+      "year": 1989,
+      "country": "gb",
+      "blurb": "Death metal come guerra di trincea: riff carro armato, zero fronzoli",
+      "startHere": false,
+      "id": "bolt-thrower-realm-of-chaos",
+      "grid": {
+        "col": 3,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/8GX2GuZKHoByR3QV0VM810oZmWpRPfDB8kga2Oi2sLA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDkw/MDQ4LTE2MTA0MzQ5/OTgtNzM4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carcass",
+      "title": "Heartwork",
+      "year": 1993,
+      "country": "gb",
+      "blurb": "Il death melodico nasce qui: chitarre gemelle ed eleganza chirurgica",
+      "startHere": false,
+      "id": "carcass-heartwork",
+      "grid": {
+        "col": 4,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/vHpYSylH0hzYetsHF1WHrYiPvR7U2juiWcRrOvgLbvs/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzAy/MDktMTM1OTQxODY5/Ny01MTYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gorguts",
+      "title": "Obscura",
+      "year": 1998,
+      "country": "ca",
+      "blurb": "Il death decostruito: dissonanza radicale che apre un intero filone",
+      "startHere": false,
+      "id": "gorguts-obscura",
+      "grid": {
+        "col": 5,
+        "row": 2
+      },
+      "artworkUrl": "https://i.discogs.com/rlMlaYRC50ulaZKxvBL4GM3artq0kx5RT5V-oJaqGl4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzk0/NjYtMTMzOTUyNzQ0/OS00MTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Death",
+      "title": "Leprosy",
+      "year": 1988,
+      "country": "us",
+      "blurb": "Il death primitivo trova struttura: Schuldiner detta le regole",
+      "startHere": false,
+      "id": "death-leprosy",
+      "grid": {
+        "col": 1,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/HD0pwwi0BXLd9rXD0okz_rJG8ESCwdAHZ1fXxCMzE4c/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODE1/NC0xNDg0NjY5Nzk1/LTI3NzQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Death",
+      "title": "The Sound of Perseverance",
+      "year": 1998,
+      "country": "us",
+      "blurb": "L'ultimo capitolo: progressivo, virtuoso, commiato di un fondatore",
+      "startHere": false,
+      "id": "death-the-sound-of-perseverance",
+      "grid": {
+        "col": 2,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/ubsbdeG9dc8j151OoRR4fPHk8p_k6KtJgA5wxTtSiRg/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjIx/MzItMTM3NDQzNjQ1/Ni0zMzUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dismember",
+      "title": "Like an Ever Flowing Stream",
+      "year": 1991,
+      "country": "se",
+      "blurb": "Stoccolma seconda ondata: melodia funerea e chitarre seghettate",
+      "startHere": false,
+      "id": "dismember-like-an-ever-flowing-stream",
+      "grid": {
+        "col": 3,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/PC_p3gjpA7dNMbs8I3lYcW6H7Ez3D_6l-YzEolP_qjM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MzU2/OC0xMzg5Mjc0Nzk2/LTI5OTMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Autopsy",
+      "title": "Mental Funeral",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Death-doom malato e strisciante: l'orrore senza velocità",
+      "startHere": false,
+      "id": "autopsy-mental-funeral",
+      "grid": {
+        "col": 4,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/cFxUlOVbiyGFTE-X0Tf9rausEAY150s7KP9MYXe5TgE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNDQ0/OS0xMzk5OTAzMTQ3/LTkyMzIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Cannibal Corpse",
+      "title": "Tomb of the Mutilated",
+      "year": 1992,
+      "country": "us",
+      "blurb": "Il brutal death portato al grande pubblico: Hammer Smashed Face inclusa",
+      "startHere": false,
+      "id": "cannibal-corpse-tomb-of-the-mutilated",
+      "grid": {
+        "col": 5,
+        "row": 3
+      },
+      "artworkUrl": "https://i.discogs.com/VjsonPOwxz7s1_0uAb7b5pJu1BxAFcfFkRpxDFjWbd8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDMw/NS0xMzQwNDYzNDYy/LTM2NzQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Deicide",
+      "title": "Deicide",
+      "year": 1990,
+      "country": "us",
+      "blurb": "Blasfemia in formato compatto: il debutto più cattivo della Florida",
+      "startHere": false,
+      "id": "deicide-deicide",
+      "grid": {
+        "col": 1,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/emU9XcALshHE82HORx93HtSQuwvQ90zBfl9QRqAN1c8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzUw/NC0xNTU3NDIwMDk4/LTcxMTEuanBlZw.jpeg"
+    },
+    {
+      "artist": "In Flames",
+      "title": "The Jester Race",
+      "year": 1996,
+      "country": "se",
+      "blurb": "Melodia folk e chitarre armonizzate: l'altro volto di Göteborg",
+      "startHere": false,
+      "id": "in-flames-the-jester-race",
+      "grid": {
+        "col": 2,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/4_UGeRbDd5nYcfr_B0AkcF6LppqA35jGpZvz9NBhbyU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTkz/Mi0xNTMyMjA2OTY4/LTYwNDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Dark Tranquillity",
+      "title": "The Gallery",
+      "year": 1995,
+      "country": "se",
+      "blurb": "Il melodeath più raffinato della triade svedese",
+      "startHere": false,
+      "id": "dark-tranquillity-the-gallery",
+      "grid": {
+        "col": 3,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/a5QicRRwNGX7JITKBo49x7QhuQrChujuLpaq_xYdSt0/rs:fit/g:sm/q:90/h:602/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzY2/MC0xNjc5OTc0Mjk5/LTM0MDkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Suffocation",
+      "title": "Effigy of the Forgotten",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Il brutal-tech di New York: slam e complessità, scuola per centinaia",
+      "startHere": false,
+      "id": "suffocation-effigy-of-the-forgotten",
+      "grid": {
+        "col": 4,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/cmefAMOb-hfHu8m0QfG7mG37aXskOQQq66U0Uto2Kkc/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTI2/MjktMTIyNzI2NTkw/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Immolation",
+      "title": "Close to a World Below",
+      "year": 2000,
+      "country": "us",
+      "blurb": "Death dissonante e antireligioso: architetture oblique da maestri",
+      "startHere": false,
+      "id": "immolation-close-to-a-world-below",
+      "grid": {
+        "col": 5,
+        "row": 4
+      },
+      "artworkUrl": "https://i.discogs.com/dZycovzeg39bn9eqUsWRqTllwCXlNdeeXD4lBb4GyzI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTUz/NS0xMTI4MDgzNDA3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nile",
+      "title": "Annihilation of the Wicked",
+      "year": 2005,
+      "country": "us",
+      "blurb": "Egittologia e tecnica estrema: il death monumentale anni 2000",
+      "startHere": false,
+      "id": "nile-annihilation-of-the-wicked",
+      "grid": {
+        "col": 1,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/LuXVMz8Qruus7hU-9G_OHdpSkKB1EJ5AJl3jZwOevxI/rs:fit/g:sm/q:90/h:520/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTU5/MS0xNDcxODA4MDgz/LTc3NjIuanBlZw.jpeg"
+    },
+    {
+      "artist": "Demilich",
+      "title": "Nespithe",
+      "year": 1993,
+      "country": "fi",
+      "blurb": "Alieno, gorgogliante, unico: il culto finlandese per eccellenza",
+      "startHere": false,
+      "id": "demilich-nespithe",
+      "grid": {
+        "col": 2,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/8lpsMfskulsgQTjTWYRof28JWaLFK2zeWJi7zFsiMA8/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjIw/MzUtMTU3OTM5MTQ5/Ny0zNjAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Atheist",
+      "title": "Unquestionable Presence",
+      "year": 1991,
+      "country": "us",
+      "blurb": "Jazz-death pionieristico: swing e brutalità in equilibrio impossibile",
+      "startHere": false,
+      "id": "atheist-unquestionable-presence",
+      "grid": {
+        "col": 3,
+        "row": 5
+      },
+      "artworkUrl": "https://i.discogs.com/PvQ_660IcWjPiRkOBxIhztnaJuv-cJVS5eLvSu0Cx1A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDE1/OTUtMTMzNTE4NDQ5/Ni5qcGVn.jpeg"
+    }
+  ]
+}
