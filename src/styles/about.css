@@ -1,0 +1,44 @@
+/* ——— room 0: the manifesto ——— */
+.about {
+  display: grid;
+  place-items: center;
+  padding-bottom: var(--space-6);
+}
+
+.about__panel {
+  max-width: 640px;
+  padding: clamp(2rem, 8vh, 5rem) var(--space-4) 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.about__kicker {
+  color: var(--accent);
+}
+
+.about__title {
+  font-size: var(--text-xl);
+  font-weight: 900;
+  font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1;
+}
+
+.about__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  border-left: 2px solid var(--line-strong);
+  padding-left: var(--space-4);
+}
+
+.about__badge {
+  width: 84px;
+  height: 84px;
+  align-self: center;
+  margin-top: var(--space-3);
+}
+
+.about__back {
+  align-self: center;
+}

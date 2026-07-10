@@ -12,6 +12,7 @@ import CrateDrawer from "./components/crate/CrateDrawer";
 import "./styles/app.css";
 
 const Room = lazy(() => import("./components/room/Room"));
+const About = lazy(() => import("./components/about/About"));
 const SearchOmni = lazy(() => import("./components/shared/SearchOmni"));
 
 export default function App() {
@@ -43,6 +44,7 @@ export default function App() {
       <Suspense fallback={null}>
         <Routes>
           <Route path="/" element={<Lobby />} />
+          <Route path="/about" element={<About />} />
           <Route path="/room/:genreId" element={<Room />} />
           <Route path="/room/:genreId/album/:albumId" element={<Room />} />
           <Route path="*" element={<Lobby />} />

@@ -1,4 +1,5 @@
 import { useCallback, useState } from "react";
+import { Link } from "react-router-dom";
 import { m } from "framer-motion";
 import { FAMILIES, GENRE_SUMMARIES, summariesOfFamily, TOTAL_RECORDS } from "../../data";
 import { useStacks } from "../../hooks/useGenre";
@@ -81,6 +82,9 @@ export default function Lobby() {
 
       <footer className="lobby__footer">
         <p className="mono-label">no algorithm, no queue — just choose, and listen</p>
+        <Link to="/about" className="mono-label lobby__footer-link">
+          room 0: the manifesto →
+        </Link>
       </footer>
     </main>
   );
