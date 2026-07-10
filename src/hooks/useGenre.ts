@@ -1,6 +1,21 @@
 import { useEffect, useState } from "react";
 import type { GenreMap, SampleLink } from "../types";
-import { cachedGenre, loadGenre, samplesFor } from "../data";
+import { cachedGenre, loadGenre, loadStacks, samplesFor, type StackMap } from "../data";
+
+/** The per-room cover stacks for the lobby previews (single lazy chunk, cached). */
+export function useStacks(): StackMap | undefined {
+  const [stacks, setStacks] = useState<StackMap | undefined>();
+
+  useEffect(() => {
+    let alive = true;
+    loadStacks().then((s) => alive && setStacks(s));
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  return stacks;
+}
 
 /** Full room data, loaded on demand and cached. `missing` means the id resolves to nothing. */
 export function useGenre(genreId?: string): { genre?: GenreMap; missing: boolean } {

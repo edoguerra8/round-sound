@@ -1,4 +1,4 @@
-/* ——— the lobby: hero + wings index ——— */
+/* ——— the lobby: hero + wings index, each wing with its own pencil ——— */
 
 .lobby {
   padding: 0 var(--gutter) 90px;
@@ -45,12 +45,23 @@
 
 /* ——— wings index ——— */
 .lobby__wings {
-  border-top: 1.5px solid var(--line-strong);
   animation: rise 0.8s 0.55s var(--ease-out-expo) both;
 }
 
-.wing {
-  border-bottom: 1px solid var(--line);
+.lobby__wings-rule {
+  color: var(--line-strong);
+}
+
+.wing__rule {
+  color: var(--line-strong);
+  opacity: 0.75;
+  transition: color var(--dur-fast) ease, opacity var(--dur-fast) ease;
+}
+
+.wing:has(.wing__header:hover) .wing__rule,
+.wing:has(.wing__panel--open) .wing__rule {
+  color: var(--wing-color);
+  opacity: 0.55;
 }
 
 .wing__heading {
@@ -74,7 +85,13 @@
   padding-left: 10px;
 }
 
-.wing__num,
+.wing__num {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: var(--wing-color);
+}
+
 .wing__count {
   font-family: var(--font-mono);
   font-size: 10.5px;
@@ -93,7 +110,7 @@
 }
 
 .wing__header:hover .wing__title {
-  color: var(--accent);
+  color: var(--wing-color);
 }
 
 /* smooth expansion — grid-rows 0fr → 1fr, no JS measuring */
@@ -124,25 +141,36 @@
   padding: 2px 0 22px;
 }
 
-/* ——— one room, one line ——— */
+/* ——— one room, one line, a little fan of covers ——— */
 .room-row {
+  position: relative;
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr auto auto;
   gap: 14px;
-  align-items: baseline;
+  align-items: center;
   width: 100%;
-  padding: 9px 2px 9px calc(3ch + 16px);
-  border-bottom: 1px dotted var(--line-dotted);
+  padding: 9px 2px 12px calc(3ch + 16px);
   transition: padding-left 0.3s var(--ease-out-expo), color var(--dur-fast) ease;
 }
 
-.room-row:last-child {
-  border-bottom: none;
+.room-row:hover {
+  color: var(--wing-color);
+  padding-left: calc(3ch + 26px);
 }
 
-.room-row:hover {
-  color: var(--accent);
-  padding-left: calc(3ch + 26px);
+.room-row__rule {
+  position: absolute;
+  left: calc(3ch + 16px);
+  right: 2px;
+  bottom: 0;
+  width: auto;
+  height: 6px;
+  color: var(--line-strong);
+  opacity: 0.55;
+}
+
+.room-row:last-child .room-row__rule {
+  display: none;
 }
 
 .room-row__title {
@@ -154,6 +182,7 @@
 }
 
 .room-row__note {
+  color: var(--wing-color);
   font-size: 20px;
   white-space: nowrap;
   opacity: 0;
@@ -165,11 +194,49 @@
   opacity: 1;
 }
 
+/* the fan of covers: a peek inside the room */
+.room-row__stack {
+  display: flex;
+  align-items: center;
+}
+
+.room-row__sleeve {
+  width: 26px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid var(--sleeve-border);
+  background: var(--sleeve-bg);
+  box-shadow: 0 3px 8px -3px rgba(74, 56, 24, 0.5);
+  margin-left: -9px;
+  transform: rotate(calc((var(--i) - 1.5) * 3deg));
+  transition: transform var(--dur-med) var(--ease-spring), margin var(--dur-med) var(--ease-spring);
+  font-size: 8px; /* scales the fallback typography */
+}
+
+.room-row__sleeve:first-child {
+  margin-left: 0;
+}
+
+.room-row:hover .room-row__sleeve {
+  margin-left: -3px;
+  transform: rotate(0deg) translateY(-2px);
+}
+
 .room-row__meta {
   font-family: var(--font-mono);
   font-size: 10px;
   color: var(--fg-faint);
   white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .room-row__sleeve:nth-child(n + 4) {
+    display: none;
+  }
+
+  .room-row__meta {
+    display: none;
+  }
 }
 
 /* ——— footer: just the groove, still turning ——— */

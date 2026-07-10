@@ -1,22 +1,17 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
-import { FAMILIES, resolveGenreId, yearRange } from "../../data";
+import { resolveGenreId, wingOf, yearRange } from "../../data";
 import { useGenre } from "../../hooks/useGenre";
 import RoomShelf from "./RoomShelf";
 import RoomCorridor from "./RoomCorridor";
 import ListeningBooth from "../album/ListeningBooth";
+import SpiralMark from "../shared/SpiralMark";
 import "../../styles/room.css";
 
 export default function Room() {
   const { genreId, albumId } = useParams();
-  const [showHistory, setShowHistory] = useState(false);
   const { genre, missing } = useGenre(genreId);
-
-  // the panel is per-room: collapse it again when walking into another room
-  useEffect(() => {
-    setShowHistory(false);
-  }, [genreId]);
 
   useEffect(() => {
     if (!genre) return;
@@ -46,25 +41,24 @@ export default function Room() {
   if (!genre) {
     return (
       <main className="page room room--loading" aria-busy="true">
-        <div className="room-skeleton">
-          <div className="room-skeleton__title" />
-          <div className="room-skeleton__meta" />
-          <div className="room-skeleton__grid">
-            {Array.from({ length: 12 }).map((_, i) => (
-              <div className="room-skeleton__sleeve" key={i} />
-            ))}
-          </div>
+        <div className="room-loader" aria-hidden="true">
+          <SpiralMark drawIn />
         </div>
+        <p className="visually-hidden">Loading the room…</p>
       </main>
     );
   }
 
   const [from, to] = yearRange(genre);
   const album = albumId ? genre.albums.find((a) => a.id === albumId) : undefined;
-  const wing = FAMILIES.find((f) => f.id === genre.family);
+  const wing = wingOf(genre.family);
+  const historyParas = genre.history ? genre.history.split("\n\n") : [];
 
   return (
-    <main className="page room">
+    <main
+      className="page room"
+      style={wing ? ({ "--accent": wing.color } as React.CSSProperties) : undefined}
+    >
       <header className="room__header">
         <Link to="/" className="mono-label room__breadcrumb">
           ← lobby / {(wing?.label ?? genre.family).toLowerCase()} wing
@@ -87,24 +81,6 @@ export default function Room() {
           {genre.albums.length} records · {from}–{to}
         </p>
         <p className="wall-text room__intro">{genre.intro}</p>
-        {genre.history && (
-          <>
-            <button
-              className="mono-label room__read-more"
-              onClick={() => setShowHistory((v) => !v)}
-              aria-expanded={showHistory}
-            >
-              {showHistory ? "− read less" : "+ read the wall text"}
-            </button>
-            {showHistory && (
-              <div className="room__history">
-                {genre.history.split("\n\n").map((para, i) => (
-                  <p key={i}>{para}</p>
-                ))}
-              </div>
-            )}
-          </>
-        )}
         {genre.albums.some((a) => a.path) && (
           <p className="mono-label room__path-hint">
             the numbered sleeves mark a listening path — walk it in order
@@ -112,7 +88,7 @@ export default function Room() {
         )}
       </header>
 
-      <RoomShelf genre={genre} />
+      <RoomShelf genre={genre} historyParas={historyParas} />
 
       <RoomCorridor genreId={genre.id} family={genre.family} />
 

@@ -121,21 +121,47 @@
   margin-top: 30px;
 }
 
-.discover-btn {
-  display: inline-block;
+/* a record on the platter: the spiral turns, you press play */
+.play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   font-family: var(--font-display);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 440;
-  color: var(--accent-ink);
-  background: var(--fg);
-  padding: 13px 32px;
+  color: var(--fg);
+  border: 1.5px solid var(--fg);
+  background: transparent;
+  padding: 10px 26px 10px 14px;
   border-radius: 999px;
-  transition: transform 0.3s var(--ease-spring), background var(--dur-fast) ease;
+  transition: color var(--dur-fast) ease, border-color var(--dur-fast) ease,
+    transform 0.3s var(--ease-spring);
 }
 
-.discover-btn:hover {
-  background: var(--accent);
+.play-btn__disc {
+  width: 26px;
+  height: 26px;
+  animation: spin-slow 14s linear infinite;
+}
+
+.play-btn:hover {
+  color: var(--accent);
+  border-color: var(--accent);
   transform: scale(1.04) rotate(-1deg);
+}
+
+.play-btn:hover .play-btn__disc {
+  animation-duration: 3.5s;
+}
+
+.play-btn:active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play-btn__disc {
+    animation: none;
+  }
 }
 
 .booth__crate-toggle {

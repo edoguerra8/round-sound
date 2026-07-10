@@ -1,6 +1,7 @@
 import { useCallback, useState } from "react";
 import { Link } from "react-router-dom";
 import { FAMILIES, GENRE_SUMMARIES, summariesOfFamily, TOTAL_RECORDS } from "../../data";
+import { useStacks } from "../../hooks/useGenre";
 import SpiralMark from "../shared/SpiralMark";
 import WingSection from "./WingSection";
 import "../../styles/lobby.css";
@@ -18,6 +19,7 @@ function loadOpenWings(): string[] {
 }
 
 export default function Lobby() {
+  const stacks = useStacks();
   const [openWings, setOpenWings] = useState<string[]>(loadOpenWings);
 
   const toggleWing = useCallback((id: string) => {
@@ -51,11 +53,13 @@ export default function Lobby() {
       </section>
 
       <section className="lobby__wings" aria-label="The wings">
+        <span className="pencil-line lobby__wings-rule" aria-hidden="true" />
         {wings.map((w, i) => (
           <WingSection
             key={w.family.id}
             family={w.family}
             genres={w.genres}
+            stacks={stacks}
             num={String(i + 1).padStart(2, "0")}
             expanded={openWings.includes(w.family.id)}
             onToggle={() => toggleWing(w.family.id)}

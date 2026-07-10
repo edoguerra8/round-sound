@@ -90,28 +90,40 @@
   user-select: none;
 }
 
+/* no artwork? a hand-lettered sleeve: just the artist and the title, centred */
 .album-cover--fallback {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  padding: 8%;
+  align-items: center;
+  justify-content: center;
+  gap: 0.14em;
+  text-align: center;
+  padding: 9%;
   background: var(--sleeve-bg);
-}
-
-.album-cover__initials {
-  font-family: var(--font-display);
-  font-weight: 340;
-  font-size: 2.4em;
-  color: var(--fg-muted);
+  overflow: hidden;
 }
 
 .album-cover__fallback-artist {
   font-family: var(--font-mono);
-  font-size: 0.55em;
+  font-size: 0.21em;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: var(--fg-faint);
+  letter-spacing: 0.16em;
+  color: var(--fg-muted);
+  overflow-wrap: anywhere;
+}
+
+.album-cover__fallback-title {
+  font-family: var(--font-display);
+  font-weight: var(--weight-subhead);
+  font-size: 0.4em;
+  line-height: 1.15;
+  color: var(--fg-heading);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .page {

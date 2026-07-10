@@ -10,6 +10,7 @@ export default function RoomCorridor({ genreId, family }: { genreId: string; fam
 
   return (
     <nav className="room-corridor" aria-label="Museum corridor">
+      <span className="pencil-line room-corridor__rule" aria-hidden="true" />
       {prev ? (
         <Link className="room-corridor__door" to={`/room/${prev.id}`}>
           ← {prev.title}

@@ -32,25 +32,46 @@ export function summariesOfFamily(family: string): GenreSummary[] {
   return GENRE_SUMMARIES.filter((g) => g.family === family);
 }
 
-export const FAMILIES: { id: string; label: string }[] = [
-  { id: "rock", label: "Rock" },
-  { id: "metal", label: "Metal" },
-  { id: "punk", label: "Punk" },
-  { id: "pop", label: "Pop" },
-  { id: "hiphop", label: "Hip-Hop" },
-  { id: "electronic", label: "Electronic" },
-  { id: "jazz", label: "Jazz" },
-  { id: "blues", label: "Blues" },
-  { id: "soul-rnb", label: "Soul, Funk & R&B" },
-  { id: "folk", label: "Country & Folk" },
-  { id: "classical", label: "Classical" },
-  { id: "jamaica", label: "Reggae & Caribbean" },
-  { id: "latin", label: "Latin America" },
-  { id: "africa", label: "Africa" },
-  { id: "asia", label: "Asia & Middle East" },
-  { id: "europe", label: "Europe & Mediterranean" },
-  { id: "experimental", label: "Experimental" },
+/** each wing writes with its own pencil — a colour tinting strokes, notes and hovers */
+export const FAMILIES: { id: string; label: string; color: string }[] = [
+  { id: "rock", label: "Rock", color: "#c9541e" },
+  { id: "metal", label: "Metal", color: "#705a78" },
+  { id: "punk", label: "Punk", color: "#c23a4b" },
+  { id: "pop", label: "Pop", color: "#c95f86" },
+  { id: "hiphop", label: "Hip-Hop", color: "#5f6ab5" },
+  { id: "electronic", label: "Electronic", color: "#3e8fa3" },
+  { id: "jazz", label: "Jazz", color: "#34558b" },
+  { id: "blues", label: "Blues", color: "#4a7fa5" },
+  { id: "soul-rnb", label: "Soul, Funk & R&B", color: "#b5762a" },
+  { id: "folk", label: "Country & Folk", color: "#7a8a3f" },
+  { id: "classical", label: "Classical", color: "#997f3d" },
+  { id: "jamaica", label: "Reggae & Caribbean", color: "#3f8a5a" },
+  { id: "latin", label: "Latin America", color: "#c94f6d" },
+  { id: "africa", label: "Africa", color: "#c07f2f" },
+  { id: "asia", label: "Asia & Middle East", color: "#b04a30" },
+  { id: "europe", label: "Europe & Mediterranean", color: "#5a8a8a" },
+  { id: "experimental", label: "Experimental", color: "#8a4f9e" },
 ];
+
+export function wingOf(family: string) {
+  return FAMILIES.find((f) => f.id === family);
+}
+
+// ---- cover stacks per room, fetched when the lobby opens a wing ----
+
+export interface CoverRef {
+  artist: string;
+  title: string;
+  artworkUrl?: string;
+}
+
+export type StackMap = Record<string, CoverRef[]>;
+let stacksPromise: Promise<StackMap> | undefined;
+
+export function loadStacks(): Promise<StackMap> {
+  stacksPromise ??= import("./stacks.json").then((m) => m.default as StackMap);
+  return stacksPromise;
+}
 
 // ---- rooms merged or renamed during reorganization keep working via redirects ----
 
