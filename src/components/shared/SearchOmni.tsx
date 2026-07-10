@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, m } from "framer-motion";
 import { GENRE_SUMMARIES, loadSearchIndex, TOTAL_RECORDS, type SearchIndex } from "../../data";
 import "../../styles/omni.css";
 
@@ -106,14 +106,14 @@ export default function SearchOmni({ open, setOpen }: Props) {
   return (
     <AnimatePresence>
       {open && (
-        <motion.div
+        <m.div
           className="omni"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           onClick={() => setOpen(false)}
         >
-          <motion.div
+          <m.div
             className="omni__panel"
             initial={{ y: -14, scale: 0.98 }}
             animate={{ y: 0, scale: 1 }}
@@ -159,8 +159,8 @@ export default function SearchOmni({ open, setOpen }: Props) {
             {query.trim() !== "" && results.length === 0 && (
               <p className="omni__empty mono-label">nothing in the stacks — try another spelling</p>
             )}
-          </motion.div>
-        </motion.div>
+          </m.div>
+        </m.div>
       )}
     </AnimatePresence>
   );

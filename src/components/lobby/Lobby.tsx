@@ -1,5 +1,5 @@
 import { useCallback, useState } from "react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { FAMILIES, GENRE_SUMMARIES, summariesOfFamily, TOTAL_RECORDS } from "../../data";
 import { useStacks } from "../../hooks/useGenre";
 import Marquee from "./Marquee";
@@ -33,15 +33,15 @@ export default function Lobby() {
   return (
     <main className="page lobby">
       <section className="lobby__hero">
-        <motion.p
+        <m.p
           className="mono-label lobby__kicker"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.15, duration: 0.8 }}
         >
           a record shop where nothing is for sale
-        </motion.p>
-        <motion.h1
+        </m.p>
+        <m.h1
           className="lobby__title"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
@@ -50,8 +50,8 @@ export default function Lobby() {
           DIGGERS&rsquo;
           <br />
           MUSEUM
-        </motion.h1>
-        <motion.p
+        </m.h1>
+        <m.p
           className="wall-text lobby__intro"
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -59,7 +59,7 @@ export default function Lobby() {
         >
           {GENRE_SUMMARIES.length} rooms, {TOTAL_RECORDS} records — a starting point for understanding music.
           Walk the wings, pick something, and <em>press play.</em>
-        </motion.p>
+        </m.p>
       </section>
 
       <Marquee />

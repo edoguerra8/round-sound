@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, m } from "framer-motion";
 import type { CoverRef, GenreSummary, StackMap } from "../../data";
 import { WING_MOSAICS } from "../../data";
 import AlbumCover from "../shared/AlbumCover";
@@ -48,7 +48,7 @@ export default function WingSection({ family, genres, stacks, expanded, onToggle
       </button>
       <AnimatePresence initial={false}>
         {expanded && (
-          <motion.div
+          <m.div
             id={panelId}
             role="region"
             aria-label={`${family.label} rooms`}
@@ -63,7 +63,7 @@ export default function WingSection({ family, genres, stacks, expanded, onToggle
                 <GenreCrate key={g.id} genre={g} stack={stacks?.[g.id]} index={i} />
               ))}
             </div>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
     </section>

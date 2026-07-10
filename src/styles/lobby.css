@@ -42,7 +42,8 @@
   white-space: nowrap;
 }
 
-.marquee:hover .marquee__track {
+.marquee:hover .marquee__track,
+.marquee--paused .marquee__track {
   animation-play-state: paused;
 }
 

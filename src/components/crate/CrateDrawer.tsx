@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, m } from "framer-motion";
 import { Link } from "react-router-dom";
 import { removeFromCrate, useCrate } from "../../lib/crate";
 import { useCrateItems } from "../../hooks/useGenre";
@@ -20,7 +20,7 @@ export default function CrateDrawer({ open, onClose }: Props) {
     <AnimatePresence>
       {open && (
         <>
-          <motion.button
+          <m.button
             className="booth-scrim"
             aria-label="Close crate"
             onClick={onClose}
@@ -28,7 +28,7 @@ export default function CrateDrawer({ open, onClose }: Props) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           />
-          <motion.aside
+          <m.aside
             className="crate-drawer"
             role="dialog"
             aria-label="Your crate"
@@ -93,7 +93,7 @@ export default function CrateDrawer({ open, onClose }: Props) {
                 <Receipt items={items} />
               </div>
             )}
-          </motion.aside>
+          </m.aside>
         </>
       )}
     </AnimatePresence>

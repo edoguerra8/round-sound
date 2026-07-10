@@ -9,6 +9,8 @@
   opacity: var(--grain-opacity);
   z-index: var(--z-noise);
   mix-blend-mode: overlay;
+  background-image: url(/grain.png);
+  background-repeat: repeat;
 }
 
 .site-header {

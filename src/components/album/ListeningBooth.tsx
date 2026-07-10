@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import type { Album, GenreMap } from "../../types";
 import { globalAlbumId } from "../../data";
 import { toggleCrate, useCrate } from "../../lib/crate";
@@ -42,7 +42,7 @@ export default function ListeningBooth({ genre, album }: Props) {
 
   return (
     <>
-      <motion.button
+      <m.button
         className="booth-scrim"
         aria-label="Close the listening booth"
         onClick={close}
@@ -50,7 +50,7 @@ export default function ListeningBooth({ genre, album }: Props) {
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
       />
-      <motion.aside
+      <m.aside
         className="booth"
         role="dialog"
         aria-label={`${album.title} by ${album.artist}`}
@@ -94,7 +94,7 @@ export default function ListeningBooth({ genre, album }: Props) {
 
           <SampleDNA album={album} samples={samples} />
         </div>
-      </motion.aside>
+      </m.aside>
     </>
   );
 }
