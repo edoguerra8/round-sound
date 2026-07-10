@@ -3,6 +3,7 @@ import { Link, Route, Routes } from "react-router-dom";
 import { useTheme } from "./lib/theme";
 import { useCrate } from "./lib/crate";
 import NoiseOverlay from "./components/shared/NoiseOverlay";
+import ScrollMemory from "./components/shared/ScrollMemory";
 import ThemeToggle from "./components/shared/ThemeToggle";
 import Lobby from "./components/lobby/Lobby";
 import CrateDrawer from "./components/crate/CrateDrawer";
@@ -19,6 +20,7 @@ export default function App() {
 
   return (
     <>
+      <ScrollMemory />
       <header className="site-header">
         <Link to="/" className="site-header__brand">
           <span className="site-header__brand-disc" aria-hidden="true" />

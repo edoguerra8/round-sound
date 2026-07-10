@@ -1,9 +1,10 @@
-import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, Navigate, useParams } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
-import { yearRange } from "../../data";
+import { resolveGenreId, yearRange } from "../../data";
 import { useGenre } from "../../hooks/useGenre";
 import RoomShelf from "./RoomShelf";
+import RoomCorridor from "./RoomCorridor";
 import RoomFilters, { albumMatches, EMPTY_FILTERS, filtersActive, type Filters } from "./RoomFilters";
 import ListeningBooth from "../album/ListeningBooth";
 import "../../styles/room.css";
@@ -12,6 +13,19 @@ export default function Room() {
   const { genreId, albumId } = useParams();
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
   const { genre, missing } = useGenre(genreId);
+
+  useEffect(() => {
+    if (genre) document.title = `${genre.title} — Diggers' Museum`;
+    return () => {
+      document.title = "Diggers' Museum — nothing is for sale";
+    };
+  }, [genre]);
+
+  // rooms merged or renamed during reorganization: settle on the canonical URL
+  const canonicalId = genreId ? resolveGenreId(genreId) : genreId;
+  if (genreId && canonicalId !== genreId) {
+    return <Navigate to={albumId ? `/room/${canonicalId}/album/${albumId}` : `/room/${canonicalId}`} replace />;
+  }
 
   if (missing) {
     return (
@@ -71,6 +85,8 @@ export default function Room() {
       </header>
 
       <RoomShelf genre={genre} matches={(a) => albumMatches(filters, a)} filtersActive={filtersActive(filters)} />
+
+      <RoomCorridor genreId={genre.id} family={genre.family} />
 
       <AnimatePresence>
         {album && <ListeningBooth key={album.id} genre={genre} album={album} />}
