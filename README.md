@@ -58,6 +58,15 @@ node scripts/enrich-discogs.mjs --force  # re-resolve everything
 Rooms merged or renamed during the 2026 reorganization keep working through
 `src/data/redirects.json` (old id → new id, resolved client-side).
 
+## Repository layout
+
+This public repository contains everything the site needs. Source materials that
+are personal or historical — the original collection database, shelf photos, the
+binding design handoff, superseded scripts — live in a separate **private**
+repository (`round-sound-archive`) and, locally, in the git-ignored
+`round-sound-sources/` folder. The Discogs token stays in `.env.local` (also
+git-ignored, never committed).
+
 ## Credits
 
 Sample genealogy links point to [WhoSampled](https://www.whosampled.com).
