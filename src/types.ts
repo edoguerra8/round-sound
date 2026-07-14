@@ -49,6 +49,8 @@ export interface GenreMap {
   palette: Palette;
   /** 2–3 sentence museum wall-text for the room entrance */
   intro: string;
+  /** one-line zinger shown next to the room in the lobby's room list */
+  teaser?: string;
   /** longer historical panel, revealed by "Read more" */
   history?: string;
   albums: Album[];

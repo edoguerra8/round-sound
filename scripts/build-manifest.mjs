@@ -38,6 +38,7 @@ for (const g of genres) {
     title: g.title,
     family: g.family,
     ...(g.tier ? { tier: g.tier } : {}),
+    ...(g.teaser ? { teaser: g.teaser } : {}),
     palette: g.palette,
     albumCount: g.albums.length,
     yearFrom: years.length ? Math.min(...years) : 1900,

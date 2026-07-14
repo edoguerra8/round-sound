@@ -3,7 +3,7 @@ import type { GenreSummary, StackMap } from "../../data";
 import AlbumCover from "../shared/AlbumCover";
 
 interface Props {
-  family: { id: string; label: string; color: string };
+  family: { id: string; label: string; color: string; overview?: string };
   genres: GenreSummary[];
   stacks?: StackMap;
   num: string;
@@ -34,6 +34,7 @@ export default function WingSection({ family, genres, stacks, num, expanded, onT
           <span className="wing__count">{genres.length} rooms</span>
         </button>
       </h2>
+      {family.overview && <p className="wing__overview wall-text">{family.overview}</p>}
       <div className={expanded ? "wing__panel wing__panel--open" : "wing__panel"}>
         <div className="wing__panel-inner" inert={!expanded}>
           <div className="wing__rooms" id={panelId} role="region" aria-label={`${family.label} rooms`}>
@@ -41,11 +42,14 @@ export default function WingSection({ family, genres, stacks, num, expanded, onT
               const stack = stacks?.[g.id]?.filter((c) => c.artworkUrl).slice(0, 4) ?? [];
               return (
                 <Link key={g.id} to={`/room/${g.id}`} className="room-row">
-                  <span className="room-row__title">
-                    {g.title}
-                    <span className="room-row__note hand-note" aria-hidden="true">
-                      open →
+                  <span className="room-row__main">
+                    <span className="room-row__title">
+                      {g.title}
+                      <span className="room-row__note hand-note" aria-hidden="true">
+                        open →
+                      </span>
                     </span>
+                    {g.teaser && <span className="room-row__teaser">{g.teaser}</span>}
                   </span>
                   {stack.length > 0 && (
                     <span className="room-row__stack" aria-hidden="true">

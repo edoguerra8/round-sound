@@ -113,6 +113,14 @@
   color: var(--wing-color);
 }
 
+.wing__overview {
+  font-size: clamp(13.5px, 2.1vw, 15px);
+  line-height: 1.6;
+  max-width: 640px;
+  padding: 0 2px 4px;
+  margin-top: -4px;
+}
+
 /* smooth expansion — grid-rows 0fr → 1fr, no JS measuring */
 .wing__panel {
   display: grid;
@@ -149,7 +157,7 @@
   gap: 14px;
   align-items: center;
   width: 100%;
-  padding: 9px 2px 12px calc(3ch + 16px);
+  padding: 11px 2px 15px calc(3ch + 16px);
   transition: padding-left 0.3s var(--ease-out-expo), color var(--dur-fast) ease;
 }
 
@@ -173,12 +181,29 @@
   display: none;
 }
 
+.room-row__main {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
 .room-row__title {
   display: flex;
   align-items: baseline;
   gap: 12px;
   font-size: clamp(15px, 2.6vw, 17px);
   text-align: left;
+}
+
+.room-row__teaser {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  color: var(--fg-faint);
+  max-width: 62ch;
+  text-wrap: pretty;
 }
 
 .room-row__note {
