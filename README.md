@@ -5,7 +5,8 @@
 
 An interactive museum of genre maps: each genre is a room, each album a sleeve on the wall.
 Where a shop would say *buy*, this museum says **Listen** — the only call-to-action opens
-the album on Apple Music. No algorithm, no queue: just choose, and listen.
+the album on your service of choice (Apple Music or Spotify). No algorithm, no queue:
+just choose, and listen.
 
 ## Concept
 
